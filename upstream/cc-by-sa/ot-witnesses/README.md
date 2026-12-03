@@ -4,7 +4,7 @@
   verses and five source records. The file retains the verse locators of the
   pinned Sefaria edition with Hebrew Wikisource attribution. [Pinned sources](onkelos-sources.json)
 - [Hebrew and Greek edition comparisons](ot-edition-comparisons.jsonl) contains
-  25 source-checked MAM Hebrew and Swete Greek comparison records. Joshua
+  45 source-checked MAM Hebrew and Swete Greek comparison records. Joshua
   21:36–37 are explicitly absent in MAM. Edition readings retain their own
   witness attribution and locator.
 
