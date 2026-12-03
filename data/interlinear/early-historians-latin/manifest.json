@@ -1,0 +1,292 @@
+{
+  "license": "pd",
+  "language": "la",
+  "components": [
+    "history:ammianus",
+    "history:eutropius",
+    "history:jordanes",
+    "history:orig-latin-pd",
+    "history:origo-constantini",
+    "history:pliny",
+    "history:suetonius",
+    "history:tacitus"
+  ],
+  "works": {
+    "ammianus/res-gestae": {
+      "section_align": {
+        "en_sections_aligned": 198,
+        "en_sections_total": 198
+      },
+      "tagging": {
+        "total_tokens": 123802,
+        "lemmatized_tokens": 122274,
+        "lemmatized_pct": 98.77,
+        "linked_sqlite_tokens": 107229,
+        "linked_sqlite_pct": 86.61,
+        "linked_lemma_key_tokens": 107146,
+        "linked_lemma_key_pct": 86.55
+      },
+      "word_align": {
+        "passages": 198,
+        "en_total_tokens": 230494,
+        "en_content_tokens": 113572,
+        "en_content_aligned": 96645,
+        "en_content_aligned_pct": 85.1,
+        "en_all_aligned": 123016,
+        "en_all_aligned_pct": 53.37,
+        "align_rows": 123016
+      }
+    },
+    "anonymus-valesianus/origo-constantini": {
+      "section_align": {
+        "en_sections_aligned": 6,
+        "en_sections_total": 6
+      },
+      "tagging": {
+        "total_tokens": 1559,
+        "lemmatized_tokens": 1554,
+        "lemmatized_pct": 99.68,
+        "linked_sqlite_tokens": 1267,
+        "linked_sqlite_pct": 81.27,
+        "linked_lemma_key_tokens": 1266,
+        "linked_lemma_key_pct": 81.21
+      },
+      "word_align": {
+        "passages": 6,
+        "en_total_tokens": 2590,
+        "en_content_tokens": 1344,
+        "en_content_aligned": 1120,
+        "en_content_aligned_pct": 83.33,
+        "en_all_aligned": 1460,
+        "en_all_aligned_pct": 56.37,
+        "align_rows": 1460
+      }
+    },
+    "eutropius/breviarium": {
+      "section_align": {
+        "en_sections_aligned": 219,
+        "en_sections_total": 219
+      },
+      "tagging": {
+        "total_tokens": 18033,
+        "lemmatized_tokens": 17994,
+        "lemmatized_pct": 99.78,
+        "linked_sqlite_tokens": 15396,
+        "linked_sqlite_pct": 85.38,
+        "linked_lemma_key_tokens": 15388,
+        "linked_lemma_key_pct": 85.33
+      },
+      "word_align": {
+        "passages": 219,
+        "en_total_tokens": 32270,
+        "en_content_tokens": 16783,
+        "en_content_aligned": 11920,
+        "en_content_aligned_pct": 71.02,
+        "en_all_aligned": 15799,
+        "en_all_aligned_pct": 48.96,
+        "align_rows": 15799
+      }
+    },
+    "jordanes/getica": {
+      "section_align": {
+        "en_sections_aligned": 59,
+        "en_sections_total": 59
+      },
+      "tagging": {
+        "total_tokens": 19739,
+        "lemmatized_tokens": 19520,
+        "lemmatized_pct": 98.89,
+        "linked_sqlite_tokens": 16707,
+        "linked_sqlite_pct": 84.64,
+        "linked_lemma_key_tokens": 16691,
+        "linked_lemma_key_pct": 84.56
+      },
+      "word_align": {
+        "passages": 59,
+        "en_total_tokens": 31553,
+        "en_content_tokens": 15392,
+        "en_content_aligned": 13096,
+        "en_content_aligned_pct": 85.08,
+        "en_all_aligned": 17515,
+        "en_all_aligned_pct": 55.51,
+        "align_rows": 17515
+      }
+    },
+    "pliny/letters": {
+      "section_align": {
+        "en_sections_aligned": 138,
+        "en_sections_total": 138
+      },
+      "tagging": {
+        "total_tokens": 16052,
+        "lemmatized_tokens": 15912,
+        "lemmatized_pct": 99.13,
+        "linked_sqlite_tokens": 14456,
+        "linked_sqlite_pct": 90.06,
+        "linked_lemma_key_tokens": 14442,
+        "linked_lemma_key_pct": 89.97
+      },
+      "word_align": {
+        "passages": 138,
+        "en_total_tokens": 36325,
+        "en_content_tokens": 16779,
+        "en_content_aligned": 7749,
+        "en_content_aligned_pct": 46.18,
+        "en_all_aligned": 11260,
+        "en_all_aligned_pct": 31.0,
+        "align_rows": 11260
+      }
+    },
+    "suetonius/lives-of-the-twelve-caesars": {
+      "section_align": {
+        "en_sections_aligned": 539,
+        "en_sections_total": 539
+      },
+      "tagging": {
+        "total_tokens": 70401,
+        "lemmatized_tokens": 69792,
+        "lemmatized_pct": 99.13,
+        "linked_sqlite_tokens": 61808,
+        "linked_sqlite_pct": 87.79,
+        "linked_lemma_key_tokens": 61709,
+        "linked_lemma_key_pct": 87.65
+      },
+      "word_align": {
+        "passages": 539,
+        "en_total_tokens": 178381,
+        "en_content_tokens": 86319,
+        "en_content_aligned": 46959,
+        "en_content_aligned_pct": 54.4,
+        "en_all_aligned": 61943,
+        "en_all_aligned_pct": 34.73,
+        "align_rows": 61943
+      }
+    },
+    "tacitus/agricola": {
+      "section_align": {
+        "en_sections_aligned": 46,
+        "en_sections_total": 46
+      },
+      "tagging": {
+        "total_tokens": 6743,
+        "lemmatized_tokens": 6724,
+        "lemmatized_pct": 99.72,
+        "linked_sqlite_tokens": 6140,
+        "linked_sqlite_pct": 91.06,
+        "linked_lemma_key_tokens": 6140,
+        "linked_lemma_key_pct": 91.06
+      },
+      "word_align": {
+        "passages": 46,
+        "en_total_tokens": 12184,
+        "en_content_tokens": 5989,
+        "en_content_aligned": 4360,
+        "en_content_aligned_pct": 72.8,
+        "en_all_aligned": 5818,
+        "en_all_aligned_pct": 47.75,
+        "align_rows": 5818
+      }
+    },
+    "tacitus/annals": {
+      "section_align": {
+        "en_sections_aligned": 663,
+        "en_sections_total": 663
+      },
+      "tagging": {
+        "total_tokens": 81490,
+        "lemmatized_tokens": 81126,
+        "lemmatized_pct": 99.55,
+        "linked_sqlite_tokens": 71270,
+        "linked_sqlite_pct": 87.46,
+        "linked_lemma_key_tokens": 71182,
+        "linked_lemma_key_pct": 87.35
+      },
+      "word_align": {
+        "passages": 663,
+        "en_total_tokens": 145990,
+        "en_content_tokens": 71032,
+        "en_content_aligned": 53484,
+        "en_content_aligned_pct": 75.3,
+        "en_all_aligned": 68942,
+        "en_all_aligned_pct": 47.22,
+        "align_rows": 68942
+      }
+    },
+    "tacitus/germania": {
+      "section_align": {
+        "en_sections_aligned": 46,
+        "en_sections_total": 46
+      },
+      "tagging": {
+        "total_tokens": 5524,
+        "lemmatized_tokens": 5509,
+        "lemmatized_pct": 99.73,
+        "linked_sqlite_tokens": 4979,
+        "linked_sqlite_pct": 90.13,
+        "linked_lemma_key_tokens": 4974,
+        "linked_lemma_key_pct": 90.04
+      },
+      "word_align": {
+        "passages": 46,
+        "en_total_tokens": 9529,
+        "en_content_tokens": 4678,
+        "en_content_aligned": 3414,
+        "en_content_aligned_pct": 72.98,
+        "en_all_aligned": 4528,
+        "en_all_aligned_pct": 47.52,
+        "align_rows": 4528
+      }
+    },
+    "tacitus/histories": {
+      "section_align": {
+        "en_sections_aligned": 389,
+        "en_sections_total": 389
+      },
+      "tagging": {
+        "total_tokens": 51406,
+        "lemmatized_tokens": 51209,
+        "lemmatized_pct": 99.62,
+        "linked_sqlite_tokens": 44441,
+        "linked_sqlite_pct": 86.45,
+        "linked_lemma_key_tokens": 44413,
+        "linked_lemma_key_pct": 86.4
+      },
+      "word_align": {
+        "passages": 389,
+        "en_total_tokens": 98702,
+        "en_content_tokens": 48086,
+        "en_content_aligned": 35315,
+        "en_content_aligned_pct": 73.44,
+        "en_all_aligned": 44478,
+        "en_all_aligned_pct": 45.06,
+        "align_rows": 44478
+      }
+    }
+  },
+  "table_counts": {
+    "passage_section_align": 2303,
+    "passage_orig_tokens": 2303,
+    "passage_word_align": 354759,
+    "patristic_rendering_summary": 115781
+  },
+  "aggregate": {
+    "sections_aligned": 2303,
+    "total_tokens": 394749,
+    "lemmatized_tokens": 391614,
+    "lemmatized_pct": 99.21,
+    "linked_sqlite_tokens": 343693,
+    "linked_sqlite_pct": 87.07,
+    "linked_lemma_key_tokens": 343351,
+    "linked_lemma_key_pct": 86.98
+  },
+  "sqlite": {
+    "file": "early-historians-la-pd.interlinear.sqlite",
+    "sha256": "a572408810debd336f4c18f732411ba650ba19166e359bcbec5e55d7e977590f",
+    "bytes": 51572736
+  },
+  "xz": {
+    "file": "early-historians-la-pd.interlinear.sqlite.xz",
+    "sha256": "5d8d51e92a0c4ffa666b6ffcc1edf21cdd1bc63c7a03e99be842d10c928be9d8",
+    "bytes": 15511968
+  }
+}
