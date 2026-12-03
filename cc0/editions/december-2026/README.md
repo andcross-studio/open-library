@@ -1,0 +1,15 @@
+# December 2026 historic editions
+
+Browse the normalized text directly in Git. Each numbered JSONL file is a
+consecutive part of the release text stream. Concatenate the parts in filename
+order to reconstruct that stream. Adjacent JSON files identify the source
+edition and coverage.
+
+| Edition | Text and source metadata | Release downloads |
+|---|---|---|
+| Matthew Henry, commentary | [matthew-henry/](matthew-henry/) | [Six-volume archive](https://github.com/andcross-studio/open-library/releases/tag/matthew-henry-commentary-v1) |
+| John Wesley, New Testament notes | [john-wesley/](john-wesley/) | [Chapter-tagged archive](https://github.com/andcross-studio/open-library/releases/tag/wesley-new-testament-notes-v1) |
+| Amanda Smith, Sarah H. Bradford, Frederick Douglass, Henry Bibb | [docsouth/](docsouth/) | [Four DocSouth editions](https://github.com/andcross-studio/open-library/releases/tag/docsouth-christian-accounts-v1) |
+| EEBO-TCP | 307 CC0 works in release archive | [EEBO-TCP Christian works](https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-r20261203T135243Z) |
+| Latin–English Early Historians | Alignment database and edition manifest in release archive | [Early Historians interlinear](https://github.com/andcross-studio/open-library/releases/tag/early-historians-latin-interlinear-v2) |
+| Greek and Syriac page OCR | Unproofread source pages in release archives | [OCR sources and page manifest](https://github.com/andcross-studio/open-library/releases/tag/historical-greek-syriac-ocr-v1) |

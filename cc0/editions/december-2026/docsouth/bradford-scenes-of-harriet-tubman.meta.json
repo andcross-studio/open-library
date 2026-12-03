@@ -1,0 +1,25 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "bradford-scenes-of-harriet-tubman",
+  "title": "Scenes in the Life of Harriet Tubman",
+  "author": "Sarah H. Bradford",
+  "author_short": "Bradford",
+  "age_id": "pentecostal",
+  "track": null,
+  "date_start": 1869,
+  "date_end": 1869,
+  "century": 19,
+  "language": "en",
+  "is_original": true,
+  "edition": "1869 print edition, UNC Documenting the American South TEI transcription",
+  "translator": null,
+  "pub_year": 1869,
+  "author_death_year": 1912,
+  "license": "pd-docsouth",
+  "source_url": "https://docsouth.unc.edu/neh/bradford/bradford.xml",
+  "records": 330,
+  "streams": [
+    "biography"
+  ],
+  "death_year": 1912
+}

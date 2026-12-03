@@ -1,0 +1,43 @@
+{
+  "source": {
+    "id": "wesley-nt-notes",
+    "work_id": "wesley-nt-notes",
+    "resource_id": "book:wesley-nt-notes",
+    "title": "Explanatory Notes Upon the New Testament",
+    "author": "John Wesley",
+    "author_short": "Wesley",
+    "age_id": "awakenings",
+    "stream_id": "wesleyan-holiness",
+    "streams": [
+      "wesleyan-holiness",
+      "methodist",
+      "commentary"
+    ],
+    "date_start": 1755,
+    "date_end": 1755,
+    "century": 18,
+    "language": "en",
+    "is_original": true,
+    "format": "thml",
+    "url": "https://www.ccel.org/ccel/wesley/notes.xml",
+    "local_file": "ccel/wesley_notes.xml",
+    "edition": "Explanatory Notes Upon the New Testament (London, 1755)",
+    "translator": null,
+    "editor": null,
+    "orig_pub_year": 1755,
+    "pub_year": 1755,
+    "author_death_year": 1791,
+    "translator_death_year": null,
+    "editor_death_year": null,
+    "death_year": 1791,
+    "license": "pd-ccel-verified",
+    "license_notes": "Original English 1755 (John Wesley d. 1791); pairs directly with live bible:wes.",
+    "parser_config": {},
+    "bytes": 7645294,
+    "sha256": "c4534a8964bb8900256ade116209e2bb114caab6100b098b20bf68b682e3fdce"
+  },
+  "scope": "New Testament division of the pinned CCEL transcription",
+  "chapter_targets": 260,
+  "passages": 7047,
+  "chapter_linked_passages": 6247
+}

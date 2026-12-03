@@ -1,0 +1,20 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "henry-mhc-vol1",
+  "title": "Commentary on the Whole Bible, Vol. 1 (Genesis to Deuteronomy)",
+  "author": "Matthew Henry",
+  "author_short": "Henry",
+  "age_id": "reformation",
+  "track": null,
+  "date_start": 1706,
+  "date_end": 1706,
+  "century": 18,
+  "language": "en",
+  "is_original": true,
+  "edition": "Unabridged Complete Commentary on the Whole Bible, Vol. 1 (Genesis to Deuteronomy), 1706–1721",
+  "translator": null,
+  "pub_year": 1706,
+  "license": "pd-ccel-verified",
+  "source_url": "https://www.ccel.org/ccel/henry/mhc1.xml",
+  "records": 4747
+}

@@ -1,0 +1,29 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "amanda-smith-autobiography",
+  "title": "An Autobiography",
+  "author": "Amanda Smith",
+  "author_short": "Smith",
+  "age_id": "pentecostal",
+  "track": null,
+  "stream_id": "wesleyan-holiness",
+  "streams": [
+    "wesleyan-holiness",
+    "methodist",
+    "african-american-christian",
+    "biography"
+  ],
+  "date_start": 1893,
+  "date_end": 1893,
+  "century": 19,
+  "language": "en",
+  "is_original": true,
+  "edition": "1893 print edition, UNC Documenting the American South TEI transcription",
+  "translator": null,
+  "pub_year": 1893,
+  "author_death_year": 1915,
+  "license": "pd-docsouth",
+  "source_url": "https://docsouth.unc.edu/neh/smitham/smith.xml",
+  "records": 3509,
+  "death_year": 1915
+}

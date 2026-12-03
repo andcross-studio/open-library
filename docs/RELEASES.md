@@ -128,3 +128,10 @@ Every archive contains:
 - `MANIFEST.json` — machine-readable `andcross-open-release/1` inventory with exact per-file SHA-256 checksums, byte sizes, and license tags.
 - `NOTICE.txt` — human-readable bucket license statement and aggregated upstream attributions.
 - `files/<id>/...` — deterministic (`mtime=0`, sorted) payload files.
+
+## Browse historical text in Git
+
+[December 2026 historic editions](../cc0/editions/december-2026/) contains the
+plain JSONL editions of Matthew Henry, John Wesley, and the four DocSouth
+accounts, with source metadata and links to the EEBO, interlinear, and OCR
+downloads.
