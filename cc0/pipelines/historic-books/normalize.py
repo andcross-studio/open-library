@@ -1,11 +1,13 @@
 """Deterministic normalizers & emitters for cc0/pipelines/historic-books/.
 
 Produces two contract-compliant outputs per work:
-  1. Normalized points JSONL(.gz) with `age_id`, optional `track`, `date_start`,
-     `date_end`, `century`, `author`, `author_short`, `scripture_refs`, and a
-     `record: "volume"` metadata summary point.
-  2. `andcross-book/1` normalized JSONL(.gz), including exact canonical SHA-256
-     `h` and `h_corrected` hashes.
+  1. `early_christian` / `historic_books` normalized points JSONL(.gz) (compatible with
+     `tools/content-release` and `tools/early-christian/export_pre800.py`, with `age_id`,
+     optional `track`, `date_start`, `date_end`, `century`, `author`, `author_short`,
+     `scripture_refs`, and a `record: "volume"` metadata summary point).
+  2. `andcross-book/1` normalized JSONL(.gz) (strictly compliant with
+     `docs/data/content-contract.schema.json` and `scripts/check-content-contract.ts`,
+     including exact canonical SHA-256 `h` and `h_corrected` hashes).
 """
 from __future__ import annotations
 
@@ -80,6 +82,8 @@ def build_early_christian_points(
     author_short = entry["author_short"]
     age_id = entry["age_id"]
     track = entry.get("track")
+    stream_id = entry.get("stream_id")
+    streams = entry.get("streams")
     date_start = int(entry["date_start"])
     date_end = int(entry["date_end"])
     century = int(entry["century"])
@@ -88,9 +92,21 @@ def build_early_christian_points(
     edition = entry["edition"]
     translator = entry.get("translator")
     pub_year = int(entry["pub_year"])
+    orig_pub_year = entry.get("orig_pub_year")
+    author_death_year = entry.get("author_death_year")
+    translator_death_year = entry.get("translator_death_year")
+    editor_death_year = entry.get("editor_death_year")
     lic = entry["license"]
     source_url = entry["url"]
     parallel_of = entry.get("parallel_of")
+
+    # Optional Historical Heresy metadata
+    category = entry.get("category")
+    heresy_family = entry.get("heresy_family")
+    condemned_by = entry.get("condemned_by")
+    orthodox_refutations = entry.get("orthodox_refutations")
+    witness_source = entry.get("witness_source")
+    death_year = entry.get("death_year")
 
     records: List[Dict[str, Any]] = []
     passages = 0
@@ -148,10 +164,34 @@ def build_early_christian_points(
         }
         if track:
             payload["track"] = track
+        if stream_id:
+            payload["stream_id"] = stream_id
+        if streams:
+            payload["streams"] = list(streams)
         if translator:
             payload["translator"] = translator
+        if orig_pub_year is not None:
+            payload["orig_pub_year"] = int(orig_pub_year)
+        if author_death_year is not None:
+            payload["author_death_year"] = int(author_death_year)
+        if translator_death_year is not None:
+            payload["translator_death_year"] = int(translator_death_year)
+        if editor_death_year is not None:
+            payload["editor_death_year"] = int(editor_death_year)
         if parallel_of:
             payload["parallel_of"] = parallel_of
+        if category:
+            payload["category"] = category
+        if heresy_family:
+            payload["heresy_family"] = heresy_family
+        if condemned_by:
+            payload["condemned_by"] = condemned_by
+        if orthodox_refutations:
+            payload["orthodox_refutations"] = orthodox_refutations
+        if witness_source:
+            payload["witness_source"] = witness_source
+        if death_year is not None:
+            payload["death_year"] = int(death_year)
         if blk.level is not None:
             payload["level"] = blk.level
         if blk.note_n is not None:
@@ -166,6 +206,33 @@ def build_early_christian_points(
         records.append({"id": pid, "payload": payload, "vectors": {}})
 
     # Volume metadata point
+    work_summary: Dict[str, Any] = {
+        "work_id": work_id,
+        "work_title": work_title,
+        "author": author,
+        "author_short": author_short,
+        "age_id": age_id,
+        "date_start": date_start,
+        "date_end": date_end,
+        "century": century,
+        "passages": passages,
+        "notes": notes,
+    }
+    if stream_id:
+        work_summary["stream_id"] = stream_id
+    if streams:
+        work_summary["streams"] = list(streams)
+    if category:
+        work_summary["category"] = category
+    if heresy_family:
+        work_summary["heresy_family"] = heresy_family
+    if condemned_by:
+        work_summary["condemned_by"] = condemned_by
+    if orthodox_refutations:
+        work_summary["orthodox_refutations"] = orthodox_refutations
+    if witness_source:
+        work_summary["witness_source"] = witness_source
+
     meta_payload: Dict[str, Any] = {
         "record": "volume",
         "resource": resource_id,
@@ -193,32 +260,43 @@ def build_early_christian_points(
             "scripture_refs": scripture_total,
             "vectors": 0,
         },
-        "works": [
-            {
-                "work_id": work_id,
-                "work_title": work_title,
-                "author": author,
-                "author_short": author_short,
-                "age_id": age_id,
-                "date_start": date_start,
-                "date_end": date_end,
-                "century": century,
-                "passages": passages,
-                "notes": notes,
-            }
-        ],
+        "works": [work_summary],
     }
     if track:
         meta_payload["track"] = track
+    if stream_id:
+        meta_payload["stream_id"] = stream_id
+    if streams:
+        meta_payload["streams"] = list(streams)
     if translator:
         meta_payload["translator"] = translator
+    if orig_pub_year is not None:
+        meta_payload["orig_pub_year"] = int(orig_pub_year)
+    if author_death_year is not None:
+        meta_payload["author_death_year"] = int(author_death_year)
+    if translator_death_year is not None:
+        meta_payload["translator_death_year"] = int(translator_death_year)
+    if editor_death_year is not None:
+        meta_payload["editor_death_year"] = int(editor_death_year)
     if parallel_of:
         meta_payload["parallel_of"] = parallel_of
+    if category:
+        meta_payload["category"] = category
+    if heresy_family:
+        meta_payload["heresy_family"] = heresy_family
+    if condemned_by:
+        meta_payload["condemned_by"] = condemned_by
+    if orthodox_refutations:
+        meta_payload["orthodox_refutations"] = orthodox_refutations
+    if witness_source:
+        meta_payload["witness_source"] = witness_source
+    if death_year is not None:
+        meta_payload["death_year"] = int(death_year)
 
     records.append({"id": f"meta:{resource_id}", "payload": meta_payload, "vectors": {}})
     records.sort(key=lambda r: r["id"])
 
-    stats = {
+    stats: Dict[str, Any] = {
         "work_id": work_id,
         "resource_id": resource_id,
         "title": work_title,
@@ -226,6 +304,8 @@ def build_early_christian_points(
         "author_short": author_short,
         "age_id": age_id,
         "track": track,
+        "stream_id": stream_id,
+        "streams": list(streams) if streams else None,
         "date_start": date_start,
         "date_end": date_end,
         "century": century,
@@ -237,8 +317,30 @@ def build_early_christian_points(
         "total_blocks": passages + notes,
         "scripture_refs": scripture_total,
         "edition": edition,
+        "pub_year": pub_year,
+        "orig_pub_year": orig_pub_year,
+        "author_death_year": int(author_death_year) if author_death_year is not None else None,
+        "translator_death_year": int(translator_death_year) if translator_death_year is not None else None,
+        "editor_death_year": int(editor_death_year) if editor_death_year is not None else None,
         "license": lic,
     }
+    if stream_id:
+        stats["stream_id"] = stream_id
+    if streams:
+        stats["streams"] = list(streams)
+    if category:
+        stats["category"] = category
+    if heresy_family:
+        stats["heresy_family"] = heresy_family
+    if condemned_by:
+        stats["condemned_by_count"] = len(condemned_by)
+    if orthodox_refutations:
+        stats["orthodox_refutations_count"] = len(orthodox_refutations)
+        stats["orthodox_refutation_resources"] = sorted({r["resource"] for r in orthodox_refutations})
+    if witness_source:
+        stats["witness_source"] = witness_source
+    if death_year is not None:
+        stats["death_year"] = int(death_year)
     return records, stats
 
 
@@ -350,7 +452,7 @@ def build_andcross_book_records(
         rec["h"] = h
         records.append(rec)
 
-    meta = {
+    meta: Dict[str, Any] = {
         "contract": CONTRACT,
         "volume": volume,
         "title": entry["title"],
@@ -358,6 +460,7 @@ def build_andcross_book_records(
         "author_short": entry["author_short"],
         "age_id": entry["age_id"],
         "track": entry.get("track"),
+        **({"stream_id": entry["stream_id"], "streams": list(entry.get("streams") or [])} if entry.get("stream_id") else {}),
         "date_start": date_start,
         "date_end": date_end,
         "century": int(entry["century"]),
@@ -366,10 +469,25 @@ def build_andcross_book_records(
         "edition": entry["edition"],
         "translator": entry.get("translator"),
         "pub_year": int(entry["pub_year"]),
+        **({"author_death_year": int(entry["author_death_year"])} if entry.get("author_death_year") is not None else {}),
+        **({"translator_death_year": int(entry["translator_death_year"])} if entry.get("translator_death_year") is not None else {}),
         "license": entry["license"],
         "source_url": entry["url"],
         "records": len(records),
     }
+    for opt_k in (
+        "stream_id",
+        "streams",
+        "category",
+        "heresy_family",
+        "condemned_by",
+        "orthodox_refutations",
+        "witness_source",
+        "death_year",
+        "author_death_year",
+    ):
+        if entry.get(opt_k) is not None:
+            meta[opt_k] = entry[opt_k]
     return records, meta
 
 

@@ -1,0 +1,63 @@
+{
+  "wave": "awakenings-c18-c19",
+  "description": "Unavailable or OCR-queued Worldwide-PD items from Track 3B (logged cleanly rather than ingesting noisy long-s OCR, image stubs, 403-gated PDFs, or EU/UK copyright traps).",
+  "policy": {
+    "us_pd_max_pub_year": 1930,
+    "eu_uk_pd_max_death_year": 1955
+  },
+  "queue": [
+    {
+      "id": "whitefield-journals-1738-1741",
+      "title": "George Whitefield's Journals (1738–1741)",
+      "author": "George Whitefield",
+      "age_id": "awakenings",
+      "stream_id": "reformed",
+      "streams": ["reformed", "calvinistic-methodist", "great-awakening"],
+      "century": 18,
+      "orig_pub_year": 1738,
+      "pub_year": 1744,
+      "author_death_year": 1770,
+      "death_year": 1770,
+      "language": "en",
+      "status": "ocr_queued",
+      "reason": "1738–1744 Internet Archive scans (continuationofre03whit, continuationofre04whit, continuationofre07whit) have heavy 18th-century long-s OCR corruption; UMich Evans-TCP CC0 returned HTTP 403; Banner of Truth 1960 edition (ed. Iain Murray) is copyrighted. Whitefield's Selected Sermons (CCEL full text) IS ingested.",
+      "pdf_url": "https://archive.org/download/continuationofre07whit/continuationofre07whit.pdf"
+    },
+    {
+      "id": "therese-story-of-a-soul-en-dziewicki-1901",
+      "title": "The Little Flower of Jesus (Story of a Soul, tr. M. H. Dziewicki, 1901)",
+      "author": "Thérèse of Lisieux",
+      "translator": "Michael Henry Dziewicki",
+      "age_id": "pentecostal",
+      "stream_id": "catholic",
+      "streams": ["catholic", "devotional"],
+      "century": 19,
+      "orig_pub_year": 1898,
+      "pub_year": 1901,
+      "author_death_year": 1897,
+      "translator_death_year": 1928,
+      "death_year": 1928,
+      "language": "en",
+      "status": "unavailable_clean_en_scan",
+      "reason": "Burns & Oates 1901 English translation by M. H. Dziewicki (d. 1928) is not yet available as clean full text on IA/PG/Wikisource. Widely mirrored 1912 English text on CCEL (therese/autobio) and Project Gutenberg (#16772) is by T. N. Taylor (d. 1963), which FAILS the EU/UK life+70 gate (copyrighted until 2034) and is strictly rejected. The 100%-proofread 1912 French original (Histoire d'une âme, ed. Mother Agnès d. 1951) IS ingested via French Wikisource.",
+      "pdf_url": "https://archive.org/details/texts"
+    },
+    {
+      "id": "seymour-apostolic-faith-1906-1908",
+      "title": "The Apostolic Faith (Azusa Street Mission, Los Angeles, Vols. 1–2, 1906–1908)",
+      "author": "William J. Seymour",
+      "age_id": "pentecostal",
+      "stream_id": "pentecostal",
+      "streams": ["pentecostal", "azusa-street", "revivalism"],
+      "century": 20,
+      "orig_pub_year": 1906,
+      "pub_year": 1908,
+      "author_death_year": 1922,
+      "death_year": 1922,
+      "language": "en",
+      "status": "unavailable_source_403",
+      "reason": "Flower Pentecostal Heritage Center digital archive (archives.ifphc.org) returned HTTP 403; no clean pre-1931 digitized text exists on IA, PG, or Wikisource (only post-1985 copyrighted compilations). Logged cleanly for future authorized archival OCR rather than ingesting copyrighted reprints.",
+      "pdf_url": "https://archive.org/details/texts"
+    }
+  ]
+}

@@ -102,10 +102,41 @@ def fetch_boc_bundle(index_url: str, slug: str, exclude_patterns: Optional[List[
     return (json.dumps(bundle, ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode("utf-8")
 
 
-def fetch_wikisource_bundle(lang: str, prefix: str, exclude_patterns: Optional[List[str]] = None) -> bytes:
+def fetch_html_bundle(pages_spec: List[Dict[str, str]], encoding: str = "utf-8") -> bytes:
+    """Fetch a deterministic JSON bundle of one or more clean HTML pages (e.g., The Latin Library)."""
+    pages: List[Dict[str, str]] = []
+    for item in pages_spec:
+        url = item["url"]
+        raw = http_get_bytes(url, timeout=45)
+        try:
+            page_html = raw.decode(encoding)
+        except UnicodeDecodeError:
+            page_html = raw.decode("latin-1", "replace")
+        pages.append({
+            "url": url,
+            "title": item.get("title", ""),
+            "html": page_html,
+        })
+    bundle = {
+        "bundle_type": "html_pages",
+        "pages": pages,
+    }
+    return (json.dumps(bundle, ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode("utf-8")
+
+
+def fetch_wikisource_bundle(
+    lang: str,
+    prefix: str,
+    exclude_patterns: Optional[List[str]] = None,
+    include_patterns: Optional[List[str]] = None,
+    *,
+    include_root: bool = False,
+) -> bytes:
     """Fetch a deterministic JSON bundle of rendered HTML pages from Wikisource via MediaWiki API."""
     api = f"https://{lang}.wikisource.org/w/api.php"
     titles: List[str] = []
+    if include_root:
+        titles.append(prefix)
     apcontinue: Optional[str] = None
     while True:
         params: Dict[str, Any] = {
@@ -123,6 +154,8 @@ def fetch_wikisource_bundle(lang: str, prefix: str, exclude_patterns: Optional[L
             t = item["title"]
             if t == prefix:
                 continue
+            if include_patterns and not any(re.search(pat, t, re.I) for pat in include_patterns):
+                continue
             if exclude_patterns and any(re.search(pat, t, re.I) for pat in exclude_patterns):
                 continue
             titles.append(t)
@@ -134,7 +167,7 @@ def fetch_wikisource_bundle(lang: str, prefix: str, exclude_patterns: Optional[L
     def nat_key(s: str) -> List[Any]:
         return [int(tok) if tok.isdigit() else tok.lower() for tok in re.split(r"(\d+)", s)]
 
-    titles.sort(key=nat_key)
+    titles = sorted(set(titles), key=nat_key)
 
     def fetch_page(title: str) -> Dict[str, str]:
         url = api + "?" + urllib.parse.urlencode({
@@ -184,7 +217,17 @@ def download_entry(sources_dir: Path, entry: Dict[str, Any], *, force: bool = Fa
         dest.write_bytes(data)
     elif fmt == "wikisource_bundle":
         fc = entry["fetch_config"]
-        data = fetch_wikisource_bundle(fc["lang"], fc["prefix"], fc.get("exclude_patterns"))
+        data = fetch_wikisource_bundle(
+            fc["lang"],
+            fc["prefix"],
+            fc.get("exclude_patterns"),
+            fc.get("include_patterns"),
+            include_root=bool(fc.get("include_root", False)),
+        )
+        dest.write_bytes(data)
+    elif fmt == "html_bundle":
+        fc = entry["fetch_config"]
+        data = fetch_html_bundle(fc["pages"], encoding=fc.get("encoding", "utf-8"))
         dest.write_bytes(data)
     else:
         data = http_get_bytes(entry["url"], timeout=90)
@@ -316,7 +359,8 @@ def cmd_build(args: argparse.Namespace) -> int:
     # Combined deterministic wave bundle (sorted by id)
     if not only:
         all_points.sort(key=lambda r: r["id"])
-        combined_path = out_dir / "reformation-puritans-wave1.points.jsonl.gz"
+        wave_slug = manifest.get("wave", "reformation-puritans-wave1")
+        combined_path = out_dir / f"{wave_slug}.points.jsonl.gz"
         c_bytes, c_sha = write_jsonl_gz(combined_path, all_points)
     else:
         combined_path, c_bytes, c_sha = None, 0, ""

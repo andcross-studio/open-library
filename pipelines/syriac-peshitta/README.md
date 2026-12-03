@@ -45,6 +45,8 @@ nice -n 19 python3 -I pipelines/syriac-peshitta/ocr_pilot.py --tesseract-only
 | `ocr_mosul.py` | Resumable, checkpointed multi-worker CPU Kraken 7.2 OCR runner for the Mosul Peshitta (Vols. 1–3) |
 | `colab_mosul_gpu.py` | Google Colab CUDA GPU Kraken 7.2 runner for Mosul Peshitta Vols. 1–3 (byte-compatible with `ocr_mosul.py`; requires `safetensors>=0.8.0` on Colab; see also [`pipelines/cloud-ocr/README.md`](../cloud-ocr/README.md)) |
 | `parse_mosul_nt.py` | Mosul 1891 NT verse parser producing `data/scripture/peshitta-nt-mosul1891.tsv` |
+| `parse_mosul_ot.py` | Mosul 1887–1888 OT + Deuterocanon verse parser (all 1,389 Vol. 1 + Vol. 2 pages) producing `cc0/scripture/syriac-peshitta/peshitta-ot1-mosul1887.tsv`, `peshitta-ot2-mosul1888.tsv`, optional out-of-repo combined TSVs, and `data/mosul-ot-qa-report.json` with canonical `peshitta-ot-mosul.corrections.jsonl` ledger support |
+| `test_parse_mosul_ot.py` | Offline stdlib unit tests for Mosul OT + Deuterocanon parsing, mid-page splits, Psalm/Deuterocanon headings, transposed Chronicles recovery, corrections ledger, QA report, and committed TSV integrity |
 | `ocr_lexicon.py` | Resumable, checkpointed bilingual Syriac+English dictionary OCR runner (hybrid English TSV layout + stacked pure-`syr` headword crops) for Jennings (1926) and Payne Smith (1903) |
 | `parse_lexicon.py` | Monotonic-abjad DP parser producing clean NFC-normalized TSVs under `data/lexicon/syriac/` (`jennings-1926.tsv`, `payne-smith-1903.tsv`) |
 | `syriac_morph.py` | Clean-room Classical Syriac morphological analyzer & lemmatizer (proclitics, possessive/object suffixes, nominal states, seyame, Peal/Pael/Aphel/Ethpeel/Ethpaal/Ettaphal/Shaphel, weak roots, and optional read-only GNT contextual disambiguation) |

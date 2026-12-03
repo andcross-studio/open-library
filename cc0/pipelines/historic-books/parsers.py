@@ -45,7 +45,9 @@ _DROP_PARA_PATTERNS = [
     re.compile(r"Project\s+Gutenberg(?:\s+eBook|\s+License|-tm|Literary\s+Archive)", re.I),
     re.compile(r"This\s+is\s+['\"]Part\s+1['\"]\s+of\s+the\s+work", re.I),
     re.compile(r"Digitized\s+by\s+the\s+Internet\s+Archive", re.I),
+    re.compile(r"\bDigitized\s+by\s+Google\b", re.I),
     re.compile(r"This\s+is\s+a\s+digital\s+copy\s+of\s+a\s+book\s+that\s+was\s+preserved", re.I),
+    re.compile(r"Benziger\s+Bros\.?\s+edition,\s*1947|kindness\s+of\s+Sandra\s+K\.?\s+Perry", re.I),
     re.compile(r"Scanned\s+by\s+Harry\s+Plantinga", re.I),
     re.compile(r"Banner\s+of\s+Truth\s+Trust", re.I),
     re.compile(r"AGES\s+Software", re.I),
@@ -454,6 +456,11 @@ def parse_thml(path: Path, cfg: Dict[str, Any], default_lang: str = "en") -> Lis
         else:
             walk(r_el, dp, dt, None)
 
+    # Guard against CCEL page-image-only stub XML files (no prose, only <img> page scans)
+    prose_blocks = [b for b in blocks if b.block_type in ("paragraph", "verse")]
+    if not prose_blocks and b"Image of page " in raw:
+        raise ValueError(f"CCEL ThML file {path} is a page-image-only stub with zero text paragraphs")
+
     return blocks
 
 
@@ -584,9 +591,15 @@ def _clean_ia_ocr_slice(raw: str, running_header_pats: Sequence[str]) -> List[st
         if not s:
             cleaned_lines.append("")
             continue
-        # Drop bare page numbers, Roman folio numbers, or printer signatures ("VOL. I. D")
+        # Drop bare page numbers, Roman folio numbers, printer signatures, or scan watermarks
         if re.fullmatch(r"(?:[0-9]{1,4}|[ivxlcIVXLC]{1,7}|VOL\.\s*[IVX0-9]+\.?\s*[A-Z]?|p\.\s*\d+\.?)", s):
             continue
+        if re.fullmatch(r"(?:Digitized\s+by(?:\s+Google|\s+the\s+Internet\s+Archive)?|Original\s+from|Google|^\W{0,4}y\s+Google\W{0,4}$)", s, re.I):
+            continue
+        if re.search(r"\bDigitized\s+by\s+(?:Google|the\s+Internet\s+Archive)\b", s, re.I):
+            s = re.sub(r"\bDigitized\s+by\s+(?:Google|the\s+Internet\s+Archive(?:\s+in\s+20\d\d)?)\b\.?", "", s, flags=re.I).strip()
+            if not s:
+                continue
         if any(rx.search(s) for rx in compiled_headers):
             continue
         cleaned_lines.append(s)
@@ -600,6 +613,9 @@ def _clean_ia_ocr_slice(raw: str, running_header_pats: Sequence[str]) -> List[st
     out: List[str] = []
     for rp in raw_paras:
         p = clean_text(rp)
+        # Strip inline Google Books / Internet Archive scan watermarks that may have spanned lines
+        p = re.sub(r"\bDigitized\s+by\s+(?:Google|the\s+Internet\s+Archive(?:\s+in\s+20\d\d)?)\b\.?", "", p, flags=re.I)
+        p = re.sub(r" {2,}", " ", p).strip()
         if not p or len(p) < 3:
             continue
         # Drop single-character OCR specks or pure punctuation noise
@@ -617,6 +633,68 @@ def parse_ia_ocr(path: Path, cfg: Dict[str, Any], default_lang: str = "en") -> L
     raw = path.read_text("utf-8", "replace")
     # Collapse horizontal multi-spaces on matching lines for reliable start/end slicing
     norm_raw = re.sub(r"[ \t]+", " ", raw)
+    running_headers = cfg.get("running_header_patterns", [])
+    merge_min = int(cfg.get("merge_short_below", 0))
+
+    # Multi-slice mode: extract discrete named documents from an anthology (e.g. Kidd Documents)
+    multi_slices = cfg.get("multi_slices")
+    if multi_slices:
+        blocks: List[ParsedBlock] = []
+        seq_n = 0
+        for s_idx, sl in enumerate(multi_slices, start=1):
+            st_off = int(sl.get("start_offset", 0))
+            m_st = re.search(sl["start_regex"], norm_raw[st_off:], re.I | re.M)
+            if not m_st:
+                raise ValueError(f"multi_slices[{s_idx}] start_regex {sl['start_regex']!r} not found in {path}")
+            s_pos = st_off + m_st.start()
+            e_pos = len(norm_raw)
+            if sl.get("end_regex"):
+                s_from = s_pos + int(sl.get("end_min_delta", 20))
+                m_end = re.search(sl["end_regex"], norm_raw[s_from:], re.I | re.M)
+                if m_end:
+                    e_pos = s_from + m_end.start()
+            sliced = norm_raw[s_pos:e_pos]
+            paras = _clean_ia_ocr_slice(sliced, running_headers)
+            if merge_min > 0:
+                merged: List[str] = []
+                for p in paras:
+                    if merged and len(merged[-1]) < merge_min and not merged[-1].isupper():
+                        merged[-1] = merged[-1] + " " + p
+                    else:
+                        merged.append(p)
+                paras = merged
+            sec_title = clean_text(sl.get("title") or f"Document {s_idx}")
+            div_id = f"s{s_idx:04d}"
+            blocks.append(
+                ParsedBlock(
+                    block_id=f"{div_id}-h",
+                    block_type="heading",
+                    level=2,
+                    text=sec_title,
+                    div_path=[div_id],
+                    div_titles=[sec_title],
+                    section_ref=sec_title,
+                    scripture_refs=extract_scripture_refs(sec_title),
+                    is_editorial=False,
+                    language=default_lang,
+                )
+            )
+            for p in paras:
+                seq_n += 1
+                blocks.append(
+                    ParsedBlock(
+                        block_id=f"{div_id}-p{seq_n:05d}",
+                        block_type="paragraph",
+                        text=p,
+                        div_path=[div_id],
+                        div_titles=[sec_title],
+                        section_ref=sec_title,
+                        scripture_refs=extract_scripture_refs(p),
+                        is_editorial=False,
+                        language=default_lang,
+                    )
+                )
+        return blocks
 
     start_pos = 0
     end_pos = len(norm_raw)
@@ -634,11 +712,9 @@ def parse_ia_ocr(path: Path, cfg: Dict[str, Any], default_lang: str = "en") -> L
             end_pos = search_from + m.start()
 
     sliced = norm_raw[start_pos:end_pos]
-    running_headers = cfg.get("running_header_patterns", [])
     paras = _clean_ia_ocr_slice(sliced, running_headers)
 
     # Merge short broken OCR paragraphs into coherent reading blocks when lines are over-fragmented
-    merge_min = int(cfg.get("merge_short_below", 0))
     if merge_min > 0:
         merged: List[str] = []
         for p in paras:
@@ -654,6 +730,15 @@ def parse_ia_ocr(path: Path, cfg: Dict[str, Any], default_lang: str = "en") -> L
             else:
                 merged.append(p)
         paras = merged
+
+    # Final pass to strip any watermark phrase assembled across merged OCR fragments
+    cleaned_paras: List[str] = []
+    for p in paras:
+        p2 = re.sub(r"\bDigitized\s+by\s+(?:Google|the\s+Internet\s+Archive(?:\s+in\s+20\d\d)?)\b\.?", "", p, flags=re.I)
+        p2 = re.sub(r" {2,}", " ", p2).strip()
+        if p2 and not should_drop_boilerplate(p2):
+            cleaned_paras.append(p2)
+    paras = cleaned_paras
 
     blocks: List[ParsedBlock] = []
     cur_section = cfg.get("initial_section", "")
@@ -806,8 +891,8 @@ def parse_html_bundle(path: Path, cfg: Dict[str, Any], default_lang: str = "en")
             )
 
         for btype, lvl, txt in items:
-            # Filter out bare BookOfConcord footer/nav text
-            if re.match(r"^(?:<<|>>|Buy a Book of Concord|Back to top|Previous|Next)\b", txt, re.I):
+            # Filter out bare BookOfConcord / Latin Library / Wikisource footer/nav text
+            if re.match(r"^(?:<<|>>|Buy a Book of Concord|Back to top|Previous|Next|Christian Latin|Medieval Latin|The Latin Library|The Classics Page|Thomas à Kempis|Einhard|Anselm)\b", txt, re.I) and len(txt) < 90:
                 continue
             seq_n += 1
             blocks.append(
@@ -828,6 +913,403 @@ def parse_html_bundle(path: Path, cfg: Dict[str, Any], default_lang: str = "en")
     return blocks
 
 
+def parse_tei_docsouth(path: Path, cfg: Dict[str, Any], default_lang: str = "en") -> List[ParsedBlock]:
+    """Parse a UNC DocSouth TEI.2 XML file (strips DOCTYPE/entity declarations safely)."""
+    raw = path.read_text("utf-8", "replace")
+    # Strip <!DOCTYPE ... [...]> which references external DTDs/entities not needed for text extraction
+    raw = re.sub(r"<!DOCTYPE\s+[^>\[]+(?:\[[^\]]*\])?>", "", raw, count=1, flags=re.S)
+    # Replace common HTML/TEI named entities not in XML 1.0 built-ins
+    raw = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)[A-Za-z0-9]+;", lambda m: html.unescape(m.group(0)), raw)
+    root = ET.fromstring(raw.encode("utf-8"))
+
+    body = None
+    for el in root.iter():
+        if _strip_ns(el.tag) == "body":
+            body = el
+            break
+    if body is None:
+        raise ValueError(f"No <body> found in DocSouth TEI XML {path}")
+
+    blocks: List[ParsedBlock] = []
+    counter = 0
+
+    def next_id(prefix: str) -> str:
+        nonlocal counter
+        counter += 1
+        return f"{prefix}{counter:05d}"
+
+    def elem_text(el: ET.Element) -> str:
+        parts: List[str] = []
+
+        def walk_txt(node: ET.Element) -> None:
+            t = _strip_ns(node.tag)
+            if t in ("pb", "fw", "figure"):
+                if node.tail:
+                    parts.append(" " + node.tail)
+                return
+            if node.text:
+                parts.append(node.text)
+            for ch in node:
+                walk_txt(ch)
+            if node.tail and node is not el:
+                parts.append(node.tail)
+
+        walk_txt(el)
+        return clean_text("".join(parts))
+
+    def walk(el: ET.Element, dp: List[str], dt: List[str]) -> None:
+        tag = _strip_ns(el.tag)
+        if tag in ("div1", "div2", "div3", "div4"):
+            did = el.attrib.get("id") or f"d{len(blocks)+1:03d}"
+            head_el = next((c for c in el if _strip_ns(c.tag) == "head"), None)
+            dtitle = elem_text(head_el) if head_el is not None else clean_text(el.attrib.get("type", ""))
+            ndp = dp + [did]
+            ndt = dt + ([dtitle] if dtitle else [])
+            for ch in el:
+                walk(ch, ndp, ndt)
+            return
+
+        if tag in ("head", "docTitle"):
+            txt = elem_text(el)
+            if txt and not should_drop_boilerplate(txt):
+                lvl = min(4, max(1, len(dp) or 2))
+                sec = " — ".join(dt[-2:]) if dt else txt
+                blocks.append(
+                    ParsedBlock(
+                        block_id=next_id("h"),
+                        block_type="heading",
+                        level=lvl,
+                        text=txt,
+                        div_path=list(dp) or ["d001"],
+                        div_titles=list(dt) or [txt],
+                        section_ref=sec,
+                        scripture_refs=extract_scripture_refs(txt),
+                        is_editorial=False,
+                        language=default_lang,
+                    )
+                )
+            return
+
+        if tag in ("p", "epigraph", "signed", "salute", "dateline", "item"):
+            txt = elem_text(el)
+            if len(txt) >= 2 and not should_drop_boilerplate(txt):
+                sec = " — ".join(dt[-2:]) if dt else ""
+                blocks.append(
+                    ParsedBlock(
+                        block_id=next_id("p"),
+                        block_type="paragraph",
+                        text=txt,
+                        div_path=list(dp) or ["d001"],
+                        div_titles=list(dt),
+                        section_ref=sec,
+                        scripture_refs=extract_scripture_refs(txt),
+                        is_editorial=False,
+                        language=default_lang,
+                    )
+                )
+            return
+
+        if tag == "lg":
+            lines = [elem_text(l) for l in el.findall(".//l")]
+            txt = "\n".join(l for l in lines if l) or elem_text(el)
+            if len(txt) >= 2 and not should_drop_boilerplate(txt):
+                sec = " — ".join(dt[-2:]) if dt else ""
+                blocks.append(
+                    ParsedBlock(
+                        block_id=next_id("v"),
+                        block_type="verse",
+                        text=txt,
+                        div_path=list(dp) or ["d001"],
+                        div_titles=list(dt),
+                        section_ref=sec,
+                        scripture_refs=extract_scripture_refs(txt),
+                        is_editorial=False,
+                        language=default_lang,
+                    )
+                )
+            return
+
+        for ch in el:
+            walk(ch, dp, dt)
+
+    walk(body, [], [])
+    return blocks
+
+
+def parse_sacred_texts_bundle(path: Path, cfg: Dict[str, Any], default_lang: str = "en") -> List[ParsedBlock]:
+    """Parse a JSON bundle of proofread HTML chapters from archive.sacred-texts.com (e.g. Mead 1921 Pistis Sophia)."""
+    data = json.loads(path.read_text("utf-8"))
+    pages = data.get("pages", [])
+    blocks: List[ParsedBlock] = []
+    seq_n = 0
+
+    drop_pats = [
+        re.compile(r"at\s+sacred-texts\.com\b", re.I),
+        re.compile(r"^Sacred\s+Texts\b", re.I),
+        re.compile(r"^(?:Next|Previous)\s*:", re.I),
+        re.compile(r"^p\.\s*\d+\s*$", re.I),
+        re.compile(r"^\s*\[?\s*\d+\s*\.?\s*\]?\s*$"),
+        re.compile(r"^(?:Index|Contents|Title\s+Page)\s*$", re.I),
+    ]
+
+    for idx, page in enumerate(pages, start=1):
+        sec_title = clean_text(page.get("title", f"Chapter {idx}"))
+        div_id = f"s{idx:03d}"
+        frag = page.get("html", "")
+        # Narrow to <body> and strip scripts/styles/nav chrome
+        m_body = re.search(r"<body\b[^>]*>(.*)</body>", frag, re.S | re.I)
+        if m_body:
+            frag = m_body.group(1)
+        frag = re.sub(r"<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>", "", frag, flags=re.S | re.I)
+        frag = re.sub(r"<span[^>]*class=\"[^\"]*page_num[^\"]*\"[^>]*>.*?</span>", "", frag, flags=re.S | re.I)
+        frag = re.sub(r"<a[^>]*name=\"page_[^\"]*\"[^>]*>.*?</a>", "", frag, flags=re.S | re.I)
+
+        items = extract_html_blocks(frag)
+        cleaned_items: List[Tuple[str, Optional[int], str]] = []
+        for btype, lvl, txt in items:
+            # Strip inline manuscript folio markers like "| 5 . " or "[p. 12]"
+            txt = re.sub(r"\|\s*\d+\s*\.\s*", " ", txt)
+            txt = clean_text(txt)
+            if not txt or len(txt) < 2:
+                continue
+            if any(rx.search(txt) for rx in drop_pats):
+                continue
+            cleaned_items.append((btype, lvl, txt))
+
+        if not cleaned_items:
+            continue
+
+        first_is_same = cleaned_items[0][0] == "heading" and cleaned_items[0][2].lower() == sec_title.lower()
+        if sec_title and not first_is_same:
+            blocks.append(
+                ParsedBlock(
+                    block_id=f"{div_id}-h",
+                    block_type="heading",
+                    level=2,
+                    text=sec_title,
+                    div_path=[div_id],
+                    div_titles=[sec_title],
+                    section_ref=sec_title,
+                    scripture_refs=extract_scripture_refs(sec_title),
+                    is_editorial=False,
+                    language=default_lang,
+                )
+            )
+
+        for btype, lvl, txt in cleaned_items:
+            seq_n += 1
+            blocks.append(
+                ParsedBlock(
+                    block_id=f"{div_id}-p{seq_n:05d}",
+                    block_type=btype,
+                    level=lvl,
+                    text=txt,
+                    div_path=[div_id],
+                    div_titles=[sec_title],
+                    section_ref=sec_title,
+                    scripture_refs=extract_scripture_refs(txt),
+                    is_editorial=False,
+                    language=default_lang,
+                )
+            )
+
+    return blocks
+
+
+def parse_tertullian_bundle(path: Path, cfg: Dict[str, Any], default_lang: str = "en") -> List[ParsedBlock]:
+    """Parse a JSON bundle of Tertullian Project HTML pages (e.g. Optatus Vassall-Phillips 1917 Appendices)."""
+    data = json.loads(path.read_text("utf-8"))
+    pages = data.get("pages", [])
+    blocks: List[ParsedBlock] = []
+    seq_n = 0
+
+    drop_pats = [
+        re.compile(r"This\s+text\s+was\s+transcribed\s+by\s+Roger\s+Pearse", re.I),
+        re.compile(r"All\s+material\s+on\s+this\s+page\s+is\s+in\s+the\s+public\s+domain", re.I),
+        re.compile(r"Early\s+Church\s+Fathers\s*-\s*Additional\s+Texts", re.I),
+        re.compile(r"^\s*\[?\s*Back\s+to\s+", re.I),
+        re.compile(r"^\s*Return\s+to\s+", re.I),
+        re.compile(r"tertullian\.org", re.I),
+        re.compile(r"^\s*\[\s*p\.\s*\d+\s*\]\s*$", re.I),
+    ]
+
+    for idx, page in enumerate(pages, start=1):
+        sec_title = clean_text(page.get("title", f"Appendix {idx}"))
+        div_id = f"s{idx:03d}"
+        frag = page.get("html", "")
+        m_body = re.search(r"<body\b[^>]*>(.*)</body>", frag, re.S | re.I)
+        if m_body:
+            frag = m_body.group(1)
+        frag = re.sub(r"<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>", "", frag, flags=re.S | re.I)
+        # Drop editorial page-number anchors like <A NAME="p346"><SPAN CLASS=pb>|346</SPAN></A>
+        frag = re.sub(r"<span[^>]*class=[\"']?pb[\"']?[^>]*>.*?</span>", "", frag, flags=re.S | re.I)
+
+        items = extract_html_blocks(frag)
+        cleaned_items: List[Tuple[str, Optional[int], str]] = []
+        for btype, lvl, txt in items:
+            txt = re.sub(r"\|\s*\d+\b", " ", txt)
+            txt = clean_text(txt)
+            if not txt or len(txt) < 3:
+                continue
+            if any(rx.search(txt) for rx in drop_pats):
+                continue
+            cleaned_items.append((btype, lvl, txt))
+
+        if not cleaned_items:
+            continue
+
+        blocks.append(
+            ParsedBlock(
+                block_id=f"{div_id}-h",
+                block_type="heading",
+                level=2,
+                text=sec_title,
+                div_path=[div_id],
+                div_titles=[sec_title],
+                section_ref=sec_title,
+                scripture_refs=extract_scripture_refs(sec_title),
+                is_editorial=False,
+                language=default_lang,
+            )
+        )
+
+        for btype, lvl, txt in cleaned_items:
+            if btype == "heading" and txt.lower() == sec_title.lower():
+                continue
+            seq_n += 1
+            blocks.append(
+                ParsedBlock(
+                    block_id=f"{div_id}-p{seq_n:05d}",
+                    block_type=btype,
+                    level=lvl,
+                    text=txt,
+                    div_path=[div_id],
+                    div_titles=[sec_title],
+                    section_ref=sec_title,
+                    scripture_refs=extract_scripture_refs(txt),
+                    is_editorial=False,
+                    language=default_lang,
+                )
+            )
+
+    return blocks
+
+
+def parse_tei_haeresis(path: Path, cfg: Dict[str, Any], default_lang: str = "grc") -> List[ParsedBlock]:
+    """Parse a First1KGreek TEI XML file sliced by subtype='haeresis' and chapter range (e.g. Epiphanius Panarion 33.3-7)."""
+    root = ET.parse(path).getroot()
+    target_haeresis = str(cfg.get("haeresis_n", "33"))
+    chapters = [str(c) for c in cfg.get("chapters", ["3", "4", "5", "6", "7"])]
+    wanted_chapters = set(chapters)
+    section_prefix = cfg.get("section_prefix", f"Panarion {target_haeresis}")
+
+    def tei_clean_text(el: ET.Element) -> str:
+        parts: List[str] = []
+
+        def walk(node: ET.Element) -> None:
+            t = _strip_ns(node.tag)
+            if t in ("note", "pb", "fw", "head", "app", "rdg", "bibl"):
+                if node.tail:
+                    parts.append(" " + node.tail)
+                return
+            if t == "lb":
+                # Rejoin line-break hyphenated Greek words
+                if parts and parts[-1].endswith("-"):
+                    parts[-1] = parts[-1][:-1]
+                elif node.attrib.get("break") != "no":
+                    parts.append(" ")
+                if node.tail:
+                    parts.append(node.tail)
+                return
+            if node.text:
+                parts.append(node.text)
+            for ch in node:
+                walk(ch)
+            if node.tail and node is not el:
+                parts.append(node.tail)
+
+        walk(el)
+        txt = clean_text("".join(parts))
+        # Strip lingering hyphen-space artifacts across line wraps
+        txt = re.sub(r"(\w)-\s+(\w)", r"\1\2", txt)
+        return txt
+
+    haer_el = None
+    for el in root.iter():
+        if _strip_ns(el.tag) == "div" and el.attrib.get("subtype") == "haeresis" and el.attrib.get("n") == target_haeresis:
+            haer_el = el
+            break
+    if haer_el is None:
+        raise ValueError(f"Haeresis n={target_haeresis!r} not found in TEI XML {path}")
+
+    blocks: List[ParsedBlock] = []
+    seq_n = 0
+    for ch_el in haer_el:
+        if _strip_ns(ch_el.tag) != "div" or ch_el.attrib.get("subtype") != "chapter":
+            continue
+        ch_n = ch_el.attrib.get("n", "")
+        if wanted_chapters and ch_n not in wanted_chapters:
+            continue
+        ch_id = f"h{target_haeresis}.c{ch_n}"
+        ch_title = f"{section_prefix}.{ch_n}"
+        blocks.append(
+            ParsedBlock(
+                block_id=f"{ch_id}-h",
+                block_type="heading",
+                level=2,
+                text=ch_title,
+                div_path=[f"h{target_haeresis}", ch_id],
+                div_titles=[section_prefix, ch_title],
+                section_ref=ch_title,
+                scripture_refs=[],
+                is_editorial=False,
+                language=default_lang,
+            )
+        )
+        # Walk section children
+        sec_divs = [s for s in ch_el if _strip_ns(s.tag) == "div" and s.attrib.get("subtype") == "section"]
+        if sec_divs:
+            for s_el in sec_divs:
+                s_n = s_el.attrib.get("n", "")
+                txt = tei_clean_text(s_el)
+                if not txt or len(txt) < 4:
+                    continue
+                seq_n += 1
+                sec_ref = f"{section_prefix}.{ch_n}.{s_n}" if s_n else ch_title
+                blocks.append(
+                    ParsedBlock(
+                        block_id=f"{ch_id}.s{s_n or seq_n}",
+                        block_type="paragraph",
+                        text=txt,
+                        div_path=[f"h{target_haeresis}", ch_id, f"s{s_n or seq_n}"],
+                        div_titles=[section_prefix, ch_title, sec_ref],
+                        section_ref=sec_ref,
+                        scripture_refs=extract_scripture_refs(txt),
+                        is_editorial=False,
+                        language=default_lang,
+                    )
+                )
+        else:
+            txt = tei_clean_text(ch_el)
+            if txt and len(txt) >= 4:
+                seq_n += 1
+                blocks.append(
+                    ParsedBlock(
+                        block_id=f"{ch_id}.p{seq_n:03d}",
+                        block_type="paragraph",
+                        text=txt,
+                        div_path=[f"h{target_haeresis}", ch_id],
+                        div_titles=[section_prefix, ch_title],
+                        section_ref=ch_title,
+                        scripture_refs=extract_scripture_refs(txt),
+                        is_editorial=False,
+                        language=default_lang,
+                    )
+                )
+
+    return blocks
+
+
 def parse_source(path: Path, entry: Dict[str, Any]) -> List[ParsedBlock]:
     """Dispatch parser by entry['format']."""
     fmt = entry["format"]
@@ -839,6 +1321,14 @@ def parse_source(path: Path, entry: Dict[str, Any]) -> List[ParsedBlock]:
         return parse_gutenberg(path, cfg, default_lang=lang)
     if fmt == "ia_ocr":
         return parse_ia_ocr(path, cfg, default_lang=lang)
-    if fmt in ("boc_bundle", "wikisource_bundle"):
+    if fmt == "tei_docsouth":
+        return parse_tei_docsouth(path, cfg, default_lang=lang)
+    if fmt in ("boc_bundle", "wikisource_bundle", "html_bundle"):
         return parse_html_bundle(path, cfg, default_lang=lang)
+    if fmt == "sacred_texts_bundle":
+        return parse_sacred_texts_bundle(path, cfg, default_lang=lang)
+    if fmt == "tertullian_bundle":
+        return parse_tertullian_bundle(path, cfg, default_lang=lang)
+    if fmt == "tei_haeresis":
+        return parse_tei_haeresis(path, cfg, default_lang=lang)
     raise ValueError(f"Unsupported format {fmt!r} for source {entry.get('id')}")

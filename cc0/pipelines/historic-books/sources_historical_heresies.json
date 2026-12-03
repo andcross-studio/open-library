@@ -1,0 +1,3045 @@
+{
+  "wave": "historical-heresies-wave1",
+  "description": "Strictly Worldwide Public Domain (US pub <= 1930 AND EU/UK author/translator/editor death <= 1955) primary sources and preserved ancient fragments of major historical heresies, explicitly badged stream_id='historical-heresy' & category='historical-heresy' with structured conciliar condemnations and orthodox ANF/NPNF refutation cross-links. ZERO Nag Hammadi post-1945 translations. ZERO Driver & Hodgson (1925) Bazaar of Heracleides.",
+  "licensing_policy": {
+    "max_us_pub_year": 1930,
+    "max_eu_uk_death_year": 1955,
+    "hard_blocks": [
+      "Nag Hammadi modern translations (Robinson, Meyer, Layton, Lambdin, Patterson — discovered 1945)",
+      "Driver (d. 1975) & Hodgson (d. 1969) Bazaar of Heracleides (1925 — EU/UK copyrighted)",
+      "Frank Williams Panarion (1987/1994)",
+      "B. R. Rees Letters of Pelagius (1991)",
+      "Ronald E. Heine Montanist Oracles (1989)",
+      "Robert M. Grant Gnosticism Source Book (1961)",
+      "Gilles Quispel Lettre a Flora (1949/1966)",
+      "Violet MacDermot / Carl Schmidt Pistis Sophia (1978)",
+      "Gardner & Lieu Manichaean Texts (2004)",
+      "Maureen Tilley Donatist Martyr Stories (1996)",
+      "Richard P. Vaggione Eunomius (1987)",
+      "Steely & Bierma Harnack Marcion EN (1990)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arius-letter-to-eusebius-of-nicomedia",
+      "work_id": "arius-letter-to-eusebius-of-nicomedia",
+      "resource_id": "heresy:arianism",
+      "title": "Letter of Arius to Eusebius, Bishop of Nicomedia",
+      "author": "Arius of Alexandria",
+      "author_short": "Arius",
+      "author_death_year": 336,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "arianism",
+      "age_id": "pre-nicaea",
+      "date_start": 321,
+      "date_end": 321,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf203.xml",
+      "local_file": "ccel/npnf203.xml",
+      "edition": "NPNF Series II, Vol. 3: Theodoret, Ecclesiastical History I.4 (New York: Christian Literature Co., 1892)",
+      "translator": "Blomfield Jackson (1839–1905)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1892,
+      "death_year": 1924,
+      "contributor_death_years": {
+        "Blomfield Jackson": 1905,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved verbatim in Theodoret of Cyrus, Ecclesiastical History, Book I, Chapter 4 (NPNF II/3)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "First Council of Nicaea (Ecumenical Council I)",
+          "year": 325,
+          "summary": "Condemned Arianism and promulgated the Nicene Creed confessing the Son as homoousios (of one essence) with the Father.",
+          "resource": "fathers:npnf214"
+        },
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Reaffirmed the Nicene Faith and anathematized Eunomians, Eudoxians, and Semi-Arians (Canon 1).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf06",
+          "author": "Alexander of Alexandria",
+          "title": "Epistles on the Arian Heresy and the Deposition of Arius",
+          "section": "Epistle to Alexander of Constantinople & Encyclical",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf204",
+          "author": "Athanasius of Alexandria",
+          "title": "Four Discourses Against the Arians (Orationes contra Arianos)",
+          "section": "Discourses I–IV & De Decretis",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Nicaea (325)",
+          "title": "The Nicene Creed and Canons",
+          "section": "Nicaea (325) Creed & Anathemas",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:npnf209",
+          "author": "Hilary of Poitiers",
+          "title": "On the Trinity (De Trinitate)",
+          "section": "Books I–XII",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iv.viii.i.v"
+        ]
+      },
+      "bytes": 4264937,
+      "sha256": "f2683481bded09cf90369589dd40330e231c83e6dbd4cb1aec730c9b90f9ec3a"
+    },
+    {
+      "id": "arius-letter-to-alexander-and-confession",
+      "work_id": "arius-letter-to-alexander-and-confession",
+      "resource_id": "heresy:arianism",
+      "title": "Arius's Letter to Alexander of Alexandria & Confession of Faith to Emperor Constantine",
+      "author": "Arius of Alexandria",
+      "author_short": "Arius",
+      "author_death_year": 336,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "arianism",
+      "age_id": "pre-nicaea",
+      "date_start": 320,
+      "date_end": 327,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf202.xml",
+      "local_file": "ccel/npnf202.xml",
+      "edition": "NPNF Series II, Vol. 2: Socrates Scholasticus, Church History I.6 & I.26 (New York: Christian Literature Co., 1890)",
+      "translator": "Andrew C. Zenos (1855–1942)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1890,
+      "death_year": 1942,
+      "contributor_death_years": {
+        "Andrew C. Zenos": 1942,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved in Socrates Scholasticus, Church History, Book I, Chapters 6 and 26 (NPNF II/2)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Synod of Alexandria",
+          "year": 321,
+          "summary": "Deposed and excommunicated Arius and his presbyters under Bishop Alexander of Alexandria.",
+          "resource": "fathers:anf06"
+        },
+        {
+          "authority": "First Council of Nicaea (Ecumenical Council I)",
+          "year": 325,
+          "summary": "Condemned Arius's claim that 'there was when the Son was not' and defined consubstantiality.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf204",
+          "author": "Athanasius of Alexandria",
+          "title": "De Synodis & Four Discourses Against the Arians",
+          "section": "De Synodis §16; Orationes I–III",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf06",
+          "author": "Alexander of Alexandria",
+          "title": "Epistles on the Arian Heresy",
+          "section": "Epistle to All Bishops",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Nicaea (325)",
+          "title": "The Nicene Creed and Anathemas",
+          "section": "First Ecumenical Council",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "ii.iv.vi",
+          "ii.iv.xxvi"
+        ]
+      },
+      "bytes": 3292641,
+      "sha256": "0139e8dcea6d40c3b1a5e046f3d45bdf6d1b30c503461d7f29f60309b4f2015c"
+    },
+    {
+      "id": "arius-thalia-and-arian-creeds",
+      "work_id": "arius-thalia-and-arian-creeds",
+      "resource_id": "heresy:arianism",
+      "title": "Extracts from the Thalia of Arius & Early Arian Confessions (Witnessed in Athanasius)",
+      "author": "Arius of Alexandria",
+      "author_short": "Arius",
+      "author_death_year": 336,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "arianism",
+      "age_id": "post-nicaea",
+      "date_start": 323,
+      "date_end": 359,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf204.xml",
+      "local_file": "ccel/npnf204.xml",
+      "edition": "NPNF Series II, Vol. 4: Athanasius, Oration I Against the Arians Ch. 2 & De Synodis Part II (New York: Christian Literature Co., 1892)",
+      "translator": "John Henry Newman (1801–1890) & Archibald Robertson (1853–1931)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1892,
+      "death_year": 1931,
+      "contributor_death_years": {
+        "John Henry Newman": 1890,
+        "Archibald Robertson": 1931,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved verbatim fragments of Arius's Thalia, Letter to Alexander, and Arian synodal creeds in Athanasius, Oration I.5–6 & De Synodis §§15–32 (NPNF II/4)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "First Council of Nicaea (Ecumenical Council I)",
+          "year": 325,
+          "summary": "Anathematized the Thalia propositions ('once he was not', 'made out of things that were not', 'mutable').",
+          "resource": "fathers:npnf214"
+        },
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Ratified Nicene orthodoxy and condemned all Arian and Anomoean creeds (Canon 1).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf204",
+          "author": "Athanasius of Alexandria",
+          "title": "Four Discourses Against the Arians & De Synodis",
+          "section": "Oration I Ch. 2–13; De Synodis Part III",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Nicaea (325) & First Council of Constantinople (381)",
+          "title": "Niceno-Constantinopolitan Creed",
+          "section": "Ecumenical Councils I & II",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:npnf208",
+          "author": "Basil of Caesarea",
+          "title": "On the Holy Spirit (De Spiritu Sancto)",
+          "section": "Chapters 1–30",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "xxi.ii.i.ii",
+          "xxii.ii.ii"
+        ]
+      },
+      "bytes": 5809854,
+      "sha256": "bd625a0fa4f5ddd4b2fa13fcee753de8832ea4b316625e0e06454beb81cfa652"
+    },
+    {
+      "id": "eusebius-of-nicomedia-letter-to-paulinus",
+      "work_id": "eusebius-of-nicomedia-letter-to-paulinus",
+      "resource_id": "heresy:arianism",
+      "title": "Letter of Eusebius of Nicomedia to Paulinus, Bishop of Tyre",
+      "author": "Eusebius of Nicomedia",
+      "author_short": "Eusebius of Nicomedia",
+      "author_death_year": 341,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "arianism",
+      "age_id": "pre-nicaea",
+      "date_start": 321,
+      "date_end": 321,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf203.xml",
+      "local_file": "ccel/npnf203.xml",
+      "edition": "NPNF Series II, Vol. 3: Theodoret, Ecclesiastical History I.5 (New York: Christian Literature Co., 1892)",
+      "translator": "Blomfield Jackson (1839–1905)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1892,
+      "death_year": 1924,
+      "contributor_death_years": {
+        "Blomfield Jackson": 1905,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved verbatim in Theodoret of Cyrus, Ecclesiastical History, Book I, Chapter 5 (NPNF II/3)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "First Council of Nicaea (Ecumenical Council I)",
+          "year": 325,
+          "summary": "Rejected Eusebius of Nicomedia's subordinationist Christology ('created, established, and begotten in substance').",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf204",
+          "author": "Athanasius of Alexandria",
+          "title": "Defence of the Nicene Definition (De Decretis)",
+          "section": "Chapters I–VII",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf203",
+          "author": "Theodoret of Cyrus",
+          "title": "Ecclesiastical History",
+          "section": "Book I, Chapters 6–8",
+          "relationship": "historical_witness"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Nicaea (325)",
+          "title": "The Nicene Creed",
+          "section": "First Ecumenical Council",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iv.viii.i.vi"
+        ]
+      },
+      "bytes": 4264937,
+      "sha256": "f2683481bded09cf90369589dd40330e231c83e6dbd4cb1aec730c9b90f9ec3a"
+    },
+    {
+      "id": "eunomius-apologia-and-anomoean-fragments",
+      "work_id": "eunomius-apologia-and-anomoean-fragments",
+      "resource_id": "heresy:arianism",
+      "title": "Eunomius of Cyzicus — Apologia Apologiae Fragments (Witnessed in Gregory of Nyssa)",
+      "author": "Eunomius of Cyzicus",
+      "author_short": "Eunomius",
+      "author_death_year": 393,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "arianism",
+      "age_id": "post-nicaea",
+      "date_start": 360,
+      "date_end": 378,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf205.xml",
+      "local_file": "ccel/npnf205.xml",
+      "edition": "NPNF Series II, Vol. 5: Gregory of Nyssa, Answer to Eunomius' Second Book (New York: Christian Literature Co., 1893)",
+      "translator": "William Moore (1843–1923) & Henry Austin Wilson (1854–1927)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1893,
+      "death_year": 1927,
+      "contributor_death_years": {
+        "William Moore": 1923,
+        "Henry Austin Wilson": 1927,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved verbatim extracts of Eunomius's Apologia Apologiae (Book II) quoted and answered section-by-section by Gregory of Nyssa (NPNF II/5)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Explicitly anathematized the Eunomians/Anomoeans in Canon 1.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf205",
+          "author": "Gregory of Nyssa",
+          "title": "Against Eunomius (Contra Eunomium)",
+          "section": "Books I–XII & Answer to Eunomius' Second Book",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf207",
+          "author": "Gregory of Nazianzus",
+          "title": "Five Theological Orations (Orations 27–31)",
+          "section": "Oration 27–31 Against the Eunomians",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Constantinople (381)",
+          "title": "Canons of Constantinople",
+          "section": "Canon 1 (Anathematizing Eunomians)",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "viii.ii"
+        ]
+      },
+      "bytes": 4225695,
+      "sha256": "43e87ed232457fd2d5862f72dd2d5d84fe1e8b69f4c3eec839bad04579327bf3"
+    },
+    {
+      "id": "anomoeans-kidd-361",
+      "work_id": "anomoeans-kidd-361",
+      "resource_id": "heresy:arianism",
+      "title": "The Anomoean Formula & Eunomian Syllogisms (A.D. 361)",
+      "author": "Aetius & Eunomius of Cyzicus",
+      "author_short": "Eunomius & Aetius",
+      "author_death_year": 393,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "arianism",
+      "age_id": "post-nicaea",
+      "date_start": 361,
+      "date_end": 361,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "ia_ocr",
+      "url": "https://archive.org/download/thdocumentsillustr00unknuoft/thdocumentsillustr00unknuoft_djvu.txt",
+      "local_file": "ia/thdocumentsillustr00unknuoft_djvu.txt",
+      "edition": "B. J. Kidd, Documents Illustrative of the History of the Church, Vol. II (A.D. 313–461) (London: SPCK, 1923), Nos. 198 & 201",
+      "translator": "Beresford James Kidd (1864–1948)",
+      "editor": "Beresford James Kidd (1864–1948)",
+      "pub_year": 1923,
+      "death_year": 1948,
+      "contributor_death_years": {
+        "Beresford James Kidd": 1948
+      },
+      "witness_source": "Preserved in Socrates Scholasticus, HE II.45.9–14 & Arian syllogisms collected by B. J. Kidd (1923)",
+      "license": "pd-archive",
+      "condemned_by": [
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Condemned the Eunomians/Anomoeans (Canon 1).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf205",
+          "author": "Gregory of Nyssa",
+          "title": "Against Eunomius",
+          "section": "Books I–XII",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf202",
+          "author": "Socrates Scholasticus",
+          "title": "Church History",
+          "section": "Book II, Chapter 45",
+          "relationship": "historical_witness"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Constantinople (381)",
+          "title": "Canons of Constantinople",
+          "section": "Canon 1",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "merge_short_below": 180,
+        "running_header_patterns": [
+          "^\\d+\\s+DOCUMENTS ILLUSTRATIVE",
+          "^DOCUMENTS ILLUSTRATIVE.*\\d+$",
+          "^\\d+\\s+THE\\s+[A-Z ]+$"
+        ],
+        "multi_slices": [
+          {
+            "title": "No. 198 — The Arian Syllogism (c. 320)",
+            "start_offset": 580000,
+            "start_regex": "^ ?No\\. ?198\\.",
+            "end_regex": "^ ?No\\. ?199\\."
+          },
+          {
+            "title": "No. 201 — The Anomoeans (361, Socrates HE II.45)",
+            "start_offset": 600000,
+            "start_regex": "^ ?No\\. ?201\\.",
+            "end_regex": "^ ?No\\. ?202\\."
+          }
+        ]
+      },
+      "bytes": 932230,
+      "sha256": "3c09a044356cb4bd4ed8691e2771946c411324d0899b956549d4ee835242a3c0"
+    },
+    {
+      "id": "noetus-of-smyrna-fragments",
+      "work_id": "noetus-of-smyrna-fragments",
+      "resource_id": "heresy:monarchianism",
+      "title": "Noetus of Smyrna — Preserved Statements & Modalist Propositions (Witnessed in Hippolytus)",
+      "author": "Noetus of Smyrna",
+      "author_short": "Noetus",
+      "author_death_year": 205,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "monarchianism",
+      "age_id": "pre-nicaea",
+      "date_start": 190,
+      "date_end": 210,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf05.xml",
+      "local_file": "ccel/anf05.xml",
+      "edition": "ANF Vol. 5: Hippolytus, Against the Heresy of One Noetus & Refutation of All Heresies IX.2–7, X.23 (Buffalo: Christian Literature Co., 1886)",
+      "translator": "S. D. F. Salmond (1838–1905) & J. H. MacMahon (1829–1900)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1886,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "S. D. F. Salmond": 1905,
+        "J. H. MacMahon": 1900,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Preserved verbatim interrogations and propositions of Noetus in Hippolytus, Contra Noetum & Refutation of All Heresies IX.2–7, X.23 (ANF 5)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Presbyters of Smyrna",
+          "year": 195,
+          "summary": "Excommunicated Noetus for teaching that the Father Himself was born, suffered, and died.",
+          "resource": "fathers:anf05"
+        },
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Condemned Sabellian/Modalist Monarchianism (Canon 1).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Against the Heresy of One Noetus & Refutation of All Heresies",
+          "section": "Contra Noetum §§1–18; Refutation IX.2–7",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf03",
+          "author": "Tertullian",
+          "title": "Against Praxeas",
+          "section": "Chapters 1–31",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf07",
+          "author": "Dionysius of Rome",
+          "title": "Against the Sabellians",
+          "section": "Fragment preserved by Athanasius",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iii.iv.ii.iv",
+          "iii.iii.vii.iii",
+          "iii.iii.vii.vi",
+          "iii.iii.vii.vii",
+          "iii.iii.viii.xxiv"
+        ]
+      },
+      "bytes": 5795506,
+      "sha256": "a0623805b4c825198bf4542a4976c58f755808a531fb72b7cb481633ebb59744"
+    },
+    {
+      "id": "praxeas-patripassian-witness",
+      "work_id": "praxeas-patripassian-witness",
+      "resource_id": "heresy:monarchianism",
+      "title": "Praxeas — Preserved Monarchian Statements & Scriptural Arguments (Witnessed in Tertullian)",
+      "author": "Praxeas",
+      "author_short": "Praxeas",
+      "author_death_year": 215,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "monarchianism",
+      "age_id": "pre-nicaea",
+      "date_start": 190,
+      "date_end": 213,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf03.xml",
+      "local_file": "ccel/anf03.xml",
+      "edition": "ANF Vol. 3: Tertullian, Against Praxeas (Buffalo: Christian Literature Co., 1885)",
+      "translator": "Peter Holmes (1815–1878)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1885,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "Peter Holmes": 1878,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Preserved verbatim slogans and proof-texts of Praxeas in Tertullian, Adversus Praxean Chs. 1–31 (ANF 3)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Tertullian & Carthaginian Church",
+          "year": 213,
+          "summary": "Refuted Praxeas's Patripassianism and articulated the Trinitarian formula una substantia, tres personae.",
+          "resource": "fathers:anf03"
+        },
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Condemned Modalist Monarchianism (Canon 1).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf03",
+          "author": "Tertullian",
+          "title": "Against Praxeas",
+          "section": "Chapters 1–31",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf05",
+          "author": "Novatian",
+          "title": "Treatise Concerning the Trinity",
+          "section": "Chapters 12–31",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Constantinople (381)",
+          "title": "Canons of Constantinople",
+          "section": "Canon 1",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "v.ix"
+        ]
+      },
+      "bytes": 6246883,
+      "sha256": "a6eee75d691b7a3dfe045bb2998ad01c7f1b5c17d46ec58606678e7aeea82a35"
+    },
+    {
+      "id": "sabellius-and-modalist-testimonia",
+      "work_id": "sabellius-and-modalist-testimonia",
+      "resource_id": "heresy:monarchianism",
+      "title": "Sabellius — Preserved Modalist Statements & Dionysian Controversy (Witnessed in Athanasius)",
+      "author": "Sabellius",
+      "author_short": "Sabellius",
+      "author_death_year": 260,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "monarchianism",
+      "age_id": "pre-nicaea",
+      "date_start": 215,
+      "date_end": 260,
+      "century": 3,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf204.xml",
+      "local_file": "ccel/npnf204.xml",
+      "edition": "NPNF Series II, Vol. 4: Athanasius, De Sententia Dionysii & Oration IV Against the Arians (New York: Christian Literature Co., 1892)",
+      "translator": "John Henry Newman (1801–1890) & Archibald Robertson (1853–1931)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1892,
+      "death_year": 1931,
+      "contributor_death_years": {
+        "John Henry Newman": 1890,
+        "Archibald Robertson": 1931,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved Sabellian formulations ('Son-Father' / Huiopator, expansion-contraction) in Athanasius, De Sententia Dionysii & Oration IV (NPNF II/4)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Pope Callistus I & Bishop Dionysius of Rome",
+          "year": 260,
+          "summary": "Excommunicated Sabellius and rejected both Sabellian confusion of persons and tritheism.",
+          "resource": "fathers:anf07"
+        },
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Anathematized Sabellians in Canon 1 and Canon 7.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf07",
+          "author": "Dionysius of Rome",
+          "title": "Against the Sabellians",
+          "section": "Epistle against the Sabellians",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf204",
+          "author": "Athanasius of Alexandria",
+          "title": "De Sententia Dionysii & Oration IV Against the Arians",
+          "section": "De Sententia Dionysii §§1–27; Oration IV",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf208",
+          "author": "Basil of Caesarea",
+          "title": "Letters Against Sabellianism",
+          "section": "Letters 207, 210, 214, 236",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Constantinople (381)",
+          "title": "Canons of Constantinople",
+          "section": "Canons 1 & 7",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "xv.ii",
+          "xxi.ii.vi"
+        ]
+      },
+      "bytes": 5809854,
+      "sha256": "bd625a0fa4f5ddd4b2fa13fcee753de8832ea4b316625e0e06454beb81cfa652"
+    },
+    {
+      "id": "paul-of-samosata-antioch-acts",
+      "work_id": "paul-of-samosata-antioch-acts",
+      "resource_id": "heresy:monarchianism",
+      "title": "Paul of Samosata — Synodal Acts of Antioch & Disputation with Malchion (A.D. 268)",
+      "author": "Paul of Samosata",
+      "author_short": "Paul of Samosata",
+      "author_death_year": 275,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "monarchianism",
+      "age_id": "pre-nicaea",
+      "date_start": 260,
+      "date_end": 268,
+      "century": 3,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf201.xml",
+      "local_file": "ccel/npnf201.xml",
+      "edition": "NPNF Series II, Vol. 1: Eusebius of Caesarea, Church History VII.27–30 (New York: Christian Literature Co., 1890)",
+      "translator": "Arthur Cushman McGiffert (1861–1933)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1890,
+      "death_year": 1933,
+      "contributor_death_years": {
+        "Arthur Cushman McGiffert": 1933,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved Synodal Epistle of the Council of Antioch (268) and Malchion's stenographic disputation in Eusebius, Church History VII.27–30 (NPNF II/1)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Synod of Antioch",
+          "year": 268,
+          "summary": "Deposed Paul of Samosata for Dynamic Monarchianism (Adoptionism), denying the pre-existent personal divinity of Christ.",
+          "resource": "fathers:npnf201"
+        },
+        {
+          "authority": "First Council of Nicaea (Ecumenical Council I)",
+          "year": 325,
+          "summary": "Ordered rebaptism of Paulianists returning to the Catholic Church (Canon 19).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf201",
+          "author": "Eusebius of Caesarea",
+          "title": "Church History",
+          "section": "Book VII, Chapters 27–30 (Synod of Antioch)",
+          "relationship": "historical_witness"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Nicaea (325)",
+          "title": "Canons of Nicaea",
+          "section": "Canon 19 (Concerning the Paulianists)",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:anf06",
+          "author": "Malchion of Antioch",
+          "title": "Epistle of the Synod of Antioch Against Paul of Samosata",
+          "section": "Fragments of the Disputation with Paul",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iii.xii.xxviii",
+          "iii.xii.xxx"
+        ]
+      },
+      "bytes": 5624937,
+      "sha256": "da92679dcdd452c10dab212ee4168be1d37f89f758dae8301821a96d49a261c9"
+    },
+    {
+      "id": "marcion-antitheses-and-gospel-apostolikon",
+      "work_id": "marcion-antitheses-and-gospel-apostolikon",
+      "resource_id": "heresy:marcionism",
+      "title": "Marcion of Sinope — Antitheses, Gospel & Apostolikon Readings (Witnessed in Tertullian)",
+      "author": "Marcion of Sinope",
+      "author_short": "Marcion",
+      "author_death_year": 160,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "marcionism",
+      "age_id": "pre-nicaea",
+      "date_start": 140,
+      "date_end": 155,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf03.xml",
+      "local_file": "ccel/anf03.xml",
+      "edition": "ANF Vol. 3: Tertullian, Five Books Against Marcion (Buffalo: Christian Literature Co., 1885)",
+      "translator": "Peter Holmes (1815–1878)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1885,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "Peter Holmes": 1878,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Primary ancient witness to Marcion's Antitheses (Bks I–II), truncated Gospel of Luke (Bk IV), and ten-epistle Apostolikon (Bk V) in Tertullian, Adversus Marcionem (ANF 3)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Presbytery of Rome",
+          "year": 144,
+          "summary": "Excommunicated Marcion and returned his donation of 200,000 sesterces for rejecting the Creator God and Old Testament.",
+          "resource": "fathers:anf03"
+        },
+        {
+          "authority": "Irenaeus of Lyons & Tertullian of Carthage",
+          "year": 180,
+          "summary": "Demonstrated the unity of the Creator and Father of Jesus Christ and defended the fourfold Gospel and full Apostolic canon.",
+          "resource": "fathers:anf01"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf03",
+          "author": "Tertullian",
+          "title": "Five Books Against Marcion (Adversus Marcionem)",
+          "section": "Books I–V",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies (Adversus Haereses)",
+          "section": "Book I.27, Book III.11–12, Book IV.6",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Book VII.17–19, Book X.15",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf201",
+          "author": "Eusebius of Caesarea",
+          "title": "Church History",
+          "section": "Book IV.11, IV.24, V.13",
+          "relationship": "historical_witness"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "v.iv.ii",
+          "v.iv.iii",
+          "v.iv.iv",
+          "v.iv.v",
+          "v.iv.vi"
+        ]
+      },
+      "bytes": 6246883,
+      "sha256": "a6eee75d691b7a3dfe045bb2998ad01c7f1b5c17d46ec58606678e7aeea82a35"
+    },
+    {
+      "id": "marcion-system-hippolytus-witness",
+      "work_id": "marcion-system-hippolytus-witness",
+      "resource_id": "heresy:marcionism",
+      "title": "Marcion & Cerdo — Dualist Principles & Christology (Witnessed in Hippolytus)",
+      "author": "Marcion of Sinope & Cerdo",
+      "author_short": "Marcion",
+      "author_death_year": 160,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "marcionism",
+      "age_id": "pre-nicaea",
+      "date_start": 140,
+      "date_end": 160,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf05.xml",
+      "local_file": "ccel/anf05.xml",
+      "edition": "ANF Vol. 5: Hippolytus, Refutation of All Heresies VII.17–19 & X.15 (Buffalo: Christian Literature Co., 1886)",
+      "translator": "J. H. MacMahon (1829–1900)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1886,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "J. H. MacMahon": 1900,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Preserved exposition of Marcion, Cerdo, and Prepon in Hippolytus, Refutation of All Heresies VII.17–19 & X.15 (ANF 5)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Presbytery of Rome",
+          "year": 144,
+          "summary": "Excommunicated Marcion for teaching two gods and docetic Christology.",
+          "resource": "fathers:anf03"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Book VII.17–19 & X.15",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf03",
+          "author": "Tertullian",
+          "title": "Five Books Against Marcion",
+          "section": "Books I–V",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies",
+          "section": "Book I.27",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iii.iii.v.xviii",
+          "iii.iii.v.xix",
+          "iii.iii.v.xx",
+          "iii.iii.viii.xvi"
+        ]
+      },
+      "bytes": 5795506,
+      "sha256": "a0623805b4c825198bf4542a4976c58f755808a531fb72b7cb481633ebb59744"
+    },
+    {
+      "id": "ptolemy-letter-to-flora-en",
+      "work_id": "ptolemy-letter-to-flora-en",
+      "resource_id": "heresy:gnosticism",
+      "title": "Ptolemy — Letter to Flora & Exposition of John's Prologue (Mead 1906 PD)",
+      "author": "Ptolemy the Valentinian",
+      "author_short": "Ptolemy",
+      "author_death_year": 185,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 150,
+      "date_end": 180,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "ia_ocr",
+      "url": "https://archive.org/download/fragmentsoffaith00meaduoft/fragmentsoffaith00meaduoft_djvu.txt",
+      "local_file": "ia/fragmentsoffaith00meaduoft_djvu.txt",
+      "edition": "G. R. S. Mead, Fragments of a Faith Forgotten, 2nd ed. (London: Theosophical Publishing Society, 1906), pp. 383–390",
+      "translator": "George Robert Stow Mead (1863–1933)",
+      "editor": "George Robert Stow Mead (1863–1933)",
+      "pub_year": 1906,
+      "death_year": 1933,
+      "contributor_death_years": {
+        "George Robert Stow Mead": 1933
+      },
+      "witness_source": "Preserved in Epiphanius, Panarion Haer. 33.3–7 & Irenaeus, Against Heresies I.8.5; pre-1931 PD English exposition by G. R. S. Mead (1906, d. 1933)",
+      "license": "pd-archive",
+      "condemned_by": [
+        {
+          "authority": "Irenaeus of Lyons",
+          "year": 180,
+          "summary": "Exposed and refuted Ptolemy's Valentinian Aeonology and tripartite division of the Mosaic Law in Against Heresies Book I.",
+          "resource": "fathers:anf01"
+        },
+        {
+          "authority": "Epiphanius of Salamis",
+          "year": 377,
+          "summary": "Preserved the Letter to Flora verbatim in Panarion Haer. 33 to refute Valentinian dualism regarding the Creator and Law.",
+          "resource": "fathers:orig-greek-cc-by-sa"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies (Adversus Haereses)",
+          "section": "Book I.1–12 (Against Ptolemy & Valentinians)",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf03",
+          "author": "Tertullian",
+          "title": "Against the Valentinians",
+          "section": "Chapters 1–39",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Book VI.24–33",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "start_offset": 678000,
+        "start_regex": "OF the life of Ptolemy",
+        "end_regex": "^ ?HERACLEON\\.",
+        "end_min_delta": 1000,
+        "merge_short_below": 160,
+        "initial_section": "Ptolemy — Letter to Flora & Prologue of John",
+        "running_header_patterns": [
+          "^PTOLEMY\\.\\s*\\d+$",
+          "^\\d+\\s+FRAGMENTS OF A FAITH FORGOTTEN\\.$",
+          "^BB$"
+        ]
+      },
+      "bytes": 1262711,
+      "sha256": "c267bff79103880247f50e245020a5c1ff6485efcb2975a1c29887bbec31932c"
+    },
+    {
+      "id": "ptolemy-letter-to-flora-grc",
+      "work_id": "ptolemy-letter-to-flora-grc",
+      "resource_id": "heresy:orig-greek-cc-by-sa",
+      "title": "Πτολεμαίου πρὸς Φλώραν (Ptolemy's Letter to Flora — Original Greek)",
+      "author": "Ptolemy the Valentinian",
+      "author_short": "Ptolemy",
+      "author_death_year": 185,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 150,
+      "date_end": 180,
+      "century": 2,
+      "language": "grc",
+      "is_original": true,
+      "parallel_of": "ptolemy-letter-to-flora-en",
+      "format": "tei_haeresis",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg2021/tlg002/tlg2021.tlg002.1st1K-grc1.xml",
+      "local_file": "first1k/tlg2021.tlg002.1st1K-grc1.xml",
+      "edition": "Epiphanius, Ancoratus und Panarion, Vol. 1 (Haer. 1–33), ed. Karl Holl, GCS 25 (Leipzig: J. C. Hinrichs, 1915), Panarion 33.3.1–33.7.10; First1KGreek TEI XML (CC BY-SA 4.0 isolated)",
+      "translator": "Original Greek (untranslated)",
+      "editor": "Karl Holl (1866–1926)",
+      "pub_year": 1915,
+      "death_year": 1926,
+      "contributor_death_years": {
+        "Karl Holl": 1926
+      },
+      "witness_source": "Preserved verbatim in Greek in Epiphanius of Salamis, Panarion Haer. 33.3.1–33.7.10 (ed. Karl Holl GCS 25, 1915)",
+      "license": "cc-by-sa-4.0-first1k",
+      "condemned_by": [
+        {
+          "authority": "Irenaeus of Lyons",
+          "year": 180,
+          "summary": "Refuted Ptolemy's Valentinian cosmology and demiurgic theology in Against Heresies Book I.",
+          "resource": "fathers:anf01"
+        },
+        {
+          "authority": "Epiphanius of Salamis",
+          "year": 377,
+          "summary": "Refuted Ptolemy in Panarion Haer. 33.8–12 immediately following the quoted letter.",
+          "resource": "fathers:orig-greek-cc-by-sa"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies",
+          "section": "Book I.1–12",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:orig-greek-cc-by-sa",
+          "author": "Epiphanius of Salamis",
+          "title": "Panarion (Adversus Haereses)",
+          "section": "Haeresis 33.8–12",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "haeresis_n": "33",
+        "chapters": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "section_prefix": "Πτολεμαίου πρὸς Φλώραν (Panarion 33)"
+      },
+      "bytes": 3918109,
+      "sha256": "2ad97c976e4c2703cf3b9553ba247503a2b41b5b2598e9c253f9556e63f1c6e2"
+    },
+    {
+      "id": "valentinus-fragments-hippolytus",
+      "work_id": "valentinus-fragments-hippolytus",
+      "resource_id": "heresy:gnosticism",
+      "title": "Valentinus — Preserved System, Psalms & Cosmology (Witnessed in Hippolytus)",
+      "author": "Valentinus",
+      "author_short": "Valentinus",
+      "author_death_year": 160,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 135,
+      "date_end": 160,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf05.xml",
+      "local_file": "ccel/anf05.xml",
+      "edition": "ANF Vol. 5: Hippolytus, Refutation of All Heresies Book VI & X.10 (Buffalo: Christian Literature Co., 1886)",
+      "translator": "J. H. MacMahon (1829–1900)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1886,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "J. H. MacMahon": 1900,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Preserved Valentinian doctrine, vision of the infant Logos, and psalm fragments in Hippolytus, Refutation of All Heresies VI & X.10 (ANF 5)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Irenaeus of Lyons",
+          "year": 180,
+          "summary": "Refuted Valentinian Pleroma/Aeon cosmology and tripartite anthropology throughout Against Heresies I–V.",
+          "resource": "fathers:anf01"
+        },
+        {
+          "authority": "Tertullian of Carthage",
+          "year": 208,
+          "summary": "Refuted Valentinian Gnosticism in Against the Valentinians and On the Flesh of Christ.",
+          "resource": "fathers:anf03"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies",
+          "section": "Books I–V",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf03",
+          "author": "Tertullian",
+          "title": "Against the Valentinians",
+          "section": "Chapters 1–39",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Book VI.16–38",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iii.iii.iv.xvii",
+          "iii.iii.iv.xxv",
+          "iii.iii.iv.xxvi",
+          "iii.iii.iv.xxvii",
+          "iii.iii.iv.xxviii",
+          "iii.iii.iv.xxxi",
+          "iii.iii.iv.xxxii",
+          "iii.iii.iv.xxxiii",
+          "iii.iii.iv.xxxviii",
+          "iii.iii.viii.x"
+        ]
+      },
+      "bytes": 5795506,
+      "sha256": "a0623805b4c825198bf4542a4976c58f755808a531fb72b7cb481633ebb59744"
+    },
+    {
+      "id": "valentinus-and-basilides-clement-fragments",
+      "work_id": "valentinus-and-basilides-clement-fragments",
+      "resource_id": "heresy:gnosticism",
+      "title": "Valentinus & Basilides — Verbatim Fragments (Witnessed in Clement of Alexandria)",
+      "author": "Valentinus & Basilides of Alexandria",
+      "author_short": "Valentinus & Basilides",
+      "author_death_year": 160,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 120,
+      "date_end": 160,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf02.xml",
+      "local_file": "ccel/anf02.xml",
+      "edition": "ANF Vol. 2: Clement of Alexandria, Stromata II.3, II.8, II.20, IV.12, IV.23, V.1, VII.17 (Buffalo: Christian Literature Co., 1885)",
+      "translator": "William Wilson (1808–1888)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1885,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "William Wilson": 1888,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Verbatim quotations from Valentinus's Letters/Homilies and Basilides's Exegetica in Clement of Alexandria, Stromata (ANF 2)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Clement of Alexandria & Irenaeus of Lyons",
+          "year": 198,
+          "summary": "Refuted Basilidean determinism/martyrdom-theology and Valentinian spiritual-election elitism in Stromata and Against Heresies.",
+          "resource": "fathers:anf02"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf02",
+          "author": "Clement of Alexandria",
+          "title": "The Stromata (Miscellanies)",
+          "section": "Books II, III, IV, V, VII",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies",
+          "section": "Book I.1–11, I.24",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "vi.iv.ii.iii",
+          "vi.iv.ii.viii",
+          "vi.iv.ii.xx",
+          "vi.iv.iv.xi",
+          "vi.iv.iv.xxi",
+          "vi.iv.v.i",
+          "vi.iv.vii.xvii"
+        ]
+      },
+      "bytes": 4980135,
+      "sha256": "99cb6b19b1cf7df49546ea73e3b313807ac6d7d84702c1209675a7c34456318a"
+    },
+    {
+      "id": "basilides-fragments-hippolytus",
+      "work_id": "basilides-fragments-hippolytus",
+      "resource_id": "heresy:gnosticism",
+      "title": "Basilides of Alexandria — Cosmogony of the Non-Existent God & Sonship (Witnessed in Hippolytus)",
+      "author": "Basilides of Alexandria",
+      "author_short": "Basilides",
+      "author_death_year": 140,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 117,
+      "date_end": 138,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf05.xml",
+      "local_file": "ccel/anf05.xml",
+      "edition": "ANF Vol. 5: Hippolytus, Refutation of All Heresies Book VII.8–16 & X.10 (Buffalo: Christian Literature Co., 1886)",
+      "translator": "J. H. MacMahon (1829–1900)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1886,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "J. H. MacMahon": 1900,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Preserved primary account of Basilides and Isidorus's apophatic cosmogony and 365 heavens in Hippolytus, Refutation of All Heresies VII & X.10 (ANF 5)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Agrippa Castor, Irenaeus of Lyons & Hippolytus of Rome",
+          "year": 180,
+          "summary": "Condemned Basilides's docetism, Archon cosmogony, and denial of the true Incarnation and Cross.",
+          "resource": "fathers:anf01"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Book VII.8–16 & X.10",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies",
+          "section": "Book I.24",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf02",
+          "author": "Clement of Alexandria",
+          "title": "The Stromata",
+          "section": "Book IV.12",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iii.iii.v.iii",
+          "iii.iii.v.ix",
+          "iii.iii.v.x",
+          "iii.iii.v.xi",
+          "iii.iii.v.xii",
+          "iii.iii.v.xiii",
+          "iii.iii.v.xv",
+          "iii.iii.v.xvi",
+          "iii.iii.viii.xi"
+        ]
+      },
+      "bytes": 5795506,
+      "sha256": "a0623805b4c825198bf4542a4976c58f755808a531fb72b7cb481633ebb59744"
+    },
+    {
+      "id": "heracleon-commentary-on-john-fragments",
+      "work_id": "heracleon-commentary-on-john-fragments",
+      "resource_id": "heresy:gnosticism",
+      "title": "Heracleon — Commentary on the Gospel of John Fragments (Witnessed in Origen)",
+      "author": "Heracleon",
+      "author_short": "Heracleon",
+      "author_death_year": 185,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 165,
+      "date_end": 180,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf09.xml",
+      "local_file": "ccel/anf09.xml",
+      "edition": "ANF Vol. 9: Origen, Commentary on the Gospel of John (New York: Christian Literature Co., 1896)",
+      "translator": "Allan Menzies (1845–1916)",
+      "editor": "Allan Menzies (1845–1916)",
+      "pub_year": 1896,
+      "death_year": 1916,
+      "contributor_death_years": {
+        "Allan Menzies": 1916
+      },
+      "witness_source": "Earliest surviving Gnostic commentary on John (Valentinian school), preserved verbatim in Origen, Commentary on John Books II, VI, and X (ANF 9)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Origen of Alexandria",
+          "year": 235,
+          "summary": "Point-by-point exegetical refutation of Heracleon's Valentinian interpretation of the Logos, Demiurge, and tripartite human natures.",
+          "resource": "fathers:anf09"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf09",
+          "author": "Origen of Alexandria",
+          "title": "Commentary on the Gospel of John",
+          "section": "Books II, VI, X",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies",
+          "section": "Book II.4, Book III.11",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "xv.iii.ii.viii",
+          "xv.iii.ii.xv",
+          "xv.iii.v.ii",
+          "xv.iii.v.viii",
+          "xv.iii.v.xii",
+          "xv.iii.v.xiii",
+          "xv.iii.v.xv",
+          "xv.iii.v.xxiii",
+          "xv.iii.v.xxiv",
+          "xv.iii.v.xxxviii",
+          "xv.iii.vi.ix",
+          "xv.iii.vi.xiv",
+          "xv.iii.vi.xix",
+          "xv.iii.vi.xxi",
+          "xv.iii.vi.xxii"
+        ]
+      },
+      "bytes": 4647627,
+      "sha256": "6a3932956be998903672d451fc3a0901b5da8ebecce85273bb6513ae9d7df09f"
+    },
+    {
+      "id": "pistis-sophia-mead-1921",
+      "work_id": "pistis-sophia-mead-1921",
+      "resource_id": "heresy:gnosticism",
+      "title": "Pistis Sophia (Books I–IV, Askew Codex — Mead 1921 Translation)",
+      "author": "Anonymous Egyptian Gnostic (Askew Codex)",
+      "author_short": "Askew Codex Gnostic",
+      "author_death_year": 300,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 250,
+      "date_end": 300,
+      "century": 3,
+      "language": "en",
+      "is_original": false,
+      "format": "sacred_texts_bundle",
+      "url": "https://archive.sacred-texts.com/chr/ps/index.htm",
+      "local_file": "sacredtexts/pistis_sophia_mead_1921.json",
+      "edition": "Pistis Sophia: A Gnostic Miscellany, 2nd revised edition, tr. G. R. S. Mead (London: J. M. Watkins, 1921)",
+      "translator": "George Robert Stow Mead (1863–1933)",
+      "editor": "George Robert Stow Mead (1863–1933)",
+      "pub_year": 1921,
+      "death_year": 1933,
+      "contributor_death_years": {
+        "George Robert Stow Mead": 1933
+      },
+      "witness_source": "British Library MS Add. 5114 (Askew Codex, acquired 1785, Coptic Gnostic codex), Englished by G. R. S. Mead (1896 / rev. 1921, d. 1933)",
+      "license": "pd-sacred-texts",
+      "condemned_by": [
+        {
+          "authority": "Patristic Anti-Gnostic Consensus (Irenaeus, Hippolytus, Epiphanius)",
+          "year": 377,
+          "summary": "Rejected Gnostic post-resurrection esoteric aeonologies, archonic astrology, and secret salvific passwords outside apostolic teaching.",
+          "resource": "fathers:anf01"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf01",
+          "author": "Irenaeus of Lyons",
+          "title": "Against Heresies",
+          "section": "Books I–II (Refutation of Sophia & Aeonology)",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Books V–VI",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf03",
+          "author": "Tertullian",
+          "title": "Prescription Against Heretics",
+          "section": "Chapters 1–44",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "fetch_config": {
+        "page_href_regex": "ps\\d{3}\\.htm",
+        "start_page": "ps005.htm",
+        "end_page": "ps154.htm"
+      },
+      "parser_config": {},
+      "bytes": 1894249,
+      "sha256": "e2f05a4e96580cb8542566a4e1f641dc5afbd619892d90afe4f160919f000b13"
+    },
+    {
+      "id": "bardaisan-book-of-the-laws-of-countries",
+      "work_id": "bardaisan-book-of-the-laws-of-countries",
+      "resource_id": "heresy:gnosticism",
+      "title": "Bardaisan of Edessa — The Book of the Laws of Divers Countries",
+      "author": "Bardaisan (Bardesanes) of Edessa",
+      "author_short": "Bardaisan",
+      "author_death_year": 222,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "gnosticism",
+      "age_id": "pre-nicaea",
+      "date_start": 196,
+      "date_end": 222,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf08.xml",
+      "local_file": "ccel/anf08.xml",
+      "edition": "ANF Vol. 8: Syriac Documents — Bardesan, The Book of the Laws of Divers Countries, after W. Cureton (1855) (Buffalo: Christian Literature Co., 1886)",
+      "translator": "Benjamin Plummer Pratten (1814–1892) after William Cureton (1808–1864)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1886,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "Benjamin Plummer Pratten": 1892,
+        "William Cureton": 1864,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Syriac dialogue by Bardaisan's disciple Philip (British Library Add. 14658), edited by W. Cureton (Spicilegium Syriacum, 1855) and translated in ANF Vol. 8",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Ephrem the Syrian & Hippolytus of Rome",
+          "year": 370,
+          "summary": "Condemned Bardaisan's heterodox cosmology, elemental dualism, and Valentinian-adjacent doctrines in Edessa.",
+          "resource": "fathers:npnf213"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf213",
+          "author": "Ephrem the Syrian",
+          "title": "Hymns and Homilies (Against Heresies context)",
+          "section": "Nisibene Hymns & Introductory Dissertations",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Book VI.30, VII.19",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf201",
+          "author": "Eusebius of Caesarea",
+          "title": "Church History",
+          "section": "Book IV.30 (On Bardesanes the Syrian)",
+          "relationship": "historical_witness"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "ix.xvi"
+        ]
+      },
+      "bytes": 5673295,
+      "sha256": "2e18deb94f36104f63186b4247f01bc2610f76452b02d885341360664aba57fe"
+    },
+    {
+      "id": "montanist-oracles-eusebius-witness",
+      "work_id": "montanist-oracles-eusebius-witness",
+      "resource_id": "heresy:montanism",
+      "title": "Montanist Oracles & Phrygian Prophecy Witnesses (Eusebius HE V.14–19)",
+      "author": "Montanus, Priscilla, and Maximilla",
+      "author_short": "Montanus & Prophetesses",
+      "author_death_year": 179,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "montanism",
+      "age_id": "pre-nicaea",
+      "date_start": 156,
+      "date_end": 180,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf201.xml",
+      "local_file": "ccel/npnf201.xml",
+      "edition": "NPNF Series II, Vol. 1: Eusebius of Caesarea, Church History V.14–19 (New York: Christian Literature Co., 1890)",
+      "translator": "Arthur Cushman McGiffert (1861–1933)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1890,
+      "death_year": 1933,
+      "contributor_death_years": {
+        "Arthur Cushman McGiffert": 1933,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved Montanist oracles and contemporary Asian witnesses (Anonymous, Miltiades, Apollonius, Serapion) in Eusebius, Church History V.14–19 (NPNF II/1)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Synods of Asia Minor",
+          "year": 177,
+          "summary": "Examined and condemned the ecstatic 'New Prophecy' of Montanus, Priscilla, and Maximilla as contrary to apostolic tradition.",
+          "resource": "fathers:npnf201"
+        },
+        {
+          "authority": "First Council of Constantinople (Ecumenical Council II)",
+          "year": 381,
+          "summary": "Classed Phrygians (Montanists) as heretics requiring full catechumenate and baptism upon return (Canon 7).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf201",
+          "author": "Eusebius of Caesarea",
+          "title": "Church History",
+          "section": "Book V, Chapters 14–19",
+          "relationship": "historical_witness"
+        },
+        {
+          "resource": "fathers:anf05",
+          "author": "Hippolytus of Rome",
+          "title": "Refutation of All Heresies",
+          "section": "Book VIII.12, X.21",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf206",
+          "author": "Jerome",
+          "title": "Letter XLI to Marcella (Against Montanus)",
+          "section": "Letter 41",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Constantinople (381)",
+          "title": "Canons of Constantinople",
+          "section": "Canon 7 (Phrygians/Montanists)",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iii.x.xv",
+          "iii.x.xvii",
+          "iii.x.xviii",
+          "iii.x.xix",
+          "iii.x.xx"
+        ]
+      },
+      "bytes": 5624937,
+      "sha256": "da92679dcdd452c10dab212ee4168be1d37f89f758dae8301821a96d49a261c9"
+    },
+    {
+      "id": "montanist-oracles-kidd-testimonia",
+      "work_id": "montanist-oracles-kidd-testimonia",
+      "resource_id": "heresy:montanism",
+      "title": "Montanist Oracles & Tertullian/Jerome Testimonia (Kidd 1920 Anthology)",
+      "author": "Montanus, Priscilla, Maximilla & Montanist Tertullian",
+      "author_short": "Montanists",
+      "author_death_year": 220,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "montanism",
+      "age_id": "pre-nicaea",
+      "date_start": 156,
+      "date_end": 220,
+      "century": 2,
+      "language": "en",
+      "is_original": false,
+      "format": "ia_ocr",
+      "url": "https://archive.org/download/documentsillustr01unknuoft/documentsillustr01unknuoft_djvu.txt",
+      "local_file": "ia/documentsillustr01unknuoft_djvu.txt",
+      "edition": "B. J. Kidd, Documents Illustrative of the History of the Church, Vol. I (to A.D. 313) (London: SPCK, 1920), Nos. 56, 83, 84, 100, 103, 104, 207",
+      "translator": "Beresford James Kidd (1864–1948)",
+      "editor": "Beresford James Kidd (1864–1948)",
+      "pub_year": 1920,
+      "death_year": 1948,
+      "contributor_death_years": {
+        "Beresford James Kidd": 1948
+      },
+      "witness_source": "Curated primary witnesses (Miltiades, Anonymous, Apollonius, Tertullian De Anima/De Jejunio/De Pudicitia, Jerome Ep. 41) in B. J. Kidd (1920)",
+      "license": "pd-archive",
+      "condemned_by": [
+        {
+          "authority": "Synods of Asia Minor & First Council of Constantinople",
+          "year": 381,
+          "summary": "Condemned Montanist ecstatic revelation claims and rigorist schism (Constantinople Canon 7).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf201",
+          "author": "Eusebius of Caesarea",
+          "title": "Church History",
+          "section": "Book V, Chapters 16–18",
+          "relationship": "historical_witness"
+        },
+        {
+          "resource": "fathers:npnf206",
+          "author": "Jerome",
+          "title": "Letter XLI to Marcella",
+          "section": "Letter 41",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "First Council of Constantinople (381)",
+          "title": "Canons of Constantinople",
+          "section": "Canon 7",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "merge_short_below": 160,
+        "running_header_patterns": [
+          "^\\d+\\s+DOCUMENTS ILLUSTRATIVE",
+          "^DOCUMENTS ILLUSTRATIVE.*\\d+$",
+          "^\\d+\\s+MONTANISM$",
+          "^\\d+\\s+TERTULLIAN$"
+        ],
+        "multi_slices": [
+          {
+            "title": "No. 56 — Miltiades on Montanist Ecstatic Prophecy (c. 160–180)",
+            "start_offset": 190000,
+            "start_regex": "^ ?No\\. ?56\\.",
+            "end_regex": "^ ?No\\. ?57\\."
+          },
+          {
+            "title": "No. 83 — Anonymous Anti-Montanist (Eusebius HE V.16)",
+            "start_offset": 250000,
+            "start_regex": "^ ?No\\. ?83\\.",
+            "end_regex": "^ ?No\\. ?84\\."
+          },
+          {
+            "title": "No. 84 — Apollonius on Montanus, Priscilla & Maximilla (Eusebius HE V.18)",
+            "start_offset": 250000,
+            "start_regex": "^ ?No\\. ?84\\.",
+            "end_regex": "^ ?No\\. ?85\\."
+          },
+          {
+            "title": "No. 100 — Tertullian: The Visions of a Montanist Woman (De Anima 9)",
+            "start_offset": 300000,
+            "start_regex": "^ ?No\\. ?100\\.",
+            "end_regex": "^ ?No\\. ?101\\."
+          },
+          {
+            "title": "No. 103 — Tertullian: The Abstinences of Montanism (De Jejunio 1)",
+            "start_offset": 300000,
+            "start_regex": "^ ?No\\. ?103\\.",
+            "end_regex": "^ ?No\\. ?104\\."
+          },
+          {
+            "title": "No. 104 — Tertullian: Rigorous Discipline of Montanism (De Pudicitia 21)",
+            "start_offset": 300000,
+            "start_regex": "^ ?No\\. ?104\\.",
+            "end_regex": "^ ?No\\. ?105\\."
+          },
+          {
+            "title": "No. 207 — Jerome: Account of Montanism (Letter 41 to Marcella)",
+            "start_offset": 500000,
+            "start_regex": "^ ?No\\. ?207\\.",
+            "end_regex": "^ ?No\\. ?208\\."
+          }
+        ]
+      },
+      "bytes": 730690,
+      "sha256": "93c30763b8a88adfc4c066550fa3f315f1ba7e5b3042210b315150599277d4aa"
+    },
+    {
+      "id": "mani-fundamental-epistle-fragments",
+      "work_id": "mani-fundamental-epistle-fragments",
+      "resource_id": "heresy:manichaeism",
+      "title": "Mani — The Fundamental Epistle (Epistola Fundamenti) Fragments (Witnessed in Augustine)",
+      "author": "Mani (Manichaeus)",
+      "author_short": "Mani",
+      "author_death_year": 274,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "manichaeism",
+      "age_id": "pre-nicaea",
+      "date_start": 240,
+      "date_end": 274,
+      "century": 3,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf104.xml",
+      "local_file": "ccel/npnf104.xml",
+      "edition": "NPNF Series I, Vol. 4: Augustine, Against the Epistle of Manichaeus Called Fundamental (Buffalo: Christian Literature Co., 1887)",
+      "translator": "Richard Stothert (1833–1898)",
+      "editor": "Philip Schaff (1819–1893)",
+      "pub_year": 1887,
+      "death_year": 1898,
+      "contributor_death_years": {
+        "Richard Stothert": 1898,
+        "Philip Schaff": 1893
+      },
+      "witness_source": "Preserved verbatim Latin quotations of Mani's Epistola Fundamenti answered clause-by-clause in Augustine, Contra Epistolam Manichaei quam vocant Fundamenti (NPNF I/4)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Augustine of Hippo & Catholic Anti-Manichaean Councils",
+          "year": 397,
+          "summary": "Refuted Mani's claim to be the promised Paraclete and his eternal dualism of Light and Darkness.",
+          "resource": "fathers:npnf104"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf104",
+          "author": "Augustine of Hippo",
+          "title": "Against the Epistle of Manichaeus Called Fundamental & On the Nature of Good",
+          "section": "Contra Epistolam Fundamenti; De Natura Boni",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf101",
+          "author": "Augustine of Hippo",
+          "title": "Confessions",
+          "section": "Books III–VII (Refutation of Manichaean Dualism)",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:anf06",
+          "author": "Archelaus (Hegemonius)",
+          "title": "Acts of the Disputation with the Heresiarch Manes",
+          "section": "Chapters 1–55",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iv.viii"
+        ]
+      },
+      "bytes": 4362836,
+      "sha256": "978cdefc45de5bd5bce3aecb0f8e5bbd27129400f531c0c7b6dee88b17c677b9"
+    },
+    {
+      "id": "faustus-of-milevis-capitula",
+      "work_id": "faustus-of-milevis-capitula",
+      "resource_id": "heresy:manichaeism",
+      "title": "Faustus of Milevis — Capitula (33 Books Witnessed Verbatim in Augustine's Contra Faustum)",
+      "author": "Faustus of Milevis",
+      "author_short": "Faustus of Milevis",
+      "author_death_year": 395,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "manichaeism",
+      "age_id": "post-nicaea",
+      "date_start": 380,
+      "date_end": 390,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf104.xml",
+      "local_file": "ccel/npnf104.xml",
+      "edition": "NPNF Series I, Vol. 4: Augustine, Reply to Faustus the Manichaean (Contra Faustum) (Buffalo: Christian Literature Co., 1887)",
+      "translator": "Richard Stothert (1833–1898)",
+      "editor": "Philip Schaff (1819–1893)",
+      "pub_year": 1887,
+      "death_year": 1898,
+      "contributor_death_years": {
+        "Richard Stothert": 1898,
+        "Philip Schaff": 1893
+      },
+      "witness_source": "Complete 33-book Capitula of Faustus of Milevis quoted verbatim prior to each reply in Augustine, Contra Faustum Manichaeum (NPNF I/4)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Augustine of Hippo",
+          "year": 400,
+          "summary": "Refuted Faustus's rejection of the Old Testament, Gospel genealogies, and Christ's true bodily birth and passion.",
+          "resource": "fathers:npnf104"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf104",
+          "author": "Augustine of Hippo",
+          "title": "Reply to Faustus the Manichaean (Contra Faustum)",
+          "section": "Books I–XXXIII",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf101",
+          "author": "Augustine of Hippo",
+          "title": "Confessions",
+          "section": "Book V.3–7 (Meeting with Faustus)",
+          "relationship": "historical_witness"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iv.ix"
+        ]
+      },
+      "bytes": 4362836,
+      "sha256": "978cdefc45de5bd5bce3aecb0f8e5bbd27129400f531c0c7b6dee88b17c677b9"
+    },
+    {
+      "id": "fortunatus-disputation-acts",
+      "work_id": "fortunatus-disputation-acts",
+      "resource_id": "heresy:manichaeism",
+      "title": "Fortunatus the Manichaean — Acts of the Public Disputation at Hippo (A.D. 392)",
+      "author": "Fortunatus the Manichaean & Augustine of Hippo",
+      "author_short": "Fortunatus",
+      "author_death_year": 400,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "manichaeism",
+      "age_id": "post-nicaea",
+      "date_start": 392,
+      "date_end": 392,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf104.xml",
+      "local_file": "ccel/npnf104.xml",
+      "edition": "NPNF Series I, Vol. 4: Augustine, Acts or Disputation Against Fortunatus the Manichaean (Buffalo: Christian Literature Co., 1887)",
+      "translator": "Albert H. Newman (1852–1933)",
+      "editor": "Philip Schaff (1819–1893)",
+      "pub_year": 1887,
+      "death_year": 1933,
+      "contributor_death_years": {
+        "Albert H. Newman": 1933,
+        "Philip Schaff": 1893
+      },
+      "witness_source": "Verbatim stenographic transcript of the two-day public debate at Hippo Regius (August 28–29, 392) in NPNF I/4",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Public Disputation at Hippo Regius",
+          "year": 392,
+          "summary": "Fortunatus conceded defeat on the origin of evil and departed Hippo after failing to defend eternal dualism.",
+          "resource": "fathers:npnf104"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf104",
+          "author": "Augustine of Hippo",
+          "title": "Acts or Disputation Against Fortunatus & On the Nature of Good",
+          "section": "First & Second Day Disputation",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "iv.vii"
+        ]
+      },
+      "bytes": 4362836,
+      "sha256": "978cdefc45de5bd5bce3aecb0f8e5bbd27129400f531c0c7b6dee88b17c677b9"
+    },
+    {
+      "id": "mani-acta-archelai-witness",
+      "work_id": "mani-acta-archelai-witness",
+      "resource_id": "heresy:manichaeism",
+      "title": "Mani — Disputation & Cosmogony Witnessed in the Acta Archelai (Hegemonius)",
+      "author": "Mani (Manichaeus) via Hegemonius",
+      "author_short": "Mani (Acta Archelai)",
+      "author_death_year": 274,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "manichaeism",
+      "age_id": "pre-nicaea",
+      "date_start": 275,
+      "date_end": 340,
+      "century": 3,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/anf06.xml",
+      "local_file": "ccel/anf06.xml",
+      "edition": "ANF Vol. 6: Archelaus, The Acts of the Disputation with the Heresiarch Manes (Buffalo: Christian Literature Co., 1886)",
+      "translator": "S. D. F. Salmond (1838–1905)",
+      "editor": "Alexander Roberts (1826–1901), James Donaldson (1831–1915) & A. Cleveland Coxe (1818–1896)",
+      "pub_year": 1886,
+      "death_year": 1915,
+      "contributor_death_years": {
+        "S. D. F. Salmond": 1905,
+        "Alexander Roberts": 1901,
+        "James Donaldson": 1915,
+        "A. Cleveland Coxe": 1896
+      },
+      "witness_source": "Primary early fourth-century anti-Manichaean witness preserving Mani's Letter to Marcellus and cosmogonical myths (ANF 6)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Cyril of Jerusalem & Hegemonius",
+          "year": 348,
+          "summary": "Exposed Mani's dualist mythology and docetism in the Acta Archelai and Catechetical Lecture VI.",
+          "resource": "fathers:npnf207"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:anf06",
+          "author": "Archelaus (Hegemonius)",
+          "title": "The Acts of the Disputation with the Heresiarch Manes",
+          "section": "Chapters 1–55",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf207",
+          "author": "Cyril of Jerusalem",
+          "title": "Catechetical Lectures",
+          "section": "Lecture VI.20–35 (Against Manes)",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf104",
+          "author": "Augustine of Hippo",
+          "title": "Anti-Manichaean Writings",
+          "section": "On the Morals of the Manichaeans & Nature of Good",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "vii.iii",
+          "vii.iv"
+        ]
+      },
+      "bytes": 4639247,
+      "sha256": "620c7626c3ba4120d55bfaf569da947b3d10b440dc72b2239be3cf1985a13a07"
+    },
+    {
+      "id": "donatist-primary-documents-optatus",
+      "work_id": "donatist-primary-documents-optatus",
+      "resource_id": "heresy:donatism",
+      "title": "Donatist Primary Documents — Appendices I–XVI of Optatus of Milevis (Vassall-Phillips 1917)",
+      "author": "Donatist Bishops, Felix of Aptunga, Silvanus of Cirta & Imperial Acts",
+      "author_short": "Donatist Dossier",
+      "author_death_year": 355,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "donatism",
+      "age_id": "pre-nicaea",
+      "date_start": 303,
+      "date_end": 330,
+      "century": 4,
+      "language": "en",
+      "is_original": false,
+      "format": "tertullian_bundle",
+      "url": "https://www.tertullian.org/fathers/optatus_09_appendix1.htm",
+      "local_file": "tertullian/optatus_appendices_1917.json",
+      "edition": "The Work of St. Optatus, Bishop of Milevis, Against the Donatists, Appendices I–XVI, tr. O. R. Vassall-Phillips (London: Longmans, Green & Co., 1917)",
+      "translator": "Oliver Rodie Vassall-Phillips (1857–1932)",
+      "editor": "Oliver Rodie Vassall-Phillips (1857–1932)",
+      "pub_year": 1917,
+      "death_year": 1932,
+      "contributor_death_years": {
+        "Oliver Rodie Vassall-Phillips": 1932
+      },
+      "witness_source": "Primary fourth-century North African court records (Acta Purgationis Felicis, Gesta apud Zenophilum) and Donatist/Constantinian correspondence appended to Optatus of Milevis, tr. O. R. Vassall-Phillips (1917, d. 1932)",
+      "license": "pd-tertullian",
+      "condemned_by": [
+        {
+          "authority": "Synod of Rome (313) & Council of Arles (314)",
+          "year": 314,
+          "summary": "Vindicated Caecilian of Carthage and ruled that sacramental validity depends on Christ, not the minister's moral worthiness.",
+          "resource": "fathers:npnf104"
+        },
+        {
+          "authority": "Conference of Carthage",
+          "year": 411,
+          "summary": "Imperial and episcopal adjudication ruling against the Donatist schism.",
+          "resource": "fathers:npnf104"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:patristic-extra-pd",
+          "author": "Optatus of Milevis",
+          "title": "Against the Donatists (De Schismate Donatistarum)",
+          "section": "Books I–VII",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf104",
+          "author": "Augustine of Hippo",
+          "title": "On Baptism, Against the Donatists & Answer to Letters of Petilian",
+          "section": "De Baptismo Books I–VII; Contra Litteras Petiliani",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "fetch_config": {
+        "pages": [
+          {
+            "title": "Appendix I — Acta Purgationis Felicis (Trial of Felix of Aptunga, A.D. 314)",
+            "url": "https://www.tertullian.org/fathers/optatus_09_appendix1.htm"
+          },
+          {
+            "title": "Appendix II — Gesta apud Zenophilum (Proceedings before Zenophilus, A.D. 320)",
+            "url": "https://www.tertullian.org/fathers/optatus_10_appendix2.htm"
+          },
+          {
+            "title": "Appendices III–XVI — Imperial & Donatist Correspondence (A.D. 314–330)",
+            "url": "https://www.tertullian.org/fathers/optatus_11_appendices.htm"
+          }
+        ]
+      },
+      "parser_config": {},
+      "bytes": 214759,
+      "sha256": "3a0eba159522a2f7b8afc27469581a7abb3a3e1e23835f547dcdcccab7388684"
+    },
+    {
+      "id": "petilian-of-cirta-letters",
+      "work_id": "petilian-of-cirta-letters",
+      "resource_id": "heresy:donatism",
+      "title": "Petilian of Cirta — Circular Letter & Reply (Witnessed Verbatim in Augustine)",
+      "author": "Petilian, Donatist Bishop of Cirta",
+      "author_short": "Petilian",
+      "author_death_year": 420,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "donatism",
+      "age_id": "post-nicaea",
+      "date_start": 400,
+      "date_end": 403,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf104.xml",
+      "local_file": "ccel/npnf104.xml",
+      "edition": "NPNF Series I, Vol. 4: Augustine, Answer to the Letters of Petilian, the Donatist (Buffalo: Christian Literature Co., 1887)",
+      "translator": "J. R. King (1835–1907)",
+      "editor": "Philip Schaff (1819–1893)",
+      "pub_year": 1887,
+      "death_year": 1907,
+      "contributor_death_years": {
+        "J. R. King": 1907,
+        "Philip Schaff": 1893
+      },
+      "witness_source": "Preserved verbatim clauses of Petilian's Donatist encyclical and reply answered section-by-section in Augustine, Contra Litteras Petiliani Books I–III (NPNF I/4)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Conference of Carthage",
+          "year": 411,
+          "summary": "Condemned the Donatist claim that the Catholic Church perished outside North Africa and that sinful ministers invalidate baptism.",
+          "resource": "fathers:npnf104"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf104",
+          "author": "Augustine of Hippo",
+          "title": "Answer to the Letters of Petilian, On Baptism & Correction of the Donatists",
+          "section": "Books I–III",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:patristic-extra-pd",
+          "author": "Optatus of Milevis",
+          "title": "Against the Donatists",
+          "section": "Books I–VII",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "v.v"
+        ]
+      },
+      "bytes": 4362836,
+      "sha256": "978cdefc45de5bd5bce3aecb0f8e5bbd27129400f531c0c7b6dee88b17c677b9"
+    },
+    {
+      "id": "pelagius-letter-to-demetrias-and-free-will",
+      "work_id": "pelagius-letter-to-demetrias-and-free-will",
+      "resource_id": "heresy:pelagianism",
+      "title": "Pelagius — Letter to Demetrias, On Human Freedom & Caelestius/Julian Extracts (Kidd 1923)",
+      "author": "Pelagius, Caelestius & Julian of Eclanum",
+      "author_short": "Pelagius",
+      "author_death_year": 418,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "pelagianism",
+      "age_id": "post-nicaea",
+      "date_start": 414,
+      "date_end": 420,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "ia_ocr",
+      "url": "https://archive.org/download/thdocumentsillustr00unknuoft/thdocumentsillustr00unknuoft_djvu.txt",
+      "local_file": "ia/thdocumentsillustr00unknuoft_djvu.txt",
+      "edition": "B. J. Kidd, Documents Illustrative of the History of the Church, Vol. II (A.D. 313–461) (London: SPCK, 1923), Nos. 127, 130, 131, 180, 181, 217",
+      "translator": "Beresford James Kidd (1864–1948)",
+      "editor": "Beresford James Kidd (1864–1948)",
+      "pub_year": 1923,
+      "death_year": 1948,
+      "contributor_death_years": {
+        "Beresford James Kidd": 1948
+      },
+      "witness_source": "Primary extracts of Pelagius (Epistola ad Demetriadem §16, Pro Libero Arbitrio), Caelestius's propositions (De Gestis Pelagii §23), and Julian of Eclanum (Ad Turbantium I.53) translated in B. J. Kidd Vol. II (1923, d. 1948)",
+      "license": "pd-archive",
+      "condemned_by": [
+        {
+          "authority": "Council of Carthage (XVI)",
+          "year": 418,
+          "summary": "Condemned Pelagian denial of original sin, necessity of prevenient grace, and infant baptism for remission of sins.",
+          "resource": "fathers:npnf214"
+        },
+        {
+          "authority": "Council of Ephesus (Ecumenical Council III)",
+          "year": 431,
+          "summary": "Confirmed the condemnation of Caelestius and Pelagianism in Canons 1 and 4.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf105",
+          "author": "Augustine of Hippo",
+          "title": "Anti-Pelagian Writings (On Nature and Grace, On the Grace of Christ and Original Sin)",
+          "section": "NPNF I/5 Complete Anti-Pelagian Treatises",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf206",
+          "author": "Jerome",
+          "title": "Dialogue Against the Pelagians & Letter 133 to Ctesiphon",
+          "section": "Books I–III; Letter 133",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "Council of Carthage (418) & Council of Ephesus (431)",
+          "title": "Canons Against Pelagius and Caelestius",
+          "section": "Carthage Canons 109–116; Ephesus Canons 1 & 4",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "merge_short_below": 180,
+        "running_header_patterns": [
+          "^\\d+\\s+DOCUMENTS ILLUSTRATIVE",
+          "^DOCUMENTS ILLUSTRATIVE.*\\d+$",
+          "^\\d+\\s+PELAGIUS$",
+          "^\\d+\\s+AUGUSTINE$"
+        ],
+        "multi_slices": [
+          {
+            "title": "No. 127 — Pelagius: Letter to Demetrias (A.D. 414)",
+            "start_offset": 350000,
+            "start_regex": "^ ?No\\. ?127\\.",
+            "end_regex": "^ ?No\\. ?128\\."
+          },
+          {
+            "title": "No. 130 — Pelagius: Doctrine of Human Freedom (Pro Libero Arbitrio, 418)",
+            "start_offset": 350000,
+            "start_regex": "^ ?No\\. ?130\\.",
+            "end_regex": "^ ?No\\. ?131\\."
+          },
+          {
+            "title": "No. 131 — Pelagius: Denial of Original Sin (418)",
+            "start_offset": 350000,
+            "start_regex": "^ ?No\\. ?131\\.",
+            "end_regex": "^ ?No\\. ?132\\."
+          },
+          {
+            "title": "No. 180 — Propositions Attributed to Pelagius and Caelestius (De Gestis Pelagii §23)",
+            "start_offset": 520000,
+            "start_regex": "^ ?No\\. ?180\\.",
+            "end_regex": "^ ?No\\. ?181\\."
+          },
+          {
+            "title": "No. 181 — Condemnation of Pelagius and Caelestius (418)",
+            "start_offset": 520000,
+            "start_regex": "^ ?No\\. ?181\\.",
+            "end_regex": "^ ?No\\. ?182\\."
+          },
+          {
+            "title": "No. 217 — Julian of Eclanum: Pelagian View of Baptism (419–420)",
+            "start_offset": 650000,
+            "start_regex": "^ ?No\\. ?217\\.",
+            "end_regex": "^ ?No\\. ?218\\."
+          }
+        ]
+      },
+      "bytes": 932230,
+      "sha256": "3c09a044356cb4bd4ed8691e2771946c411324d0899b956549d4ee835242a3c0"
+    },
+    {
+      "id": "pelagius-on-nature-and-libellus-fidei",
+      "work_id": "pelagius-on-nature-and-libellus-fidei",
+      "resource_id": "heresy:pelagianism",
+      "title": "Pelagius & Caelestius — On Nature, Libellus Fidei & Diospolis Acts (Witnessed in Augustine)",
+      "author": "Pelagius & Caelestius",
+      "author_short": "Pelagius & Caelestius",
+      "author_death_year": 418,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "pelagianism",
+      "age_id": "post-nicaea",
+      "date_start": 411,
+      "date_end": 418,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf105.xml",
+      "local_file": "ccel/npnf105.xml",
+      "edition": "NPNF Series I, Vol. 5: Augustine, On Nature and Grace, On the Proceedings of Pelagius, On the Grace of Christ and Original Sin (Buffalo: Christian Literature Co., 1887)",
+      "translator": "Peter Holmes (1815–1878) & Robert Ernest Wallis (1820–1900)",
+      "editor": "Benjamin B. Warfield (1851–1921) & Philip Schaff (1819–1893)",
+      "pub_year": 1887,
+      "death_year": 1921,
+      "contributor_death_years": {
+        "Peter Holmes": 1878,
+        "Robert Ernest Wallis": 1900,
+        "Benjamin B. Warfield": 1921,
+        "Philip Schaff": 1893
+      },
+      "witness_source": "Preserved verbatim extracts of Pelagius's De Natura, Pro Libero Arbitrio, Libellus Fidei, and Caelestius's Carthage/Diospolis theses in Augustine, NPNF I/5",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Council of Carthage (418) & Council of Ephesus (431)",
+          "year": 418,
+          "summary": "Condemned Pelagius and Caelestius on natural sinlessness, denial of inherited guilt, and self-sufficient free will.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf105",
+          "author": "Augustine of Hippo",
+          "title": "On Nature and Grace, Proceedings of Pelagius & On the Grace of Christ",
+          "section": "NPNF I/5 Treatises III, V, VI",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "Council of Ephesus (431)",
+          "title": "Canons of Ephesus",
+          "section": "Canons 1 & 4",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "xii",
+          "xiv",
+          "xv"
+        ]
+      },
+      "bytes": 4501690,
+      "sha256": "224f0e6a188ddfe691c1433c8db9a883755a9f030b71fede644d4af6c18ee63f"
+    },
+    {
+      "id": "julian-of-eclanum-letters-augustine-witness",
+      "work_id": "julian-of-eclanum-letters-augustine-witness",
+      "resource_id": "heresy:pelagianism",
+      "title": "Julian of Eclanum — Two Letters of the Pelagians (Witnessed in Augustine)",
+      "author": "Julian of Eclanum",
+      "author_short": "Julian of Eclanum",
+      "author_death_year": 455,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "pelagianism",
+      "age_id": "post-nicaea",
+      "date_start": 419,
+      "date_end": 421,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf105.xml",
+      "local_file": "ccel/npnf105.xml",
+      "edition": "NPNF Series I, Vol. 5: Augustine, Against Two Letters of the Pelagians (Buffalo: Christian Literature Co., 1887)",
+      "translator": "Peter Holmes (1815–1878) & Robert Ernest Wallis (1820–1900)",
+      "editor": "Benjamin B. Warfield (1851–1921) & Philip Schaff (1819–1893)",
+      "pub_year": 1887,
+      "death_year": 1921,
+      "contributor_death_years": {
+        "Peter Holmes": 1878,
+        "Robert Ernest Wallis": 1900,
+        "Benjamin B. Warfield": 1921,
+        "Philip Schaff": 1893
+      },
+      "witness_source": "Preserved extracts of Julian of Eclanum's Letter to Rome and Letter of Eighteen Pelagian Bishops in Augustine, Contra Duas Epistolas Pelagianorum (NPNF I/5)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Council of Ephesus (Ecumenical Council III)",
+          "year": 431,
+          "summary": "Condemned Caelestius and Pelagian bishops (including Julian of Eclanum) alongside Nestorius (Canons 1 & 4).",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf105",
+          "author": "Augustine of Hippo",
+          "title": "Against Two Letters of the Pelagians",
+          "section": "Books I–IV",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf214",
+          "author": "Council of Ephesus (431)",
+          "title": "Canons of Ephesus",
+          "section": "Canons 1 & 4 & Excursus on Pelagianism",
+          "relationship": "conciliar_definition"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "xviii"
+        ]
+      },
+      "bytes": 4501690,
+      "sha256": "224f0e6a188ddfe691c1433c8db9a883755a9f030b71fede644d4af6c18ee63f"
+    },
+    {
+      "id": "pelagian-propositions-jerome-witness",
+      "work_id": "pelagian-propositions-jerome-witness",
+      "resource_id": "heresy:pelagianism",
+      "title": "Pelagian Extracts & Letter 133 to Ctesiphon (Witnessed in Jerome)",
+      "author": "Pelagius & Pelagian Writers",
+      "author_short": "Pelagius (via Jerome)",
+      "author_death_year": 418,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "pelagianism",
+      "age_id": "post-nicaea",
+      "date_start": 414,
+      "date_end": 415,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf206.xml",
+      "local_file": "ccel/npnf206.xml",
+      "edition": "NPNF Series II, Vol. 6: Jerome, Letter 133 to Ctesiphon & Dialogue Against the Pelagians (New York: Christian Literature Co., 1893)",
+      "translator": "W. H. Fremantle (1831–1916)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1893,
+      "death_year": 1924,
+      "contributor_death_years": {
+        "W. H. Fremantle": 1916,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Preserved Pelagian propositions (apatheia, impeccantia, Pelagius's Letter to a Widow) in Jerome, Letter 133 & Dialogus adversus Pelagianos (NPNF II/6)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Council of Carthage (418) & Council of Ephesus (431)",
+          "year": 418,
+          "summary": "Condemned Pelagian claims of natural sinlessness without continuous divine grace.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf206",
+          "author": "Jerome",
+          "title": "Letter 133 to Ctesiphon & Dialogue Against the Pelagians",
+          "section": "Letter 133; Books I–III",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf105",
+          "author": "Augustine of Hippo",
+          "title": "Anti-Pelagian Writings",
+          "section": "On Nature and Grace",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "v.CXXXIII",
+          "vi.ix"
+        ]
+      },
+      "bytes": 4444300,
+      "sha256": "6bf37affb240f5a775995ab2353c00569b34990130c98649a358f30f37f41f8d"
+    },
+    {
+      "id": "nestorius-ephesus-acts-and-letters",
+      "work_id": "nestorius-ephesus-acts-and-letters",
+      "resource_id": "heresy:nestorianism",
+      "title": "Nestorius — Ephesus Acts (431), Letters to Cyril & Counter-Anathemas (NPNF II/14)",
+      "author": "Nestorius of Constantinople",
+      "author_short": "Nestorius",
+      "author_death_year": 451,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "nestorianism",
+      "age_id": "post-nicaea",
+      "date_start": 429,
+      "date_end": 431,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf214.xml",
+      "local_file": "ccel/npnf214.xml",
+      "edition": "NPNF Series II, Vol. 14: The Seven Ecumenical Councils — Council of Ephesus (New York: Charles Scribner's Sons, 1900)",
+      "translator": "Henry R. Percival (1854–1903)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1900,
+      "death_year": 1924,
+      "contributor_death_years": {
+        "Henry R. Percival": 1903,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Official Conciliar Acts of Ephesus (431) preserving Nestorius's Second Letter to Cyril, extracts from his sermons, and Cyril's Twelve Anathemas (NPNF II/14)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Council of Ephesus (Ecumenical Council III)",
+          "year": 431,
+          "summary": "Deposed Nestorius, affirmed the hypostatic union of one Lord Jesus Christ, and confessed Mary as Theotokos.",
+          "resource": "fathers:npnf214"
+        },
+        {
+          "authority": "Council of Chalcedon (Ecumenical Council IV)",
+          "year": 451,
+          "summary": "Reaffirmed the condemnation of Nestorius's division of Christ into two Sons/Persons.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf214",
+          "author": "Cyril of Alexandria & Council of Ephesus (431)",
+          "title": "Second & Third Letters to Nestorius, XII Anathemas & Decree of Deposition",
+          "section": "Third Ecumenical Council (Ephesus 431)",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:npnf212",
+          "author": "Leo the Great",
+          "title": "The Tome of St. Leo (Letter XXVIII to Flavian)",
+          "section": "Letter 28",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf211",
+          "author": "John Cassian",
+          "title": "On the Incarnation of the Lord Against Nestorius",
+          "section": "Books I–VII",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "x.iv",
+          "x.v",
+          "x.vi",
+          "x.viii",
+          "x.ix",
+          "x.x",
+          "x.xi"
+        ]
+      },
+      "bytes": 3196008,
+      "sha256": "4ae3cb29edcb7b8e58bb9246049243c464b6839f88f6730f98b80122770b9bb4"
+    },
+    {
+      "id": "nestorius-nestoriana-loofs-1905",
+      "work_id": "nestorius-nestoriana-loofs-1905",
+      "resource_id": "heresy:nestorianism",
+      "title": "Nestoriana: Die Fragmente des Nestorius (Primary Letters & Sermons, ed. Friedrich Loofs 1905)",
+      "author": "Nestorius of Constantinople",
+      "author_short": "Nestorius",
+      "author_death_year": 451,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "nestorianism",
+      "age_id": "post-nicaea",
+      "date_start": 428,
+      "date_end": 450,
+      "century": 5,
+      "language": "mul",
+      "is_original": true,
+      "parallel_of": "nestorius-ephesus-acts-and-letters",
+      "format": "ia_ocr",
+      "url": "https://archive.org/download/nestorianadiefra00nest/nestorianadiefra00nest_djvu.txt",
+      "local_file": "ia/nestorianadiefra00nest_djvu.txt",
+      "edition": "Friedrich Loofs, Nestoriana: Die Fragmente des Nestorius (Halle a. S.: Max Niemeyer, 1905)",
+      "translator": "Original Greek/Latin fragments with German critical edition by Friedrich Loofs (1858–1928)",
+      "editor": "Friedrich Loofs (1858–1928)",
+      "pub_year": 1905,
+      "death_year": 1928,
+      "contributor_death_years": {
+        "Friedrich Loofs": 1928
+      },
+      "witness_source": "Critical collection of Nestorius's surviving letters (to Celestine, Cyril, John of Antioch, Alexander of Hierapolis) and homily fragments in Friedrich Loofs, Nestoriana (Halle: Max Niemeyer, 1905; d. 1928)",
+      "license": "pd-archive",
+      "condemned_by": [
+        {
+          "authority": "Council of Ephesus (Ecumenical Council III)",
+          "year": 431,
+          "summary": "Condemned Nestorius's Christology dividing the divine Word and the man Jesus into two prosopa/hypostases.",
+          "resource": "fathers:npnf214"
+        },
+        {
+          "authority": "Council of Chalcedon (Ecumenical Council IV)",
+          "year": 451,
+          "summary": "Reaffirmed Ephesus and defined one Person (hypostasis) in two natures without division or separation.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf214",
+          "author": "Council of Ephesus (431) & Council of Chalcedon (451)",
+          "title": "Acts of Ephesus & Chalcedonian Definition",
+          "section": "Ecumenical Councils III & IV",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:npnf211",
+          "author": "John Cassian",
+          "title": "On the Incarnation of the Lord Against Nestorius",
+          "section": "Books I–VII",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "start_offset": 318000,
+        "start_regex": "^ ?A\\. Briefe\\.",
+        "end_regex": "^ ?A\\. Briefe\\.\\s*\\n+\\s*Xle\\.",
+        "end_min_delta": 300000,
+        "merge_short_below": 160,
+        "initial_section": "Nestoriana — A. Briefe & Fragmente der Predigten",
+        "running_header_patterns": [
+          "^\\d+\\s+A\\.\\s*Briefe\\.$",
+          "^\\d+\\s+B\\.\\s*Fragmente",
+          "^\\d+\\s+C\\.\\s*Fragmente",
+          "^Nestoriana\\.?\\s*\\d*$"
+        ]
+      },
+      "bytes": 900382,
+      "sha256": "82ce8280ff0c062b432b61662db0cdbe2cf30732c6d470738127a268f94f83aa"
+    },
+    {
+      "id": "eutyches-admissions-448",
+      "work_id": "eutyches-admissions-448",
+      "resource_id": "heresy:eutychianism",
+      "title": "Eutyches — Confession & Admissions before the Home Synod of Constantinople (Nov. 22, 448)",
+      "author": "Eutyches of Constantinople",
+      "author_short": "Eutyches",
+      "author_death_year": 456,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "eutychianism",
+      "age_id": "post-nicaea",
+      "date_start": 448,
+      "date_end": 448,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "ia_ocr",
+      "url": "https://archive.org/download/thdocumentsillustr00unknuoft/thdocumentsillustr00unknuoft_djvu.txt",
+      "local_file": "ia/thdocumentsillustr00unknuoft_djvu.txt",
+      "edition": "B. J. Kidd, Documents Illustrative of the History of the Church, Vol. II (A.D. 313–461) (London: SPCK, 1923), No. 208",
+      "translator": "Beresford James Kidd (1864–1948)",
+      "editor": "Beresford James Kidd (1864–1948)",
+      "pub_year": 1923,
+      "death_year": 1948,
+      "contributor_death_years": {
+        "Beresford James Kidd": 1948
+      },
+      "witness_source": "Official verbatim interrogation of Archimandrite Eutyches before Archbishop Flavian at the Home Synod of Constantinople (Session VII, Nov. 22, 448; Mansi VI.744), tr. B. J. Kidd (1923, d. 1948)",
+      "license": "pd-archive",
+      "condemned_by": [
+        {
+          "authority": "Home Synod of Constantinople",
+          "year": 448,
+          "summary": "Deposed and excommunicated Eutyches for refusing to confess Christ as 'in two natures after the union' and consubstantial with us in humanity.",
+          "resource": "fathers:npnf214"
+        },
+        {
+          "authority": "Council of Chalcedon (Ecumenical Council IV)",
+          "year": 451,
+          "summary": "Condemned Eutychianism and defined one Christ in two natures without confusion, change, division, or separation.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf214",
+          "author": "Council of Chalcedon (451)",
+          "title": "Definition of Faith of the Council of Chalcedon & Acts",
+          "section": "Fourth Ecumenical Council (Chalcedon 451)",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:npnf212",
+          "author": "Leo the Great",
+          "title": "The Tome of St. Leo (Letter XXVIII to Flavian)",
+          "section": "Letter 28",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf203",
+          "author": "Theodoret of Cyrus",
+          "title": "Eranistes (The Beggar / Dialogues Against Monophysitism)",
+          "section": "Dialogues I–III",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "merge_short_below": 160,
+        "running_header_patterns": [
+          "^\\d+\\s+DOCUMENTS ILLUSTRATIVE",
+          "^DOCUMENTS ILLUSTRATIVE.*\\d+$"
+        ],
+        "multi_slices": [
+          {
+            "title": "No. 208 — The Admissions of Eutyches before Archbishop Flavian (Nov. 22, 448)",
+            "start_offset": 630000,
+            "start_regex": "^ ?No\\. ?208\\.",
+            "end_regex": "^ ?No\\. ?209\\."
+          }
+        ]
+      },
+      "bytes": 932230,
+      "sha256": "3c09a044356cb4bd4ed8691e2771946c411324d0899b956549d4ee835242a3c0"
+    },
+    {
+      "id": "eutyches-chalcedon-acts-451",
+      "work_id": "eutyches-chalcedon-acts-451",
+      "resource_id": "heresy:eutychianism",
+      "title": "Eutyches & Dioscorus — Chalcedon Acts (Sessions I–II), Tome of Leo & Definition (NPNF II/14)",
+      "author": "Eutyches of Constantinople & Conciliar Witnesses",
+      "author_short": "Eutyches (Chalcedon Acts)",
+      "author_death_year": 456,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "eutychianism",
+      "age_id": "post-nicaea",
+      "date_start": 448,
+      "date_end": 451,
+      "century": 5,
+      "language": "en",
+      "is_original": false,
+      "format": "thml",
+      "url": "https://www.ccel.org/ccel/schaff/npnf214.xml",
+      "local_file": "ccel/npnf214.xml",
+      "edition": "NPNF Series II, Vol. 14: The Seven Ecumenical Councils — Council of Chalcedon (New York: Charles Scribner's Sons, 1900)",
+      "translator": "Henry R. Percival (1854–1903)",
+      "editor": "Philip Schaff (1819–1893) & Henry Wace (1836–1924)",
+      "pub_year": 1900,
+      "death_year": 1924,
+      "contributor_death_years": {
+        "Henry R. Percival": 1903,
+        "Philip Schaff": 1893,
+        "Henry Wace": 1924
+      },
+      "witness_source": "Official Conciliar Acts of Chalcedon (451) Sessions I–II, Tome of Leo quoting Eutyches's statements, and the Chalcedonian Definition (NPNF II/14)",
+      "license": "pd-ccel-verified",
+      "condemned_by": [
+        {
+          "authority": "Council of Chalcedon (Ecumenical Council IV)",
+          "year": 451,
+          "summary": "Condemned Eutyches's confusion of Christ's two natures and promulgated the Chalcedonian Definition.",
+          "resource": "fathers:npnf214"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf214",
+          "author": "Council of Chalcedon (451)",
+          "title": "The Definition of Faith of the Council of Chalcedon",
+          "section": "Fourth Ecumenical Council (Session V)",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:npnf212",
+          "author": "Leo the Great",
+          "title": "The Tome of St. Leo (Letter XXVIII to Flavian)",
+          "section": "Letter 28",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf203",
+          "author": "Theodoret of Cyrus",
+          "title": "Eranistes (Dialogues I–III)",
+          "section": "Dialogues Against Eutychianism",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "div_ids": [
+          "xi.iii",
+          "xi.iv",
+          "xi.vi",
+          "xi.vii",
+          "xi.xiii"
+        ]
+      },
+      "bytes": 3196008,
+      "sha256": "4ae3cb29edcb7b8e58bb9246049243c464b6839f88f6730f98b80122770b9bb4"
+    },
+    {
+      "id": "racovian-catechism-1605",
+      "work_id": "racovian-catechism-1605",
+      "resource_id": "heresy:socinianism",
+      "title": "The Racovian Catechism (Sections I–VIII, tr. Thomas Rees 1818)",
+      "author": "Valentin Smalcius, Hieronymus Moskorzowski, Johannes Völkel & Faustus Socinus",
+      "author_short": "Socinian Compilers",
+      "author_death_year": 1622,
+      "stream_id": "historical-heresy",
+      "streams": [
+        "historical-heresy"
+      ],
+      "category": "historical-heresy",
+      "heresy_family": "socinianism",
+      "age_id": "reformation",
+      "date_start": 1605,
+      "date_end": 1680,
+      "century": 17,
+      "language": "en",
+      "is_original": false,
+      "format": "ia_ocr",
+      "url": "https://archive.org/download/racoviancatechis00reesuoft/racoviancatechis00reesuoft_djvu.txt",
+      "local_file": "ia/racoviancatechis00reesuoft_djvu.txt",
+      "edition": "The Racovian Catechism, with Notes and Illustrations, Translated from the Latin (London: Longman, Hurst, Rees, Orme, and Brown, 1818)",
+      "translator": "Thomas Rees (1777–1864)",
+      "editor": "Thomas Rees (1777–1864)",
+      "pub_year": 1818,
+      "death_year": 1864,
+      "contributor_death_years": {
+        "Thomas Rees": 1864
+      },
+      "witness_source": "Official doctrinal catechism of the Polish Brethren (Rakow 1605 Polish / 1609 Latin / 1680 Amsterdam final Latin edition), translated by Thomas Rees (London, 1818; d. 1864 — 100% Worldwide PD)",
+      "license": "pd-archive",
+      "condemned_by": [
+        {
+          "authority": "Nicene-Chalcedonian Ecumenical Creeds (Nicaea 325, Constantinople 381, Chalcedon 451)",
+          "year": 451,
+          "summary": "Socinianism denies the Trinity, the eternal pre-existence and consubstantial deity of Christ, original sin, and penal-substitutionary atonement.",
+          "resource": "fathers:npnf214"
+        },
+        {
+          "authority": "Polish Sejm (1638/1658) & Reformed/Lutheran/Catholic Confessions",
+          "year": 1658,
+          "summary": "Rejected across Protestant and Catholic orthodoxy as a revival of Photinian/Samosatene anti-Trinitarianism.",
+          "resource": "fathers:npnf204"
+        }
+      ],
+      "orthodox_refutations": [
+        {
+          "resource": "fathers:npnf214",
+          "author": "Ecumenical Councils of Nicaea (325), Constantinople (381) & Chalcedon (451)",
+          "title": "The Niceno-Constantinopolitan Creed & Chalcedonian Definition",
+          "section": "Ecumenical Councils I, II & IV",
+          "relationship": "conciliar_definition"
+        },
+        {
+          "resource": "fathers:npnf204",
+          "author": "Athanasius of Alexandria",
+          "title": "On the Incarnation & Four Discourses Against the Arians",
+          "section": "De Incarnatione; Orationes contra Arianos",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf103",
+          "author": "Augustine of Hippo",
+          "title": "On the Holy Trinity (De Trinitate)",
+          "section": "Books I–XV",
+          "relationship": "patristic_refutation"
+        },
+        {
+          "resource": "fathers:npnf209",
+          "author": "Hilary of Poitiers",
+          "title": "On the Trinity (De Trinitate)",
+          "section": "Books I–XII",
+          "relationship": "patristic_refutation"
+        }
+      ],
+      "parser_config": {
+        "start_offset": 210000,
+        "start_regex": "^ ?SECTION I\\.",
+        "end_regex": "^ ?INDEX ?$",
+        "end_min_delta": 600000,
+        "merge_short_below": 160,
+        "initial_section": "Section I — Of the Holy Scriptures",
+        "running_header_patterns": [
+          "^\\d+\\s+OF THE ",
+          "^OF THE .*\\d+$",
+          "^SECT\\.\\s*[IVX]+\\.",
+          "^CHAP\\.\\s*[IVX]+\\."
+        ]
+      },
+      "bytes": 1058011,
+      "sha256": "667cef5cf4940c53163f734f4152597ef1131086e2e80456625e46744d560669"
+    }
+  ]
+}
