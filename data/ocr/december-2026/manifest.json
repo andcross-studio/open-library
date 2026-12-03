@@ -1,0 +1,46 @@
+{
+  "format": "andcross-ocr-source-pages/1",
+  "status": "unproofread OCR",
+  "works": [
+    {
+      "work": "odes-solomon-harris-1911",
+      "title": "The Odes and Psalms of Solomon, Published from the Syriac Version (2nd ed.)",
+      "edition": "J. Rendel Harris, 2nd rev. ed. (Cambridge University Press, 1911)",
+      "source_url": "https://archive.org/details/odespsalmsofsolo00harruoft",
+      "license": "Public Domain",
+      "artifact": "odes-solomon-harris-1911.tar.gz",
+      "pdf_pages": 262,
+      "pages_with_detected_lines": 249
+    },
+    {
+      "work": "jennings-syriac-lexicon-1926",
+      "title": "Lexicon to the Syriac New Testament (Peshitta)",
+      "edition": "William Jennings (Oxford: Clarendon Press, 1926)",
+      "source_url": "https://archive.org/details/lexicontosyriacn0000jenn",
+      "license": "Public Domain",
+      "artifact": "jennings-syriac-lexicon-1926.tar.gz",
+      "pdf_pages": 252,
+      "pages_with_detected_lines": 248
+    },
+    {
+      "work": "aristides-apology-1891",
+      "title": "The Apology of Aristides on Behalf of the Christians (Syriac & Greek, Texts & Studies I.1)",
+      "edition": "J. Rendel Harris & J. Armitage Robinson (Cambridge University Press, 1891)",
+      "source_url": "https://archive.org/details/apologyofaristid00arisrich",
+      "license": "Public Domain",
+      "artifact": "aristides-apology-1891.tar.gz",
+      "pdf_pages": 170,
+      "pages_with_detected_lines": 162
+    },
+    {
+      "work": "bright-canons-four-councils-1892",
+      "title": "The Canons of the First Four General Councils of Nicaea, Constantinople, Ephesus, and Chalcedon (Greek Text)",
+      "edition": "William Bright, 2nd ed. (Oxford: Clarendon Press, 1892; 1st ed. 1882)",
+      "source_url": "https://archive.org/details/canonsoffirstfou00brig",
+      "license": "Public Domain",
+      "artifact": "bright-canons-four-councils-1892.tar.gz",
+      "pdf_pages": 314,
+      "pages_with_detected_lines": 300
+    }
+  ]
+}
