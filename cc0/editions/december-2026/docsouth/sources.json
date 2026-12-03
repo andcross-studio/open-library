@@ -225,6 +225,47 @@
       },
       "bytes": 274805,
       "sha256": "cced3dfa9d56b36ea9554d85f0db759f3d0302dcc449b6ec56c03a1404fc757b"
+    },
+    {
+      "id": "simmons-men-of-mark-1887",
+      "work_id": "simmons-men-of-mark-1887",
+      "resource_id": "book:simmons-men-of-mark-1887",
+      "title": "Men of Mark: Eminent, Progressive and Rising",
+      "author": "William J. Simmons",
+      "author_short": "Simmons",
+      "age_id": "pentecostal",
+      "streams": [
+        "african-american-christian",
+        "biography"
+      ],
+      "date_start": 1887,
+      "date_end": 1887,
+      "century": 19,
+      "language": "en",
+      "is_original": true,
+      "format": "tei_docsouth",
+      "url": "https://docsouth.unc.edu/neh/simmons/simmons.xml",
+      "retrieval_url": "https://web.archive.org/web/20250810024546id_/https://docsouth.unc.edu/neh/simmons/simmons.xml",
+      "local_file": "simmons-1887.xml",
+      "edition": "Cleveland, Ohio: Geo. M. Rewell & Co., 1887 (UNC Documenting the American South TEI transcription, 2000)",
+      "translator": null,
+      "editor": null,
+      "orig_pub_year": 1887,
+      "pub_year": 1887,
+      "author_death_year": 1890,
+      "translator_death_year": null,
+      "editor_death_year": null,
+      "death_year": 1923,
+      "license": "pd-docsouth",
+      "license_notes": "Original English edition published in Cleveland in 1887, including Henry M. Turner's introduction and the credited contributions by Frederick Douglass, Solomon G. Brown, and T. McCants Stewart. Simmons died in 1890, Turner in 1915, Douglass in 1895, Brown in 1906, and Stewart in 1923. Rights scope is the original print text and captions as transcribed by UNC, which marks the item No Copyright – United States (NoC-US/1.0). The pin is the unrewritten UNC TEI replay captured 2025-08-10 02:45:46 UTC (Wayback CDX digest 3CCEI37QAPDSP2HKK7H4OIGVSI76OWEK).",
+      "parser_config": {
+        "include_front_back": true,
+        "preserve_attributions_and_notes": true,
+        "preserve_print_details": true
+      },
+      "bytes": 1979698,
+      "sha256": "a168e3ae024cfafc0fbfec96d7b1881517ebc33cd427db4d5b248ba55e3c259d",
+      "stream_id": "african-american-christian"
     }
   ]
 }

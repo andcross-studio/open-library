@@ -1,0 +1,27 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "simmons-men-of-mark-1887",
+  "title": "Men of Mark: Eminent, Progressive and Rising",
+  "author": "William J. Simmons",
+  "author_short": "Simmons",
+  "age_id": "pentecostal",
+  "track": null,
+  "stream_id": "african-american-christian",
+  "streams": [
+    "african-american-christian",
+    "biography"
+  ],
+  "date_start": 1887,
+  "date_end": 1887,
+  "century": 19,
+  "language": "en",
+  "is_original": true,
+  "edition": "Cleveland, Ohio: Geo. M. Rewell & Co., 1887 (UNC Documenting the American South TEI transcription, 2000)",
+  "translator": null,
+  "pub_year": 1887,
+  "author_death_year": 1890,
+  "license": "pd-docsouth",
+  "source_url": "https://docsouth.unc.edu/neh/simmons/simmons.xml",
+  "records": 3593,
+  "death_year": 1923
+}
