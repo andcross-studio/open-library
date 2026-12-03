@@ -1,0 +1,165 @@
+"""Offline checks of the Doré plate table, the release pins and the geometry maths (standard library only; the image
+checks run only where NumPy and Pillow are installed)."""
+from __future__ import annotations
+
+import importlib.util
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import rectify  # noqa: E402  (its image libraries load inside the functions that need them)
+
+HEX = re.compile(r"^[0-9a-f]{64}$")
+OSIS = re.compile(r"^[1-4]?[A-Z][A-Za-z]+\.\d+\.\d+$")
+
+
+def load(name):
+    with open(HERE / name, encoding="utf-8") as f:
+        return json.load(f)
+
+
+class PlateTable(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.doc = load("plates.json")
+        cls.rows = cls.doc["plates"]
+
+    def test_count_and_ids(self):
+        self.assertEqual(len(self.rows), 243)
+        ids = [r["id"] for r in self.rows]
+        self.assertEqual(len(set(ids)), 243)
+        self.assertEqual([r["n"] for r in self.rows], list(range(1, 244)))
+        for r in self.rows:
+            self.assertEqual(r["id"], "dore-%03d" % r["n"])
+
+    def test_licence_every_row(self):
+        self.assertEqual(self.doc["license"]["edits"], "CC0-1.0")
+        for r in self.rows:
+            self.assertEqual(r["license"], {"plate": "Public Domain", "edits": "CC0-1.0"}, r["id"])
+
+    def test_sources_pinned(self):
+        for r in self.rows:
+            s = r["source"]
+            self.assertIn(s["kind"], ("commons", "ia-bnf"), r["id"])
+            self.assertTrue(s["url"].startswith("https://"), r["id"])
+            self.assertRegex(s["sha256"], HEX)
+            self.assertGreater(s["bytes"], 0)
+            self.assertTrue(s["page"].startswith("https://"), r["id"])
+            self.assertTrue(s["bnf"] and s["bnf"]["ark"].startswith("ark:/12148/"), r["id"])
+
+    def test_verses(self):
+        for r in self.rows:
+            v = r["verses"]
+            for k in ("anchor", "start", "end"):
+                self.assertRegex(v[k], OSIS, r["id"])
+            lo, hi = v["vk"]
+            self.assertLessEqual(lo, hi)
+            self.assertEqual(v["hk"], [lo * 100, hi * 100])
+            self.assertEqual(v["anchor"], v["start"], r["id"])
+
+    def test_geometry_shape(self):
+        for r in self.rows:
+            g = r["geometry"]
+            self.assertIn("override", g)
+            if g.get("method") in ("quad", "bbox"):
+                self.assertEqual(len(g["corners"]), 4)
+                self.assertEqual(len(g["wh"]), 2)
+                pads = g["pad"] if isinstance(g["pad"], list) else [g["pad"]] * 4
+                self.assertTrue(all(p < 0 for p in pads), "crop rule A cuts inside the border")
+                self.assertIn("pass", g["checks"])
+
+    def test_files_pinned_when_packed(self):
+        for r in self.rows:
+            for f in r.get("files", {}).values():
+                self.assertRegex(f["sha256"], HEX)
+                self.assertGreater(f["bytes"], 0)
+
+    def test_failing_plates_never_packed(self):
+        for r in self.rows:
+            if r["geometry"].get("checks", {}).get("pass") is False:
+                for key in ("processed", "colourized"):
+                    self.assertNotIn(key, r.get("files", {}), r["id"])
+
+
+class ReleasePins(unittest.TestCase):
+    def test_release_json(self):
+        p = HERE / "release.json"
+        if not p.exists():
+            self.skipTest("no release packed yet")
+        rel = load("release.json")
+        self.assertEqual(rel["repo"], "andcross-studio/open-library")
+        for a in rel["assets"].values():
+            self.assertRegex(a["sha256"], HEX)
+            self.assertTrue(a["name"].endswith((".tar.gz", ".json")))
+
+
+class GeometryMaths(unittest.TestCase):
+    def test_homography_maps_corners(self):
+        corners = [(10.0, 20.0), (1010.0, 30.0), (1000.0, 1520.0), (5.0, 1500.0)]
+        H = rectify.canonical_h(corners, (1000, 1490))
+        for (x, y), want in zip([(0, 0), (1000, 0), (1000, 1490), (0, 1490)], corners):
+            got = rectify._apply_h(H, x, y)
+            self.assertAlmostEqual(got[0], want[0], places=6)
+            self.assertAlmostEqual(got[1], want[1], places=6)
+
+    def test_polyval_highest_power_first(self):
+        self.assertAlmostEqual(rectify._polyval([2.0, -3.0, 1.0], 4.0), 2 * 16 - 12 + 1)
+
+    def test_pads_crop_rule_a(self):
+        ins, outs = rectify.pads_for((2000, 3000))
+        self.assertEqual(ins, -6)
+        self.assertEqual(outs, 8)
+        self.assertEqual(rectify.pads_for((500, 800))[0], -3)
+
+    def test_pads_per_side(self):
+        self.assertEqual(rectify.pads4(-6), (-6, -6, -6, -6))
+        self.assertEqual(rectify.pads4([-6, -12, -6, -6]), (-6, -12, -6, -6))
+
+    def test_level_lut(self):
+        lut = rectify.level_lut(10, 250)
+        self.assertEqual((lut[0], lut[10], lut[250], lut[255]), (0, 0, 255, 255))
+
+
+@unittest.skipUnless(importlib.util.find_spec("numpy") and importlib.util.find_spec("PIL"), "needs NumPy and Pillow")
+class ImageChecks(unittest.TestCase):
+    def test_residue_pass_and_fail(self):
+        import numpy as np
+        from PIL import Image
+        rng = np.random.default_rng(0)
+        base = rng.integers(60, 200, (1200, 900)).astype(np.uint8)
+        base[::4, :] = 30
+        self.assertTrue(rectify.edge_residue(Image.fromarray(base, "L"), 245)["pass"])
+        sliver = base.copy()
+        sliver[:, -3:] = 250
+        r = rectify.edge_residue(Image.fromarray(sliver, "L"), 245)
+        self.assertFalse(r["edges"]["right"]["pass"])
+        framed = base.copy()
+        framed[:2, :] = 5
+        self.assertFalse(rectify.edge_residue(Image.fromarray(framed, "L"), 245)["pass"])
+        grey = base.copy()
+        grey[:, -14:] = 165  # dore-008's flat grey scan strip, 14 px
+        r = rectify.edge_residue(Image.fromarray(grey, "L"), 245)
+        self.assertTrue(r["edges"]["right"]["flat"])
+        self.assertFalse(r["pass"])
+        col = np.stack([base] * 3, -1).copy()
+        self.assertTrue(rectify.edge_residue(Image.fromarray(col, "RGB"), 245)["pass"])
+        col[:, -14:, 0], col[:, -14:, 1], col[:, -14:, 2] = 230, 140, 40  # dore-008's orange strip, 14 px
+        r = rectify.edge_residue(Image.fromarray(col, "RGB"), 245)
+        self.assertFalse(r["pass"])
+
+    def test_warp_identity(self):
+        import numpy as np
+        from PIL import Image
+        a = (np.arange(200 * 300) % 251).astype(np.uint8).reshape(200, 300)
+        im = Image.fromarray(a, "L")
+        out = rectify.warp(im, [(0, 0), (300, 0), (300, 200), (0, 200)], (300, 200), 0)
+        self.assertEqual(out.size, (300, 200))
+        self.assertLessEqual(int(abs(np.asarray(out).astype(int) - a.astype(int)).max()), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
