@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "sojourner-truth-narrative-1850",
+  "title": "Narrative of Sojourner Truth",
+  "author": "Sojourner Truth",
+  "author_short": "Truth",
+  "age_id": "awakenings",
+  "track": null,
+  "date_start": 1850,
+  "date_end": 1850,
+  "century": 19,
+  "language": "en",
+  "is_original": true,
+  "edition": "Boston: J. B. Yerrinton and Son, 1850 (UNC Documenting the American South TEI transcription, 2000)",
+  "translator": null,
+  "pub_year": 1850,
+  "author_death_year": 1883,
+  "license": "pd-docsouth",
+  "source_url": "https://docsouth.unc.edu/neh/truth50/truth50.xml",
+  "records": 339,
+  "streams": [
+    "african-american-christian",
+    "biography"
+  ],
+  "death_year": 1895
+}

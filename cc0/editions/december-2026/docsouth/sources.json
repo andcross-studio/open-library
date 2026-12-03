@@ -187,6 +187,44 @@
       "parser_config": {},
       "bytes": 136801,
       "sha256": "439f07ee371cfd7fcf99598876cd6825b2a68e76e16b94822e55bd6dcb9a5181"
+    },
+    {
+      "id": "sojourner-truth-narrative-1850",
+      "work_id": "sojourner-truth-narrative-1850",
+      "resource_id": "book:sojourner-truth-narrative-1850",
+      "title": "Narrative of Sojourner Truth",
+      "author": "Sojourner Truth",
+      "author_short": "Truth",
+      "age_id": "awakenings",
+      "streams": [
+        "african-american-christian",
+        "biography"
+      ],
+      "date_start": 1850,
+      "date_end": 1850,
+      "century": 19,
+      "language": "en",
+      "is_original": true,
+      "format": "tei_docsouth",
+      "url": "https://docsouth.unc.edu/neh/truth50/truth50.xml",
+      "local_file": "sojourner-truth-narrative-1850.xml",
+      "edition": "Boston: J. B. Yerrinton and Son, 1850 (UNC Documenting the American South TEI transcription, 2000)",
+      "translator": null,
+      "editor": null,
+      "orig_pub_year": 1850,
+      "pub_year": 1850,
+      "author_death_year": 1883,
+      "translator_death_year": null,
+      "editor_death_year": null,
+      "death_year": 1895,
+      "license": "pd-docsouth",
+      "license_notes": "Original English edition published in 1850. Sojourner Truth died in 1883, Olive Gilbert (who recorded the narrative) in 1884, and Theodore D. Weld (appendix extract) in 1895. UNC marks the transcription No Copyright – United States (NoC-US/1.0). The SHA-256 pin describes the unrewritten UNC TEI capture from 2025-08-10 02:37:15 UTC: https://web.archive.org/web/20250810023715id_/https://docsouth.unc.edu/neh/truth50/truth50.xml.",
+      "parser_config": {
+        "include_front_back": true,
+        "preserve_attributions_and_notes": true
+      },
+      "bytes": 274805,
+      "sha256": "cced3dfa9d56b36ea9554d85f0db759f3d0302dcc449b6ec56c03a1404fc757b"
     }
   ]
 }
