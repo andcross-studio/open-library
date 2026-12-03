@@ -1,0 +1,20 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "henry-mhc-vol2",
+  "title": "Commentary on the Whole Bible, Vol. 2 (Joshua to Esther)",
+  "author": "Matthew Henry",
+  "author_short": "Henry",
+  "age_id": "reformation",
+  "track": null,
+  "date_start": 1708,
+  "date_end": 1708,
+  "century": 18,
+  "language": "en",
+  "is_original": true,
+  "edition": "Unabridged Complete Commentary on the Whole Bible, Vol. 2 (Joshua to Esther), 1706–1721",
+  "translator": null,
+  "pub_year": 1708,
+  "license": "pd-ccel-verified",
+  "source_url": "https://www.ccel.org/ccel/henry/mhc2.xml",
+  "records": 6036
+}

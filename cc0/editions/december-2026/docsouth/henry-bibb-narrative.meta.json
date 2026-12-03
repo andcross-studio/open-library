@@ -1,0 +1,25 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "henry-bibb-narrative",
+  "title": "Narrative of the Life and Adventures of Henry Bibb, an American Slave",
+  "author": "Henry Bibb",
+  "author_short": "Bibb",
+  "age_id": "awakenings",
+  "track": null,
+  "date_start": 1849,
+  "date_end": 1849,
+  "century": 19,
+  "language": "en",
+  "is_original": true,
+  "edition": "1849 print edition, UNC Documenting the American South TEI transcription",
+  "translator": null,
+  "pub_year": 1849,
+  "author_death_year": 1854,
+  "license": "pd-docsouth",
+  "source_url": "https://docsouth.unc.edu/neh/bibb/bibb.xml",
+  "records": 643,
+  "streams": [
+    "biography"
+  ],
+  "death_year": 1854
+}
