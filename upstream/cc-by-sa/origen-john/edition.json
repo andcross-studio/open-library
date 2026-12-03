@@ -1,0 +1,21 @@
+{
+  "resource": "book:origen-john-preuschen-grc",
+  "work_id": "origen/commentary-on-john",
+  "work_title": "Commentary on John",
+  "author": "Origen",
+  "author_short": "Origen",
+  "age_id": "pre-nicaea",
+  "stream_id": "early-church",
+  "genre": "scripture-commentary",
+  "language": "grc",
+  "edition": "Erwin Preuschen, Origenes Werke IV, Leipzig, 1903",
+  "license": "CC-BY-SA-4.0",
+  "commentary_ref": "John",
+  "coverage_granularity": "book",
+  "record": "volume",
+  "kind": "volume",
+  "title": "Origen’s Commentary on John and catena fragments (Greek)",
+  "passages": 2999,
+  "source_revision": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+  "attribution": "Open Greek and Latin and First1KGreek, CC BY-SA 4.0."
+}

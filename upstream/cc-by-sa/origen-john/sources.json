@@ -1,0 +1,19 @@
+{
+  "revision": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+  "edition": "Erwin Preuschen, Origenes Werke IV, Leipzig, 1903",
+  "license": "CC-BY-SA-4.0",
+  "sources": [
+    {
+      "work": "tlg005",
+      "title": "Commentary on John",
+      "kind": "commentary",
+      "sha256": "1b6849ba6cf3e699db20813de17ae594de3be9b737a6edf08404a152325819ac"
+    },
+    {
+      "work": "tlg006",
+      "title": "Fragments of the Commentary on John from catenae",
+      "kind": "catena-fragments",
+      "sha256": "8b18b05884fe520e7b6d093429841d2dab1ce30a94fe1d672d399d5ab6238647"
+    }
+  ]
+}
