@@ -1,0 +1,52 @@
+[
+  {
+    "book": "Gen",
+    "ref": "Onkelos Genesis",
+    "url": "https://www.sefaria.org/api/v3/texts/Onkelos_Genesis?version=hebrew%7CTargum+Onkelos%2C+vocalized+according+to+the+Yemenite+Taj+&return_format=text_only",
+    "title": "Targum Onkelos, vocalized according to the Yemenite Taj ",
+    "sha256": "9f1a98d61d3a11f17ca377e33a70044c1e3abd6783b45fec63d4df3decdddbf8",
+    "chapters": 50,
+    "verses": 1533,
+    "blank": 0
+  },
+  {
+    "book": "Exod",
+    "ref": "Onkelos Exodus",
+    "url": "https://www.sefaria.org/api/v3/texts/Onkelos_Exodus?version=hebrew%7CTargum+Onkelos%2C+vocalized+according+to+the+Yemenite+Taj&return_format=text_only",
+    "title": "Targum Onkelos, vocalized according to the Yemenite Taj",
+    "sha256": "9dd976deee84363f5e633d341820188876b0d0c708971073ca355c6a785c6033",
+    "chapters": 40,
+    "verses": 1210,
+    "blank": 0
+  },
+  {
+    "book": "Lev",
+    "ref": "Onkelos Leviticus",
+    "url": "https://www.sefaria.org/api/v3/texts/Onkelos_Leviticus?version=hebrew%7CTargum+Onkelos%2C+vocalized+according+to+the+Yemenite+Taj&return_format=text_only",
+    "title": "Targum Onkelos, vocalized according to the Yemenite Taj",
+    "sha256": "5f2fc0f544e4a00da89fbc58b43425d2c0230c25205fc627ea3127854c46a996",
+    "chapters": 27,
+    "verses": 859,
+    "blank": 0
+  },
+  {
+    "book": "Num",
+    "ref": "Onkelos Numbers",
+    "url": "https://www.sefaria.org/api/v3/texts/Onkelos_Numbers?version=hebrew%7CTargum+Onkelos%2C+vocalized+according+to+the+Yemenite+Taj&return_format=text_only",
+    "title": "Targum Onkelos, vocalized according to the Yemenite Taj",
+    "sha256": "23cf97abd83116b48f499d62b4b24497eb31efa5a95b50c9be4e8cccf12128b1",
+    "chapters": 36,
+    "verses": 1288,
+    "blank": 0
+  },
+  {
+    "book": "Deut",
+    "ref": "Onkelos Deuteronomy",
+    "url": "https://www.sefaria.org/api/v3/texts/Onkelos_Deuteronomy?version=hebrew%7CTargum+Onkelos%2C+vocalized+according+to+the+Yemenite+Taj&return_format=text_only",
+    "title": "Targum Onkelos, vocalized according to the Yemenite Taj",
+    "sha256": "7e0cc74a9ce4447a7234f53391ca54e5d466956d6f7fb65094b887ec521a5061",
+    "chapters": 34,
+    "verses": 956,
+    "blank": 0
+  }
+]
