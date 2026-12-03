@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a03057",
+  "title": "Outlandish proverbs, selected by Mr. G.H.",
+  "author": "Herbert, George, 1593-1633.",
+  "author_short": "Herbert, George",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1633,
+  "date_end": 1633,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A03057 (1640)",
+  "translator": null,
+  "pub_year": 1640,
+  "author_death_year": 1633,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A03057/master/A03057.xml",
+  "records": 1027,
+  "death_year": 1633
+}

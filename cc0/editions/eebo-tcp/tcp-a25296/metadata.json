@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a25296",
+  "title": "Good counsell and advice to all the Friends of truth to be read throughout all their families by them whom the Lord hath called and is calling into his everlasting covenant / written from Amsterdam by William Ames.",
+  "author": "Ames, William, d. 1662.",
+  "author_short": "Ames, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1661,
+  "date_end": 1661,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A25296 (1661)",
+  "translator": null,
+  "pub_year": 1661,
+  "author_death_year": 1662,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A25296/master/A25296.xml",
+  "records": 31,
+  "death_year": 1662
+}

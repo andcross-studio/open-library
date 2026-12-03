@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a59685",
+  "title": "The sound beleever, or, A treatise of evangelicall conversion discovering the work of Christs spirit in reconciling of a sinner to God / by Tho. Shepard ...",
+  "author": "Shepard, Thomas, 1605-1649.",
+  "author_short": "Shepard, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1645,
+  "date_end": 1645,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A59685 (1645)",
+  "translator": null,
+  "pub_year": 1645,
+  "author_death_year": 1649,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A59685/master/A59685.xml",
+  "records": 733,
+  "death_year": 1649
+}

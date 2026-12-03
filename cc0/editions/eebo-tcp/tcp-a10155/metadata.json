@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a10155",
+  "title": "A faythfull and true pronosticatio[n] vpo[n] the yere .M.CCCCC.xlviii and parpetually after to the worldes ende gathered out of the prophecies and scriptures of god, by the experience and practise of his workes, very co[m]fortable for all Christen hertes deuyded into seuen chapters. And in the ende ye shal finde an almanack for euer, trtanslated newly out of hye Almayne into english by Myles Couerdale.; Faythfull and true pronostication upon the yere .M.CCCCC.xlviii.",
+  "author": "Coverdale, Miles, 1488-1568.",
+  "author_short": "Coverdale, Miles",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1547,
+  "date_end": 1547,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A10155 (1547)",
+  "translator": null,
+  "pub_year": 1547,
+  "author_death_year": 1568,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A10155/master/A10155.xml",
+  "records": 99,
+  "death_year": 1568
+}

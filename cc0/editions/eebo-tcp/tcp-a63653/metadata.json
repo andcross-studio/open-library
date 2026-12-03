@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a63653",
+  "title": "An apology for authorized and set forms of litvrgie against the pretence of the spirit 1. for ex tempore prayer : 2. formes of private composition.",
+  "author": "Taylor, Jeremy, 1613-1667.",
+  "author_short": "Taylor, Jeremy",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1649,
+  "date_end": 1649,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A63653 (1649)",
+  "translator": null,
+  "pub_year": 1649,
+  "author_death_year": 1667,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A63653/master/A63653.xml",
+  "records": 216,
+  "death_year": 1667
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19567",
+  "title": "The copy of certain lettres sent to the Quene, and also to doctour Martin and doctour Storye, by the most reuerende father in God, Thomas Cranmer Archebishop of Cantorburye from prison in Oxeforde: who (after long and most greuous strayt emprisoning and cruell handlyng) most constauntly and willingly suffred martirdome ther, for the true testimonie of Christ, in Marche. 1556",
+  "author": "Cranmer, Thomas, 1489-1556.",
+  "author_short": "Cranmer, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1556,
+  "date_end": 1556,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19567 (1556)",
+  "translator": null,
+  "pub_year": 1556,
+  "author_death_year": 1556,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19567/master/A19567.xml",
+  "records": 61,
+  "death_year": 1556
+}

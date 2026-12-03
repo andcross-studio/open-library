@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a03519",
+  "title": "Certayne sermons, or homelies appoynted by the kynges Maiestie, to be declared and redde, by all persones, vicars, or curates, euery Sondaye in their churches, where they haue cure. Anno 1547.; Certain sermons or homilies appointed to be read in churches. Book 1.",
+  "author": "Cranmer, Thomas, 1489-1556.",
+  "author_short": "Cranmer, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1547,
+  "date_end": 1547,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A03519 (1547)",
+  "translator": null,
+  "pub_year": 1547,
+  "author_death_year": 1556,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A03519/master/A03519.xml",
+  "records": 528,
+  "death_year": 1556
+}

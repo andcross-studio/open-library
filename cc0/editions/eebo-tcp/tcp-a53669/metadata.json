@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a53669",
+  "title": "A brief declaration and vindication of the doctrine of the Trinity as also of the person and satisfaction of Christ / accommodated to the capacity and use of such as may be in danger to be seduced, and the establishment of the truth by J. Owen.",
+  "author": "Owen, John, 1616-1683.",
+  "author_short": "Owen, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1669,
+  "date_end": 1669,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A53669 (1669)",
+  "translator": null,
+  "pub_year": 1669,
+  "author_death_year": 1683,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A53669/master/A53669.xml",
+  "records": 336,
+  "death_year": 1683
+}

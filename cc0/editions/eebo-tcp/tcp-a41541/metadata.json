@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a41541",
+  "title": "Of the Happiness of princes led by divine counsel a sermon occasioned by the death of that most excellent princess, our late sovereign, Queen Mary / by Thomas Goodwin.",
+  "author": "Goodwin, Thomas, 1650?-1716?",
+  "author_short": "Goodwin, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1695,
+  "date_end": 1695,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A41541 (1695)",
+  "translator": null,
+  "pub_year": 1695,
+  "author_death_year": 1716,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A41541/master/A41541.xml",
+  "records": 31,
+  "death_year": 1716
+}

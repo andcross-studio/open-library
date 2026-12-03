@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30572",
+  "title": "An exposition of the prophesie of Hosea begun in divers lectures vpon the first three chapters, at Michaels Cornhill, London / by Jer. Burroughes.",
+  "author": "Burroughs, Jeremiah, 1599-1646.",
+  "author_short": "Burroughs, Jeremiah",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1646,
+  "date_end": 1646,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30572 (1652)",
+  "translator": null,
+  "pub_year": 1652,
+  "author_death_year": 1646,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30572/master/A30572.xml",
+  "records": 3812,
+  "death_year": 1646
+}

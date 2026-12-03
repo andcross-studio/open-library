@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a53665",
+  "title": "Animadversions on a treatise intituled Fiat lux, or, A guide in differences of religion, between papist and Protestant, Presbyterian and independent by a Protestant.",
+  "author": "Owen, John, 1616-1683.",
+  "author_short": "Owen, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1662,
+  "date_end": 1662,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A53665 (1662)",
+  "translator": null,
+  "pub_year": 1662,
+  "author_death_year": 1683,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A53665/master/A53665.xml",
+  "records": 223,
+  "death_year": 1683
+}

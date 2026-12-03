@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a20631",
+  "title": "Devotions vpon emergent occasions and seuerall steps in my sicknes digested into I. Meditations vpon our humane condition, 2. Expostulations, and debatements with God, 3. Prayers, vpon the seuerall occasions, to Him / by Iohn Donne ...",
+  "author": "Donne, John, 1572-1631.",
+  "author_short": "Donne, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1624,
+  "date_end": 1624,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A20631 (1624)",
+  "translator": null,
+  "pub_year": 1624,
+  "author_death_year": 1631,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A20631/master/A20631.xml",
+  "records": 517,
+  "death_year": 1631
+}

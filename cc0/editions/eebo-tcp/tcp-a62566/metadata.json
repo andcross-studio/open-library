@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a62566",
+  "title": "The last sermon of his grace John late Lord Archbishop of Canterbury Preach'd before the King and Queen at White-Hall, February 25th, 1693/4/ Together with his Grace's sermon on Phil.3.20. For our conversation is in Heaven.",
+  "author": "Tillotson, John, 1630-1694.",
+  "author_short": "Tillotson, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1694,
+  "date_end": 1694,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A62566 (1695)",
+  "translator": null,
+  "pub_year": 1695,
+  "author_death_year": 1694,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A62566/master/A62566.xml",
+  "records": 150,
+  "death_year": 1694
+}

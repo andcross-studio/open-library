@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01902",
+  "title": "The returne of prayers A treatise wherein this case how to discerne Gods answers to our prayers is briefly resolved, with other observations vpon Psal. 85.8. concerning Gods speaking peace, &c. By Tho: Goodvvin. B.D.",
+  "author": "Goodwin, Thomas, 1600-1680.",
+  "author_short": "Goodwin, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1636,
+  "date_end": 1636,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01902 (1636)",
+  "translator": null,
+  "pub_year": 1636,
+  "author_death_year": 1680,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01902/master/A01902.xml",
+  "records": 358,
+  "death_year": 1680
+}

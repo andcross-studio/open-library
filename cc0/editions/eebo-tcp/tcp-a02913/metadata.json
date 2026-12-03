@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a02913",
+  "title": "Obiections: answered by way of dialogue wherein is proved by the Law of God: by the law of our land: and by his Maties many testimonies that no man ought to be persecuted for his religion, so he testifie his allegeance by the Oath, appointed by law.",
+  "author": "Helwys, Thomas, 1550?-1616?, attributed name. aut",
+  "author_short": "Helwys, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1615,
+  "date_end": 1615,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A02913 (1615)",
+  "translator": null,
+  "pub_year": 1615,
+  "author_death_year": 1616,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A02913/master/A02913.xml",
+  "records": 250,
+  "death_year": 1616
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a55382",
+  "title": "Evangelical worship is spiritual vvorship as it was discussed in a sermon preached before the Right Honourable the Lord Maior, at Pauls Church, Aug. 26. 1660. By Matthew Poole minister of the Gospel at Michael Quern in London.",
+  "author": "Poole, Matthew, 1624-1679.",
+  "author_short": "Poole, Matthew",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1660,
+  "date_end": 1660,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A55382 (1660)",
+  "translator": null,
+  "pub_year": 1660,
+  "author_death_year": 1679,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A55382/master/A55382.xml",
+  "records": 105,
+  "death_year": 1679
+}

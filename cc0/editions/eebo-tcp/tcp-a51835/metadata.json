@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a51835",
+  "title": "Catalogus variorum & insignium librorum instructissimæ bibliothecæ clarissimi doctissimiq; Viri Thomæ Manton, S.T.D. Quorum auctio habebitur Londini in in ædibus defuncti in vico regio prope Covent-Garden, Martis 25. Per Gulielmum Cooper, bibliopolam",
+  "author": "Manton, Thomas, 1620-1677.",
+  "author_short": "Manton, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1677,
+  "date_end": 1677,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A51835 (1678)",
+  "translator": null,
+  "pub_year": 1678,
+  "author_death_year": 1677,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A51835/master/A51835.xml",
+  "records": 2151,
+  "death_year": 1677
+}

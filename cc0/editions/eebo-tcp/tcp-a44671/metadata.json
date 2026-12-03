@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a44671",
+  "title": "The carnality of religious contention in two sermons preach'd at the merchant's lecture in Broadstreet / by John Howe ...",
+  "author": "Howe, John, 1630-1705.",
+  "author_short": "Howe, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1693,
+  "date_end": 1693,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A44671 (1693)",
+  "translator": null,
+  "pub_year": 1693,
+  "author_death_year": 1705,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A44671/master/A44671.xml",
+  "records": 73,
+  "death_year": 1705
+}

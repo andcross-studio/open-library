@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a03342",
+  "title": "CVIII lectures vpon the fourth of Iohn Preached at Ashby-Delazouch in Leicester-shire. By that late faithfull and worthy minister of Iesus Christ. Arthur Hildersam.; Lectures upon the fourth of John",
+  "author": "Hildersam, Arthur, 1563-1632.",
+  "author_short": "Hildersam, Arthur",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1632,
+  "date_end": 1632,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A03342 (1632)",
+  "translator": null,
+  "pub_year": 1632,
+  "author_death_year": 1632,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A03342/master/A03342.xml",
+  "records": 2765,
+  "death_year": 1632
+}

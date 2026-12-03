@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19466",
+  "title": "A confutacion of that treatise, which one Iohn Standish made agaynst the protestacion of D. Barnes in the yeare. M.D.XL. Wherin, the holy scriptures (peruerted and wrested in his sayd treatise) are restored to their owne true vnderstonding agayne by Myles Couerdale.",
+  "author": "Coverdale, Miles, 1488-1568.",
+  "author_short": "Coverdale, Miles",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1541,
+  "date_end": 1541,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19466 (1541)",
+  "translator": null,
+  "pub_year": 1541,
+  "author_death_year": 1568,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19466/master/A19466.xml",
+  "records": 997,
+  "death_year": 1568
+}

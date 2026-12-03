@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a20623",
+  "title": "Conclaue Ignati: siue Eius in nuperis inferni comitiis in thronisatio Vbi varia De Iesuitarum indole, de nouo inferno creando, de ecclesia lunatica institue[n]da, per satyram congesta sunt. Accessit et apologia pro Iesuitis. Omnia duobus angelis aduersariis, qui consistorio papali, & Collegio Sorbone præsident, dedicata.",
+  "author": "Donne, John, 1572-1631.",
+  "author_short": "Donne, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1611,
+  "date_end": 1611,
+  "century": 17,
+  "language": "la",
+  "is_original": true,
+  "edition": "EEBO-TCP A20623 (1611)",
+  "translator": null,
+  "pub_year": 1611,
+  "author_death_year": 1631,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A20623/master/A20623.xml",
+  "records": 65,
+  "death_year": 1631
+}

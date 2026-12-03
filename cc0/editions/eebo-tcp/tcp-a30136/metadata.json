@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30136",
+  "title": "A confession of my faith and a reason of my practice, or, With who, and who not, I can hold church-fellowship, or the communion of saints",
+  "author": "Bunyan, John, 1628-1688.",
+  "author_short": "Bunyan, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1672,
+  "date_end": 1672,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30136 (1672)",
+  "translator": null,
+  "pub_year": 1672,
+  "author_death_year": 1688,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30136/master/A30136.xml",
+  "records": 199,
+  "death_year": 1688
+}

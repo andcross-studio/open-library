@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14822",
+  "title": "The hekatompathia or Passionate centurie of loue diuided into two parts: whereof, the first expresseth the authors sufferance in loue: the latter, his long farewell to loue and all his tyrannie. Composed by Thomas Watson Gentleman; and published at the request of certaine gentlemen his very frendes.",
+  "author": "Watson, Thomas, 1557?-1592.",
+  "author_short": "Watson, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1582,
+  "date_end": 1582,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14822 (1582)",
+  "translator": null,
+  "pub_year": 1582,
+  "author_death_year": 1592,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14822/master/A14822.xml",
+  "records": 2230,
+  "death_year": 1592
+}

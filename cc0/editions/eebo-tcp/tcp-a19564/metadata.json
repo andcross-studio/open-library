@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19564",
+  "title": "Catechismus, that is to say, a shorte instruction into Christian religion for the synguler commoditie and profyte of childre[n] and yong people. Set forth by the mooste reuerende father in God Thomas Archbyshop of Canterbury, primate of all England and Metropolitane",
+  "author": "Cranmer, Thomas, 1489-1556.",
+  "author_short": "Cranmer, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1548,
+  "date_end": 1548,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19564 (1548)",
+  "translator": null,
+  "pub_year": 1548,
+  "author_death_year": 1556,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19564/master/A19564.xml",
+  "records": 411,
+  "death_year": 1556
+}

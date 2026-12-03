@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a12171",
+  "title": "The bruised reede, and smoaking flax Some sermons contracted out of the 12. of Matth. 20. At the desire, and for the good of weaker Christians. By R. Sibbes. D.D.",
+  "author": "Sibbes, Richard, 1577-1635.",
+  "author_short": "Sibbes, Richard",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1630,
+  "date_end": 1630,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A12171 (1630)",
+  "translator": null,
+  "pub_year": 1630,
+  "author_death_year": 1635,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A12171/master/A12171.xml",
+  "records": 609,
+  "death_year": 1635
+}

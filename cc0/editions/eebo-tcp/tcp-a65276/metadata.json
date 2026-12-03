@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a65276",
+  "title": "Autarkeia, or, The art of divine contentment by Thomas Watson.",
+  "author": "Watson, Thomas, d. 1686.",
+  "author_short": "Watson, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1654,
+  "date_end": 1654,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A65276 (1654)",
+  "translator": null,
+  "pub_year": 1654,
+  "author_death_year": 1686,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A65276/master/A65276.xml",
+  "records": 1114,
+  "death_year": 1686
+}

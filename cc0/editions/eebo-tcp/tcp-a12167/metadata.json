@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a12167",
+  "title": "Bovvels opened, or, A discovery of the neere and deere love, union and communion betwixt Christ and the Church, and consequently betwixt Him and every beleeving soule Delivered in divers sermons on the fourth fifth and sixt chapters of the Canticles. By that reverend and faithfull minister of the Word, Doctor Sibs, late preacher unto the honourable societie of Grayes Inne, and Master of Katharine Hall in Cambridge. Being in part finished by his owne pen in his life time, and the rest of them perused and corrected by those whom he intrusted with the publishing of his works.",
+  "author": "Sibbes, Richard, 1577-1635.",
+  "author_short": "Sibbes, Richard",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1635,
+  "date_end": 1635,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A12167 (1639)",
+  "translator": null,
+  "pub_year": 1639,
+  "author_death_year": 1635,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A12167/master/A12167.xml",
+  "records": 2593,
+  "death_year": 1635
+}

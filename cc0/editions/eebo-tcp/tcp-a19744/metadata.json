@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19744",
+  "title": "Concio habita coram serenissimo, Iacobo, Angliæ, Scotiæ, Franciæ et Hyberniæ Rege, fidei Defensore, &c. Apud curiam Hamptoniensem. De Iure ac potestate conuocandorum cœtuum Die Dominico 28. Septemb. Anno 1606. per D. Doctorem Andrews, Episcopum Chichestrensem Latinitate donata.; Sermon preached before the Kings Majestie, at Hampton Court, concerning the right of calling assemblies. Latin",
+  "author": "Andrewes, Lancelot, 1555-1626.",
+  "author_short": "Andrewes, Lancelot",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1608,
+  "date_end": 1608,
+  "century": 17,
+  "language": "la",
+  "is_original": true,
+  "edition": "EEBO-TCP A19744 (1608)",
+  "translator": null,
+  "pub_year": 1608,
+  "author_death_year": 1626,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19744/master/A19744.xml",
+  "records": 261,
+  "death_year": 1626
+}

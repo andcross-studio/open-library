@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a09950",
+  "title": "The breast-plate of faith and love. A treatise, wherein the ground and exercise of faith and love, as they are set upon Christ their object, and as they are expressed in good workes, is explained. / Delivered in 18 sermons upon three severall texts, by the late faithfull and worthy minister of Iesus Christ, Iohn Preston, Dr. in Divinity, chaplaine in ordinary to his Maiesty, Master of Emmanuel Colledge in Cambridge, and sometimes preacher of Lincolnes Inne.",
+  "author": "Preston, John, 1587-1628.",
+  "author_short": "Preston, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1628,
+  "date_end": 1628,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A09950 (1630)",
+  "translator": null,
+  "pub_year": 1630,
+  "author_death_year": 1628,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A09950/master/A09950.xml",
+  "records": 2021,
+  "death_year": 1628
+}

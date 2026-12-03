@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30127",
+  "title": "A case of conscience resolved viz. whether, where a church of Christ is situate, it is the duty of the women of that congregation, ordinarily, and by appointment, to separate themselves from their brethren, and so to assemble together to perform some parts of divine worship, as prayer, &c. without their men? : And the arguments made use of for that practice examined / by John Bunyan.",
+  "author": "Bunyan, John, 1628-1688.",
+  "author_short": "Bunyan, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1683,
+  "date_end": 1683,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30127 (1683)",
+  "translator": null,
+  "pub_year": 1683,
+  "author_death_year": 1688,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30127/master/A30127.xml",
+  "records": 204,
+  "death_year": 1688
+}

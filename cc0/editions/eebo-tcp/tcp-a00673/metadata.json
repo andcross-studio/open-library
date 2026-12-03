@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a00673",
+  "title": "The supplicacion: that the nobles and comons of Osteryke made lately by their messaungers, vnto kyng Ferdinandus, in the cause of the Christen religion Item. The kynges answere to the same. Vvherpon foloweth the wordes that the messaungers spake vnto the kyng agayne at their departing.",
+  "author": "Coverdale, Miles, 1488-1568.",
+  "author_short": "Coverdale, Miles",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1542,
+  "date_end": 1542,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A00673 (1542)",
+  "translator": null,
+  "pub_year": 1542,
+  "author_death_year": 1568,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A00673/master/A00673.xml",
+  "records": 21,
+  "death_year": 1568
+}

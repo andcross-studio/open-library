@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a57276",
+  "title": "An account of a disputation at Oxford, anno dom. 1554 with A treatise of the Blessed Sacrament / both written by Bishop Ridley, martyr ; to which is added a letter written by Mr. John Bradford, never before printed all taken out of an orig[i]nal manuscript.",
+  "author": "Ridley, Nicholas, 1500?-1555.",
+  "author_short": "Ridley, Nicholas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A57276 (1688)",
+  "translator": null,
+  "pub_year": 1688,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A57276/master/A57276.xml",
+  "records": 222,
+  "death_year": 1555
+}

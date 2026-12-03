@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30574",
+  "title": "An exposition with practical observations continued upon the eighth, ninth, & tenth chapters of the prophesy of Hosea being first delivered in several lectures at Michaels Cornhil, London / by Jeremiah Burroughs ; being the seventh book published by Thomas Goodwin ... [et al.]",
+  "author": "Burroughs, Jeremiah, 1599-1646.",
+  "author_short": "Burroughs, Jeremiah",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1646,
+  "date_end": 1646,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30574 (1650)",
+  "translator": null,
+  "pub_year": 1650,
+  "author_death_year": 1646,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30574/master/A30574.xml",
+  "records": 3297,
+  "death_year": 1646
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a02517",
+  "title": "The best bargaine A sermon preached to the Court at Theobalds. on Sunday, Sept. 21. 1623. By Ios. Hall D.D.",
+  "author": "Hall, Joseph, 1574-1656.",
+  "author_short": "Hall, Joseph",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1623,
+  "date_end": 1623,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A02517 (1623)",
+  "translator": null,
+  "pub_year": 1623,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A02517/master/A02517.xml",
+  "records": 19,
+  "death_year": 1656
+}

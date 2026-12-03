@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a02914",
+  "title": "A short and plaine proofe by the word, and workes off God, that Gods decree is not the cause off anye mans sinne or condemnation And that all men are redeamed by Christ. As also. That no infants are condemned.",
+  "author": "Helwys, Thomas, 1550?-1616?",
+  "author_short": "Helwys, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1611,
+  "date_end": 1611,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A02914 (1611)",
+  "translator": null,
+  "pub_year": 1611,
+  "author_death_year": 1616,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A02914/master/A02914.xml",
+  "records": 49,
+  "death_year": 1616
+}

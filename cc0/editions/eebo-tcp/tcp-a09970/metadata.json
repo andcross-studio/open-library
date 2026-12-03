@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a09970",
+  "title": "The golden scepter held forth to the humble VVith the Churches dignitie by her marriage. And the Churches dutie in her carriage. In three treatises. The former delivered in sundry sermons in Cambridge, for the weekely fasts, 1625. The two latter in Lincolnes Inne. By the late learned and reverend divine, Iohn Preston, Dr. in Divinity, chaplaine in ordinary to His Maiesty, Mr. of Emanuel Colledge in Cambridge, and somtime preacher at Lincolnes Inne.",
+  "author": "Preston, John, 1587-1628.",
+  "author_short": "Preston, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1628,
+  "date_end": 1628,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A09970 (1638)",
+  "translator": null,
+  "pub_year": 1638,
+  "author_death_year": 1628,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A09970/master/A09970.xml",
+  "records": 1337,
+  "death_year": 1628
+}

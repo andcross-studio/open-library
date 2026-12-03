@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14813",
+  "title": "Twoo notable sermons made the thirde and fyfte Fridayes in Lent last past, before the Quenes highnes, concernynge the reall presence of Christes body and bloude in the blessed Sacrament: & also the Masse, which is the sacrifice of the newe Testament. / By Thomas Watson, Doctor of Diuinitie..",
+  "author": "Watson, Thomas, 1513-1584.",
+  "author_short": "Watson, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1554,
+  "date_end": 1554,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14813 (1554)",
+  "translator": null,
+  "pub_year": 1554,
+  "author_death_year": 1584,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14813/master/A14813.xml",
+  "records": 715,
+  "death_year": 1584
+}

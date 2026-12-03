@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01979",
+  "title": "The vvhole-armor of God: or A Christians spiritual furniture, to keepe him safe from all the assaults of Satan First preached, and now the second time published and enlarged for the good of all such as well vse it:whereunto is also added a treatise of the sinne against the Holy Ghost. By VVilliam Gouge B.D. and preacher of Gods Word in Blacke Fryers London. ...; Panoplia tou Theou",
+  "author": "Gouge, William, 1578-1653.",
+  "author_short": "Gouge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1619,
+  "date_end": 1619,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01979 (1619)",
+  "translator": null,
+  "pub_year": 1619,
+  "author_death_year": 1653,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01979/master/A01979.xml",
+  "records": 7081,
+  "death_year": 1653
+}

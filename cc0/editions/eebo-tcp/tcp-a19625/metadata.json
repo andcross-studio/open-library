@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19625",
+  "title": "XCVI. sermons by the Right Honorable and Reverend Father in God, Lancelot Andrevves, late Lord Bishop of Winchester. Published by His Majesties speciall command",
+  "author": "Andrewes, Lancelot, 1555-1626.",
+  "author_short": "Andrewes, Lancelot",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1626,
+  "date_end": 1626,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19625 (1629)",
+  "translator": null,
+  "pub_year": 1629,
+  "author_death_year": 1626,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19625/master/A19625.xml",
+  "records": 15331,
+  "death_year": 1626
+}

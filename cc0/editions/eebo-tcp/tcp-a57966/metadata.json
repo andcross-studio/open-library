@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a57966",
+  "title": "The covenant of life opened, or, A treatise of the covenant of grace containing something of the nature of the covenant of works, the soveraignty of God, the extent of the death of Christ ... the covenant of grace ... of surety or redemption between the by Samuel Rutherford ...",
+  "author": "Rutherford, Samuel, 1600?-1661.",
+  "author_short": "Rutherford, Samuel",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1655,
+  "date_end": 1655,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A57966 (1655)",
+  "translator": null,
+  "pub_year": 1655,
+  "author_death_year": 1661,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A57966/master/A57966.xml",
+  "records": 1475,
+  "death_year": 1661
+}

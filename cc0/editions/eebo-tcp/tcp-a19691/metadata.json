@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19691",
+  "title": "A sermon preached at White-hall, on Easter day the 16. of April. 1620. By the Bishop of Winchester",
+  "author": "Andrewes, Lancelot, 1555-1626.",
+  "author_short": "Andrewes, Lancelot",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1620,
+  "date_end": 1620,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19691 (1620)",
+  "translator": null,
+  "pub_year": 1620,
+  "author_death_year": 1626,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19691/master/A19691.xml",
+  "records": 168,
+  "death_year": 1626
+}

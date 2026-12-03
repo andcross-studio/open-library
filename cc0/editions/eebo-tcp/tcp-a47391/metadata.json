@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a47391",
+  "title": "The ax laid to the root, or, One blow more at the foundation of infant baptism, and church-membership. Part I containing an exposition of that metaphorical text of Holy Scripture, Mat. 3. 10. : being the substance of two sermons lately preached, with some additions, wherein is shewed that God made a two-fold covenant with Abraham, and that circumcision appertained not to the covenant of grace, but to the legal and external covenant God made with Abraham's natural seed, as such : together with an answer to Mr. John Flavel's last grand arguments in his Vindiciarum Vindex, in his last reply to Mr. Philip Cary, also to Mr. Rothwell's Pædo-baptisms vindicatur, as to what seems most material / by Benjamin Keach ...",
+  "author": "Keach, Benjamin, 1640-1704.",
+  "author_short": "Keach, Benjamin",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1693,
+  "date_end": 1693,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A47391 (1693)",
+  "translator": null,
+  "pub_year": 1693,
+  "author_death_year": 1704,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A47391/master/A47391.xml",
+  "records": 200,
+  "death_year": 1704
+}

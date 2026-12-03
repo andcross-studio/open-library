@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a51833",
+  "title": "Advice to mourners under the loss of dear relations in a funeral sermon long since preach'd / by the late Reverand Dr. Thomas Manton ... And now occasionally published on the much lamented death of Mrs. Ann Terry, who died the 9th of November, 1693. With a short account of some passages of her life, and papers left under her own hand.",
+  "author": "Manton, Thomas, 1620-1677.",
+  "author_short": "Manton, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1677,
+  "date_end": 1677,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A51833 (1694)",
+  "translator": null,
+  "pub_year": 1694,
+  "author_death_year": 1677,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A51833/master/A51833.xml",
+  "records": 123,
+  "death_year": 1677
+}

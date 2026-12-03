@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a69545",
+  "title": "The diocesans tryall wherein all the sinnewes of Doctor Dovvnhams defence are brought into three heads, and orderly dissolved / by M. Paul Baynes ; published by Dr. William Amis ...",
+  "author": "Baynes, Paul, d. 1617.",
+  "author_short": "Baynes, Paul",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1617,
+  "date_end": 1617,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A69545 (1641)",
+  "translator": null,
+  "pub_year": 1641,
+  "author_death_year": 1617,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A69545/master/A69545.xml",
+  "records": 241,
+  "death_year": 1617
+}

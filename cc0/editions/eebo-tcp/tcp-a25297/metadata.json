@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a25297",
+  "title": "The light upon the candlestick serving for observation of the principal things in the book called, The mysteries of the kingdom of God, &c., against several professors / treated of, and written by Will. Ames ; printed in Low-Dutch for the author, 1662, and translated into English by B.F.; Lucerna super candelabrum. English.",
+  "author": "Ames, William, d. 1662.",
+  "author_short": "Ames, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1662,
+  "date_end": 1662,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A25297 (1663)",
+  "translator": null,
+  "pub_year": 1663,
+  "author_death_year": 1662,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A25297/master/A25297.xml",
+  "records": 58,
+  "death_year": 1662
+}

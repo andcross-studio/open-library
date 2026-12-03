@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a03056",
+  "title": "Oratio quâ auspicatissimum serenissimi principis Caroli, reditum ex Hispanijs celebrauit Georgius Herbert Academiæ Cantabrigiensis orator",
+  "author": "Herbert, George, 1593-1633.",
+  "author_short": "Herbert, George",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1623,
+  "date_end": 1623,
+  "century": 17,
+  "language": "la",
+  "is_original": true,
+  "edition": "EEBO-TCP A03056 (1623)",
+  "translator": null,
+  "pub_year": 1623,
+  "author_death_year": 1633,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A03056/master/A03056.xml",
+  "records": 18,
+  "death_year": 1633
+}

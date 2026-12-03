@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14241",
+  "title": "A speech delivered in the castle-chamber at Dublin, the XXII. of November, anno 1622 At the censuring of certaine officers, who refused to take the Oath of Supremacie. By Iames Bishop of Meath.",
+  "author": "Ussher, James, 1581-1656.",
+  "author_short": "Ussher, James",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1631,
+  "date_end": 1631,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14241 (1631)",
+  "translator": null,
+  "pub_year": 1631,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14241/master/A14241.xml",
+  "records": 30,
+  "death_year": 1656
+}

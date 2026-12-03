@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a12168",
+  "title": "A breathing after God. Or a Christians desire of Gods presence. By the late reverent and worthy divine Richard Sibs, Doctor in Divinity, master of Katherine Hall in Cambridge, and sometime preacher of Graies-Inne",
+  "author": "Sibbes, Richard, 1577-1635.",
+  "author_short": "Sibbes, Richard",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1635,
+  "date_end": 1635,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A12168 (1639)",
+  "translator": null,
+  "pub_year": 1639,
+  "author_death_year": 1635,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A12168/master/A12168.xml",
+  "records": 172,
+  "death_year": 1635
+}

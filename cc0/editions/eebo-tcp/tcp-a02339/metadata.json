@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a02339",
+  "title": "Two guides to a good life The genealogy of vertue and the nathomy of sinne. Liuely displaying the worth of one, and the vanity of the other.; Anathomie of sinne.",
+  "author": "Hall, Joseph, 1574-1656, attributed name.",
+  "author_short": "Hall, Joseph",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1604,
+  "date_end": 1604,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A02339 (1604)",
+  "translator": null,
+  "pub_year": 1604,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A02339/master/A02339.xml",
+  "records": 796,
+  "death_year": 1656
+}

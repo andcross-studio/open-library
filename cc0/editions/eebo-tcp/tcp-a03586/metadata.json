@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a03586",
+  "title": "A learned discourse of iustification, workes, and how the foundation of faith is overthrowne. By Richard Hooker, sometimes fellow of Corpus Christi College in Oxford",
+  "author": "Hooker, Richard, 1553 or 4-1600.",
+  "author_short": "Hooker, Richard",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1600,
+  "date_end": 1600,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A03586 (1612)",
+  "translator": null,
+  "pub_year": 1612,
+  "author_death_year": 1600,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A03586/master/A03586.xml",
+  "records": 155,
+  "death_year": 1600
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01136",
+  "title": "A sermon preached at the christening of a certaine Iew at London by Iohn Foxe. Conteining an exposition of the xi. chapter of S. Paul to the Romanes. Translated out of Latine into English by Iames Bell.; De oliva evangelica. Concio, in baptismo Judæi. English",
+  "author": "Foxe, John, 1516-1587.",
+  "author_short": "Foxe, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1578,
+  "date_end": 1578,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01136 (1578)",
+  "translator": null,
+  "pub_year": 1578,
+  "author_death_year": 1587,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01136/master/A01136.xml",
+  "records": 388,
+  "death_year": 1587
+}

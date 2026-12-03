@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a43769",
+  "title": "The canticles, or Song of Solomon paraphrased and explained by divers others texts of Scriptures, very useful / by ... Mr. Arthur Hildersham ... ; as also the same, together with the two songs of Moses, and the song of Deborah, collected into meeter.",
+  "author": "Hildersam, Arthur, 1563-1632.",
+  "author_short": "Hildersam, Arthur",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1632,
+  "date_end": 1632,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A43769 (1672)",
+  "translator": null,
+  "pub_year": 1672,
+  "author_death_year": 1632,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A43769/master/A43769.xml",
+  "records": 1455,
+  "death_year": 1632
+}

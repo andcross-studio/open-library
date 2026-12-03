@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a59665",
+  "title": "The parable of the ten virgins opened & applied being the substance of divers sermons on Matth. 25, I-13 wherein the difference between the sincere Christian and the ... hypocrite ... are clearly discovered ... / by Thomas Shephard ; now published from the authours own notes ... by Jonathan Mitchell ... Tho. Shephard, son to the reverend author ...",
+  "author": "Shepard, Thomas, 1605-1649.",
+  "author_short": "Shepard, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1649,
+  "date_end": 1649,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A59665 (1660)",
+  "translator": null,
+  "pub_year": 1660,
+  "author_death_year": 1649,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A59665/master/A59665.xml",
+  "records": 3634,
+  "death_year": 1649
+}

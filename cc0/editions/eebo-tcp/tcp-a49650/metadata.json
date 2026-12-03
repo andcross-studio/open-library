@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a49650",
+  "title": "The last speech, and confession of the whore of Babylon, at her place of execution, on the fifth of November last whereunto is added, the famous story of the Bell, used by the Irish papists, taken out of the Bishop of Down and Conner's epistle to his perswasive against popery.",
+  "author": "Taylor, Jeremy, 1613-1667. Dissuasive from popery.",
+  "author_short": "Taylor, Jeremy",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1667,
+  "date_end": 1667,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A49650 (1673)",
+  "translator": null,
+  "pub_year": 1673,
+  "author_death_year": 1667,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A49650/master/A49650.xml",
+  "records": 13,
+  "death_year": 1667
+}

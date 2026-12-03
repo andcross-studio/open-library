@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a39663",
+  "title": "The fountain of life opened, or, A display of Christ in his essential and mediatorial glory wherein the impetration of our redemption by Jesus Christ is orderly unfolded as it was begun, carryed on, and finished by his covenant-transaction, mysterious incarnation, solemn call and dedication ... / by John Flavell ...",
+  "author": "Flavel, John, 1630?-1691.",
+  "author_short": "Flavel, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1673,
+  "date_end": 1673,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A39663 (1673)",
+  "translator": null,
+  "pub_year": 1673,
+  "author_death_year": 1691,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A39663/master/A39663.xml",
+  "records": 3107,
+  "death_year": 1691
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a20628",
+  "title": "Deaths duell, or, A consolation to the soule, against the dying life, and liuing death of the body Deliuered in a sermon at White Hall, before the Kings Maiesty, in the beginning of Lent, 1630. By that late learned and reuerend diuine, Iohn Donne, Dr. in Diuinity, & Deane of S. Pauls, London. Being his last sermon, and called by his Maiesties houshold the doctors owne funerall sermon.",
+  "author": "Donne, John, 1572-1631.",
+  "author_short": "Donne, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1631,
+  "date_end": 1631,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A20628 (1632)",
+  "translator": null,
+  "pub_year": 1632,
+  "author_death_year": 1631,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A20628/master/A20628.xml",
+  "records": 139,
+  "death_year": 1631
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a34663",
+  "title": "A brief exposition of the whole book of Canticles, or Song of Solomon lively describing the estate of the church in all the ages thereof, both Jewish and Christian, to this day ... / written by that learned and godly divine, John Cotton ...",
+  "author": "Cotton, John, 1584-1652.",
+  "author_short": "Cotton, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1642,
+  "date_end": 1642,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A34663 (1642)",
+  "translator": null,
+  "pub_year": 1642,
+  "author_death_year": 1652,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A34663/master/A34663.xml",
+  "records": 2033,
+  "death_year": 1652
+}

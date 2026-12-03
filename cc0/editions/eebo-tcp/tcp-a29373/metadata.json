@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a29373",
+  "title": "A sermon preached unto the voluntiers of the city of Norwich and also to the voluntiers of Great Yarmovth in Norfolke by William Bridge ...",
+  "author": "Bridge, William, 1600?-1670.",
+  "author_short": "Bridge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1642,
+  "date_end": 1642,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A29373 (1642)",
+  "translator": null,
+  "pub_year": 1642,
+  "author_death_year": 1670,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A29373/master/A29373.xml",
+  "records": 65,
+  "death_year": 1670
+}

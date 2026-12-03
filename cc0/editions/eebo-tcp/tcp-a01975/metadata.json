@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01975",
+  "title": "A guide to goe to God: or, An explanation of the perfect patterne of prayer, the Lords prayer. By William Gouge, B. in D. and minister of Gods Word in Black-Friers London",
+  "author": "Gouge, William, 1578-1653.",
+  "author_short": "Gouge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1626,
+  "date_end": 1626,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01975 (1626)",
+  "translator": null,
+  "pub_year": 1626,
+  "author_death_year": 1653,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01975/master/A01975.xml",
+  "records": 5525,
+  "death_year": 1653
+}

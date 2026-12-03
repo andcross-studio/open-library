@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19541",
+  "title": "The copie of a sermon preached on good Friday last before the Kings Maiestie, by D. Andrevves Deane of Westminster. 6. April 1604",
+  "author": "Andrewes, Lancelot, 1555-1626.",
+  "author_short": "Andrewes, Lancelot",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1604,
+  "date_end": 1604,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19541 (1604)",
+  "translator": null,
+  "pub_year": 1604,
+  "author_death_year": 1626,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19541/master/A19541.xml",
+  "records": 172,
+  "death_year": 1626
+}

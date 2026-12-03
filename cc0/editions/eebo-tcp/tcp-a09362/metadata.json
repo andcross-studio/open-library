@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a09362",
+  "title": "A case of conscience the greatest taht [sic] euer was, how a man may know, whether he be the son of God or no. Resolued by the vvord of God. Whereunto is added a briefe discourse, taken out of Hier. Zanchius.",
+  "author": "Perkins, William, 1558-1602.",
+  "author_short": "Perkins, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1592,
+  "date_end": 1592,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A09362 (1592)",
+  "translator": null,
+  "pub_year": 1592,
+  "author_death_year": 1602,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A09362/master/A09362.xml",
+  "records": 285,
+  "death_year": 1602
+}

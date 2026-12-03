@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a16573",
+  "title": "The complaynt of veritie, made by Iohn Bradford. An exhortacion of Mathewe Rogers, vnto his children. The complaynt of Raufe Allerton and others, being prisoners in Lolers tower, & wrytten with their bloud, how god was their comforte. A songe of Caine and Abell. The saieng of maister Houper, that he wrote the night before he suffered, vppon a wall with a cole, in the newe In, at Gloceter, and his saiyng at his deathe",
+  "author": "Bradford, John, 1510?-1555.",
+  "author_short": "Bradford, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A16573 (1559)",
+  "translator": null,
+  "pub_year": 1559,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A16573/master/A16573.xml",
+  "records": 795,
+  "death_year": 1555
+}

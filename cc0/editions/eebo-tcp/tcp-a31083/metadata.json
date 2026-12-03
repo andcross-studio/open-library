@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a31083",
+  "title": "A sermon upon the passion of Our Blessed Saviour preached at Guild-Hall Chappel on Good Friday, the 13th day of April, 1677 / by Isaac Barrow ...",
+  "author": "Barrow, Isaac, 1630-1677.",
+  "author_short": "Barrow, Isaac",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1677,
+  "date_end": 1677,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A31083 (1677)",
+  "translator": null,
+  "pub_year": 1677,
+  "author_death_year": 1677,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A31083/master/A31083.xml",
+  "records": 270,
+  "death_year": 1677
+}

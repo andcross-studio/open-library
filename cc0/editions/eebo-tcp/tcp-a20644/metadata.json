@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a20644",
+  "title": "Iuuenilia or Certaine paradoxes and problemes, written by I. Donne",
+  "author": "Donne, John, 1572-1631.",
+  "author_short": "Donne, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1631,
+  "date_end": 1631,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A20644 (1633)",
+  "translator": null,
+  "pub_year": 1633,
+  "author_death_year": 1631,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A20644/master/A20644.xml",
+  "records": 48,
+  "death_year": 1631
+}

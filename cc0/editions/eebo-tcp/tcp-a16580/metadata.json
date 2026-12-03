@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a16580",
+  "title": "Godlie meditations vpon the Lordes prayer, the beleefe, and ten commaundementes with other comfortable meditations, praiers and exercises. Whereunto is annexed a defence of the doctrine of gods eternall election and predestination, gathered by the constant martyr of God Iohn Bradford in the tyme of his imprisonment. The contentes wherof appeare in the page nexte folovvyng.; Godlie meditations upon the Lordes prayer, the beleefe, and ten commaundementes.",
+  "author": "Bradford, John, 1510?-1555.",
+  "author_short": "Bradford, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A16580 (1562)",
+  "translator": null,
+  "pub_year": 1562,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A16580/master/A16580.xml",
+  "records": 482,
+  "death_year": 1555
+}

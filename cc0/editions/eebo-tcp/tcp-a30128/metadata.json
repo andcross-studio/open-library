@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30128",
+  "title": "Christian behaviour, or, The fruits of true Christianity shewing the ground from whence they flow in their godlike order in the duty of relations, as husbands, wives, parents, children, masters, servants &c. : with a word of direction to all backsliders / by John Bunyan.",
+  "author": "Bunyan, John, 1628-1688.",
+  "author_short": "Bunyan, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1663,
+  "date_end": 1663,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30128 (1663)",
+  "translator": null,
+  "pub_year": 1663,
+  "author_death_year": 1688,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30128/master/A30128.xml",
+  "records": 776,
+  "death_year": 1688
+}

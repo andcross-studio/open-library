@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a42758",
+  "title": "An assertion of the government of the Church of Scotland in the points of ruling-elders and of the authority of presbyteries and synods with a postscript in answer to a treatise lately published against presbyteriall government.",
+  "author": "Gillespie, George, 1613-1648.",
+  "author_short": "Gillespie, George",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1641,
+  "date_end": 1641,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A42758 (1641)",
+  "translator": null,
+  "pub_year": 1641,
+  "author_death_year": 1648,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A42758/master/A42758.xml",
+  "records": 502,
+  "death_year": 1648
+}

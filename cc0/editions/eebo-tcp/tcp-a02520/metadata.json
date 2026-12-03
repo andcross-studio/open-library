@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a02520",
+  "title": "Christian moderation In two books. By Jos: Exon.",
+  "author": "Hall, Joseph, 1574-1656.",
+  "author_short": "Hall, Joseph",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1640,
+  "date_end": 1640,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A02520 (1640)",
+  "translator": null,
+  "pub_year": 1640,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A02520/master/A02520.xml",
+  "records": 547,
+  "death_year": 1656
+}

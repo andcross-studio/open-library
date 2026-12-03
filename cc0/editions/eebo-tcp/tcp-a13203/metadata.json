@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a13203",
+  "title": "[The Pentateuch]; Bible. O.T. Pentateuch. English. Tyndale. 1530.",
+  "author": "Tyndale, William, d. 1536.",
+  "author_short": "Tyndale, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1530,
+  "date_end": 1530,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A13203 (1530)",
+  "translator": null,
+  "pub_year": 1530,
+  "author_death_year": 1536,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A13203/master/A13203.xml",
+  "records": 2179,
+  "death_year": 1536
+}

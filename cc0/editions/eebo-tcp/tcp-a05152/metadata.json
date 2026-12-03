@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a05152",
+  "title": "The sermon that the reuerende father in Christ, Hugh Latimer, Byshop of Worcester, made to the clergie, in the co[n]uocatio[n], before the Parlyament began, the 9. day of June, the 28. yere of the reigne of Our Souerayne Lorde Kyng Henry the VIII nowe translated out of Latyne into Englyshe ; to the inte[n]t, that thing is well said to a fewe, may be vnderstande of many, and do good to al the[m] that desyre to be better.",
+  "author": "Latimer, Hugh, 1485?-1555.",
+  "author_short": "Latimer, Hugh",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1537,
+  "date_end": 1537,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A05152 (1537)",
+  "translator": null,
+  "pub_year": 1537,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A05152/master/A05152.xml",
+  "records": 75,
+  "death_year": 1555
+}

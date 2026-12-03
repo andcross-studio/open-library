@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01982",
+  "title": "A short catechisme wherein are briefely laid downe the fundamentall principles of Christian religion. Needfull to be knowne of all such as come to the Lords Table. Whereunto is added morning and euening prayer for a family.",
+  "author": "Gouge, William, 1578-1653.",
+  "author_short": "Gouge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1616,
+  "date_end": 1616,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01982 (1616)",
+  "translator": null,
+  "pub_year": 1616,
+  "author_death_year": 1653,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01982/master/A01982.xml",
+  "records": 597,
+  "death_year": 1653
+}

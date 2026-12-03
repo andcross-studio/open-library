@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a02522",
+  "title": "A common apologie of the Church of England against the vniust challenges of the ouer-iust sect, commonly called Brownists. Wherein the grounds and defences, of the separation are largely discussed: occasioned, by a late pamphlet published vnder the name, of an answer to a censorious epistle, which the reader shall finde in the margent. By I.H.",
+  "author": "Hall, Joseph, 1574-1656.",
+  "author_short": "Hall, Joseph",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1610,
+  "date_end": 1610,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A02522 (1610)",
+  "translator": null,
+  "pub_year": 1610,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A02522/master/A02522.xml",
+  "records": 735,
+  "death_year": 1656
+}

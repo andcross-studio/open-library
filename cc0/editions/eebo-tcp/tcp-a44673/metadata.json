@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a44673",
+  "title": "A discourse concerning the Redeemer's dominion over the invisible world, and the entrance thereinto by death some part whereof was preached on occasion of the death of John Hoghton Esq, eldest son of Sir Charles Hoghton of Hoghton-Tower in the county of Lancaster, Baronet / by John Howe ...",
+  "author": "Howe, John, 1630-1705.",
+  "author_short": "Howe, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1699,
+  "date_end": 1699,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A44673 (1699)",
+  "translator": null,
+  "pub_year": 1699,
+  "author_death_year": 1705,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A44673/master/A44673.xml",
+  "records": 251,
+  "death_year": 1705
+}

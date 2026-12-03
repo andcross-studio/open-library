@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a40366",
+  "title": "Christus triumphans comoedia apocalyptica / autore Joanne Foxo ; edita est olim Basileae, anno 1556 ; Nunc denuo edita ... Editore T. C. Sidn. collegii, A. M.",
+  "author": "Foxe, John, 1516-1587.",
+  "author_short": "Foxe, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1587,
+  "date_end": 1587,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A40366 (1672)",
+  "translator": null,
+  "pub_year": 1672,
+  "author_death_year": 1587,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A40366/master/A40366.xml",
+  "records": 2085,
+  "death_year": 1587
+}

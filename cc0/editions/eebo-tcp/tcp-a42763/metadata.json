@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a42763",
+  "title": "CXI propositions concerning the ministerie and government of the Church",
+  "author": "Gillespie, George, 1613-1648.",
+  "author_short": "Gillespie, George",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1647,
+  "date_end": 1647,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A42763 (1647)",
+  "translator": null,
+  "pub_year": 1647,
+  "author_death_year": 1648,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A42763/master/A42763.xml",
+  "records": 225,
+  "death_year": 1648
+}

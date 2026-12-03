@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a49701",
+  "title": "The preaching bishop reproving unpreaching prelates Being a brief, but faithful collection of observeable passages, in several sermons preached by the reverend father in God, Mr Hugh Latimer, Bish. of Worcester, (one of our first reformers, and a glorious martyr of Jesus Christ) before K. Edw. the sixth; before the convocation of the clergy, and before the citizens of London, at Pauls. Wherein, many things, relating to the honour and happiness of the king (our most gracious soveraign) the honourable lords, the reverend judges, the citizens of London, and commons of all sorts, but especially, the bishops and clergy are most plainly, piously and pithily represented.",
+  "author": "Latimer, Hugh, 1485?-1555.",
+  "author_short": "Latimer, Hugh",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A49701 (1661)",
+  "translator": null,
+  "pub_year": 1661,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A49701/master/A49701.xml",
+  "records": 439,
+  "death_year": 1555
+}
