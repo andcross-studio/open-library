@@ -1,0 +1,1640 @@
+{
+  "format": "andcross-pre800-wave3-sources/1",
+  "policy": "Worldwide Public Domain texts (US pub <= 1930 AND translator/editor death <= 1955; zero NC/ND). CC BY-SA 4.0 digital editions (First1KGreek, Wikisource) are strictly isolated into dedicated CC BY-SA resources.",
+  "sources": [
+    {
+      "id": "odes-of-solomon-harris-1909",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "odes-of-solomon/odes-of-solomon",
+      "author": "Anonymous (Odes of Solomon)",
+      "work_title": "The Odes of Solomon",
+      "language": "en",
+      "language_original": "syr",
+      "date_start": 100,
+      "date_end": 125,
+      "century": 1,
+      "edition": "J. Rendel Harris, An Early Christian Psalter (London: Nisbet, 1909; Odes 1, 3–18, 20–41 — Odes 19 & 42 + Syriac queued in ocr-queue.json via Harris 1911 2nd ed.)",
+      "translator": "J. Rendel Harris",
+      "publication_year": 1909,
+      "translator_death_year": 1941,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "ia-early-psalter",
+      "files": [
+        {
+          "filename": "odes-of-solomon/harris-1909-early-psalter.txt",
+          "url": "https://archive.org/download/anearlychristian00unknuoft/anearlychristian00unknuoft_djvu.txt",
+          "sha256": "542ddc7d747c556503f71ad96aa54e336cf279658ef48b6397af5f974d335700",
+          "bytes": 116763
+        }
+      ]
+    },
+    {
+      "id": "bede-ecclesiastical-history-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "bede/ecclesiastical-history",
+      "author": "Venerable Bede",
+      "work_title": "Ecclesiastical History of the English People",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 731,
+      "date_end": 731,
+      "century": 8,
+      "edition": "A. M. Sellar, Bede's Ecclesiastical History of England (London: George Bell & Sons, 1907; Project Gutenberg #38326)",
+      "translator": "A. M. Sellar",
+      "publication_year": 1907,
+      "translator_death_year": 1914,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "gutenberg",
+      "files": [
+        {
+          "filename": "bede-he-en/pg38326.txt",
+          "url": "https://gutenberg.pglaf.org/cache/epub/38326/pg38326.txt",
+          "sha256": "977da0babf070c825befb0a5db65a9cc2440d9ab45aa869a959c1bab911be2c8",
+          "bytes": 1093654
+        }
+      ]
+    },
+    {
+      "id": "john-of-damascus-holy-images-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "john-of-damascus/on-holy-images",
+      "author": "John of Damascus",
+      "work_title": "On Holy Images (Three Treatises) and Sermons on the Assumption",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 726,
+      "date_end": 730,
+      "century": 8,
+      "edition": "Mary H. Allies, St. John Damascene on Holy Images, Followed by Three Sermons on the Assumption (London: Thomas Baker, 1898; Project Gutenberg #49917)",
+      "translator": "Mary H. Allies",
+      "publication_year": 1898,
+      "translator_death_year": 1927,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "gutenberg",
+      "files": [
+        {
+          "filename": "damascus-images-en/pg49917.txt",
+          "url": "https://gutenberg.pglaf.org/cache/epub/49917/pg49917.txt",
+          "sha256": "a0ba4890b6c020d446f469ea9cb6bf0daebe13f0e24a02a3f58b7bb3dda96de1",
+          "bytes": 358782
+        }
+      ]
+    },
+    {
+      "id": "benedict-rule-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "benedict/rule-of-st-benedict",
+      "author": "Benedict of Nursia",
+      "work_title": "The Rule of St. Benedict",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 530,
+      "date_end": 540,
+      "century": 6,
+      "edition": "Rev. Boniface Verheyen, OSB (1844–1923), The Holy Rule of St. Benedict (first ed. 1902; CCEL PD ThML)",
+      "translator": "Boniface Verheyen",
+      "publication_year": 1902,
+      "translator_death_year": 1923,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "ccel-thml",
+      "files": [
+        {
+          "filename": "benedict-rule-en/rule.xml",
+          "url": "https://www.ccel.org/ccel/benedict/rule.xml",
+          "sha256": "8d7b099401667ef7bfe40b4fa0ce308bd02db5016b966870495bfff7f1e8168f",
+          "bytes": 185602
+        }
+      ]
+    },
+    {
+      "id": "boethius-tractates-consolation-stewart-rand-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "boethius/theological-tractates-and-consolation",
+      "author": "Boethius",
+      "work_title": "The Theological Tractates and The Consolation of Philosophy",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 512,
+      "date_end": 524,
+      "century": 6,
+      "edition": "H. F. Stewart & E. K. Rand, Boethius: The Theological Tractates and The Consolation of Philosophy (Loeb Classical Library, 1918; Project Gutenberg #13316 — English)",
+      "translator": "H. F. Stewart and E. K. Rand",
+      "publication_year": 1918,
+      "translator_death_year": 1948,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "gutenberg-boethius-en",
+      "files": [
+        {
+          "filename": "boethius-tractates-consol/pg13316.txt",
+          "url": "https://gutenberg.pglaf.org/cache/epub/13316/pg13316.txt",
+          "sha256": "44074578f5ef881b766bf835ba6e5bf4805020c83a79806564ffdbc7bd85f018",
+          "bytes": 665773
+        }
+      ]
+    },
+    {
+      "id": "boethius-consolation-james-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "boethius/consolation-of-philosophy-james",
+      "author": "Boethius",
+      "work_title": "The Consolation of Philosophy (tr. H. R. James)",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 524,
+      "date_end": 524,
+      "century": 6,
+      "edition": "H. R. James, The Consolation of Philosophy of Boethius (London: Elliot Stock, 1897; Project Gutenberg #14328)",
+      "translator": "H. R. James",
+      "publication_year": 1897,
+      "translator_death_year": 1931,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "gutenberg",
+      "files": [
+        {
+          "filename": "boethius-consol-james/pg14328.txt",
+          "url": "https://gutenberg.pglaf.org/cache/epub/14328/pg14328.txt",
+          "sha256": "82257f260aeb9f1f2d197ceb18aec1180c7a831fe6437a642f6ba5b32f44cdbd",
+          "bytes": 275674
+        }
+      ]
+    },
+    {
+      "id": "pseudo-dionysius-works-parker-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "pseudo-dionysius/corpus-areopagiticum-parker",
+      "author": "Pseudo-Dionysius the Areopagite",
+      "work_title": "The Works of Dionysius the Areopagite (Hierarchies, Divine Names, Mystical Theology, Letters)",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 500,
+      "date_end": 520,
+      "century": 6,
+      "edition": "John Parker, The Works of Dionysius the Areopagite (2 vols., London: James Parker, 1897–1899; CCEL PD ThML)",
+      "translator": "John Parker",
+      "publication_year": 1899,
+      "translator_death_year": 1919,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "ccel-thml",
+      "files": [
+        {
+          "filename": "pseudo-dionysius-parker/works.xml",
+          "url": "https://www.ccel.org/ccel/dionysius/works.xml",
+          "sha256": "b28456f33db6ca2ffb42efa20200e5b98c4b6ec8b9134a87119c6de051b903d2",
+          "bytes": 731266
+        }
+      ]
+    },
+    {
+      "id": "pseudo-dionysius-divine-names-rolt-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "pseudo-dionysius/divine-names-and-mystical-theology-rolt",
+      "author": "Pseudo-Dionysius the Areopagite",
+      "work_title": "On the Divine Names and the Mystical Theology (tr. C. E. Rolt)",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 500,
+      "date_end": 520,
+      "century": 6,
+      "edition": "C. E. Rolt, Dionysius the Areopagite on the Divine Names and the Mystical Theology (London: SPCK, 1920; CCEL PD ThML)",
+      "translator": "C. E. Rolt",
+      "publication_year": 1920,
+      "translator_death_year": 1917,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "ccel-thml",
+      "files": [
+        {
+          "filename": "pseudo-dionysius-rolt/dionysius.xml",
+          "url": "https://www.ccel.org/ccel/rolt/dionysius.xml",
+          "sha256": "6b7d8e40acb0c6b9517aca615cd851b6dc80d5761c1582fc0548ac26c41d7295",
+          "bytes": 577913
+        }
+      ]
+    },
+    {
+      "id": "cyril-alexandria-christ-is-one-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "cyril-of-alexandria/that-christ-is-one",
+      "author": "Cyril of Alexandria",
+      "work_title": "That Christ is One (Quod unus sit Christus)",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 437,
+      "date_end": 444,
+      "century": 5,
+      "edition": "P. E. Pusey, Library of the Fathers Vol. 47 (Oxford: James Parker, 1881; Tertullian Project PD HTML)",
+      "translator": "P. E. Pusey",
+      "publication_year": 1881,
+      "translator_death_year": 1880,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "cyril-christ-is-one/cyril_christ_is_one_01_text.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_christ_is_one_01_text.htm",
+          "sha256": "ab5067e1a6adc03656b7cdc3b897f16506b35ebcc4b0fc283caa1b30bbac5ba6",
+          "bytes": 217927,
+          "section_hint": "That Christ is One"
+        }
+      ]
+    },
+    {
+      "id": "cyril-alexandria-scholia-incarnation-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "cyril-of-alexandria/scholia-on-the-incarnation",
+      "author": "Cyril of Alexandria",
+      "work_title": "Scholia on the Incarnation of the Only-Begotten",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 431,
+      "date_end": 440,
+      "century": 5,
+      "edition": "P. E. Pusey, Library of the Fathers Vol. 47 (Oxford: James Parker, 1881; Tertullian Project PD HTML)",
+      "translator": "P. E. Pusey",
+      "publication_year": 1881,
+      "translator_death_year": 1880,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "cyril-scholia/cyril_scholia_incarnation_01_text.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_scholia_incarnation_01_text.htm",
+          "sha256": "39c04cb9b30efb6cccde364ebe647a3c9755b989d3c35e4e5b55df71155417b5",
+          "bytes": 140814,
+          "section_hint": "Scholia on the Incarnation"
+        }
+      ]
+    },
+    {
+      "id": "cyril-alexandria-against-nestorius-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "cyril-of-alexandria/five-tomes-against-nestorius",
+      "author": "Cyril of Alexandria",
+      "work_title": "Five Tomes Against Nestorius",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 430,
+      "date_end": 430,
+      "century": 5,
+      "edition": "P. E. Pusey, Library of the Fathers Vol. 47 (Oxford: James Parker, 1881; Tertullian Project PD HTML)",
+      "translator": "P. E. Pusey",
+      "publication_year": 1881,
+      "translator_death_year": 1880,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "cyril-against-nestorius/book1.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_against_nestorius_01_book1.htm",
+          "sha256": "aefee6d3f0a42f4c75ee1be603479ad9e7554298c229d9f304c57b344f1b7d42",
+          "bytes": 100823,
+          "section_hint": "Book 1"
+        },
+        {
+          "filename": "cyril-against-nestorius/book2.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_against_nestorius_02_book2.htm",
+          "sha256": "25ebe9c2e00a24002df687f29e48b73ade89ffac851e6b8f97f651c325ec9d9c",
+          "bytes": 114686,
+          "section_hint": "Book 2"
+        },
+        {
+          "filename": "cyril-against-nestorius/book3.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_against_nestorius_03_book3.htm",
+          "sha256": "033b745260e3cf0d4f42164547e8dd4e929b5eca5da8e95974eba6f13f6c440b",
+          "bytes": 102714,
+          "section_hint": "Book 3"
+        },
+        {
+          "filename": "cyril-against-nestorius/book4.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_against_nestorius_04_book4.htm",
+          "sha256": "32c5242f45e5a9b5296ee703cc28be875fe8d622488e3981fe1dbb22c26bce92",
+          "bytes": 77496,
+          "section_hint": "Book 4"
+        },
+        {
+          "filename": "cyril-against-nestorius/book5.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_against_nestorius_05_book5.htm",
+          "sha256": "0e17324525f71b4927cbc1379e8e8d6ebaeb338abce2b892bb4fd11932aa2784",
+          "bytes": 71058,
+          "section_hint": "Book 5"
+        }
+      ]
+    },
+    {
+      "id": "cyril-alexandria-commentary-on-john-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "cyril-of-alexandria/commentary-on-john",
+      "author": "Cyril of Alexandria",
+      "work_title": "Commentary on the Gospel according to S. John",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 425,
+      "date_end": 428,
+      "century": 5,
+      "edition": "P. E. Pusey (Vol. 1, LFC 43, 1874) & T. Randell (Vol. 2, LFC 48, 1885; Tertullian Project PD HTML)",
+      "translator": "P. E. Pusey and T. Randell",
+      "publication_year": 1885,
+      "translator_death_year": 1923,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "cyril-on-john/book01.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_01_book1.htm",
+          "sha256": "70ca894d357ee9ef586ae7178706b5c097fd7a520e2bdc0adee8804f62970cc2",
+          "bytes": 283228,
+          "section_hint": "Book 1"
+        },
+        {
+          "filename": "cyril-on-john/book02.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_02_book2.htm",
+          "sha256": "e961469c8785d0368ed110cfd5607ad01d553dc10d595b4ea66aef78869b29bb",
+          "bytes": 352781,
+          "section_hint": "Book 2"
+        },
+        {
+          "filename": "cyril-on-john/book03.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_03_book3.htm",
+          "sha256": "6ebfcaceb5257b74c04ee81649c3d4175c1206fd11ac7a67fc03c3f520171d4f",
+          "bytes": 219235,
+          "section_hint": "Book 3"
+        },
+        {
+          "filename": "cyril-on-john/book04.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_04_book4.htm",
+          "sha256": "48e4995d591bdf35a839c77cc6e0877c2b1f4f298af49b03ba39c80f87f72883",
+          "bytes": 295834,
+          "section_hint": "Book 4"
+        },
+        {
+          "filename": "cyril-on-john/book05.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_05_book5.htm",
+          "sha256": "4c7e0b2c22b5dd0f57ac802ba4da649c2badcd99b03da2f82ff874d7c95b2744",
+          "bytes": 318930,
+          "section_hint": "Book 5"
+        },
+        {
+          "filename": "cyril-on-john/book06.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_06_book6.htm",
+          "sha256": "6db82317ed7253d414426f340a33e632fd11508ec9bf0c7bfbf7714b486e9619",
+          "bytes": 290366,
+          "section_hint": "Book 6"
+        },
+        {
+          "filename": "cyril-on-john/book07.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_07_book7.htm",
+          "sha256": "9f600280bed4f6aabd5b66797ecfb415f39eac9709a8cf638f0e8b3a13b206bf",
+          "bytes": 106041,
+          "section_hint": "Book 7"
+        },
+        {
+          "filename": "cyril-on-john/book08.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_08_book8.htm",
+          "sha256": "05a5418f28e954cc47f38f44e41b4acf4ce799acfdf67a2445e5a6b6681a1c7c",
+          "bytes": 64721,
+          "section_hint": "Book 8"
+        },
+        {
+          "filename": "cyril-on-john/book09.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_09_book9.htm",
+          "sha256": "5d7d63f593810c4d93458cbb2e7629d960174ceda28155ae25f1686ae8c520d5",
+          "bytes": 343523,
+          "section_hint": "Book 9"
+        },
+        {
+          "filename": "cyril-on-john/book10.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_10_book10.htm",
+          "sha256": "4515261431251ec1722a84c8e1a4238e2cf665141a706bde5e12250a76660d84",
+          "bytes": 280344,
+          "section_hint": "Book 10"
+        },
+        {
+          "filename": "cyril-on-john/book11.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_11_book11.htm",
+          "sha256": "542dd9a06c05eb5bcc7e4738d5353aaea63e9654ae7318112af9a75f0dacdb2a",
+          "bytes": 283171,
+          "section_hint": "Book 11"
+        },
+        {
+          "filename": "cyril-on-john/book12.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_john_12_book12.htm",
+          "sha256": "ec1fa9b77bb3ba30fda6e305a835d4a2a1ddf5c7bf5bc795aa596f06dae595d0",
+          "bytes": 257666,
+          "section_hint": "Book 12"
+        }
+      ]
+    },
+    {
+      "id": "cyril-alexandria-commentary-on-luke-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "cyril-of-alexandria/commentary-on-luke",
+      "author": "Cyril of Alexandria",
+      "work_title": "Commentary on the Gospel according to S. Luke (156 Sermons)",
+      "language": "en",
+      "language_original": "syr",
+      "date_start": 430,
+      "date_end": 444,
+      "century": 5,
+      "edition": "R. Payne Smith, Commentary upon the Gospel according to S. Luke by S. Cyril (2 vols., Oxford UP, 1859; Tertullian Project PD HTML)",
+      "translator": "R. Payne Smith",
+      "publication_year": 1859,
+      "translator_death_year": 1895,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_01_sermons_01_11.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_01_sermons_01_11.htm",
+          "sha256": "36441dbd2cbfb18d594f60b50af911ea7b5f7fe9146e99a14a8aa53ee1efb2ef",
+          "bytes": 122017,
+          "section_hint": "Sermons 1–11"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_02_sermons_12_25.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_02_sermons_12_25.htm",
+          "sha256": "01eecdb0842cba9041d06a84538d2b9d106ca656ac2432bbcf9d06ee0cfa9248",
+          "bytes": 125546,
+          "section_hint": "Sermons 12–25"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_03_sermons_26_38.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_03_sermons_26_38.htm",
+          "sha256": "116f61abbc85d2dc505217f0e7103dea975d79cdccfc1b55798b770ab4319d8e",
+          "bytes": 110999,
+          "section_hint": "Sermons 26–38"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_04_sermons_39_46.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_04_sermons_39_46.htm",
+          "sha256": "a4dd68bd7d3e04e962baffc88d0c4ddcf20d55ba9bacda0a45689c4794733cfa",
+          "bytes": 116079,
+          "section_hint": "Sermons 39–46"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_05_sermons_47_56.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_05_sermons_47_56.htm",
+          "sha256": "a73d1b69d5cd7a4838c9ebe376dfa3af05f00f6b9c82a7a8a44167ac465c9fcc",
+          "bytes": 139284,
+          "section_hint": "Sermons 47–56"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_06_sermons_57_65.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_06_sermons_57_65.htm",
+          "sha256": "1f4d62e376cd11100b912726ad3a70546cbf8d976bc35056fc10223780d82cc0",
+          "bytes": 102591,
+          "section_hint": "Sermons 57–65"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_07_sermons_66_80.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_07_sermons_66_80.htm",
+          "sha256": "6cd0001688a956bf152a2983e5a4862e700bf4f8006ce15bd645954bffdd186d",
+          "bytes": 136542,
+          "section_hint": "Sermons 66–80"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_08_sermons_81_88.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_08_sermons_81_88.htm",
+          "sha256": "4a60a2fe039765e4cdf443b4bb0244ab35e646f93ecb8bdb1213223e363501e9",
+          "bytes": 83930,
+          "section_hint": "Sermons 81–88"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_09_sermons_89_98.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_09_sermons_89_98.htm",
+          "sha256": "84708090aa26c4c154c85f0e7c98133464ee06c42cb2439fea78831c15186e6a",
+          "bytes": 109434,
+          "section_hint": "Sermons 89–98"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_10_sermons_99_109.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_10_sermons_99_109.htm",
+          "sha256": "f545b0826c49bb6f37235724a04fe88ad2af84edbd1a3338b5b8f9fdd873bef8",
+          "bytes": 121616,
+          "section_hint": "Sermons 99–109"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_11_sermons_110_123.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_11_sermons_110_123.htm",
+          "sha256": "fd078c7955b2f24af37b940612f68ca28b746f3f698e5e52715d814b1566a5e0",
+          "bytes": 123616,
+          "section_hint": "Sermons 110–123"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_12_sermons_124_134.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_12_sermons_124_134.htm",
+          "sha256": "10c527def33ea4232e53e5c729f5d44624e6b6432f908f5c3686ec3f15aa58fd",
+          "bytes": 117669,
+          "section_hint": "Sermons 124–134"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_13_sermons_135_145.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_13_sermons_135_145.htm",
+          "sha256": "9939da72a432db6203ec4be21308eb1c5c210a9aaaffc67af6d98e1525fd8ab2",
+          "bytes": 117007,
+          "section_hint": "Sermons 135–145"
+        },
+        {
+          "filename": "cyril-on-luke/cyril_on_luke_14_sermons_146_156.htm",
+          "url": "https://www.tertullian.org/fathers/cyril_on_luke_14_sermons_146_156.htm",
+          "sha256": "0020ea5b7ca8602d2abf6fb781cc9822930ef1879210d62d80bfa0d23df6649d",
+          "bytes": 103352,
+          "section_hint": "Sermons 146–156"
+        }
+      ]
+    },
+    {
+      "id": "egeria-pilgrimage-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "egeria/pilgrimage-of-etheria",
+      "author": "Egeria",
+      "work_title": "The Pilgrimage of Etheria (Itinerarium Egeriae)",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 381,
+      "date_end": 384,
+      "century": 4,
+      "edition": "M. L. McClure & C. L. Feltoe, The Pilgrimage of Etheria (London: SPCK, 1919; CCEL PD HTML)",
+      "translator": "M. L. McClure and C. L. Feltoe",
+      "publication_year": 1919,
+      "translator_death_year": 1926,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "ccel-html",
+      "files": [
+        {
+          "filename": "egeria-en/etheria.html",
+          "url": "https://www.ccel.org/ccel/mcclure/etheria/files/etheria.html",
+          "sha256": "a1b032dac6e11f494931a7a36beb1b18a36d0262cc16ab25d6329f68368128c3",
+          "bytes": 171020,
+          "section_hint": "Pilgrimage of Etheria"
+        }
+      ]
+    },
+    {
+      "id": "evagrius-scholasticus-he-complete-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "evagrius-scholasticus/ecclesiastical-history",
+      "author": "Evagrius Scholasticus",
+      "work_title": "Ecclesiastical History (Books I–VI)",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 593,
+      "date_end": 594,
+      "century": 6,
+      "edition": "E. Walford, Ecclesiastical History: A History of the Church in Six Books, from A.D. 431 to A.D. 594 (London: Bagster, 1846; Tertullian Project PD HTML)",
+      "translator": "E. Walford",
+      "publication_year": 1846,
+      "translator_death_year": 1897,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "evagrius-he-en/book1.htm",
+          "url": "https://www.tertullian.org/fathers/evagrius_1_book1.htm",
+          "sha256": "cd400502d3df81f3e72d99830129c4b2a7b32c2f6f0579f8c7197ac2fc592b24",
+          "bytes": 63341,
+          "section_hint": "Book 1"
+        },
+        {
+          "filename": "evagrius-he-en/book2.htm",
+          "url": "https://www.tertullian.org/fathers/evagrius_2_book2.htm",
+          "sha256": "5b3e42d0c66f50e79a28ba3599449775ee5251a80d80285c77d0bff588db4e05",
+          "bytes": 114661,
+          "section_hint": "Book 2"
+        },
+        {
+          "filename": "evagrius-he-en/book3.htm",
+          "url": "https://www.tertullian.org/fathers/evagrius_3_book3.htm",
+          "sha256": "3b561a283e56747bcd955f40a9efa9298aa9a9751190ef6e26e5e3a26dff608e",
+          "bytes": 100906,
+          "section_hint": "Book 3"
+        },
+        {
+          "filename": "evagrius-he-en/book4.htm",
+          "url": "https://www.tertullian.org/fathers/evagrius_4_book4.htm",
+          "sha256": "eef6c420cbc87b6f3f8c98cbb024d6a607051f398183d1bca6c15002a039256f",
+          "bytes": 81286,
+          "section_hint": "Book 4"
+        },
+        {
+          "filename": "evagrius-he-en/book5.htm",
+          "url": "https://www.tertullian.org/fathers/evagrius_5_book5.htm",
+          "sha256": "447ab3e9008b4b8906f9c7c307e26ba6f96580881fcc379e961f30a93ff01951",
+          "bytes": 57185,
+          "section_hint": "Book 5"
+        },
+        {
+          "filename": "evagrius-he-en/book6.htm",
+          "url": "https://www.tertullian.org/fathers/evagrius_6_book6.htm",
+          "sha256": "e042cfe564bd3e0b8a7f5d93bcdc6d4480ba73f6630be4e0113f1120ea2528b8",
+          "bytes": 44878,
+          "section_hint": "Book 6"
+        }
+      ]
+    },
+    {
+      "id": "cosmas-indicopleustes-topography-complete-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "cosmas-indicopleustes/christian-topography",
+      "author": "Cosmas Indicopleustes",
+      "work_title": "The Christian Topography (Books I–XII)",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 547,
+      "date_end": 550,
+      "century": 6,
+      "edition": "J. W. McCrindle, The Christian Topography of Cosmas, an Egyptian Monk (London: Hakluyt Society, 1897; Tertullian Project PD HTML)",
+      "translator": "J. W. McCrindle",
+      "publication_year": 1897,
+      "translator_death_year": 1913,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "cosmas-topography-en/book01.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_01_book1.htm",
+          "sha256": "b7b810a7c32d6ca547ede313a35f2999f06b3299b73a4478757e62fe6b242e85",
+          "bytes": 53046,
+          "section_hint": "Book 1"
+        },
+        {
+          "filename": "cosmas-topography-en/book02.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_02_book2.htm",
+          "sha256": "c412488148022b6617095589d4b786866124aedc3e961134e812f35a5f9c79c0",
+          "bytes": 174737,
+          "section_hint": "Book 2"
+        },
+        {
+          "filename": "cosmas-topography-en/book03.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_03_book3.htm",
+          "sha256": "88678600395549f1a2e7fe2355623d77b4a660853c7d6076bbb98a5f98356997",
+          "bytes": 91850,
+          "section_hint": "Book 3"
+        },
+        {
+          "filename": "cosmas-topography-en/book04.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_04_book4.htm",
+          "sha256": "c2c2a53ad18a8fb018a0b031091c98c36cef3e4275f3e23504358fa17f853a92",
+          "bytes": 22814,
+          "section_hint": "Book 4"
+        },
+        {
+          "filename": "cosmas-topography-en/book05.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_05_book5.htm",
+          "sha256": "f711032f92a2cad555190df9e72a8c5889b6ecf5f10bcd96d52c4efc49cdd718",
+          "bytes": 249716,
+          "section_hint": "Book 5"
+        },
+        {
+          "filename": "cosmas-topography-en/book06.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_06_book6.htm",
+          "sha256": "9747a8fcaefb9b462c2acddd3e830b30c3e72ddec1d3e716a23345b5c7cb6548",
+          "bytes": 38308,
+          "section_hint": "Book 6"
+        },
+        {
+          "filename": "cosmas-topography-en/book07.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_07_book7.htm",
+          "sha256": "7a7f73841db014172e0c78ab42830d626905a2d91eba3e10a00cc3fc2fd9b422",
+          "bytes": 97045,
+          "section_hint": "Book 7"
+        },
+        {
+          "filename": "cosmas-topography-en/book08.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_08_book8.htm",
+          "sha256": "585ac3d0c3db93e57009e3ac856389968ad74b4ba12971b83d878dc6f8b804c5",
+          "bytes": 38670,
+          "section_hint": "Book 8"
+        },
+        {
+          "filename": "cosmas-topography-en/book09.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_09_book9.htm",
+          "sha256": "3dfe2e6761799f8eaa006d47103f16454e4502daee70d88a730ca58bbacb13b0",
+          "bytes": 23477,
+          "section_hint": "Book 9"
+        },
+        {
+          "filename": "cosmas-topography-en/book10.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_10_book10.htm",
+          "sha256": "8b66c8ee819cee2ac794ef4f59206eae2993c837c9d3ba20df25da8ce0295a22",
+          "bytes": 60820,
+          "section_hint": "Book 10"
+        },
+        {
+          "filename": "cosmas-topography-en/book11.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_11_book11.htm",
+          "sha256": "81116ac1108aa4b7f56769052ac2fe306c6021ff06b46a6164eab0272cbb1986",
+          "bytes": 43103,
+          "section_hint": "Book 11"
+        },
+        {
+          "filename": "cosmas-topography-en/book12.htm",
+          "url": "https://www.tertullian.org/fathers/cosmas_12_book12.htm",
+          "sha256": "d47144438487931c1c46a5e71fde01cac50b527581b32e2117af91d7e2612fb0",
+          "bytes": 27452,
+          "section_hint": "Book 12"
+        }
+      ]
+    },
+    {
+      "id": "gregory-the-great-dialogues-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "gregory-the-great/dialogues",
+      "author": "Gregory the Great",
+      "work_title": "The Dialogues of Saint Gregory the Great (Books I–IV, incl. Life of St. Benedict)",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 593,
+      "date_end": 594,
+      "century": 6,
+      "edition": "P. W. (1608), re-edited by Edmund G. Gardner (London: Philip Lee Warner, 1911; Tertullian Project PD HTML)",
+      "translator": "P. W. (ed. Edmund G. Gardner)",
+      "publication_year": 1911,
+      "translator_death_year": 1935,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "gregory-dialogues-en/book1.htm",
+          "url": "https://www.tertullian.org/fathers/gregory_01_dialogues_book1.htm",
+          "sha256": "db40dba2a70ad2e38339c1760083daec1e3288e7eb408b19a5d38fb1515fe26e",
+          "bytes": 101613,
+          "section_hint": "Book 1"
+        },
+        {
+          "filename": "gregory-dialogues-en/book2.htm",
+          "url": "https://www.tertullian.org/fathers/gregory_02_dialogues_book2.htm",
+          "sha256": "3e0032ef2d739faeb813ad87ec914e70a03a2ea4fb368fb6b4f35147db99d54b",
+          "bytes": 126822,
+          "section_hint": "Book 2"
+        },
+        {
+          "filename": "gregory-dialogues-en/book3.htm",
+          "url": "https://www.tertullian.org/fathers/gregory_03_dialogues_book3.htm",
+          "sha256": "14ca2128ed57c26bc545735506d0c4c44270d411bccf481eb54ca8b18366eadc",
+          "bytes": 166116,
+          "section_hint": "Book 3"
+        },
+        {
+          "filename": "gregory-dialogues-en/book4.htm",
+          "url": "https://www.tertullian.org/fathers/gregory_04_dialogues_book4.htm",
+          "sha256": "c0fcbac5f0d6cbf6a192398f793368cf85d2e26253db4a40d0edd116c43698b1",
+          "bytes": 202560,
+          "section_hint": "Book 4"
+        }
+      ]
+    },
+    {
+      "id": "salvian-governance-of-god-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "salvian/on-the-government-of-god",
+      "author": "Salvian of Marseilles",
+      "work_title": "On the Government of God (De gubernatione Dei)",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 440,
+      "date_end": 451,
+      "century": 5,
+      "edition": "Eva M. Sanford, On the Government of God (New York: Columbia University Press, 1930; unrenewed US PD, Sanford d. 1954 = EU PD; CCEL PD ThML)",
+      "translator": "Eva M. Sanford",
+      "publication_year": 1930,
+      "translator_death_year": 1954,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "ccel-thml",
+      "files": [
+        {
+          "filename": "salvian-gov-en/govt.xml",
+          "url": "https://www.ccel.org/ccel/salvian/govt.xml",
+          "sha256": "eeb5efe8a357e31816afa974fd7f334696cb869d240c5fa55eb4535036ad678f",
+          "bytes": 668733
+        }
+      ]
+    },
+    {
+      "id": "possidius-life-of-augustine-en",
+      "resource_id": "fathers:patristic-wave3-pd",
+      "collection": "early_christian",
+      "work_id": "possidius/life-of-augustine",
+      "author": "Possidius of Calama",
+      "work_title": "The Life of Saint Augustine",
+      "language": "en",
+      "language_original": "la",
+      "date_start": 432,
+      "date_end": 437,
+      "century": 5,
+      "edition": "Herbert T. Weiskotten, Sancti Augustini Vita scripta a Possidio Episcopo (Princeton UP, 1919; Weiskotten 1894–1955; Tertullian Project PD HTML)",
+      "translator": "Herbert T. Weiskotten",
+      "publication_year": 1919,
+      "translator_death_year": 1955,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "tertullian-html",
+      "files": [
+        {
+          "filename": "possidius-vita-en/text.htm",
+          "url": "https://www.tertullian.org/fathers/possidius_life_of_augustine_02_text.htm",
+          "sha256": "87b20480f77b4442343b61ba6f5fd353c5ded1ae48316c558abaa9be9bd62daf",
+          "bytes": 106840,
+          "section_hint": "Life of Saint Augustine"
+        }
+      ]
+    },
+    {
+      "id": "pseudo-macarius-fifty-homilies-en",
+      "resource_id": "fathers:patristic-wave3-cc-by-sa",
+      "collection": "early_christian",
+      "work_id": "pseudo-macarius/fifty-spiritual-homilies",
+      "author": "Pseudo-Macarius",
+      "work_title": "Fifty Spiritual Homilies of St. Macarius the Egyptian",
+      "language": "en",
+      "language_original": "grc",
+      "date_start": 380,
+      "date_end": 400,
+      "century": 4,
+      "edition": "A. J. Mason, Fifty Spiritual Homilies of St. Macarius the Egyptian (London: SPCK, 1921; Mason d. 1928; English Wikisource CC BY-SA 4.0 proofread text)",
+      "translator": "A. J. Mason",
+      "publication_year": 1921,
+      "translator_death_year": 1928,
+      "license": "cc-by-sa-4.0",
+      "license_key": "patristic-cc-by-sa",
+      "format": "wikisource-json",
+      "files": [
+        {
+          "filename": "pseudo-macarius-en/homily_01.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638176&prop=text%7Crevid&format=json",
+          "revid": 12638176,
+          "sha256": "62dbfb8942f3c384c21a63440019a2d45c2640d786185778b0ce6b1b595a47a9",
+          "bytes": 25710,
+          "section_hint": "Homily 1"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_02.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638177&prop=text%7Crevid&format=json",
+          "revid": 12638177,
+          "sha256": "cbc9ceeacae021a6224f6552a4d5862eaee759265b9a51c7c5804d148ed5b9c0",
+          "bytes": 12338,
+          "section_hint": "Homily 2"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_03.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638181&prop=text%7Crevid&format=json",
+          "revid": 12638181,
+          "sha256": "357aef441b5881de648ba4bcdf8421745c8b39c89770040660854c75d827eba9",
+          "bytes": 12733,
+          "section_hint": "Homily 3"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_04.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638182&prop=text%7Crevid&format=json",
+          "revid": 12638182,
+          "sha256": "ead3c1b67fb8069f9fd88360d7b412fa7eb4c4e0f8e10f39a4fe5361d02a7791",
+          "bytes": 38754,
+          "section_hint": "Homily 4"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_05.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638184&prop=text%7Crevid&format=json",
+          "revid": 12638184,
+          "sha256": "d3fe863567878bd940e13a1843dc4987e873c018abfdc9c22f6504b6a24693ca",
+          "bytes": 39302,
+          "section_hint": "Homily 5"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_06.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638186&prop=text%7Crevid&format=json",
+          "revid": 12638186,
+          "sha256": "25fedffd6c2f8077654ab95a1de7046f47ff0ec3846738d600e1da7b949ec157",
+          "bytes": 13834,
+          "section_hint": "Homily 6"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_07.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638343&prop=text%7Crevid&format=json",
+          "revid": 12638343,
+          "sha256": "ea118e0723e0b4f5f74bd70ca6febd0b0a61fee1b9cfc7b99d386ede323c779b",
+          "bytes": 12237,
+          "section_hint": "Homily 7"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_08.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638319&prop=text%7Crevid&format=json",
+          "revid": 12638319,
+          "sha256": "a482a0e177e648f060de7356ff700366d1310126703f7ff182342545ad3dbafb",
+          "bytes": 12674,
+          "section_hint": "Homily 8"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_09.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638310&prop=text%7Crevid&format=json",
+          "revid": 12638310,
+          "sha256": "27f1eef3d7efb8fbba96580dc9823c7f07f663c8c55e991297c023d4ed4d7703",
+          "bytes": 17438,
+          "section_hint": "Homily 9"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_10.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638309&prop=text%7Crevid&format=json",
+          "revid": 12638309,
+          "sha256": "656fe6729caeddbe6a9d7300956d3b99bd476509ad556a63f7f31a6a3cfc1122",
+          "bytes": 11399,
+          "section_hint": "Homily 10"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_11.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638307&prop=text%7Crevid&format=json",
+          "revid": 12638307,
+          "sha256": "d463a065fa2faaeb749a3db20c102467fd58cf5e5eec9dcb7277c0df988b674d",
+          "bytes": 23749,
+          "section_hint": "Homily 11"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_12.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638305&prop=text%7Crevid&format=json",
+          "revid": 12638305,
+          "sha256": "18d50e191b1f842ca88c2c630d651ba2c71e015842cb359ee99c30c456818e41",
+          "bytes": 24213,
+          "section_hint": "Homily 12"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_13.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638303&prop=text%7Crevid&format=json",
+          "revid": 12638303,
+          "sha256": "b284fe137635d64e47fcc89cba994a0b532cf1ce26e896c99d5c508c78ae65a3",
+          "bytes": 8900,
+          "section_hint": "Homily 13"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_14.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638297&prop=text%7Crevid&format=json",
+          "revid": 12638297,
+          "sha256": "99d49c178d58fddaa3bdbf39432cf7f7856f04c90905af0cbe7e126a123c3531",
+          "bytes": 11523,
+          "section_hint": "Homily 14"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_15.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638296&prop=text%7Crevid&format=json",
+          "revid": 12638296,
+          "sha256": "605ac335b6a6ec10e2a747e1a96c5177d1ae033b18b8adecb713082505864de6",
+          "bytes": 58993,
+          "section_hint": "Homily 15"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_16.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638295&prop=text%7Crevid&format=json",
+          "revid": 12638295,
+          "sha256": "b7f3cde6cf9f546eecc2fddbe14371b5d1489ab0f4e10ee57187d300f8c21e00",
+          "bytes": 20947,
+          "section_hint": "Homily 16"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_17.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12290707&prop=text%7Crevid&format=json",
+          "revid": 12290707,
+          "sha256": "c2fbb36e7f64289bc263bab7f249907e1937fe831dc4cb4971a5282152e9537a",
+          "bytes": 20734,
+          "section_hint": "Homily 17"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_18.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638286&prop=text%7Crevid&format=json",
+          "revid": 12638286,
+          "sha256": "12e6626a4aa2aa94f0673347604b7214dec18830deafa04994bf0472b246e060",
+          "bytes": 17253,
+          "section_hint": "Homily 18"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_19.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638279&prop=text%7Crevid&format=json",
+          "revid": 12638279,
+          "sha256": "e52703d6f001121380d63cdfde62666ebc469122a5cd39952e32c5a23b32a9a6",
+          "bytes": 16301,
+          "section_hint": "Homily 19"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_20.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638278&prop=text%7Crevid&format=json",
+          "revid": 12638278,
+          "sha256": "4611b6502c4c16446db2828d2062e008f6f26aa6d183bf219d93533fee7a412b",
+          "bytes": 13534,
+          "section_hint": "Homily 20"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_21.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638275&prop=text%7Crevid&format=json",
+          "revid": 12638275,
+          "sha256": "82a3668a50488b50be0089190264d483dc8429def5ffbe4249e0d7fcc942c4f8",
+          "bytes": 11550,
+          "section_hint": "Homily 21"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_22.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638265&prop=text%7Crevid&format=json",
+          "revid": 12638265,
+          "sha256": "8a7d52508664fa3b06b49e3c7b539c0a5c2b5a7fc1fe1e6b2090eae8fb2d5d84",
+          "bytes": 6914,
+          "section_hint": "Homily 22"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_23.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638264&prop=text%7Crevid&format=json",
+          "revid": 12638264,
+          "sha256": "8adbd47d6606eff95cef856e464fa35ff95ca16a4d410b66080194567804ab4f",
+          "bytes": 9117,
+          "section_hint": "Homily 23"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_24.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638262&prop=text%7Crevid&format=json",
+          "revid": 12638262,
+          "sha256": "653042699aa90f0026dfef8b93e5a057003abcfe4e6ea5a3a063bf0bfca6a2dc",
+          "bytes": 12855,
+          "section_hint": "Homily 24"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_25.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638260&prop=text%7Crevid&format=json",
+          "revid": 12638260,
+          "sha256": "d53923fe789c9cc2cffdb78227f7276ff59eff23e6c8ad30dc8d6bbe6809de6e",
+          "bytes": 17289,
+          "section_hint": "Homily 25"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_26.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638259&prop=text%7Crevid&format=json",
+          "revid": 12638259,
+          "sha256": "5111c3e3b24d199015d9994f5ff207482ef10963727e1dd2e4d10769fcf9d180",
+          "bytes": 32583,
+          "section_hint": "Homily 26"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_27.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638258&prop=text%7Crevid&format=json",
+          "revid": 12638258,
+          "sha256": "63fac59ee54089a4542d80a5687e1545903c93e021e342824d5d38652ca7ca03",
+          "bytes": 30606,
+          "section_hint": "Homily 27"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_28.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638256&prop=text%7Crevid&format=json",
+          "revid": 12638256,
+          "sha256": "db9df7e1b684b12a98b1e2b81a6ae0e9457ba4a0d74d68bbe39ce6aa417acdab",
+          "bytes": 12843,
+          "section_hint": "Homily 28"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_29.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638254&prop=text%7Crevid&format=json",
+          "revid": 12638254,
+          "sha256": "100125509a40f262a060dd6bbe6df0f456fdc6e0a9d23bdcd7e3f53ad93d7ea5",
+          "bytes": 14767,
+          "section_hint": "Homily 29"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_30.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638237&prop=text%7Crevid&format=json",
+          "revid": 12638237,
+          "sha256": "a1870c6fbb7d0cb6b1d6dacfdae3062a0e1b0f821d91e9c003074ad01c1cb467",
+          "bytes": 16323,
+          "section_hint": "Homily 30"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_31.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638235&prop=text%7Crevid&format=json",
+          "revid": 12638235,
+          "sha256": "afd75c2acb8659f7cb397216d7a21f0464d80a197533fdf920fa439315811a25",
+          "bytes": 12543,
+          "section_hint": "Homily 31"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_32.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638227&prop=text%7Crevid&format=json",
+          "revid": 12638227,
+          "sha256": "27ab01312ce5cc9dd7d17e241f45814b2332a374a7d8e3fd49ad62a36ba812fb",
+          "bytes": 17743,
+          "section_hint": "Homily 32"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_33.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638226&prop=text%7Crevid&format=json",
+          "revid": 12638226,
+          "sha256": "a2fa2f37033debe953c6311f7c60804049758e17850a43eb7cd0cb69896eb9d4",
+          "bytes": 9820,
+          "section_hint": "Homily 33"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_34.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638218&prop=text%7Crevid&format=json",
+          "revid": 12638218,
+          "sha256": "0a69453bc2a5c5149a0a170b9b54ea725a96a46eb1ef31205212a396548ddff8",
+          "bytes": 10161,
+          "section_hint": "Homily 34"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_35.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638216&prop=text%7Crevid&format=json",
+          "revid": 12638216,
+          "sha256": "ad0da4f04944a59dd653aeb6549463f59d30ca4af6f47d3be977a9aec487f08f",
+          "bytes": 8321,
+          "section_hint": "Homily 35"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_36.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638215&prop=text%7Crevid&format=json",
+          "revid": 12638215,
+          "sha256": "61780f9aa45cd9a9c981a96d54136d42cf98288d30f073790fbcc69e7e21ea9a",
+          "bytes": 7587,
+          "section_hint": "Homily 36"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_37.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638212&prop=text%7Crevid&format=json",
+          "revid": 12638212,
+          "sha256": "dcbaeb6e010717e9d839a740c73722ffe001ab72c394cae98329b13e3c0f89f0",
+          "bytes": 18003,
+          "section_hint": "Homily 37"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_38.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638211&prop=text%7Crevid&format=json",
+          "revid": 12638211,
+          "sha256": "b0165a849876a23b18cea3ac9f2b9e2c3f1abfc4c12560f7626b784a409c02b2",
+          "bytes": 10494,
+          "section_hint": "Homily 38"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_39.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638209&prop=text%7Crevid&format=json",
+          "revid": 12638209,
+          "sha256": "29d1bbe34c54e25ed6051256d4917343137c8c03aa852f2d4355c70fe56b7b78",
+          "bytes": 7023,
+          "section_hint": "Homily 39"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_40.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638207&prop=text%7Crevid&format=json",
+          "revid": 12638207,
+          "sha256": "52a721ef844ec820a063c78d0b6a1ce0658264f684b6730bbe095f330365fe1d",
+          "bytes": 12814,
+          "section_hint": "Homily 40"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_41.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638203&prop=text%7Crevid&format=json",
+          "revid": 12638203,
+          "sha256": "9284d4075076ee765591e3d732ca6c9390d6f1c3e2b2a0463103956315b65f62",
+          "bytes": 8967,
+          "section_hint": "Homily 41"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_42.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638202&prop=text%7Crevid&format=json",
+          "revid": 12638202,
+          "sha256": "e7836d515b8d162cf1f14a629c1f03f3a5e877ae9a27994a719f2ad1b2056cfc",
+          "bytes": 8408,
+          "section_hint": "Homily 42"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_43.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638201&prop=text%7Crevid&format=json",
+          "revid": 12638201,
+          "sha256": "c84be5f1a4e25bb5ae129376bb481813bcbb35ab01a8cf24a03d85a543b5479c",
+          "bytes": 15945,
+          "section_hint": "Homily 43"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_44.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638197&prop=text%7Crevid&format=json",
+          "revid": 12638197,
+          "sha256": "33798f5d96a84c4b8a22020586fae06deef698fb208b7139d7266da9fb14a8e6",
+          "bytes": 15996,
+          "section_hint": "Homily 44"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_45.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638195&prop=text%7Crevid&format=json",
+          "revid": 12638195,
+          "sha256": "104da0c256ea2ef1552eb471dca9480e01dd42b7d549e06f3798841c8bc14cfc",
+          "bytes": 15062,
+          "section_hint": "Homily 45"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_46.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638192&prop=text%7Crevid&format=json",
+          "revid": 12638192,
+          "sha256": "730c101730ed9d0e2045cb665e310386a52d215976cb1589401c61c378789b72",
+          "bytes": 12829,
+          "section_hint": "Homily 46"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_47.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638191&prop=text%7Crevid&format=json",
+          "revid": 12638191,
+          "sha256": "4681df1728d38fbc3f280ae3d890bea78d4b55283119d70cc788d15bef40e38f",
+          "bytes": 22596,
+          "section_hint": "Homily 47"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_48.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638190&prop=text%7Crevid&format=json",
+          "revid": 12638190,
+          "sha256": "7673d7d71ef896cca0e28d0b748be3a6acfcf6191513e8473a9e00ef9739a840",
+          "bytes": 12801,
+          "section_hint": "Homily 48"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_49.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638189&prop=text%7Crevid&format=json",
+          "revid": 12638189,
+          "sha256": "77deb275b02cbc5903c11242431285d44df5af5e6e9d100ac338a87ed5026104",
+          "bytes": 12003,
+          "section_hint": "Homily 49"
+        },
+        {
+          "filename": "pseudo-macarius-en/homily_50.json",
+          "url": "https://en.wikisource.org/w/api.php?action=parse&oldid=12638188&prop=text%7Crevid&format=json",
+          "revid": 12638188,
+          "sha256": "d1dd1f4497ef6649b62ec6c81f2e1582327c511412e4375b62792e502bb6b10e",
+          "bytes": 12139,
+          "section_hint": "Homily 50"
+        }
+      ]
+    },
+    {
+      "id": "bede-historia-ecclesiastica-la",
+      "resource_id": "fathers:wave3-orig-latin-pd",
+      "collection": "early_christian_orig",
+      "work_id": "bede/historia-ecclesiastica",
+      "author": "Venerable Bede",
+      "work_title": "Historia Ecclesiastica Gentis Anglorum",
+      "language": "la",
+      "language_original": "la",
+      "date_start": 731,
+      "date_end": 731,
+      "century": 8,
+      "edition": "Charles Plummer, Venerabilis Baedae Opera Historica (Oxford: Clarendon, 1896; Plummer d. 1927; The Latin Library PD)",
+      "translator": "Charles Plummer (ed.)",
+      "publication_year": 1896,
+      "translator_death_year": 1927,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "latin-library",
+      "files": [
+        {
+          "filename": "bede-he-la/bedepraef.shtml",
+          "url": "https://www.thelatinlibrary.com/bede/bedepraef.shtml",
+          "sha256": "e3ecd5adbbd061b2f2ff417fa36449088d57d8692971e6b9d2ff5515a976b15e",
+          "bytes": 6166,
+          "section_hint": "Praefatio"
+        },
+        {
+          "filename": "bede-he-la/bede1.shtml",
+          "url": "https://www.thelatinlibrary.com/bede/bede1.shtml",
+          "sha256": "629fd3cf230ed62dd965eb5f52b83614272d8f9bd1614be9b93804554760d7f5",
+          "bytes": 105685,
+          "section_hint": "Liber 1"
+        },
+        {
+          "filename": "bede-he-la/bede2.shtml",
+          "url": "https://www.thelatinlibrary.com/bede/bede2.shtml",
+          "sha256": "8422fabeb202314add63920aeeac8848f7ec8e74024616c8b5e204f4af09f39e",
+          "bytes": 90181,
+          "section_hint": "Liber 2"
+        },
+        {
+          "filename": "bede-he-la/bede3.shtml",
+          "url": "https://www.thelatinlibrary.com/bede/bede3.shtml",
+          "sha256": "2017a384736b790e176dea4a85595667735a116299d3160f6a7f66c32257c676",
+          "bytes": 119000,
+          "section_hint": "Liber 3"
+        },
+        {
+          "filename": "bede-he-la/bede4.shtml",
+          "url": "https://www.thelatinlibrary.com/bede/bede4.shtml",
+          "sha256": "07278e0af90925ecefa88e41b2a0af5d1de4fbdc20272346c741fb37d4c5c245",
+          "bytes": 129360,
+          "section_hint": "Liber 4"
+        },
+        {
+          "filename": "bede-he-la/bede5.shtml",
+          "url": "https://www.thelatinlibrary.com/bede/bede5.shtml",
+          "sha256": "2ba97716549117d15648b83c06e6ea37a4d2937d28108df5b915458d9f0c16e0",
+          "bytes": 129631,
+          "section_hint": "Liber 5"
+        }
+      ]
+    },
+    {
+      "id": "benedict-regula-la",
+      "resource_id": "fathers:wave3-orig-latin-pd",
+      "collection": "early_christian_orig",
+      "work_id": "benedict/regula-sancti-benedicti",
+      "author": "Benedict of Nursia",
+      "work_title": "Regula Sancti Benedicti",
+      "language": "la",
+      "language_original": "la",
+      "date_start": 530,
+      "date_end": 540,
+      "century": 6,
+      "edition": "Regula Sancti Benedicti (The Latin Library PD Latin text, after Wölfflin 1895 / Butler 1912)",
+      "translator": "Eduard Wölfflin (ed.)",
+      "publication_year": 1895,
+      "translator_death_year": 1908,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "latin-library",
+      "files": [
+        {
+          "filename": "benedict-rule-la/benedict.html",
+          "url": "https://www.thelatinlibrary.com/benedict.html",
+          "sha256": "915d0ea6db9c756d84f0360fa22ed486c71babfa29419ac57de56ba21d85d835",
+          "bytes": 98415,
+          "section_hint": "Regula Sancti Benedicti"
+        }
+      ]
+    },
+    {
+      "id": "boethius-tractates-consolation-la",
+      "resource_id": "fathers:wave3-orig-latin-pd",
+      "collection": "early_christian_orig",
+      "work_id": "boethius/opuscula-sacra-et-consolatio",
+      "author": "Boethius",
+      "work_title": "Opuscula Sacra et De Consolatione Philosophiae",
+      "language": "la",
+      "language_original": "la",
+      "date_start": 512,
+      "date_end": 524,
+      "century": 6,
+      "edition": "H. F. Stewart & E. K. Rand, Boethius: The Theological Tractates and The Consolation of Philosophy (Loeb Classical Library, 1918; Project Gutenberg #13316 — Latin)",
+      "translator": "H. F. Stewart and E. K. Rand (eds.)",
+      "publication_year": 1918,
+      "translator_death_year": 1948,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "gutenberg-boethius-la",
+      "files": [
+        {
+          "filename": "boethius-tractates-consol/pg13316-la.txt",
+          "url": "https://gutenberg.pglaf.org/cache/epub/13316/pg13316.txt",
+          "sha256": "44074578f5ef881b766bf835ba6e5bf4805020c83a79806564ffdbc7bd85f018",
+          "bytes": 665773
+        }
+      ]
+    },
+    {
+      "id": "isidore-etymologiae-la",
+      "resource_id": "fathers:wave3-orig-latin-pd",
+      "collection": "early_christian_orig",
+      "work_id": "isidore/etymologiae",
+      "author": "Isidore of Seville",
+      "work_title": "Etymologiae sive Origines (Libri I–XX)",
+      "language": "la",
+      "language_original": "la",
+      "date_start": 615,
+      "date_end": 636,
+      "century": 7,
+      "edition": "W. M. Lindsay, Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX (Oxford Classical Texts, 1911; Lindsay d. 1937; The Latin Library PD)",
+      "translator": "W. M. Lindsay (ed.)",
+      "publication_year": 1911,
+      "translator_death_year": 1937,
+      "license": "pd",
+      "license_key": "pd-patristic",
+      "format": "latin-library",
+      "files": [
+        {
+          "filename": "isidore-etymologiae-la/book01.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/1.shtml",
+          "sha256": "e2d1b76fc30a78bbfb05800f276fa3cc4f03ab6bded5f0d1c3c95c8db2a13afc",
+          "bytes": 195282,
+          "section_hint": "Liber 1"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book02.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/2.shtml",
+          "sha256": "f2cd2a6c7270303e8916ce154c27cd6df44ffe5655b89a962f6702f696e80fc6",
+          "bytes": 141192,
+          "section_hint": "Liber 2"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book03.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/3.shtml",
+          "sha256": "a1b67c91ce31b6166c3123a6486fd622994804630a21452dd96ce22500245034",
+          "bytes": 61287,
+          "section_hint": "Liber 3"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book04.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/4.shtml",
+          "sha256": "6e26241b30dc92b979eeb489ceb79c3977fc778beac4a0e67a546e8ca6e699ad",
+          "bytes": 25788,
+          "section_hint": "Liber 4"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book05.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/5.shtml",
+          "sha256": "f6bf3f6b2e2626bb282a18a780005ea0747ad173fbb3ca3a598af5ad8caf2454",
+          "bytes": 56427,
+          "section_hint": "Liber 5"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book06.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/6.shtml",
+          "sha256": "8519b3f462227c43dbd9d0b9d706b0a32a9365340ea0b9f15647a58988baa845",
+          "bytes": 67335,
+          "section_hint": "Liber 6"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book07.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/7.shtml",
+          "sha256": "44312348f815c0af0ed00ecb532cbe327d3dc6a50f32ef78726b3d8abe37b150",
+          "bytes": 80402,
+          "section_hint": "Liber 7"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book08.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/8.shtml",
+          "sha256": "96480a05bcaa0360188cf5970c0d02914ee2df2e65b62f9ea4d89288d0034439",
+          "bytes": 65576,
+          "section_hint": "Liber 8"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book09.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/9.shtml",
+          "sha256": "8788222d782ebf17c88a3503bd35a4e96365a0a21ab3f7ec2c4be6ef41b9ab9f",
+          "bytes": 73405,
+          "section_hint": "Liber 9"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book10.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/10.shtml",
+          "sha256": "c66db83b19a3746bb4cbf0e58aabc8a2e4b3f53ebe88f2cc8f37f36c03bf2b98",
+          "bytes": 56639,
+          "section_hint": "Liber 10"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book11.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/11.shtml",
+          "sha256": "b21d55f16a4d78ef1f77baedadc0009e0ac60c410a26b5ceeaccca29b8e7be6c",
+          "bytes": 53817,
+          "section_hint": "Liber 11"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book12.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/12.shtml",
+          "sha256": "5c24059536ae2c591b9f77db8d06f8cb211e6dd6bb078a3b6c62e62115d26c00",
+          "bytes": 83212,
+          "section_hint": "Liber 12"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book13.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/13.shtml",
+          "sha256": "6afefe06dc12ebc10ebf55516dcb8015275aef2a7f48803755309c98c0174930",
+          "bytes": 44902,
+          "section_hint": "Liber 13"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book14.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/14.shtml",
+          "sha256": "0781d35e0b51cdc76332d1c3c5119eaa4f616eb8278e732cb7460d6f18df3530",
+          "bytes": 60941,
+          "section_hint": "Liber 14"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book15.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/15.shtml",
+          "sha256": "523540212dae570a4b96ed57ccb12251b997cb352c763040725f42e02d609ede",
+          "bytes": 57322,
+          "section_hint": "Liber 15"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book16.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/16.shtml",
+          "sha256": "50a0b1fd7961a668269ed12dfca6f156dad60ca87f82f637bd7af4c7eb6b8e1c",
+          "bytes": 70214,
+          "section_hint": "Liber 16"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book17.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/17.shtml",
+          "sha256": "9b0a1382bf693f418d6ebb83eff103a69b319ecf471ea6ab64f9032e092c6ac8",
+          "bytes": 71961,
+          "section_hint": "Liber 17"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book18.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/18.shtml",
+          "sha256": "9e09e5cc881c89d7923e5f8be1bfb0514eeff80ca29d270eff526c3305aa0b3f",
+          "bytes": 42807,
+          "section_hint": "Liber 18"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book19.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/19.shtml",
+          "sha256": "105e9c35a06c1d76ebbd08b75429fadc61a2029bbd3b0f984da3c55e3a26647c",
+          "bytes": 68107,
+          "section_hint": "Liber 19"
+        },
+        {
+          "filename": "isidore-etymologiae-la/book20.shtml",
+          "url": "https://www.thelatinlibrary.com/isidore/20.shtml",
+          "sha256": "8c7bd0037df1da29a8fb2867fbcf58a5fc2f933cf8d4a078837661c1bc64653e",
+          "bytes": 36423,
+          "section_hint": "Liber 20"
+        }
+      ]
+    },
+    {
+      "id": "first1k-epistle-to-diognetus-grc",
+      "resource_id": "fathers:wave3-orig-greek-cc-by-sa",
+      "collection": "early_christian_orig",
+      "work_id": "diognetus/epistle-to-diognetus",
+      "author": "Anonymous (Epistle to Diognetus)",
+      "work_title": "Epistle to Diognetus (Epistula ad Diognetum)",
+      "language": "grc",
+      "language_original": "grc",
+      "date_start": 130,
+      "date_end": 200,
+      "century": 2,
+      "edition": "Kirsopp Lake, The Apostolic Fathers Vol. II (Loeb Classical Library, 1913; Lake d. 1946; OpenGreekAndLatin First1KGreek tlg0646.tlg004, CC BY-SA 4.0)",
+      "translator": "Kirsopp Lake (ed.)",
+      "publication_year": 1913,
+      "translator_death_year": 1946,
+      "license": "cc-by-sa-4.0",
+      "license_key": "patristic-cc-by-sa",
+      "format": "first1k-tei",
+      "files": [
+        {
+          "filename": "first1k-diognetus-grc/tlg0646.tlg004.1st1K-grc1.xml",
+          "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0646/tlg004/tlg0646.tlg004.1st1K-grc1.xml",
+          "sha256": "c9aff0733398334ec5ca0fb628269d4ff67734ff2478057d18fc531748b99fd5",
+          "bytes": 50900,
+          "section_hint": "Epistle to Diognetus"
+        }
+      ]
+    },
+    {
+      "id": "first1k-clement-eclogae-propheticae-grc",
+      "resource_id": "fathers:wave3-orig-greek-cc-by-sa",
+      "collection": "early_christian_orig",
+      "work_id": "clement-of-alexandria/eclogae-propheticae",
+      "author": "Clement of Alexandria",
+      "work_title": "Eclogae Propheticae",
+      "language": "grc",
+      "language_original": "grc",
+      "date_start": 190,
+      "date_end": 215,
+      "century": 2,
+      "edition": "Otto Stählin, Clemens Alexandrinus III (GCS 17, Leipzig, 1909; Stählin d. 1949; OpenGreekAndLatin First1KGreek tlg0555.tlg005, CC BY-SA 4.0)",
+      "translator": "Otto Stählin (ed.)",
+      "publication_year": 1909,
+      "translator_death_year": 1949,
+      "license": "cc-by-sa-4.0",
+      "license_key": "patristic-cc-by-sa",
+      "format": "first1k-tei",
+      "files": [
+        {
+          "filename": "first1k-clement-eclogae-grc/tlg0555.tlg005.1st1K-grc1.xml",
+          "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0555/tlg005/tlg0555.tlg005.1st1K-grc1.xml",
+          "sha256": "88aad17aa2873eee84a2fc94d25d71ddda810be37cf56e5424426f3c24e176b9",
+          "bytes": 79171,
+          "section_hint": "Eclogae Propheticae"
+        }
+      ]
+    }
+  ]
+}

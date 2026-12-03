@@ -7,7 +7,7 @@ Verifies five invariants on every push & PR:
   2. Zero NC / ND / proprietary / restricted licenses in active JSON manifests.
   3. Zero binary files and zero files exceeding 5 MiB.
   4. Every JSON file in the repository parses cleanly as UTF-8 JSON.
-  5. Every Python unittest suite across `pipelines/` passes 100%.
+  5. Every Python unittest suite across `pipelines/`, `cc0/`, and `scripts/` passes 100%.
 
 Usage:
     python3 -I scripts/check_open.py [--verbose] [--skip-tests]
@@ -146,7 +146,7 @@ def check_json_and_manifests(files: Sequence[Path], errors: List[str]) -> int:
         except Exception as exc:
             errors.append(f"Invalid JSON in {rel}: {exc}")
             continue
-        if p.name in {"manifest.json", "sources.json"} or rel.parts[0] in {"pipelines", "data"}:
+        if p.name in {"manifest.json", "sources.json"} or rel.parts[0] in {"pipelines", "data", "cc0"}:
             walk_manifest_licenses(data, "", rel, errors)
 
     # Specifically validate cloud-ocr manifest dual-jurisdiction PD rules if present
@@ -165,22 +165,25 @@ def check_json_and_manifests(files: Sequence[Path], errors: List[str]) -> int:
     return json_count
 
 
-def discover_test_dirs(pipelines_dir: Path) -> List[Path]:
+def discover_test_dirs(roots: Sequence[Path]) -> List[Path]:
     found = set()
-    for p in pipelines_dir.rglob("test_*.py"):
-        if any(part in SKIP_DIRS for part in p.parts):
+    for root in roots:
+        if not root.exists():
             continue
-        found.add(p.parent)
+        for p in root.rglob("test_*.py"):
+            if any(part in SKIP_DIRS for part in p.parts):
+                continue
+            found.add(p.parent)
     return sorted(found)
 
 
 def run_unit_tests(verbose: bool, errors: List[str]) -> List[Tuple[str, bool, str]]:
-    pipelines_dir = REPO_ROOT / "pipelines"
-    if not pipelines_dir.exists():
+    search_roots = [REPO_ROOT / "pipelines", REPO_ROOT / "cc0", REPO_ROOT / "scripts"]
+    if not (REPO_ROOT / "pipelines").exists():
         errors.append("Missing pipelines/ directory")
         return []
     results: List[Tuple[str, bool, str]] = []
-    for test_dir in discover_test_dirs(pipelines_dir):
+    for test_dir in discover_test_dirs(search_roots):
         rel = str(test_dir.relative_to(REPO_ROOT))
         cmd = [sys.executable, "-I", "-m", "unittest", "discover", "-s", str(test_dir), "-p", "test_*.py"]
         if verbose:
