@@ -10,6 +10,7 @@ edition and coverage.
 | Matthew Henry, commentary | [matthew-henry/](matthew-henry/) | [Six-volume archive](https://github.com/andcross-studio/open-library/releases/tag/matthew-henry-commentary-v1) |
 | John Wesley, New Testament notes | [john-wesley/](john-wesley/) | [Chapter-tagged archive](https://github.com/andcross-studio/open-library/releases/tag/wesley-new-testament-notes-v1) |
 | Amanda Smith, Sarah H. Bradford, Frederick Douglass, Henry Bibb | [docsouth/](docsouth/) | [Four DocSouth editions](https://github.com/andcross-studio/open-library/releases/tag/docsouth-christian-accounts-v1) |
+| Richard Allen, The Life, Experience, and Gospel Labours (1833) | [Normalized text](docsouth/allen-life-and-gospel-labours.content.01.jsonl) and [edition metadata](docsouth/allen-life-and-gospel-labours.meta.json) | [UNC DocSouth source](https://docsouth.unc.edu/neh/allen/allen.xml) |
 | EEBO-TCP | 307 CC0 works in release archive | [EEBO-TCP Christian works](https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-r20261203T135243Z) |
 | Latin–English Early Historians | Alignment database and edition manifest in release archive | [Early Historians interlinear](https://github.com/andcross-studio/open-library/releases/tag/early-historians-latin-interlinear-v2) |
 | Greek and Syriac page OCR | Unproofread source pages in release archives | [OCR sources and page manifest](https://github.com/andcross-studio/open-library/releases/tag/historical-greek-syriac-ocr-v1) |

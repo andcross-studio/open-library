@@ -149,6 +149,44 @@
       },
       "bytes": 332588,
       "sha256": "8c157709bb0fd2e51e6ff45c0b0fd0982230f0a59cc156de150f3e63ebb5cc27"
+    },
+    {
+      "id": "allen-life-and-gospel-labours",
+      "work_id": "allen-life-and-gospel-labours",
+      "resource_id": "book:allen-life-and-gospel-labours",
+      "title": "The Life, Experience, and Gospel Labours of the Rt. Rev. Richard Allen",
+      "author": "Richard Allen",
+      "author_short": "Allen",
+      "age_id": "awakenings",
+      "stream_id": "wesleyan-holiness",
+      "streams": [
+        "wesleyan-holiness",
+        "ame",
+        "african-american-christian",
+        "biography"
+      ],
+      "date_start": 1833,
+      "date_end": 1833,
+      "century": 19,
+      "language": "en",
+      "is_original": true,
+      "format": "tei_docsouth",
+      "url": "https://docsouth.unc.edu/neh/allen/allen.xml",
+      "local_file": "docsouth/allen.xml",
+      "edition": "Philadelphia: Martin & Boden, 1833 (UNC DocSouth TEI.2 NoC-US)",
+      "translator": null,
+      "editor": null,
+      "orig_pub_year": 1833,
+      "pub_year": 1833,
+      "author_death_year": 1831,
+      "translator_death_year": null,
+      "editor_death_year": null,
+      "death_year": 1831,
+      "license": "pd-docsouth",
+      "license_notes": "Original English 1833 (Richard Allen 1760–1831; UNC Documenting the American South NoC-US/1.0).",
+      "parser_config": {},
+      "bytes": 136801,
+      "sha256": "439f07ee371cfd7fcf99598876cd6825b2a68e76e16b94822e55bd6dcb9a5181"
     }
   ]
 }
