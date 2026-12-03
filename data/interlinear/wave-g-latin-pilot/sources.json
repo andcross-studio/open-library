@@ -1,0 +1,52 @@
+{
+  "resource_id": "app-pack:interlinear.wave-g-latin",
+  "version": 1,
+  "content_hash": "6558d07291814cc4303cdb0bed62df62f3afd7aba47466bb9f8b3b8400d46931",
+  "components": [
+    {
+      "resource_id": "fathers:patristic-wave3-pd",
+      "version": 1,
+      "content_hash": "4692b56560620636084e60b4e8595d788f07a7d3467140d8181306b6deb0f2e0"
+    },
+    {
+      "resource_id": "fathers:wave3-orig-latin-pd",
+      "version": 1,
+      "content_hash": "66f045f7fad63ea9f08d29cf653929a73b9665d800f0e4d1999ef2699c606be5"
+    }
+  ],
+  "license": {
+    "kind": "pd",
+    "statement": "Public-domain editions and translations of pre-800s early Christian texts (1720–1934 editions and publisher-confirmed public-domain texts); each record carries its edition and source URL."
+  },
+  "dependency_pins": [
+    {
+      "resource_id": "app-pack:fathers.patristic-wave3-pd-p1",
+      "version": 2,
+      "content_hash": "f9f12b3f90b18c8c8847514e8bfa188e74d6138e1bb1ac84e432d21f9d6578cf"
+    },
+    {
+      "resource_id": "app-pack:fathers.wave3-orig-latin-pd",
+      "version": 2,
+      "content_hash": "62a2ee6bb76132b58db04c149decc8f7ab193263a04f1828846b893e65881fc8"
+    },
+    {
+      "resource_id": "app-pack:original",
+      "version": 9,
+      "content_hash": "c48af8a7d477cc15e66507ad01e11eb98a9a66132c1b77961921c694e9138ce9"
+    }
+  ],
+  "exports": {
+    "passage_section_align.tsv": {
+      "rows": 55,
+      "sha256": "7260e375bde3cb1fc1f49c021fae58b02ab1ae1a60d50b5f6c0675058a5d4e70"
+    },
+    "passage_orig_tokens.tsv": {
+      "rows": 55,
+      "sha256": "966ec1f2defb8cb949e0455fb292c750daf08f833850200dd065e8e249210c7d"
+    },
+    "passage_word_align.tsv": {
+      "rows": 4374,
+      "sha256": "66091729bf5efa6b4d8f3d3432baa15ece8fad734150f9795da2e495ad8a509e"
+    }
+  }
+}
