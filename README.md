@@ -46,6 +46,11 @@ This repository publishes:
 
 ---
 
+## Browse recent datasets
+
+- [World Bible verse text, Aramaic and Gothic witnesses, and Odes](data/scripture/december-2026/)
+- [Download editions, alignment databases, source OCR, and checksums](https://github.com/andcross-studio/open-library/releases)
+
 ## Quickstart
 
 ### 1. Verify Everything Offline (Python 3.10+, stdlib only)

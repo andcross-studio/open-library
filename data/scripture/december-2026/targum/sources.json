@@ -1,0 +1,134 @@
+[
+  {
+    "book": "1Kgs",
+    "ref": "Targum Jonathan on I Kings",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_I_Kings?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "b091306e8447da2b7ce54da0d0c811d2d47e11e5da23ac76569d28e7f8f6f5b4"
+  },
+  {
+    "book": "1Sam",
+    "ref": "Targum Jonathan on I Samuel",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_I_Samuel?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "b846647b1145fc8cccbed35cea8df580e5594f114f3ca75ba6a86a441dbe1df5"
+  },
+  {
+    "book": "2Kgs",
+    "ref": "Targum Jonathan on II Kings",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_II_Kings?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "ec75c526bcb60d9534f9eac475485e513b405a8af31066b7eff8e5573428de12"
+  },
+  {
+    "book": "2Sam",
+    "ref": "Targum Jonathan on II Samuel",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_II_Samuel?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "2a6cd6b46c654f82fc90e2e8e42cc7f2176f8c9a87159df1059b125e0df29481"
+  },
+  {
+    "book": "Amos",
+    "ref": "Targum Jonathan on Amos",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Amos?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "6a88b5f56bcf2bf90625ee459dc850b718937da9f16c89019c5e62e2fc9187d0"
+  },
+  {
+    "book": "Ezek",
+    "ref": "Targum Jonathan on Ezekiel",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Ezekiel?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "f0ef7ddf4db72b107fabf0fbeb7128f82956be5c18d58e24c766aa787c65031a"
+  },
+  {
+    "book": "Hab",
+    "ref": "Targum Jonathan on Habakkuk",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Habakkuk?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "0b5da1299fc03b7e303e3a0bdb21de6690eac1d964b7e00b5a8a63263d9af5df"
+  },
+  {
+    "book": "Hag",
+    "ref": "Targum Jonathan on Haggai",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Haggai?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "efb3e81cc744ac5f2bc57b3c94abfb8e790efcad61a52b4af39cd086f2ca98c6"
+  },
+  {
+    "book": "Hos",
+    "ref": "Targum Jonathan on Hosea",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Hosea?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "29b7bc55575d93db4632aae3c097564ce42ee2173e3abc700689b101424dbab2"
+  },
+  {
+    "book": "Isa",
+    "ref": "Targum Jonathan on Isaiah",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Isaiah?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "4e7fd7eed47c91dfdded55eeb399f1a0f2f243beb43801485e31f46180a999b7"
+  },
+  {
+    "book": "Jer",
+    "ref": "Targum Jonathan on Jeremiah",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Jeremiah?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "83eddf2e879f48a41ffae8b37639a25f734cacdd0496e592f83e219b161bc82b"
+  },
+  {
+    "book": "Joel",
+    "ref": "Targum Jonathan on Joel",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Joel?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "f96c10bb7d7e47b49e8d40c01cab97fc9d78d5ba0162718e06b7e130898450b5"
+  },
+  {
+    "book": "Jonah",
+    "ref": "Targum Jonathan on Jonah",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Jonah?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "72d5e73393974a2284bfa8ccce646cc7507636c67a1d5dfcab9535b0c55464e7"
+  },
+  {
+    "book": "Josh",
+    "ref": "Targum Jonathan on Joshua",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Joshua?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "9f918ec8629504fc3033cde04c5ba2e2a0eab621b7b7466a1ef992a3b6d60c0d"
+  },
+  {
+    "book": "Judg",
+    "ref": "Targum Jonathan on Judges",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Judges?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "411c27bc9ecfb3c8d00b52101e761d02ff919beb5931bedd5e75a4189846fb96"
+  },
+  {
+    "book": "Mal",
+    "ref": "Targum Jonathan on Malachi",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Malachi?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "0b2c2be4a8176cbec59fc154576823cfeb73da8973d7479a6b2bd95e206646c7"
+  },
+  {
+    "book": "Mic",
+    "ref": "Targum Jonathan on Micah",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Micah?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "efec859505f76a03a79a632c16f435ef6732e25d3fc2d2afe584feb5f33e22b9"
+  },
+  {
+    "book": "Nah",
+    "ref": "Targum Jonathan on Nahum",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Nahum?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "fd90038831093a90b7cb9d558576054c1a70a4ab2877eae021800f6e515cbcb0"
+  },
+  {
+    "book": "Obad",
+    "ref": "Targum Jonathan on Obadiah",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Obadiah?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "36fdd11caf329fd61ab9bf25cb5913c826a0590cd7448fe52c4e14f7cf6943dd"
+  },
+  {
+    "book": "Ps",
+    "ref": "Aramaic Targum to Psalms",
+    "url": "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Psalms?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "0fa8878ad89e4dc358afcfd372cf85aa83314bdaed2a915723a79c77df894e6d"
+  },
+  {
+    "book": "Zech",
+    "ref": "Targum Jonathan on Zechariah",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Zechariah?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "412356984c87852bcb60598baa8b6b0296c40388da2dd66780ce957194831701"
+  },
+  {
+    "book": "Zeph",
+    "ref": "Targum Jonathan on Zephaniah",
+    "url": "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Zephaniah?version=hebrew%7CMikraot+Gedolot&return_format=text_only",
+    "sha256": "a047f05df79a0cd21436c807ec445dcdece9d0eb42ac587a7d7c58e012ba1b65"
+  }
+]

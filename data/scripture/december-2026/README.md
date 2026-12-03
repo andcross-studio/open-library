@@ -1,0 +1,13 @@
+# December 2026 Scripture source editions
+
+This directory contains the actual verse text in plain TSV or JSONL. Bible
+files are grouped by edition and source book. The witness files preserve their
+source record IDs and omit no rows from the corresponding normalized streams.
+
+| Edition | Source files | Download and attribution |
+|---|---|---|
+| Five public-domain World Bible editions | Edition folders; per-edition attribution and source hashes in [world-bibles.json](world-bibles.json) | [Wave 2 release](https://github.com/andcross-studio/open-library/releases/tag/world-bibles-wave2-r20261203T133529Z) |
+| Gothic Bible witnesses | [gothic/](gothic/) | [Streitberg 1919 historical text via the Wulfila Project](https://github.com/andcross-studio/open-library/releases/tag/gothic-bible-witnesses-v1) |
+| Jonathan and Psalms Targums | [targum/](targum/) | [Public Domain Mikraot Gedolot via Sefaria](https://github.com/andcross-studio/open-library/releases/tag/targum-witnesses-r20261203T142305Z) |
+| Odes 19 and 42 | [odes-harris-1911.tsv](odes-harris-1911.tsv) | [J. Rendel Harris, 1911, pp. 116 and 139–140](https://github.com/andcross-studio/open-library/releases/tag/odes-19-42-harris-1911-v1) |
+| Berean translation tables | Publisher TSVs with original checksums | [BSB and MSB translation tables](https://github.com/andcross-studio/open-library/releases/tag/berean-translation-tables-v1) |

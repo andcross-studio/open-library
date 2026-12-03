@@ -1,0 +1,75 @@
+{
+  "bucket": "cc0-pd",
+  "bucket_license": "CC0-1.0 / Worldwide Public Domain",
+  "category": "bible",
+  "format": "andcross-open-release/1",
+  "item_count": 5,
+  "items": [
+    {
+      "archive_path": "files/cs-kralice1613/bible_cs-kralice1613@v1.points.tsv.gz",
+      "attribution": "Jan Blahoslav and the Unity of the Brethren. Source: https://ebible.org/find/details.php?id=ces1613",
+      "bucket": "cc0-pd",
+      "bytes": 6811120,
+      "category": "bible",
+      "id": "cs-kralice1613",
+      "language": "cs",
+      "license": "Public Domain",
+      "sha256": "424f2cbd71fcc5443bc9ab18cd1a4e430a914183332c47d84f5169180be3b4a5",
+      "title": "Czech Bible Kralická",
+      "verse_count": 31172
+    },
+    {
+      "archive_path": "files/fa-opv/bible_fa-opv@v1.points.tsv.gz",
+      "attribution": "Robert Bruce and earlier translators. Source: https://ebible.org/find/details.php?id=pesOPV",
+      "bucket": "cc0-pd",
+      "bytes": 7464324,
+      "category": "bible",
+      "id": "fa-opv",
+      "language": "fa",
+      "license": "Public Domain",
+      "sha256": "f0a9266de80c1783202df4a29c17cbd5b58b959e0011d134cdcec5f2d88d20b5",
+      "title": "Old Persian Version",
+      "verse_count": 31088
+    },
+    {
+      "archive_path": "files/my-judson1840/bible_my-judson1840@v1.points.tsv.gz",
+      "attribution": "Adoniram Judson. Source: https://ebible.org/find/details.php?id=myajvb",
+      "bucket": "cc0-pd",
+      "bytes": 7382672,
+      "category": "bible",
+      "id": "my-judson1840",
+      "language": "my",
+      "license": "Public Domain",
+      "sha256": "6a65fa460a515c2124de0baefe9e48f70504a4f7f33c61b09d6831b049947147",
+      "title": "Burmese Judson Bible",
+      "verse_count": 31045
+    },
+    {
+      "archive_path": "files/sr-cyrl-karadzic/bible_sr-cyrl-karadzic@v1.points.tsv.gz",
+      "attribution": "Vuk Karadžić and Đura Daničić. Source: https://ebible.org/find/details.php?id=srp1868",
+      "bucket": "cc0-pd",
+      "bytes": 7322621,
+      "category": "bible",
+      "id": "sr-cyrl-karadzic",
+      "language": "sr-Cyrl",
+      "license": "Public Domain",
+      "sha256": "0b781a5a455c51557bfefe7e50f989d64a6dfe8fef97cf4e4bc37862ae17751b",
+      "title": "Daničić–Karadžić Serbian Bible (Cyrillic)",
+      "verse_count": 31111
+    },
+    {
+      "archive_path": "files/sr-latn-karadzic/bible_sr-latn-karadzic@v1.points.tsv.gz",
+      "attribution": "Vuk Karadžić and Đura Daničić. Source: https://ebible.org/find/details.php?id=srp1865",
+      "bucket": "cc0-pd",
+      "bytes": 6971995,
+      "category": "bible",
+      "id": "sr-latn-karadzic",
+      "language": "sr-Latn",
+      "license": "Public Domain",
+      "sha256": "1105493479f91f97cf7ef3742f69e86396b21c555672b6644171836624ce0ae0",
+      "title": "Daničić–Karadžić Serbian Bible (Latin)",
+      "verse_count": 31111
+    }
+  ],
+  "release_tag": "world-bibles-wave2-r20261203T133529Z"
+}
