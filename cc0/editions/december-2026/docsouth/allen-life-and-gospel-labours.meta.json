@@ -1,0 +1,28 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "allen-life-and-gospel-labours",
+  "title": "The Life, Experience, and Gospel Labours of the Rt. Rev. Richard Allen",
+  "author": "Richard Allen",
+  "author_short": "Allen",
+  "age_id": "awakenings",
+  "track": null,
+  "date_start": 1833,
+  "date_end": 1833,
+  "century": 19,
+  "language": "en",
+  "is_original": true,
+  "edition": "Philadelphia: Martin & Boden, 1833 (UNC DocSouth TEI.2 NoC-US)",
+  "translator": null,
+  "pub_year": 1833,
+  "license": "pd-docsouth",
+  "source_url": "https://docsouth.unc.edu/neh/allen/allen.xml",
+  "records": 162,
+  "author_death_year": 1831,
+  "streams": [
+    "wesleyan-holiness",
+    "ame",
+    "african-american-christian",
+    "biography"
+  ],
+  "death_year": 1831
+}
