@@ -12,6 +12,7 @@ edition and coverage.
 | Amanda Smith, Sarah H. Bradford, Frederick Douglass, Henry Bibb | [docsouth/](docsouth/) | [Four DocSouth editions](https://github.com/andcross-studio/open-library/releases/tag/docsouth-christian-accounts-v1) |
 | Richard Allen, The Life, Experience, and Gospel Labours (1833) | [Normalized text](docsouth/allen-life-and-gospel-labours.content.01.jsonl) and [edition metadata](docsouth/allen-life-and-gospel-labours.meta.json) | [UNC DocSouth source](https://docsouth.unc.edu/neh/allen/allen.xml) |
 | Sojourner Truth, Narrative of Sojourner Truth (1850) | [Normalized text](docsouth/sojourner-truth-narrative-1850.content.01.jsonl) and [edition metadata](docsouth/sojourner-truth-narrative-1850.meta.json) | [UNC DocSouth source](https://docsouth.unc.edu/neh/truth50/truth50.xml) |
+| William J. Simmons, Men of Mark (1887) | [Normalized text and edition metadata](docsouth/) | [UNC DocSouth source](https://docsouth.unc.edu/neh/simmons/simmons.xml) |
 | EEBO-TCP | 307 CC0 works in release archive | [EEBO-TCP Christian works](https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-r20261203T135243Z) |
 | Latin–English Early Historians | Alignment database and edition manifest in release archive | [Early Historians interlinear](https://github.com/andcross-studio/open-library/releases/tag/early-historians-latin-interlinear-v2) |
 | Greek and Syriac page OCR | Unproofread source pages in release archives | [OCR sources and page manifest](https://github.com/andcross-studio/open-library/releases/tag/historical-greek-syriac-ocr-v1) |
