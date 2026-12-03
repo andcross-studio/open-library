@@ -1,0 +1,106 @@
+# Round-2 precision sample (seed 3311), labelled by hand by lane XR (Claude Opus 5.5) from the BSB with the
+# Greek/Hebrew evidence beside it, 2026-11-12. Columns: n, from, to, link (1 = the citing verse really draws
+# on the cited verse), type (1 = drawn as the right class: quotation rule, allusion dots, or echo), note.
+n	stratum	from	to	link	type	note
+1	nt formula mark	Luke.20.42	Ps.110.1	1	1	
+2	nt formula mark	Matt.27.9	Zech.11.12	1	1	Zech 11:12–13, given under Jeremiah's name
+3	nt formula mark	Matt.4.7	Deut.6.16	1	1	
+4	nt formula mark	Luke.19.46	Isa.56.7	1	1	
+5	nt formula mark	Matt.21.13	Jer.7.11	1	1	"a den of robbers"
+6	nt formula mark	Luke.2.23	Exod.13.12	1	1	Exod 13:2, 12 paraphrased under a formula
+7	nt formula mark	John.12.38	Isa.53.1	1	1	
+8	nt formula mark	Luke.20.17	Ps.118.22	1	1	
+9	nt formula mark	1Cor.10.7	Exod.32.6	1	1	
+10	nt formula mark	Matt.21.16	Ps.8.2	1	1	
+11	nt formula mark	Heb.10.7	Ps.40.7	1	1	
+12	nt formula mark	Matt.24.15	Dan.12.11	1	1	"spoken through the prophet Daniel"
+13	nt quotation mark	Acts.13.41	Hab.1.5	1	1	
+14	nt quotation mark	Mark.9.48	Isa.66.24	1	1	
+15	nt quotation mark	Heb.11.18	Gen.21.12	1	1	
+16	nt quotation mark	Rom.11.27	Isa.59.21	1	1	Isa 59:20–21 with 27:9
+17	nt quotation mark	Rom.2.6	Ps.62.12	1	1	
+18	nt quotation mark	Luke.3.6	Isa.40.5	1	1	
+19	nt quotation mark	1Pet.4.18	Prov.11.31	1	1	
+20	nt quotation mark	Luke.3.5	Isa.40.4	1	1	
+21	nt quotation mark	Heb.2.9	Ps.8.5	1	1	the wording of Ps 8 quoted in 2:7, taken up again
+22	nt quotation mark	Luke.1.79	Ps.107.10	1	1	a verbatim phrase of LXX Ps 106:10 (also Isa 9:1)
+23	nt quotation mark	Matt.13.15	Isa.6.10	1	1	
+24	nt quotation mark	Rev.9.20	Isa.2.8	1	0	"the works of their hands": allusion
+25	nt quotation mark	Heb.8.12	Jer.31.34	1	1	
+26	nt quotation mark	Mark.7.10	Exod.21.17	1	1	
+27	nt allusion mark	Rom.3.15	Isa.59.7	1	0	Rom 3:15–17 quote Isa 59:7–8: a quotation drawn as an allusion
+28	nt allusion mark	Eph.6.17	Isa.59.17	1	1	
+29	nt allusion mark	Luke.1.69	2Sam.22.3	1	1	
+30	nt allusion mark	Luke.7.46	Ps.23.5	0	0	anointing the head is a custom, not Ps 23
+31	nt allusion mark	Gal.3.8	Gen.18.18	1	0	a quotation under a formula (Gen 12:3 and 18:18), drawn as an allusion
+32	nt allusion mark	Heb.1.11	Isa.51.6	1	1	
+33	nt allusion mark	Mark.10.19	Exod.20.12	1	0	the commandment quoted, drawn as an allusion
+34	nt allusion mark	Rom.9.20	Isa.45.9	1	1	
+35	nt allusion mark	Gal.3.8	Gen.22.18	1	0	as 31
+36	nt allusion mark	Rev.11.4	Zech.4.3	1	1	
+37	nt allusion mark	Jas.5.5	Jer.12.3	1	1	
+38	nt allusion mark	1Pet.3.14	Isa.8.12	1	0	quotes Isa 8:12, drawn as an allusion
+39	nt sheet only	Mark.7.22	Prov.23.6	0	0	
+40	nt sheet only	Rev.14.11	Gen.19.28	1	1	
+41	nt sheet only	Matt.5.34	Isa.66.1	1	1	
+42	nt sheet only	Matt.16.27	Job.21.19	0	0	the source is Ps 62:12
+43	nt sheet only	Rev.2.14	Lev.19.14	0	0	
+44	nt sheet only	Acts.8.19	Num.27.18	0	0	
+45	nt sheet only	Luke.12.46	Job.21.17	0	0	
+46	nt sheet only	Luke.14.31	2Chr.25.19	0	0	
+47	nt echo	Rev.18.8	Jer.50.31	1	1	Rev 18 draws on Jeremiah's oracles against Babylon
+48	nt echo	Rev.16.1	Ps.69.24	1	1	
+49	nt echo	1Pet.4.3	2Chr.15.8	0	0	
+50	nt echo	Acts.17.25	Gen.2.7	1	1	
+51	nt echo	1Thess.5.23	Lev.20.8	0	0	
+52	ot formula mark	Josh.8.31	Exod.24.5	0	0	Josh 8:31 quotes Deut 27:5–6; Exod 24:5 only shares the offerings
+53	ot formula mark	2Kgs.14.6	Deut.24.16	1	1	
+54	ot formula mark	Neh.13.1	Deut.23.3	1	1	
+55	ot formula mark	1Kgs.2.3	Deut.26.17	1	1	
+56	ot formula mark	Josh.8.31	Deut.27.5	1	1	
+57	ot formula mark	2Chr.25.4	2Kgs.14.6	1	1	
+58	ot formula mark	Josh.8.31	Deut.27.6	1	1	
+59	ot formula mark	Neh.8.14	1Kgs.8.2	0	0	the feast of the seventh month, not the law cited
+60	ot quotation mark	Neh.9.17	Ps.145.8	1	1	the creed of Exod 34:6
+61	ot quotation mark	Isa.4.5	Exod.13.22	1	0	the pillar of cloud and fire: allusion
+62	ot quotation mark	Ps.97.8	Ps.48.11	1	1	
+63	ot quotation mark	1Chr.18.16	2Sam.8.17	1	1	
+64	ot quotation mark	Ruth.2.13	Gen.33.15	0	0	a stock phrase
+65	ot quotation mark	Prov.13.2	Prov.12.14	1	1	a doublet within Proverbs
+66	ot quotation mark	2Chr.14.1	1Kgs.15.8	1	1	
+67	ot quotation mark	1Chr.21.18	2Sam.24.18	1	1	
+68	ot quotation mark	Deut.5.27	Exod.20.19	1	0	a retelling: allusion
+69	ot quotation mark	Neh.7.22	Ezra.2.19	1	1	
+70	ot quotation mark	Ps.135.13	Exod.3.15	1	1	
+71	ot quotation mark	Deut.1.15	Exod.18.25	1	1	
+72	ot quotation mark	Neh.7.70	Ezra.2.69	1	1	
+73	ot quotation mark	Ps.96.4	Ps.48.1	1	1	
+74	ot quotation mark	1Chr.17.16	2Sam.7.18	1	1	
+75	ot quotation mark	2Chr.18.26	1Kgs.22.27	1	1	
+76	ot allusion mark	2Kgs.5.27	Exod.4.6	1	1	
+77	ot allusion mark	2Sam.17.8	Judg.18.25	0	0	a shared idiom
+78	ot allusion mark	1Kgs.18.38	Lev.9.24	1	1	
+79	ot allusion mark	Ezek.28.13	Exod.28.20	1	1	
+80	ot allusion mark	Ps.70.3	Ps.35.21	0	0	the parallel is Ps 40:15; "Aha, aha" alone is stock
+81	ot allusion mark	2Kgs.9.8	Deut.32.36	0	0	a shared idiom; 2 Kgs 9:8 repeats 1 Kgs 21:21
+82	ot allusion mark	Prov.13.9	Job.21.17	1	1	
+83	ot allusion mark	1Chr.14.10	1Sam.23.2	0	0	the parallel is 2 Sam 5:19
+84	ot allusion mark	Joel.2.17	Ps.115.2	1	0	quotes "Where is their God?" verbatim, drawn as an allusion
+85	ot allusion mark	2Chr.31.1	2Kgs.18.4	1	1	
+86	ot allusion mark	Ezek.16.11	Gen.24.22	0	0	
+87	ot allusion mark	Josh.24.9	Num.22.5	1	1	
+88	ot allusion mark	Josh.11.14	Deut.20.14	1	1	
+89	ot allusion mark	Isa.48.21	Exod.17.6	1	1	
+90	ot sheet only	Ezra.3.12	Ps.27.6	0	0	
+91	ot sheet only	1Chr.20.6	Num.13.32	0	0	the parallel is 2 Sam 21:20
+92	ot sheet only	Deut.10.6	Lev.6.22	0	0	
+93	ot sheet only	2Chr.29.8	Jer.51.37	0	0	a stock curse formula
+94	ot sheet only	Ps.80.7	Num.6.25	1	1	the Aaronic blessing
+95	ot sheet only	Ps.96.11	Ps.69.34	0	0	
+96	ot sheet only	1Chr.5.21	Num.31.35	0	0	
+97	ot sheet only	Ezek.21.29	Lam.2.14	0	0	
+98	ot echo	Jer.31.4	Isa.44.26	0	0	
+99	ot echo	Zech.14.4	Ezek.38.20	1	1	the theophany earthquake
+100	ot echo	Ps.148.6	Ps.93.1	0	0	
+101	ot echo	Deut.29.1	Lev.26.44	0	0	
+102	ot echo	Ps.89.29	2Sam.7.12	1	1	Ps 89 on Nathan's oracle

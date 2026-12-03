@@ -1,0 +1,34 @@
+# The cross-reference echo's stop-list (contract §19, echo v2; specification v1/v2): content lemmas so common that
+# two of them shared say nothing about a pair. They don't count toward the "at least two shared" test; one could still
+# pass as the one rare lemma, which none of them is. A pair that passes keeps their rows.
+# id: the original pack's lexicon.id; strongs: its Strong's number (crossref_echo.py refuses the list when the pack's
+# entry of that id has another number). One row per entry: be, say/speak, all, do/make, give, go, come, have.
+id	lang	strongs	lemma	gloss
+2049	hbo	H1961	הָיָה	to be
+2022	arc	H1934	הֲוָא	to be
+10855	grc	G1510	εἰμί	to be
+10441	grc	G1096	γίνομαι	to be
+580	hbo	H559	אָמַר	to say
+581	arc	H560	אֲמַר	to say
+1768	hbo	H1696	דָבַר	to speak
+11381	grc	G2036	εἶπον	to say
+11391	grc	G2046	ἐρῶ	to say
+12348	grc	G3004	λέγω	to say
+12324	grc	G2980	λαλέω	to speak
+14590	grc	G5346	φημί	to say
+3810	hbo	H3605	כֹּל	all
+3811	arc	H3606	כֹּל	all
+13200	grc	G3956	πᾶς	all
+6639	hbo	H6213	עָשָׂה	to make, to do
+6016	arc	H5648	עֲבַד	to make, to do
+13404	grc	G4160	ποιέω	to do, to make
+5751	hbo	H5414	נָתַן	to give
+3237	arc	H3052	יְהַב	to give
+10670	grc	G1325	δίδωμι	to give
+2068	hbo	H1980	הָלַךְ	to go
+244	arc	H236	אֲזַל	to go
+13442	grc	G4198	πορεύω	to go
+976	hbo	H935	בּוֹא	to come
+893	arc	H858	אֲתָה	to come
+11409	grc	G2064	ἔρχομαι	to come
+11537	grc	G2192	ἔχω	to have

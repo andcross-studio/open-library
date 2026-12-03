@@ -1,0 +1,3 @@
+__pycache__/
+# Pinned downloads, OCR models, rendered pages, and pilot outputs: never committed
+.data/

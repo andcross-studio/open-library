@@ -1,0 +1,7739 @@
+{
+  "format": "andcross-book-names-i18n/1",
+  "description": "Localized Bible book names (title, short, abbr) keyed by BCP-47 language tag and OSIS book code, extracted from verified open-licensed USFM headers by tools/i18n/extract_book_names.py. Consumable directly by the content pipeline and iOS (Localizable.xcstrings, book picker, BibleBooks, and cross-reference formatter).",
+  "canonicalBooks": [
+    "Gen",
+    "Exod",
+    "Lev",
+    "Num",
+    "Deut",
+    "Josh",
+    "Judg",
+    "Ruth",
+    "1Sam",
+    "2Sam",
+    "1Kgs",
+    "2Kgs",
+    "1Chr",
+    "2Chr",
+    "Ezra",
+    "Neh",
+    "Esth",
+    "Job",
+    "Ps",
+    "Prov",
+    "Eccl",
+    "Song",
+    "Isa",
+    "Jer",
+    "Lam",
+    "Ezek",
+    "Dan",
+    "Hos",
+    "Joel",
+    "Amos",
+    "Obad",
+    "Jonah",
+    "Mic",
+    "Nah",
+    "Hab",
+    "Zeph",
+    "Hag",
+    "Zech",
+    "Mal",
+    "Matt",
+    "Mark",
+    "Luke",
+    "John",
+    "Acts",
+    "Rom",
+    "1Cor",
+    "2Cor",
+    "Gal",
+    "Eph",
+    "Phil",
+    "Col",
+    "1Thess",
+    "2Thess",
+    "1Tim",
+    "2Tim",
+    "Titus",
+    "Phlm",
+    "Heb",
+    "Jas",
+    "1Pet",
+    "2Pet",
+    "1John",
+    "2John",
+    "3John",
+    "Jude",
+    "Rev"
+  ],
+  "deuterocanonicalBooks": [
+    "Tob",
+    "Jdt",
+    "AddEsth",
+    "EsthGr",
+    "Wis",
+    "Sir",
+    "Bar",
+    "EpJer",
+    "PrAzar",
+    "Sus",
+    "Bel",
+    "DanGr",
+    "1Macc",
+    "2Macc",
+    "1Esd",
+    "PrMan",
+    "2Esd",
+    "AddPs",
+    "3Macc",
+    "4Macc"
+  ],
+  "languages": {
+    "en": {
+      "nativeName": "English",
+      "englishName": "English",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "engbsb",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "eng-web",
+          "license": "pd",
+          "role": "deuterocanon+abbr",
+          "booksUsed": 81
+        },
+        {
+          "id": "eng-kjv",
+          "license": "pd",
+          "role": "deuterocanon",
+          "booksUsed": 4
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Genesis",
+          "short": "Genesis",
+          "abbr": "Gen"
+        },
+        "Exod": {
+          "title": "Exodus",
+          "short": "Exodus",
+          "abbr": "Exo"
+        },
+        "Lev": {
+          "title": "Leviticus",
+          "short": "Leviticus",
+          "abbr": "Lev"
+        },
+        "Num": {
+          "title": "Numbers",
+          "short": "Numbers",
+          "abbr": "Num"
+        },
+        "Deut": {
+          "title": "Deuteronomy",
+          "short": "Deuteronomy",
+          "abbr": "Deu"
+        },
+        "Josh": {
+          "title": "Joshua",
+          "short": "Joshua",
+          "abbr": "Jos"
+        },
+        "Judg": {
+          "title": "Judges",
+          "short": "Judges",
+          "abbr": "Jdg"
+        },
+        "Ruth": {
+          "title": "Ruth",
+          "short": "Ruth",
+          "abbr": "Rut"
+        },
+        "1Sam": {
+          "title": "1 Samuel",
+          "short": "1 Samuel",
+          "abbr": "1Sa"
+        },
+        "2Sam": {
+          "title": "2 Samuel",
+          "short": "2 Samuel",
+          "abbr": "2Sa"
+        },
+        "1Kgs": {
+          "title": "1 Kings",
+          "short": "1 Kings",
+          "abbr": "1Ki"
+        },
+        "2Kgs": {
+          "title": "2 Kings",
+          "short": "2 Kings",
+          "abbr": "2Ki"
+        },
+        "1Chr": {
+          "title": "1 Chronicles",
+          "short": "1 Chronicles",
+          "abbr": "1Ch"
+        },
+        "2Chr": {
+          "title": "2 Chronicles",
+          "short": "2 Chronicles",
+          "abbr": "2Ch"
+        },
+        "Ezra": {
+          "title": "Ezra",
+          "short": "Ezra",
+          "abbr": "Ezr"
+        },
+        "Neh": {
+          "title": "Nehemiah",
+          "short": "Nehemiah",
+          "abbr": "Neh"
+        },
+        "Esth": {
+          "title": "Esther",
+          "short": "Esther",
+          "abbr": "Est"
+        },
+        "Job": {
+          "title": "Job",
+          "short": "Job",
+          "abbr": "Job"
+        },
+        "Ps": {
+          "title": "Psalms",
+          "short": "Psalms",
+          "abbr": "Psa"
+        },
+        "Prov": {
+          "title": "Proverbs",
+          "short": "Proverbs",
+          "abbr": "Pro"
+        },
+        "Eccl": {
+          "title": "Ecclesiastes",
+          "short": "Ecclesiastes",
+          "abbr": "Ecc"
+        },
+        "Song": {
+          "title": "Song",
+          "short": "Song",
+          "abbr": "Sng"
+        },
+        "Isa": {
+          "title": "Isaiah",
+          "short": "Isaiah",
+          "abbr": "Isa"
+        },
+        "Jer": {
+          "title": "Jeremiah",
+          "short": "Jeremiah",
+          "abbr": "Jer"
+        },
+        "Lam": {
+          "title": "Lamentations",
+          "short": "Lamentations",
+          "abbr": "Lam"
+        },
+        "Ezek": {
+          "title": "Ezekiel",
+          "short": "Ezekiel",
+          "abbr": "Eze"
+        },
+        "Dan": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Dan"
+        },
+        "Hos": {
+          "title": "Hosea",
+          "short": "Hosea",
+          "abbr": "Hos"
+        },
+        "Joel": {
+          "title": "Joel",
+          "short": "Joel",
+          "abbr": "Jol"
+        },
+        "Amos": {
+          "title": "Amos",
+          "short": "Amos",
+          "abbr": "Amo"
+        },
+        "Obad": {
+          "title": "Obadiah",
+          "short": "Obadiah",
+          "abbr": "Oba"
+        },
+        "Jonah": {
+          "title": "Jonah",
+          "short": "Jonah",
+          "abbr": "Jon"
+        },
+        "Mic": {
+          "title": "Micah",
+          "short": "Micah",
+          "abbr": "Mic"
+        },
+        "Nah": {
+          "title": "Nahum",
+          "short": "Nahum",
+          "abbr": "Nah"
+        },
+        "Hab": {
+          "title": "Habakkuk",
+          "short": "Habakkuk",
+          "abbr": "Hab"
+        },
+        "Zeph": {
+          "title": "Zephaniah",
+          "short": "Zephaniah",
+          "abbr": "Zep"
+        },
+        "Hag": {
+          "title": "Haggai",
+          "short": "Haggai",
+          "abbr": "Hag"
+        },
+        "Zech": {
+          "title": "Zechariah",
+          "short": "Zechariah",
+          "abbr": "Zec"
+        },
+        "Mal": {
+          "title": "Malachi",
+          "short": "Malachi",
+          "abbr": "Mal"
+        },
+        "Matt": {
+          "title": "Matthew",
+          "short": "Matthew",
+          "abbr": "Mat"
+        },
+        "Mark": {
+          "title": "Mark",
+          "short": "Mark",
+          "abbr": "Mrk"
+        },
+        "Luke": {
+          "title": "Luke",
+          "short": "Luke",
+          "abbr": "Luk"
+        },
+        "John": {
+          "title": "John",
+          "short": "John",
+          "abbr": "Jhn"
+        },
+        "Acts": {
+          "title": "Acts",
+          "short": "Acts",
+          "abbr": "Act"
+        },
+        "Rom": {
+          "title": "Romans",
+          "short": "Romans",
+          "abbr": "Rom"
+        },
+        "1Cor": {
+          "title": "1 Corinthians",
+          "short": "1 Corinthians",
+          "abbr": "1Co"
+        },
+        "2Cor": {
+          "title": "2 Corinthians",
+          "short": "2 Corinthians",
+          "abbr": "2Co"
+        },
+        "Gal": {
+          "title": "Galatians",
+          "short": "Galatians",
+          "abbr": "Gal"
+        },
+        "Eph": {
+          "title": "Ephesians",
+          "short": "Ephesians",
+          "abbr": "Eph"
+        },
+        "Phil": {
+          "title": "Philippians",
+          "short": "Philippians",
+          "abbr": "Php"
+        },
+        "Col": {
+          "title": "Colossians",
+          "short": "Colossians",
+          "abbr": "Col"
+        },
+        "1Thess": {
+          "title": "1 Thessalonians",
+          "short": "1 Thessalonians",
+          "abbr": "1Th"
+        },
+        "2Thess": {
+          "title": "2 Thessalonians",
+          "short": "2 Thessalonians",
+          "abbr": "2Th"
+        },
+        "1Tim": {
+          "title": "1 Timothy",
+          "short": "1 Timothy",
+          "abbr": "1Ti"
+        },
+        "2Tim": {
+          "title": "2 Timothy",
+          "short": "2 Timothy",
+          "abbr": "2Ti"
+        },
+        "Titus": {
+          "title": "Titus",
+          "short": "Titus",
+          "abbr": "Tit"
+        },
+        "Phlm": {
+          "title": "Philemon",
+          "short": "Philemon",
+          "abbr": "Phm"
+        },
+        "Heb": {
+          "title": "Hebrews",
+          "short": "Hebrews",
+          "abbr": "Heb"
+        },
+        "Jas": {
+          "title": "James",
+          "short": "James",
+          "abbr": "Jas"
+        },
+        "1Pet": {
+          "title": "1 Peter",
+          "short": "1 Peter",
+          "abbr": "1Pe"
+        },
+        "2Pet": {
+          "title": "2 Peter",
+          "short": "2 Peter",
+          "abbr": "2Pe"
+        },
+        "1John": {
+          "title": "1 John",
+          "short": "1 John",
+          "abbr": "1Jn"
+        },
+        "2John": {
+          "title": "2 John",
+          "short": "2 John",
+          "abbr": "2Jn"
+        },
+        "3John": {
+          "title": "3 John",
+          "short": "3 John",
+          "abbr": "3Jn"
+        },
+        "Jude": {
+          "title": "Jude",
+          "short": "Jude",
+          "abbr": "Jud"
+        },
+        "Rev": {
+          "title": "Revelation",
+          "short": "Revelation",
+          "abbr": "Rev"
+        },
+        "Tob": {
+          "title": "Tobit",
+          "short": "Tobit",
+          "abbr": "Tob"
+        },
+        "Jdt": {
+          "title": "Judith",
+          "short": "Judith",
+          "abbr": "Jdt"
+        },
+        "AddEsth": {
+          "title": "The Rest of the Chapters of The Book of Esther Which are Found Neither in the Hebrew, nor in the Chaldee",
+          "short": "Esther (Greek)",
+          "abbr": "EsG"
+        },
+        "EsthGr": {
+          "title": "Esther (Greek)",
+          "short": "Esther (Greek)",
+          "abbr": "EsG"
+        },
+        "Wis": {
+          "title": "The Wisdom of Solomon",
+          "short": "Wisdom",
+          "abbr": "Wis"
+        },
+        "Sir": {
+          "title": "The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus",
+          "short": "Sirach",
+          "abbr": "Sir"
+        },
+        "Bar": {
+          "title": "Baruch",
+          "short": "Baruch",
+          "abbr": "Bar"
+        },
+        "PrAzar": {
+          "title": "The Song of The Three Holy Children",
+          "short": "3 Holy Children's Song",
+          "abbr": "S3Y"
+        },
+        "Sus": {
+          "title": "The History of Susanna",
+          "short": "Susanna",
+          "abbr": "Sus"
+        },
+        "Bel": {
+          "title": "The History of the Destruction of Bel and the Dragon",
+          "short": "Bel and the Dragon",
+          "abbr": "Bel"
+        },
+        "DanGr": {
+          "title": "The Book of Daniel with Greek Portions",
+          "short": "Daniel (Greek)",
+          "abbr": "DaG"
+        },
+        "1Macc": {
+          "title": "The First Book of the Maccabees",
+          "short": "1 Maccabees",
+          "abbr": "1Ma"
+        },
+        "2Macc": {
+          "title": "The Second Book of the Maccabees",
+          "short": "2 Maccabees",
+          "abbr": "2Ma"
+        },
+        "1Esd": {
+          "title": "The First Book of Esdras",
+          "short": "1 Esdras",
+          "abbr": "1Es"
+        },
+        "PrMan": {
+          "title": "The Prayer of Manasses King of Judah when He was Held Captive in Babylon",
+          "short": "Prayer of Manasses",
+          "abbr": "Man"
+        },
+        "2Esd": {
+          "title": "The Second Book of Esdras",
+          "short": "2 Esdras",
+          "abbr": "2Es"
+        },
+        "AddPs": {
+          "title": "Psalm 151",
+          "short": "Psalm 151",
+          "abbr": "Ps2"
+        },
+        "3Macc": {
+          "title": "The Third Book of the Maccabees",
+          "short": "3 Maccabees",
+          "abbr": "3Ma"
+        },
+        "4Macc": {
+          "title": "The Fourth Book of the Maccabees",
+          "short": "4 Maccabees",
+          "abbr": "4Ma"
+        }
+      }
+    },
+    "es": {
+      "nativeName": "Español",
+      "englishName": "Spanish",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "spapddpt",
+          "license": "cc-by-4.0",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "es-torres-amat-1884",
+          "license": "pd-cc0",
+          "role": "deuterocanon",
+          "booksUsed": 9
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Génesis",
+          "short": "Génesis",
+          "abbr": "Gn"
+        },
+        "Exod": {
+          "title": "Éxodo",
+          "short": "Éxodo",
+          "abbr": "Ex"
+        },
+        "Lev": {
+          "title": "Levítico",
+          "short": "Levítico",
+          "abbr": "Lv"
+        },
+        "Num": {
+          "title": "Números",
+          "short": "Números",
+          "abbr": "Nm"
+        },
+        "Deut": {
+          "title": "Deuteronomio",
+          "short": "Deuteronomio",
+          "abbr": "Dt"
+        },
+        "Josh": {
+          "title": "Josué",
+          "short": "Josué",
+          "abbr": "Josué"
+        },
+        "Judg": {
+          "title": "Jueces",
+          "short": "Jueces",
+          "abbr": "Jue"
+        },
+        "Ruth": {
+          "title": "Rut",
+          "short": "Rut",
+          "abbr": "Rt"
+        },
+        "1Sam": {
+          "title": "Primer libro de Samuel",
+          "short": "1 Samuel",
+          "abbr": "1 S"
+        },
+        "2Sam": {
+          "title": "Segundo libro de Samuel",
+          "short": "2 Samuel",
+          "abbr": "2 S"
+        },
+        "1Kgs": {
+          "title": "Primer libro de los Reyes",
+          "short": "1 Reyes",
+          "abbr": "1 R"
+        },
+        "2Kgs": {
+          "title": "Segundo libro de los Reyes",
+          "short": "2 Reyes",
+          "abbr": "2 R"
+        },
+        "1Chr": {
+          "title": "Primer libro de las Crónicas",
+          "short": "1 Crónicas",
+          "abbr": "1 Cr"
+        },
+        "2Chr": {
+          "title": "Segundo libro de las Crónicas",
+          "short": "2 Crónicas",
+          "abbr": "2 Cr"
+        },
+        "Ezra": {
+          "title": "Esdras",
+          "short": "Esdras",
+          "abbr": "Esd"
+        },
+        "Neh": {
+          "title": "Nehemías",
+          "short": "Nehemías",
+          "abbr": "Nehemías"
+        },
+        "Esth": {
+          "title": "Ester",
+          "short": "Ester",
+          "abbr": "Ester"
+        },
+        "Job": {
+          "title": "Job",
+          "short": "Job",
+          "abbr": "Job"
+        },
+        "Ps": {
+          "title": "Salmos",
+          "short": "Salmos",
+          "abbr": "Sal"
+        },
+        "Prov": {
+          "title": "Proverbios",
+          "short": "Proverbios",
+          "abbr": "Pr"
+        },
+        "Eccl": {
+          "title": "Eclesiastés",
+          "short": "Eclesiastés",
+          "abbr": "Ec"
+        },
+        "Song": {
+          "title": "Cantar de los Cantares",
+          "short": "Cantares",
+          "abbr": "Cnt"
+        },
+        "Isa": {
+          "title": "Isaías",
+          "short": "Isaías",
+          "abbr": "Is"
+        },
+        "Jer": {
+          "title": "Jeremías",
+          "short": "Jeremías",
+          "abbr": "Jeremías"
+        },
+        "Lam": {
+          "title": "Lamentaciones",
+          "short": "Lamentaciones",
+          "abbr": "Lm"
+        },
+        "Ezek": {
+          "title": "Ezequiel",
+          "short": "Ezequiel",
+          "abbr": "Ez"
+        },
+        "Dan": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Dn"
+        },
+        "Hos": {
+          "title": "Oseas",
+          "short": "Oseas",
+          "abbr": "Os"
+        },
+        "Joel": {
+          "title": "Joel",
+          "short": "Joel",
+          "abbr": "Jl"
+        },
+        "Amos": {
+          "title": "Amós",
+          "short": "Amós",
+          "abbr": "Am"
+        },
+        "Obad": {
+          "title": "Abdías",
+          "short": "Abdías",
+          "abbr": "Abd"
+        },
+        "Jonah": {
+          "title": "Jonás",
+          "short": "Jonás",
+          "abbr": "Jonás"
+        },
+        "Mic": {
+          "title": "Miqueas",
+          "short": "Miqueas",
+          "abbr": "Miq"
+        },
+        "Nah": {
+          "title": "Nahúm",
+          "short": "Nahúm",
+          "abbr": "Nah"
+        },
+        "Hab": {
+          "title": "Habacuc",
+          "short": "Habacuc",
+          "abbr": "Habacuc"
+        },
+        "Zeph": {
+          "title": "Sofonías",
+          "short": "Sofonías",
+          "abbr": "Sof"
+        },
+        "Hag": {
+          "title": "Hageo",
+          "short": "Hageo",
+          "abbr": "Hageo"
+        },
+        "Zech": {
+          "title": "Zacarías",
+          "short": "Zacarías",
+          "abbr": "Zac"
+        },
+        "Mal": {
+          "title": "Malaquías",
+          "short": "Malaquías",
+          "abbr": "Malaquías"
+        },
+        "Matt": {
+          "title": "Evangelio según Mateo",
+          "short": "Mateo",
+          "abbr": "Mt"
+        },
+        "Mark": {
+          "title": "Evangelio según Marcos",
+          "short": "Marcos",
+          "abbr": "Mc"
+        },
+        "Luke": {
+          "title": "Evangelio según Lucas",
+          "short": "Lucas",
+          "abbr": "Lc"
+        },
+        "John": {
+          "title": "Evangelio según Juan",
+          "short": "Juan",
+          "abbr": "Jn"
+        },
+        "Acts": {
+          "title": "Hechos de los Apóstoles",
+          "short": "Hechos",
+          "abbr": "Hch"
+        },
+        "Rom": {
+          "title": "Carta de Pablo a los Romanos",
+          "short": "Romanos",
+          "abbr": "Ro"
+        },
+        "1Cor": {
+          "title": "Primera carta de Pablo a los Corintios",
+          "short": "1 Corintios",
+          "abbr": "1 Co"
+        },
+        "2Cor": {
+          "title": "Segunda carta de Pablo a los Corintios",
+          "short": "2 Corintios",
+          "abbr": "2 Co"
+        },
+        "Gal": {
+          "title": "Carta de Pablo a los Gálatas",
+          "short": "Gálatas",
+          "abbr": "Gl"
+        },
+        "Eph": {
+          "title": "Carta de Pablo a los Efesios",
+          "short": "Efesios",
+          "abbr": "Ef"
+        },
+        "Phil": {
+          "title": "Carta de Pablo a los Filipenses",
+          "short": "Filipenses",
+          "abbr": "Flp"
+        },
+        "Col": {
+          "title": "Carta de Pablo a los Colosenses",
+          "short": "Colosenses",
+          "abbr": "Colosenses"
+        },
+        "1Thess": {
+          "title": "Primera carta de Pablo a los Tesalonicenses",
+          "short": "1 Tesalonicenses",
+          "abbr": "1 Ts"
+        },
+        "2Thess": {
+          "title": "Segunda carta de Pablo a los Tesalonicenses",
+          "short": "2 Tesalonicenses",
+          "abbr": "2 Ts"
+        },
+        "1Tim": {
+          "title": "Primera carta de Pablo a Timoteo",
+          "short": "1 Timoteo",
+          "abbr": "1 Ti"
+        },
+        "2Tim": {
+          "title": "Segunda carta de Pablo a Timoteo",
+          "short": "2 Timoteo",
+          "abbr": "2 Ti"
+        },
+        "Titus": {
+          "title": "Carta de Pablo a Tito",
+          "short": "Tito",
+          "abbr": "Tito"
+        },
+        "Phlm": {
+          "title": "Carta de Pablo a Filemón",
+          "short": "Filemón",
+          "abbr": "Flm"
+        },
+        "Heb": {
+          "title": "Carta a los Hebreos",
+          "short": "Hebreos",
+          "abbr": "Hebreos"
+        },
+        "Jas": {
+          "title": "Carta de Santiago",
+          "short": "Santiago",
+          "abbr": "Stg"
+        },
+        "1Pet": {
+          "title": "Primera carta de Pedro",
+          "short": "1 Pedro",
+          "abbr": "1 P"
+        },
+        "2Pet": {
+          "title": "Segunda carta de Pedro",
+          "short": "2 Pedro",
+          "abbr": "2 P"
+        },
+        "1John": {
+          "title": "Primera carta de Juan",
+          "short": "1 Juan",
+          "abbr": "1 Jn"
+        },
+        "2John": {
+          "title": "Segunda carta de Juan",
+          "short": "2 Juan",
+          "abbr": "2 Jn"
+        },
+        "3John": {
+          "title": "Tercera carta de Juan",
+          "short": "3 Juan",
+          "abbr": "3 Jn"
+        },
+        "Jude": {
+          "title": "Carta de Judas",
+          "short": "Judas",
+          "abbr": "Judas"
+        },
+        "Rev": {
+          "title": "Apocalipsis",
+          "short": "Apocalipsis",
+          "abbr": "Ap"
+        },
+        "Tob": {
+          "title": "Libro de Tobias",
+          "short": "Libro de Tobias",
+          "abbr": "Libro de Tobias"
+        },
+        "Jdt": {
+          "title": "Libro de Judith",
+          "short": "Libro de Judith",
+          "abbr": "Libro de Judith"
+        },
+        "EsthGr": {
+          "title": "Libro de Esther",
+          "short": "Libro de Esther",
+          "abbr": "Libro de Esther"
+        },
+        "Wis": {
+          "title": "Libro de la Sabiduria",
+          "short": "Libro de la Sabiduria",
+          "abbr": "Libro de la Sabiduria"
+        },
+        "Sir": {
+          "title": "Libro del Eclesiastico",
+          "short": "Libro del Eclesiastico",
+          "abbr": "Libro del Eclesiastico"
+        },
+        "Bar": {
+          "title": "La Profecia de Baruch",
+          "short": "La Profecia de Baruch",
+          "abbr": "La Profecia de Baruch"
+        },
+        "DanGr": {
+          "title": "La Profecía de Daniel",
+          "short": "La Profecía de Daniel",
+          "abbr": "La Profecía de Daniel"
+        },
+        "1Macc": {
+          "title": "Los Machabéos, libro I",
+          "short": "Los Machabéos, libro I",
+          "abbr": "Los Machabéos, libro I"
+        },
+        "2Macc": {
+          "title": "Los Machabéos, libro II",
+          "short": "Los Machabéos, libro II",
+          "abbr": "Los Machabéos, libro II"
+        }
+      }
+    },
+    "de": {
+      "nativeName": "Deutsch",
+      "englishName": "German",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "deu1912",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "de-allioli-1839",
+          "license": "pd-cc0",
+          "role": "deuterocanon",
+          "booksUsed": 9
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Das 1. Buch Mose (Genesis)",
+          "short": "1. Mose",
+          "abbr": "1. Mose"
+        },
+        "Exod": {
+          "title": "Das 2. Buch Mose (Exodus)",
+          "short": "2. Mose",
+          "abbr": "2. Mose"
+        },
+        "Lev": {
+          "title": "Das 3. Buch Mose (Levitikus)",
+          "short": "3. Mose",
+          "abbr": "3. Mose"
+        },
+        "Num": {
+          "title": "Das 4. Buch Mose (Numeri)",
+          "short": "4. Mose",
+          "abbr": "4. Mose"
+        },
+        "Deut": {
+          "title": "Das 5. Buch Mose (Deuteronomium)",
+          "short": "5. Mose",
+          "abbr": "5. Mose"
+        },
+        "Josh": {
+          "title": "Das Buch Josua",
+          "short": "Josua",
+          "abbr": "Josua"
+        },
+        "Judg": {
+          "title": "Das Buch Richter",
+          "short": "Richter",
+          "abbr": "Richter"
+        },
+        "Ruth": {
+          "title": "Das Buch Ruth",
+          "short": "Ruth",
+          "abbr": "Ruth"
+        },
+        "1Sam": {
+          "title": "Das erste Buch Samuel",
+          "short": "1. Samuel",
+          "abbr": "1. Samuel"
+        },
+        "2Sam": {
+          "title": "Das zweite Buch Samuel",
+          "short": "2. Samuel",
+          "abbr": "2. Samuel"
+        },
+        "1Kgs": {
+          "title": "Das erste Buch der Könige",
+          "short": "1. Könige",
+          "abbr": "1. Könige"
+        },
+        "2Kgs": {
+          "title": "Das zweite Buch der Könige",
+          "short": "2. Könige",
+          "abbr": "2. Könige"
+        },
+        "1Chr": {
+          "title": "Das erste Buch der Chonik",
+          "short": "1. Chonik",
+          "abbr": "1. Chonik"
+        },
+        "2Chr": {
+          "title": "Das zweite Buch der Chonik",
+          "short": "2. Chronik",
+          "abbr": "2. Chronik"
+        },
+        "Ezra": {
+          "title": "Das Buch Esra",
+          "short": "Esra",
+          "abbr": "Esra"
+        },
+        "Neh": {
+          "title": "Das Buch Nehemia",
+          "short": "Nehemia",
+          "abbr": "Nehemia"
+        },
+        "Esth": {
+          "title": "Das Buch Esther",
+          "short": "Esther",
+          "abbr": "Esther"
+        },
+        "Job": {
+          "title": "Das Buch Hiob",
+          "short": "Hiob",
+          "abbr": "Hiob"
+        },
+        "Ps": {
+          "title": "Die Psalmen",
+          "short": "Psalmen",
+          "abbr": "Psalmen"
+        },
+        "Prov": {
+          "title": "Die Sprüche",
+          "short": "Sprüche",
+          "abbr": "Sprüche"
+        },
+        "Eccl": {
+          "title": "Der Prediger",
+          "short": "Prediger",
+          "abbr": "Prediger"
+        },
+        "Song": {
+          "title": "Das Hohelied Salomos",
+          "short": "Hohelied",
+          "abbr": "Hohelied"
+        },
+        "Isa": {
+          "title": "Der Prophet Jesaja",
+          "short": "Jesaja",
+          "abbr": "Jesaja"
+        },
+        "Jer": {
+          "title": "Der Prophet Jeremia",
+          "short": "Jeremia",
+          "abbr": "Jeremia"
+        },
+        "Lam": {
+          "title": "Die Klagelieder",
+          "short": "Klagelieder",
+          "abbr": "Klagelieder"
+        },
+        "Ezek": {
+          "title": "Der Prophet Hesekiel",
+          "short": "Hesekiel",
+          "abbr": "Hesekiel"
+        },
+        "Dan": {
+          "title": "Der Prophet Daniel",
+          "short": "Daniel",
+          "abbr": "Daniel"
+        },
+        "Hos": {
+          "title": "Der Prophet Hosea",
+          "short": "Hosea",
+          "abbr": "Hosea"
+        },
+        "Joel": {
+          "title": "Der Prophet Joel",
+          "short": "Joel",
+          "abbr": "Joel"
+        },
+        "Amos": {
+          "title": "Der Prophet Amos",
+          "short": "Amos",
+          "abbr": "Amos"
+        },
+        "Obad": {
+          "title": "Der Prophet Obadja",
+          "short": "Obadja",
+          "abbr": "Obadja"
+        },
+        "Jonah": {
+          "title": "Der Prophet Jona",
+          "short": "Jona",
+          "abbr": "Jona"
+        },
+        "Mic": {
+          "title": "Der Prophet Micha",
+          "short": "Micha",
+          "abbr": "Micha"
+        },
+        "Nah": {
+          "title": "Der Prophet Nahum",
+          "short": "Nahum",
+          "abbr": "Nahum"
+        },
+        "Hab": {
+          "title": "Der Prophet Habakuk",
+          "short": "Habakuk",
+          "abbr": "Habakuk"
+        },
+        "Zeph": {
+          "title": "Der Prophet Zephanja",
+          "short": "Zephanja",
+          "abbr": "Zephanja"
+        },
+        "Hag": {
+          "title": "Der Prophet Haggai",
+          "short": "Haggai",
+          "abbr": "Haggai"
+        },
+        "Zech": {
+          "title": "Der Prophet Sacharja",
+          "short": "Sacharja",
+          "abbr": "Sacharja"
+        },
+        "Mal": {
+          "title": "Der Prophet Maleachi",
+          "short": "Maleachi",
+          "abbr": "Maleachi"
+        },
+        "Matt": {
+          "title": "Das Evangelium nach Matthäus",
+          "short": "Matthäus",
+          "abbr": "Matthäus"
+        },
+        "Mark": {
+          "title": "Das Evangelium nach Markus",
+          "short": "Markus",
+          "abbr": "Markus"
+        },
+        "Luke": {
+          "title": "Das Evangelium nach Lukas",
+          "short": "Lukas",
+          "abbr": "Lukas"
+        },
+        "John": {
+          "title": "Das Evangelium nach Johannes",
+          "short": "Johannes",
+          "abbr": "Johannes"
+        },
+        "Acts": {
+          "title": "Die Apostelgeschichte",
+          "short": "Apostelgeschichte",
+          "abbr": "Apostelgeschichte"
+        },
+        "Rom": {
+          "title": "Der Brief des Paulus an die Römer",
+          "short": "Römer",
+          "abbr": "Römer"
+        },
+        "1Cor": {
+          "title": "Der erste Brief des Apostels Paulus an die Korinther",
+          "short": "1. Korinther",
+          "abbr": "1. Korinther"
+        },
+        "2Cor": {
+          "title": "Der zweite Brief des Apostels Paulus an die Korinther",
+          "short": "2. Korinther",
+          "abbr": "2. Korinther"
+        },
+        "Gal": {
+          "title": "Der Brief des Apostels Paulus an die Galater",
+          "short": "Galater",
+          "abbr": "Galater"
+        },
+        "Eph": {
+          "title": "Der Brief des Apostels Paulus an die Epheser",
+          "short": "Epheser",
+          "abbr": "Epheser"
+        },
+        "Phil": {
+          "title": "Der Brief des Apostels Paulus an die Philipper",
+          "short": "Philipper",
+          "abbr": "Philipper"
+        },
+        "Col": {
+          "title": "Der Brief des Apostels Paulus an die Kolosser",
+          "short": "Kolosser",
+          "abbr": "Kolosser"
+        },
+        "1Thess": {
+          "title": "Der erste Brief des Apostels Paulus an die Thessalonicher",
+          "short": "1. Thessalonicher",
+          "abbr": "1. Thessalonicher"
+        },
+        "2Thess": {
+          "title": "Der zweite Brief des Apostels Paulus an die Thessalonicher",
+          "short": "2. Thessalonicher",
+          "abbr": "2. Thessalonicher"
+        },
+        "1Tim": {
+          "title": "Der erste Brief des Apostels Paulus an Timotheus",
+          "short": "1. Timotheus",
+          "abbr": "1. Timotheus"
+        },
+        "2Tim": {
+          "title": "Der zweite Brief des Apostels Paulus an Timotheus",
+          "short": "2. Timotheus",
+          "abbr": "2. Timotheus"
+        },
+        "Titus": {
+          "title": "Der Brief des Apostels Paulus an Titus",
+          "short": "Titus",
+          "abbr": "Titus"
+        },
+        "Phlm": {
+          "title": "Der Brief des Apostels Paulus an Philemon",
+          "short": "Philemon",
+          "abbr": "Philemon"
+        },
+        "Heb": {
+          "title": "Der Brief an die Hebräer",
+          "short": "Hebräer",
+          "abbr": "Hebräer"
+        },
+        "Jas": {
+          "title": "Der Brief des Jakobus",
+          "short": "Jakobus",
+          "abbr": "Jakobus"
+        },
+        "1Pet": {
+          "title": "Der erste Brief des Petrus",
+          "short": "1. Petrus",
+          "abbr": "1. Petrus"
+        },
+        "2Pet": {
+          "title": "Der zweite Brief des Petrus",
+          "short": "2. Petrus",
+          "abbr": "2. Petrus"
+        },
+        "1John": {
+          "title": "Der erste Brief des Johannes",
+          "short": "1. Johannes",
+          "abbr": "1. Johannes"
+        },
+        "2John": {
+          "title": "Der zweite Brief des Johannes",
+          "short": "2. Johannes",
+          "abbr": "2. Johannes"
+        },
+        "3John": {
+          "title": "Der dritte Brief des Johannes",
+          "short": "3. Johannes",
+          "abbr": "3. Johannes"
+        },
+        "Jude": {
+          "title": "Der Brief des Judas",
+          "short": "Judas",
+          "abbr": "Judas"
+        },
+        "Rev": {
+          "title": "Das Buch der Offenbarung Jesu Christi",
+          "short": "Offenbarung",
+          "abbr": "Offenbarung"
+        },
+        "Tob": {
+          "title": "Tobit",
+          "short": "Tobit",
+          "abbr": "Tobit"
+        },
+        "Jdt": {
+          "title": "Judit",
+          "short": "Judit",
+          "abbr": "Judit"
+        },
+        "EsthGr": {
+          "title": "Ester",
+          "short": "Ester",
+          "abbr": "Ester"
+        },
+        "Wis": {
+          "title": "Weisheit",
+          "short": "Weisheit",
+          "abbr": "Weisheit"
+        },
+        "Sir": {
+          "title": "Jesus Sirach",
+          "short": "Jesus Sirach",
+          "abbr": "Jesus Sirach"
+        },
+        "Bar": {
+          "title": "Baruch",
+          "short": "Baruch",
+          "abbr": "Baruch"
+        },
+        "DanGr": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Daniel"
+        },
+        "1Macc": {
+          "title": "1. Makkabäer",
+          "short": "1. Makkabäer",
+          "abbr": "1. Makkabäer"
+        },
+        "2Macc": {
+          "title": "2. Makkabäer",
+          "short": "2. Makkabäer",
+          "abbr": "2. Makkabäer"
+        }
+      }
+    },
+    "fr": {
+      "nativeName": "Français",
+      "englishName": "French",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "fraLSG",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "francl",
+          "license": "cc-by-sa-4.0",
+          "role": "deuterocanon+abbr",
+          "booksUsed": 41
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Genèse",
+          "short": "Genèse",
+          "abbr": "Gn"
+        },
+        "Exod": {
+          "title": "Exode",
+          "short": "Exode",
+          "abbr": "Exode"
+        },
+        "Lev": {
+          "title": "Lévitique",
+          "short": "Lévitique",
+          "abbr": "Lévitique"
+        },
+        "Num": {
+          "title": "Nombres",
+          "short": "Nombres",
+          "abbr": "Nom"
+        },
+        "Deut": {
+          "title": "Deutéronome",
+          "short": "Deutéronome",
+          "abbr": "Deutéronome"
+        },
+        "Josh": {
+          "title": "Josué",
+          "short": "Josué",
+          "abbr": "Josué"
+        },
+        "Judg": {
+          "title": "Juges",
+          "short": "Juges",
+          "abbr": "Jug"
+        },
+        "Ruth": {
+          "title": "Ruth",
+          "short": "Ruth",
+          "abbr": "Ruth"
+        },
+        "1Sam": {
+          "title": "Premier livre de Samuel",
+          "short": "1 Samuel",
+          "abbr": "1Sam"
+        },
+        "2Sam": {
+          "title": "Deuxième livre de Samuel",
+          "short": "2 Samuel",
+          "abbr": "2Sam"
+        },
+        "1Kgs": {
+          "title": "Premier livre des Rois",
+          "short": "1 Rois",
+          "abbr": "1Ro"
+        },
+        "2Kgs": {
+          "title": "Second livre des Rois",
+          "short": "2 Rois",
+          "abbr": "2Ro"
+        },
+        "1Chr": {
+          "title": "Premier livre des Chroniques",
+          "short": "1 Chroniques",
+          "abbr": "1 Chroniques"
+        },
+        "2Chr": {
+          "title": "Second livre des Chroniques",
+          "short": "2 Chroniques",
+          "abbr": "2 Chroniques"
+        },
+        "Ezra": {
+          "title": "Esdras",
+          "short": "Esdras",
+          "abbr": "Esd"
+        },
+        "Neh": {
+          "title": "Néhémie",
+          "short": "Néhémie",
+          "abbr": "Néh"
+        },
+        "Esth": {
+          "title": "Esther",
+          "short": "Esther",
+          "abbr": "Esther"
+        },
+        "Job": {
+          "title": "Job",
+          "short": "Job",
+          "abbr": "Jb"
+        },
+        "Ps": {
+          "title": "Psaumes",
+          "short": "Psaumes",
+          "abbr": "Psaumes"
+        },
+        "Prov": {
+          "title": "Proverbes",
+          "short": "Proverbes",
+          "abbr": "Proverbes"
+        },
+        "Eccl": {
+          "title": "L'Ecclésiaste",
+          "short": "Ecclésiaste",
+          "abbr": "Qo"
+        },
+        "Song": {
+          "title": "Cantique des Cantiques",
+          "short": "Cantique",
+          "abbr": "Cant"
+        },
+        "Isa": {
+          "title": "Ésaïe",
+          "short": "Ésaïe",
+          "abbr": "Ésaïe"
+        },
+        "Jer": {
+          "title": "Jérémie",
+          "short": "Jérémie",
+          "abbr": "Jér"
+        },
+        "Lam": {
+          "title": "Lamentations",
+          "short": "Lamentations",
+          "abbr": "Lamentations"
+        },
+        "Ezek": {
+          "title": "Ézékiel",
+          "short": "Ézékiel",
+          "abbr": "Éz"
+        },
+        "Dan": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Daniel"
+        },
+        "Hos": {
+          "title": "Osée",
+          "short": "Osée",
+          "abbr": "Os"
+        },
+        "Joel": {
+          "title": "Joël",
+          "short": "Joël",
+          "abbr": "Jl"
+        },
+        "Amos": {
+          "title": "Amos",
+          "short": "Amos",
+          "abbr": "Am"
+        },
+        "Obad": {
+          "title": "Abdias",
+          "short": "Abdias",
+          "abbr": "Abd"
+        },
+        "Jonah": {
+          "title": "Jonas",
+          "short": "Jonas",
+          "abbr": "Jonas"
+        },
+        "Mic": {
+          "title": "Michée",
+          "short": "Michée",
+          "abbr": "Michée"
+        },
+        "Nah": {
+          "title": "Nahum",
+          "short": "Nahum",
+          "abbr": "Nah"
+        },
+        "Hab": {
+          "title": "Habacuc",
+          "short": "Habacuc",
+          "abbr": "Habacuc"
+        },
+        "Zeph": {
+          "title": "Sophonie",
+          "short": "Sophonie",
+          "abbr": "So"
+        },
+        "Hag": {
+          "title": "Aggée",
+          "short": "Aggée",
+          "abbr": "Ag"
+        },
+        "Zech": {
+          "title": "Zacharie",
+          "short": "Zacharie",
+          "abbr": "Zac"
+        },
+        "Mal": {
+          "title": "Malachie",
+          "short": "Malachie",
+          "abbr": "Malachie"
+        },
+        "Matt": {
+          "title": "Évangile selon Matthieu",
+          "short": "Matthieu",
+          "abbr": "Matthieu"
+        },
+        "Mark": {
+          "title": "Évangile selon Marc",
+          "short": "Marc",
+          "abbr": "Mrc"
+        },
+        "Luke": {
+          "title": "Évangile selon Luc",
+          "short": "Luc",
+          "abbr": "Lc"
+        },
+        "John": {
+          "title": "Évangile selon Jean",
+          "short": "Jean",
+          "abbr": "Jn"
+        },
+        "Acts": {
+          "title": "Actes des Apôtres",
+          "short": "Actes",
+          "abbr": "Ac"
+        },
+        "Rom": {
+          "title": "Épître de Paul aux Romains",
+          "short": "Romains",
+          "abbr": "Romains"
+        },
+        "1Cor": {
+          "title": "Première épître de Paul aux Corinthiens",
+          "short": "1 Corinthiens",
+          "abbr": "1 Corinthiens"
+        },
+        "2Cor": {
+          "title": "Seconde épître de Paul aux Corinthiens",
+          "short": "2 Corinthiens",
+          "abbr": "2 Corinthiens"
+        },
+        "Gal": {
+          "title": "Épître de Paul aux Galates",
+          "short": "Galates",
+          "abbr": "Galates"
+        },
+        "Eph": {
+          "title": "Épître de Paul aux Éphésiens",
+          "short": "Éphésiens",
+          "abbr": "Éph"
+        },
+        "Phil": {
+          "title": "Épître de Paul aux Philippiens",
+          "short": "Philippiens",
+          "abbr": "Phl"
+        },
+        "Col": {
+          "title": "Épître de Paul aux Colossiens",
+          "short": "Colossiens",
+          "abbr": "Colossiens"
+        },
+        "1Thess": {
+          "title": "Première épître de Paul aux Thessaloniciens",
+          "short": "1 Thessaloniciens",
+          "abbr": "1 Thessaloniciens"
+        },
+        "2Thess": {
+          "title": "Second épître de Paul aux Thessaloniciens",
+          "short": "2 Thessaloniciens",
+          "abbr": "2 Thessaloniciens"
+        },
+        "1Tim": {
+          "title": "Première épître de Paul à Timothée",
+          "short": "1 Timothée",
+          "abbr": "1 Tim"
+        },
+        "2Tim": {
+          "title": "Second épître de Paul à Timothée",
+          "short": "2 Timothée",
+          "abbr": "2 Timothée"
+        },
+        "Titus": {
+          "title": "Épître de Paul à Tite",
+          "short": "Tite",
+          "abbr": "Tite"
+        },
+        "Phlm": {
+          "title": "Épître de Paul à Philémon",
+          "short": "Philémon",
+          "abbr": "Philémon"
+        },
+        "Heb": {
+          "title": "Épître aux Hébreux",
+          "short": "Hébreux",
+          "abbr": "Hébreux"
+        },
+        "Jas": {
+          "title": "Épître de Jacques",
+          "short": "Jacques",
+          "abbr": "Jac"
+        },
+        "1Pet": {
+          "title": "Première épître de Pierre",
+          "short": "1 Pierre",
+          "abbr": "1Pi"
+        },
+        "2Pet": {
+          "title": "Seconde épître de Pierre",
+          "short": "2 Pierre",
+          "abbr": "2Pi"
+        },
+        "1John": {
+          "title": "Première épître de Jean",
+          "short": "1 Jean",
+          "abbr": "1 Jean"
+        },
+        "2John": {
+          "title": "Seconde épître de Jean",
+          "short": "2 Jean",
+          "abbr": "2 Jean"
+        },
+        "3John": {
+          "title": "Troisième épître de Jean",
+          "short": "3 Jean",
+          "abbr": "3 Jean"
+        },
+        "Jude": {
+          "title": "Épître de Jude",
+          "short": "Jude",
+          "abbr": "Jude"
+        },
+        "Rev": {
+          "title": "Apocalypse de Jean",
+          "short": "Apocalypse",
+          "abbr": "Apo"
+        },
+        "Tob": {
+          "title": "Livre de Tobias",
+          "short": "Tobias",
+          "abbr": "Tobias"
+        },
+        "Jdt": {
+          "title": "Livre de Judith",
+          "short": "Judith",
+          "abbr": "Judith"
+        },
+        "Wis": {
+          "title": "Livre de la Sagesse",
+          "short": "Sagesse",
+          "abbr": "Sag"
+        },
+        "Sir": {
+          "title": "Ecclésiastique ou Siracide",
+          "short": "Siracide",
+          "abbr": "Siracide"
+        },
+        "Bar": {
+          "title": "Le livre du prophète Baruch",
+          "short": "Baruch",
+          "abbr": "Baruch"
+        },
+        "1Macc": {
+          "title": "Premier livre des Maccabées",
+          "short": "1 Maccabées",
+          "abbr": "1Mac"
+        },
+        "2Macc": {
+          "title": "Deuxième livre des Maccabées",
+          "short": "2 Maccabées",
+          "abbr": "2 Mac"
+        }
+      }
+    },
+    "pt": {
+      "nativeName": "Português",
+      "englishName": "Portuguese",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "poronbv",
+          "license": "cc-by-sa-4.0",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Gênesis",
+          "short": "Gênesis",
+          "abbr": "Gn"
+        },
+        "Exod": {
+          "title": "Êxodo",
+          "short": "Êxodo",
+          "abbr": "Êx"
+        },
+        "Lev": {
+          "title": "Levítico",
+          "short": "Levítico",
+          "abbr": "Lv"
+        },
+        "Num": {
+          "title": "Números",
+          "short": "Números",
+          "abbr": "Nm"
+        },
+        "Deut": {
+          "title": "Deuteronômio",
+          "short": "Deuteronômio",
+          "abbr": "Dt"
+        },
+        "Josh": {
+          "title": "Josué",
+          "short": "Josué",
+          "abbr": "Js"
+        },
+        "Judg": {
+          "title": "Juízes",
+          "short": "Juízes",
+          "abbr": "Jz"
+        },
+        "Ruth": {
+          "title": "Rute",
+          "short": "Rute",
+          "abbr": "Rt"
+        },
+        "1Sam": {
+          "title": "1 Samuel",
+          "short": "1 Samuel",
+          "abbr": "1 Sm"
+        },
+        "2Sam": {
+          "title": "2 Samuel",
+          "short": "2 Samuel",
+          "abbr": "2 Sm"
+        },
+        "1Kgs": {
+          "title": "1 Reis",
+          "short": "1 Reis",
+          "abbr": "1 Rs"
+        },
+        "2Kgs": {
+          "title": "2 Reis",
+          "short": "2 Reis",
+          "abbr": "2 Rs"
+        },
+        "1Chr": {
+          "title": "1 Crônicas",
+          "short": "1 Crônicas",
+          "abbr": "1 Cr"
+        },
+        "2Chr": {
+          "title": "2 Crônicas",
+          "short": "2 Crônicas",
+          "abbr": "2 Cr"
+        },
+        "Ezra": {
+          "title": "Esdras",
+          "short": "Esdras",
+          "abbr": "Esd"
+        },
+        "Neh": {
+          "title": "Neemias",
+          "short": "Neemias",
+          "abbr": "Ne"
+        },
+        "Esth": {
+          "title": "Ester",
+          "short": "Ester",
+          "abbr": "Et"
+        },
+        "Job": {
+          "title": "Jó",
+          "short": "Jó",
+          "abbr": "Jb"
+        },
+        "Ps": {
+          "title": "Salmos",
+          "short": "Salmos",
+          "abbr": "Sl"
+        },
+        "Prov": {
+          "title": "Provérbios",
+          "short": "Provérbios",
+          "abbr": "Pv"
+        },
+        "Eccl": {
+          "title": "Eclesiastes",
+          "short": "Eclesiastes",
+          "abbr": "Ec"
+        },
+        "Song": {
+          "title": "Cântico dos Cânticos",
+          "short": "Cântico dos Cânticos",
+          "abbr": "Ct"
+        },
+        "Isa": {
+          "title": "Isaías",
+          "short": "Isaías",
+          "abbr": "Is"
+        },
+        "Jer": {
+          "title": "Jeremias",
+          "short": "Jeremias",
+          "abbr": "Jr"
+        },
+        "Lam": {
+          "title": "Lamentações",
+          "short": "Lamentações",
+          "abbr": "Lm"
+        },
+        "Ezek": {
+          "title": "Ezequiel",
+          "short": "Ezequiel",
+          "abbr": "Ez"
+        },
+        "Dan": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Dn"
+        },
+        "Hos": {
+          "title": "Oseias",
+          "short": "Oseias",
+          "abbr": "Os"
+        },
+        "Joel": {
+          "title": "Joel",
+          "short": "Joel",
+          "abbr": "Jl"
+        },
+        "Amos": {
+          "title": "Amós",
+          "short": "Amós",
+          "abbr": "Am"
+        },
+        "Obad": {
+          "title": "Obadias",
+          "short": "Obadias",
+          "abbr": "Ob"
+        },
+        "Jonah": {
+          "title": "Jonas",
+          "short": "Jonas",
+          "abbr": "Jn"
+        },
+        "Mic": {
+          "title": "Miqueias",
+          "short": "Miqueias",
+          "abbr": "Mq"
+        },
+        "Nah": {
+          "title": "Naum",
+          "short": "Naum",
+          "abbr": "Na"
+        },
+        "Hab": {
+          "title": "Habacuque",
+          "short": "Habacuque",
+          "abbr": "Hc"
+        },
+        "Zeph": {
+          "title": "Sofonias",
+          "short": "Sofonias",
+          "abbr": "Sf"
+        },
+        "Hag": {
+          "title": "Ageu",
+          "short": "Ageu",
+          "abbr": "Ag"
+        },
+        "Zech": {
+          "title": "Zacarias",
+          "short": "Zacarias",
+          "abbr": "Zc"
+        },
+        "Mal": {
+          "title": "Malaquias",
+          "short": "Malaquias",
+          "abbr": "Ml"
+        },
+        "Matt": {
+          "title": "Mateus",
+          "short": "Mateus",
+          "abbr": "Mt"
+        },
+        "Mark": {
+          "title": "Marcos",
+          "short": "Marcos",
+          "abbr": "Mc"
+        },
+        "Luke": {
+          "title": "Lucas",
+          "short": "Lucas",
+          "abbr": "Lc"
+        },
+        "John": {
+          "title": "João",
+          "short": "João",
+          "abbr": "Jo"
+        },
+        "Acts": {
+          "title": "Atos",
+          "short": "Atos",
+          "abbr": "At"
+        },
+        "Rom": {
+          "title": "Romanos",
+          "short": "Romanos",
+          "abbr": "Rm"
+        },
+        "1Cor": {
+          "title": "1 Coríntios",
+          "short": "1 Coríntios",
+          "abbr": "1 Co"
+        },
+        "2Cor": {
+          "title": "2 Coríntios",
+          "short": "2 Coríntios",
+          "abbr": "2 Co"
+        },
+        "Gal": {
+          "title": "Gálatas",
+          "short": "Gálatas",
+          "abbr": "Gl"
+        },
+        "Eph": {
+          "title": "Efésios",
+          "short": "Efésios",
+          "abbr": "Ef"
+        },
+        "Phil": {
+          "title": "Filipenses",
+          "short": "Filipenses",
+          "abbr": "Fp"
+        },
+        "Col": {
+          "title": "Colossenses",
+          "short": "Colossenses",
+          "abbr": "Cl"
+        },
+        "1Thess": {
+          "title": "1 Tessalonicenses",
+          "short": "1 Tessalonicenses",
+          "abbr": "1 Ts"
+        },
+        "2Thess": {
+          "title": "2 Tessalonicenses",
+          "short": "2 Tessalonicenses",
+          "abbr": "2 Ts"
+        },
+        "1Tim": {
+          "title": "1 Timóteo",
+          "short": "1 Timóteo",
+          "abbr": "1 Tm"
+        },
+        "2Tim": {
+          "title": "2 Timóteo",
+          "short": "2 Timóteo",
+          "abbr": "2 Tm"
+        },
+        "Titus": {
+          "title": "Tito",
+          "short": "Tito",
+          "abbr": "Tt"
+        },
+        "Phlm": {
+          "title": "Filemom",
+          "short": "Filemom",
+          "abbr": "Fm"
+        },
+        "Heb": {
+          "title": "Hebreus",
+          "short": "Hebreus",
+          "abbr": "Hb"
+        },
+        "Jas": {
+          "title": "Tiago",
+          "short": "Tiago",
+          "abbr": "Tg"
+        },
+        "1Pet": {
+          "title": "1 Pedro",
+          "short": "1 Pedro",
+          "abbr": "1 Pe"
+        },
+        "2Pet": {
+          "title": "2 Pedro",
+          "short": "2 Pedro",
+          "abbr": "2 Pe"
+        },
+        "1John": {
+          "title": "1 João",
+          "short": "1 João",
+          "abbr": "1 Jo"
+        },
+        "2John": {
+          "title": "2 João",
+          "short": "2 João",
+          "abbr": "2 Jo"
+        },
+        "3John": {
+          "title": "3 João",
+          "short": "3 João",
+          "abbr": "3 Jo"
+        },
+        "Jude": {
+          "title": "Judas",
+          "short": "Judas",
+          "abbr": "Jd"
+        },
+        "Rev": {
+          "title": "Apocalipse",
+          "short": "Apocalipse",
+          "abbr": "Ap"
+        }
+      }
+    },
+    "zh-Hans": {
+      "nativeName": "简体中文",
+      "englishName": "Chinese (Simplified)",
+      "dir": "ltr",
+      "script": "Hans",
+      "sources": [
+        {
+          "id": "cmn-cu89s",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "cmncbs",
+          "license": "cc-by-sa-4.0",
+          "role": "abbr",
+          "booksUsed": 62
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "创世记",
+          "short": "创世记",
+          "abbr": "创"
+        },
+        "Exod": {
+          "title": "出埃及记",
+          "short": "出埃及记",
+          "abbr": "出"
+        },
+        "Lev": {
+          "title": "利未记",
+          "short": "利未记",
+          "abbr": "利"
+        },
+        "Num": {
+          "title": "民数记",
+          "short": "民数记",
+          "abbr": "民"
+        },
+        "Deut": {
+          "title": "申命记",
+          "short": "申命记",
+          "abbr": "申"
+        },
+        "Josh": {
+          "title": "约书亚记",
+          "short": "约书亚记",
+          "abbr": "书"
+        },
+        "Judg": {
+          "title": "士师记",
+          "short": "士师记",
+          "abbr": "士"
+        },
+        "Ruth": {
+          "title": "路得记",
+          "short": "路得记",
+          "abbr": "得"
+        },
+        "1Sam": {
+          "title": "撒母耳记上",
+          "short": "撒母耳记上",
+          "abbr": "撒上"
+        },
+        "2Sam": {
+          "title": "撒母耳记下",
+          "short": "撒母耳记下",
+          "abbr": "撒下"
+        },
+        "1Kgs": {
+          "title": "列王纪上",
+          "short": "列王纪上",
+          "abbr": "王上"
+        },
+        "2Kgs": {
+          "title": "列王纪下",
+          "short": "列王纪下",
+          "abbr": "王下"
+        },
+        "1Chr": {
+          "title": "历代志上",
+          "short": "历代志上",
+          "abbr": "代上"
+        },
+        "2Chr": {
+          "title": "历代志下",
+          "short": "历代志下",
+          "abbr": "代下"
+        },
+        "Ezra": {
+          "title": "以斯拉记",
+          "short": "以斯拉记",
+          "abbr": "拉"
+        },
+        "Neh": {
+          "title": "尼希米记",
+          "short": "尼希米记",
+          "abbr": "尼"
+        },
+        "Esth": {
+          "title": "以斯帖记",
+          "short": "以斯帖记",
+          "abbr": "斯"
+        },
+        "Job": {
+          "title": "约伯记",
+          "short": "约伯记",
+          "abbr": "伯"
+        },
+        "Ps": {
+          "title": "诗篇",
+          "short": "诗篇",
+          "abbr": "诗"
+        },
+        "Prov": {
+          "title": "箴言",
+          "short": "箴言",
+          "abbr": "箴"
+        },
+        "Eccl": {
+          "title": "传道书",
+          "short": "传道书",
+          "abbr": "传"
+        },
+        "Song": {
+          "title": "雅歌",
+          "short": "雅歌",
+          "abbr": "歌"
+        },
+        "Isa": {
+          "title": "以赛亚书",
+          "short": "以赛亚书",
+          "abbr": "赛"
+        },
+        "Jer": {
+          "title": "耶利米书",
+          "short": "耶利米书",
+          "abbr": "耶"
+        },
+        "Lam": {
+          "title": "耶利米哀歌",
+          "short": "耶利米哀歌",
+          "abbr": "哀"
+        },
+        "Ezek": {
+          "title": "以西结书",
+          "short": "以西结书",
+          "abbr": "结"
+        },
+        "Dan": {
+          "title": "但以理书",
+          "short": "但以理书",
+          "abbr": "但"
+        },
+        "Hos": {
+          "title": "何西阿书",
+          "short": "何西阿书",
+          "abbr": "何"
+        },
+        "Joel": {
+          "title": "约珥书",
+          "short": "约珥书",
+          "abbr": "珥"
+        },
+        "Amos": {
+          "title": "阿摩司书",
+          "short": "阿摩司书",
+          "abbr": "摩"
+        },
+        "Obad": {
+          "title": "俄巴底亚书",
+          "short": "俄巴底亚书",
+          "abbr": "俄"
+        },
+        "Jonah": {
+          "title": "约拿书",
+          "short": "约拿书",
+          "abbr": "拿"
+        },
+        "Mic": {
+          "title": "弥迦书",
+          "short": "弥迦书",
+          "abbr": "弥"
+        },
+        "Nah": {
+          "title": "那鸿书",
+          "short": "那鸿书",
+          "abbr": "鸿"
+        },
+        "Hab": {
+          "title": "哈巴谷书",
+          "short": "哈巴谷书",
+          "abbr": "哈"
+        },
+        "Zeph": {
+          "title": "西番雅书",
+          "short": "西番雅书",
+          "abbr": "番"
+        },
+        "Hag": {
+          "title": "哈该书",
+          "short": "哈该书",
+          "abbr": "该"
+        },
+        "Zech": {
+          "title": "撒迦利亚书",
+          "short": "撒迦利亚书",
+          "abbr": "亚"
+        },
+        "Mal": {
+          "title": "玛拉基书",
+          "short": "玛拉基书",
+          "abbr": "玛"
+        },
+        "Matt": {
+          "title": "马太福音",
+          "short": "马太福音",
+          "abbr": "太"
+        },
+        "Mark": {
+          "title": "马可福音",
+          "short": "马可福音",
+          "abbr": "可"
+        },
+        "Luke": {
+          "title": "路加福音",
+          "short": "路加福音",
+          "abbr": "路"
+        },
+        "John": {
+          "title": "约翰福音",
+          "short": "约翰福音",
+          "abbr": "约"
+        },
+        "Acts": {
+          "title": "使徒行传",
+          "short": "使徒行传",
+          "abbr": "徒"
+        },
+        "Rom": {
+          "title": "罗马书",
+          "short": "罗马书",
+          "abbr": "罗"
+        },
+        "1Cor": {
+          "title": "哥林多前书",
+          "short": "哥林多前书",
+          "abbr": "林前"
+        },
+        "2Cor": {
+          "title": "哥林多后书",
+          "short": "哥林多后书",
+          "abbr": "林后"
+        },
+        "Gal": {
+          "title": "加拉太书",
+          "short": "加拉太书",
+          "abbr": "加"
+        },
+        "Eph": {
+          "title": "以弗所书",
+          "short": "以弗所书",
+          "abbr": "弗"
+        },
+        "Phil": {
+          "title": "腓立比书",
+          "short": "腓立比书",
+          "abbr": "腓"
+        },
+        "Col": {
+          "title": "歌罗西书",
+          "short": "歌罗西书",
+          "abbr": "西"
+        },
+        "1Thess": {
+          "title": "帖撒罗尼迦前书",
+          "short": "帖撒罗尼迦前书",
+          "abbr": "帖前"
+        },
+        "2Thess": {
+          "title": "帖撒罗尼迦后书",
+          "short": "帖撒罗尼迦后书",
+          "abbr": "帖后"
+        },
+        "1Tim": {
+          "title": "提摩太前书",
+          "short": "提摩太前书",
+          "abbr": "提前"
+        },
+        "2Tim": {
+          "title": "提摩太后书",
+          "short": "提摩太后书",
+          "abbr": "提后"
+        },
+        "Titus": {
+          "title": "提多书",
+          "short": "提多书",
+          "abbr": "多"
+        },
+        "Phlm": {
+          "title": "腓利门书",
+          "short": "腓利门书",
+          "abbr": "门"
+        },
+        "Heb": {
+          "title": "希伯来书",
+          "short": "希伯来书",
+          "abbr": "来"
+        },
+        "Jas": {
+          "title": "雅各书",
+          "short": "雅各书",
+          "abbr": "雅"
+        },
+        "1Pet": {
+          "title": "彼得前书",
+          "short": "彼得前书",
+          "abbr": "彼前"
+        },
+        "2Pet": {
+          "title": "彼得后书",
+          "short": "彼得后书",
+          "abbr": "彼后"
+        },
+        "1John": {
+          "title": "约翰一书",
+          "short": "约翰一书",
+          "abbr": "约壹"
+        },
+        "2John": {
+          "title": "约翰二书",
+          "short": "约翰二书",
+          "abbr": "约贰"
+        },
+        "3John": {
+          "title": "约翰三书",
+          "short": "约翰三书",
+          "abbr": "约叁"
+        },
+        "Jude": {
+          "title": "犹大书",
+          "short": "犹大书",
+          "abbr": "犹"
+        },
+        "Rev": {
+          "title": "启示录",
+          "short": "启示录",
+          "abbr": "启"
+        }
+      }
+    },
+    "zh-Hant": {
+      "nativeName": "繁體中文",
+      "englishName": "Chinese (Traditional)",
+      "dir": "ltr",
+      "script": "Hant",
+      "sources": [
+        {
+          "id": "cmn-cu89t",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "cmncbt",
+          "license": "cc-by-sa-4.0",
+          "role": "abbr",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "創世記",
+          "short": "創世記",
+          "abbr": "創"
+        },
+        "Exod": {
+          "title": "出埃及記",
+          "short": "出埃及記",
+          "abbr": "出"
+        },
+        "Lev": {
+          "title": "利未記",
+          "short": "利未記",
+          "abbr": "利"
+        },
+        "Num": {
+          "title": "民數記",
+          "short": "民數記",
+          "abbr": "民"
+        },
+        "Deut": {
+          "title": "申命記",
+          "short": "申命記",
+          "abbr": "申"
+        },
+        "Josh": {
+          "title": "約書亞記",
+          "short": "約書亞記",
+          "abbr": "書"
+        },
+        "Judg": {
+          "title": "士師記",
+          "short": "士師記",
+          "abbr": "士"
+        },
+        "Ruth": {
+          "title": "路得記",
+          "short": "路得記",
+          "abbr": "得"
+        },
+        "1Sam": {
+          "title": "撒母耳記上",
+          "short": "撒母耳記上",
+          "abbr": "撒上"
+        },
+        "2Sam": {
+          "title": "撒母耳記下",
+          "short": "撒母耳記下",
+          "abbr": "撒下"
+        },
+        "1Kgs": {
+          "title": "列王紀上",
+          "short": "列王紀上",
+          "abbr": "王上"
+        },
+        "2Kgs": {
+          "title": "列王紀下",
+          "short": "列王紀下",
+          "abbr": "王下"
+        },
+        "1Chr": {
+          "title": "歷代志上",
+          "short": "歷代志上",
+          "abbr": "歷上"
+        },
+        "2Chr": {
+          "title": "歷代志下",
+          "short": "歷代志下",
+          "abbr": "歷下"
+        },
+        "Ezra": {
+          "title": "以斯拉記",
+          "short": "以斯拉記",
+          "abbr": "拉"
+        },
+        "Neh": {
+          "title": "尼希米記",
+          "short": "尼希米記",
+          "abbr": "尼"
+        },
+        "Esth": {
+          "title": "以斯帖記",
+          "short": "以斯帖記",
+          "abbr": "斯"
+        },
+        "Job": {
+          "title": "約伯記",
+          "short": "約伯記",
+          "abbr": "伯"
+        },
+        "Ps": {
+          "title": "詩篇",
+          "short": "詩篇",
+          "abbr": "詩"
+        },
+        "Prov": {
+          "title": "箴言",
+          "short": "箴言",
+          "abbr": "箴"
+        },
+        "Eccl": {
+          "title": "傳道書",
+          "short": "傳道書",
+          "abbr": "傳"
+        },
+        "Song": {
+          "title": "雅歌",
+          "short": "雅歌",
+          "abbr": "歌"
+        },
+        "Isa": {
+          "title": "以賽亞書",
+          "short": "以賽亞書",
+          "abbr": "賽"
+        },
+        "Jer": {
+          "title": "耶利米書",
+          "short": "耶利米書",
+          "abbr": "耶"
+        },
+        "Lam": {
+          "title": "耶利米哀歌",
+          "short": "耶利米哀歌",
+          "abbr": "哀"
+        },
+        "Ezek": {
+          "title": "以西結書",
+          "short": "以西結書",
+          "abbr": "結"
+        },
+        "Dan": {
+          "title": "但以理書",
+          "short": "但以理書",
+          "abbr": "但"
+        },
+        "Hos": {
+          "title": "何西阿書",
+          "short": "何西阿書",
+          "abbr": "何"
+        },
+        "Joel": {
+          "title": "約珥書",
+          "short": "約珥書",
+          "abbr": "珥"
+        },
+        "Amos": {
+          "title": "阿摩司書",
+          "short": "阿摩司書",
+          "abbr": "摩"
+        },
+        "Obad": {
+          "title": "俄巴底亞書",
+          "short": "俄巴底亞書",
+          "abbr": "俄"
+        },
+        "Jonah": {
+          "title": "約拿書",
+          "short": "約拿書",
+          "abbr": "拿"
+        },
+        "Mic": {
+          "title": "彌迦書",
+          "short": "彌迦書",
+          "abbr": "彌"
+        },
+        "Nah": {
+          "title": "那鴻書",
+          "short": "那鴻書",
+          "abbr": "鴻"
+        },
+        "Hab": {
+          "title": "哈巴谷書",
+          "short": "哈巴谷書",
+          "abbr": "哈"
+        },
+        "Zeph": {
+          "title": "西番雅書",
+          "short": "西番雅書",
+          "abbr": "番"
+        },
+        "Hag": {
+          "title": "哈該書",
+          "short": "哈該書",
+          "abbr": "該"
+        },
+        "Zech": {
+          "title": "撒迦利亞書",
+          "short": "撒迦利亞書",
+          "abbr": "亞"
+        },
+        "Mal": {
+          "title": "瑪拉基書",
+          "short": "瑪拉基書",
+          "abbr": "瑪"
+        },
+        "Matt": {
+          "title": "馬太福音",
+          "short": "馬太福音",
+          "abbr": "太"
+        },
+        "Mark": {
+          "title": "馬可福音",
+          "short": "馬可福音",
+          "abbr": "可"
+        },
+        "Luke": {
+          "title": "路加福音",
+          "short": "路加福音",
+          "abbr": "路"
+        },
+        "John": {
+          "title": "約翰福音",
+          "short": "約翰福音",
+          "abbr": "約"
+        },
+        "Acts": {
+          "title": "使徒行傳",
+          "short": "使徒行傳",
+          "abbr": "徒"
+        },
+        "Rom": {
+          "title": "羅馬書",
+          "short": "羅馬書",
+          "abbr": "羅"
+        },
+        "1Cor": {
+          "title": "哥林多前書",
+          "short": "哥林多前書",
+          "abbr": "林前"
+        },
+        "2Cor": {
+          "title": "哥林多後書",
+          "short": "哥林多後書",
+          "abbr": "林後"
+        },
+        "Gal": {
+          "title": "加拉太書",
+          "short": "加拉太書",
+          "abbr": "加"
+        },
+        "Eph": {
+          "title": "以弗所書",
+          "short": "以弗所書",
+          "abbr": "弗"
+        },
+        "Phil": {
+          "title": "腓立比書",
+          "short": "腓立比書",
+          "abbr": "腓"
+        },
+        "Col": {
+          "title": "歌羅西書",
+          "short": "歌羅西書",
+          "abbr": "西"
+        },
+        "1Thess": {
+          "title": "帖撒羅尼迦前書",
+          "short": "帖撒羅尼迦前書",
+          "abbr": "帖前"
+        },
+        "2Thess": {
+          "title": "帖撒羅尼迦後書",
+          "short": "帖撒羅尼迦後書",
+          "abbr": "帖後"
+        },
+        "1Tim": {
+          "title": "提摩太前書",
+          "short": "提摩太前書",
+          "abbr": "提前"
+        },
+        "2Tim": {
+          "title": "提摩太後書",
+          "short": "提摩太後書",
+          "abbr": "提後"
+        },
+        "Titus": {
+          "title": "提多書",
+          "short": "提多書",
+          "abbr": "多"
+        },
+        "Phlm": {
+          "title": "腓利門書",
+          "short": "腓利門書",
+          "abbr": "門"
+        },
+        "Heb": {
+          "title": "希伯來書",
+          "short": "希伯來書",
+          "abbr": "來"
+        },
+        "Jas": {
+          "title": "雅各書",
+          "short": "雅各書",
+          "abbr": "雅"
+        },
+        "1Pet": {
+          "title": "彼得前書",
+          "short": "彼得前書",
+          "abbr": "彼前"
+        },
+        "2Pet": {
+          "title": "彼得後書",
+          "short": "彼得後書",
+          "abbr": "彼後"
+        },
+        "1John": {
+          "title": "約翰一書",
+          "short": "約翰一書",
+          "abbr": "約壹"
+        },
+        "2John": {
+          "title": "約翰二書",
+          "short": "約翰二書",
+          "abbr": "約貳"
+        },
+        "3John": {
+          "title": "約翰三書",
+          "short": "約翰三書",
+          "abbr": "約叁"
+        },
+        "Jude": {
+          "title": "猶大書",
+          "short": "猶大書",
+          "abbr": "猶"
+        },
+        "Rev": {
+          "title": "啟示錄",
+          "short": "啟示錄",
+          "abbr": "啟"
+        }
+      }
+    },
+    "ko": {
+      "nativeName": "한국어",
+      "englishName": "Korean",
+      "dir": "ltr",
+      "script": "Hang",
+      "sources": [
+        {
+          "id": "kor",
+          "license": "pd-ebible-audit-caveat",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "창세기",
+          "short": "창세기",
+          "abbr": "창세기"
+        },
+        "Exod": {
+          "title": "출애굽기",
+          "short": "출애굽기",
+          "abbr": "출애굽기"
+        },
+        "Lev": {
+          "title": "레위기",
+          "short": "레위기",
+          "abbr": "레위기"
+        },
+        "Num": {
+          "title": "민수기",
+          "short": "민수기",
+          "abbr": "민수기"
+        },
+        "Deut": {
+          "title": "신명기",
+          "short": "신명기",
+          "abbr": "신명기"
+        },
+        "Josh": {
+          "title": "여호수아",
+          "short": "여호수아",
+          "abbr": "여호수아"
+        },
+        "Judg": {
+          "title": "사사기",
+          "short": "사사기",
+          "abbr": "사사기"
+        },
+        "Ruth": {
+          "title": "룻기",
+          "short": "룻기",
+          "abbr": "룻기"
+        },
+        "1Sam": {
+          "title": "사무엘상",
+          "short": "사무엘상",
+          "abbr": "사무엘상"
+        },
+        "2Sam": {
+          "title": "사무엘하",
+          "short": "사무엘하",
+          "abbr": "사무엘하"
+        },
+        "1Kgs": {
+          "title": "열왕기상",
+          "short": "열왕기상",
+          "abbr": "열왕기상"
+        },
+        "2Kgs": {
+          "title": "열왕기하",
+          "short": "열왕기하",
+          "abbr": "열왕기하"
+        },
+        "1Chr": {
+          "title": "역대상",
+          "short": "역대상",
+          "abbr": "역대상"
+        },
+        "2Chr": {
+          "title": "역대하",
+          "short": "역대하",
+          "abbr": "역대하"
+        },
+        "Ezra": {
+          "title": "에스라",
+          "short": "에스라",
+          "abbr": "에스라"
+        },
+        "Neh": {
+          "title": "느헤미야",
+          "short": "느헤미야",
+          "abbr": "느헤미야"
+        },
+        "Esth": {
+          "title": "에스더",
+          "short": "에스더",
+          "abbr": "에스더"
+        },
+        "Job": {
+          "title": "욥기",
+          "short": "욥기",
+          "abbr": "욥기"
+        },
+        "Ps": {
+          "title": "시편",
+          "short": "시편",
+          "abbr": "시편"
+        },
+        "Prov": {
+          "title": "잠언",
+          "short": "잠언",
+          "abbr": "잠언"
+        },
+        "Eccl": {
+          "title": "전도서",
+          "short": "전도서",
+          "abbr": "전도서"
+        },
+        "Song": {
+          "title": "아가",
+          "short": "아가",
+          "abbr": "아가"
+        },
+        "Isa": {
+          "title": "이사야",
+          "short": "이사야",
+          "abbr": "이사야"
+        },
+        "Jer": {
+          "title": "예레미야",
+          "short": "예레미야",
+          "abbr": "예레미야"
+        },
+        "Lam": {
+          "title": "예레미야 애가",
+          "short": "예레미야 애가",
+          "abbr": "예레미야 애가"
+        },
+        "Ezek": {
+          "title": "에스겔",
+          "short": "에스겔",
+          "abbr": "에스겔"
+        },
+        "Dan": {
+          "title": "다니엘",
+          "short": "다니엘",
+          "abbr": "다니엘"
+        },
+        "Hos": {
+          "title": "호세아",
+          "short": "호세아",
+          "abbr": "호세아"
+        },
+        "Joel": {
+          "title": "요엘",
+          "short": "요엘",
+          "abbr": "요엘"
+        },
+        "Amos": {
+          "title": "아모스",
+          "short": "아모스",
+          "abbr": "아모스"
+        },
+        "Obad": {
+          "title": "오바댜",
+          "short": "오바댜",
+          "abbr": "오바댜"
+        },
+        "Jonah": {
+          "title": "요나",
+          "short": "요나",
+          "abbr": "요나"
+        },
+        "Mic": {
+          "title": "미가",
+          "short": "미가",
+          "abbr": "미가"
+        },
+        "Nah": {
+          "title": "나훔",
+          "short": "나훔",
+          "abbr": "나훔"
+        },
+        "Hab": {
+          "title": "하박국",
+          "short": "하박국",
+          "abbr": "하박국"
+        },
+        "Zeph": {
+          "title": "스바냐",
+          "short": "스바냐",
+          "abbr": "스바냐"
+        },
+        "Hag": {
+          "title": "학개",
+          "short": "학개",
+          "abbr": "학개"
+        },
+        "Zech": {
+          "title": "스가랴",
+          "short": "스가랴",
+          "abbr": "스가랴"
+        },
+        "Mal": {
+          "title": "말라기",
+          "short": "말라기",
+          "abbr": "말라기"
+        },
+        "Matt": {
+          "title": "마태복음",
+          "short": "마태복음",
+          "abbr": "마태복음"
+        },
+        "Mark": {
+          "title": "마가복음",
+          "short": "마가복음",
+          "abbr": "마가복음"
+        },
+        "Luke": {
+          "title": "누가복음",
+          "short": "누가복음",
+          "abbr": "누가복음"
+        },
+        "John": {
+          "title": "요한복음",
+          "short": "요한복음",
+          "abbr": "요한복음"
+        },
+        "Acts": {
+          "title": "사도행전",
+          "short": "사도행전",
+          "abbr": "사도행전"
+        },
+        "Rom": {
+          "title": "로마서",
+          "short": "로마서",
+          "abbr": "로마서"
+        },
+        "1Cor": {
+          "title": "고린도전서",
+          "short": "고린도전서",
+          "abbr": "고린도전서"
+        },
+        "2Cor": {
+          "title": "고린도후서",
+          "short": "고린도후서",
+          "abbr": "고린도후서"
+        },
+        "Gal": {
+          "title": "갈라디아서",
+          "short": "갈라디아서",
+          "abbr": "갈라디아서"
+        },
+        "Eph": {
+          "title": "에베소서",
+          "short": "에베소서",
+          "abbr": "에베소서"
+        },
+        "Phil": {
+          "title": "빌립보서",
+          "short": "빌립보서",
+          "abbr": "빌립보서"
+        },
+        "Col": {
+          "title": "골로새서",
+          "short": "골로새서",
+          "abbr": "골로새서"
+        },
+        "1Thess": {
+          "title": "데살로니가전서",
+          "short": "데살로니가전서",
+          "abbr": "데살로니가전서"
+        },
+        "2Thess": {
+          "title": "데살로니가후서",
+          "short": "데살로니가후서",
+          "abbr": "데살로니가후서"
+        },
+        "1Tim": {
+          "title": "디모데전서",
+          "short": "디모데전서",
+          "abbr": "디모데전서"
+        },
+        "2Tim": {
+          "title": "디모데후서",
+          "short": "디모데후서",
+          "abbr": "디모데후서"
+        },
+        "Titus": {
+          "title": "디도서",
+          "short": "디도서",
+          "abbr": "디도서"
+        },
+        "Phlm": {
+          "title": "빌레몬서",
+          "short": "빌레몬서",
+          "abbr": "빌레몬서"
+        },
+        "Heb": {
+          "title": "히브리서",
+          "short": "히브리서",
+          "abbr": "히브리서"
+        },
+        "Jas": {
+          "title": "야고보서",
+          "short": "야고보서",
+          "abbr": "야고보서"
+        },
+        "1Pet": {
+          "title": "베드로전서",
+          "short": "베드로전서",
+          "abbr": "베드로전서"
+        },
+        "2Pet": {
+          "title": "베드로후서",
+          "short": "베드로후서",
+          "abbr": "베드로후서"
+        },
+        "1John": {
+          "title": "요한1서",
+          "short": "요한1서",
+          "abbr": "요한1서"
+        },
+        "2John": {
+          "title": "요한2서",
+          "short": "요한2서",
+          "abbr": "요한2서"
+        },
+        "3John": {
+          "title": "요한3서",
+          "short": "요한3서",
+          "abbr": "요한3서"
+        },
+        "Jude": {
+          "title": "유다서",
+          "short": "유다서",
+          "abbr": "유다서"
+        },
+        "Rev": {
+          "title": "요한계시록",
+          "short": "요한계시록",
+          "abbr": "요한계시록"
+        }
+      }
+    },
+    "ja": {
+      "nativeName": "日本語",
+      "englishName": "Japanese",
+      "dir": "ltr",
+      "script": "Jpan",
+      "sources": [
+        {
+          "id": "jpnm",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "創世記",
+          "short": "創世記",
+          "abbr": "創"
+        },
+        "Exod": {
+          "title": "出エジプト記",
+          "short": "出エジプト記",
+          "abbr": "出エ"
+        },
+        "Lev": {
+          "title": "モーセの第三の書、通称レビ記",
+          "short": "レビ記",
+          "abbr": "レビ"
+        },
+        "Num": {
+          "title": "モーセの第四の書、通称民数記",
+          "short": "民数記",
+          "abbr": "民数"
+        },
+        "Deut": {
+          "title": "モーセの第五の書、通称申命記",
+          "short": "申命記",
+          "abbr": "申命"
+        },
+        "Josh": {
+          "title": "ヨシュア記",
+          "short": "ヨシュア記",
+          "abbr": "ヨシ"
+        },
+        "Judg": {
+          "title": "士師記",
+          "short": "士師記",
+          "abbr": "士師"
+        },
+        "Ruth": {
+          "title": "ルツ記",
+          "short": "ルツ",
+          "abbr": "ルツ"
+        },
+        "1Sam": {
+          "title": "サムエル記第一",
+          "short": "サムエル記第一",
+          "abbr": "サムエル第一"
+        },
+        "2Sam": {
+          "title": "サムエル記第二",
+          "short": "サムエル記第二",
+          "abbr": "サムエル記第二"
+        },
+        "1Kgs": {
+          "title": "列王記第一",
+          "short": "列王記第一",
+          "abbr": "列王記第一"
+        },
+        "2Kgs": {
+          "title": "列王記第二",
+          "short": "列王記第二",
+          "abbr": "列王記第二"
+        },
+        "1Chr": {
+          "title": "歴代誌上",
+          "short": "歴代誌上",
+          "abbr": "代上"
+        },
+        "2Chr": {
+          "title": "歴代誌 第二",
+          "short": "歴代誌 第二",
+          "abbr": "歴代誌 第二"
+        },
+        "Ezra": {
+          "title": "エズラ記",
+          "short": "エズラ記",
+          "abbr": "エズ"
+        },
+        "Neh": {
+          "title": "ネヘミヤ記",
+          "short": "ネヘミヤ記",
+          "abbr": "ネヘ"
+        },
+        "Esth": {
+          "title": "エステル記",
+          "short": "エステル記",
+          "abbr": "エス"
+        },
+        "Job": {
+          "title": "ヨブ記",
+          "short": "ヨブ記",
+          "abbr": "ヨブ"
+        },
+        "Ps": {
+          "title": "詩篇",
+          "short": "詩篇",
+          "abbr": "詩"
+        },
+        "Prov": {
+          "title": "箴言",
+          "short": "箴言",
+          "abbr": "箴"
+        },
+        "Eccl": {
+          "title": "伝道者の書、または伝道者",
+          "short": "伝道者の書",
+          "abbr": "伝道"
+        },
+        "Song": {
+          "title": "ソロモンの雅歌",
+          "short": "雅歌",
+          "abbr": "雅"
+        },
+        "Isa": {
+          "title": "イザヤ書",
+          "short": "イザヤ書",
+          "abbr": "イザ"
+        },
+        "Jer": {
+          "title": "エレミヤ書",
+          "short": "エレミヤ",
+          "abbr": "エレ"
+        },
+        "Lam": {
+          "title": "エレミヤの哀歌",
+          "short": "哀歌",
+          "abbr": "哀"
+        },
+        "Ezek": {
+          "title": "エゼキエル書",
+          "short": "エゼキエル書",
+          "abbr": "エゼ"
+        },
+        "Dan": {
+          "title": "ダニエル書",
+          "short": "ダニエル書",
+          "abbr": "ダニエル"
+        },
+        "Hos": {
+          "title": "ホセア書",
+          "short": "ホセア書",
+          "abbr": "ホセア"
+        },
+        "Joel": {
+          "title": "ヨエル書",
+          "short": "ヨエル書",
+          "abbr": "ヨエル"
+        },
+        "Amos": {
+          "title": "アモス書",
+          "short": "アモス書",
+          "abbr": "アモス"
+        },
+        "Obad": {
+          "title": "オバデヤ書",
+          "short": "オバデヤ",
+          "abbr": "オバ"
+        },
+        "Jonah": {
+          "title": "ヨナ書",
+          "short": "ヨナ書",
+          "abbr": "ヨナ"
+        },
+        "Mic": {
+          "title": "ミカ書",
+          "short": "ミカ書",
+          "abbr": "ミカ"
+        },
+        "Nah": {
+          "title": "ナホム書",
+          "short": "ナホム書",
+          "abbr": "ナホ"
+        },
+        "Hab": {
+          "title": "ハバクク書",
+          "short": "ハバクク書",
+          "abbr": "ハバ"
+        },
+        "Zeph": {
+          "title": "ゼパニヤ書",
+          "short": "ゼパニヤ書",
+          "abbr": "ゼパ"
+        },
+        "Hag": {
+          "title": "ハガイ書",
+          "short": "ハガイ書",
+          "abbr": "ハガイ"
+        },
+        "Zech": {
+          "title": "ゼカリヤ書",
+          "short": "ゼカリヤ書",
+          "abbr": "ゼカ"
+        },
+        "Mal": {
+          "title": "マラキ書",
+          "short": "マラキ書",
+          "abbr": "マラ"
+        },
+        "Matt": {
+          "title": "マタイによる福音書",
+          "short": "マタイ",
+          "abbr": "マタ"
+        },
+        "Mark": {
+          "title": "マルコによる福音書",
+          "short": "マルコ",
+          "abbr": "マコ"
+        },
+        "Luke": {
+          "title": "ルカによる福音書",
+          "short": "ルカ",
+          "abbr": "ルカ"
+        },
+        "John": {
+          "title": "ヨハネによる福音書",
+          "short": "ヨハネ",
+          "abbr": "ヨハ"
+        },
+        "Acts": {
+          "title": "使徒の働き",
+          "short": "使徒の働き",
+          "abbr": "使徒"
+        },
+        "Rom": {
+          "title": "パウロのローマ人への手紙",
+          "short": "ローマ人への手紙",
+          "abbr": "ロマ"
+        },
+        "1Cor": {
+          "title": "パウロのコリント人への第一の手紙",
+          "short": "コリント人への第一の手紙",
+          "abbr": "一コリ"
+        },
+        "2Cor": {
+          "title": "パウロのコリント人への第二の手紙",
+          "short": "コリント人への第二の手紙",
+          "abbr": "2コリ"
+        },
+        "Gal": {
+          "title": "パウロのガラテヤ人への手紙",
+          "short": "ガラテヤ人への手紙",
+          "abbr": "ガラ"
+        },
+        "Eph": {
+          "title": "パウロのエペソ人への手紙",
+          "short": "エペソ人への手紙",
+          "abbr": "エペソ"
+        },
+        "Phil": {
+          "title": "パウロのピリピ人への手紙",
+          "short": "ピリピ人への手紙",
+          "abbr": "ピリ"
+        },
+        "Col": {
+          "title": "パウロのコロサイ人への手紙",
+          "short": "コロサイ人への手紙",
+          "abbr": "コロサイ"
+        },
+        "1Thess": {
+          "title": "パウロのテサロニケ人への第一の手紙",
+          "short": "テサロニケ人への手紙第一",
+          "abbr": "1テサ"
+        },
+        "2Thess": {
+          "title": "テサロニケ人へのパウロの第二の手紙",
+          "short": "テサロニケ人への第二の手紙",
+          "abbr": "二テサ"
+        },
+        "1Tim": {
+          "title": "パウロのテモテへの手紙第一",
+          "short": "テモテへの手紙第一",
+          "abbr": "1テモ"
+        },
+        "2Tim": {
+          "title": "パウロのテモテへの第二の手紙",
+          "short": "テモテへの第二の手紙",
+          "abbr": "2テモ"
+        },
+        "Titus": {
+          "title": "パウロのテトスへの手紙",
+          "short": "テトスへの手紙",
+          "abbr": "テトス"
+        },
+        "Phlm": {
+          "title": "フィレモンへのパウロの手紙",
+          "short": "フィレモン",
+          "abbr": "フィレ"
+        },
+        "Heb": {
+          "title": "ヘブル人への手紙",
+          "short": "ヘブル人への手紙",
+          "abbr": "ヘブ"
+        },
+        "Jas": {
+          "title": "ヤコブの手紙",
+          "short": "ヤコブ",
+          "abbr": "ヤコ"
+        },
+        "1Pet": {
+          "title": "ペテロの手紙第一",
+          "short": "ペテロ第一",
+          "abbr": "1ペテ"
+        },
+        "2Pet": {
+          "title": "ペテロの第二の手紙",
+          "short": "2ペテロ",
+          "abbr": "2ペテ"
+        },
+        "1John": {
+          "title": "ヨハネの手紙第一",
+          "short": "1ヨハネ",
+          "abbr": "1ヨハ"
+        },
+        "2John": {
+          "title": "ヨハネの手紙第二",
+          "short": "ヨハネ第二",
+          "abbr": "二ヨハ"
+        },
+        "3John": {
+          "title": "ヨハネの手紙第三",
+          "short": "ヨハネ第三",
+          "abbr": "三ヨハ"
+        },
+        "Jude": {
+          "title": "ユダの手紙",
+          "short": "ユダ",
+          "abbr": "ユダ"
+        },
+        "Rev": {
+          "title": "ヨハネの黙示録",
+          "short": "黙示録",
+          "abbr": "黙"
+        }
+      }
+    },
+    "ar": {
+      "nativeName": "العربية",
+      "englishName": "Arabic",
+      "dir": "rtl",
+      "script": "Arab",
+      "sources": [
+        {
+          "id": "arb-vd",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "arbnav",
+          "license": "cc-by-sa-4.0",
+          "role": "short+abbr",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "اَلتَّكْوِينُ",
+          "short": "التكوين",
+          "abbr": "تك"
+        },
+        "Exod": {
+          "title": "اَلْخُرُوجُ",
+          "short": "الخروج",
+          "abbr": "خر"
+        },
+        "Lev": {
+          "title": "اَللَّاوِيِّينَ",
+          "short": "اللاويين",
+          "abbr": "لا"
+        },
+        "Num": {
+          "title": "اَلْعَدَد",
+          "short": "العدد",
+          "abbr": "عد"
+        },
+        "Deut": {
+          "title": "اَلتَّثْنِيَة",
+          "short": "التثنية",
+          "abbr": "تث"
+        },
+        "Josh": {
+          "title": "يَشُوع",
+          "short": "يشوع",
+          "abbr": "يش"
+        },
+        "Judg": {
+          "title": "اَلْقُضَاة",
+          "short": "القضاة",
+          "abbr": "قض"
+        },
+        "Ruth": {
+          "title": "رَاعُوث",
+          "short": "راعوث",
+          "abbr": "را"
+        },
+        "1Sam": {
+          "title": "صَمُوئِيلَ ٱلْأَوَّلُ",
+          "short": "صموئيل الأول",
+          "abbr": "1 صم"
+        },
+        "2Sam": {
+          "title": "صَمُوئِيلَ ٱلثَّانِي",
+          "short": "صموئيل الثاني",
+          "abbr": "2 صم"
+        },
+        "1Kgs": {
+          "title": "اَلْمُلُوكِ ٱلْأَوَّلُ",
+          "short": "ملوك الأول",
+          "abbr": "1 مل"
+        },
+        "2Kgs": {
+          "title": "اَلْمُلُوكِ ٱلثَّانِي",
+          "short": "ملوك الثاني",
+          "abbr": "2 مل"
+        },
+        "1Chr": {
+          "title": "أَخْبَارِ ٱلْأَيَّامِ ٱلْأَوَّلُ",
+          "short": "أخبار الأيام الأول",
+          "abbr": "1 أخ"
+        },
+        "2Chr": {
+          "title": "أَخْبَارِ ٱلْأَيَّامِ ٱلثَّانِي",
+          "short": "أخبار الأيام الثاني",
+          "abbr": "2 أخ"
+        },
+        "Ezra": {
+          "title": "عَزْرَا",
+          "short": "عزرا",
+          "abbr": "عز"
+        },
+        "Neh": {
+          "title": "نَحَمْيَا",
+          "short": "نحميا",
+          "abbr": "نح"
+        },
+        "Esth": {
+          "title": "أَسْتِير",
+          "short": "أستير",
+          "abbr": "أس"
+        },
+        "Job": {
+          "title": "أَيُّوبَ",
+          "short": "أيوب",
+          "abbr": "أي"
+        },
+        "Ps": {
+          "title": "اَلْمَزَامِيرُ",
+          "short": "مزمور",
+          "abbr": "مز"
+        },
+        "Prov": {
+          "title": "أَمْثَالٌ",
+          "short": "الأمثال",
+          "abbr": "أم"
+        },
+        "Eccl": {
+          "title": "اَلْجَامِعَةِ",
+          "short": "الجامعة",
+          "abbr": "جا"
+        },
+        "Song": {
+          "title": "نَشِيدُ ٱلْأَنْشَادِ",
+          "short": "نشيد الأنشاد",
+          "abbr": "نش"
+        },
+        "Isa": {
+          "title": "إِشَعْيَاءَ",
+          "short": "إشعياء",
+          "abbr": "إش"
+        },
+        "Jer": {
+          "title": "إِرْمِيَا",
+          "short": "إرميا",
+          "abbr": "إر"
+        },
+        "Lam": {
+          "title": "مَرَاثِي إِرْمِيَا",
+          "short": "مراثي إرميا",
+          "abbr": "مرا"
+        },
+        "Ezek": {
+          "title": "حِزْقِيَال",
+          "short": "حزقيال",
+          "abbr": "حز"
+        },
+        "Dan": {
+          "title": "دَانِيآل",
+          "short": "دانيال",
+          "abbr": "دا"
+        },
+        "Hos": {
+          "title": "هُوشَع",
+          "short": "هوشع",
+          "abbr": "هو"
+        },
+        "Joel": {
+          "title": "يُوئِيل",
+          "short": "يوئيل",
+          "abbr": "يوئ"
+        },
+        "Amos": {
+          "title": "عَامُوس",
+          "short": "عاموس",
+          "abbr": "عا"
+        },
+        "Obad": {
+          "title": "عُوبَدْيَا",
+          "short": "عوبديا",
+          "abbr": "عو"
+        },
+        "Jonah": {
+          "title": "يُونَان",
+          "short": "يونان",
+          "abbr": "يون"
+        },
+        "Mic": {
+          "title": "مِيخَا",
+          "short": "ميخا",
+          "abbr": "مي"
+        },
+        "Nah": {
+          "title": "نَاحُوم",
+          "short": "ناحوم",
+          "abbr": "نا"
+        },
+        "Hab": {
+          "title": "حَبَقُّوق",
+          "short": "حبقوق",
+          "abbr": "حب"
+        },
+        "Zeph": {
+          "title": "صَفَنْيَا",
+          "short": "صفنيا",
+          "abbr": "صف"
+        },
+        "Hag": {
+          "title": "حَجَّي",
+          "short": "حجي",
+          "abbr": "حج"
+        },
+        "Zech": {
+          "title": "زَكَريَّا",
+          "short": "زكريا",
+          "abbr": "زك"
+        },
+        "Mal": {
+          "title": "مَلَاخِي",
+          "short": "ملاخي",
+          "abbr": "ملا"
+        },
+        "Matt": {
+          "title": "إِنْجِيلُ مَتَّى",
+          "short": "إنجيل متى",
+          "abbr": "متى"
+        },
+        "Mark": {
+          "title": "إِنْجِيلُ مَرْقُسَ",
+          "short": "إنجيل مرقس",
+          "abbr": "مرقس"
+        },
+        "Luke": {
+          "title": "إِنْجِيلُ لُوقَا",
+          "short": "إنجيل لوقا",
+          "abbr": "لو"
+        },
+        "John": {
+          "title": "إِنْجِيلُ يُوحَنَّا",
+          "short": "إنجيل يوحنا",
+          "abbr": "يو"
+        },
+        "Acts": {
+          "title": "أَعْمَالُ ٱلرُّسُلِ",
+          "short": "أعمال",
+          "abbr": "أع"
+        },
+        "Rom": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ إِلَى أَهْلِ رُومِيَةَ",
+          "short": "روما",
+          "abbr": "رو"
+        },
+        "1Cor": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ ٱلأُولَى إِلَى أَهْلِ كُورِنْثُوسَ",
+          "short": "كورنثوس الأولى",
+          "abbr": "1 كو"
+        },
+        "2Cor": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ ٱلثَّانِيةُ إِلَى أَهْلِ كُورِنْثُوسَ",
+          "short": "كورنثوس الثانية",
+          "abbr": "2 كو"
+        },
+        "Gal": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ إِلَى أَهْلِ غَلَاطِيَّةَ",
+          "short": "غلاطية",
+          "abbr": "غلاطية"
+        },
+        "Eph": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ إِلَى أَهْلِ أَفَسُسَ",
+          "short": "أفسس",
+          "abbr": "أف"
+        },
+        "Phil": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ إِلَى أَهْلِ فِيلِبِّي",
+          "short": "فيلبي",
+          "abbr": "في"
+        },
+        "Col": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ إِلَى أَهْلِ كُولُوسِّي",
+          "short": "كولوسي",
+          "abbr": "كو"
+        },
+        "1Thess": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ ٱلأُولَى إِلَى أَهْلِ تَسَالُونِيكِي",
+          "short": "تسالونيكي الأولى",
+          "abbr": "1 تس"
+        },
+        "2Thess": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ ٱلثَّانِيةُ إِلَى أَهْلِ تَسَالُونِيكِي",
+          "short": "تسالونيكي الثانية",
+          "abbr": "2 تس"
+        },
+        "1Tim": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ ٱلْأُولَى إِلَى تِيمُوثَاوُسَ",
+          "short": "تيموثاوس الأولى",
+          "abbr": "1 تي"
+        },
+        "2Tim": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ ٱلثَّانِيةُ إِلَى تِيمُوثَاوُسَ",
+          "short": "تيموثاوس الثانية",
+          "abbr": "2 تي"
+        },
+        "Titus": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ إِلَى تِيطُسَ",
+          "short": "تيطس",
+          "abbr": "تي"
+        },
+        "Phlm": {
+          "title": "رِسَالَةُ بُولُسَ ٱلرَّسُولِ إِلَى فِلِيمُونَ",
+          "short": "فليمون",
+          "abbr": "فل"
+        },
+        "Heb": {
+          "title": "اَلرِّسَالَةُ إِلَى ٱلْعِبْرَانِيِّينَ",
+          "short": "العبرانيين",
+          "abbr": "عب"
+        },
+        "Jas": {
+          "title": "رِسَالَةُ يَعْقُوبَ",
+          "short": "يعقوب",
+          "abbr": "يع"
+        },
+        "1Pet": {
+          "title": "رِسَالَةُ بُطْرُسَ ٱلرَّسُولِ ٱلْأُولَى",
+          "short": "بطرس الأولى",
+          "abbr": "1 بط"
+        },
+        "2Pet": {
+          "title": "رِسَالَةُ بُطْرُسَ ٱلرَّسُولِ ٱلثَّانِيَةُ",
+          "short": "بطرس الثانية",
+          "abbr": "2 بط"
+        },
+        "1John": {
+          "title": "رِسَالَةُ يُوحَنَّا ٱلرَّسُولِ ٱلْأُولَى",
+          "short": "يوحنا الأولى",
+          "abbr": "1 يو"
+        },
+        "2John": {
+          "title": "رِسَالَةُ يُوحَنَّا ٱلرَّسُولِ ٱلثَّانِيَةُ",
+          "short": "يوحنا الثانية",
+          "abbr": "2 يو"
+        },
+        "3John": {
+          "title": "رِسَالَةُ يُوحَنَّا ٱلرَّسُولِ ٱلثَّالِثَةُ",
+          "short": "يوحنا الثالثة",
+          "abbr": "3 يو"
+        },
+        "Jude": {
+          "title": "رِسَالَةُ يَهُوذَا",
+          "short": "يهوذا",
+          "abbr": "يه"
+        },
+        "Rev": {
+          "title": "رُؤْيَا يُوحَنَّا ٱللَّاهُوتِيِّ",
+          "short": "رؤيا يوحنا",
+          "abbr": "رؤ"
+        }
+      }
+    },
+    "ru": {
+      "nativeName": "Русский",
+      "englishName": "Russian",
+      "dir": "ltr",
+      "script": "Cyrl",
+      "sources": [
+        {
+          "id": "russyn",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Бытие",
+          "short": "Бытие",
+          "abbr": "Бытие"
+        },
+        "Exod": {
+          "title": "Исход",
+          "short": "Исход",
+          "abbr": "Исход"
+        },
+        "Lev": {
+          "title": "Левит",
+          "short": "Левит",
+          "abbr": "Левит"
+        },
+        "Num": {
+          "title": "Числа",
+          "short": "Числа",
+          "abbr": "Числа"
+        },
+        "Deut": {
+          "title": "Второзаконие",
+          "short": "Второзаконие",
+          "abbr": "Второзаконие"
+        },
+        "Josh": {
+          "title": "Книга Иисуса Навина",
+          "short": "Книга Иисуса Навина",
+          "abbr": "Книга Иисуса Навина"
+        },
+        "Judg": {
+          "title": "Книга Судей Израилевых",
+          "short": "Книга Судей Израилевых",
+          "abbr": "Книга Судей Израилевых"
+        },
+        "Ruth": {
+          "title": "Книга Руфь",
+          "short": "Книга Руфь",
+          "abbr": "Книга Руфь"
+        },
+        "1Sam": {
+          "title": "Первая книга Царств",
+          "short": "Первая книга Царств",
+          "abbr": "Первая книга Царств"
+        },
+        "2Sam": {
+          "title": "Вторая книга Царств",
+          "short": "Вторая книга Царств",
+          "abbr": "Вторая книга Царств"
+        },
+        "1Kgs": {
+          "title": "Третья книга Царств",
+          "short": "Третья книга Царств",
+          "abbr": "Третья книга Царств"
+        },
+        "2Kgs": {
+          "title": "Четвертая книга Царств",
+          "short": "Четвертая книга Царств",
+          "abbr": "Четвертая книга Царств"
+        },
+        "1Chr": {
+          "title": "Первая книга Паралипоменон",
+          "short": "Первая книга Паралипоменон",
+          "abbr": "Первая книга Паралипоменон"
+        },
+        "2Chr": {
+          "title": "Вторая книга Паралипоменон",
+          "short": "Вторая книга Паралипоменон",
+          "abbr": "Вторая книга Паралипоменон"
+        },
+        "Ezra": {
+          "title": "Книга Ездры",
+          "short": "Книга Ездры",
+          "abbr": "Книга Ездры"
+        },
+        "Neh": {
+          "title": "Неемия",
+          "short": "Неемия",
+          "abbr": "Неемия"
+        },
+        "Esth": {
+          "title": "Книга Есфирь",
+          "short": "Книга Есфирь",
+          "abbr": "Книга Есфирь"
+        },
+        "Job": {
+          "title": "Книга Иова",
+          "short": "Книга Иова",
+          "abbr": "Книга Иова"
+        },
+        "Ps": {
+          "title": "Псалтырь",
+          "short": "Псалтырь",
+          "abbr": "Псалтырь"
+        },
+        "Prov": {
+          "title": "Притчи Соломона",
+          "short": "Притчи Соломона",
+          "abbr": "Притчи Соломона"
+        },
+        "Eccl": {
+          "title": "Книга Екклесиаста",
+          "short": "Книга Екклесиаста",
+          "abbr": "Книга Екклесиаста"
+        },
+        "Song": {
+          "title": "Песни Песней",
+          "short": "Песни Песней",
+          "abbr": "Песни Песней"
+        },
+        "Isa": {
+          "title": "Книга пророка Исаии",
+          "short": "Книга пророка Исаии",
+          "abbr": "Исаии"
+        },
+        "Jer": {
+          "title": "Книга пророка Иеремии",
+          "short": "Книга пророка Иеремии",
+          "abbr": "Иеремии"
+        },
+        "Lam": {
+          "title": "Плач Иеремии",
+          "short": "Плач Иеремии",
+          "abbr": "Плач Иеремии"
+        },
+        "Ezek": {
+          "title": "Книга пророка Иезекииля",
+          "short": "Книга пророка Иезекииля",
+          "abbr": "Иезекииля"
+        },
+        "Dan": {
+          "title": "Книга пророка Даниила",
+          "short": "Книга пророка Даниила",
+          "abbr": "Даниила"
+        },
+        "Hos": {
+          "title": "Книга пророка Осии",
+          "short": "Книга пророка Осии",
+          "abbr": "Осии"
+        },
+        "Joel": {
+          "title": "Книга пророка Иоиля",
+          "short": "Книга пророка Иоиля",
+          "abbr": "Иоиля"
+        },
+        "Amos": {
+          "title": "Книга пророка Амоса",
+          "short": "Книга пророка Амоса",
+          "abbr": "Амоса"
+        },
+        "Obad": {
+          "title": "Книга пророка Авдия",
+          "short": "Книга пророка Авдия",
+          "abbr": "Авдия"
+        },
+        "Jonah": {
+          "title": "Книга пророка Ионы",
+          "short": "Книга пророка Ионы",
+          "abbr": "Ионы"
+        },
+        "Mic": {
+          "title": "Книга пророка Михея",
+          "short": "Книга пророка Михея",
+          "abbr": "Михея"
+        },
+        "Nah": {
+          "title": "Книга пророка Наума",
+          "short": "Книга пророка Наума",
+          "abbr": "Наума"
+        },
+        "Hab": {
+          "title": "Книга пророка Аввакума",
+          "short": "Книга пророка Аввакума",
+          "abbr": "Аввакума"
+        },
+        "Zeph": {
+          "title": "Книга пророка Софонии",
+          "short": "Книга пророка Софонии",
+          "abbr": "Софонии"
+        },
+        "Hag": {
+          "title": "Книга пророка Аггея",
+          "short": "Книга пророка Аггея",
+          "abbr": "Аггея"
+        },
+        "Zech": {
+          "title": "Книга пророка Захарии",
+          "short": "Книга пророка Захарии",
+          "abbr": "Захарии"
+        },
+        "Mal": {
+          "title": "Книга пророка Малахии",
+          "short": "Книга пророка Малахии",
+          "abbr": "Малахии"
+        },
+        "Matt": {
+          "title": "Евангелие от Матфея",
+          "short": "Евангелие от Матфея",
+          "abbr": "Матфея"
+        },
+        "Mark": {
+          "title": "Евангелие от Марка",
+          "short": "Евангелие от Марка",
+          "abbr": "Марка"
+        },
+        "Luke": {
+          "title": "Евангелие от Луки",
+          "short": "Евангелие от Луки",
+          "abbr": "Луки"
+        },
+        "John": {
+          "title": "Евангелие от Иоанна",
+          "short": "Евангелие от Иоанна",
+          "abbr": "Иоанна"
+        },
+        "Acts": {
+          "title": "Деяния",
+          "short": "Деяния",
+          "abbr": "Деяния"
+        },
+        "Rom": {
+          "title": "Послание к Римлянам",
+          "short": "Послание к Римлянам",
+          "abbr": "Послание к Римлянам"
+        },
+        "1Cor": {
+          "title": "Первое послание к Коринфянам",
+          "short": "Первое послание к Коринфянам",
+          "abbr": "Первое послание к Коринфянам"
+        },
+        "2Cor": {
+          "title": "Второе послание к Коринфянам",
+          "short": "Второе послание к Коринфянам",
+          "abbr": "Второе послание к Коринфянам"
+        },
+        "Gal": {
+          "title": "Послание к Галатам",
+          "short": "Послание к Галатам",
+          "abbr": "Послание к Галатам"
+        },
+        "Eph": {
+          "title": "Послание к Ефесянам",
+          "short": "Послание к Ефесянам",
+          "abbr": "Послание к Ефесянам"
+        },
+        "Phil": {
+          "title": "Послание к Филлиппийцам",
+          "short": "Послание к Филлиппийцам",
+          "abbr": "Послание к Филлиппийцам"
+        },
+        "Col": {
+          "title": "Послание к Колоссянам",
+          "short": "Послание к Колоссянам",
+          "abbr": "Послание к Колоссянам"
+        },
+        "1Thess": {
+          "title": "Первое послание к Фессалоникийцам",
+          "short": "Первое послание к Фессалоникийцам",
+          "abbr": "Первое послание к Фессалоникийцам"
+        },
+        "2Thess": {
+          "title": "Второе послание к Фессалоникийцам",
+          "short": "Второе послание к Фессалоникийцам",
+          "abbr": "Второе послание к Фессалоникийцам"
+        },
+        "1Tim": {
+          "title": "Первое послание к Тимофею",
+          "short": "Первое послание к Тимофею",
+          "abbr": "Первое послание к Тимофею"
+        },
+        "2Tim": {
+          "title": "Второе послание к Тимофею",
+          "short": "Второе послание к Тимофею",
+          "abbr": "Второе послание к Тимофею"
+        },
+        "Titus": {
+          "title": "Послание к Титу",
+          "short": "Послание к Титу",
+          "abbr": "Послание к Титу"
+        },
+        "Phlm": {
+          "title": "Послание к Филимону",
+          "short": "Послание к Филимону",
+          "abbr": "Послание к Филимону"
+        },
+        "Heb": {
+          "title": "Послание к Евреям",
+          "short": "Послание к Евреям",
+          "abbr": "Послание к Евреям"
+        },
+        "Jas": {
+          "title": "Послание Иакова",
+          "short": "Послание Иакова",
+          "abbr": "Послание Иакова"
+        },
+        "1Pet": {
+          "title": "Первое послание Петра",
+          "short": "Первое послание Петра",
+          "abbr": "Первое послание Петра"
+        },
+        "2Pet": {
+          "title": "Второе послание Петра",
+          "short": "Второе послание Петра",
+          "abbr": "Второе послание Петра"
+        },
+        "1John": {
+          "title": "Первое послание Иоанна",
+          "short": "Первое послание Иоанна",
+          "abbr": "Первое послание Иоанна"
+        },
+        "2John": {
+          "title": "Второе послание Иоанна",
+          "short": "Второе послание Иоанна",
+          "abbr": "Второе послание Иоанна"
+        },
+        "3John": {
+          "title": "Третье послание Иоанна",
+          "short": "Третье послание Иоанна",
+          "abbr": "Третье послание Иоанна"
+        },
+        "Jude": {
+          "title": "Послание Иуды",
+          "short": "Послание Иуды",
+          "abbr": "Послание Иуды"
+        },
+        "Rev": {
+          "title": "Откровение Иоанна Богослова",
+          "short": "Откровение Иоанна Богослова",
+          "abbr": "Откровение Иоанна Богослова"
+        }
+      }
+    },
+    "it": {
+      "nativeName": "Italiano",
+      "englishName": "Italian",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "ita1927",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Genesi",
+          "short": "Genesi",
+          "abbr": "Genesi"
+        },
+        "Exod": {
+          "title": "Esodo",
+          "short": "Esodo",
+          "abbr": "Esodo"
+        },
+        "Lev": {
+          "title": "Levitico",
+          "short": "Levitico",
+          "abbr": "Levitico"
+        },
+        "Num": {
+          "title": "Numeri",
+          "short": "Numeri",
+          "abbr": "Numeri"
+        },
+        "Deut": {
+          "title": "Deuteronomio",
+          "short": "Deuteronomio",
+          "abbr": "Deuteronomio"
+        },
+        "Josh": {
+          "title": "Giosué",
+          "short": "Giosué",
+          "abbr": "Giosué"
+        },
+        "Judg": {
+          "title": "Giudici",
+          "short": "Giudici",
+          "abbr": "Giudici"
+        },
+        "Ruth": {
+          "title": "Rut",
+          "short": "Rut",
+          "abbr": "Rut"
+        },
+        "1Sam": {
+          "title": "1 Samuele",
+          "short": "1 Samuele",
+          "abbr": "1 Samuele"
+        },
+        "2Sam": {
+          "title": "2 Samuele",
+          "short": "2 Samuele",
+          "abbr": "2 Samuele"
+        },
+        "1Kgs": {
+          "title": "1 Re",
+          "short": "1 Re",
+          "abbr": "1 Re"
+        },
+        "2Kgs": {
+          "title": "2 Re",
+          "short": "2 Re",
+          "abbr": "2 Re"
+        },
+        "1Chr": {
+          "title": "1 Cronache",
+          "short": "1 Cronache",
+          "abbr": "1 Cronache"
+        },
+        "2Chr": {
+          "title": "2 Cronache",
+          "short": "2 Cronache",
+          "abbr": "2 Cronache"
+        },
+        "Ezra": {
+          "title": "Esdra",
+          "short": "Esdra",
+          "abbr": "Esdra"
+        },
+        "Neh": {
+          "title": "Neemia",
+          "short": "Neemia",
+          "abbr": "Neemia"
+        },
+        "Esth": {
+          "title": "Ester",
+          "short": "Ester",
+          "abbr": "Ester"
+        },
+        "Job": {
+          "title": "Giobbe",
+          "short": "Giobbe",
+          "abbr": "Giobbe"
+        },
+        "Ps": {
+          "title": "Salmi",
+          "short": "Salmi",
+          "abbr": "Salmi"
+        },
+        "Prov": {
+          "title": "Proverbi",
+          "short": "Proverbi",
+          "abbr": "Proverbi"
+        },
+        "Eccl": {
+          "title": "Ecclesiaste",
+          "short": "Ecclesiaste",
+          "abbr": "Ecclesiaste"
+        },
+        "Song": {
+          "title": "Cantico dei Cantici",
+          "short": "Cantico dei Cantici",
+          "abbr": "Cantico"
+        },
+        "Isa": {
+          "title": "Isaia",
+          "short": "Isaia",
+          "abbr": "Isaia"
+        },
+        "Jer": {
+          "title": "Geremia",
+          "short": "Geremia",
+          "abbr": "Geremia"
+        },
+        "Lam": {
+          "title": "Lamentazioni",
+          "short": "Lamentazioni",
+          "abbr": "Lamentazioni"
+        },
+        "Ezek": {
+          "title": "Ezechiele",
+          "short": "Ezechiele",
+          "abbr": "Ezechiele"
+        },
+        "Dan": {
+          "title": "Daniele",
+          "short": "Daniele",
+          "abbr": "Daniele"
+        },
+        "Hos": {
+          "title": "Osea",
+          "short": "Osea",
+          "abbr": "Osea"
+        },
+        "Joel": {
+          "title": "Gioele",
+          "short": "Gioele",
+          "abbr": "Gioele"
+        },
+        "Amos": {
+          "title": "Amos",
+          "short": "Amos",
+          "abbr": "Amos"
+        },
+        "Obad": {
+          "title": "Abdia",
+          "short": "Abdia",
+          "abbr": "Abdia"
+        },
+        "Jonah": {
+          "title": "Giona",
+          "short": "Giona",
+          "abbr": "Giona"
+        },
+        "Mic": {
+          "title": "Michea",
+          "short": "Michea",
+          "abbr": "Michea"
+        },
+        "Nah": {
+          "title": "Nahum",
+          "short": "Nahum",
+          "abbr": "Nahum"
+        },
+        "Hab": {
+          "title": "Abacuc",
+          "short": "Abacuc",
+          "abbr": "Abacuc"
+        },
+        "Zeph": {
+          "title": "Sofonia",
+          "short": "Sofonia",
+          "abbr": "Sofonia"
+        },
+        "Hag": {
+          "title": "Aggeo",
+          "short": "Aggeo",
+          "abbr": "Aggeo"
+        },
+        "Zech": {
+          "title": "Zaccaria",
+          "short": "Zaccaria",
+          "abbr": "Zaccaria"
+        },
+        "Mal": {
+          "title": "Malachia",
+          "short": "Malachia",
+          "abbr": "Malachia"
+        },
+        "Matt": {
+          "title": "Matteo",
+          "short": "Matteo",
+          "abbr": "Matteo"
+        },
+        "Mark": {
+          "title": "Marco",
+          "short": "Marco",
+          "abbr": "Marco"
+        },
+        "Luke": {
+          "title": "Luca",
+          "short": "Luca",
+          "abbr": "Luca"
+        },
+        "John": {
+          "title": "Giovanni",
+          "short": "Giovanni",
+          "abbr": "Giovanni"
+        },
+        "Acts": {
+          "title": "Atti",
+          "short": "Atti",
+          "abbr": "Atti"
+        },
+        "Rom": {
+          "title": "Romani",
+          "short": "Romani",
+          "abbr": "Romani"
+        },
+        "1Cor": {
+          "title": "1 Corinzi",
+          "short": "1 Corinzi",
+          "abbr": "1 Corinzi"
+        },
+        "2Cor": {
+          "title": "2 Corinzi",
+          "short": "2 Corinzi",
+          "abbr": "2 Corinzi"
+        },
+        "Gal": {
+          "title": "Galati",
+          "short": "Galati",
+          "abbr": "Galati"
+        },
+        "Eph": {
+          "title": "Efesini",
+          "short": "Efesini",
+          "abbr": "Efesini"
+        },
+        "Phil": {
+          "title": "Filippesi",
+          "short": "Filippesi",
+          "abbr": "Filippesi"
+        },
+        "Col": {
+          "title": "Colossesi",
+          "short": "Colossesi",
+          "abbr": "Colossesi"
+        },
+        "1Thess": {
+          "title": "1 Tessalonicesi",
+          "short": "1 Tessalonicesi",
+          "abbr": "1 Tessalonicesi"
+        },
+        "2Thess": {
+          "title": "2 Tessalonicesi",
+          "short": "2 Tessalonicesi",
+          "abbr": "2 Tessalonicesi"
+        },
+        "1Tim": {
+          "title": "1 Timoteo",
+          "short": "1 Timoteo",
+          "abbr": "1 Timoteo"
+        },
+        "2Tim": {
+          "title": "2 Timoteo",
+          "short": "2 Timoteo",
+          "abbr": "2 Timoteo"
+        },
+        "Titus": {
+          "title": "Tito",
+          "short": "Tito",
+          "abbr": "Tito"
+        },
+        "Phlm": {
+          "title": "Filemone",
+          "short": "Filemone",
+          "abbr": "Filemone"
+        },
+        "Heb": {
+          "title": "Ebrei",
+          "short": "Ebrei",
+          "abbr": "Ebrei"
+        },
+        "Jas": {
+          "title": "Giacomo",
+          "short": "Giacomo",
+          "abbr": "Giacomo"
+        },
+        "1Pet": {
+          "title": "1 Pietro",
+          "short": "1 Pietro",
+          "abbr": "1 Pietro"
+        },
+        "2Pet": {
+          "title": "2 Pietro",
+          "short": "2 Pietro",
+          "abbr": "2 Pietro"
+        },
+        "1John": {
+          "title": "1 Giovanni",
+          "short": "1 Giovanni",
+          "abbr": "1 Giovanni"
+        },
+        "2John": {
+          "title": "2 Giovanni",
+          "short": "2 Giovanni",
+          "abbr": "2 Giovanni"
+        },
+        "3John": {
+          "title": "3 Giovanni",
+          "short": "3 Giovanni",
+          "abbr": "3 Giovanni"
+        },
+        "Jude": {
+          "title": "Giuda",
+          "short": "Giuda",
+          "abbr": "Giuda"
+        },
+        "Rev": {
+          "title": "Apocalisse",
+          "short": "Apocalisse",
+          "abbr": "Apocalisse"
+        }
+      }
+    },
+    "nl": {
+      "nativeName": "Nederlands",
+      "englishName": "Dutch",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "nld",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "nld1939",
+          "license": "pd",
+          "role": "deuterocanon",
+          "booksUsed": 8
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Genesis",
+          "short": "Genesis",
+          "abbr": "Genesis"
+        },
+        "Exod": {
+          "title": "Exodus",
+          "short": "Exodus",
+          "abbr": "Exodus"
+        },
+        "Lev": {
+          "title": "Leviticus",
+          "short": "Leviticus",
+          "abbr": "Leviticus"
+        },
+        "Num": {
+          "title": "Numberi",
+          "short": "Numberi",
+          "abbr": "Numberi"
+        },
+        "Deut": {
+          "title": "Deuteronomium",
+          "short": "Deuteronomium",
+          "abbr": "Deuteronomium"
+        },
+        "Josh": {
+          "title": "Jozua",
+          "short": "Jozua",
+          "abbr": "Jozua"
+        },
+        "Judg": {
+          "title": "Richtere",
+          "short": "Richtere",
+          "abbr": "Richtere"
+        },
+        "Ruth": {
+          "title": "Ruth",
+          "short": "Ruth",
+          "abbr": "Ruth"
+        },
+        "1Sam": {
+          "title": "1 Samuël",
+          "short": "1 Samuël",
+          "abbr": "1 Samuël"
+        },
+        "2Sam": {
+          "title": "2 Samuël",
+          "short": "2 Samuël",
+          "abbr": "2 Samuël"
+        },
+        "1Kgs": {
+          "title": "1 Koningen",
+          "short": "1 Koningen",
+          "abbr": "1 Koningen"
+        },
+        "2Kgs": {
+          "title": "2 Koningen",
+          "short": "2 Koningen",
+          "abbr": "2 Koningen"
+        },
+        "1Chr": {
+          "title": "1 Kronieken",
+          "short": "1 Kronieken",
+          "abbr": "1 Kronieken"
+        },
+        "2Chr": {
+          "title": "2 Kronieken",
+          "short": "2 Kronieken",
+          "abbr": "2 Kronieken"
+        },
+        "Ezra": {
+          "title": "Ezra",
+          "short": "Ezra",
+          "abbr": "Ezra"
+        },
+        "Neh": {
+          "title": "Nehemia",
+          "short": "Nehemia",
+          "abbr": "Nehemia"
+        },
+        "Esth": {
+          "title": "Esther",
+          "short": "Esther",
+          "abbr": "Esther"
+        },
+        "Job": {
+          "title": "Job",
+          "short": "Job",
+          "abbr": "Job"
+        },
+        "Ps": {
+          "title": "Psalmen",
+          "short": "Psalmen",
+          "abbr": "Psalmen"
+        },
+        "Prov": {
+          "title": "Spreuken",
+          "short": "Spreuken",
+          "abbr": "Spreuken"
+        },
+        "Eccl": {
+          "title": "Prediker",
+          "short": "Prediker",
+          "abbr": "Prediker"
+        },
+        "Song": {
+          "title": "Hooglied",
+          "short": "Hooglied",
+          "abbr": "Hooglied"
+        },
+        "Isa": {
+          "title": "Jesaja",
+          "short": "Jesaja",
+          "abbr": "Jesaja"
+        },
+        "Jer": {
+          "title": "Jeremia",
+          "short": "Jeremia",
+          "abbr": "Jeremia"
+        },
+        "Lam": {
+          "title": "Klaagliederen",
+          "short": "Klaagliederen",
+          "abbr": "Klaagliederen"
+        },
+        "Ezek": {
+          "title": "Ezechiël",
+          "short": "Ezechiël",
+          "abbr": "Ezechiël"
+        },
+        "Dan": {
+          "title": "Daniël",
+          "short": "Daniël",
+          "abbr": "Daniël"
+        },
+        "Hos": {
+          "title": "Hosea",
+          "short": "Hosea",
+          "abbr": "Hosea"
+        },
+        "Joel": {
+          "title": "Joël",
+          "short": "Joël",
+          "abbr": "Joël"
+        },
+        "Amos": {
+          "title": "Amos",
+          "short": "Amos",
+          "abbr": "Amos"
+        },
+        "Obad": {
+          "title": "Obadja",
+          "short": "Obadja",
+          "abbr": "Obadja"
+        },
+        "Jonah": {
+          "title": "Jona",
+          "short": "Jona",
+          "abbr": "Jona"
+        },
+        "Mic": {
+          "title": "Micha",
+          "short": "Micha",
+          "abbr": "Micha"
+        },
+        "Nah": {
+          "title": "Nahum",
+          "short": "Nahum",
+          "abbr": "Nahum"
+        },
+        "Hab": {
+          "title": "Habakuk",
+          "short": "Habakuk",
+          "abbr": "Habakuk"
+        },
+        "Zeph": {
+          "title": "Zefanja",
+          "short": "Zefanja",
+          "abbr": "Zefanja"
+        },
+        "Hag": {
+          "title": "Haggaï",
+          "short": "Haggaï",
+          "abbr": "Haggaï"
+        },
+        "Zech": {
+          "title": "Zacharia",
+          "short": "Zacharia",
+          "abbr": "Zacharia"
+        },
+        "Mal": {
+          "title": "Maleachi",
+          "short": "Maleachi",
+          "abbr": "Maleachi"
+        },
+        "Matt": {
+          "title": "Mattheüs",
+          "short": "Mattheüs",
+          "abbr": "Mattheüs"
+        },
+        "Mark": {
+          "title": "Markus",
+          "short": "Markus",
+          "abbr": "Markus"
+        },
+        "Luke": {
+          "title": "Lukas",
+          "short": "Lukas",
+          "abbr": "Lukas"
+        },
+        "John": {
+          "title": "Johannes",
+          "short": "Johannes",
+          "abbr": "Johannes"
+        },
+        "Acts": {
+          "title": "Handelingen",
+          "short": "Handelingen",
+          "abbr": "Handelingen"
+        },
+        "Rom": {
+          "title": "Romeinen",
+          "short": "Romeinen",
+          "abbr": "Romeinen"
+        },
+        "1Cor": {
+          "title": "1 Corinthiërs",
+          "short": "1 Corinthiërs",
+          "abbr": "1 Corinthiërs"
+        },
+        "2Cor": {
+          "title": "2 Corinthiër",
+          "short": "2 Corinthiër",
+          "abbr": "2 Corinthiër"
+        },
+        "Gal": {
+          "title": "Galaten",
+          "short": "Galaten",
+          "abbr": "Galaten"
+        },
+        "Eph": {
+          "title": "Efeziërs",
+          "short": "Efeziërs",
+          "abbr": "Efeziërs"
+        },
+        "Phil": {
+          "title": "Filippenzen",
+          "short": "Filippenzen",
+          "abbr": "Filippenzen"
+        },
+        "Col": {
+          "title": "Colossenzen",
+          "short": "Colossenzen",
+          "abbr": "Colossenzen"
+        },
+        "1Thess": {
+          "title": "1 Thessalonicenzen",
+          "short": "1 Thessalonicenzen",
+          "abbr": "1 Thessalonicenzen"
+        },
+        "2Thess": {
+          "title": "2 Thessalonicenzen",
+          "short": "2 Thessalonicenzen",
+          "abbr": "2 Thessalonicenzen"
+        },
+        "1Tim": {
+          "title": "1 Timotheüs",
+          "short": "1 Timotheüs",
+          "abbr": "1 Timotheüs"
+        },
+        "2Tim": {
+          "title": "2 Timotheüs",
+          "short": "2 Timotheüs",
+          "abbr": "2 Timotheüs"
+        },
+        "Titus": {
+          "title": "Titus",
+          "short": "Titus",
+          "abbr": "Titus"
+        },
+        "Phlm": {
+          "title": "Filémon",
+          "short": "Filémon",
+          "abbr": "Filémon"
+        },
+        "Heb": {
+          "title": "Hebreeën",
+          "short": "Hebreeën",
+          "abbr": "Hebreeën"
+        },
+        "Jas": {
+          "title": "Jakobus",
+          "short": "Jakobus",
+          "abbr": "Jakobus"
+        },
+        "1Pet": {
+          "title": "1 Petrus",
+          "short": "1 Petrus",
+          "abbr": "1 Petrus"
+        },
+        "2Pet": {
+          "title": "2 Petrus",
+          "short": "2 Petrus",
+          "abbr": "2 Petrus"
+        },
+        "1John": {
+          "title": "1 Johannes",
+          "short": "1 Johannes",
+          "abbr": "1 Johannes"
+        },
+        "2John": {
+          "title": "2 Johannes",
+          "short": "2 Johannes",
+          "abbr": "2 Johannes"
+        },
+        "3John": {
+          "title": "3 Johannes",
+          "short": "3 Johannes",
+          "abbr": "3 Johannes"
+        },
+        "Jude": {
+          "title": "Judas",
+          "short": "Judas",
+          "abbr": "Judas"
+        },
+        "Rev": {
+          "title": "Openbaring",
+          "short": "Openbaring",
+          "abbr": "Openbaring"
+        },
+        "Tob": {
+          "title": "Tobit",
+          "short": "Tobit",
+          "abbr": "Tobit"
+        },
+        "Jdt": {
+          "title": "Judit",
+          "short": "Judit",
+          "abbr": "Judit"
+        },
+        "Wis": {
+          "title": "Wijsheid",
+          "short": "Wijsheid",
+          "abbr": "Wijsheid"
+        },
+        "Sir": {
+          "title": "Wijsheid van Jezus Sirach",
+          "short": "Jezussirach",
+          "abbr": "Jezussirach"
+        },
+        "Bar": {
+          "title": "Baruch",
+          "short": "Baruch",
+          "abbr": "Baruch"
+        },
+        "DanGr": {
+          "title": "Daniël",
+          "short": "Daniel",
+          "abbr": "Daniel"
+        },
+        "1Macc": {
+          "title": "Het eerste boek Makkabeeën",
+          "short": "1 Makkabeeen",
+          "abbr": "1 Makkabeeen"
+        },
+        "2Macc": {
+          "title": "Het tweede boek Makkabeeën",
+          "short": "2 Makkabeeen",
+          "abbr": "2 Makkabeeen"
+        }
+      }
+    },
+    "id": {
+      "nativeName": "Bahasa Indonesia",
+      "englishName": "Indonesian",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "ind",
+          "license": "cc-by-sa-4.0",
+          "role": "primary",
+          "booksUsed": 48
+        },
+        {
+          "id": "standard-canonical",
+          "license": "factual-proper-nouns",
+          "role": "canonical-ot-completion",
+          "booksUsed": 18
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Kejadian",
+          "short": "Kejadian",
+          "abbr": "Kej."
+        },
+        "Exod": {
+          "title": "Keluaran",
+          "short": "Keluaran",
+          "abbr": "Kel."
+        },
+        "Lev": {
+          "title": "Imamat",
+          "short": "Imamat",
+          "abbr": "Im."
+        },
+        "Num": {
+          "title": "Bilangan",
+          "short": "Bilangan",
+          "abbr": "Bil."
+        },
+        "Deut": {
+          "title": "Ulangan",
+          "short": "Ulangan",
+          "abbr": "Ul."
+        },
+        "Josh": {
+          "title": "Yosua",
+          "short": "Yosua",
+          "abbr": "Yos."
+        },
+        "Judg": {
+          "title": "Hakim-hakim",
+          "short": "Hakim-hakim",
+          "abbr": "Hak."
+        },
+        "Ruth": {
+          "title": "Rut",
+          "short": "Rut",
+          "abbr": "Rut"
+        },
+        "1Sam": {
+          "title": "1 Samuel",
+          "short": "1 Samuel",
+          "abbr": "1Sam."
+        },
+        "2Sam": {
+          "title": "2 Samuel",
+          "short": "2 Samuel",
+          "abbr": "2Sam."
+        },
+        "1Kgs": {
+          "title": "1 Raja-raja",
+          "short": "1 Raja-raja",
+          "abbr": "1Raj."
+        },
+        "2Kgs": {
+          "title": "2 Raja-raja",
+          "short": "2 Raja-raja",
+          "abbr": "2Raj."
+        },
+        "1Chr": {
+          "title": "1 Tawarikh",
+          "short": "1 Tawarikh",
+          "abbr": "1Taw"
+        },
+        "2Chr": {
+          "title": "2 Tawarikh",
+          "short": "2 Tawarikh",
+          "abbr": "2Taw"
+        },
+        "Ezra": {
+          "title": "Ezra",
+          "short": "Ezra",
+          "abbr": "Ez."
+        },
+        "Neh": {
+          "title": "Nehemiah",
+          "short": "Nehemiah",
+          "abbr": "Neh."
+        },
+        "Esth": {
+          "title": "Ester",
+          "short": "Ester",
+          "abbr": "Est."
+        },
+        "Job": {
+          "title": "Ayub",
+          "short": "Ayub",
+          "abbr": "Ayb"
+        },
+        "Ps": {
+          "title": "Mazmur",
+          "short": "Mazmur",
+          "abbr": "Mzm"
+        },
+        "Prov": {
+          "title": "Amsal",
+          "short": "Amsal",
+          "abbr": "Ams."
+        },
+        "Eccl": {
+          "title": "Pengkhotbah",
+          "short": "Pengkhotbah",
+          "abbr": "Pkh."
+        },
+        "Song": {
+          "title": "Kidung Agung",
+          "short": "Kidung Agung",
+          "abbr": "Kid"
+        },
+        "Isa": {
+          "title": "Yesaya",
+          "short": "Yesaya",
+          "abbr": "Yes."
+        },
+        "Jer": {
+          "title": "Yeremia",
+          "short": "Yeremia",
+          "abbr": "Yer"
+        },
+        "Lam": {
+          "title": "Ratapan",
+          "short": "Ratapan",
+          "abbr": "Rat"
+        },
+        "Ezek": {
+          "title": "Yehezkiel",
+          "short": "Yehezkiel",
+          "abbr": "Yeh"
+        },
+        "Dan": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Dan"
+        },
+        "Hos": {
+          "title": "Hosea",
+          "short": "Hosea",
+          "abbr": "Hos"
+        },
+        "Joel": {
+          "title": "Yoel",
+          "short": "Yoel",
+          "abbr": "Yl"
+        },
+        "Amos": {
+          "title": "Amos",
+          "short": "Amos",
+          "abbr": "Am"
+        },
+        "Obad": {
+          "title": "Obaja",
+          "short": "Obaja",
+          "abbr": "Ob"
+        },
+        "Jonah": {
+          "title": "Yunus",
+          "short": "Yunus",
+          "abbr": "Yun."
+        },
+        "Mic": {
+          "title": "Mikha",
+          "short": "Mikha",
+          "abbr": "Mi"
+        },
+        "Nah": {
+          "title": "Nahum",
+          "short": "Nahum",
+          "abbr": "Nah"
+        },
+        "Hab": {
+          "title": "Habakuk",
+          "short": "Habakuk",
+          "abbr": "Hab"
+        },
+        "Zeph": {
+          "title": "Zefanya",
+          "short": "Zefanya",
+          "abbr": "Zef"
+        },
+        "Hag": {
+          "title": "Hagai",
+          "short": "Hagai",
+          "abbr": "Hag"
+        },
+        "Zech": {
+          "title": "Zakaria",
+          "short": "Zekaria",
+          "abbr": "Zak."
+        },
+        "Mal": {
+          "title": "Maleaki",
+          "short": "Maleaki",
+          "abbr": "Mal."
+        },
+        "Matt": {
+          "title": "Injil Matius",
+          "short": "Matius",
+          "abbr": "Mat."
+        },
+        "Mark": {
+          "title": "Injil Markus",
+          "short": "Markus",
+          "abbr": "Mrk."
+        },
+        "Luke": {
+          "title": "Injil Lukas",
+          "short": "Lukas",
+          "abbr": "Luk."
+        },
+        "John": {
+          "title": "Injil Yohanes",
+          "short": "Yohanes",
+          "abbr": "Yoh."
+        },
+        "Acts": {
+          "title": "Kisah Para Rasul",
+          "short": "Kisah",
+          "abbr": "Kis."
+        },
+        "Rom": {
+          "title": "Surat Paulus kepada Jemaat Roma",
+          "short": "Roma",
+          "abbr": "Rm."
+        },
+        "1Cor": {
+          "title": "Surat Paulus yang pertama kepada Jemaat Korintus",
+          "short": "1 Korintus",
+          "abbr": "1Kor."
+        },
+        "2Cor": {
+          "title": "Surat Paulus yang kedua kepada Jemaat Korintus",
+          "short": "2 Korintus",
+          "abbr": "2Kor."
+        },
+        "Gal": {
+          "title": "Surat Paulus kepada jemaat-jemaat di provinsi Galatia",
+          "short": "Galatia",
+          "abbr": "Gal."
+        },
+        "Eph": {
+          "title": "Surat Paulus kepada Jemaat Efesus",
+          "short": "Efesus",
+          "abbr": "Ef."
+        },
+        "Phil": {
+          "title": "Surat Paulus kepada Jemaat Filipi",
+          "short": "Filipi",
+          "abbr": "Flp."
+        },
+        "Col": {
+          "title": "Surat Paulus kepada jemaat di Kolose",
+          "short": "Kolose",
+          "abbr": "Kol."
+        },
+        "1Thess": {
+          "title": "Surat Paulus yang pertama kepada Jemaat Tesalonika",
+          "short": "1 Tesalonika",
+          "abbr": "1Tes."
+        },
+        "2Thess": {
+          "title": "Surat Paulus yang kedua kepada Jemaat Tesalonika",
+          "short": "2 Tesalonika",
+          "abbr": "2Tes."
+        },
+        "1Tim": {
+          "title": "Surat Paulus yang pertama kepada Timotius",
+          "short": "1 Timotius",
+          "abbr": "1Tim."
+        },
+        "2Tim": {
+          "title": "Surat Paulus yang kedua kepada Timotius",
+          "short": "2 Timotius",
+          "abbr": "2Tim."
+        },
+        "Titus": {
+          "title": "Surat Paulus kepada Titus",
+          "short": "Titus",
+          "abbr": "Tit."
+        },
+        "Phlm": {
+          "title": "Surat Paulus kepada Filemon",
+          "short": "Filemon",
+          "abbr": "Flm."
+        },
+        "Heb": {
+          "title": "Surat kepada jemaat-jemaat bangsa Ibrani",
+          "short": "Ibrani",
+          "abbr": "Ibr."
+        },
+        "Jas": {
+          "title": "Surat Yakobus",
+          "short": "Yakobus",
+          "abbr": "Yak."
+        },
+        "1Pet": {
+          "title": "Surat Petrus yang pertama",
+          "short": "1 Petrus",
+          "abbr": "1Ptr."
+        },
+        "2Pet": {
+          "title": "Surat Petrus yang kedua",
+          "short": "2 Petrus",
+          "abbr": "2Ptr."
+        },
+        "1John": {
+          "title": "Surat Yohanes yang pertama",
+          "short": "1 Yohanes",
+          "abbr": "1Yoh."
+        },
+        "2John": {
+          "title": "Surat Yohanes yang kedua",
+          "short": "2 Yohanes",
+          "abbr": "2Yoh."
+        },
+        "3John": {
+          "title": "Surat Yohanes yang ketiga",
+          "short": "3 Yohanes",
+          "abbr": "3Yoh."
+        },
+        "Jude": {
+          "title": "Surat Yudas",
+          "short": "Yudas",
+          "abbr": "Yud."
+        },
+        "Rev": {
+          "title": "Wahyu— Penglihatan Yohanes tentang berbagai peristiwa yang akan datang",
+          "short": "Wahyu",
+          "abbr": "Why."
+        }
+      }
+    },
+    "sw": {
+      "nativeName": "Kiswahili",
+      "englishName": "Swahili",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "swhonen",
+          "license": "cc-by-sa-4.0",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Mwanzo",
+          "short": "Mwanzo",
+          "abbr": "Mwa"
+        },
+        "Exod": {
+          "title": "Kutoka",
+          "short": "Kutoka",
+          "abbr": "Kut"
+        },
+        "Lev": {
+          "title": "Mambo Ya Walawi",
+          "short": "Walawi",
+          "abbr": "Law"
+        },
+        "Num": {
+          "title": "Hesabu",
+          "short": "Hesabu",
+          "abbr": "Hes"
+        },
+        "Deut": {
+          "title": "Kumbukumbu La Torati",
+          "short": "Kumbukumbu",
+          "abbr": "Kum"
+        },
+        "Josh": {
+          "title": "Yoshua",
+          "short": "Yoshua",
+          "abbr": "Yos"
+        },
+        "Judg": {
+          "title": "Waamuzi",
+          "short": "Waamuzi",
+          "abbr": "Amu"
+        },
+        "Ruth": {
+          "title": "Ruthu",
+          "short": "Ruthu",
+          "abbr": "Ruthu"
+        },
+        "1Sam": {
+          "title": "1 Samweli",
+          "short": "1 Samweli",
+          "abbr": "1Sam"
+        },
+        "2Sam": {
+          "title": "2 Samweli",
+          "short": "2 Samweli",
+          "abbr": "2Sam"
+        },
+        "1Kgs": {
+          "title": "1 Wafalme",
+          "short": "1 Wafalme",
+          "abbr": "1Fal"
+        },
+        "2Kgs": {
+          "title": "2 Wafalme",
+          "short": "2 Wafalme",
+          "abbr": "2Fal"
+        },
+        "1Chr": {
+          "title": "1 Mambo Ya Nyakati",
+          "short": "1 Nyakati",
+          "abbr": "1Nya"
+        },
+        "2Chr": {
+          "title": "2 Mambo Ya Nyakati",
+          "short": "2 Nyakati",
+          "abbr": "2Nya"
+        },
+        "Ezra": {
+          "title": "Ezra",
+          "short": "Ezra",
+          "abbr": "Ezra"
+        },
+        "Neh": {
+          "title": "Nehemia",
+          "short": "Nehemia",
+          "abbr": "Nehemia"
+        },
+        "Esth": {
+          "title": "Esta",
+          "short": "Esta",
+          "abbr": "Es"
+        },
+        "Job": {
+          "title": "Ayubu",
+          "short": "Ayubu",
+          "abbr": "Ay"
+        },
+        "Ps": {
+          "title": "Zaburi",
+          "short": "Zaburi",
+          "abbr": "Za"
+        },
+        "Prov": {
+          "title": "Mithali",
+          "short": "Mithali",
+          "abbr": "Mit"
+        },
+        "Eccl": {
+          "title": "Mhubiri",
+          "short": "Mhubiri",
+          "abbr": "Mhu"
+        },
+        "Song": {
+          "title": "Wimbo Ulio Bora",
+          "short": "Wimbo",
+          "abbr": "Wim"
+        },
+        "Isa": {
+          "title": "Isaya",
+          "short": "Isaya",
+          "abbr": "Isaya"
+        },
+        "Jer": {
+          "title": "Yeremia",
+          "short": "Yeremia",
+          "abbr": "Yer"
+        },
+        "Lam": {
+          "title": "Maombolezo",
+          "short": "Maombolezo",
+          "abbr": "Mao"
+        },
+        "Ezek": {
+          "title": "Ezekieli",
+          "short": "Ezekieli",
+          "abbr": "Eze"
+        },
+        "Dan": {
+          "title": "Danieli",
+          "short": "Danieli",
+          "abbr": "Danieli"
+        },
+        "Hos": {
+          "title": "Hosea",
+          "short": "Hosea",
+          "abbr": "Hosea"
+        },
+        "Joel": {
+          "title": "Yoeli",
+          "short": "Yoeli",
+          "abbr": "Yoe"
+        },
+        "Amos": {
+          "title": "Amosi",
+          "short": "Amosi",
+          "abbr": "Amosi"
+        },
+        "Obad": {
+          "title": "Obadia",
+          "short": "Obadia",
+          "abbr": "Obadia"
+        },
+        "Jonah": {
+          "title": "Yona",
+          "short": "Yona",
+          "abbr": "Yon"
+        },
+        "Mic": {
+          "title": "Mika",
+          "short": "Mika",
+          "abbr": "Mik"
+        },
+        "Nah": {
+          "title": "Nahumu",
+          "short": "Nahumu",
+          "abbr": "Nah"
+        },
+        "Hab": {
+          "title": "Habakuki",
+          "short": "Habakuki",
+          "abbr": "Habakuki"
+        },
+        "Zeph": {
+          "title": "Sefania",
+          "short": "Sefania",
+          "abbr": "Sef"
+        },
+        "Hag": {
+          "title": "Hagai",
+          "short": "Hagai",
+          "abbr": "Hagai"
+        },
+        "Zech": {
+          "title": "Zekaria",
+          "short": "Zekaria",
+          "abbr": "Zek"
+        },
+        "Mal": {
+          "title": "Malaki",
+          "short": "Malaki",
+          "abbr": "Malaki"
+        },
+        "Matt": {
+          "title": "Mathayo",
+          "short": "Mathayo",
+          "abbr": "Mt"
+        },
+        "Mark": {
+          "title": "Marko",
+          "short": "Marko",
+          "abbr": "Mk"
+        },
+        "Luke": {
+          "title": "Luka",
+          "short": "Luka",
+          "abbr": "Lk"
+        },
+        "John": {
+          "title": "Yohana",
+          "short": "Yohana",
+          "abbr": "Yn"
+        },
+        "Acts": {
+          "title": "Matendo Ya Mitume",
+          "short": "Matendo",
+          "abbr": "Mdo"
+        },
+        "Rom": {
+          "title": "Warumi",
+          "short": "Warumi",
+          "abbr": "Rum"
+        },
+        "1Cor": {
+          "title": "1 Wakorintho",
+          "short": "1 Wakorintho",
+          "abbr": "1Kor"
+        },
+        "2Cor": {
+          "title": "2 Wakorintho",
+          "short": "2 Wakorintho",
+          "abbr": "2Kor"
+        },
+        "Gal": {
+          "title": "Wagalatia",
+          "short": "Wagalatia",
+          "abbr": "Wagalatia"
+        },
+        "Eph": {
+          "title": "Waefeso",
+          "short": "Waefeso",
+          "abbr": "Efe"
+        },
+        "Phil": {
+          "title": "Wafilipi",
+          "short": "Wafilipi",
+          "abbr": "Flp"
+        },
+        "Col": {
+          "title": "Wakolosai",
+          "short": "Wakolosai",
+          "abbr": "Kol"
+        },
+        "1Thess": {
+          "title": "1 Wathesalonike",
+          "short": "1 Wathesalonike",
+          "abbr": "1The"
+        },
+        "2Thess": {
+          "title": "2 Wathesalonike",
+          "short": "2 Wathesalonike",
+          "abbr": "2The"
+        },
+        "1Tim": {
+          "title": "1 Timotheo",
+          "short": "1 Timotheo",
+          "abbr": "1Tim"
+        },
+        "2Tim": {
+          "title": "2 Timotheo",
+          "short": "2 Timotheo",
+          "abbr": "2Tim"
+        },
+        "Titus": {
+          "title": "Tito",
+          "short": "Tito",
+          "abbr": "Tito"
+        },
+        "Phlm": {
+          "title": "Filemoni",
+          "short": "Filemoni",
+          "abbr": "Flm"
+        },
+        "Heb": {
+          "title": "Waebrania",
+          "short": "Waebrania",
+          "abbr": "Ebr"
+        },
+        "Jas": {
+          "title": "Yakobo",
+          "short": "Yakobo",
+          "abbr": "Yak"
+        },
+        "1Pet": {
+          "title": "1 Petro",
+          "short": "1 Petro",
+          "abbr": "1Pet"
+        },
+        "2Pet": {
+          "title": "2 Petro",
+          "short": "2 Petro",
+          "abbr": "2Pet"
+        },
+        "1John": {
+          "title": "1 Yohana",
+          "short": "1 Yohana",
+          "abbr": "1Yn"
+        },
+        "2John": {
+          "title": "2 Yohana",
+          "short": "2 Yohana",
+          "abbr": "2Yn"
+        },
+        "3John": {
+          "title": "3 Yohana",
+          "short": "3 Yohana",
+          "abbr": "3Yn"
+        },
+        "Jude": {
+          "title": "Yuda",
+          "short": "Yuda",
+          "abbr": "Yud"
+        },
+        "Rev": {
+          "title": "Ufunuo",
+          "short": "Ufunuo",
+          "abbr": "Ufu"
+        }
+      }
+    },
+    "tl": {
+      "nativeName": "Tagalog",
+      "englishName": "Tagalog",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "tglulb",
+          "license": "cc-by-sa-4.0",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Genesis",
+          "short": "Genesis",
+          "abbr": "Genesis"
+        },
+        "Exod": {
+          "title": "Exodo",
+          "short": "Exodo",
+          "abbr": "Exodo"
+        },
+        "Lev": {
+          "title": "Levitico",
+          "short": "Levitico",
+          "abbr": "Levitico"
+        },
+        "Num": {
+          "title": "Mga Bilang",
+          "short": "Mga Bilang",
+          "abbr": "Mga Bilang"
+        },
+        "Deut": {
+          "title": "Deuteronomio",
+          "short": "Deuteronomio",
+          "abbr": "Deuteronomio"
+        },
+        "Josh": {
+          "title": "Joshua",
+          "short": "Joshua",
+          "abbr": "Joshua"
+        },
+        "Judg": {
+          "title": "Mga Hukom",
+          "short": "Mga Hukom",
+          "abbr": "Mga Hukom"
+        },
+        "Ruth": {
+          "title": "Ruth",
+          "short": "Ruth",
+          "abbr": "Ruth"
+        },
+        "1Sam": {
+          "title": "1 Samuel",
+          "short": "1 Samuel",
+          "abbr": "1 Samuel"
+        },
+        "2Sam": {
+          "title": "2 Samuel",
+          "short": "2 Samuel",
+          "abbr": "2 Samuel"
+        },
+        "1Kgs": {
+          "title": "1 Mga Hari",
+          "short": "1 Mga Hari",
+          "abbr": "1 Mga Hari"
+        },
+        "2Kgs": {
+          "title": "2 Mga Hari",
+          "short": "2 Mga Hari",
+          "abbr": "2 Mga Hari"
+        },
+        "1Chr": {
+          "title": "1 Mga Cronica",
+          "short": "1 Mga Cronica",
+          "abbr": "1 Mga Cronica"
+        },
+        "2Chr": {
+          "title": "2 Mga Cronica",
+          "short": "2 Mga Cronica",
+          "abbr": "2 Mga Cronica"
+        },
+        "Ezra": {
+          "title": "EZRA",
+          "short": "EZRA",
+          "abbr": "EZRA"
+        },
+        "Neh": {
+          "title": "Nehemias",
+          "short": "Nehemias",
+          "abbr": "Nehemias"
+        },
+        "Esth": {
+          "title": "Ester",
+          "short": "Ester",
+          "abbr": "Ester"
+        },
+        "Job": {
+          "title": "Job",
+          "short": "Job",
+          "abbr": "Job"
+        },
+        "Ps": {
+          "title": "Mga Awit",
+          "short": "Mga Awit",
+          "abbr": "Mga Awit"
+        },
+        "Prov": {
+          "title": "Mga Kawikaan",
+          "short": "Mga Kawikaan",
+          "abbr": "Mga Kawikaan"
+        },
+        "Eccl": {
+          "title": "Ang Mangangaral",
+          "short": "Ang Mangangaral",
+          "abbr": "Ang Mangangaral"
+        },
+        "Song": {
+          "title": "Mga Awit ni Solomon",
+          "short": "Awit ni Solomon",
+          "abbr": "Awit ni Solomon"
+        },
+        "Isa": {
+          "title": "Isaias",
+          "short": "Isaias",
+          "abbr": "Isaias"
+        },
+        "Jer": {
+          "title": "Jeremias",
+          "short": "Jeremias",
+          "abbr": "Jeremias"
+        },
+        "Lam": {
+          "title": "Mga Panaghoy",
+          "short": "Mga Panaghoy",
+          "abbr": "Mga Panaghoy"
+        },
+        "Ezek": {
+          "title": "Ezekiel",
+          "short": "Ezekiel",
+          "abbr": "Ezekiel"
+        },
+        "Dan": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Daniel"
+        },
+        "Hos": {
+          "title": "Hosea",
+          "short": "Hosea",
+          "abbr": "Hosea"
+        },
+        "Joel": {
+          "title": "Joel",
+          "short": "Joel",
+          "abbr": "Joel"
+        },
+        "Amos": {
+          "title": "Amos",
+          "short": "Amos",
+          "abbr": "Amos"
+        },
+        "Obad": {
+          "title": "Obadias",
+          "short": "Obadias",
+          "abbr": "Obadias"
+        },
+        "Jonah": {
+          "title": "Jonas",
+          "short": "Jonas",
+          "abbr": "Jonas"
+        },
+        "Mic": {
+          "title": "Mikas",
+          "short": "Mikas",
+          "abbr": "Mikas"
+        },
+        "Nah": {
+          "title": "Nahum",
+          "short": "Nahum",
+          "abbr": "Nahum"
+        },
+        "Hab": {
+          "title": "Habakuk",
+          "short": "Habakuk",
+          "abbr": "Habakuk"
+        },
+        "Zeph": {
+          "title": "Zefanias",
+          "short": "Zefanias",
+          "abbr": "Zefanias"
+        },
+        "Hag": {
+          "title": "Hagai",
+          "short": "Hagai",
+          "abbr": "Hagai"
+        },
+        "Zech": {
+          "title": "Zacarias",
+          "short": "Zacarias",
+          "abbr": "Zacarias"
+        },
+        "Mal": {
+          "title": "Malakias",
+          "short": "Malakias",
+          "abbr": "Malakias"
+        },
+        "Matt": {
+          "title": "Mateo",
+          "short": "Mateo",
+          "abbr": "Mateo"
+        },
+        "Mark": {
+          "title": "Marcos",
+          "short": "Marcos",
+          "abbr": "Marcos"
+        },
+        "Luke": {
+          "title": "Lucas",
+          "short": "Lucas",
+          "abbr": "Lucas"
+        },
+        "John": {
+          "title": "JUAN",
+          "short": "JUAN",
+          "abbr": "JUAN"
+        },
+        "Acts": {
+          "title": "Mga Gawa",
+          "short": "Mga Gawa",
+          "abbr": "Mga Gawa"
+        },
+        "Rom": {
+          "title": "Mga Taga-Roma",
+          "short": "Mga Taga-Roma",
+          "abbr": "Mga Taga-Roma"
+        },
+        "1Cor": {
+          "title": "1 Corinto",
+          "short": "1 Corinto",
+          "abbr": "1 Corinto"
+        },
+        "2Cor": {
+          "title": "2 Mga Taga-Corinto",
+          "short": "2 Corinto",
+          "abbr": "2 Corinto"
+        },
+        "Gal": {
+          "title": "Mga Taga-Galacia",
+          "short": "Mga Taga-Galacia",
+          "abbr": "Mga Taga-Galacia"
+        },
+        "Eph": {
+          "title": "Mga taga-Efeso",
+          "short": "Mga taga-Efeso",
+          "abbr": "Mga taga-Efeso"
+        },
+        "Phil": {
+          "title": "Mga Taga-Filipos",
+          "short": "Mga Taga-Filipos",
+          "abbr": "Mga Taga-Filipos"
+        },
+        "Col": {
+          "title": "Mga Taga-Colosas",
+          "short": "Mga Taga-Colosas",
+          "abbr": "Mga Taga-Colosas"
+        },
+        "1Thess": {
+          "title": "1 Tesalonica",
+          "short": "1 Tesalonica",
+          "abbr": "1 Tesalonica"
+        },
+        "2Thess": {
+          "title": "2 Mga Taga-Tesalonica",
+          "short": "2 Tesalonica",
+          "abbr": "2 Tesalonica"
+        },
+        "1Tim": {
+          "title": "1 Timoteo",
+          "short": "1 Timoteo",
+          "abbr": "1 Timoteo"
+        },
+        "2Tim": {
+          "title": "2 Timoteo",
+          "short": "2 Timoteo",
+          "abbr": "2 Timoteo"
+        },
+        "Titus": {
+          "title": "Tito",
+          "short": "Tito",
+          "abbr": "Tito"
+        },
+        "Phlm": {
+          "title": "Filemon",
+          "short": "Filemon",
+          "abbr": "Filemon"
+        },
+        "Heb": {
+          "title": "Mga Hebreo",
+          "short": "Mga Hebreo",
+          "abbr": "Mga Hebreo"
+        },
+        "Jas": {
+          "title": "Santiago",
+          "short": "Santiago",
+          "abbr": "Santiago"
+        },
+        "1Pet": {
+          "title": "1 Pedro",
+          "short": "1 Pedro",
+          "abbr": "1 Pedro"
+        },
+        "2Pet": {
+          "title": "2 Pedro",
+          "short": "2 Pedro",
+          "abbr": "2 Pedro"
+        },
+        "1John": {
+          "title": "1 Juan",
+          "short": "1 Juan",
+          "abbr": "1 Juan"
+        },
+        "2John": {
+          "title": "2 Juan",
+          "short": "2 Juan",
+          "abbr": "2 Juan"
+        },
+        "3John": {
+          "title": "3 Juan",
+          "short": "3 Juan",
+          "abbr": "3 Juan"
+        },
+        "Jude": {
+          "title": "Judas",
+          "short": "Judas",
+          "abbr": "Judas"
+        },
+        "Rev": {
+          "title": "Pahayag",
+          "short": "Pahayag",
+          "abbr": "Pahayag"
+        }
+      }
+    },
+    "vi": {
+      "nativeName": "Tiếng Việt",
+      "englishName": "Vietnamese",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "vie1934",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        },
+        {
+          "id": "vieovcb",
+          "license": "cc-by-sa-4.0",
+          "role": "short+abbr",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Sáng thế",
+          "short": "Sáng Thế Ký",
+          "abbr": "Sáng"
+        },
+        "Exod": {
+          "title": "Xuất Ai-cập",
+          "short": "Xuất Ai Cập",
+          "abbr": "Xuất"
+        },
+        "Lev": {
+          "title": "Lê-vi",
+          "short": "Lê-vi Ký",
+          "abbr": "Lê"
+        },
+        "Num": {
+          "title": "Dân số",
+          "short": "Dân Số Ký",
+          "abbr": "Dân"
+        },
+        "Deut": {
+          "title": "Phục truyền luật lệ",
+          "short": "Phục Truyền Luật Lệ Ký",
+          "abbr": "Phục"
+        },
+        "Josh": {
+          "title": "Giô-suê",
+          "short": "Giô-suê",
+          "abbr": "Giôs"
+        },
+        "Judg": {
+          "title": "Quan án",
+          "short": "Thẩm Phán",
+          "abbr": "Thẩm"
+        },
+        "Ruth": {
+          "title": "Ru-tơ",
+          "short": "Ru-tơ",
+          "abbr": "Ru"
+        },
+        "1Sam": {
+          "title": "I Sa-mu-ên",
+          "short": "1 Sa-mu-ên",
+          "abbr": "1 Sa"
+        },
+        "2Sam": {
+          "title": "II Sa-mu-ên",
+          "short": "2 Sa-mu-ên",
+          "abbr": "2 Sa"
+        },
+        "1Kgs": {
+          "title": "I Các Vua",
+          "short": "1 Các Vua",
+          "abbr": "1 Vua"
+        },
+        "2Kgs": {
+          "title": "II Các Vua",
+          "short": "2 Các Vua",
+          "abbr": "2 Vua"
+        },
+        "1Chr": {
+          "title": "I Lịch sử",
+          "short": "1 Sử Ký",
+          "abbr": "1 Sử"
+        },
+        "2Chr": {
+          "title": "II Lịch sử",
+          "short": "2 Sử Ký",
+          "abbr": "2 Sử"
+        },
+        "Ezra": {
+          "title": "E-xơ-ra",
+          "short": "E-xơ-ra",
+          "abbr": "Era"
+        },
+        "Neh": {
+          "title": "Nê-hê-mi",
+          "short": "Nê-hê-mi",
+          "abbr": "Nê"
+        },
+        "Esth": {
+          "title": "Ê-xơ-tê",
+          "short": "Ê-xơ-tê",
+          "abbr": "Êtê"
+        },
+        "Job": {
+          "title": "Gióp",
+          "short": "Gióp",
+          "abbr": "Gióp"
+        },
+        "Ps": {
+          "title": "Thi thiên",
+          "short": "Thi Thiên",
+          "abbr": "Thi"
+        },
+        "Prov": {
+          "title": "Châm ngôn",
+          "short": "Châm Ngôn",
+          "abbr": "Châm"
+        },
+        "Eccl": {
+          "title": "Giáo huấn",
+          "short": "Truyền Đạo",
+          "abbr": "Truyền"
+        },
+        "Song": {
+          "title": "Tình ca",
+          "short": "Nhã Ca",
+          "abbr": "Nhã"
+        },
+        "Isa": {
+          "title": "Ê-sai",
+          "short": "Y-sai",
+          "abbr": "Ysai"
+        },
+        "Jer": {
+          "title": "Giê-rê-mi",
+          "short": "Giê-rê-mi",
+          "abbr": "Giê"
+        },
+        "Lam": {
+          "title": "Ai ca",
+          "short": "Ai Ca",
+          "abbr": "Ai Ca"
+        },
+        "Ezek": {
+          "title": "Ê-xê-chiên",
+          "short": "Ê-xê-chi-ên",
+          "abbr": "Êxê"
+        },
+        "Dan": {
+          "title": "Đa-niên",
+          "short": "Đa-ni-ên",
+          "abbr": "Đa"
+        },
+        "Hos": {
+          "title": "Ô-sê",
+          "short": "Ô-sê",
+          "abbr": "Ô-sê"
+        },
+        "Joel": {
+          "title": "Giô-ên",
+          "short": "Giô-ên",
+          "abbr": "Giô-ên"
+        },
+        "Amos": {
+          "title": "A-mốt",
+          "short": "A-mốt",
+          "abbr": "Amốt"
+        },
+        "Obad": {
+          "title": "Áp-đia",
+          "short": "Áp-đia",
+          "abbr": "Ápđia"
+        },
+        "Jonah": {
+          "title": "Giô-na",
+          "short": "Giô-na",
+          "abbr": "Giôna"
+        },
+        "Mic": {
+          "title": "Mi-ca",
+          "short": "Mi-ca",
+          "abbr": "Mi"
+        },
+        "Nah": {
+          "title": "Na-hâm",
+          "short": "Na-hum",
+          "abbr": "Na"
+        },
+        "Hab": {
+          "title": "Ha-ba-cúc",
+          "short": "Ha-ba-cúc",
+          "abbr": "Ha"
+        },
+        "Zeph": {
+          "title": "Xô-phô-ni",
+          "short": "Sô-phô-ni",
+          "abbr": "Sô"
+        },
+        "Hag": {
+          "title": "A-gai",
+          "short": "A-gai",
+          "abbr": "Agai"
+        },
+        "Zech": {
+          "title": "Xa-cha-ri",
+          "short": "Xa-cha-ri",
+          "abbr": "Xa"
+        },
+        "Mal": {
+          "title": "Ma-la-chi",
+          "short": "Ma-la-chi",
+          "abbr": "Mal"
+        },
+        "Matt": {
+          "title": "Ma-thi-ơ",
+          "short": "Ma-thi-ơ",
+          "abbr": "Ma"
+        },
+        "Mark": {
+          "title": "Mác",
+          "short": "Mác",
+          "abbr": "Mác"
+        },
+        "Luke": {
+          "title": "Lu-ca",
+          "short": "Lu-ca",
+          "abbr": "Lu"
+        },
+        "John": {
+          "title": "Giăng",
+          "short": "Giăng",
+          "abbr": "Gi"
+        },
+        "Acts": {
+          "title": "Công Vụ các Sứ đồ",
+          "short": "Công Vụ Các Sứ Đồ",
+          "abbr": "Công"
+        },
+        "Rom": {
+          "title": "La-mã",
+          "short": "Rô-ma",
+          "abbr": "Rô"
+        },
+        "1Cor": {
+          "title": "I Cô-rinh",
+          "short": "1 Cô-rinh-tô",
+          "abbr": "1 Cô"
+        },
+        "2Cor": {
+          "title": "II Cô-rinh",
+          "short": "2 Cô-rinh-tô",
+          "abbr": "2 Cô"
+        },
+        "Gal": {
+          "title": "Ga-la-ti",
+          "short": "Ga-la-ti",
+          "abbr": "Ga"
+        },
+        "Eph": {
+          "title": "Ê-phê-sô",
+          "short": "Ê-phê-sô",
+          "abbr": "Êph"
+        },
+        "Phil": {
+          "title": "Phi-líp",
+          "short": "Phi-líp",
+          "abbr": "Phil"
+        },
+        "Col": {
+          "title": "Cô-lô-se",
+          "short": "Cô-lô-se",
+          "abbr": "Côl"
+        },
+        "1Thess": {
+          "title": "I Tê-sa-lô-ni-ca",
+          "short": "1 Tê-sa-lô-ni-ca",
+          "abbr": "1 Tê"
+        },
+        "2Thess": {
+          "title": "II Tê-sa-lô-ni-ca",
+          "short": "2 Tê-sa-lô-ni-ca",
+          "abbr": "2 Tê"
+        },
+        "1Tim": {
+          "title": "I Ti-mô-thê",
+          "short": "1 Ti-mô-thê",
+          "abbr": "1 Ti"
+        },
+        "2Tim": {
+          "title": "II Ti-mô-thê",
+          "short": "2 Ti-mô-thê",
+          "abbr": "2 Ti"
+        },
+        "Titus": {
+          "title": "Tít",
+          "short": "Tích",
+          "abbr": "Tít"
+        },
+        "Phlm": {
+          "title": "Phi-lê-môn",
+          "short": "Phi-lê-môn",
+          "abbr": "Phlm"
+        },
+        "Heb": {
+          "title": "Hê-bơ-rơ",
+          "short": "Hê-bơ-rơ",
+          "abbr": "Hê"
+        },
+        "Jas": {
+          "title": "Gia-cơ",
+          "short": "Gia-cơ",
+          "abbr": "Gia"
+        },
+        "1Pet": {
+          "title": "I Phia-rơ",
+          "short": "1 Phi-e-rơ",
+          "abbr": "1 Phi"
+        },
+        "2Pet": {
+          "title": "II Phia-rơ",
+          "short": "2 Phi-e-rơ",
+          "abbr": "2 Phi"
+        },
+        "1John": {
+          "title": "I Giăng",
+          "short": "1 Giăng",
+          "abbr": "1 Gi"
+        },
+        "2John": {
+          "title": "II Giăng",
+          "short": "2 Giăng",
+          "abbr": "2 Gi"
+        },
+        "3John": {
+          "title": "III Giăng",
+          "short": "3 Giăng",
+          "abbr": "3 Gi"
+        },
+        "Jude": {
+          "title": "Giu-đe",
+          "short": "Giu-đe",
+          "abbr": "Giu"
+        },
+        "Rev": {
+          "title": "Khải thị",
+          "short": "Khải Huyền",
+          "abbr": "Khải"
+        }
+      }
+    },
+    "hi": {
+      "nativeName": "हिन्दी",
+      "englishName": "Hindi",
+      "dir": "ltr",
+      "script": "Deva",
+      "sources": [
+        {
+          "id": "hin2017",
+          "license": "cc-by-sa-4.0",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "उत्पत्ति",
+          "short": "उत्पत्ति",
+          "abbr": "उत्प."
+        },
+        "Exod": {
+          "title": "निर्गमन",
+          "short": "निर्गमन",
+          "abbr": "निर्ग."
+        },
+        "Lev": {
+          "title": "लैव्यव्यवस्था",
+          "short": "लैव्यव्यवस्था",
+          "abbr": "लैव्य."
+        },
+        "Num": {
+          "title": "गिनती",
+          "short": "गिनती",
+          "abbr": "गिन."
+        },
+        "Deut": {
+          "title": "व्यवस्थाविवरण",
+          "short": "व्यवस्थाविवरण",
+          "abbr": "व्यव."
+        },
+        "Josh": {
+          "title": "यहोशू",
+          "short": "यहोशू",
+          "abbr": "यहो."
+        },
+        "Judg": {
+          "title": "न्यायियों",
+          "short": "न्यायियों",
+          "abbr": "न्याय."
+        },
+        "Ruth": {
+          "title": "रूत",
+          "short": "रूत",
+          "abbr": "रूत"
+        },
+        "1Sam": {
+          "title": "शमूएल की पहली पुस्तक",
+          "short": "1 शमूएल",
+          "abbr": "1 शमू."
+        },
+        "2Sam": {
+          "title": "शमूएल की दूसरी पुस्तक",
+          "short": "2 शमूएल",
+          "abbr": "2 शमू."
+        },
+        "1Kgs": {
+          "title": "राजाओं की पहली पुस्तक",
+          "short": "1 राजाओं",
+          "abbr": "1 राजा."
+        },
+        "2Kgs": {
+          "title": "राजाओं की दूसरी पुस्तक",
+          "short": "2 राजाओं",
+          "abbr": "2 राजा."
+        },
+        "1Chr": {
+          "title": "इतिहास की पहली पुस्तक",
+          "short": "1 इतिहास",
+          "abbr": "1 इति."
+        },
+        "2Chr": {
+          "title": "इतिहास की दूसरी पुस्तक",
+          "short": "2 इतिहास",
+          "abbr": "2 इति."
+        },
+        "Ezra": {
+          "title": "एज्रा",
+          "short": "एज्रा",
+          "abbr": "एज्रा"
+        },
+        "Neh": {
+          "title": "नहेम्याह",
+          "short": "नहेम्याह",
+          "abbr": "नहे."
+        },
+        "Esth": {
+          "title": "एस्तेर",
+          "short": "एस्तेर",
+          "abbr": "एस्ते."
+        },
+        "Job": {
+          "title": "अय्यूब",
+          "short": "अय्यूब",
+          "abbr": "अय्यू."
+        },
+        "Ps": {
+          "title": "भजन संहिता",
+          "short": "भजन संहिता",
+          "abbr": "भज."
+        },
+        "Prov": {
+          "title": "नीतिवचन",
+          "short": "नीतिवचन",
+          "abbr": "नीति."
+        },
+        "Eccl": {
+          "title": "सभोपदेशक",
+          "short": "सभोपदेशक",
+          "abbr": "सभो."
+        },
+        "Song": {
+          "title": "श्रेष्ठगीत",
+          "short": "श्रेष्ठगीत",
+          "abbr": "श्रेष्ठ."
+        },
+        "Isa": {
+          "title": "यशायाह",
+          "short": "यशायाह",
+          "abbr": "यशा."
+        },
+        "Jer": {
+          "title": "यिर्मयाह",
+          "short": "यिर्मयाह",
+          "abbr": "यिर्म."
+        },
+        "Lam": {
+          "title": "विलापगीत",
+          "short": "विलापगीत",
+          "abbr": "विला."
+        },
+        "Ezek": {
+          "title": "यहेजकेल",
+          "short": "यहेजकेल",
+          "abbr": "यहे."
+        },
+        "Dan": {
+          "title": "दानिय्येल",
+          "short": "दानिय्येल",
+          "abbr": "दानि."
+        },
+        "Hos": {
+          "title": "होशे",
+          "short": "होशे",
+          "abbr": "होशे"
+        },
+        "Joel": {
+          "title": "योएल",
+          "short": "योएल",
+          "abbr": "योए."
+        },
+        "Amos": {
+          "title": "आमोस",
+          "short": "आमोस",
+          "abbr": "आमो."
+        },
+        "Obad": {
+          "title": "ओबद्याह",
+          "short": "ओबद्याह",
+          "abbr": "ओब."
+        },
+        "Jonah": {
+          "title": "योना",
+          "short": "योना",
+          "abbr": "योना"
+        },
+        "Mic": {
+          "title": "मीका",
+          "short": "मीका",
+          "abbr": "मीका"
+        },
+        "Nah": {
+          "title": "नहूम",
+          "short": "नहूम",
+          "abbr": "नहू."
+        },
+        "Hab": {
+          "title": "हबक्कूक",
+          "short": "हबक्कूक",
+          "abbr": "हब."
+        },
+        "Zeph": {
+          "title": "सपन्याह",
+          "short": "सपन्याह",
+          "abbr": "सप."
+        },
+        "Hag": {
+          "title": "हाग्गै",
+          "short": "हाग्गै",
+          "abbr": "हाग्गै"
+        },
+        "Zech": {
+          "title": "जकर्याह",
+          "short": "जकर्याह",
+          "abbr": "जक."
+        },
+        "Mal": {
+          "title": "मलाकी",
+          "short": "मलाकी",
+          "abbr": "मला."
+        },
+        "Matt": {
+          "title": "मत्ती रचित सुसमाचार",
+          "short": "मत्ती",
+          "abbr": "मत्ती"
+        },
+        "Mark": {
+          "title": "मरकुस रचित सुसमाचार",
+          "short": "मरकुस",
+          "abbr": "मर."
+        },
+        "Luke": {
+          "title": "लूका रचित सुसमाचार",
+          "short": "लूका",
+          "abbr": "लूका"
+        },
+        "John": {
+          "title": "यूहन्ना रचित सुसमाचार",
+          "short": "यूहन्ना",
+          "abbr": "यूह."
+        },
+        "Acts": {
+          "title": "प्रेरितों के काम",
+          "short": "प्रेरितों के काम",
+          "abbr": "प्रेरि."
+        },
+        "Rom": {
+          "title": "रोमियों के नाम पौलुस प्रेरित की पत्री",
+          "short": "रोमियों",
+          "abbr": "रोम."
+        },
+        "1Cor": {
+          "title": "कुरिन्थियों के नाम पौलुस प्रेरित की पहली पत्री",
+          "short": "1 कुरिन्थियों",
+          "abbr": "1कुरि."
+        },
+        "2Cor": {
+          "title": "कुरिन्थियों के नाम पौलुस प्रेरित की दूसरी पत्री",
+          "short": "2 कुरिन्थियों",
+          "abbr": "2कुरि."
+        },
+        "Gal": {
+          "title": "गलातियों के नाम पौलुस प्रेरित की पत्री",
+          "short": "गलातियों",
+          "abbr": "गला."
+        },
+        "Eph": {
+          "title": "इफिसियों के नाम पौलुस प्रेरित की पत्री",
+          "short": "इफिसियों",
+          "abbr": "इफि."
+        },
+        "Phil": {
+          "title": "फिलिप्पियों के नाम पौलुस प्रेरित की पत्री",
+          "short": "फिलिप्पियों",
+          "abbr": "फिलि."
+        },
+        "Col": {
+          "title": "कुलुस्सियों के नाम पौलुस प्रेरित की पत्री",
+          "short": "कुलुस्सियों",
+          "abbr": "कुलु."
+        },
+        "1Thess": {
+          "title": "थिस्सलुनीकियों के नाम पौलुस प्रेरित की पहली पत्री",
+          "short": "1 थिस्सलुनीकियों",
+          "abbr": "1थिस्स."
+        },
+        "2Thess": {
+          "title": "थिस्सलुनीकियों के नाम पौलुस प्रेरित की दूसरी पत्री",
+          "short": "2 थिस्सलुनीकियों",
+          "abbr": "2 थिस्स."
+        },
+        "1Tim": {
+          "title": "तीमुथियुस के नाम प्रेरित पौलुस की पहली पत्री",
+          "short": "1 तीमुथियुस",
+          "abbr": "1 तीमु."
+        },
+        "2Tim": {
+          "title": "तीमुथियुस के नाम प्रेरित पौलुस की दूसरी पत्री",
+          "short": "2 तीमुथियुस",
+          "abbr": "2 तीमु."
+        },
+        "Titus": {
+          "title": "तीतुस के नाम प्रेरित पौलुस की पत्री",
+          "short": "तीतुस",
+          "abbr": "तीतु."
+        },
+        "Phlm": {
+          "title": "फिलेमोन के नाम प्रेरित पौलुस की पत्री",
+          "short": "फिलेमोन",
+          "abbr": "फिले."
+        },
+        "Heb": {
+          "title": "इब्रानियों के नाम पत्री",
+          "short": "इब्रानियों",
+          "abbr": "इब्रा."
+        },
+        "Jas": {
+          "title": "याकूब की पत्री",
+          "short": "याकूब",
+          "abbr": "याकू."
+        },
+        "1Pet": {
+          "title": "पतरस की पहली पत्री",
+          "short": "1 पतरस",
+          "abbr": "1 पत."
+        },
+        "2Pet": {
+          "title": "पतरस की दूसरी पत्री",
+          "short": "2 पतरस",
+          "abbr": "2 पत."
+        },
+        "1John": {
+          "title": "यूहन्ना की पहली पत्री",
+          "short": "1 यूहन्ना",
+          "abbr": "1 यूह."
+        },
+        "2John": {
+          "title": "यूहन्ना की दूसरी पत्री",
+          "short": "2 यूहन्ना",
+          "abbr": "2 यूह."
+        },
+        "3John": {
+          "title": "यूहन्ना की तीसरी पत्री",
+          "short": "3 यूहन्ना",
+          "abbr": "3 यूह."
+        },
+        "Jude": {
+          "title": "यहूदा की पत्री",
+          "short": "यहूदा",
+          "abbr": "यहू."
+        },
+        "Rev": {
+          "title": "यूहन्ना का प्रकाशितवाक्य",
+          "short": "प्रकाशितवाक्य",
+          "abbr": "प्रका."
+        }
+      }
+    },
+    "pl": {
+      "nativeName": "Polski",
+      "englishName": "Polish",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "pl-wujek-1911",
+          "license": "pd-cc0",
+          "role": "primary",
+          "booksUsed": 75
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Księga Rodzaju",
+          "short": "Księga Rodzaju",
+          "abbr": "Księga Rodzaju"
+        },
+        "Exod": {
+          "title": "Księga Wyjścia",
+          "short": "Księga Wyjścia",
+          "abbr": "Księga Wyjścia"
+        },
+        "Lev": {
+          "title": "Księga Kapłańska",
+          "short": "Księga Kapłańska",
+          "abbr": "Księga Kapłańska"
+        },
+        "Num": {
+          "title": "Księga Liczb",
+          "short": "Księga Liczb",
+          "abbr": "Księga Liczb"
+        },
+        "Deut": {
+          "title": "Księga Powtórzonego Prawa",
+          "short": "Księga Powtórzonego Prawa",
+          "abbr": "Księga Powtórzonego Prawa"
+        },
+        "Josh": {
+          "title": "Księga Jozuego",
+          "short": "Księga Jozuego",
+          "abbr": "Księga Jozuego"
+        },
+        "Judg": {
+          "title": "Księga Sędziów",
+          "short": "Księga Sędziów",
+          "abbr": "Księga Sędziów"
+        },
+        "Ruth": {
+          "title": "Księga Rut",
+          "short": "Księga Rut",
+          "abbr": "Księga Rut"
+        },
+        "1Sam": {
+          "title": "Pierwsza Księga Samuela",
+          "short": "Pierwsza Księga Samuela",
+          "abbr": "Pierwsza Księga Samuela"
+        },
+        "2Sam": {
+          "title": "Druga Księga Samuela",
+          "short": "Druga Księga Samuela",
+          "abbr": "Druga Księga Samuela"
+        },
+        "1Kgs": {
+          "title": "Pierwsza Księga Królewska",
+          "short": "Pierwsza Księga Królewska",
+          "abbr": "Pierwsza Księga Królewska"
+        },
+        "2Kgs": {
+          "title": "Druga Księga Królewska",
+          "short": "Druga Księga Królewska",
+          "abbr": "Druga Księga Królewska"
+        },
+        "1Chr": {
+          "title": "Pierwsza Księga Kronik",
+          "short": "Pierwsza Księga Kronik",
+          "abbr": "Pierwsza Księga Kronik"
+        },
+        "2Chr": {
+          "title": "Druga Księga Kronik",
+          "short": "Druga Księga Kronik",
+          "abbr": "Druga Księga Kronik"
+        },
+        "Ezra": {
+          "title": "Księga Ezdrasza",
+          "short": "Księga Ezdrasza",
+          "abbr": "Księga Ezdrasza"
+        },
+        "Neh": {
+          "title": "Księga Nehemiasza",
+          "short": "Księga Nehemiasza",
+          "abbr": "Księga Nehemiasza"
+        },
+        "Esth": {
+          "title": "Księga Estery",
+          "short": "Księga Estery",
+          "abbr": "Księga Estery"
+        },
+        "Job": {
+          "title": "Księga Hioba",
+          "short": "Księga Hioba",
+          "abbr": "Księga Hioba"
+        },
+        "Ps": {
+          "title": "Księga Psalmów",
+          "short": "Księga Psalmów",
+          "abbr": "Księga Psalmów"
+        },
+        "Prov": {
+          "title": "Księga Przysłów",
+          "short": "Księga Przysłów",
+          "abbr": "Księga Przysłów"
+        },
+        "Eccl": {
+          "title": "Księga Koheleta",
+          "short": "Księga Koheleta",
+          "abbr": "Księga Koheleta"
+        },
+        "Song": {
+          "title": "Pieśń nad Pieśniami",
+          "short": "Pieśń nad Pieśniami",
+          "abbr": "Pieśń nad Pieśniami"
+        },
+        "Isa": {
+          "title": "Księga Izajasza",
+          "short": "Księga Izajasza",
+          "abbr": "Księga Izajasza"
+        },
+        "Jer": {
+          "title": "Księga Jeremiasza",
+          "short": "Księga Jeremiasza",
+          "abbr": "Księga Jeremiasza"
+        },
+        "Lam": {
+          "title": "Treny",
+          "short": "Treny",
+          "abbr": "Treny"
+        },
+        "Ezek": {
+          "title": "Księga Ezechiela",
+          "short": "Księga Ezechiela",
+          "abbr": "Księga Ezechiela"
+        },
+        "Dan": {
+          "title": "Księga Daniela",
+          "short": "Księga Daniela",
+          "abbr": "Księga Daniela"
+        },
+        "Hos": {
+          "title": "Księga Ozeasza",
+          "short": "Księga Ozeasza",
+          "abbr": "Księga Ozeasza"
+        },
+        "Joel": {
+          "title": "Księga Joela",
+          "short": "Księga Joela",
+          "abbr": "Księga Joela"
+        },
+        "Amos": {
+          "title": "Księga Amosa",
+          "short": "Księga Amosa",
+          "abbr": "Księga Amosa"
+        },
+        "Obad": {
+          "title": "Księga Abdiasza",
+          "short": "Księga Abdiasza",
+          "abbr": "Księga Abdiasza"
+        },
+        "Jonah": {
+          "title": "Księga Jonasza",
+          "short": "Księga Jonasza",
+          "abbr": "Księga Jonasza"
+        },
+        "Mic": {
+          "title": "Księga Micheasza",
+          "short": "Księga Micheasza",
+          "abbr": "Księga Micheasza"
+        },
+        "Nah": {
+          "title": "Księga Nahuma",
+          "short": "Księga Nahuma",
+          "abbr": "Księga Nahuma"
+        },
+        "Hab": {
+          "title": "Księga Habakuka",
+          "short": "Księga Habakuka",
+          "abbr": "Księga Habakuka"
+        },
+        "Zeph": {
+          "title": "Księga Sofoniasza",
+          "short": "Księga Sofoniasza",
+          "abbr": "Księga Sofoniasza"
+        },
+        "Hag": {
+          "title": "Księga Aggeusza",
+          "short": "Księga Aggeusza",
+          "abbr": "Księga Aggeusza"
+        },
+        "Zech": {
+          "title": "Księga Zachariasza",
+          "short": "Księga Zachariasza",
+          "abbr": "Księga Zachariasza"
+        },
+        "Mal": {
+          "title": "Księga Malachiasza",
+          "short": "Księga Malachiasza",
+          "abbr": "Księga Malachiasza"
+        },
+        "Matt": {
+          "title": "Ewangelia wg św. Mateusza",
+          "short": "Ewangelia wg św. Mateusza",
+          "abbr": "Ewangelia wg św. Mateusza"
+        },
+        "Mark": {
+          "title": "Ewangelia wg św. Marka",
+          "short": "Ewangelia wg św. Marka",
+          "abbr": "Ewangelia wg św. Marka"
+        },
+        "Luke": {
+          "title": "Ewangelia wg św. Łukasza",
+          "short": "Ewangelia wg św. Łukasza",
+          "abbr": "Ewangelia wg św. Łukasza"
+        },
+        "John": {
+          "title": "Ewangelia wg św. Jana",
+          "short": "Ewangelia wg św. Jana",
+          "abbr": "Ewangelia wg św. Jana"
+        },
+        "Acts": {
+          "title": "Dzieje Apostolskie",
+          "short": "Dzieje Apostolskie",
+          "abbr": "Dzieje Apostolskie"
+        },
+        "Rom": {
+          "title": "List do Rzymian",
+          "short": "List do Rzymian",
+          "abbr": "List do Rzymian"
+        },
+        "1Cor": {
+          "title": "Pierwszy List do Koryntian",
+          "short": "Pierwszy List do Koryntian",
+          "abbr": "Pierwszy List do Koryntian"
+        },
+        "2Cor": {
+          "title": "Drugi List do Koryntian",
+          "short": "Drugi List do Koryntian",
+          "abbr": "Drugi List do Koryntian"
+        },
+        "Gal": {
+          "title": "List do Galatów",
+          "short": "List do Galatów",
+          "abbr": "List do Galatów"
+        },
+        "Eph": {
+          "title": "List do Efezjan",
+          "short": "List do Efezjan",
+          "abbr": "List do Efezjan"
+        },
+        "Phil": {
+          "title": "List do Filipian",
+          "short": "List do Filipian",
+          "abbr": "List do Filipian"
+        },
+        "Col": {
+          "title": "List do Kolosan",
+          "short": "List do Kolosan",
+          "abbr": "List do Kolosan"
+        },
+        "1Thess": {
+          "title": "Pierwszy List do Tesaloniczan",
+          "short": "Pierwszy List do Tesaloniczan",
+          "abbr": "Pierwszy List do Tesaloniczan"
+        },
+        "2Thess": {
+          "title": "Drugi List do Tesaloniczan",
+          "short": "Drugi List do Tesaloniczan",
+          "abbr": "Drugi List do Tesaloniczan"
+        },
+        "1Tim": {
+          "title": "Pierwszy List do Tymoteusza",
+          "short": "Pierwszy List do Tymoteusza",
+          "abbr": "Pierwszy List do Tymoteusza"
+        },
+        "2Tim": {
+          "title": "Drugi List do Tymoteusza",
+          "short": "Drugi List do Tymoteusza",
+          "abbr": "Drugi List do Tymoteusza"
+        },
+        "Titus": {
+          "title": "List do Tytusa",
+          "short": "List do Tytusa",
+          "abbr": "List do Tytusa"
+        },
+        "Phlm": {
+          "title": "List do Filemona",
+          "short": "List do Filemona",
+          "abbr": "List do Filemona"
+        },
+        "Heb": {
+          "title": "List do Hebrajczyków",
+          "short": "List do Hebrajczyków",
+          "abbr": "List do Hebrajczyków"
+        },
+        "Jas": {
+          "title": "List św. Jakuba",
+          "short": "List św. Jakuba",
+          "abbr": "List św. Jakuba"
+        },
+        "1Pet": {
+          "title": "Pierwszy List św. Piotra",
+          "short": "Pierwszy List św. Piotra",
+          "abbr": "Pierwszy List św. Piotra"
+        },
+        "2Pet": {
+          "title": "Drugi List św. Piotra",
+          "short": "Drugi List św. Piotra",
+          "abbr": "Drugi List św. Piotra"
+        },
+        "1John": {
+          "title": "Pierwszy List św. Jana",
+          "short": "Pierwszy List św. Jana",
+          "abbr": "Pierwszy List św. Jana"
+        },
+        "2John": {
+          "title": "Drugi List św. Jana",
+          "short": "Drugi List św. Jana",
+          "abbr": "Drugi List św. Jana"
+        },
+        "3John": {
+          "title": "Trzeci List św. Jana",
+          "short": "Trzeci List św. Jana",
+          "abbr": "Trzeci List św. Jana"
+        },
+        "Jude": {
+          "title": "List św. Judy",
+          "short": "List św. Judy",
+          "abbr": "List św. Judy"
+        },
+        "Rev": {
+          "title": "Apokalipsa św. Jana",
+          "short": "Apokalipsa św. Jana",
+          "abbr": "Apokalipsa św. Jana"
+        },
+        "Tob": {
+          "title": "Księga Tobiasza",
+          "short": "Księga Tobiasza",
+          "abbr": "Księga Tobiasza"
+        },
+        "Jdt": {
+          "title": "Księga Judyty",
+          "short": "Księga Judyty",
+          "abbr": "Księga Judyty"
+        },
+        "EsthGr": {
+          "title": "Księga Estery",
+          "short": "Księga Estery",
+          "abbr": "Księga Estery"
+        },
+        "Wis": {
+          "title": "Księga Mądrości",
+          "short": "Księga Mądrości",
+          "abbr": "Księga Mądrości"
+        },
+        "Sir": {
+          "title": "Mądrość Syracha",
+          "short": "Mądrość Syracha",
+          "abbr": "Mądrość Syracha"
+        },
+        "Bar": {
+          "title": "Księga Barucha",
+          "short": "Księga Barucha",
+          "abbr": "Księga Barucha"
+        },
+        "DanGr": {
+          "title": "Księga Daniela",
+          "short": "Księga Daniela",
+          "abbr": "Księga Daniela"
+        },
+        "1Macc": {
+          "title": "Pierwsza Księga Machabejska",
+          "short": "Pierwsza Księga Machabejska",
+          "abbr": "Pierwsza Księga Machabejska"
+        },
+        "2Macc": {
+          "title": "Druga Księga Machabejska",
+          "short": "Druga Księga Machabejska",
+          "abbr": "Druga Księga Machabejska"
+        }
+      }
+    },
+    "uk": {
+      "nativeName": "Українська",
+      "englishName": "Ukrainian",
+      "dir": "ltr",
+      "script": "Cyrl",
+      "sources": [
+        {
+          "id": "ukr1871",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 66
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Перва книга Мойсея",
+          "short": "1 Мойсея",
+          "abbr": "1 Мойсея"
+        },
+        "Exod": {
+          "title": "Друга книга Мойсея",
+          "short": "2 Мойсея",
+          "abbr": "2 Мойсея"
+        },
+        "Lev": {
+          "title": "Третя книга Мойсея",
+          "short": "3 Мойсея",
+          "abbr": "3 Мойсея"
+        },
+        "Num": {
+          "title": "Четверта книга Мойсея",
+          "short": "4 Мойсея",
+          "abbr": "4 Мойсея"
+        },
+        "Deut": {
+          "title": "Пята книга Мойсея",
+          "short": "5 Мойсея",
+          "abbr": "5 Мойсея"
+        },
+        "Josh": {
+          "title": "Книга Ісуса Навина",
+          "short": "Иозея",
+          "abbr": "Иозея"
+        },
+        "Judg": {
+          "title": "Книга Суддїв",
+          "short": "Суддїв",
+          "abbr": "Суддїв"
+        },
+        "Ruth": {
+          "title": "Книга Рути",
+          "short": "Рути",
+          "abbr": "Рути"
+        },
+        "1Sam": {
+          "title": "Перва книга Самуїлова",
+          "short": "1 Самуїлова",
+          "abbr": "1 Самуїлова"
+        },
+        "2Sam": {
+          "title": "Друга книга Самуїлова",
+          "short": "2 Самуїлова",
+          "abbr": "2 Самуїлова"
+        },
+        "1Kgs": {
+          "title": "Перва книга Царів",
+          "short": "1 Царів",
+          "abbr": "1 Царів"
+        },
+        "2Kgs": {
+          "title": "Друга книга Царів",
+          "short": "2 Царів",
+          "abbr": "2 Царів"
+        },
+        "1Chr": {
+          "title": "Перша книга Паралипоменон",
+          "short": "1 Паралипоменон",
+          "abbr": "1 Паралипоменон"
+        },
+        "2Chr": {
+          "title": "Друга книга Паралипоменон",
+          "short": "2 Паралипоменон",
+          "abbr": "2 Паралипоменон"
+        },
+        "Ezra": {
+          "title": "Книга Ездри",
+          "short": "Ездри",
+          "abbr": "Ездри"
+        },
+        "Neh": {
+          "title": "Книга Неємії",
+          "short": "Неємії",
+          "abbr": "Неємії"
+        },
+        "Esth": {
+          "title": "Книга Естери",
+          "short": "Естери",
+          "abbr": "Естери"
+        },
+        "Job": {
+          "title": "Книга Йова",
+          "short": "Йова",
+          "abbr": "Йова"
+        },
+        "Ps": {
+          "title": "Псалтир",
+          "short": "Псальма",
+          "abbr": "Псальма"
+        },
+        "Prov": {
+          "title": "Книга Приповісток Соломонових",
+          "short": "Приповісток",
+          "abbr": "Приповісток"
+        },
+        "Eccl": {
+          "title": "Книга Екклезіаста",
+          "short": "Екклезіаста",
+          "abbr": "Екклезіаста"
+        },
+        "Song": {
+          "title": "Пісня Пісень",
+          "short": "Пісень",
+          "abbr": "Пісень"
+        },
+        "Isa": {
+          "title": "Книга пророка Ісаїї",
+          "short": "Ісаїї",
+          "abbr": "Ісаїї"
+        },
+        "Jer": {
+          "title": "Книга пророка Еремії",
+          "short": "Еремії",
+          "abbr": "Еремії"
+        },
+        "Lam": {
+          "title": "Книга Плач Еремії",
+          "short": "Плач",
+          "abbr": "Плач"
+        },
+        "Ezek": {
+          "title": "Книга пророка Езекиїла",
+          "short": "Езекиїла",
+          "abbr": "Езекиїла"
+        },
+        "Dan": {
+          "title": "Книга пророка Даниїла",
+          "short": "Даниїла",
+          "abbr": "Даниїла"
+        },
+        "Hos": {
+          "title": "Книга пророка Осії",
+          "short": "Осії",
+          "abbr": "Осії"
+        },
+        "Joel": {
+          "title": "Книга пророка Иоіла",
+          "short": "Йоіла",
+          "abbr": "Йоіла"
+        },
+        "Amos": {
+          "title": "Книга пророка Амоса",
+          "short": "Амоса",
+          "abbr": "Амоса"
+        },
+        "Obad": {
+          "title": "Книга пророка Авдія",
+          "short": "Авдія",
+          "abbr": "Авдія"
+        },
+        "Jonah": {
+          "title": "Книга пророка Йони",
+          "short": "Йони",
+          "abbr": "Йони"
+        },
+        "Mic": {
+          "title": "Книга пророка Михея",
+          "short": "Михея",
+          "abbr": "Михея"
+        },
+        "Nah": {
+          "title": "Книга пророка Наума",
+          "short": "Наума",
+          "abbr": "Наума"
+        },
+        "Hab": {
+          "title": "Книга пророка Аввакума",
+          "short": "Аввакума",
+          "abbr": "Аввакума"
+        },
+        "Zeph": {
+          "title": "Книга пророка Софонїї",
+          "short": "Софонїї",
+          "abbr": "Софонїї"
+        },
+        "Hag": {
+          "title": "Книга пророка Аггея",
+          "short": "Аггея",
+          "abbr": "Аггея"
+        },
+        "Zech": {
+          "title": "Книга пророка Захарії",
+          "short": "Захарії",
+          "abbr": "Захарії"
+        },
+        "Mal": {
+          "title": "Книга пророка Малахія",
+          "short": "Малахія",
+          "abbr": "Малахія"
+        },
+        "Matt": {
+          "title": "Євангелия від сьв. Маттея",
+          "short": "Маттея",
+          "abbr": "Маттея"
+        },
+        "Mark": {
+          "title": "Євангелия від сьв. Марка",
+          "short": "Марка",
+          "abbr": "Марка"
+        },
+        "Luke": {
+          "title": "Євангелия від сьв. Луки",
+          "short": "Луки",
+          "abbr": "Луки"
+        },
+        "John": {
+          "title": "Євангелия від сьв. Йоана",
+          "short": "Йоана",
+          "abbr": "Йоана"
+        },
+        "Acts": {
+          "title": "Дїяння сьвятих Апостолів",
+          "short": "Дїяння",
+          "abbr": "Дїяння"
+        },
+        "Rom": {
+          "title": "Посланнє сьв. Ап. Павла до Римлян",
+          "short": "Римлян",
+          "abbr": "Римлян"
+        },
+        "1Cor": {
+          "title": "Перве Посланнє сьв. Ап. Павла до Коринтян",
+          "short": "1 Коринтян",
+          "abbr": "1 Коринтян"
+        },
+        "2Cor": {
+          "title": "Друге Посланнє сьв. Ап. Павла до Коринтян",
+          "short": "2 Коринтян",
+          "abbr": "2 Коринтян"
+        },
+        "Gal": {
+          "title": "Посланнє cьв. Ап. Павла до Галат",
+          "short": "Галат",
+          "abbr": "Галат"
+        },
+        "Eph": {
+          "title": "Посланнє cьв. Ап. Павла до Єфесян",
+          "short": "Єфесян",
+          "abbr": "Єфесян"
+        },
+        "Phil": {
+          "title": "Посланнє cьв. Ап. Павла до Филипян",
+          "short": "Филипян",
+          "abbr": "Филипян"
+        },
+        "Col": {
+          "title": "Посланнє cьв. Ап. Павла до Колосян",
+          "short": "Колосян",
+          "abbr": "Колосян"
+        },
+        "1Thess": {
+          "title": "Перве Посланнє cьв. Ап. Павла до Солунян",
+          "short": "1 Солунян",
+          "abbr": "1 Солунян"
+        },
+        "2Thess": {
+          "title": "Друге Посланнє cьв. Ап. Павла до Солунян",
+          "short": "2 Солунян",
+          "abbr": "2 Солунян"
+        },
+        "1Tim": {
+          "title": "Перве Посланнє cьв. Ап. Павла до Тимотея",
+          "short": "1 Тимотея",
+          "abbr": "1 Тимотея"
+        },
+        "2Tim": {
+          "title": "Друге Посланнє cьв. Ап. Павла до Тимотея",
+          "short": "2 Тимотея",
+          "abbr": "2 Тимотея"
+        },
+        "Titus": {
+          "title": "Посланнє cьв. Ап. Павла до Тита",
+          "short": "Тита",
+          "abbr": "Тита"
+        },
+        "Phlm": {
+          "title": "Посланнє cьв. Ап. Павла до Филимона",
+          "short": "Филимона",
+          "abbr": "Филимона"
+        },
+        "Heb": {
+          "title": "Посланнє cьв. Ап. Павла до Жидів",
+          "short": "Жидів",
+          "abbr": "Жидів"
+        },
+        "Jas": {
+          "title": "Соборне Посланнє cьв. Ап. Якова",
+          "short": "Якова",
+          "abbr": "Якова"
+        },
+        "1Pet": {
+          "title": "Перве соборне Посланнє cьв. Ап. Петра",
+          "short": "1 Петра",
+          "abbr": "1 Петра"
+        },
+        "2Pet": {
+          "title": "Друге соборне Посланнє cьв. Ап. Петра",
+          "short": "2 Петра",
+          "abbr": "2 Петра"
+        },
+        "1John": {
+          "title": "Перве соборне Посланнє cьв. Ап. Йоана Богослова",
+          "short": "1 Йоана",
+          "abbr": "1 Йоана"
+        },
+        "2John": {
+          "title": "Друге соборне Посланнє cьв. Ап. Йоана Богослова",
+          "short": "2 Йоана",
+          "abbr": "2 Йоана"
+        },
+        "3John": {
+          "title": "Третє соборне Посланнє cьв. Ап. Йоана Богослова",
+          "short": "3 Йоана",
+          "abbr": "3 Йоана"
+        },
+        "Jude": {
+          "title": "Соборне Посланнє cьв. Ап. Юди",
+          "short": "Юди",
+          "abbr": "Юди"
+        },
+        "Rev": {
+          "title": "Одкриттє сьв. Йоана Богослова",
+          "short": "Одкриттє",
+          "abbr": "Одкриттє"
+        }
+      }
+    },
+    "ro": {
+      "nativeName": "Română",
+      "englishName": "Romanian",
+      "dir": "ltr",
+      "script": "Latn",
+      "sources": [
+        {
+          "id": "ronbl",
+          "license": "pd",
+          "role": "primary",
+          "booksUsed": 27
+        },
+        {
+          "id": "standard-canonical",
+          "license": "factual-proper-nouns",
+          "role": "canonical-ot-completion",
+          "booksUsed": 39
+        }
+      ],
+      "books": {
+        "Gen": {
+          "title": "Geneza",
+          "short": "Geneza",
+          "abbr": "Gen"
+        },
+        "Exod": {
+          "title": "Exodul",
+          "short": "Exodul",
+          "abbr": "Exod"
+        },
+        "Lev": {
+          "title": "Leviticul",
+          "short": "Leviticul",
+          "abbr": "Lev"
+        },
+        "Num": {
+          "title": "Numeri",
+          "short": "Numeri",
+          "abbr": "Num"
+        },
+        "Deut": {
+          "title": "Deuteronomul",
+          "short": "Deuteronomul",
+          "abbr": "Deut"
+        },
+        "Josh": {
+          "title": "Iosua",
+          "short": "Iosua",
+          "abbr": "Ios"
+        },
+        "Judg": {
+          "title": "Judecători",
+          "short": "Judecători",
+          "abbr": "Jud"
+        },
+        "Ruth": {
+          "title": "Rut",
+          "short": "Rut",
+          "abbr": "Rut"
+        },
+        "1Sam": {
+          "title": "1 Samuel",
+          "short": "1 Samuel",
+          "abbr": "1Sam"
+        },
+        "2Sam": {
+          "title": "2 Samuel",
+          "short": "2 Samuel",
+          "abbr": "2Sam"
+        },
+        "1Kgs": {
+          "title": "1 Împărați",
+          "short": "1 Împărați",
+          "abbr": "1Împ"
+        },
+        "2Kgs": {
+          "title": "2 Împărați",
+          "short": "2 Împărați",
+          "abbr": "2Împ"
+        },
+        "1Chr": {
+          "title": "1 Cronici",
+          "short": "1 Cronici",
+          "abbr": "1Cron"
+        },
+        "2Chr": {
+          "title": "2 Cronici",
+          "short": "2 Cronici",
+          "abbr": "2Cron"
+        },
+        "Ezra": {
+          "title": "Ezra",
+          "short": "Ezra",
+          "abbr": "Ezra"
+        },
+        "Neh": {
+          "title": "Neemia",
+          "short": "Neemia",
+          "abbr": "Neem"
+        },
+        "Esth": {
+          "title": "Estera",
+          "short": "Estera",
+          "abbr": "Est"
+        },
+        "Job": {
+          "title": "Iov",
+          "short": "Iov",
+          "abbr": "Iov"
+        },
+        "Ps": {
+          "title": "Psalmii",
+          "short": "Psalmii",
+          "abbr": "Ps"
+        },
+        "Prov": {
+          "title": "Proverbele",
+          "short": "Proverbele",
+          "abbr": "Prov"
+        },
+        "Eccl": {
+          "title": "Eclesiastul",
+          "short": "Eclesiastul",
+          "abbr": "Ecl"
+        },
+        "Song": {
+          "title": "Cântarea Cântărilor",
+          "short": "Cântarea Cântărilor",
+          "abbr": "Cânt"
+        },
+        "Isa": {
+          "title": "Isaia",
+          "short": "Isaia",
+          "abbr": "Isa"
+        },
+        "Jer": {
+          "title": "Ieremia",
+          "short": "Ieremia",
+          "abbr": "Ier"
+        },
+        "Lam": {
+          "title": "Plângerile lui Ieremia",
+          "short": "Plângerile",
+          "abbr": "Plâng"
+        },
+        "Ezek": {
+          "title": "Ezechiel",
+          "short": "Ezechiel",
+          "abbr": "Ezec"
+        },
+        "Dan": {
+          "title": "Daniel",
+          "short": "Daniel",
+          "abbr": "Dan"
+        },
+        "Hos": {
+          "title": "Osea",
+          "short": "Osea",
+          "abbr": "Osea"
+        },
+        "Joel": {
+          "title": "Ioel",
+          "short": "Ioel",
+          "abbr": "Ioel"
+        },
+        "Amos": {
+          "title": "Amos",
+          "short": "Amos",
+          "abbr": "Amos"
+        },
+        "Obad": {
+          "title": "Obadia",
+          "short": "Obadia",
+          "abbr": "Obad"
+        },
+        "Jonah": {
+          "title": "Iona",
+          "short": "Iona",
+          "abbr": "Iona"
+        },
+        "Mic": {
+          "title": "Mica",
+          "short": "Mica",
+          "abbr": "Mica"
+        },
+        "Nah": {
+          "title": "Naum",
+          "short": "Naum",
+          "abbr": "Naum"
+        },
+        "Hab": {
+          "title": "Habacuc",
+          "short": "Habacuc",
+          "abbr": "Hab"
+        },
+        "Zeph": {
+          "title": "Țefania",
+          "short": "Țefania",
+          "abbr": "Țef"
+        },
+        "Hag": {
+          "title": "Hagai",
+          "short": "Hagai",
+          "abbr": "Hag"
+        },
+        "Zech": {
+          "title": "Zaharia",
+          "short": "Zaharia",
+          "abbr": "Zah"
+        },
+        "Mal": {
+          "title": "Maleahi",
+          "short": "Maleahi",
+          "abbr": "Mal"
+        },
+        "Matt": {
+          "title": "Vestea Bună după Matei",
+          "short": "Matei",
+          "abbr": "Matei"
+        },
+        "Mark": {
+          "title": "Vestea Bună după Marcu",
+          "short": "Marcu",
+          "abbr": "Marcu"
+        },
+        "Luke": {
+          "title": "Vestea Bună după Luca",
+          "short": "Luca",
+          "abbr": "Luc"
+        },
+        "John": {
+          "title": "Vestea Bună după Ioan",
+          "short": "Ioan",
+          "abbr": "Ioan"
+        },
+        "Acts": {
+          "title": "Faptele Apostolilor",
+          "short": "Faptele",
+          "abbr": "Faptele"
+        },
+        "Rom": {
+          "title": "Scrisoarea lui Pavel către Romani",
+          "short": "Romani",
+          "abbr": "Romani"
+        },
+        "1Cor": {
+          "title": "Prima scrisoare a lui Pavel către Corinteni",
+          "short": "1 Corinteni",
+          "abbr": "1 Cor."
+        },
+        "2Cor": {
+          "title": "A doua scrisoare a lui Pavel către Corinteni",
+          "short": "2 Corinteni",
+          "abbr": "2 Corinteni"
+        },
+        "Gal": {
+          "title": "Scrisoarea lui Pavel către Galateni",
+          "short": "Galateni",
+          "abbr": "Galateni"
+        },
+        "Eph": {
+          "title": "Scrisoarea lui Pavel către Efeseni",
+          "short": "Efeseni",
+          "abbr": "Ef"
+        },
+        "Phil": {
+          "title": "Scrisoarea lui Pavel către Filipeni",
+          "short": "Filipeni",
+          "abbr": "Flp"
+        },
+        "Col": {
+          "title": "Scrisoarea lui Pavel către Coloseni",
+          "short": "Coloseni",
+          "abbr": "Coloseni"
+        },
+        "1Thess": {
+          "title": "Prima scrisoare a lui Pavel către Tesaloniceni",
+          "short": "1 Tesaloniceni",
+          "abbr": "1Tes"
+        },
+        "2Thess": {
+          "title": "A doua scrisoare a lui Pavel către Tesaloniceni",
+          "short": "2 Tesaloniceni",
+          "abbr": "2Tes"
+        },
+        "1Tim": {
+          "title": "Prima scrisoare a lui Pavel către Timotei",
+          "short": "1 Timotei",
+          "abbr": "1Tim"
+        },
+        "2Tim": {
+          "title": "A doua scrisoare a lui Pavel către Timotei",
+          "short": "2 Timotei",
+          "abbr": "2Tim"
+        },
+        "Titus": {
+          "title": "Scrisoarea lui Pavel către Tit",
+          "short": "Tit",
+          "abbr": "Tit"
+        },
+        "Phlm": {
+          "title": "Scrisoarea lui Pavel către Filimon",
+          "short": "Filimon",
+          "abbr": "Flm"
+        },
+        "Heb": {
+          "title": "Scrisoarea către Evrei",
+          "short": "Evrei",
+          "abbr": "Evr"
+        },
+        "Jas": {
+          "title": "Scrisoarea de la Iacov",
+          "short": "Iacov",
+          "abbr": "Iac"
+        },
+        "1Pet": {
+          "title": "Prima scrisoare a lui Petru",
+          "short": "1 Petru",
+          "abbr": "1Pet"
+        },
+        "2Pet": {
+          "title": "A doua scrisoare a lui Petru",
+          "short": "2 Petru",
+          "abbr": "2Pet"
+        },
+        "1John": {
+          "title": "Prima scrisoare a lui Ioan",
+          "short": "1 Ioan",
+          "abbr": "1In"
+        },
+        "2John": {
+          "title": "A doua scrisoare a lui Ioan",
+          "short": "2 Ioan",
+          "abbr": "2In"
+        },
+        "3John": {
+          "title": "A treia scrisoare a lui Ioan",
+          "short": "3 Ioan",
+          "abbr": "3In"
+        },
+        "Jude": {
+          "title": "Scrisoarea lui Iuda",
+          "short": "Iuda",
+          "abbr": "Iuda"
+        },
+        "Rev": {
+          "title": "Apocalipsa lui Ioan",
+          "short": "Apocalipsa",
+          "abbr": "Apocalipsa"
+        }
+      }
+    }
+  }
+}

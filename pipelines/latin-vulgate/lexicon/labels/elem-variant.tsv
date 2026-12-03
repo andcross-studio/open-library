@@ -1,0 +1,52 @@
+# Precision sample: elem, stage variant, seed 20261113 (sample.py). Labels y / n / ? are model-labelled (an AI model, Claude Opus 5.5), not by people.
+entry	headword	pos	cls	gender	gloss	lila	lila_label	lila_pos	lila_infl	lila_gender	lila_lemma	why	label	note
+elem:agens	agēns	adjective	a3		effective, powerful	hypolemma:1519	agens	adjective	n71		lemma:88140 ago	hypolemma:pos+cls+of+over lemma:28149	y	
+elem:applicatus	applicātus	adjective			attached, close, annexed	hypolemma:2863	adplicatus	adjective	n6		lemma:89607 applico	hypolemma:pos+of	y	
+elem:attonitus	attonitus	adjective			thunderstruck, stunned, astounded	hypolemma:3747	adtonitus	adjective	n6		lemma:90563 attono	hypolemma:pos+of+over lemma:91054	y	
+elem:conceptus1	conceptus	participle				hypolemma:8274	conceptus	adjective	n6		lemma:95526 concipio	hypolemma:pos+bare+of	y	
+elem:confuse	cōnfūsē	adverb			confusedly, in disorder	hypolemma:113108	confuse	adverb	i		lemma:95838 confundo	hypolemma:pos	y	
+elem:conlisus	conlīsus	participle			P. of conlido.	hypolemma:7442	collisus	adjective	n6		lemma:94850 collido	hypolemma:pos+bare	y	
+elem:corruptus	corruptus	adjective			spoiled, marred, corrupted, bad	hypolemma:9774	conruptus	adjective	n6		lemma:96706 corrumpo	hypolemma:pos+of	y	
+elem:cupiens	cupiēns	adjective	a3		desirous, longing, eager	hypolemma:10228	cupiens	adjective	n71		lemma:97287 cupio	hypolemma:pos+cls+of	y	
+elem:damnose	damnōsē	adverb			ruinously, destructively	hypolemma:10512	damnose	adverb	i		lemma:97899 damnosus	hypolemma:pos	y	
+elem:disiectus	disiectus	participle			P. of disicio	hypolemma:12712	disiectus	adjective	n6		lemma:99690 disicio	hypolemma:pos+bare+of	y	
+elem:dispulsus	dispulsus	participle			P. of dispello	hypolemma:12759	dispulsus	adjective	n6		lemma:99717 dispello	hypolemma:pos+bare+of	y	
+elem:domitus1	domitus	participle				hypolemma:13176	domatus	adjective	n6		lemma:100067 domo	hypolemma:pos+bare+of	y	
+elem:elusus	ēlūsus	participle			P. of eludo	hypolemma:13993	elusus	adjective	n6		lemma:100881 eludo	hypolemma:pos+bare+of	y	
+elem:epastus	ē-pāstus	adjective			eaten up	hypolemma:14355	epastus	adjective	n6		lemma:101203 epasco	hypolemma:pos+over lemma:6077	y	
+elem:exhaustus	exhaustus	participle			P. of exhaurio	hypolemma:15188	exhaustus	adjective	n6		lemma:102007 exhaurio	hypolemma:pos+bare+of	y	
+elem:fastigatus	fastīgātus	adjective			pointed, sharp, wedge-shaped	hypolemma:16322	fastigatus	adjective	n6		lemma:102978 fastigo	hypolemma:pos	y	
+elem:festinanter	fēstīnanter	adverb			hastily, speedily, quickly	hypolemma:113176	festinanter	adverb	i		lemma:103186 festino	hypolemma:pos	y	
+elem:formose	fōrmōsē	adverb			gracefully	hypolemma:17141	formonse	adverb	i		lemma:103659 formosus	hypolemma:pos	y	
+elem:galeatus	galeātus	adjective			helmed, wearing a helmet	hypolemma:104467	galeatus	adjective	n6		lemma:104283 galeo	hypolemma:pos	y	
+elem:honeste	honestē	adverb			decently, becomingly, properly, creditably, virtuously	hypolemma:18836	honeste	adverb	i		lemma:105645 honestus	hypolemma:pos	y	
+elem:horride	horridē	adverb			roughly, savagely, severely, sternly	hypolemma:18905	horride	adverb	i		lemma:105708 horridus	hypolemma:pos	y	
+elem:iactans	iactāns	adjective	a3		boastful, vainglorious	hypolemma:19149	iactans	adjective	n71		lemma:106011 iacto	hypolemma:pos+cls+of	y	
+elem:impatienter	impatienter	adverb			with impatience	hypolemma:19837	impatienter	adverb	i		lemma:106486 impatiens	hypolemma:pos	y	
+elem:imperite	imperītē	adverb			unskilfully, ignorantly, awkwardly	hypolemma:19905	imperite	adverb	i		lemma:106533 imperitus	hypolemma:pos	y	
+elem:impuratus	impūrātus	adjective			defiled, infamous, abandoned, vile	hypolemma:20258	impuratus	adjective	n6		lemma:106737 impuro	hypolemma:pos	y	
+elem:inconstanter	incōnstanter	adverb			capriciously, inconsistently	hypolemma:114544	inconstanter	adverb	i		lemma:59032 inconsto	hypolemma:pos	y	
+elem:insulse	īnsulsē	adverb			tastelessly, insipidly, foolishly, absurdly	hypolemma:23179	insulse	adverb	i		lemma:108318 insulsus	hypolemma:pos	y	
+elem:licenter	licenter	adverb			freely, without restraint, boldly, impudently, licentiously	hypolemma:112946	licenter	adverb	i		lemma:110433 liceo	hypolemma:pos	y	
+elem:longum	longum	adverb			long, a long while	hypolemma:112825	longum	adverb	i		lemma:110796 longus	hypolemma:pos	y	
+elem:luculente	lūculentē	adverb			splsndidly, well	hypolemma:26112	luculente	adverb	i		lemma:110915 luculentus	hypolemma:pos	y	
+elem:maledice	maledicē	adverb			slanderously, abusively, scurrilously	hypolemma:67460	maledice	adverb	i		lemma:63350 maledicus	hypolemma:pos	y	
+elem:mirifice	mīrificē	adverb			wonderfully, marvellously, extraordinarily	hypolemma:27420	mirifice	adverb	i		lemma:112438 mirificus	hypolemma:pos	y	
+elem:monstruose	mōnstruōsē	adverb			unnaturally, monstrously	hypolemma:27757	monstrose	adverb	i		lemma:112739 monstruosus	hypolemma:pos	y	
+elem:morsus1	morsus	participle				hypolemma:27818	morsus	adjective	n6		lemma:112779 mordeo	hypolemma:pos+bare+of	y	
+elem:muliebriter	muliebriter	adverb			in the manner of a woman, like a woman	hypolemma:27936	muliebriter	adverb	i		lemma:112889 muliebris	hypolemma:pos	y	
+elem:ocius	ōcius	adverb			more quickly, more speedily, sooner	hypolemma:113022	ocius	adverb	i		lemma:16256 ocius	hypolemma:pos	y	
+elem:partitus	partītus	participle			P. of partio and of partior	hypolemma:31109	partitus	adjective	n6		lemma:116114 partio	hypolemma:pos+bare+of	y	
+elem:patratus	patrātus	adjective			the fetial priest, who ratified a treaty with religious rites	hypolemma:31245	patratus	adjective	n6		lemma:116252 patro	hypolemma:pos+over lemma:120784	y	
+elem:percitus	percitus	adjective			greatly moved, roused, stimulated, excited	hypolemma:31737	percitus	adjective	n6		lemma:116653 percieo	hypolemma:pos+of	y	
+elem:perfunctus	perfūnctus	participle			P. of perfungor	hypolemma:32129	perfunctus	adjective	n6		lemma:116881 perfungor	hypolemma:pos+bare+of	y	
+elem:praeclusus	praeclūsus	participle			P. of praecludo	hypolemma:34263	praeclusus	adjective	n6		lemma:118755 praecludo	hypolemma:pos+bare+of	y	
+elem:praesensus	praesēnsus	participle			P. of praesentio	hypolemma:34968	praesensus	adjective	n6		lemma:119191 praesentio	hypolemma:pos+bare+of	y	
+elem:professus	professus	adjective			avowed, confessed	hypolemma:35619	professus	adjective	n6		lemma:119717 profiteor	hypolemma:pos+of+over lemma:73610	y	
+elem:prorsus	prōrsus	adverb			forward, right onward	hypolemma:110864	prorsus	adverb	i		lemma:120016 prorsus	hypolemma:pos	y	
+elem:respersus	respersus	participle			P. of respergo	hypolemma:38681	resparsus	adjective	n6		lemma:122734 respergo	hypolemma:pos+bare+of	y	
+elem:revictus	revīctus	participle			P. of revinco	hypolemma:38859	reuictus	adjective	n6		lemma:122816 reuinco	hypolemma:pos+bare+of	y	
+elem:serio	sēriō	adverb			in earnest, seriously	hypolemma:113029	serio	adverb	i		lemma:124491 serius	hypolemma:pos	y	
+elem:spumatus	spūmātus	participle			P. of spumo	hypolemma:41546	spumatus	adjective	n6		lemma:125493 spumo	hypolemma:pos+bare+of	y	
+elem:titubanter	titubanter	adverb			totteringly, hesitatingly, falteringly	hypolemma:113001	titubanter	adverb	i		lemma:128326 titubo	hypolemma:pos	y	
+elem:traiectus1	trāiectus	participle				hypolemma:44781	traiectus	adjective	n6		lemma:128553 traicio	hypolemma:pos+bare+of	y	

@@ -1,0 +1,205 @@
+{
+  "comment": "Pinned inputs for the Strong's → Latin map. fetch.py downloads each into pipelines/latin-vulgate/strongs-align/.data/raw/ (git-ignored; or $STRLAT_RAW) and refuses a file whose sha256 differs. Only openly licensed or public-domain inputs; never NC or NC-SA (PROIEL, CIRCSE NC releases): see THIRD_PARTY.md. When a pin changes, re-check that source's licence in the same reviewed PR. The Latin lexicon's own inputs and links come from pipelines/latin-vulgate/lexicon (its fetch.py and build.py).",
+  "sources": [
+    {
+      "id": "tagnt-mat-jhn",
+      "file": "tagnt-mat-jhn.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAGNT%20Mat-Jhn%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt",
+      "sha256": "d4c0c820fdf9f2b450c9f96ce6103d6875028affd2e44094d753f1329ca1fd85",
+      "role": "source text",
+      "title": "STEPBible TAGNT (Translators Amalgamated Greek NT, Strong's-tagged), STEPBible/STEPBible-Data git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes.",
+      "use": "Greek NT words with their Strong's numbers, verse by verse (the Greek side of the alignment)"
+    },
+    {
+      "id": "tagnt-act-rev",
+      "file": "tagnt-act-rev.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAGNT%20Act-Rev%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt",
+      "sha256": "122040eeeaeba50d6abbf67b39cacaff687211bda69b080e5d53927c830d9968",
+      "role": "source text",
+      "title": "STEPBible TAGNT (Translators Amalgamated Greek NT, Strong's-tagged), STEPBible/STEPBible-Data git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes.",
+      "use": "Greek NT words with their Strong's numbers, verse by verse (the Greek side of the alignment)"
+    },
+    {
+      "id": "tahot-gen-deu",
+      "file": "tahot-gen-deu.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70",
+      "role": "source text",
+      "title": "STEPBible TAHOT (Translators Amalgamated Hebrew OT, Leningrad Codex, Strong's-tagged), STEPBible/STEPBible-Data git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes.",
+      "use": "Hebrew and Aramaic OT words (prefixes split) with their Strong's numbers, verse by verse"
+    },
+    {
+      "id": "tahot-jos-est",
+      "file": "tahot-jos-est.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Jos-Est%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7",
+      "role": "source text",
+      "title": "STEPBible TAHOT (Translators Amalgamated Hebrew OT, Leningrad Codex, Strong's-tagged), STEPBible/STEPBible-Data git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes.",
+      "use": "Hebrew and Aramaic OT words (prefixes split) with their Strong's numbers, verse by verse"
+    },
+    {
+      "id": "tahot-job-sng",
+      "file": "tahot-job-sng.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8",
+      "role": "source text",
+      "title": "STEPBible TAHOT (Translators Amalgamated Hebrew OT, Leningrad Codex, Strong's-tagged), STEPBible/STEPBible-Data git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes.",
+      "use": "Hebrew and Aramaic OT words (prefixes split) with their Strong's numbers, verse by verse"
+    },
+    {
+      "id": "tahot-isa-mal",
+      "file": "tahot-isa-mal.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Isa-Mal%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540",
+      "role": "source text",
+      "title": "STEPBible TAHOT (Translators Amalgamated Hebrew OT, Leningrad Codex, Strong's-tagged), STEPBible/STEPBible-Data git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes.",
+      "use": "Hebrew and Aramaic OT words (prefixes split) with their Strong's numbers, verse by verse"
+    },
+    {
+      "id": "tbesg",
+      "file": "tbesg.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "734a5b64a1152f67604bf09d32f15c0ba537151961752fcf168087b41b4d93ea",
+      "role": "gloss",
+      "title": "STEPBible TBESG (Brief lexicon of Extended Strongs for Greek; definitions from Abbott-Smith 1922), git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes. The definitions are Abbott-Smith's (1922, public domain), edited by STEPBible.",
+      "use": "the Greek gloss, word type (names are 'N:') and Abbott-Smith definition, for the gloss check"
+    },
+    {
+      "id": "tbesh",
+      "file": "tbesh.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESH%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Hebrew%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "848eef2ac16753a43694897dbb9e8f266725e7cc9da4809f367ee5b990f05dbb",
+      "role": "gloss",
+      "title": "STEPBible TBESH (Brief lexicon of Extended Strongs for Hebrew), git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes. EXCEPT the brief definitions: the header says they are based on Abridged BDB by Online Bible and 'Permission should be gained from Online Bible before these definitions are applied in any project'. We read only the number, gloss (Tyndale scholars) and morph columns, never the definitions.",
+      "use": "the Hebrew gloss and word type only (names are 'N:'); the definitions column is never read"
+    },
+    {
+      "id": "tvtms",
+      "file": "tvtms.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Versification/TVTMS%20-%20Translators%20Versification%20Traditions%20with%20Methodology%20for%20Standardisation%20for%20Eng%2BHeb%2BLat%2BGrk%2BOthers%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "c42cdfec1ae82d3e0c7e2f6a89d73bbed28ede4cf3fe18d5582626881e8d5c78",
+      "role": "versification",
+      "title": "STEPBible TVTMS (versification traditions: English, Hebrew, Latin, Greek), git 5de0a47",
+      "licence": "CC BY 4.0 (the file's header: 'Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)'; the repository README). Credit Tyndale House and STEPBible.org with a link to STEPBible.github.io/STEPBible-Data; include a note of changes.",
+      "use": "English (KJV) verse → Vulgate verse, so the tagged verses meet their Latin verses"
+    },
+    {
+      "id": "vulgate",
+      "file": "latVUC_usfm.zip",
+      "url": "https://ebible.org/Scriptures/latVUC_usfm.zip",
+      "sha256": "5d73ce3473e40b70cfcc976b967e0f259cbb031d6c0cd4f9798fbabf9f5b4e6c",
+      "role": "latin text",
+      "title": "Clementine Vulgate (1592/1598), eBible.org latVUC USFM (with the Glossa Ordinaria of Migne 1880 as footnotes, which we drop)",
+      "licence": "Public domain (eBible.org details page for latVUC: 'public domain'; copr.htm in the zip). eBible rebuilds its zips from time to time: a new sha256 means re-check, then re-pin.",
+      "use": "the Latin verses (footnotes and Glossa removed)"
+    },
+    {
+      "id": "whitaker-dictline",
+      "file": "whitaker-DICTLINE.GEN",
+      "url": "https://raw.githubusercontent.com/mk270/whitakers-words/fb7fb6f04c0c05b68d496a521d8c32abe823e57b/DICTLINE.GEN",
+      "sha256": "8f6c0fc84d12859abc863eac84ddd49b7e039503855ca34c1d44a6e78abf7569",
+      "role": "lemmatizer",
+      "title": "William Whitaker's WORDS, DICTLINE.GEN, mk270/whitakers-words git fb7fb6f",
+      "licence": "Free use: LICENCE.txt 'Permission is hereby freely given for any and all use of program and data' (William A. Whitaker, 1936-2010); credit Whitaker's WORDS.",
+      "use": "stems, part of speech, inflection class and English meanings of ~39,000 Latin words"
+    },
+    {
+      "id": "whitaker-inflects",
+      "file": "whitaker-INFLECTS.LAT",
+      "url": "https://raw.githubusercontent.com/mk270/whitakers-words/fb7fb6f04c0c05b68d496a521d8c32abe823e57b/INFLECTS.LAT",
+      "sha256": "dd0f019669719d820f690a6199286f6f54addfb06e959a7592699f8c7e6d2a9b",
+      "role": "lemmatizer",
+      "title": "William Whitaker's WORDS, INFLECTS.LAT, mk270/whitakers-words git fb7fb6f",
+      "licence": "Free use: LICENCE.txt 'Permission is hereby freely given for any and all use of program and data' (William A. Whitaker, 1936-2010); credit Whitaker's WORDS.",
+      "use": "the endings, keyed by part of speech and inflection class"
+    },
+    {
+      "id": "whitaker-uniques",
+      "file": "whitaker-UNIQUES.LAT",
+      "url": "https://raw.githubusercontent.com/mk270/whitakers-words/fb7fb6f04c0c05b68d496a521d8c32abe823e57b/UNIQUES.LAT",
+      "sha256": "ed81efca10ec23d96e992724a98538c820f489b6ea3658afb1356ce6d2f7c8e2",
+      "role": "lemmatizer",
+      "title": "William Whitaker's WORDS, UNIQUES.LAT, mk270/whitakers-words git fb7fb6f",
+      "licence": "Free use: LICENCE.txt 'Permission is hereby freely given for any and all use of program and data' (William A. Whitaker, 1936-2010); credit Whitaker's WORDS.",
+      "use": "irregular forms that are not stem + ending"
+    },
+    {
+      "id": "whitaker-licence",
+      "file": "whitaker-LICENCE.txt",
+      "url": "https://raw.githubusercontent.com/mk270/whitakers-words/fb7fb6f04c0c05b68d496a521d8c32abe823e57b/LICENCE.txt",
+      "sha256": "de533c3fb7c4a54b6d2deb5e56624947850bd2121c1de206ba5ee59b72c119a3",
+      "role": "lemmatizer",
+      "title": "William Whitaker's WORDS, LICENCE.txt, mk270/whitakers-words git fb7fb6f",
+      "licence": "Free use: LICENCE.txt 'Permission is hereby freely given for any and all use of program and data' (William A. Whitaker, 1936-2010); credit Whitaker's WORDS.",
+      "use": "the licence text, kept beside the inputs"
+    },
+    {
+      "id": "strongs-greek",
+      "file": "strongsgreek.xml",
+      "url": "https://raw.githubusercontent.com/morphgnt/strongs-dictionary-xml/dd6758b82f46b620804a8ea677d715844679eea1/strongsgreek.xml",
+      "sha256": "91474213b208a4e487d35f85c10e5c90737acc69082dad15dec5431406003545",
+      "role": "key",
+      "title": "James Strong, Dictionary of the Greek Testament (1890), 'Strong's Greek Dictionary in XML with real Greek' v1.9 by Ulrik Sandborg-Petersen, morphgnt/strongs-dictionary-xml git dd6758b",
+      "licence": "The 1890 text: public domain. The XML: CC0 1.0 (README 'License?': 'Released under the Creative Commons CC0 waiver').",
+      "use": "the G numbers (G1–G5624, 'Not Used' markers), lemma and Strong's own definition"
+    },
+    {
+      "id": "strongs-greek-readme",
+      "file": "strongs-dictionary-xml-README.md",
+      "url": "https://raw.githubusercontent.com/morphgnt/strongs-dictionary-xml/dd6758b82f46b620804a8ea677d715844679eea1/README.md",
+      "sha256": "62cbf4dd5b1a631e38fd6663e5d774c29261f1cb39c1110cd48a608a0afd2365",
+      "role": "witness",
+      "title": "morphgnt/strongs-dictionary-xml README.md, git dd6758b",
+      "licence": "CC0 1.0",
+      "use": "the record of the CC0 waiver"
+    },
+    {
+      "id": "strongs-hebrew",
+      "file": "oshb-HebrewStrong.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/21c9add13bc727d3a951361778e97e3ff7afd1ce/HebrewStrong.xml",
+      "sha256": "a628f4f89f8bdaf2483fd3faf1abc8653cc6717758dfc9f24beb7571d9bdd0c4",
+      "role": "key",
+      "title": "Open Scriptures Hebrew Bible Project, HebrewLexicon HebrewStrong.xml, openscriptures/HebrewLexicon git 21c9add",
+      "licence": "CC BY 4.0 for the OSHB files (readme.md); 'The actual text of Brown, Driver, Briggs and Strong's Hebrew dictionary remain in the public domain.' Credit the Open Scriptures Hebrew Bible Project.",
+      "use": "the H numbers (H1–H8674), lemma, language (Hebrew/Aramaic/proper name) and Strong's own definition"
+    },
+    {
+      "id": "bdb",
+      "file": "oshb-BrownDriverBriggs.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "sha256": "2b52658a4323d91674cda4090ab8b3ebddfff640f4f18143c28300e80b2c38f8",
+      "role": "gloss",
+      "title": "Open Scriptures Hebrew Bible Project, HebrewLexicon BrownDriverBriggs.xml, openscriptures/HebrewLexicon git 21c9add",
+      "licence": "CC BY 4.0 for the OSHB files (readme.md); 'The actual text of Brown, Driver, Briggs and Strong's Hebrew dictionary remain in the public domain.' Credit the Open Scriptures Hebrew Bible Project.",
+      "use": "Brown–Driver–Briggs (1906) entries, for the Hebrew gloss check"
+    },
+    {
+      "id": "bdb-index",
+      "file": "oshb-LexicalIndex.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/21c9add13bc727d3a951361778e97e3ff7afd1ce/LexicalIndex.xml",
+      "sha256": "8f7a605c58899d2f44430149c143c00903976e1e91232476677972a69e5bc85f",
+      "role": "gloss",
+      "title": "Open Scriptures Hebrew Bible Project, HebrewLexicon LexicalIndex.xml, openscriptures/HebrewLexicon git 21c9add",
+      "licence": "CC BY 4.0 for the OSHB files (readme.md); 'The actual text of Brown, Driver, Briggs and Strong's Hebrew dictionary remain in the public domain.' Credit the Open Scriptures Hebrew Bible Project.",
+      "use": "Strong's number → BDB entry"
+    },
+    {
+      "id": "oshb-readme",
+      "file": "oshb-readme.md",
+      "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/21c9add13bc727d3a951361778e97e3ff7afd1ce/readme.md",
+      "sha256": "9a129c25674387c494571c3828aa3a8eb78459c165e275c313ae26994ce8ff22",
+      "role": "witness",
+      "title": "Open Scriptures Hebrew Bible Project, HebrewLexicon readme.md, openscriptures/HebrewLexicon git 21c9add",
+      "licence": "CC BY 4.0 for the OSHB files (readme.md); 'The actual text of Brown, Driver, Briggs and Strong's Hebrew dictionary remain in the public domain.' Credit the Open Scriptures Hebrew Bible Project.",
+      "use": "the licence statement, kept beside the inputs"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# Precision sample: ls, stage variant, seed 20261113 (sample.py). Labels y / n / ? are model-labelled (an AI model, Claude Opus 5.5), not by people.
+entry	headword	pos	cls	gender	gloss	lila	lila_label	lila_pos	lila_infl	lila_gender	lila_lemma	why	label	note
+ls:Piraceus	Pīraceus	proper_noun	n2	mn	the celebrated port of Athens	lemma:141494	piraea	proper_noun	n2n			alt:pos+cls+alt piraea	y	
+ls:acutatus	ăcūtātus	adjective	a12		sharpened	hypolemma:93597	acutatus	adjective	n6		lemma:27106 acuto	hypolemma:pos+cls	y	
+ls:adoperte	ădŏpertē	adverb			covertly	hypolemma:112884	adoperte	adverb	i		lemma:87607 adoperio	hypolemma:pos	y	
+ls:auditus1	audītus	participle	a12			hypolemma:3839	auditus	adjective	n6		lemma:90641 audio	hypolemma:pos+cls+of	y	
+ls:calefactus1	călĕfactus	participle	a12			hypolemma:5332	calefactus	adjective	n6		lemma:92350 calefacio	hypolemma:pos+cls	y	
+ls:cepos	cēpŏs Aphrŏdītēs				a plant	lemma:142166	cepos	noun	n2ne	n		alt:bare+alt cepos	y	
+ls:certatus1	certātus	participle	a12			hypolemma:6302	certatus	adjective	n6		lemma:93580 certo	hypolemma:pos+cls+of	y	
+ls:circumscariphicatus	circum-scărĭphĭcātus	participle			scarified around	hypolemma:6813	circumscariphatus	adjective	n6		lemma:94229 circumscaripho	alt:pos+bare+alt circumscariphatus	y	
+ls:concinniter	concinnĭter	adverb				hypolemma:8261	concinniter	adverb	i		lemma:95519 concinnis	hypolemma:pos	y	
+ls:discernenter	discernenter	adverb			adv., with a distinction	hypolemma:114035	discernenter	adverb	i		lemma:99597 discerno	hypolemma:pos	y	
+ls:effaecatus	ef-faecātus	adjective	a12		purified from the dregs	hypolemma:13678	effaecatus	adjective	n6		lemma:100630 effico	hypolemma:pos+cls	y	
+ls:eviratus	ēvĭrātus	adjective	a12			hypolemma:14737	euiratus	adjective	n6		lemma:101644 euiro	hypolemma:pos+cls+of	y	
+ls:experiens	expĕrĭens	adjective	a3			hypolemma:15438	experiens	adjective	n71		lemma:102165 experio	hypolemma:pos+cls	y	
+ls:furtive	furtīvē	adverb				hypolemma:17614	furtiue	adverb	i		lemma:104079 furtiuus	hypolemma:pos	y	
+ls:illusus	illūsus	participle	a12			hypolemma:19492	illusus	adjective	n6		lemma:106283 illudo	hypolemma:pos+cls+of	y	
+ls:indeptus	indeptus	participle	a12			hypolemma:21468	indeptus	adjective	n6		lemma:107370 indipisco	hypolemma:pos+cls	y	
+ls:inexplorate	ĭnexplōrātē	adverb				hypolemma:21873	inexplorate	adverb	i		lemma:107569 inexploratus	hypolemma:pos	y	
+ls:iterato	ĭtĕrātō	adverb				hypolemma:24351	iterato	adverb	i		lemma:109137 itero	hypolemma:pos	y	
+ls:juge	jūge	adverb				hypolemma:24417	iuge	adverb	i		lemma:109205 iugus	hypolemma:pos	y	
+ls:malefice	mălĕfĭcē	adverb				hypolemma:26499	malefice	adverb	i		lemma:111364 maleficus	hypolemma:pos	y	
+ls:mensus1	mensus	participle	a12			hypolemma:27240	mensus	adjective	n6		lemma:112233 metio	hypolemma:pos+cls	y	
+ls:metuens	mĕtŭens	adjective				hypolemma:27268	metuens	adjective	n71		lemma:112260 metuo	hypolemma:pos	y	
+ls:modificatus	mŏdĭfĭcātus	adjective	a12			hypolemma:27556	modificatus	adjective	n6		lemma:112537 modifico	hypolemma:pos+cls	y	
+ls:oblatus	oblātus	participle	a12			hypolemma:30001	oblatus	adjective	n6		lemma:114795 offero	hypolemma:pos+cls+of	y	
+ls:oscitans	oscĭtans	adjective				hypolemma:30514	oscitans	adjective	n71		lemma:115344 oscito	hypolemma:pos+of	y	
+ls:passive2	passīvē	adverb				hypolemma:31165	passiue	adverb	i		lemma:116167 passiuus	hypolemma:pos+lila-dup hypolemma:31168	y	
+ls:paulum	paulum	adverb				hypolemma:111479	paulum	adverb	i		lemma:116294 paullus	hypolemma:pos	y	
+ls:perlibens	perlĭbens	adjective	a3			hypolemma:32326	perlibens	adjective	n71		lemma:117023 perlibet	hypolemma:pos+cls	y	
+ls:perspicaciter	perspĭcācĭter	adverb				hypolemma:32906	perspicaciter	adverb	i		lemma:117344 perspicax	hypolemma:pos	y	
+ls:pervagatus	pervăgātus	adjective	a12			hypolemma:33068	peruagatus	adjective	n6		lemma:117431 peruago	hypolemma:pos+cls	y	
+ls:porrecte	porrectē	adverb				hypolemma:112973	porrecte	adverb	i		lemma:118500 porrigo	hypolemma:pos	y	
+ls:praealte	praealtē	adverb				hypolemma:34171	praealte	adverb	i		lemma:118682 praealtus	hypolemma:pos	y	
+ls:praemetuenter	prae-mĕtŭenter	adverb				hypolemma:113192	praemetuenter	adverb	i		lemma:119020 praemetuo	hypolemma:pos	y	
+ls:praereptus	praereptus	participle	a12			hypolemma:34900	praereptus	adjective	n6		lemma:119148 praeripio	hypolemma:pos+cls+of	y	
+ls:praeteriens	praetĕrĭens	participle				hypolemma:110501	praeteriens	adjective	n71		lemma:119293 praetereo	hypolemma:pos+bare+of	y	
+ls:primo	prīmō	adverb				hypolemma:35374	preime	adverb	i		lemma:119498 primus	hypolemma:pos	y	
+ls:pronatus1	prōnātus	participle	a12			hypolemma:35784	pronatus	adjective	n6		lemma:119878 prono	hypolemma:pos+cls+of	y	
+ls:propius	prŏpĭus	adverb				hypolemma:111501	propius	adverb	i		lemma:119959 propior	hypolemma:pos	y	
+ls:quadribus	quadrĭbus					lemma:121273	quadriuius	adjective	n6i			see:bare+see quadriuius	?	Lewis & Short sends quadribus to quadrivius; whether LiLa's quadriuius adjective is that word cannot be told from the records
+ls:restitutus1	rēstĭtūtus	participle	a12			hypolemma:38717	restitutus	adjective	n6		lemma:122752 restituo	hypolemma:pos+cls+of	y	
+ls:rhetorice	rhētŏrĭcē	adverb				hypolemma:37604	rhetorice	adverb	i		lemma:121457 rhetoricus	hypolemma:pos	y	
+ls:secure	sēcūrē	adverb				hypolemma:39859	secure	adverb	i		lemma:123986 securus	hypolemma:pos	y	
+ls:sempiterne	sempĭternē	adverb				hypolemma:40323	sempiterne	adverb	i		lemma:124298 sempiternus	hypolemma:pos	y	
+ls:speculatus1	spĕcŭlātus	participle	a12			hypolemma:41375	speculatus	adjective	n6		lemma:125314 speculor	hypolemma:pos+cls+of	y	
+ls:statualis	stătŭālis	noun	n3	m	a sculptor	lemma:125605	statuarius	noun	n2	m		see:pos+cls n3≠n2+gender+see statuarius+over lemma:82140	y	
+ls:superficiens	sŭper-fĭcĭens	adjective	a3		superfluous	hypolemma:43166	superficiens	adjective	n71		lemma:126809 superficio	hypolemma:pos+cls	y	
+ls:tergiversanter	tergĭversanter	adverb				hypolemma:112999	tergiuersanter	adverb	i		lemma:127887 tergiuersor	hypolemma:pos	y	
+ls:tortuose	tortŭōsē	adverb				hypolemma:44705	tortuose	adverb	i		lemma:128467 tortuosus	hypolemma:pos	y	
+ls:tragice	trăgĭcē	adverb				hypolemma:44771	tragice	adverb	i		lemma:128532 tragicus	hypolemma:pos	y	
+ls:tuitus	tŭĭtus	participle	a12			hypolemma:45533	tuitus	adjective	n6		lemma:129187 tueor	hypolemma:pos+cls+of	y	

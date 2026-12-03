@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:andcross-studio:schema:intra-biblical-refs:1",
+  "title": "Intra-biblical references",
+  "description": "Where one Bible verse quotes, alludes to or echoes another: the NT citing the OT and later OT books citing earlier ones (decisions maintainers 33). Each link is stored once, from the citing verse to the cited verse; the reverse direction (\"cited by\") is derived by swapping. Contract: docs/data/intra-biblical-refs.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "versification", "markThreshold", "attribution", "sources", "links"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1, "description": "This file's contract version. Any change to this schema, descriptions included, bumps it." },
+    "versification": { "type": "string", "description": "The versification of every OSIS id: the KJV's (the content pack's verse keys)." },
+    "markThreshold": { "type": "number", "minimum": 0, "maximum": 1, "description": "The confidence at or above which a quotation, formula quotation or allusion becomes a mark (a rule or dotted mark beside the text); every `mark` true has confidence ≥ this." },
+    "attribution": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Credit lines every consumer shows (the app's credits, the book's sources note). OpenBible.info's is required by its CC BY licence; STEPBible's by CC BY 4.0." },
+    "sources": {
+      "type": "array",
+      "description": "The pinned inputs (pipelines/crossrefs/intra_biblical/sources.json): id, title, licence and what each was used for.",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "title", "licence", "role"],
+        "properties": { "id": { "type": "string" }, "title": { "type": "string" }, "licence": { "type": "string" }, "role": { "type": "string" } }
+      }
+    },
+    "links": {
+      "type": "array",
+      "description": "Every link, ordered by the citing verse, then the cited verse. A (from, to) pair appears once.",
+      "items": { "$ref": "#/$defs/link" }
+    }
+  },
+  "$defs": {
+    "osisVerse": { "type": "string", "pattern": "^[1-3]?[A-Z][A-Za-z]+\\.[0-9]+\\.[0-9]+(?![\\s\\S])", "description": "One verse in OSIS (`Matt.2.15`), KJV versification." },
+    "osisRange": { "type": "string", "pattern": "^[1-3]?[A-Z][A-Za-z]+\\.[0-9]+\\.[0-9]+(-[1-3]?[A-Z][A-Za-z]+\\.[0-9]+\\.[0-9]+)?(?![\\s\\S])", "description": "A verse or a range of verses in OSIS (`Isa.40.3` or `Isa.40.3-Isa.40.5`)." },
+    "span": {
+      "type": "object", "additionalProperties": false, "required": ["text", "words"],
+      "description": "The shared words in one text: the first and last word index (0-based, inclusive) in that text's own word division.",
+      "properties": {
+        "text": { "type": "string", "enum": ["grc-tagnt", "grc-lxx-brenton", "hbo-tahot", "eng-bsb"], "description": "grc-tagnt: STEPBible TAGNT, the NA text's words (type N) in order; grc-lxx-brenton: Brenton's Greek, words split on spaces and punctuation; hbo-tahot: STEPBible TAHOT word numbers − 1; eng-bsb: the BSB verse's words (letters and apostrophes) in order." },
+        "ref": { "type": ["string", "null"], "description": "For the LXX: the verse in LXX numbering (`LXX Ps.109.1`), which may differ from the cited verse's." },
+        "words": { "type": "array", "items": { "type": "integer", "minimum": 0 }, "minItems": 2, "maxItems": 2 }
+      }
+    },
+    "link": {
+      "type": "object", "additionalProperties": false,
+      "required": ["from", "to", "type", "confidence", "mark", "parallel", "sources", "votes", "evidence", "spans"],
+      "properties": {
+        "from": { "$ref": "#/$defs/osisVerse", "description": "The citing verse: the NT verse, or the later OT verse." },
+        "to": { "$ref": "#/$defs/osisRange", "description": "The cited verse (the one whose wording matched best within the range the sources gave)." },
+        "type": { "type": "string", "enum": ["quotation-formula", "quotation", "allusion", "echo"], "description": "quotation-formula: a quotation introduced as Scripture (\"it is written\", \"that it might be fulfilled\", \"as it is written in the law of Moses\"); quotation: a run of the cited wording without a formula; allusion: a few weighty words or a phrase of it; echo: shared vocabulary that the sources endorse, too faint to mark." },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1, "description": "How sure the verification pass is, from the shared wording, the formula and the sources' endorsement (pipelines/crossrefs/intra_biblical/README.md, Method). Not a probability." },
+        "mark": { "type": "boolean", "description": "True when the link is drawn beside the text: confidence ≥ markThreshold and type not echo. A quotation or formula quotation draws the solid rule; an allusion, the dotted mark. Every other link is shown only in the source sheet." },
+        "parallel": { "type": "boolean", "description": "True for synoptic OT passages (Chronicles and Samuel–Kings, Psalm 18 and 2 Samuel 22, Psalms 14 and 53, …): one account in two books, shown as a parallel rather than a citation." },
+        "sources": { "type": "array", "items": { "type": "string", "enum": ["tsk", "openbible"] }, "minItems": 1, "uniqueItems": true, "description": "Which collections proposed the link." },
+        "votes": { "type": ["integer", "null"], "description": "OpenBible.info's vote count for the pair, or null when only TSK has it." },
+        "evidence": { "type": "object", "description": "The verification pass's numbers (informative; not a contract beyond its presence): basis (lxx | hebrew | english), run (shared content words), weight (their idf), shared, english {bsb, kjv}, lxx {run, weight, ref}, textForm (lxx | mt | both | null: which text form an NT quotation follows), hebrew {run, weight, phrase}, formula, tskKeyword." },
+        "spans": {
+          "type": "object", "additionalProperties": false,
+          "description": "The words on each side, where the pass found them. citing/cited/lxx: the shared run in the original-language texts. citingEnglish/citedEnglish: the words a highlight tints in the BSB (the shared run; for a quotation widened to the quotation marks around it on the citing side, else to its clause; pipelines/crossrefs/intra_biblical/spans.py). Other translations align their own text with the same rules (the app's Core ScriptureLinkSpans).",
+          "properties": {
+            "citing": { "$ref": "#/$defs/span" },
+            "cited": { "$ref": "#/$defs/span" },
+            "lxx": { "$ref": "#/$defs/span" },
+            "citingEnglish": { "$ref": "#/$defs/span" },
+            "citedEnglish": { "$ref": "#/$defs/span" }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1119 @@
+# Council decisions for numbers the map could not settle (docs/data/strongs-latin.md). All rows of a number replace the
+# automatic decision, in order: a Lewis & Short entry (ls:<key>), a LiLa ID, or - for no Latin equivalent.
+strongs	node	decided_by	note
+G39	ls:sanctus	council codex+opus	codex: Sanctum denotes the holy place; sanctus means holy. | opus: sancta / sanctum for the holy place (Heb 9), sanctus is the rendering
+G62	-	council codex+opus	codex: Sine litteris is a periphrasis for unlettered. | opus: Act 4:13 sine litteris, a periphrasis
+G72	ls:institutio	council codex+opus	codex: Institutionem renders conduct or manner of life. | opus: 2Ti 3:10 institutionem
+G103	ls:canto	council codex+opus	codex: Canto means to sing, the verbal equivalent. | opus: cantantes (Eph 5:19, Col 3:16), cantabant canticum (Rev)
+G112	-	council codex+opus	codex: Sine Deo renders the adjective as a phrase. | opus: Eph 2:12 sine Deo, periphrasis
+G115	ls:reprobatio	council codex+opus	codex: Reprobatio and destitutio render the two occurrences in Hebrews. | opus: Heb 7:18 reprobatio; Heb 9:26 destitutionem
+G115	ls:destitutio	council codex+opus	codex: Reprobatio and destitutio render the two occurrences in Hebrews. | opus: Heb 7:18 reprobatio; Heb 9:26 destitutionem
+G120	-	council codex+opus	codex: Pusillo animo fieri is a periphrasis for discouragement. | opus: Col 3:21 pusillo animo fiant, periphrasis
+G139	ls:secta1	council codex+opus	codex: Sectam and haeresim are both used for the sect. | opus: sectae / sectam (Act 24:5, 26:5), haeresi (Act 15:5); seco is a mis-lemmatisation of secta
+G139	ls:haeresis	council codex+opus	codex: Sectam and haeresim are both used for the sect. | opus: sectae / sectam (Act 24:5, 26:5), haeresi (Act 15:5); seco is a mis-lemmatisation of secta
+G140	ls:eligo	council codex+opus	codex: Elegi renders chose in Matthew 12:18. | opus: Mat 12:18 quem elegi
+G147	-	council codex+opus	codex: Turpis lucri gratia expresses greedily as a phrase. | opus: 1Pe 5:2 turpis lucri gratia, periphrasis
+G149	ls:turpis	council codex+opus	codex: Turpis modifies lucri in Titus. | opus: turpe est (1Co 11:6, 14:35, Eph 5:12)
+G151	ls:turpitudo	council codex+opus	codex: Turpitudo renders obscenity. | opus: Eph 5:4 turpitudo
+G157	ls:causa	council codex+opus	codex: Causas denotes the charges brought against Paul. | opus: Act 25:7 multas et graves causas; objicientes renders kataferontes
+G171	ls:importune	council codex+opus	codex: Importune is the adverb in 2 Timothy 4:2. | opus: 2Ti 4:2 opportune, importune
+G177	-	council codex+opus	codex: Non velato expresses uncovered through negation. | opus: non velato / non velatam, negated periphrasis
+G186	ls:indeclinabilis	council codex+opus	codex: Indeclinabilem renders unwavering in Hebrews. | opus: Heb 10:23 indeclinabilem
+G197	ls:certe	council codex+opus	codex: Certius and diligentius render the comparative adverb. | opus: certius (Act 23:15, 23:20), diligentius (Act 18:26)
+G197	ls:diligenter	council codex+opus	codex: Certius and diligentius render the comparative adverb. | opus: certius (Act 23:15, 23:20), diligentius (Act 18:26)
+G213	ls:elatus	council codex+opus	codex: Elatos and elati render the boastful in both verses. | opus: elatos / elati (Rom 1:30, 2Ti 3:2)
+G217	ls:sal	council codex+opus	codex: Sal is the Latin noun for salt. | opus: sal in Mat 5:13 etc.; salo is a lemmatiser error
+G232	ls:piscor	council codex+opus	codex: Piscari is to fish in John 21:3. | opus: Jhn 21:3 vado piscari
+G233	ls:salio1	council codex+opus	codex: Salietur is the verb to salt, not salio to leap. | opus: salietur, to salt (salio1), not salio2 to leap
+G251	ls:sal	council codex+opus	codex: Sale is salt in Mark 9:49. | opus: Mrk 9:49 sale salietur
+G255	-	council codex+opus	codex: Non expedit expresses unprofitable as a negated verb. | opus: Heb 13:17 non expedit, negated periphrasis
+G259	ls:captio	council codex+opus	codex: Captionem means capture in 2 Peter 2:12. | opus: 2Pe 2:12 in captionem
+G273	-	council codex+opus	codex: Sine querela and culpa vacare express blamelessness as phrases. | opus: sine querela / culpa vacasset, periphrasis
+G274	-	council codex+opus	codex: Sine querela is a periphrasis for blamelessly. | opus: sine querela, periphrasis
+G276	ls:immobilis	council codex+opus	codex: Immobiles and immobilitatem render the unchangeable quality. | opus: Heb 6:18 immobiles; 6:17 immobilitatem
+G276	ls:immobilitas	council codex+opus	codex: Immobiles and immobilitatem render the unchangeable quality. | opus: Heb 6:18 immobiles; 6:17 immobilitatem
+G278	ls:stabilis	council codex+opus	codex: Stabilem describes the repentance in 2 Corinthians 7:10. | opus: 2Co 7:10 stabilem; Rom 11:29 sine poenitentia is periphrasis
+G280	ls:immensus	council codex+opus	codex: In immensum renders beyond measure. | opus: 2Co 10:13,15 in immensum
+G282	-	council codex+opus	codex: Sine matre is a periphrasis for motherless. | opus: Heb 7:3 sine matre, periphrasis
+G292	ls:vindico	council codex+opus	codex: Vindicavit renders the act of defending the wronged man. | opus: Act 7:24 vindicavit illum
+G298	ls:inviolatus	council codex+opus	codex: Inviolati renders blameless in 2 Peter 3:14. | opus: 2Pe 3:14 immaculati et inviolati (aspiloi kai amomhtoi)
+G313	ls:regenero	council codex+opus	codex: Regeneravit and renati render the two instances of rebirth. | opus: 1Pe 1:3 regeneravit; 1:23 renati
+G313	ls:renascor	council codex+opus	codex: Regeneravit and renati render the two instances of rebirth. | opus: 1Pe 1:3 regeneravit; 1:23 renati
+G314	ls:lego2	council codex+opus	codex: Legistis is the verb read. | opus: legistis, to read
+G316	ls:necessarius	council codex+opus	codex: Necessarios and necesse render necessary in the cited verses. | opus: necessarios, necessariora; Heb 8:3 necesse
+G316	ls:necesse	council codex+opus	codex: Necessarios and necesse render necessary in the cited verses. | opus: necessarios, necessariora; Heb 8:3 necesse
+G317	ls:coacte	council codex+opus	codex: Non coacte renders not under compulsion. | opus: 1Pe 5:2 non coacte renders me anankastos
+G319	ls:cognosco	council codex+opus	codex: Cognitus est renders Joseph being recognized. | opus: Act 7:13 cognitus est Joseph
+G320	ls:lectio	council codex+opus	codex: Lectionem and lectione mean reading. | opus: lectionem (Act 13:15, 2Co 3:14)
+G323	ls:ostensio	council codex+opus	codex: Ostensionis renders the public appearance. | opus: Luk 1:80 ostensionis suae
+G329	ls:resuscito	council codex+opus	codex: Resuscites renders rekindle or revive. | opus: 2Ti 1:6 ut resuscites gratiam; admoneo renders anamimnesko
+G330	ls:refloresco	council codex+opus	codex: Refloruistis renders flourishing again. | opus: Php 4:10 refloruistis
+G345	ls:discumbo	council codex+opus	codex: Discumbere, recumbere and jacere render reclining or lying. | opus: discumbentes, recumbentis; Mrk 5:40 jacens
+G345	ls:recumbo	council codex+opus	codex: Discumbere, recumbere and jacere render reclining or lying. | opus: discumbentes, recumbentis; Mrk 5:40 jacens
+G345	ls:jaceo	council codex+opus	codex: Discumbere, recumbere and jacere render reclining or lying. | opus: discumbentes, recumbentis; Mrk 5:40 jacens
+G346	ls:instauro	council codex+opus	codex: Instauratur and instaurare render the verb in both verses. | opus: instauratur, instaurare
+G361	-	council codex+opus	codex: Sine peccato expresses sinless as a phrase. | opus: sine peccato, periphrasis
+G369	-	council codex+opus	codex: Sine dubitatione expresses the adverb as a phrase. | opus: Act 10:29 sine dubitatione, periphrasis
+G392	ls:ordino	council codex+opus	codex: Ordinare narrationem renders compiling an account. | opus: Luk 1:1 conati sunt ordinare narrationem; conor renders epecheiresan
+G401	ls:confusio	council codex+opus	codex: Confusionem renders the outpouring of excess. | opus: 1Pe 4:4 in eamdem luxuriae confusionem
+G412	ls:inenarrabilis	council codex+opus	codex: Inenarrabili directly renders inexpressible. | opus: 1Pe 1:8 laetitia inenarrabili
+G413	-	council codex+opus	codex: Non deficit is a negated verb rather than an equivalent adjective. | opus: Luk 12:33 thesaurum non deficientem, negated periphrasis
+G414	ls:tolerabiliter	council codex+opus	codex: Tolerabilius and remissius render more bearable. | opus: tolerabilius erit (Mat 10:15, Luk 10:12); remissius erit (Mat 11:22,24)
+G414	ls:remisse	council codex+opus	codex: Tolerabilius and remissius render more bearable. | opus: tolerabilius erit (Mat 10:15, Luk 10:12); remissius erit (Mat 11:22,24)
+G419	ls:incomprehensibilis	council codex+opus	codex: Incomprehensibilia describes the unsearchable judgments. | opus: Rom 11:33 incomprehensibilia sunt judicia ejus
+G426	ls:torqueo	council codex+opus	codex: Torqueri and torturi render examination under torture. | opus: Act 22:24 torqueri eum; 22:29 torturi
+G441	-	council codex+opus	codex: Hominibus placentes is a phrase for people-pleasers. | opus: hominibus placentes, periphrasis
+G449	-	council codex+opus	codex: Non lotis expresses unwashed by negation. | opus: non lotis manibus, negated periphrasis
+G456	ls:reaedifico	council codex+opus	codex: Reaedificabo renders rebuilding. | opus: Act 15:16 reaedificabo (twice)
+G458	ls:iniquitas	council codex+opus	codex: Iniquitatem renders lawlessness in the cited verses. | opus: iniquitatem throughout
+G459	ls:iniquus	council codex+opus	codex: Iniquis renders the lawless people. | opus: cum iniquis reputatus est; per manus iniquorum; sine lege is periphrasis
+G466	ls:adimpleo	council codex+opus	codex: Adimpleo renders filling up. | opus: Col 1:24 adimpleo ea quae desunt
+G474	ls:confero	council codex+opus	codex: Confertis renders exchanging words. | opus: Luk 24:17 sermones quos confertis (confero, not confercio)
+G477	ls:oppositio	council codex+opus	codex: Oppositiones directly renders oppositions. | opus: 1Ti 6:20 oppositiones
+G479	ls:reinvito	council codex+opus	codex: Reinvitent means invite in return. | opus: Luk 14:12 ne forte et ipsi te reinvitent
+G480	ls:adversor	council codex+opus	codex: Adversantur and adversarii render opposing and opponents. | opus: adversarii (Luk 13:17, 21:15); adversantur, adversatur (Gal 5:17, 2Th 2:4)
+G480	ls:adversarius	council codex+opus	codex: Adversantur and adversarii render opposing and opponents. | opus: adversarii (Luk 13:17, 21:15); adversantur, adversatur (Gal 5:17, 2Th 2:4)
+G484	ls:opitulatio	council codex+opus	codex: Opitulationes renders helps; gubernationes is the following item. | opus: 1Co 12:28 curationum, opitulationes, gubernationes: opitulationes is antilempseis
+G497	ls:repugno	council codex+opus	codex: Repugnantem renders warring against. | opus: Rom 7:23 repugnantem legi mentis meae
+G503	ls:conor	council codex+opus	codex: Conari in ventum renders facing the wind. | opus: Act 27:15 non posset conari in ventum
+G505	-	council codex+opus	codex: Non ficta and sine simulatione are periphrases for genuine. | opus: non ficta / sine simulatione, negated periphrasis
+G517	ls:invisibilis	council codex+opus	codex: Invisibilia and invisibilis render invisible. | opus: invisibilia, invisibilis (Rom 1:20, Col 1:15)
+G521	-	council codex+opus	codex: Sine disciplina expresses uninstructed as a phrase. | opus: 2Ti 2:23 sine disciplina, periphrasis
+G535	ls:perficio	council codex+opus	codex: Perficere renders completing the building. | opus: Luk 14:28 si habeat ad perficiendum (eis apartismon)
+G540	-	council codex+opus	codex: Sine patre is a periphrasis for fatherless. | opus: Heb 7:3 sine patre, periphrasis
+G551	ls:intentator	council codex+opus	codex: Intentator is Jerome's rendering in James 1:13. | opus: Jas 1:13 Deus enim intentator malorum est; L&S cites this verse
+G557	ls:redargutio	council codex+opus	codex: Redargutionem renders discredit. | opus: Act 19:27 in redargutionem venire
+G563	-	council codex+opus	codex: Sine impedimento is a periphrasis for undistracted. | opus: 1Co 7:35 sine impedimento, periphrasis
+G574	ls:affluenter	council codex+opus	codex: Affluenter renders the manner of God's giving. | opus: Jas 1:5 dat omnibus affluenter
+G576	ls:descendo	council codex+opus	codex: Descendo, proveniet and continget render the distinct senses. | opus: descenderant (Luk 5:2, Jhn 21:9); continget (Luk 21:13, contingo to happen); proveniet (Php 1:19)
+G576	ls:provenio	council codex+opus	codex: Descendo, proveniet and continget render the distinct senses. | opus: descenderant (Luk 5:2, Jhn 21:9); continget (Luk 21:13, contingo to happen); proveniet (Php 1:19)
+G576	ls:contingo1	council codex+opus	codex: Descendo, proveniet and continget render the distinct senses. | opus: descenderant (Luk 5:2, Jhn 21:9); continget (Luk 21:13, contingo to happen); proveniet (Php 1:19)
+G587	ls:acceptus	council codex+opus	codex: Acceptum is the adjective meaning acceptable. | opus: 1Ti 2:3, 5:4 acceptum coram Deo
+G615	ls:occido1	council codex+opus	codex: Occidere and interficere both mean to kill. | opus: occidere (occido1 to kill, not occido2 to fall) and interficere
+G615	ls:interficio	council codex+opus	codex: Occidere and interficere both mean to kill. | opus: occidere (occido1 to kill, not occido2 to fall) and interficere
+G640	ls:confusio	council codex+opus	codex: Confusione renders perplexity in Luke 21:25. | opus: Luk 21:25 prae confusione sonitus maris (en aporia echous)
+G642	ls:desolo	council codex+opus	codex: Desolati renders being separated or bereft. | opus: 1Th 2:17 desolati a vobis
+G646	ls:discessio	council codex+opus	codex: Discessionem and discessio render apostasy. | opus: discessionem (Act 21:21), discessio (2Th 2:3)
+G653	-	council codex+opus	codex: Os opprimere is a phrase for interrogating. | opus: Luk 11:53 os ejus opprimere, periphrasis
+G655	ls:odi	council codex+opus	codex: Odientes renders hating or abhorring. | opus: Rom 12:9 odientes malum
+G656	-	council codex+opus	codex: Absque synagogis expresses exclusion as a phrase. | opus: extra synagogam / absque synagogis, periphrasis
+G664	ls:dure	council codex+opus	codex: Durius and dure render severely. | opus: 2Co 13:10 durius agam; Tit 1:13 increpa illos dure
+G674	ls:aresco	council codex+opus	codex: Arescentibus renders fainting in Luke 21:26. | opus: Luk 21:26 arescentibus hominibus prae timore
+G699	ls:placeo	council codex+opus	codex: Placere expresses being pleasing. | opus: Col 1:10 per omnia placentes
+G723	ls:aratrum	council codex+opus	codex: Aratrum is the plow in Luke 9:62. | opus: Luk 9:62 ad aratrum; arater is a rare by-form
+G724	ls:rapina1	council codex+opus	codex: Rapina means plunder, not the turnip field. | opus: rapina (Mat 23:25, Luk 11:39, Heb 10:34), robbery, not rapina2 turnip-field
+G731	ls:arcanus1	council codex+opus	codex: Arcana verba renders the inexpressible words. | opus: 2Co 12:4 arcana verba
+G738	-	council codex+opus	codex: Modo geniti expresses newborn in a phrase. | opus: 1Pe 2:2 modo geniti, periphrasis
+G763	ls:impietas	council codex+opus	codex: Impietatem renders ungodliness. | opus: impietatem throughout
+G766	ls:impudicitia	council codex+opus	codex: Impudicitiae and luxuriis render debauchery. | opus: impudicitiae (Mrk 7:22, Rom 13:13); luxuriis / luxurias (1Pe 4:3, 2Pe 2:2)
+G766	ls:luxuria	council codex+opus	codex: Impudicitiae and luxuriis render debauchery. | opus: impudicitiae (Mrk 7:22, Rom 13:13); luxuriis / luxurias (1Pe 4:3, 2Pe 2:2)
+G791	ls:elegans	council codex+opus	codex: Elegans and gratus describe Moses as fair or pleasing. | opus: Heb 11:23 elegantem infantem; Acts 7:20 gratus Deo
+G791	ls:gratus	council codex+opus	codex: Elegans and gratus describe Moses as fair or pleasing. | opus: Heb 11:23 elegantem infantem; Acts 7:20 gratus Deo
+G800	-	council codex+opus	codex: Non consentientes expresses disagreement as a phrase. | opus: Act 28:25 invicem non essent consentientes, negated periphrasis
+G802	ls:incompositus	council codex+opus	codex: Incompositos renders the adjective in Romans 1:31. | opus: Rom 1:31 insipientes, incompositos, sine affectione, absque foedere: incompositos is asynthetous
+G807	ls:turpis	council codex+opus	codex: Turpem and ambitiosa render the improper behavior. | opus: 1Co 13:5 non est ambitiosa (ouk separate); 1Co 7:36 turpem se videri
+G807	ls:ambitiosus	council codex+opus	codex: Turpem and ambitiosa render the improper behavior. | opus: 1Co 13:5 non est ambitiosa (ouk separate); 1Co 7:36 turpem se videri
+G812	ls:inquietus	council codex+opus	codex: Inquieti describes disorderly behavior in 2 Thessalonians. | opus: 2Th 3:7 non inquieti fuimus (ouk ataktesamen)
+G813	ls:inquietus	council codex+opus	codex: Inquietos renders the disorderly. | opus: 1Th 5:14 corripite inquietos
+G815	-	council codex+opus	codex: Sine liberis is a phrase for childless. | opus: sine liberis / sine filiis, periphrasis
+G841	ls:sufficientia	council codex+opus	codex: Sufficientiam and sufficientia render sufficiency. | opus: sufficientiam (2Co 9:8), cum sufficientia (1Ti 6:6)
+G848	ls:sui	council codex+opus	codex: Sui is the reflexive pronoun. | opus: reflexive se / sibi (Mat 6:34 sibi ipsi, Luk 12:17 intra se)
+G852	ls:invisibilis	council codex+opus	codex: Invisibilis renders hidden from sight. | opus: Heb 4:13 ulla creatura invisibilis
+G855	ls:evanesco	council codex+opus	codex: Evanuit renders disappearance. | opus: Luk 24:31 evanuit ex oculis eorum
+G871	ls:assimulo	council codex+opus	codex: Assimilatus means made like. | opus: Heb 7:3 assimilatus autem Filio Dei
+G902	ls:ramus	council codex+opus	codex: Ramos palmarum means branches of palms; ramus is the branch. | opus: John 12:13 τὰ βαΐα τῶν φοινίκων = ramos palmarum: ramos renders βαΐα, palmarum renders φοινίκων; palmaris (a hand's breadth) is wrong
+G939	ls:basis	council codex+opus	codex: Bases renders the feet or ankles in Acts. | opus: Act 3:7 consolidatae sunt bases ejus
+G973	ls:violentus	council codex+opus	codex: Violenti renders forceful people. | opus: Mat 11:12 violenti rapiunt illud
+G976	ls:liber4	council codex+opus	codex: Libro means book. | opus: in libro Moysi etc.; libro is a mis-lemmatisation of liber
+G977	ls:manduco1	council codex+opus	codex: Manducaverant renders eating. | opus: Jhn 6:13 his qui manducaverant
+G985	ls:germino	council codex+opus	codex: Crevisset herba describes the sprouting growth; germino and frondeo render budding. | opus: Mark 4:27 germinet; Heb 9:4 fronduerat; Matt 13:26 crevisset herba (cresco; lemmatised as cerno); Jas 5:18 paraphrased dedit fructum
+G985	ls:cresco	council codex+opus	codex: Crevisset herba describes the sprouting growth; germino and frondeo render budding. | opus: Mark 4:27 germinet; Heb 9:4 fronduerat; Matt 13:26 crevisset herba (cresco; lemmatised as cerno); Jas 5:18 paraphrased dedit fructum
+G985	ls:frondeo	council codex+opus	codex: Crevisset herba describes the sprouting growth; germino and frondeo render budding. | opus: Mark 4:27 germinet; Heb 9:4 fronduerat; Matt 13:26 crevisset herba (cresco; lemmatised as cerno); Jas 5:18 paraphrased dedit fructum
+G992	ls:mitto	council codex+opus	codex: Mitti renders being put. | opus: Luk 5:38 in utres novos mittendum est
+G1022	-	council codex+opus	codex: Patienter agit is a phrase, not a noun for slowness. | opus: 2Pe 3:9 sicut quidam existimant: bradytes left untranslated
+G1032	ls:emano	council codex+opus	codex: Emanat renders water flowing out. | opus: Jas 3:11 fons emanat
+G1037	ls:profundus	council codex+opus	codex: In profundo maris means in the deep sea. | opus: 2Co 11:25 in profundo maris (profundum, subst.)
+G1044	ls:cancer1	council codex+opus	codex: Cancer denotes the spreading disease. | opus: 2Ti 2:17 ut cancer serpit: the disease sense of cancer1, not cancer2 lattice
+G1049	-	council codex+opus	codex: Gazophylacium has no corresponding L&S entry located. | opus: gazophylacium has no L&S entry
+G1069	ls:vicinus	council codex+opus	codex: Vicinas means female neighbors. | opus: vicinos, vicinas (Luk 14:12, 15:6, 9)
+G1109	ls:sciens	council codex+opus	codex: Sciens renders knowledgeable. | opus: Act 26:3 maxime te sciente omnia
+G1113	ls:murmurator	council codex+opus	codex: Murmuratores are murmurers. | opus: Jude 16 murmuratores querulosi
+G1157	ls:faenerator	council codex+opus	codex: Foeneratori is the moneylender. | opus: Luk 7:41 cuidam foeneratori
+G1159	ls:erogo	council codex+opus	codex: Erogaverat, consummasset, insumatis, and impendam express spending or consuming. | opus: Acts 21:24 impende, 2Co 12:15 impendam; Mark 5:26 erogaverat; Jas 4:3 insumatis; Luke 15:14 consummasset
+G1159	ls:consummo	council codex+opus	codex: Erogaverat, consummasset, insumatis, and impendam express spending or consuming. | opus: Acts 21:24 impende, 2Co 12:15 impendam; Mark 5:26 erogaverat; Jas 4:3 insumatis; Luke 15:14 consummasset
+G1159	ls:insumo	council codex+opus	codex: Erogaverat, consummasset, insumatis, and impendam express spending or consuming. | opus: Acts 21:24 impende, 2Co 12:15 impendam; Mark 5:26 erogaverat; Jas 4:3 insumatis; Luke 15:14 consummasset
+G1159	ls:impendo	council codex+opus	codex: Erogaverat, consummasset, insumatis, and impendam express spending or consuming. | opus: Acts 21:24 impende, 2Co 12:15 impendam; Mark 5:26 erogaverat; Jas 4:3 insumatis; Luke 15:14 consummasset
+G1170	ls:quidam	council codex+opus	codex: Quidam means a certain person. | opus: Mat 26:18 ad quemdam
+G1174	ls:superstitiosus	council codex+opus	codex: Superstitiosiores renders more religious. | opus: Act 17:22 quasi superstitiosiores
+G1180	ls:quattuordecim	council codex+opus	codex: Quatuordecim renders fourteen. | opus: quatuordecim throughout
+G1182	ls:decimus1	council codex+opus	codex: Decima is the ordinal tenth. | opus: hora quasi decima (Jhn 1:39), decima pars (Rev 11:13), decimum (Rev 21:20)
+G1187	ls:lancearius	council codex+opus	codex: Lancearios renders the soldiers in Acts 23:23. | opus: Act 23:23 lancearios ducentos
+G1190	-	council codex+opus	codex: Derbeus is an inhabitant designation, not an L&S entry for the place. | opus: Derbeus has no L&S entry (only the city Derbe)
+G1205	ls:venio	council codex+opus	codex: Venite is the imperative come. | opus: venite (Mat 25:34, 28:6); veneo is a mis-lemmatisation
+G1213	ls:significo	council codex+opus	codex: Significatum, declarabit and manifestavit render making clear. | opus: significatum est (1Co 1:11), significante (Heb 9:8); declarabit (1Co 3:13); manifestavit (Col 1:8)
+G1213	ls:declaro	council codex+opus	codex: Significatum, declarabit and manifestavit render making clear. | opus: significatum est (1Co 1:11), significante (Heb 9:8); declarabit (1Co 3:13); manifestavit (Col 1:8)
+G1213	ls:manifesto2	council codex+opus	codex: Significatum, declarabit and manifestavit render making clear. | opus: significatum est (1Co 1:11), significante (Heb 9:8); declarabit (1Co 3:13); manifestavit (Col 1:8)
+G1277	ls:navigo	council codex+opus	codex: Navigantes renders sailing across the sea. | opus: Act 27:5 pelagus Ciliciae navigantes
+G1331	ls:inquiro	council codex+opus	codex: Inquirentes renders seeking out the house. | opus: Act 10:17 inquirentes domum Simonis
+G1332	ls:bimatus	council codex+opus	codex: Bimatus means two years old. | opus: Mat 2:16 a bimatu et infra
+G1338	ls:pertingo	council codex+opus	codex: Pertingens renders penetrating. | opus: Heb 4:12 pertingens usque ad divisionem
+G1341	-	council codex+opus	codex: The compound idea righteous judgment is expressed by a phrase, not judicium alone. | opus: Rom 2:5 δικαιοκρισίας = justi judicii, a periphrasis; judicium alone renders only the -κρισία half
+G1356	-	council codex+opus	codex: Jovis proles paraphrases what fell from heaven. | opus: Act 19:35 Jovisque prolis, periphrasis
+G1364	ls:bis	council codex+opus	codex: Bis is twice. | opus: bis (Mrk 14:30, Luk 18:12, Php 4:16, Jude 12)
+G1368	ls:excolo2	council codex+opus	codex: Excolantes means straining out. | opus: Mat 23:24 excolantes culicem, to strain out (excolo2)
+G1373	ls:sitis	council codex+opus	codex: Siti is the noun thirst. | opus: 2Co 11:27 in fame et siti
+G1412	ls:conforto	council codex+opus	codex: Confortati and convaluerunt render strengthening. | opus: Col 1:11 confortati; Heb 11:34 convaluerunt
+G1412	ls:convalesco	council codex+opus	codex: Confortati and convaluerunt render strengthening. | opus: Col 1:11 confortati; Heb 11:34 convaluerunt
+G1419	ls:importabilis	council codex+opus	codex: Importabilia means impossible to carry. | opus: Mat 23:4 onera gravia et importabilia
+G1421	ls:ininterpretabilis	council codex+opus	codex: Ininterpretabilis renders hard to interpret. | opus: Heb 5:11 ininterpretabilis ad dicendum
+G1429	-	council codex+opus	codex: Duodecim tribus is a phrase for the twelve tribes. | opus: Act 26:7 duodecim tribus nostrae, two-word periphrasis
+G1442	ls:septimus	council codex+opus	codex: Septima is the seventh. | opus: die septima (Heb 4:4), septimi angeli (Rev 10:7); septem is a mis-lemmatisation
+G1461	ls:insero1	council codex+opus	codex: Insertus renders grafting in. | opus: insertus es, inserar (Rom 11): to ingraft (insero1)
+G1467	ls:abstineo	council codex+opus	codex: Se abstinet and se continent render self-control. | opus: 1Co 7:9 si non se continent; 1Co 9:25 ab omnibus se abstinet
+G1467	ls:contineo	council codex+opus	codex: Se abstinet and se continent render self-control. | opus: 1Co 7:9 si non se continent; 1Co 9:25 ab omnibus se abstinet
+G1530	ls:introgredior	council codex+opus	codex: Ingressus renders entering in Acts 16:29. | opus: Act 16:29 introgressus est
+G1541	-	council codex+opus	codex: Centum annorum expresses age as a phrase. | opus: Rom 4:19 cum fere centum esset annorum, periphrasis
+G1547	-	council codex+opus	codex: Matrimonio jungere expresses giving in marriage as a phrase. | opus: 1Co 7:38 matrimonio jungit, periphrasis
+G1560	ls:trado	council codex+opus	codex: Traditus renders handed over. | opus: Act 2:23 praescientia Dei traditum
+G1569	ls:stupeo	council codex+opus	codex: Stupentes renders astonished. | opus: Act 3:11 cucurrit omnis populus ad eos stupentes
+G1585	ls:obliviscor	council codex+opus	codex: Obliti estis renders forgetting. | opus: Heb 12:5 obliti estis consolationis (oblitus from obliviscor)
+G1619	ls:attente	council codex+opus	codex: Attentius renders fervently. | opus: 1Pe 1:22 diligite attentius; Act 12:5 sine intermissione is periphrasis
+G1623	ls:sextus1	council codex+opus	codex: Sextam is the sixth hour. | opus: sexta hora (Mat 27:45), sextam (Mat 20:5); sex is a mis-lemmatisation
+G1644	ls:levitas1	council codex+opus	codex: Levitate denotes lightness of mind. | opus: 2Co 1:17 numquid levitate usus sum (fickleness, levitas1)
+G1669	-	council codex+opus	codex: Ulceribus plenus expresses being covered with sores as a phrase. | opus: Luk 16:20 ulceribus plenus, periphrasis
+G1682	-	council codex+opus	codex: Eloi is retained untranslated and has no L&S entry. | opus: Eloi, Aramaic transliteration with no L&S entry
+G1688	ls:transpono	council codex+opus	codex: Transposuit renders putting aboard. | opus: Act 27:6 transposuit nos in eam
+G1699	ls:meus	council codex+opus	codex: Meus is the possessive mine. | opus: sermo meus etc.
+G1700	ls:ego	council codex+opus	codex: Me is the first-person pronoun. | opus: me, mihi, mei; mingo is a lemmatiser error for me
+G1712	ls:negotiatio	council codex+opus	codex: Negotiationis means trade. | opus: Jhn 2:16 domum negotiationis
+G1730	ls:exemplum	council codex+opus	codex: Exemplum renders evidence or indication of judgment. | opus: 2Th 1:5 in exemplum justi judicii Dei
+G1734	ls:undecimus	council codex+opus	codex: Undecimam is the eleventh hour. | opus: circa undecimam horam (Mat 20:6, 9)
+G1737	ls:induo	council codex+opus	codex: Induo renders putting on clothing. | opus: Mrk 15:17 induunt eum purpura; Luk 16:19 induebatur purpura
+G1740	ls:glorifico	council codex+opus	codex: Glorificari and clarificetur render being glorified. | opus: 2Th 1:10 glorificari; 2Th 1:12 clarificetur (admirabilis renders θαυμασθῆναι)
+G1740	ls:clarifico	council codex+opus	codex: Glorificari and clarificetur render being glorified. | opus: 2Th 1:10 glorificari; 2Th 1:12 clarificetur (admirabilis renders θαυμασθῆναι)
+G1748	ls:insidior	council codex+opus	codex: Insidiantes means lying in wait. | opus: insidiantes (Luk 11:54), insidiantur (Act 23:21)
+G1751	ls:supersum	council codex+opus	codex: Superest renders what remains within. | opus: Luk 11:41 quod superest, date eleemosynam (ta enonta)
+G1763	ls:annus	council codex+opus	codex: Anni is year. | opus: anni illius etc.; annus, not anus2
+G1765	ls:conforto	council codex+opus	codex: Confortatus and confortans render strengthening. | opus: confortans (Luk 22:43), confortatus est (Act 9:19)
+G1771	ls:intentio	council codex+opus	codex: Intentio and cogitatione render intent and thought. | opus: Heb 4:12 intentionum cordis; 1Pe 4:1 eadem cogitatione armamini
+G1771	ls:cogitatio	council codex+opus	codex: Intentio and cogitatione render intent and thought. | opus: Heb 4:12 intentionum cordis; 1Pe 4:1 eadem cogitatione armamini
+G1786	-	council codex+opus	codex: Qui loci illius erant describes local residents as a phrase. | opus: Act 21:12 qui loci illius erant, periphrasis
+G1792	ls:affluo	council codex+opus	codex: Deliciis affluentes renders reveling. | opus: 2Pe 2:13 deliciis affluentes (entryphontes)
+G1793	ls:interpello	council codex+opus	codex: Interpellavit and postulat render making appeal. | opus: interpellavit / interpellat (Act 25:24, Rom 8:34); postulat pro sanctis (Rom 8:27)
+G1793	ls:postulo	council codex+opus	codex: Interpellavit and postulat render making appeal. | opus: interpellavit / interpellat (Act 25:24, Rom 8:34); postulat pro sanctis (Rom 8:27)
+G1795	ls:deformo1	council codex+opus	codex: Deformata describes letters inscribed in stone. | opus: 2Co 3:7 litteris deformata in lapidibus: deformo1 to form, delineate
+G1820	ls:destituo	council codex+opus	codex: Destituimur and taederet express being at a loss. | opus: 2Co 4:8 non destituimur; 2Co 1:8 ita ut taederet nos etiam vivere
+G1820	ls:taedet	council codex+opus	codex: Destituimur and taederet express being at a loss. | opus: 2Co 4:8 non destituimur; 2Co 1:8 ita ut taederet nos etiam vivere
+G1837	ls:diffamo	council codex+opus	codex: Diffamatus renders spreading abroad. | opus: 1Th 1:8 diffamatus est sermo Domini
+G1842	ls:extermino	council codex+opus	codex: Exterminabitur renders being rooted out. | opus: Act 3:23 exterminabitur de plebe
+G1864	ls:supercerto	council codex+opus	codex: Supercertari renders contending for the faith. | opus: Jude 3 deprecans supercertari: supercertari is epagonizesthai, deprecans is parakalon
+G1876	ls:necessarius	council codex+opus	codex: Necessaria renders the necessary things. | opus: Act 15:28 quam haec necessaria
+G1878	-	council codex+opus	codex: In memoriam reducere expresses reminding as a phrase. | opus: Rom 15:15 in memoriam vos reducens, periphrasis
+G1902	ls:superinduo	council codex+opus	codex: Superindui and supervestiri mean clothing over. | opus: 2Co 5:2 superindui; 5:4 supervestiri
+G1902	ls:supervestio	council codex+opus	codex: Superindui and supervestiri mean clothing over. | opus: 2Co 5:2 superindui; 5:4 supervestiri
+G1928	ls:superordino	council codex+opus	codex: Superordinat means adding a provision. | opus: Gal 3:15 nemo spernit aut superordinat
+G1931	ls:occido2	council codex+opus	codex: Occidere describes the sun setting. | opus: Eph 4:26 sol non occidat super iracundiam: occido2 to fall, set
+G1935	-	council codex+opus	codex: Morti destinatos is a phrase for condemned to death. | opus: 1Co 4:9 tamquam morti destinatos, periphrasis
+G1975	ls:propero	council codex+opus	codex: Properarent renders coming quickly. | opus: Luk 8:4 de civitatibus properarent ad eum
+G1993	ls:redarguo	council codex+opus	codex: Redargui renders rebuking those who must be silenced. | opus: Tit 1:11 quos oportet redargui
+G2000	-	council codex+opus	codex: Non tuta expresses dangerous through negation. | opus: Act 27:9 cum jam non esset tuta navigatio, negated periphrasis
+G2006	ls:necessarius	council codex+opus	codex: Necessaria renders bodily necessities. | opus: Jas 2:16 quae necessaria sunt corpori
+G2009	ls:objurgatio	council codex+opus	codex: Objurgatio renders the punishment or rebuke. | opus: 2Co 2:6 objurgatio haec
+G2024	-	council codex+opus	codex: Subministratio is the rendering but no L&S entry was located. | opus: subministratio (Eph 4:16, Php 1:19) has no L&S entry
+G2027	ls:impingo	council codex+opus	codex: Impegerunt navem renders running the ship aground. | opus: Act 27:41 impegerunt navem; dithalassus renders dithalasson
+G2028	ls:cognomino	council codex+opus	codex: Cognominaris renders being named. | opus: Rom 2:17 si tu Judaeus cognominaris
+G2057	-	council codex+opus	codex: Hermas is a distinct personal name; Hermes is a different name. | opus: Rom 16:14 Hermam; L&S Hermes/Herma is a Hermes pillar, not this person
+G2071	ls:sum1	council codex+opus	codex: Ero is the future of sum. | opus: future of eimi: ero, eris; aero is a lemmatiser error
+G2079	ls:extremus	council codex+opus	codex: In extremis expresses the extreme condition. | opus: Mrk 5:23 filia mea in extremis est
+G2084	-	council codex+opus	codex: The Latin renders another language through a phrase. | opus: 1Co 14:21 in aliis linguis, periphrasis
+G2094	ls:annus	council codex+opus	codex: Annis means years. | opus: annis duodecim etc.; annus, not anus2
+G2101	ls:beneplaceo	council codex+opus	codex: Beneplacitum and placentem render pleasing. | opus: Deo placentem (Rom 12:1), placet Deo (Rom 14:18); beneplacitum Deo (Eph 5:10)
+G2101	ls:placeo	council codex+opus	codex: Beneplacitum and placentem render pleasing. | opus: Deo placentem (Rom 12:1), placet Deo (Rom 14:18); beneplacitum Deo (Eph 5:10)
+G2102	ls:placeo	council codex+opus	codex: Placere expresses being acceptable. | opus: Heb 12:28 serviamus placentes Deo
+G2110	ls:beneficus	council codex+opus	codex: Benefici renders benefactors. | opus: Luk 22:25 benefici vocantur
+G2113	-	council codex+opus	codex: Recto cursu venimus is a phrase for sailing straight. | opus: recto cursu venimus, periphrasis
+G2115	ls:animaequus	council codex+opus	codex: Animaequiores renders more encouraged. | opus: Act 27:36 animaequiores autem facti omnes
+G2118	ls:aequitas	council codex+opus	codex: Aequitas renders righteousness. | opus: Heb 1:8 virga aequitatis
+G2124	ls:reverentia	council codex+opus	codex: Reverentia directly renders reverence. | opus: Heb 5:7 pro sua reverentia; Heb 12:28 cum metu et reverentia
+G2134	ls:castro	council codex+opus	codex: Castrare renders making a eunuch. | opus: Mat 19:12 qui seipsos castraverunt; eunuchi facti sunt is periphrasis
+G2138	ls:suadibilis	council codex+opus	codex: Suadibilis means open to persuasion. | opus: Jas 3:17 modesta, suadibilis
+G2142	ls:acquisitio	council codex+opus	codex: Acquisitio renders the profit obtained. | opus: Act 19:25 de hoc artificio est nobis acquisitio: artificio is ergasias, acquisitio is euporia
+G2146	ls:placeo	council codex+opus	codex: Placere in carne renders making a good impression. | opus: Gal 6:12 qui volunt placere in carne
+G2157	ls:honestas	council codex+opus	codex: Honestatem renders propriety. | opus: 1Co 12:23 abundantiorem honestatem habent
+G2231	ls:imperium	council codex+opus	codex: Imperii denotes the reign of Tiberius. | opus: Luk 3:1 anno quintodecimo imperii Tiberii
+G2241	-	council codex+opus	codex: Eli is retained without an L&S entry. | opus: Eli, Hebrew transliteration with no L&S entry
+G2252	ls:sum1	council codex+opus	codex: Eram is the imperfect of sum. | opus: eram (Mat 25:35-36); era is a lemmatiser error
+G2281	ls:mare	council codex+opus	codex: Maris is sea. | opus: mare, maris throughout; mas is a lemmatiser error
+G2306	ls:sulfureus	council codex+opus	codex: Sulphureas means sulfurous. | opus: Rev 9:17 loricas sulphureas
+G2308	ls:voluntas	council codex+opus	codex: Voluntas means will. | opus: Heb 2:4 secundum suam voluntatem
+G2315	-	council codex+opus	codex: Divinitus inspirata expresses God-breathed as a phrase; neither component alone conveys it. | opus: 2Ti 3:16 divinitus inspirata is a periphrasis; neither divinitus nor inspiro alone renders θεόπνευστος (brief: no periphrasis components)
+G2339	ls:captio	council codex+opus	codex: Captionem renders the trap. | opus: Rom 11:9 in captionem
+G2402	ls:sudor	council codex+opus	codex: Sudor is sweat. | opus: Luk 22:44 factus est sudor ejus
+G2426	ls:sufficientia	council codex+opus	codex: Sufficientia renders sufficiency. | opus: 2Co 3:5 sufficientia nostra ex Deo est
+G2465	-	council codex+opus	codex: Aequales angelis is a phrase for like angels. | opus: Luk 20:36 aequales angelis, periphrasis
+G2468	ls:sum1	council codex+opus	codex: Esto and eris are forms of sum. | opus: imperative esto (Mat 2:13), Luk 19:17 esto / eris
+G2473	ls:unanimis	council codex+opus	codex: Unanimem means like-minded. | opus: Php 2:20 neminem habeo tam unanimem
+G2477	ls:video	council codex+opus	codex: Videre renders visiting Peter. | opus: Gal 1:18 veni Jerosolymam videre Petrum
+G2505	ls:sicut	council codex+opus	codex: Sicut means just as. | opus: Mat 27:10 sicut constituit mihi Dominus
+G2543	ls:quidem	council codex+opus	codex: Et quidem renders the connective in Hebrews. | opus: Act 14:16 et quidem non sine testimonio; Heb 4:3 et quidem operibus
+G2561	ls:afflictio	council codex+opus	codex: Afflictionem renders oppression. | opus: Act 7:34 vidi afflictionem populi mei
+G2629	ls:concido2	council codex+opus	codex: Concidens means cutting himself. | opus: Mrk 5:5 concidens se lapidibus: concido2 to cut up
+G2635	ls:detraho	council codex+opus	codex: Detrahere and detrectant render speaking against. | opus: nolite detrahere (Jas 4:11), detrahunt (1Pe 3:16); detrectant (1Pe 2:12)
+G2635	ls:detrecto	council codex+opus	codex: Detrahere and detrectant render speaking against. | opus: nolite detrahere (Jas 4:11), detrahunt (1Pe 3:16); detrectant (1Pe 2:12)
+G2648	ls:considero	council codex+opus	codex: Considerate is the imperative of considero, consider. | opus: Matt 6:28 Considerate: the verb considero, not the participle consideratus
+G2653	ls:detestor	council codex+opus	codex: Detestari renders cursing. | opus: Mat 26:74 coepit detestari
+G2696	ls:signo	council codex+opus	codex: Signo renders sealing. | opus: Rev 5:1 signatum sigillis septem
+G2734	ls:speculor	council codex+opus	codex: Speculantes renders beholding or reflecting. | opus: 2Co 3:18 gloriam Domini speculantes
+G2749	ls:pono	council codex+opus	codex: Positus and posita are forms of pono. | opus: positus erat, positum, posita (Mat 28:6, Luk 2:12, Mat 5:14); positus2 (noun) is the wrong entry
+G2750	ls:instita	council codex+opus	codex: Institis denotes the burial wrappings. | opus: Jhn 11:44 ligatus pedes et manus institis
+G2753	ls:jubeo	council codex+opus	codex: Jussit and jubes render ordering. | opus: jussit, jubes throughout
+G2773	ls:nummularius	council codex+opus	codex: Numularios means moneychangers. | opus: Jhn 2:14 numularios sedentes
+G2808	ls:claudo1	council codex+opus	codex: Clauditis means you shut. | opus: clauditis (Mat 23:13), claudit (Rev 3:7), clausum est
+G2818	ls:heres	council codex+opus	codex: Heres and heredes mean heir and heirs. | opus: haeres, haeredes throughout; haereo is a lemmatiser error
+G2837	ls:dormio	council codex+opus	codex: Dormiunt and obdormivit render sleeping. | opus: dormiunt (1Co 11:30), dormierunt; obdormivit in Domino (Act 7:60)
+G2837	ls:obdormio	council codex+opus	codex: Dormiunt and obdormivit render sleeping. | opus: dormiunt (1Co 11:30), dormierunt; obdormivit in Domino (Act 7:60)
+G2855	ls:nummularius	council codex+opus	codex: Numulariorum means moneychangers. | opus: mensas numulariorum (Mat 21:12, Mrk 11:15)
+G2884	-	council codex+opus	codex: Coros is a measure; corus is the northwest wind. | opus: Luk 16:7 centum coros: L&S has only corus = caurus (the wind), no entry for the Hebrew measure
+G2901	ls:conforto	council codex+opus	codex: Confortabatur and corroborari render strengthening. | opus: confortabatur (Luk 1:80, 2:40); virtute corroborari (Eph 3:16)
+G2901	ls:corroboro	council codex+opus	codex: Confortabatur and corroborari render strengthening. | opus: confortabatur (Luk 1:80, 2:40); virtute corroborari (Eph 3:16)
+G2943	ls:circuitus2	council codex+opus	codex: In circuitu means around the throne. | opus: in circuitu sedis (Rev 4:3-4, 8)
+G2982	-	council codex+opus	codex: Ut quid is a phrase translating lamma. | opus: lamma, Aramaic transliteration with no L&S entry
+G2991	ls:excido2	council codex+opus	codex: Exciso means cut out of rock. | opus: Luk 23:53 in monumento exciso: excido2 to hew out
+G3072	-	council codex+opus	codex: Lycaonice is not represented by an L&S entry located. | opus: lycaonice has no L&S entry
+G3112	ls:longe	council codex+opus	codex: Longe means far away. | opus: longe esset (Luk 15:20), non es longe (Mrk 12:34), qui longe sunt (Act 2:39); longus (Mat 23:14) renders makra
+G3118	ls:longaevus	council codex+opus	codex: Longaevus means long-lived. | opus: Eph 6:3 sis longaevus super terram
+G3134	-	council codex+opus	codex: Maran Atha is retained untranslated. | opus: Maran Atha, Aramaic transliteration with no L&S entry
+G3144	ls:testis1	council codex+opus	codex: Testium means witnesses. | opus: testes, testium throughout; testis1 a witness, not testis2
+G3154	ls:evanesco	council codex+opus	codex: Evanuerunt renders becoming futile. | opus: Rom 1:21 evanuerunt in cogitationibus suis
+G3165	ls:ego	council codex+opus	codex: Me is the first-person pronoun. | opus: me throughout; mingo is a lemmatiser error for me
+G3202	ls:querulosus	council codex+opus	codex: Querulosi means complaining. | opus: Jude 16 murmuratores querulosi
+G3322	ls:medio	council codex+opus	codex: Mediante describes the middle of the feast. | opus: Jhn 7:14 die festo mediante
+G3329	ls:circumfero	council codex+opus	codex: Circumferimus renders turning about. | opus: Jas 3:3-4 circumferimus, circumferuntur
+G3349	-	council codex+opus	codex: In sublime tolli is a figurative phrase for being unsettled. | opus: Luke 12:29 μὴ μετεωρίζεσθε = nolite in sublime tolli, a periphrasis; sublime alone is only a component
+G3359	ls:frons2	council codex+opus	codex: Frontibus means foreheads, not foliage. | opus: in frontibus (Rev 7:3, 9:4): frons2 forehead, not frons1 leafy branch
+G3370	ls:Medi	council codex+opus	codex: Medi names the Medes; Parthi are a different people. | opus: Acts 2:9 Medi; L&S Medi (Parthus3 is an Illyrian city)
+G3374	ls:melota	council codex+opus	codex: Melotis means sheepskins. | opus: Heb 11:37 circuierunt in melotis
+G3380	ls:nondum	council codex+opus	codex: Nondum means not yet. | opus: Rom 9:11 cum nondum nati fuissent; Heb 9:8 nondum propalatam
+G3440	ls:solum2	council codex+opus	codex: Solum and tantum express only. | opus: Php 1:29 non solum; Matt 10:42 aquæ frigidæ tantum
+G3440	ls:tantum	council codex+opus	codex: Solum and tantum express only. | opus: Php 1:29 non solum; Matt 10:42 aquæ frigidæ tantum
+G3453	ls:instituo	council codex+opus	codex: Institutus sum renders being instructed. | opus: Php 4:12 ubique et in omnibus institutus sum
+G3464	ls:unguentum	council codex+opus	codex: Unguenta means ointments. | opus: unguentum (Mat 26:7, Mrk 14:3, Luk 7:37), unguenta (Luk 23:56)
+G3479	-	council codex+opus	codex: The place name Nazareth has no matching entry established. | opus: Nazarenus has no L&S entry (only Nazareth and Nazaraeus, a Nazarite)
+G3491	ls:navis	council codex+opus	codex: Navem means ship. | opus: Act 27:41 impegerunt navem
+G3502	ls:pullus1	council codex+opus	codex: Pullus denotes a young bird. | opus: Luk 2:24 duos pullos columbarum
+G3515	ls:parvulus	council codex+opus	codex: Parvulus renders the childlike person. | opus: 1Co 14:20 malitia parvuli estote
+G3549	ls:sancio	council codex+opus	codex: Sancitum describes the covenant enacted. | opus: Heb 8:6 sancitum est; Heb 7:11 legem accepit is periphrasis
+G3566	ls:sponsus2	council codex+opus	codex: Sponso means bridegroom. | opus: sponso (Mat 25:1, 5), sponsus throughout: the bridegroom
+G3574	-	council codex+opus	codex: No single Latin word renders the compound night and day. | opus: 2Co 11:25 νυχθήμερον = nocte et die, a periphrasis; nox alone is only a component
+G3632	ls:vinolentia	council codex+opus	codex: Vinolentiis renders drunkenness. | opus: 1Pe 4:3 in luxuriis, desideriis, vinolentiis: vinolentiis is oinophlygiais
+G3635	ls:pigritor	council codex+opus	codex: Pigriteris means delay or be slow. | opus: Act 9:38 ne pigriteris venire ad nos
+G3657	ls:colloquium	council codex+opus	codex: Colloquia renders companionship or conversations. | opus: 1Co 15:33 corrumpunt mores bonos colloquia mala
+G3677	ls:somnus	council codex+opus	codex: In somnis renders in a dream. | opus: in somnis (Mat 1:20, 2:12), abl. pl. of somnus
+G3702	ls:assus	council codex+opus	codex: Assum means roasted. | opus: Luk 24:42 partem piscis assi
+G3706	ls:aspectus2	council codex+opus	codex: Aspectui and visioni render appearance in Revelation. | opus: Acts 2:17 visiones, Rev 9:17 in visione, Rev 4:3 aspectui / visioni
+G3706	ls:visio	council codex+opus	codex: Aspectui and visioni render appearance in Revelation. | opus: Acts 2:17 visiones, Rev 9:17 in visione, Rev 4:3 aspectui / visioni
+G3712	ls:passus3	council codex+opus	codex: Passus renders fathoms as a measure. | opus: Act 27:28 invenerunt passus viginti
+G3718	-	council codex+opus	codex: Recte tractantem expresses the idea as a phrase. | opus: 2Ti 2:15 recte tractantem, periphrasis
+G3747	ls:os2	council codex+opus	codex: Ossibus means bones. | opus: de ossibus ejus (Eph 5:30, Heb 11:22): os2 bone, not os1 mouth
+G3758	ls:vah	council codex+opus	codex: Vah is the exclamation. | opus: Mrk 15:29 Vah! qui destruis templum
+G3770	ls:caelestis	council codex+opus	codex: Caelestis means heavenly. | opus: Pater vester caelestis (Mat 6:14), militiae caelestis (Luk 2:13), caelestis visionis (Act 26:19)
+G3775	ls:auris	council codex+opus	codex: Aures and aure mean ears. | opus: aures, aure throughout; auro is a lemmatiser error
+G3797	ls:serotinus	council codex+opus	codex: Serotinum renders late rain. | opus: Jas 5:7 temporaneum et serotinum
+G3810	ls:eruditor	council codex+opus	codex: Eruditorem and eruditores mean instructors. | opus: eruditorem (Rom 2:20), eruditores (Heb 12:9)
+G3830	ls:stabularius	council codex+opus	codex: Stabulario means innkeeper. | opus: Luk 10:35 dedit stabulario
+G3846	ls:applico	council codex+opus	codex: Applicuimus renders arriving at Samos. | opus: Act 20:15 alia applicuimus Samum
+G3855	ls:transeo	council codex+opus	codex: Transiret and praeteriens render passing by. | opus: cum transiret (Mat 9:9); praeteriens (Mrk 1:16), praeterit figura hujus mundi (1Co 7:31)
+G3855	ls:praetereo	council codex+opus	codex: Transiret and praeteriens render passing by. | opus: cum transiret (Mat 9:9); praeteriens (Mrk 1:16), praeterit figura hujus mundi (1Co 7:31)
+G3892	ls:vesania	council codex+opus	codex: Vesaniae renders the prophet's wrongdoing. | opus: 2Pe 2:16 correptionem habuit suae vesaniae (idias paranomias)
+G3901	ls:pereffluo	council codex+opus	codex: Pereffluamus renders drifting away. | opus: Heb 2:1 ne forte pereffluamus
+G3913	ls:insipientia	council codex+opus	codex: Insipientiam renders the prophet's madness. | opus: 2Pe 2:16 prohibuit prophetae insipientiam
+G3920	ls:subintroduco	council codex+opus	codex: Subintroductos means secretly brought in. | opus: Gal 2:4 propter subintroductos falsos fratres
+G3921	ls:subintroeo	council codex+opus	codex: Subintroierunt means entered secretly. | opus: Jude 4 subintroierunt quidam homines
+G3923	ls:subinfero	council codex+opus	codex: Subinferentes renders adding or supplying. | opus: 2Pe 1:5 curam omnem subinferentes
+G3928	ls:transeo	council codex+opus	codex: Transeat and praeteribit render passing away. | opus: transeat, transibit; praeteribit (Mat 5:18), hora jam praeteriit (Mat 14:15)
+G3928	ls:praetereo	council codex+opus	codex: Transeat and praeteribit render passing away. | opus: transeat, transibit; praeteribit (Mat 5:18), hora jam praeteriit (Mat 14:15)
+G3946	ls:similis	council codex+opus	codex: Simile means like. | opus: Mrk 7:8, 13 similia his multa facitis
+G3991	ls:quintus1	council codex+opus	codex: Quintum is the fifth. | opus: sigillum quintum (Rev 6:9), quintus angelus (Rev 9:1); not the praenomen Quintus2
+G4003	ls:quintusdecimus	council codex+opus	codex: Quintodecimo is the fifteenth. | opus: Luk 3:1 anno quintodecimo
+G4013	ls:circumeo	council codex+opus	codex: Circuibat and circumducendi render going or taking around. | opus: circuibat (Mat 4:23, 9:35); 1Co 9:5 mulierem sororem circumducendi
+G4013	ls:circumduco	council codex+opus	codex: Circuibat and circumducendi render going or taking around. | opus: circuibat (Mat 4:23, 9:35); 1Co 9:5 mulierem sororem circumducendi
+G4023	ls:contineo	council codex+opus	codex: Continet Scriptura expresses contains; circumdo expresses surrounding. | opus: Luke 5:9 stupor circumdederat; 1Pe 2:6 continet Scriptura
+G4023	ls:circumdo	council codex+opus	codex: Continet Scriptura expresses contains; circumdo expresses surrounding. | opus: Luke 5:9 stupor circumdederat; 1Pe 2:6 continet Scriptura
+G4031	ls:obtineo	council codex+opus	codex: Obtinere renders gaining control of the boat. | opus: Act 27:16 potuimus vix obtinere scapham
+G4038	ls:vicinus	council codex+opus	codex: Vicinarum describes the surrounding cities. | opus: Act 5:16 vicinarum civitatum
+G4041	ls:acceptabilis	council codex+opus	codex: Acceptabilem describes the special people. | opus: Tit 2:14 populum acceptabilem; sectatorem renders zeloten
+G4049	ls:satago	council codex+opus	codex: Satagebat renders Martha's distraction by service. | opus: Luk 10:40 Martha satagebat circa frequens ministerium
+G4104	ls:credo	council codex+opus	codex: Credita sunt renders being convinced. | opus: 2Ti 3:14 quae didicisti et credita sunt tibi
+G4131	ls:percussor	council codex+opus	codex: Percussorem means a violent person. | opus: non percussorem (1Ti 3:3, Tit 1:7)
+G4185	ls:pretiosus	council codex+opus	codex: Pretiosus means precious; locuples describes the valuable spirit. | opus: Mark 14:3 nardi pretiosi, 1Ti 2:9 veste pretiosa; 1Pe 3:4 locuples
+G4185	ls:locuples	council codex+opus	codex: Pretiosus means precious; locuples describes the valuable spirit. | opus: Mark 14:3 nardi pretiosi, 1Ti 2:9 veste pretiosa; 1Pe 3:4 locuples
+G4188	ls:potus2	council codex+opus	codex: Potum means drink. | opus: 1Co 10:4 eumdem potum spiritalem; Heb 9:10 in potibus
+G4191	ls:nequam	council codex+opus	codex: Nequiores means more wicked. | opus: nequiores se (Mat 12:45, Luk 11:26), comparative of nequam
+G4195	ls:Pontus2	council codex+opus	codex: Pontum names the region, rather than the common noun sea. | opus: Acts 2:9 Pontum is the region: L&S Pontus2 (proper noun, Black Sea and the country), not pontus1 'the sea'
+G4199	ls:expugno	council codex+opus	codex: Expugnabat renders ravaging. | opus: expugnabat (Act 9:21, Gal 1:23), expugnabam (Gal 1:13)
+G4203	ls:fornicor	council codex+opus	codex: Fornicatur renders sexual immorality. | opus: fornicatur (1Co 6:18), fornicemur, fornicati sunt (1Co 10:8)
+G4211	ls:purpurarius	council codex+opus	codex: Purpuraria means a dealer in purple. | opus: Act 16:14 Lydia purpuraria
+G4224	ls:potatio	council codex+opus	codex: Potationibus denotes drinking bouts. | opus: 1Pe 4:3 comessationibus, potationibus
+G4264	ls:praemoneo	council codex+opus	codex: Praemonita renders being prompted. | opus: Mat 14:8 praemonita a matre sua
+G4266	ls:praecedo	council codex+opus	codex: Praecedentium renders things done beforehand. | opus: Rom 3:25 praecedentium delictorum
+G4272	-	council codex+opus	codex: Prior dedit expresses giving beforehand as a phrase. | opus: Rom 11:35 quis prior dedit illi, periphrasis
+G4285	ls:praevenio	council codex+opus	codex: Praevenientes renders anticipating one another in honor. | opus: Rom 12:10 honore invicem praevenientes
+G4305	ls:praecogito	council codex+opus	codex: Praecogitare means thinking beforehand. | opus: Mrk 13:11 nolite praecogitare quid loquamini
+G4316	ls:appello1	council codex+opus	codex: Appellatus renders being designated. | opus: Heb 5:10 appellatus a Deo pontifex: appello1 to call, name
+G4320	ls:ascendo	council codex+opus	codex: Ascende superius means go up higher. | opus: Luke 14:10 ascende superius: ascende renders προσανάβηθι; superus is wrong
+G4325	ls:supererogo	council codex+opus	codex: Supererogaveris means spending additionally. | opus: Luk 10:35 quodcumque supererogaveris
+G4360	ls:infensus	council codex+opus	codex: Infensus fui renders being angry. | opus: Heb 3:10 infensus fui generationi huic; 3:17 infensus est
+G4362	ls:affligo	council codex+opus	codex: Affligentes renders the manner of killing in Acts. | opus: Act 2:23 affligentes interemistis: affligentes is prospexantes, interemistis is aneilate
+G4365	ls:accedo	council codex+opus	codex: Accedo means approach. | opus: Mrk 10:35 accedunt ad eum Jacobus et Joannes
+G4379	ls:tango	council codex+opus	codex: Tangitis means touch. | opus: Luk 11:46 uno digito vestro non tangitis sarcinas
+G4380	-	council codex+opus	codex: Personas accipere expresses showing favoritism as a phrase. | opus: Jas 2:9 personas accipitis, periphrasis
+G4381	-	council codex+opus	codex: Personarum acceptor expresses partiality as a phrase. | opus: Act 10:34 personarum acceptor, calque periphrasis (acceptor alone means receiver)
+G4382	-	council codex+opus	codex: Acceptio personarum expresses favoritism as a phrase. | opus: acceptio personarum (Rom 2:11, Eph 6:9), calque periphrasis (acceptio alone means receiving)
+G4397	ls:propheticus	council codex+opus	codex: Propheticum means prophetic. | opus: 2Pe 1:19 firmiorem propheticum sermonem
+G4401	ls:praeordino	council codex+opus	codex: Praeordinatis renders those chosen beforehand. | opus: Act 10:41 testibus praeordinatis a Deo
+G4435	ls:crebro	council codex+opus	codex: Crebro renders the manner of washing in Mark. | opus: Mrk 7:3 nisi crebro laverint manus
+G4454	ls:pullus1	council codex+opus	codex: Pullum denotes the young donkey. | opus: pullum (Mat 21:2, 5, Mrk 11:2): the foal
+G4462	-	council codex+opus	codex: Rabboni is retained without an identified L&S entry. | opus: Rabboni, Aramaic transliteration with no L&S entry
+G4463	-	council codex+opus	codex: Virgis caedi expresses beating with rods as a phrase. | opus: virgis caedi / virgis caesus sum, periphrasis
+G4468	ls:fallacia	council codex+opus	codex: Fallacia means trickery. | opus: Act 13:10 plene omni dolo et omni fallacia
+G4469	-	council codex+opus	codex: Raca is retained untranslated in the verse. | opus: raca, Aramaic transliteration with no L&S entry
+G4494	ls:circumfero	council codex+opus	codex: Circumfertur renders being tossed about. | opus: Jas 1:6 a vento movetur et circumfertur: circumfertur is rhipizomeno
+G4510	ls:sordesco	council codex+opus	codex: Sordescat means become filthy. | opus: Rev 22:11 sordescat adhuc
+G4517	ls:valeo	council codex+opus	codex: Valete is the farewell imperative. | opus: valete (Act 15:29), vale (Act 23:30)
+G4518	-	council codex+opus	codex: Sabachthani is retained untranslated. | opus: sabacthani, Aramaic transliteration with no L&S entry
+G4538	-	council codex+opus	codex: Tuba canentium expresses trumpeters as a phrase. | opus: Rev 18:22 tuba canentium, periphrasis
+G4557	ls:sardonyx	council codex+opus	codex: Sardonyx is the stone. | opus: Rev 21:20 quintum, sardonyx
+G4560	ls:carnalis	council codex+opus	codex: Carnalis means fleshly. | opus: carnalis sum (Rom 7:14), tabulis cordis carnalibus (2Co 3:3)
+G4573	ls:colo1	council codex+opus	codex: Coluerunt renders worshiping. | opus: Rom 1:25 coluerunt et servierunt creaturae
+G4583	ls:lunaticus	council codex+opus	codex: Lunaticos renders those afflicted with seizures. | opus: lunaticos (Mat 4:24), lunaticus est (Mat 17:14)
+G4586	ls:pudicus	council codex+opus	codex: Pudica renders honorable or noble things. | opus: quaecumque pudica (Php 4:8), diaconos pudicos (1Ti 3:8)
+G4587	ls:castitas	council codex+opus	codex: Castitate and gravitate render dignity or respectful conduct. | opus: 1Ti 2:2 and 3:4 castitate, Tit 2:7 gravitate
+G4587	ls:gravitas	council codex+opus	codex: Castitate and gravitate render dignity or respectful conduct. | opus: 1Ti 2:2 and 3:4 castitate, Tit 2:7 gravitate
+G4620	-	council codex+opus	codex: Tritici mensuram expresses a grain ration as a phrase. | opus: Luk 12:42 tritici mensuram, calque periphrasis
+G4644	-	council codex+opus	codex: Dura cervice expresses stiff-necked as a phrase. | opus: Act 7:51 dura cervice, periphrasis
+G4688	ls:spiculator	council codex+opus	codex: Spiculatore denotes the executioner. | opus: Mrk 6:27 misso spiculatore
+G4702	ls:satus1	council codex+opus	codex: Sata denotes the sown fields. | opus: per sata (Mat 12:1, Mrk 2:23): sata, sown fields, from sero
+G4707	ls:sollicitus	council codex+opus	codex: Sollicitior means more diligent. | opus: sollicitior (2Co 8:17), sollicitiorem (2Co 8:22)
+G4764	ls:deliciae	council codex+opus	codex: Deliciarum means luxuries. | opus: Rev 18:3 de virtute deliciarum ejus; deliciaris (gutter) is wrong
+G4793	ls:comparo1	council codex+opus	codex: Comparantes means comparing. | opus: comparantes (1Co 2:13), comparare (2Co 10:12): comparo1 to compare
+G4804	ls:conquisitor	council codex+opus	codex: Conquisitor denotes the debater. | opus: 1Co 1:20 ubi conquisitor hujus saeculi
+G4810	ls:ficus	council codex+opus	codex: Ficus means figs. | opus: de tribulis ficus (Mat 7:16), Jas 3:12
+G4840	ls:adsum	council codex+opus	codex: Adestis means you are present. | opus: Act 25:24 qui simul adestis nobiscum
+G4848	ls:eo1	council codex+opus	codex: Ibant cum eo expresses journeying with; convenio denotes assembling. | opus: Luke 7:11, 14:25, 24:15 ibant/ibat cum; Mark 10:1 conveniunt turbæ
+G4848	ls:convenio	council codex+opus	codex: Ibant cum eo expresses journeying with; convenio denotes assembling. | opus: Luke 7:11, 14:25, 24:15 ibant/ibat cum; Mark 10:1 conveniunt turbæ
+G4849	ls:contubernium	council codex+opus	codex: Contubernia renders meal groups. | opus: Mrk 6:39 secundum contubernia
+G4895	ls:comes	council codex+opus	codex: Comitibus means companions. | opus: Act 22:11 deductus a comitibus (hypo ton synonton)
+G4911	ls:curro	council codex+opus	codex: Cucurrit renders rushing against them. | opus: Act 16:22 cucurrit plebs adversus eos
+G4913	ls:condelector	council codex+opus	codex: Condelector means delight together. | opus: Rom 7:22 condelector enim legi Dei
+G4922	ls:comitor	council codex+opus	codex: Comitabantur means accompanied. | opus: Act 9:7 viri qui comitabantur cum eo
+G4927	ls:conjungo	council codex+opus	codex: Conjuncta means adjoining. | opus: Act 18:7 domus erat conjuncta synagogae
+G4938	ls:contritio	council codex+opus	codex: Contritio means destruction or ruin. | opus: Rom 3:16 contritio et infelicitas
+G4943	ls:adjuvo	council codex+opus	codex: Adjuvantibus means helping. | opus: 2Co 1:11 adjuvantibus et vobis in oratione
+G4955	ls:seditiosus	council codex+opus	codex: Seditiosis means insurrectionists. | opus: Mrk 15:7 cum seditiosis erat vinctus
+G4971	ls:validus	council codex+opus	codex: Valida describes the violent storm. | opus: Act 27:18 valida autem nobis tempestate jactatis
+G4974	ls:planta	council codex+opus	codex: Plantae denotes the feet in the cited verse. | opus: Act 3:7 bases ejus et plantae (ta sphyra)
+G4995	ls:sobrietas	council codex+opus	codex: Sobrietatis renders self-discipline. | opus: 2Ti 1:7 et sobrietatis
+G5002	ls:statuo	council codex+opus	codex: Statuo renders appointing. | opus: Act 12:21 statuto autem die
+G5016	ls:motio	council codex+opus	codex: Motionem means movement or disturbance. | opus: Jhn 5:4 post motionem aquae
+G5030	ls:cito1	council codex+opus	codex: Cito means quickly or soon. | opus: exi cito (Luk 14:21), sede cito (16:6), tam cito (Gal 1:6); cieo is the lemmatiser's parent of cito
+G5035	ls:cito1	council codex+opus	codex: Cito and velociter mean quickly. | opus: cito euntes (Mat 28:7); venio velociter (Rev 22:7)
+G5035	ls:velociter	council codex+opus	codex: Cito and velociter mean quickly. | opus: cito euntes (Mat 28:7); venio velociter (Rev 22:7)
+G5065	ls:quartusdecimus	council codex+opus	codex: Quartadecima means fourteenth. | opus: quartadecima nox (Act 27:27), quartadecima die (27:33)
+G5075	ls:tetrarches	council codex+opus	codex: Tetrarcha identifies the ruler of the region. | opus: Luk 3:1 tetrarcha Galilaeae Herode
+G5077	-	council codex+opus	codex: In cinerem redigens expresses reducing to ashes as a phrase, not eversione. | opus: 2Pe 2:6 τεφρώσας = in cinerem redigens, a periphrasis; current eversio renders καταστροφῇ, not τεφρόω
+G5105	ls:itaque	council codex+opus	codex: Inferential itaque and ideo express therefore. | opus: 1Th 4:8 Itaque; Heb 12:1 Ideoque
+G5105	ls:ideo	council codex+opus	codex: Inferential itaque and ideo express therefore. | opus: 1Th 4:8 Itaque; Heb 12:1 Ideoque
+G5107	ls:hujuscemodi	council codex+opus	codex: Hujuscemodi means of this kind. | opus: 2Pe 1:17 voce delapsa ad eum hujuscemodi
+G5114	ls:penetrabilis	council codex+opus	codex: Penetrabilior renders sharper or more penetrating. | opus: Heb 4:12 penetrabilior omni gladio
+G5120	ls:ipse	council codex+opus	codex: Ipsius renders his. | opus: Act 17:28 ipsius enim et genus sumus
+G5133	ls:nummularius	council codex+opus	codex: Numulariis means money dealers. | opus: Mat 25:27 committere pecuniam meam numulariis
+G5150	-	council codex+opus	codex: Mensibus tribus expresses three months as a phrase. | opus: Heb 11:23 mensibus tribus, periphrasis
+G5153	-	council codex+opus	codex: Tria millia is a two-word expression for three thousand. | opus: Acts 2:41 τρισχίλιαι = tria millia, two words; mille alone is only a component
+G5189	-	council codex+opus	codex: Typhonicus is the rendering but no entry was established. | opus: typhonicus has no L&S entry
+G5202	-	council codex+opus	codex: Aquam bibere expresses drinking water as a phrase. | opus: 1Ti 5:23 noli adhuc aquam bibere, periphrasis
+G5232	ls:supercresco	council codex+opus	codex: Supercrescit means grows exceedingly. | opus: 2Th 1:3 supercrescit fides vestra
+G5237	ls:despicio	council codex+opus	codex: Despiciens renders overlooking. | opus: Act 17:30 tempora hujus ignorantiae despiciens Deus
+G5239	ls:superextendo	council codex+opus	codex: Superextendimus means overextend. | opus: 2Co 10:14 superextendimus nos
+G5240	-	council codex+opus	codex: Supereffluentem is the rendering but no L&S entry was located. | opus: Luk 6:38 supereffluentem: supereffluo has no L&S entry
+G5248	ls:superabundo	council codex+opus	codex: Both cited verses use superabundo for abounding exceedingly. | opus: Rom 5:20 superabundavit, 2Co 7:4 superabundo gaudio
+G5267	ls:subditus	council codex+opus	codex: Romans 3:19 renders accountable to God as subditus Deo. | opus: Rom 3:19 'subditus fiat omnis mundus Deo' = hypodikos genētai
+G5301	ls:hysopum	council codex+opus	codex: Hyssopo appears in both cited verses and the entry means hyssop. | opus: Jhn 19:29 hyssopo, Heb 9:19 hyssopo
+G5375	ls:Philippi	council codex+opus	codex: Philippis is the city Philippi, not the man Philippus. | opus: Acts 20:6 a Philippis = the city, L&S Philippi (not Philippus the king)
+G5397	ls:verbosus	council codex+opus	codex: The cited verse describes the idle women as verbosae, talkative or gossipy. | opus: 1Ti 5:13 verbosae
+G5404	ls:palma1	council codex+opus	codex: The crowd holds palmae, palm branches, in Revelation 7:9. | opus: Jhn 12:13 ramos palmarum, Rev 7:9 palmae; palma1 covers the palm-tree sense
+G5407	ls:occido1	council codex+opus	codex: Non occides renders the command against killing; occido1 is the killing homograph. | opus: Mat 5:21 non occides; occido1 'kill' not occido2 'fall'
+G5470	ls:aereus1	council codex+opus	codex: The cited verse lists aerea images among images of different materials. | opus: Rev 9:20 aerea (of bronze), not aereus2 'airy'
+G5497	-	council codex+opus	codex: Acts paraphrases the guide as someone who would give him a hand. | opus: Act 13:11 periphrasis 'qui ei manum daret'
+G5518	ls:bilibris	council codex+opus	codex: Bilibris is the measure used in Revelation 6:6. | opus: Rev 6:6 bilibris tritici
+G5525	ls:chorus	council codex+opus	codex: Chorum is the dance heard in Luke 15:25. | opus: Luk 15:25 symphoniam et chorum; Chora is the Egyptian district
+G5542	-	council codex+opus	codex: Dulces sermones is a descriptive phrase; sermo alone is speech, not smooth talk. | opus: Rom 16:18 χρηστολογίας = per dulces sermones, a periphrasis; sermo alone renders only -λογία
+G5570	ls:pseudapostolus	council codex+opus	codex: Pseudoapostoli directly renders false apostles. | opus: 2Co 11:13 pseudoapostoli
+G5579	ls:mendacium	council codex+opus	codex: Mendacium and mendacibus express falsehood. | opus: mendacium (9 links); 2Th 2:9 prodigiis mendacibus renders ψεύδους adjectivally
+G5579	ls:mendax	council codex+opus	codex: Mendacium and mendacibus express falsehood. | opus: mendacium (9 links); 2Th 2:9 prodigiis mendacibus renders ψεύδους adjectivally
+G5600	ls:sum1	council codex+opus	codex: Greek subjunctive of be corresponds to forms of sum. | opus: subjunctive of eimi, rendered by forms of sum
+G5614	-	council codex+opus	codex: Hosanna is transliterated and has no L&S entry. | opus: Hosanna kept as a loanword; L&S has no entry
+G5619	ls:tamquam	council codex+opus	codex: Tamquam means as if in 1 Corinthians 15:8. | opus: 1Co 15:8 tamquam abortivo
+H19	ls:conturbatio	council codex+opus	codex: Conturbationem gladii renders the threat of the sword. | opus: Ezk 21:15 (Vg 21:20) 'conturbationem gladii'
+H20	ls:pepo	council codex+opus	codex: Pepones are the melons in Numbers 11:5. | opus: Num 11:5 'cucumeres, et pepones': cucumeres = qishuim, pepones = abattichim (melons)
+H21	-	council codex+opus	codex: Abi is the mother's name; Zacharias is her father. | opus: 2Ki 18:2 Abi filia Zachariæ; no L&S entry for Abi (Zacharias is her father)
+H82	ls:plumesco	council codex+opus	codex: Plumescit describes the hawk developing flight feathers in Job. | opus: Job 39:26 'plumescit accipiter' renders yaʼaber (soar/take wing)
+H132	ls:rufus1	council codex+opus	codex: Rufus describes the reddish appearance of Esau and David. | opus: Gen 25:25, 1Sa 16:12, 17:42 rufus (adjective, not the surname Rufus2)
+H134	ls:basis	council codex+opus	codex: Bases are the silver sockets under the tabernacle boards. | opus: Exo 26:19 etc. bases argenteas; aligned label 'basisis' is basis
+H144	-	council codex+opus	codex: Adar is the month name without an L&S entry shown. | opus: Ezra 6:15 mensis Adar, a month name with no L&S entry
+H185	ls:desiderium	council codex+opus	codex: Desiderium and desideravit express the desire in Hosea and Samuel. | opus: Hos 10:10 juxta desiderium, Jer 2:24 in desiderio; Deu 12:20, 1Sa 23:20 desideravit
+H185	ls:desidero	council codex+opus	codex: Desiderium and desideravit express the desire in Hosea and Samuel. | opus: Hos 10:10 juxta desiderium, Jer 2:24 in desiderio; Deu 12:20, 1Sa 23:20 desideravit
+H190	ls:heu	council codex+opus	codex: Heu mihi renders the exclamation of woe. | opus: Ps 119(120):5 'Heu mihi'
+H197	ls:vestibulum	council codex+opus	codex: Vestibulum and porticus both render the porch or hall. | opus: vestibulum 17 links (Ezk), porticus 15 (1Ki 6:3 etc.)
+H197	ls:porticus	council codex+opus	codex: Vestibulum and porticus both render the porch or hall. | opus: vestibulum 17 links (Ezk), porticus 15 (1Ki 6:3 etc.)
+H219	ls:lux	council codex+opus	codex: Lux and lumen denote light; herbas denotes herbs. | opus: Est 8:16 nova lux, Isa 26:19 ros lucis; Ps 139:12 ita et lumen ejus; 2Ki 4:39 herbas agrestes
+H219	ls:lumen	council codex+opus	codex: Lux and lumen denote light; herbas denotes herbs. | opus: Est 8:16 nova lux, Isa 26:19 ros lucis; Ps 139:12 ita et lumen ejus; 2Ki 4:39 herbas agrestes
+H219	ls:herba	council codex+opus	codex: Lux and lumen denote light; herbas denotes herbs. | opus: Est 8:16 nova lux, Isa 26:19 ros lucis; Ps 139:12 ita et lumen ejus; 2Ki 4:39 herbas agrestes
+H225	ls:acquiesco	council codex+opus	codex: Acquiescamus and foederari express assent and agreement. | opus: Gen 34:23 acquiescamus; Gen 34:15 fœderari; Gen 34:22 differtur and 2Ki 12:8 prohibiti sunt are free renderings
+H225	ls:foedero	council codex+opus	codex: Acquiescamus and foederari express assent and agreement. | opus: Gen 34:23 acquiescamus; Gen 34:15 fœderari; Gen 34:22 differtur and 2Ki 12:8 prohibiti sunt are free renderings
+H231	ls:hysopum	council codex+opus	codex: Hyssopum is hyssop in Exodus and Leviticus. | opus: Exo 12:22 hyssopi etc., all 10 links
+H252	ls:frater	council codex+opus	codex: Frater means brother. | opus: Ezr 7:18 'tibi et fratribus tuis'
+H254	ls:arula	council codex+opus	codex: Arula is the brazier in Jeremiah 36. | opus: Jer 36:22-23 arula plena prunis (brazier)
+H327	-	council codex+opus	codex: Esther renders the passage with couriers rather than a word for the steeds. | opus: Est 8:10/14 compressed to 'veredarii'; no word for 'royal' kept
+H329	ls:rhamnos	council codex+opus	codex: Rhamnus renders the bramble in Judges and the Psalm. | opus: Jdg 9:14-15 rhamnum/rhamno, Ps 57(58):10; Atad in Gen 50:10 is a name
+H333	-	council codex+opus	codex: Ater is a personal name; the candidate ater is the adjective black. | opus: personal name Ater/Ather (Ezra 2:16, 2:42); L&S ater1 is the adjective 'black', no entry for the name
+H411	ls:hic	council codex+opus	codex: Has, istas and istis express these. | opus: archaic 'these': Gen 19:25 civitates has, Deut 7:22 nationes has, Gen 26:4 regiones has; Gen 19:8 viris istis, Lev 18:27 execrationes istas
+H411	ls:iste	council codex+opus	codex: Has, istas and istis express these. | opus: archaic 'these': Gen 19:25 civitates has, Deut 7:22 nationes has, Gen 26:4 regiones has; Gen 19:8 viris istis, Lev 18:27 execrationes istas
+H444	ls:inutilis	council codex+opus	codex: Inutilis describes the corrupt person and inutiles facti the corrupted people. | opus: Job 15:16 inutilis homo; Ps 13(14):3, 52(53):4 inutiles facti sunt
+H484	ls:thyinus	council codex+opus	codex: Ligna thyina translates the almug wood in Kings. | opus: 1Ki 10:11-12 ligna thyina
+H485	ls:manipulus	council codex+opus	codex: Manipuli are the bound sheaves in Joseph's dream. | opus: Gen 37:7 manipulos, Ps 125(126):6
+H488	ls:viduo	council codex+opus	codex: Viduatus expresses being bereft in Jeremiah 51:5. | opus: Jer 51:5 'non fuit viduatus Israel'
+H503	ls:fetosus	council codex+opus	codex: Fetosae describes the prolific sheep in the Psalm. | opus: Ps 143(144):13 oves eorum foetosae
+H506	ls:mille	council codex+opus	codex: Mille means a thousand. | opus: Dan 5:1 optimatibus suis mille; Dan 7:10 millia millium
+H545	ls:nutrio	council codex+opus	codex: Nut riebat describes Esther being brought up by Mordecai. | opus: Est 2:20 'quo eam parvulam nutriebat' renders beʼomnah
+H555	ls:fortitudo	council codex+opus	codex: Fortitudo means strength. | opus: Job 17:9 addet fortitudinem
+H587	ls:nos	council codex+opus	codex: Nos is the first person plural pronoun. | opus: nos (54 links, 90%)
+H594	ls:trulla	council codex+opus	codex: Trulla cæmentarii renders the implement in Amos. | opus: Amo 7:7-8 trulla caementarii
+H595	ls:ego	council codex+opus	codex: Ego expresses the first person singular pronoun. | opus: ego (185 links, 89%)
+H601	ls:charadrius	council codex+opus	codex: Charadrion names the bird in Leviticus. | opus: Lev 11:19, Deu 14:18 charadrion: chasidah = herodionem, anaphah = charadrion
+H629	ls:studiose	council codex+opus	codex: Both adverbs render diligent performance in Ezra. | opus: Ezr 6:12, 7:17 studiose; Ezr 5:8 diligenter
+H629	ls:diligenter	council codex+opus	codex: Both adverbs render diligent performance in Ezra. | opus: Ezr 6:12, 7:17 studiose; Ezr 5:8 diligenter
+H643	-	council codex+opus	codex: Daniel transliterates Apadno, which has no L&S entry. | opus: Dan 11:45 kept as a name, Apadno
+H651	ls:caligo1	council codex+opus	codex: Caligo is darkness or gloom. | opus: Amo 5:20 et caligo, et non splendor (noun caligo1)
+H679	ls:cubitum	council codex+opus	codex: Cubito manuum renders the arm joint in Jeremiah and Ezekiel. | opus: Jer 38:12 sub cubito manuum, Ezk 13:18 sub omni cubito manus (elbow, not the verb cubito)
+H711	ls:purpura	council codex+opus	codex: Purpura denotes purple cloth or dye. | opus: Dan 5:7, 16, 29 purpura vestietur
+H778	ls:terra	council codex+opus	codex: Terra means earth. | opus: Jer 10:11 pereant de terra (Aramaic ʼaraq)
+H782	ls:voluntas	council codex+opus	codex: Voluntate labiorum expresses the request of the lips. | opus: Ps 20(21):3 voluntate labiorum ejus
+H793	ls:scopulus	council codex+opus	codex: Scopuli torrentium renders the slopes by the torrents. | opus: Num 21:15 scopuli torrentium
+H794	-	council codex+opus	codex: Asedoth is transliterated in Joshua without an L&S entry. | opus: Jos 10:40, 12:8 kept as the place name Asedoth
+H810	ls:herniosus	council codex+opus	codex: Herniosus renders the testicular defect in Leviticus. | opus: Lev 21:19(20) 'herniosus' renders meroach ʼashek (crushed testicle)
+H820	ls:caliginosus	council codex+opus	codex: Caliginosis renders the corresponding condition in Isaiah. | opus: Isa 59:10 'in caliginosis quasi mortui'
+H846	ls:murus	council codex+opus	codex: Murus means wall. | opus: Ezr 5:3, 5:9 'muros ... instauraretis'
+H901	ls:praevaricatrix	council codex+opus	codex: Praevaricatrix describes treacherous Judah in Jeremiah. | opus: Jer 3:7, 3:10 praevaricatrix soror ejus Juda
+H921	ls:dispergo	council codex+opus	codex: Dispergo expresses scattering. | opus: Dan 4:11(14) dispergite fructus ejus
+H969	ls:probator	council codex+opus	codex: Probatorem is the assayer appointed in Jeremiah. | opus: Jer 6:27 Probatorem dedi te
+H973	ls:vario	council codex+opus	codex: Variavit renders the change of feeling in Zechariah. | opus: Zec 11:8 'anima eorum variavit in me'
+H988	ls:otiosus	council codex+opus	codex: Otiosae erunt renders the grinders ceasing in Ecclesiastes. | opus: Ecc 12:3 otiosae erunt molentes
+H992	ls:terebinthus	council codex+opus	codex: Terebinthi renders the nuts in Genesis 43:11. | opus: Gen 43:11 list order: tsori resinae, debash mellis, nekhoth styracis, lot stactes, botnim terebinthi, sheqedim amygdalarum
+H1001	ls:castrum	council codex+opus	codex: Castrum denotes the fortress in Ezra. | opus: Ezr 6:2 'in Ecbatanis, quod est castrum'
+H1005	ls:domus	council codex+opus	codex: Domus means house; templum renders the house of God. | opus: Aramaic bayith: domus Dei (Ezr 5-7, Dan); templum Dei (Ezr 5:2 etc.)
+H1005	ls:templum	council codex+opus	codex: Domus means house; templum renders the house of God. | opus: Aramaic bayith: domus Dei (Ezr 5-7, Dan); templum Dei (Ezr 5:2 etc.)
+H1057	ls:pirus	council codex+opus	codex: Pyrorum names the trees in 2 Samuel. | opus: 2Sa 5:23-24, 1Ch 14:14-15 e regione pirorum
+H1058	ls:fleo	council codex+opus	codex: Flevit, ploravit and plangant express weeping or mourning. | opus: flevit 76, ploravit 20, Lev 10:6 plangant
+H1058	ls:ploro	council codex+opus	codex: Flevit, ploravit and plangant express weeping or mourning. | opus: flevit 76, ploravit 20, Lev 10:6 plangant
+H1058	ls:plango	council codex+opus	codex: Flevit, ploravit and plangant express weeping or mourning. | opus: flevit 76, ploravit 20, Lev 10:6 plangant
+H1059	ls:fletus2	council codex+opus	codex: Fletu multo renders the bitter weeping in Ezra. | opus: Ezr 10:1 flevit populus fletu multo
+H1062	ls:primogenitus	council codex+opus	codex: Primogenita denotes the birthright in Genesis. | opus: Gen 25:31 vende mihi primogenita tua (neuter plural of primogenitus)
+H1068	ls:planctus	council codex+opus	codex: Planctus denotes mourning and weeping for Jacob. | opus: Gen 50:4 expleto planctus tempore
+H1072	ls:cursor1	council codex+opus	codex: Cursor levis renders the swiftly running young camel. | opus: Jer 2:23 'cursor levis' renders bikrah qallah
+H1077	ls:non	council codex+opus	codex: Non expresses the negative. | opus: poetic negative bal rendered non (Ps 15(16):2 non eges, Isa 26:18 non ceciderunt)
+H1102	ls:constringo	council codex+opus	codex: Constringe renders restraining the animal's jaws. | opus: Ps 31(32):9 in camo et freno maxillas eorum constringe
+H1143	ls:spurius1	council codex+opus	codex: Vir spurius describes Goliath in both Samuel verses. | opus: 1Sa 17:4, 23 'vir spurius' renders ʼish habbenayim
+H1166	ls:possideo	council codex+opus	codex: Possession, dominion and having a wife render the verb in context. | opus: Gen 20:3 habet virum, Deu 24:1 habuerit, Mal 2:11 habuit; Isa 54:5 dominabitur, Jer 31:32 dominatus sum; Isa 26:13 possederunt nos
+H1166	ls:dominor	council codex+opus	codex: Possession, dominion and having a wife render the verb in context. | opus: Gen 20:3 habet virum, Deu 24:1 habuerit, Mal 2:11 habuit; Isa 54:5 dominabitur, Jer 31:32 dominatus sum; Isa 26:13 possederunt nos
+H1166	ls:habeo	council codex+opus	codex: Possession, dominion and having a wife render the verb in context. | opus: Gen 20:3 habet virum, Deu 24:1 habuerit, Mal 2:11 habuit; Isa 54:5 dominabitur, Jer 31:32 dominatus sum; Isa 26:13 possederunt nos
+H1169	-	council codex+opus	codex: The title is transliterated Beelteem in Ezra. | opus: Ezr 4:8-9, 17 part of the name Reum Beelteem
+H1179	-	council codex+opus	codex: Baal Hermon is a compound place name without a corresponding entry. | opus: mountain Baal Hermon (Judg 3:3); place name, L&S Baal is the deity
+H1185	-	council codex+opus	codex: Baalis is a king's distinct name, not Baal. | opus: Jer 40:14 Baalis, Ammonite king; no L&S entry (Baal is the deity)
+H1188	-	council codex+opus	codex: Baalpharasim is a distinct place name, not the entry for Baal. | opus: place name Baal Pharasim (2Sa 5:20); L&S Baal is only the deity
+H1200	ls:ignis	council codex+opus	codex: Ignis is the fire in Exodus. | opus: Exo 22:6(5) 'qui ignem succenderit' renders hammabʽir et-habbeʽerah
+H1206	ls:caenum	council codex+opus	codex: Caeno is the mire into which the feet sink. | opus: Jer 38:22 demerserunt in coeno (botz = mire)
+H1236	ls:campus1	council codex+opus	codex: Campus means a plain. | opus: Dan 3:1 in campo Dura; campus1 'plain', not campus2 sea-animal
+H1244	ls:vapulo	council codex+opus	codex: Vapulabunt expresses the punishment by beating in Leviticus. | opus: Lev 19:20 vapulabunt ambo (biqqoret tihyeh)
+H1261	ls:varius1	council codex+opus	codex: Varii describes the spotted horses in Zechariah. | opus: Zec 6:3, 6:6 equi varii; Gen 31:10, 12 periphrasis 'diversorum colorum'
+H1280	ls:vectis1	council codex+opus	codex: Vectes and sera denote bars or bolts in Exodus and Judges. | opus: Exo 26:26 vectes (label 'vecto' is a lemmatiser slip for vectis); Jdg 16:3 cum ... sera
+H1280	ls:sera	council codex+opus	codex: Vectes and sera denote bars or bolts in Exodus and Judges. | opus: Exo 26:26 vectes (label 'vecto' is a lemmatiser slip for vectis); Jdg 16:3 cum ... sera
+H1311	ls:coquo	council codex+opus	codex: Coctum describes the cooked ram's shoulder. | opus: Exo 12:9 nec coctum aqua; Num 6:19 armum coctum
+H1317	ls:confusio	council codex+opus	codex: Confusio denotes shame. | opus: Hos 10:6 confusio Ephraim capiet
+H1321	ls:caro2	council codex+opus	codex: Caro denotes flesh. | opus: Dan 4:9(12) omnis caro, Dan 7:5 carnes plurimas; Dan 2:11 paraphrased 'conversatio'
+H1383	ls:cohaereo	council codex+opus	codex: Cohaerentes describes the linked chains in Exodus. | opus: Exo 28:14, 22 catenas sibi invicem cohaerentes
+H1386	ls:coagulo	council codex+opus	codex: Coagulatus describes the mountain in the Psalm. | opus: Ps 67(68):16-17 mons coagulatus
+H1392	ls:folliculus	council codex+opus	codex: Folliculos are the flax buds in Exodus. | opus: Exo 9:31 linum jam folliculos germinaret
+H1409	ls:feliciter	council codex+opus	codex: Feliciter renders the exclamation of good fortune at Gad's birth. | opus: Gen 30:11 'Feliciter' renders bagad
+H1458	ls:corpus	council codex+opus	codex: Post corpus and tergum express the back in context. | opus: 1Ki 14:9, Ezk 23:35 post corpus tuum; Neh 9:26 post terga sua
+H1458	ls:tergum	council codex+opus	codex: Post corpus and tergum express the back in context. | opus: 1Ki 14:9, Ezk 23:35 post corpus tuum; Neh 9:26 post terga sua
+H1475	ls:fovea	council codex+opus	codex: Fovea denotes a pit. | opus: Ecc 10:8 qui fodit foveam
+H1500	ls:rapina1	council codex+opus	codex: Rapina denotes what is seized by violence. | opus: Isa 3:14 rapina pauperis etc. (rapina1 robbery, not rapina2 turnip-field)
+H1508	ls:separo	council codex+opus	codex: Separatum describes the separated area in Ezekiel. | opus: Ezk 41:12-15, 42:1-13 aedificium (quod erat) separatum: gizrah = separatum, binyan = aedificium
+H1509	ls:solitarius	council codex+opus	codex: Terram solitariam renders the isolated land in Leviticus. | opus: Lev 16:22 in terram solitariam (ʼerets gezerah)
+H1564	ls:imperfectus	council codex+opus	codex: Imperfectum meum describes the unformed body in the Psalm. | opus: Ps 138(139):16 imperfectum meum viderunt oculi tui
+H1570	ls:ascendo	council codex+opus	codex: Ascendunt describes the goats moving on the mountain in the Song. | opus: Sng 4:1, 6:4(5) greges caprarum quae ascenderunt de monte Galaad
+H1574	ls:palma1	council codex+opus	codex: Palmæ manus renders the short measure in Judges. | opus: Jdg 3:16 longitudinis palmae manus (gomed); capulum renders the hilt
+H1594	ls:hortus	council codex+opus	codex: Hortus denotes a garden. | opus: Est 1:5 horti, 7:7 in hortum, 7:8 de horto; Sng 6:10(11) in hortum nucum
+H1595	ls:thesaurus	council codex+opus	codex: Thesauri and gaza name the king's treasury in Esther. | opus: Est 3:9 arcariis gazae tuae, Ezk 27:24 gazarum; Est 4:7 in thesauros regis
+H1595	ls:gaza1	council codex+opus	codex: Thesauri and gaza name the king's treasury in Esther. | opus: Est 3:9 arcariis gazae tuae, Ezk 27:24 gazarum; Est 4:7 in thesauros regis
+H1597	ls:cellarium	council codex+opus	codex: Cellariorum denotes storerooms in Chronicles. | opus: 1Ch 28:11 cellariorum (ganzakkav)
+H1604	ls:abjectio	council codex+opus	codex: Abjectione describes rejection and loathing in Ezekiel. | opus: Ezk 16:5 in abjectione animae tuae
+H1615	ls:cinis	council codex+opus	codex: Cinis renders the powdered material in Isaiah. | opus: Isa 27:9 sicut lapides cineris allisos (ʼabne gir)
+H1620	ls:oliva	council codex+opus	codex: Olivarum denotes the few olives left on the tree. | opus: Isa 17:6 'duarum vel trium olivarum': noqef zayit = excussio oleae, gargerim = olivarum
+H1717	ls:uber1	council codex+opus	codex: Ubera and mammae denote breasts. | opus: Ezk 23:3 subacta sunt ubera (shedehen) ... fractae sunt mammae (dadde); Ezk 23:8, 21 ubera; Pro 5:19 ubera ejus
+H1717	ls:mamma	council codex+opus	codex: Ubera and mammae denote breasts. | opus: Ezk 23:3 subacta sunt ubera (shedehen) ... fractae sunt mammae (dadde); Ezk 23:8, 21 ubera; Pro 5:19 ubera ejus
+H1722	ls:aurum	council codex+opus	codex: Aurum and aureus denote gold and golden. | opus: Ezr 5:14, Dan 5:2 vasa aurea (label 'aurea' is aureus), Dan 2:38 caput aureum; Ezr 7:15, Dan 2:32 aurum
+H1722	ls:aureus	council codex+opus	codex: Aurum and aureus denote gold and golden. | opus: Ezr 5:14, Dan 5:2 vasa aurea (label 'aurea' is aureus), Dan 2:38 caput aureum; Ezr 7:15, Dan 2:32 aurum
+H1772	ls:miluus	council codex+opus	codex: Milvus denotes the bird in Deuteronomy and Isaiah. | opus: Deu 14:13 milvum; Isa 34:15 milvi
+H1778	ls:judico	council codex+opus	codex: Judico means to judge. | opus: Ezr 7:25 judices ut judicent
+H1815	ls:accendo2	council codex+opus	codex: Daniel describes the wheels as ignis accensus, kindled fire. | opus: Dan 7:9 rotae ejus ignis accensus (delaq)
+H1822	ls:obmutesco	council codex+opus	codex: Tyre is described as obmutuit, silenced. | opus: Ezk 27:32 quae est ut Tyrus, quae obmutuit
+H1833	-	council codex+opus	codex: The Vulgate reads Damasci, a place name with no candidate entry. | opus: Amo 3:12 'in Damasci grabato': demesheq read as the city; grabatus renders ʽeres
+H1889	ls:euge	council codex+opus	codex: The quoted verses use euge and vah as corresponding exclamations. | opus: Ps 34(35):21, Ezk 25:3 euge, euge (7); Job 39:25, Isa 44:16 vah
+H1889	ls:vah	council codex+opus	codex: The quoted verses use euge and vah as corresponding exclamations. | opus: Ps 34(35):21, Ezk 25:3 euge, euge (7); Job 39:25, Isa 44:16 vah
+H1894	ls:hebeninus	council codex+opus	codex: Ezekiel has hebeninos, of ebony. | opus: Ezk 27:15 dentes eburneos et hebeninos
+H1925	ls:decor	council codex+opus	codex: Daniel has decore regio, royal splendor. | opus: Dan 11:20 indignus decore regio (heder malkhut)
+H1943	ls:conturbatio	council codex+opus	codex: The verses render disaster with conturbatio and calamitas. | opus: Ezk 7:26 conturbatio super conturbationem; Isa 47:11 calamitas (label calamites is a lemmatiser slip)
+H1943	ls:calamitas	council codex+opus	codex: The verses render disaster with conturbatio and calamitas. | opus: Ezk 7:26 conturbatio super conturbationem; Isa 47:11 calamitas (label calamites is a lemmatiser slip)
+H1947	ls:error	council codex+opus	codex: Ecclesiastes renders the folly as errores and contemptu. | opus: Ecc 1:17, 2:12, 7:26 errores/errorem; Ecc 9:3 implentur malitia et contemptu
+H1947	ls:contemptus2	council codex+opus	codex: Ecclesiastes renders the folly as errores and contemptu. | opus: Ecc 1:17, 2:12, 7:26 errores/errorem; Ecc 9:3 implentur malitia et contemptu
+H1948	ls:error	council codex+opus	codex: Ecclesiastes has error pessimus, a grievous folly. | opus: Ecc 10:13 novissimum oris illius error pessimus: holelut = error, raʽah = pessimus
+H1971	ls:agnitio	council codex+opus	codex: Isaiah reads agnitio vultus for the expression or recognition of the face. | opus: Isa 3:9 agnitio vultus eorum (hakkarat penehem)
+H1977	ls:ille	council codex+opus	codex: Ezekiel calls it terra illa, that land. | opus: Ezk 36:35 terra illa inculta
+H2010	ls:requies	council codex+opus	codex: Esther calls the holiday requiem, a rest granted to the provinces. | opus: Est 2:18 dedit requiem in universis provinciis
+H2034	ls:corruo	council codex+opus	codex: Amos renders the ruins as ea quæ corruerant, what had fallen. | opus: Amo 9:11 ea quae corruerant instaurabo (harisotav)
+H2085	ls:acinus	council codex+opus	codex: Numbers uses acinum for the grape component, though its identification differs. | opus: Num 6:4 ab uva passa usque ad acinum
+H2095	ls:video	council codex+opus	codex: Ezra uses videte, take care. | opus: Ezr 4:22 videte ne negligenter (zehirin hewo)
+H2110	ls:vescor	council codex+opus	codex: Daniel has vescebatur, fed on it. | opus: Dan 4:9(12) ex ea vescebatur omnis caro
+H2116	ls:confoveo	council codex+opus	codex: Isaiah renders the egg as quod confotum est, what is warmed. | opus: Isa 59:5 quod confotum est, erumpet in regulum
+H2121	ls:intolerabilis	council codex+opus	codex: The psalm describes the waters as intolerabilem. | opus: Ps 123(124):5 aquam intolerabilem (hammayim hazzedonim)
+H2169	ls:camelopardalis	council codex+opus	codex: Deuteronomy names camelopardalum in the animal list. | opus: Deu 14:5 list order: ayyal cervum, tsebi capream, yachmur bubalum, ʼaqqo tragelaphum, dishon pygargum, teʼo orygem, zemer camelopardalum
+H2178	ls:genus1	council codex+opus	codex: Daniel has universi generis musicorum, every kind of music. | opus: Dan 3:5, 7, 10, 15 universi generis musicorum (kol zene zemara); symphonia renders sumponyah
+H2187	ls:fluo	council codex+opus	codex: Deuteronomy renders the action fluet largiter, will flow abundantly. | opus: Deu 33:22 'fluet largiter de Basan' renders yezanneq
+H2198	ls:furibundus	council codex+opus	codex: The verses describe Ahab as furibundus and frendens. | opus: 1Ki 20:43 audire contemnens, et furibundus; 1Ki 21:4 indignans, et frendens (sar = contemnens/indignans, zaʽeph = furibundus/frendens)
+H2198	ls:frendo	council codex+opus	codex: The verses describe Ahab as furibundus and frendens. | opus: 1Ki 20:43 audire contemnens, et furibundus; 1Ki 21:4 indignans, et frendens (sar = contemnens/indignans, zaʽeph = furibundus/frendens)
+H2214	ls:nausea	council codex+opus	codex: Numbers has vertatur in nauseam, become loathsome. | opus: Num 11:20 et vertatur in nauseam
+H2223	ls:gallus1	council codex+opus	codex: Proverbs renders this animal as gallus, a cock. | opus: Pro 30:31 'gallus succinctus lumbos': zarzir rendered gallus, motnayim lumbos
+H2237	ls:oscito	council codex+opus	codex: Kings has oscitavit, he yawned. | opus: 2Ki 4:35 oscitavit puer septies
+H2253	ls:abscondo	council codex+opus	codex: Habakkuk uses abscondita est for what is hidden. | opus: Hab 3:4 ibi abscondita est fortitudo ejus (chebyon ʽuzzoh)
+H2303	ls:radius	council codex+opus	codex: Job renders the points as radii solis, rays of the sun. | opus: Job 41:21(30) 'sub ipso erunt radii solis': chaddude rendered radii (cheres read as sun)
+H2353	ls:aerius	council codex+opus	codex: Esther renders the color as ærius in the cited verses. | opus: Est 1:6 tentoria aerii coloris, Est 8:15 hyacinthinis videlicet et aeriis
+H2448	ls:suffusio	council codex+opus	codex: Proverbs has suffusio oculorum for the condition of the eyes. | opus: Pro 23:29 cui suffusio oculorum
+H2486	ls:absum	council codex+opus	codex: Genesis uses absit and Samuel propitius sit in expressions of prohibition. | opus: Gen 18:25 etc. absit (13, subjunctive of absum); 1Sa 24:7, 26:11 propitius sit mihi Dominus (4)
+H2486	ls:propitius	council codex+opus	codex: Genesis uses absit and Samuel propitius sit in expressions of prohibition. | opus: Gen 18:25 etc. absit (13, subjunctive of absum); 1Sa 24:7, 26:11 propitius sit mihi Dominus (4)
+H2489	ls:pauper	council codex+opus	codex: The psalm uses pauper for the helpless person. | opus: Ps 9:30, 9:31, 9:35 (10:8-14) pauperem / pauperum / pauper (orphanus renders yathom)
+H2495	-	council codex+opus	codex: Job paraphrases the plant as food bringing death, without naming it. | opus: Job 6:6 'quod gustatum affert mortem' paraphrases rir challamut
+H2498	ls:muto1	council codex+opus	codex: Mutavit, immutasti, abierit and instaurabitur render changing or passing. | opus: Gen 31:7 mutavit (11), Gen 31:41 immutasti; Job 9:11 si abierit; Job 29:20 instaurabitur
+H2498	ls:immuto	council codex+opus	codex: Mutavit, immutasti, abierit and instaurabitur render changing or passing. | opus: Gen 31:7 mutavit (11), Gen 31:41 immutasti; Job 9:11 si abierit; Job 29:20 instaurabitur
+H2498	ls:abeo	council codex+opus	codex: Mutavit, immutasti, abierit and instaurabitur render changing or passing. | opus: Gen 31:7 mutavit (11), Gen 31:41 immutasti; Job 9:11 si abierit; Job 29:20 instaurabitur
+H2498	ls:instauro	council codex+opus	codex: Mutavit, immutasti, abierit and instaurabitur render changing or passing. | opus: Gen 31:7 mutavit (11), Gen 31:41 immutasti; Job 9:11 si abierit; Job 29:20 instaurabitur
+H2499	ls:muto1	council codex+opus	codex: Daniel uses mutentur for the passing of the times. | opus: Dan 4:13, 20, 22, 29 septem tempora mutentur super eum
+H2529	ls:butyrum	council codex+opus	codex: Genesis and Deuteronomy have butyrum, butter or curds. | opus: Gen 18:8 tulit quoque butyrum et lac (9 links)
+H2541	ls:opprimo	council codex+opus	codex: Isaiah has oppresso, the oppressed. | opus: Isa 1:17 subvenite oppresso (ʼashsheru chamots)
+H2549	ls:quintus1	council codex+opus	codex: Genesis has quintam partem, the fifth part. | opus: Gen 47:24 quintam partem etc. (label 'quinque' is a lemmatiser slip for quintus)
+H2616	ls:sanctus	council codex+opus	codex: The Psalms use sanctus eris for showing kindness; Proverbs 25:10 uses insultet for shaming. | opus: Prov 25:10 pen yechassedcha = ne forte insultet tibi (exprobrare renders the next clause); 2Sa 22:26 and Ps 18:26 cum sancto sanctus eris
+H2616	ls:insulto	council codex+opus	codex: The Psalms use sanctus eris for showing kindness; Proverbs 25:10 uses insultet for shaming. | opus: Prov 25:10 pen yechassedcha = ne forte insultet tibi (exprobrare renders the next clause); 2Sa 22:26 and Ps 18:26 cum sancto sanctus eris
+H2687	ls:calculus	council codex+opus	codex: Proverbs has calculo, gravel, filling the mouth. | opus: Pro 20:17 implebitur os ejus calculo; Lam 3:16 paraphrased 'ad numerum'
+H2749	ls:hariolus	council codex+opus	codex: Daniel calls the diviners arioli. | opus: Dan 2:10, 2:27, 4:4, 5:11 arioli (all 4 links)
+H2760	-	council codex+opus	codex: Proverbs renders the saying in terms of gain rather than roasting. | opus: Pro 12:27 'non inveniet fraudulentus lucrum' paraphrases lo yacharokh (roast); no word for it
+H2816	ls:tenebrae	council codex+opus	codex: Daniel has in tenebris, in darkness. | opus: Dan 2:22 novit in tenebris constituta
+H2838	ls:caelatura	council codex+opus	codex: Exodus renders the column fittings as cælaturis. | opus: Exo 27:10-11, 38:10-19 capita cum caelaturis (6 of 7 links)
+H2849	ls:formido1	council codex+opus	codex: Ecclesiastes uses formidabunt for fear on the way. | opus: Ecc 12:5 et formidabunt in via (chathchattim baderekh); amygdalus renders shaqed
+H2853	ls:involvo	council codex+opus	codex: Ezekiel has involuta pannis, wrapped in cloths. | opus: Ezk 16:4 nec involuta pannis (hochtel lo chuttalt)
+H2861	ls:desponsatio	council codex+opus	codex: The Song uses desponsationis for the wedding day. | opus: Sng 3:11 in die desponsationis illius
+H2915	ls:litura	council codex+opus	codex: Ezekiel asks where the litura, coating of the wall, is. | opus: Ezk 13:12 ubi est litura quam linistis
+H2954	ls:coagulo	council codex+opus	codex: The psalm says coagulatum est, their heart has become thick. | opus: Ps 118(119):70 coagulatum est sicut lac cor eorum (taphash)
+H2973	ls:stultus	council codex+opus	codex: Jeremiah has stulti erunt, they will be fools. | opus: Num 12:11 stulte commisimus; Isa 19:13 stulti facti sunt; Jer 50:36 qui stulti erunt
+H3063	ls:Juda	council codex+opus	codex: Juda and Judas name Judah; Judaea names its land. | opus: Juda/Judam (771), L&S Juda points to Judas; Judæa for the territory (12)
+H3063	ls:Judas	council codex+opus	codex: Juda and Judas name Judah; Judaea names its land. | opus: Juda/Judam (771), L&S Juda points to Judas; Judæa for the territory (12)
+H3063	ls:Judaea	council codex+opus	codex: Juda and Judas name Judah; Judaea names its land. | opus: Juda/Judam (771), L&S Juda points to Judas; Judæa for the territory (12)
+H3105	ls:umor	council codex+opus	codex: Jeremiah has ad humorem for the water sought by roots. | opus: Jer 17:8 ad humorem mittit radices suas (ʽal yubal)
+H3126	ls:virgultum	council codex+opus	codex: Isaiah says sicut virgultum, like a young shoot. | opus: Isa 53:2 ascendet sicut virgultum (yoneq)
+H3128	-	council codex+opus	codex: The psalm title paraphrases the phrase as a people far from holy places. | opus: Ps 55(56):1 title rendered 'pro populo qui a sanctis longe factus est' (from the Greek); no word for the tune name
+H3173	ls:unigenitus	council codex+opus	codex: Genesis has unigenitum and the psalm unicam and unicus. | opus: Gen 22:2 filium tuum unigenitum, Jer 6:26, Zec 12:10 (8); Ps 21(22):21, 34(35):17 unicam meam
+H3173	ls:unicus	council codex+opus	codex: Genesis has unigenitum and the psalm unicam and unicus. | opus: Gen 22:2 filium tuum unigenitum, Jer 6:26, Zec 12:10 (8); Ps 21(22):21, 34(35):17 unicam meam
+H3209	ls:nascor	council codex+opus	codex: The passages use natus est and generantur for birth. | opus: Exo 1:22 natum, Jos 5:5 natus est, 2Sa 5:14 nati sunt (participle of nascor); Jer 16:3 qui generantur
+H3209	ls:genero	council codex+opus	codex: The passages use natus est and generantur for birth. | opus: Exo 1:22 natum, Jos 5:5 natus est, 2Sa 5:14 nati sunt (participle of nascor); Jer 16:3 qui generantur
+H3242	ls:frons1	council codex+opus	codex: Ezekiel refers to the shoot as the top of the frondes. | opus: Ezk 17:4 summitatem frondium ejus (rosh yeniqotav)
+H3255	ls:addo	council codex+opus	codex: Daniel says addita est mihi, was added to me. | opus: Dan 4:33 magnificentia amplior addita est mihi (hosephath li)
+H3267	ls:impudens	council codex+opus	codex: Isaiah describes the people as impudentem. | opus: Isa 33:19 populum impudentem (ʽam noʽaz)
+H3306	ls:intermorior	council codex+opus	codex: Jeremiah describes the voice as intermorientis, dying away. | opus: Jer 4:31 vox filiae Sion intermorientis (tithyappeach)
+H3357	ls:honorabilis	council codex+opus	codex: Jeremiah calls Ephraim filius honorabilis, a dear son. | opus: Jer 31:20 si filius honorabilis mihi Ephraim (yaqqir)
+H3387	ls:virens	council codex+opus	codex: Job has virentia, green things. | opus: Job 39:8 virentia quaeque perquirit (kol yaroq)
+H3445	ls:humiliatio	council codex+opus	codex: Micah renders the condition as humiliatio tua. | opus: Mic 6:14 humiliatio tua in medio tui (yeshchakha)
+H3463	ls:dormio	council codex+opus	codex: Kings has ancillæ tuæ dormientis, your sleeping servant. | opus: 1Ki 3:20 ancillae tuae dormientis, 1Ki 18:27 forsitan dormit, Dan 12:2 qui dormiunt, Sng 5:2 ego dormio
+H3469	-	council codex+opus	codex: Jesi is a different personal name from Jesus. | opus: Jesi (1Ch 5:24); L&S Iesus is Jesus, unrelated
+H3471	ls:beryllus	council codex+opus	codex: Exodus names beryllus in the corresponding stone list. | opus: Exo 28:20, 39:13 chrysolithus, onychinus, et beryllus (tarshish, shoham, yashpheh); Ezk 28:13 same order
+H3508	ls:reticulum	council codex+opus	codex: Exodus uses reticulum jecoris for the liver appendage. | opus: Exo 29:13 reticulum jecoris (all 9 links)
+H3532	ls:agnus	council codex+opus	codex: Exodus uses agnos and agnus for lambs. | opus: Exo 29:38 agnos anniculos (98 links; label 'agnos' is agnus, not the plant agnos); Exo 12:5 agnus
+H3535	ls:agna1	council codex+opus	codex: Genesis names the ewe lambs agnas. | opus: Gen 21:28 septem agnas gregis; agna1 'ewe lamb', not agna2 'straw'
+H3537	ls:hydria	council codex+opus	codex: Genesis has hydria and Judges lagena for jars. | opus: Gen 24:14 inclina hydriam tuam (15); Jdg 7:16 lagenasque vacuas (3)
+H3537	ls:lagena	council codex+opus	codex: Genesis has hydria and Judges lagena for jars. | opus: Gen 24:14 inclina hydriam tuam (15); Jdg 7:16 lagenasque vacuas (3)
+H3539	ls:iaspis	council codex+opus	codex: Isaiah uses jaspidem for the precious stone; Ezekiel transliterates it. | opus: Isa 54:12 ponam jaspidem propugnacula tua; Ezk 27:16 transliterated chodchod
+H3583	ls:circumlino	council codex+opus	codex: Ezekiel says circumlinisti stibio oculos, painted the eyes with antimony. | opus: Ezk 23:40 circumlinisti stibio oculos tuos (kachalt)
+H3587	-	council codex+opus	codex: Isaiah substitutes fascia pectorali, a breastband, for the branding image. | opus: Isa 3:24 ki tachat yophi left untranslated; fascia pectoralis renders petigil
+H3590	ls:taeda	council codex+opus	codex: Job compares the sparks to tædæ ignis accensæ. | opus: Job 41:10(19) sicut taedae ignis accensae (kidode ʼesh)
+H3596	ls:fraudulentus	council codex+opus	codex: Isaiah names the rogue fraudulentus. | opus: Isa 32:5 neque fraudulentus appellabitur major; Isa 32:7 fraudulenti vasa pessima
+H3635	ls:instauro	council codex+opus	codex: Ezra uses instaurati, construxerunt and exstruxerat of completed building. | opus: Ezr 4:12-16 muri ejus instaurati (4); Ezr 5:11 exstructum; Ezr 6:14 construxerunt
+H3635	ls:construo	council codex+opus	codex: Ezra uses instaurati, construxerunt and exstruxerat of completed building. | opus: Ezr 4:12-16 muri ejus instaurati (4); Ezr 5:11 exstructum; Ezr 6:14 construxerunt
+H3635	ls:exstruo	council codex+opus	codex: Ezra uses instaurati, construxerunt and exstruxerat of completed building. | opus: Ezr 4:12-16 muri ejus instaurati (4); Ezr 5:11 exstructum; Ezr 6:14 construxerunt
+H3647	ls:condo	council codex+opus	codex: Deuteronomy says condita sunt, they are stored up. | opus: Deu 32:34 nonne haec condita sunt apud me (kamus)
+H3665	ls:humilio	council codex+opus	codex: Humiliatus, erubescat and reveritus express humbling in these contexts. | opus: humilio 23 links; 2Ch 33:23 non est reveritus; Lev 26:41 erubescat
+H3665	ls:erubesco	council codex+opus	codex: Humiliatus, erubescat and reveritus express humbling in these contexts. | opus: humilio 23 links; 2Ch 33:23 non est reveritus; Lev 26:41 erubescat
+H3665	ls:revereor	council codex+opus	codex: Humiliatus, erubescat and reveritus express humbling in these contexts. | opus: humilio 23 links; 2Ch 33:23 non est reveritus; Lev 26:41 erubescat
+H3690	ls:fortitudo	council codex+opus	codex: Job renders the confidence as fortitudo tua. | opus: Job 4:6 timor tuus, fortitudo tua (kislathekha), patientia tua; Ps 84(85):9 paraphrased
+H3710	ls:glarea	council codex+opus	codex: Job has glaream and Jeremiah rupes for rocky places. | opus: Jer 4:29 ascenderunt rupes (kephim); Job 30:6 vel super glaream
+H3710	ls:rupes	council codex+opus	codex: Job has glaream and Jeremiah rupes for rocky places. | opus: Jer 4:29 ascenderunt rupes (kephim); Job 30:6 vel super glaream
+H3727	ls:propitiatorius	council codex+opus	codex: Exodus calls the cover propitiatorium and oraculum. | opus: Exo 25:17-21 propitiatorium (neuter of propitiatorius); Exo 25:18-22 oraculum (5)
+H3727	ls:oraculum	council codex+opus	codex: Exodus calls the cover propitiatorium and oraculum. | opus: Exo 25:17-21 propitiatorium (neuter of propitiatorius); Exo 25:18-22 oraculum (5)
+H3749	ls:arula	council codex+opus	codex: Exodus identifies the altar ledge as arula. | opus: Exo 27:5, 38:4 subter arulam altaris (karkob)
+H3753	ls:carruca1	council codex+opus	codex: Isaiah uses carrucis in the list of modes of transport. | opus: Isa 66:20 et in carrucis (kirkaroth)
+H3761	-	council codex+opus	codex: Carmelitide is a gentilic form with no corresponding listed entry; Carmelus is the place. | opus: gentilic of Carmel in Judah (Carmelitide, Nabal Carmeli); L&S Carmelus is only Mount Carmel, a different place
+H3765	ls:extermino	council codex+opus	codex: The psalm says exterminavit eam of the boar ravaging the vine. | opus: Ps 79(80):14 exterminavit eam aper de silva (yekharsemennah); aper renders chazir
+H3767	ls:crus	council codex+opus	codex: Leviticus has crura for legs and Exodus pedes for the animal's legs. | opus: Exo 12:9 caput cum pedibus ejus et intestinis (keraʽav = pedibus, qirbo = intestinis); Lev 1:9 pedibus; Lev 11:21, Amo 3:12 crura
+H3767	ls:pes	council codex+opus	codex: Leviticus has crura for legs and Exodus pedes for the animal's legs. | opus: Exo 12:9 caput cum pedibus ejus et intestinis (keraʽav = pedibus, qirbo = intestinis); Lev 1:9 pedibus; Lev 11:21, Amo 3:12 crura
+H3776	ls:agna1	council codex+opus	codex: Leviticus uses agnam for the ewe lamb. | opus: Lev 5:6 agnam sive capram (agna1 ewe lamb)
+H3799	ls:maculo	council codex+opus	codex: Jeremiah says maculata es, you are stained. | opus: Jer 2:22 maculata es in iniquitate tua (nikhtam)
+H3816	ls:populus1	council codex+opus	codex: The psalms use populi and gentes for peoples. | opus: Gen 25:23, Ps 148:11, Isa 55:4 populi; Ps 46(47):4, Pro 14:34 gentes
+H3816	ls:gens	council codex+opus	codex: The psalms use populi and gentes for peoples. | opus: Gen 25:23, Ps 148:11, Isa 55:4 populi; Ps 46(47):4, Pro 14:34 gentes
+H3862	ls:cuneus1	council codex+opus	codex: Samuel says cuneum prophetarum, a company of prophets. | opus: 1Sa 19:20 cuneum prophetarum vaticinantium (lahaqath hannebiʼim)
+H3914	ls:lorum	council codex+opus	codex: Kings describes the ornament as lora, bands. | opus: 1Ki 7:29 quasi lora ex aere dependentia (loyoth); 7:30, 36 paraphrased
+H3938	-	council codex+opus	codex: Genesis paraphrases the request to eat as da mihi de coctione, give me some stew. | opus: Gen 25:30 'da mihi de coctione hac' paraphrases halʽiteni (let me gulp); coctio renders the stew
+H3954	ls:serotinus	council codex+opus	codex: Amos renders the late growth with serotinus. | opus: Amo 7:1 in principio germinantium serotini imbris, et ecce serotinus post tonsionem regis (laqesh)
+H3963	-	council codex+opus	codex: Hosea expresses the measure as dimidio coro, half a cor. | opus: Hos 3:2 'dimidio coro hordei' paraphrases lethekh (half-kor); L&S has no corus measure, dimidius is only a component
+H3969	ls:centum	council codex+opus	codex: Daniel has centum viginti, one hundred and twenty. | opus: Dan 6:1 satrapas centum viginti; Ezr 6:17 vitulos centum; Ezr 7:22 centum talenta
+H3973	ls:abjectio	council codex+opus	codex: Lamentations uses abjectionem for refuse. | opus: Lam 3:45 eradicationem (sechi) et abjectionem (maʼos)
+H4005	ls:electus1	council codex+opus	codex: Ezekiel has electos and Deuteronomy præcipuum for choice things. | opus: Ezk 23:7 electos, Gen 23:6 in electis sepulchris, Exo 15:4 electi principes, Jer 22:7 electas cedros; Deu 12:11 quidquid praecipuum est
+H4005	ls:praecipuus	council codex+opus	codex: Ezekiel has electos and Deuteronomy præcipuum for choice things. | opus: Ezk 23:7 electos, Gen 23:6 in electis sepulchris, Exo 15:4 electi principes, Jer 22:7 electas cedros; Deu 12:11 quidquid praecipuum est
+H4016	ls:verendus	council codex+opus	codex: Deuteronomy uses verenda for the private parts. | opus: Deu 25:11 apprehenderit verenda ejus (neuter plural of verendus)
+H4037	ls:culter	council codex+opus	codex: Chronicles uses cultris for the cutting instruments. | opus: 2Sa 12:31 serravit (megerah), ferrata carpenta (charitse habbarzel), divisitque cultris (magzeroth)
+H4040	ls:volumen	council codex+opus	codex: Ezra has volumen unum, one scroll. | opus: Ezr 6:2 volumen unum (megillah)
+H4044	ls:scutum	council codex+opus	codex: Lamentations renders the covering as scutum cordis, a shield of the heart. | opus: Lam 3:65 dabis eis scutum cordis (meginnat leb)
+H4052	ls:trabs	council codex+opus	codex: Kings renders the structural feature as trabes. | opus: 1Ki 6:6 trabes autem posuit in domo per circuitum forinsecus (migraʽoth)
+H4054	ls:suburbanus	council codex+opus	codex: Leviticus and Numbers use suburbana for the surrounding pasturelands. | opus: Lev 25:34 suburbana autem eorum, Num 35, Jos 21 (all 30 links)
+H4063	ls:vestis	council codex+opus	codex: The parallel Samuel and Chronicles passages use vestes and tunicas. | opus: 2Sa 10:4 praescidit vestes eorum; 1Ch 19:4 praecidit tunicas eorum (madvehem)
+H4063	ls:tunica	council codex+opus	codex: The parallel Samuel and Chronicles passages use vestes and tunicas. | opus: 2Sa 10:4 praescidit vestes eorum; 1Ch 19:4 praecidit tunicas eorum (madvehem)
+H4115	ls:nervus	council codex+opus	codex: Jeremiah and Chronicles use nervum for the stocks. | opus: 2Ch 16:10 mitti in nervum, Jer 20:2-3, 29:26 (label 'nerua' is nervus, not the name Nerva)
+H4193	ls:mors	council codex+opus	codex: Ezra has sive in mortem, whether to death. | opus: Ezr 7:26 sive in mortem (hen lemoth)
+H4200	ls:promptuarium	council codex+opus	codex: The psalm uses promptuaria for the full storehouses. | opus: Ps 143(144):13 promptuaria eorum plena (mezawenu)
+H4215	ls:arcturus	council codex+opus	codex: Job associates the cold with Arcturus. | opus: Job 37:9 et ab Arcturo frigus (mimmezarim)
+H4257	-	council codex+opus	codex: The psalm titles retain Maëleth and Maheleth without an L&S entry. | opus: Ps 52(53):1, 87(88):1 transliterated Maeleth / Maheleth
+H4267	ls:suspendium	council codex+opus	codex: Job says elegit suspendium anima mea, my soul chose hanging. | opus: Job 7:15 elegit suspendium anima mea (machanaq)
+H4274	ls:lapicidinae	council codex+opus	codex: Kings and Chronicles use lapicidinis for the quarry. | opus: 2Ki 12:12, 22:6 lapides de lapicidinis (ʼabne machtseb); 2Ch 34:11
+H4300	ls:lamina	council codex+opus	codex: Job describes the rods as laminæ ferreæ, iron plates. | opus: Job 40:13(18) cartilago illius quasi laminae ferreae (kimtil barzel)
+H4323	-	council codex+opus	codex: Samuel paraphrases the crossing as transierunt and gustata paululum aqua. | opus: 2Sa 17:20 'transierunt festinanter, gustata paululum aqua' paraphrases ʽabru mikhal hammayim
+H4329	-	council codex+opus	codex: Kings transliterates musach, with no L&S entry supplied. | opus: 2Ki 16:18 transliterated Musach
+H4350	ls:basis	council codex+opus	codex: Kings calls the stands bases. | opus: 1Ki 7:27-43 decem bases aeneas (label 'basisis' is basis), all 17 links
+H4369	ls:basis	council codex+opus	codex: Zechariah uses basem suam for its base. | opus: Zec 5:11 ponatur ibi super basem suam
+H4377	ls:pretium	council codex+opus	codex: Pretio expresses value; venalia are wares for sale. | opus: Num 20:19 in pretio; Neh 13:16, 13:20 venalia
+H4377	ls:venalis	council codex+opus	codex: Pretio expresses value; venalia are wares for sale. | opus: Num 20:19 in pretio; Neh 13:16, 13:20 venalia
+H4387	ls:inscriptio	council codex+opus	codex: The psalm title renders Miktam as tituli inscriptio. | opus: Ps 15(16):1, 55-59 titles 'tituli inscriptio' (from the Greek stelographia)
+H4423	ls:crypta	council codex+opus	codex: Jeremiah renders the mortar or brickwork location as crypta. | opus: Jer 43:9 in crypta (bammelet) quae est sub muro latericio (bammalben)
+H4453	-	council codex+opus	codex: Daniel transliterates Malasar, with no listed L&S entry. | opus: Dan 1:11, 16 kept as the name Malasar
+H4454	ls:retorqueo	council codex+opus	codex: Leviticus uses retorto and retorquebit for twisting the head. | opus: Lev 1:15 retorto ad collum capite; Lev 5:8 retorquebit caput ejus
+H4456	ls:serotinus	council codex+opus	codex: Deuteronomy and Job use serotinam or serotinum for late rain. | opus: Deu 11:14 pluviam temporaneam et serotinam (all 8 links)
+H4491	ls:incessus	council codex+opus	codex: Kings calls Jehu's driving incessus. | opus: 2Ki 9:20 est autem incessus quasi incessus Jehu (minhag, twice)
+H4504	ls:hostia	council codex+opus	codex: Daniel uses hostias and sacrificare for the offering. | opus: Dan 2:46 hostias, et incensum (minchah venichochin); Ezr 7:17 sacrificia, et libamina (minchathehon)
+H4504	ls:sacrificium	council codex+opus	codex: Daniel uses hostias and sacrificare for the offering. | opus: Dan 2:46 hostias, et incensum (minchah venichochin); Ezr 7:17 sacrificia, et libamina (minchathehon)
+H4509	-	council codex+opus	codex: Miamin is distinct from Benjamin despite a variant rendering. | opus: Miamin (Neh 12:17); 2Ch 31:15 Benjamin for Minyamin, but L&S Benjamin is the patriarch, a different name
+H4530	ls:oblatio	council codex+opus	codex: Deuteronomy renders the offering as oblationem spontaneam. | opus: Deu 16:10 oblationem spontaneam manus tuae: missath = oblationem, nidbath yad = spontaneam manus
+H4540	ls:operimentum	council codex+opus	codex: Ezekiel says omnis lapis pretiosus operimentum tuum. | opus: Ezk 28:13 omnis lapis pretiosus operimentum tuum (mesukkathekha)
+H4555	ls:cervical	council codex+opus	codex: Ezekiel renders the veils as cervicalia. | opus: Ezk 13:18, 21 faciunt cervicalia (mispachoth)
+H4566	ls:opus1	council codex+opus	codex: Job uses opera eorum for their works. | opus: Job 34:25 novit enim opera eorum (maʽbedehem)
+H4567	ls:opus1	council codex+opus	codex: Daniel says omnia opera ejus vera, all his works are true. | opus: Dan 4:34 quia omnia opera ejus vera (maʽbadohi)
+H4584	-	council codex+opus	codex: Maon is the name in the verses and has no listed entry. | opus: Maon (Josh 15:55); no L&S entry, Chanaan unrelated
+H4623	ls:cohibeo	council codex+opus	codex: Proverbs says non potest cohibere spiritum, cannot restrain his spirit. | opus: Pro 25:28 vir qui non potest in loquendo cohibere spiritum suum (ʼen maʽtsar lerucho)
+H4625	ls:pravus	council codex+opus	codex: Isaiah contrasts prava with recta, crooked things with straight. | opus: Isa 42:16 et prava in directa (maʽaqashim lemishor)
+H4632	-	council codex+opus	codex: Maara is a place name without a listed L&S entry. | opus: Josh 13:4 Maara Sidoniorum; no L&S entry (Chanaan is a different name in the verse)
+H4645	ls:contrarius	council codex+opus	codex: Job says posuisti me contrarium tibi, you set me against you. | opus: Job 7:20 quare posuisti me contrarium tibi (lemiphgaʽ lakh)
+H4659	ls:opus1	council codex+opus	codex: In Psalm 46, opera Domini renders the works of the Lord; opera is the plural of opus. | opus: mip'alot = works; Vulgate 'opera Domini' (PSA.46.9) is neuter plural of opus; antequam in PRO.8.22 is a paraphrase
+H4662	ls:descriptio	council codex+opus	codex: Numerum descriptionis populi renders the number of the census. | opus: 2SA.24.9 'numerum descriptionis': numerus = mispar, descriptio = miphqad (census)
+H4668	ls:clavis	council codex+opus	codex: Clavem is the key used to open the door and the key of David's house. | opus: key; Vulgate clavem (JDG.3.25, ISA.22.22) is clavis, not the verb clavo
+H4669	ls:aperio	council codex+opus	codex: The opening of the lips is expressed by aperiam in Proverbs 8:6. | opus: PRO.8.6 opening of my lips -> 'aperientur labia mea'
+H4678	ls:titulus	council codex+opus	codex: The pillar erected over Rachel's grave is called a titulus. | opus: pillar/monument -> titulum (GEN.35.20, 2SA.18.18)
+H4679	ls:praesidium	council codex+opus	codex: The stronghold is a praesidium in the cited passages and an arx in David's city. | opus: stronghold -> praesidium (1CH.12.17, JER.51.30), 'in arce' (1CH.11.7) is arx not arceo
+H4679	ls:arx	council codex+opus	codex: The stronghold is a praesidium in the cited passages and an arx in David's city. | opus: stronghold -> praesidium (1CH.12.17, JER.51.30), 'in arce' (1CH.11.7) is arx not arceo
+H4691	ls:necessitas	council codex+opus	codex: De necessitatibus renders the distress from which the Lord delivers. | opus: distress -> de necessitatibus (PSA.25.17, PSA.107.6), all links
+H4696	ls:frons2	council codex+opus	codex: Fronte means forehead in the passages about Aaron and the Philistine. | opus: forehead = frons, frontis (frons2); frons1 is foliage
+H4707	ls:specula1	council codex+opus	codex: Specula is the lookout or watchtower in the cited verses. | opus: watch-tower = specula 'look-out' (specula1), not specula 'slight hope'
+H4708	-	council codex+opus	codex: Maspha is the place name; Indus is unrelated. | opus: Maspha/Mesphe, no L&S entry; Indus is unrelated
+H4716	ls:fetor	council codex+opus	codex: The decayed or foul condition is rendered fetor in Isaiah 3 and favilla in Isaiah 5. | opus: rottenness -> foetor (ISA.3.24); ISA.5.24 root as rottenness -> quasi favilla
+H4716	ls:favilla	council codex+opus	codex: The decayed or foul condition is rendered fetor in Isaiah 3 and favilla in Isaiah 5. | opus: rottenness -> foetor (ISA.3.24); ISA.5.24 root as rottenness -> quasi favilla
+H4728	ls:venalis	council codex+opus	codex: Venalia denotes the goods brought for sale on the Sabbath. | opus: NEH.10.32 wares -> venalia; importo renders the verb 'bring'
+H4752	ls:stilla	council codex+opus	codex: Isaiah 40:15 compares the nations to a stilla situlae, a drop from a bucket. | opus: ISA.40.15 drop of a bucket -> stilla situlae; situla renders deli
+H4760	ls:vesicula	council codex+opus	codex: Vesiculam gutturis denotes the bird's crop in Leviticus. | opus: LEV.1.16 crop -> vesiculam gutturis
+H4773	ls:acervus	council codex+opus	codex: The Vulgate interprets the word as the stone heap, acervum Mercurii. | opus: PRO.26.8 stone-heap -> in acervum Mercurii; acervus is the heap, Mercurii a gloss on it
+H4780	-	council codex+opus	codex: The Vulgate recasts the insult as a woman who seizes a man; it does not separately render rebelliousness. | opus: 1SA.20.30 son of the perverse rebellious woman paraphrased 'mulieris virum ultro rapientis'; no word renders mardut
+H4783	ls:persequor	council codex+opus	codex: Persequentem crudeliter expresses the persecution in Isaiah 14. | opus: ISA.14.6 persecution unrestrained -> persequentem crudeliter; crudeliter renders beli chasakh
+H4805	ls:exaspero	council codex+opus	codex: Rebellion is rendered by exasperans and these other terms in the cited verses. | opus: rebellious house -> domus exasperans (EZK.2.5), exasperatrix (EZK.2.8), irritatores (EZK.2.7); DEU.31.27 contentionem; PRO.17.11 jurgia
+H4805	ls:contentio	council codex+opus	codex: Rebellion is rendered by exasperans and these other terms in the cited verses. | opus: rebellious house -> domus exasperans (EZK.2.5), exasperatrix (EZK.2.8), irritatores (EZK.2.7); DEU.31.27 contentionem; PRO.17.11 jurgia
+H4805	ls:irritator	council codex+opus	codex: Rebellion is rendered by exasperans and these other terms in the cited verses. | opus: rebellious house -> domus exasperans (EZK.2.5), exasperatrix (EZK.2.8), irritatores (EZK.2.7); DEU.31.27 contentionem; PRO.17.11 jurgia
+H4805	ls:jurgium	council codex+opus	codex: Rebellion is rendered by exasperans and these other terms in the cited verses. | opus: rebellious house -> domus exasperans (EZK.2.5), exasperatrix (EZK.2.8), irritatores (EZK.2.7); DEU.31.27 contentionem; PRO.17.11 jurgia
+H4805	ls:exasperatrix	council codex+opus	codex: Rebellion is rendered by exasperans and these other terms in the cited verses. | opus: rebellious house -> domus exasperans (EZK.2.5), exasperatrix (EZK.2.8), irritatores (EZK.2.7); DEU.31.27 contentionem; PRO.17.11 jurgia
+H4815	ls:amarus	council codex+opus	codex: Amarissimo renders bitter in the cited verse. | opus: DEU.32.24 bitter destruction -> morsu amarissimo; morsus renders qeteb
+H4828	ls:amicus2	council codex+opus	codex: Amico and sodales denote friends and companions. | opus: Gen 26:26 amicus, Prov 19:7 amici, Judg 15:2 amico, Judg 14:20 amicis; Judg 14:11 sodales
+H4828	ls:sodalis	council codex+opus	codex: Amico and sodales denote friends and companions. | opus: Gen 26:26 amicus, Prov 19:7 amici, Judg 15:2 amico, Judg 14:20 amicis; Judg 14:11 sodales
+H4844	ls:lactuca	council codex+opus	codex: Wild lettuce renders bitter herbs; amaritudinibus renders bitterness in Lamentations. | opus: bitter herbs -> lactucis agrestibus (EXO.12.8, NUM.9.11); LAM.3.15 bitterness -> amaritudinibus
+H4844	ls:amaritudo	council codex+opus	codex: Wild lettuce renders bitter herbs; amaritudinibus renders bitterness in Lamentations. | opus: bitter herbs -> lactucis agrestibus (EXO.12.8, NUM.9.11); LAM.3.15 bitterness -> amaritudinibus
+H4849	ls:impius	council codex+opus	codex: Impiissima describes the wicked Athaliah. | opus: 2CH.24.7 wicked woman -> Athalia impiissima (superlative of impius)
+H4857	-	council codex+opus	codex: The drawing place is absent from Jerome's rendering of Judges 5:11. | opus: JDG.5.11 among the drawing-places paraphrased 'ubi collisi sunt currus et hostium suffocatus est exercitus'
+H4866	ls:partus2	council codex+opus	codex: Partum and contritione render the place or crisis of childbirth. | opus: children come to the birth -> usque ad partum (2KI.19.3, ISA.37.3); HOS.13.13 breaking forth -> in contritione filiorum
+H4866	ls:contritio	council codex+opus	codex: Partum and contritione render the place or crisis of childbirth. | opus: children come to the birth -> usque ad partum (2KI.19.3, ISA.37.3); HOS.13.13 breaking forth -> in contritione filiorum
+H4869	ls:susceptor	council codex+opus	codex: These render the high refuge or stronghold in the cited passages. | opus: high refuge -> susceptor meus (PSA.18.3 etc., 8 links), refugium (PSA.9.10), munimenta (ISA.25.12)
+H4869	ls:refugium	council codex+opus	codex: These render the high refuge or stronghold in the cited passages. | opus: high refuge -> susceptor meus (PSA.18.3 etc., 8 links), refugium (PSA.9.10), munimenta (ISA.25.12)
+H4869	ls:munimentum	council codex+opus	codex: These render the high refuge or stronghold in the cited passages. | opus: high refuge -> susceptor meus (PSA.18.3 etc., 8 links), refugium (PSA.9.10), munimenta (ISA.25.12)
+H4894	ls:siccatio	council codex+opus	codex: Siccatio sagenarum is the place for spreading nets to dry. | opus: place for spreading nets -> siccatio sagenarum (EZK.26.5, 26.14, 47.10)
+H4895	ls:insania	council codex+opus	codex: Jerome renders the hostility as madness in Hosea. | opus: hatred rendered multitudinem amentiae (HOS.9.7) and insania (HOS.9.8)
+H4895	ls:amentia	council codex+opus	codex: Jerome renders the hostility as madness in Hosea. | opus: hatred rendered multitudinem amentiae (HOS.9.7) and insania (HOS.9.8)
+H4905	ls:intellectus2	council codex+opus	codex: Intellectus in psalm titles and sapienter in the instruction render the term. | opus: Maskil titles -> intellectus (PSA.32.1 etc., 12 links); PSA.47.8 psallite sapienter
+H4905	ls:sapienter	council codex+opus	codex: Intellectus in psalm titles and sapienter in the instruction render the term. | opus: Maskil titles -> intellectus (PSA.32.1 etc., 12 links); PSA.47.8 psallite sapienter
+H4930	ls:clavus	council codex+opus	codex: Clavi are the nails in Ecclesiastes. | opus: ECC.12.11 nails -> quasi clavi in altum defixi
+H4959	ls:palpo1	council codex+opus	codex: These verbs render feeling, searching and touching in the examples. | opus: feel -> palpato eo (GEN.27.22, 6 links), search -> scrutanti (GEN.31.34), GEN.27.12 attrectaverit
+H4959	ls:scrutor	council codex+opus	codex: These verbs render feeling, searching and touching in the examples. | opus: feel -> palpato eo (GEN.27.22, 6 links), search -> scrutanti (GEN.31.34), GEN.27.12 attrectaverit
+H4959	ls:attrecto	council codex+opus	codex: These verbs render feeling, searching and touching in the examples. | opus: feel -> palpato eo (GEN.27.22, 6 links), search -> scrutanti (GEN.31.34), GEN.27.12 attrectaverit
+H4964	ls:camus	council codex+opus	codex: Camus and frenum mean bridle or bit. | opus: Prov 26:3, 2Ki 19:28 camus; Isa 37:29 frenum, 2Sa 8:1 frenum tributi; Ps 32:9 in camo et freno
+H4964	ls:frenum	council codex+opus	codex: Camus and frenum mean bridle or bit. | opus: Prov 26:3, 2Ki 19:28 camus; Isa 37:29 frenum, 2Sa 8:1 frenum tributi; Ps 32:9 in camo et freno
+H4978	ls:munus	council codex+opus	codex: Munera means gifts in both Daniel passages. | opus: Aramaic gift -> munera (DAN.2.6, 2.48, 5.17); munero is a lemmatizer slip for munus
+H4999	ls:speciosus	council codex+opus	codex: The pasture or dwelling is rendered by desert's pleasant places, fields, and sanctuary. | opus: pastures -> speciosa deserti (PSA.65.13, 7 links), arva deserti (JER.23.10); PSA.83.13 ne'ot Elohim -> sanctuarium Dei
+H4999	ls:arvum	council codex+opus	codex: The pasture or dwelling is rendered by desert's pleasant places, fields, and sanctuary. | opus: pastures -> speciosa deserti (PSA.65.13, 7 links), arva deserti (JER.23.10); PSA.83.13 ne'ot Elohim -> sanctuarium Dei
+H4999	ls:sanctuarium	council codex+opus	codex: The pasture or dwelling is rendered by desert's pleasant places, fields, and sanctuary. | opus: pastures -> speciosa deserti (PSA.65.13, 7 links), arva deserti (JER.23.10); PSA.83.13 ne'ot Elohim -> sanctuarium Dei
+H5002	ls:aio	council codex+opus	codex: Ait and dixit introduce the divine or prophetic utterance. | opus: ne'um YHWH -> ait Dominus (156 links) or dicit Dominus (138 links)
+H5002	ls:dico2	council codex+opus	codex: Ait and dixit introduce the divine or prophetic utterance. | opus: ne'um YHWH -> ait Dominus (156 links) or dicit Dominus (138 links)
+H5040	ls:stultitia	council codex+opus	codex: Stultitiam renders her exposed shame in Hosea. | opus: HOS.2.12 her lewdness -> revelabo stultitiam ejus
+H5055	ls:ventilo	council codex+opus	codex: Ventilabit, cornu percutere and invaserit describe attacks with horns. | opus: gore/push -> ventilabit (DEU.33.17, 6 links), cornu percusserit (EXO.21.28), invaserit (EXO.21.32)
+H5055	ls:percutio	council codex+opus	codex: Ventilabit, cornu percutere and invaserit describe attacks with horns. | opus: gore/push -> ventilabit (DEU.33.17, 6 links), cornu percusserit (EXO.21.28), invaserit (EXO.21.32)
+H5055	ls:invado	council codex+opus	codex: Ventilabit, cornu percutere and invaserit describe attacks with horns. | opus: gore/push -> ventilabit (DEU.33.17, 6 links), cornu percusserit (EXO.21.28), invaserit (EXO.21.32)
+H5058	ls:carmen1	council codex+opus	codex: Songs, hymns, psalms and singing render musical performance in these passages. | opus: on stringed instruments -> in carminibus (PSA.4.1; carmen1 song, not carmen2 card), in hymnis (PSA.61.1), psalmos (ISA.38.20, HAB.3.19), PSA.69.13 psallebant
+H5058	ls:hymnus	council codex+opus	codex: Songs, hymns, psalms and singing render musical performance in these passages. | opus: on stringed instruments -> in carminibus (PSA.4.1; carmen1 song, not carmen2 card), in hymnis (PSA.61.1), psalmos (ISA.38.20, HAB.3.19), PSA.69.13 psallebant
+H5058	ls:psallo	council codex+opus	codex: Songs, hymns, psalms and singing render musical performance in these passages. | opus: on stringed instruments -> in carminibus (PSA.4.1; carmen1 song, not carmen2 card), in hymnis (PSA.61.1), psalmos (ISA.38.20, HAB.3.19), PSA.69.13 psallebant
+H5058	ls:psalmus	council codex+opus	codex: Songs, hymns, psalms and singing render musical performance in these passages. | opus: on stringed instruments -> in carminibus (PSA.4.1; carmen1 song, not carmen2 card), in hymnis (PSA.61.1), psalmos (ISA.38.20, HAB.3.19), PSA.69.13 psallebant
+H5103	ls:flumen	council codex+opus	codex: Flumen and fluvius both render the river in Ezra. | opus: 'beyond the River' -> trans flumen (EZR.4.10 etc.); trans renders 'abar; DAN.7.10 fluvius igneus
+H5103	ls:fluvius	council codex+opus	codex: Flumen and fluvius both render the river in Ezra. | opus: 'beyond the River' -> trans flumen (EZR.4.10 etc.); trans renders 'abar; DAN.7.10 fluvius igneus
+H5120	ls:moveo	council codex+opus	codex: Moveatur renders the earth's shaking. | opus: PSA.99.1 let the earth quake -> moveatur terra
+H5122	ls:publico	council codex+opus	codex: Publicetur renders the house being made a refuse heap by a different idiom. | opus: house made a dunghill -> domus publicetur (EZR.6.11), publicabuntur (DAN.2.5)
+H5124	ls:dormitatio	council codex+opus	codex: Dormitatio means drowsiness in Proverbs. | opus: PRO.23.21 drowsiness -> vestietur pannis dormitatio
+H5138	ls:pulmentum	council codex+opus	codex: Pulmentum and coctio denote the cooked stew. | opus: pottage -> pulmentum (GEN.25.29, 2KI.4.38, HAG.2.12), de coctione (2KI.4.40)
+H5138	ls:coctio1	council codex+opus	codex: Pulmentum and coctio denote the cooked stew. | opus: pottage -> pulmentum (GEN.25.29, 2KI.4.38, HAG.2.12), de coctione (2KI.4.40)
+H5143	ls:crudelitas	council codex+opus	codex: Crudelitas renders the enemy's harmful conduct in Esther. | opus: EST.7.4 the king's damage -> cujus crudelitas redundat in regem (loose rendering, but crudelitas carries nezeq)
+H5168	ls:nos	council codex+opus	codex: Nos explicitly renders we in the cited verses. | opus: we -> nos vero quid sumus (EXO.16.7-8), Nos inique egimus (LAM.3.42)
+H5192	ls:onerosus	council codex+opus	codex: Onerosa renders the weight of sand. | opus: PRO.27.3 weight of sand -> onerosa arena
+H5205	ls:moveo	council codex+opus	codex: Moverem labia renders the motion of the lips. | opus: JOB.16.5 the moving of my lips -> moverem labia mea
+H5206	ls:instabilis	council codex+opus	codex: Instabilis renders Jerusalem's condition after her sin. | opus: LAM.1.8 she became a removed thing -> instabilis facta est
+H5231	ls:insidiae	council codex+opus	codex: Insidiis describes the deceptive wiles in Numbers. | opus: NUM.25.18 wiles -> decepere insidiis; hostiliter renders tsorerim
+H5326	ls:plantarium1	council codex+opus	codex: Plantario ferri renders the firm iron element of the kingdom. | opus: DAN.2.41 strength of iron -> de plantario ferri (plantarium1 nursery, not sole of foot)
+H5329	ls:finis	council codex+opus	codex: In finem renders the psalm title; urgere describes overseeing the work. | opus: lamnatseach -> in finem (53 links); EZR.3.8 to oversee -> ut urgerent opus
+H5329	ls:urgeo	council codex+opus	codex: In finem renders the psalm title; urgere describes overseeing the work. | opus: lamnatseach -> in finem (53 links); EZR.3.8 to oversee -> ut urgerent opus
+H5354	ls:taedet	council codex+opus	codex: Taedet expresses loathing life in Job. | opus: JOB.10.1 my soul is weary -> taedet animam meam
+H5379	ls:munus	council codex+opus	codex: Munera renders gifts in 2 Samuel. | opus: 2SA.19.42 any gift -> aut munera nobis data sunt; propior is the previous verse
+H5407	ls:accusatio	council codex+opus	codex: Accusatio identifies the letter of accusation in Ezra. | opus: Aramaic letter -> Accusatio quam misistis (EZR.4.18), epistola accusationis (EZR.4.7)
+H5420	ls:dissipo	council codex+opus	codex: Dissipaverunt renders breaking up the paths. | opus: JOB.30.13 they mar my path -> dissipaverunt itinera mea
+H5460	ls:magistratus	council codex+opus	codex: Magistratus names officials in Daniel. | opus: Aramaic prefects -> magistratus (DAN.2.48, 3.2), all links
+H5461	ls:magistratus	council codex+opus	codex: Magistratuum denotes rulers in Ezra and Nehemiah. | opus: rulers -> magistratus (EZR.9.2, NEH.2.16 etc.), 17 links
+H5465	ls:nervus	council codex+opus	codex: Nervo is the stock restraining the feet in Job. | opus: stocks -> posuisti in nervo pedem meum (JOB.13.27, 33.11)
+H5469	ls:tornatilis	council codex+opus	codex: Tornatilis describes the rounded, turned bowl. | opus: SNG.7.3 round goblet -> crater tornatilis; crater renders aggan
+H5470	ls:carcer	council codex+opus	codex: Carcer is Joseph's prison. | opus: prison house -> carcer (GEN.39.20-23, 40.3)
+H5498	ls:traho	council codex+opus	codex: Detraxerint and lacerandum render dragging and tearing. | opus: 2Sa 17:13 trahemus eam; Jer 49:20, 50:45 nisi detraxerint; Jer 15:3 canes ad lacerandum
+H5498	ls:detraho	council codex+opus	codex: Detraxerint and lacerandum render dragging and tearing. | opus: 2Sa 17:13 trahemus eam; Jer 49:20, 50:45 nisi detraxerint; Jer 15:3 canes ad lacerandum
+H5498	ls:lacero	council codex+opus	codex: Detraxerint and lacerandum render dragging and tearing. | opus: 2Sa 17:13 trahemus eam; Jer 49:20, 50:45 nisi detraxerint; Jer 15:3 canes ad lacerandum
+H5545	ls:dimitto	council codex+opus	codex: These expressions render forgiving or being gracious to the offender. | opus: forgive -> dimittetur (Lev 4), propitius erit (LEV.4.20), propitiaberis (1KI.8.50), ignoscat (DEU.29.19)
+H5545	ls:propitius	council codex+opus	codex: These expressions render forgiving or being gracious to the offender. | opus: forgive -> dimittetur (Lev 4), propitius erit (LEV.4.20), propitiaberis (1KI.8.50), ignoscat (DEU.29.19)
+H5545	ls:propitio	council codex+opus	codex: These expressions render forgiving or being gracious to the offender. | opus: forgive -> dimittetur (Lev 4), propitius erit (LEV.4.20), propitiaberis (1KI.8.50), ignoscat (DEU.29.19)
+H5545	ls:ignosco	council codex+opus	codex: These expressions render forgiving or being gracious to the offender. | opus: forgive -> dimittetur (Lev 4), propitius erit (LEV.4.20), propitiaberis (1KI.8.50), ignoscat (DEU.29.19)
+H5547	ls:propitiatio	council codex+opus	codex: Propitiatio expresses forgiveness in the cited verses. | opus: forgiveness -> apud te propitiatio est (PSA.130.4), DAN.9.9 propitiatio
+H5561	ls:aroma	council codex+opus	codex: Aromatum identifies the spices of the incense. | opus: sweet spices -> incensum aromatum (EXO.40.27), aromata (EXO.30.34)
+H5569	ls:aculeatus	council codex+opus	codex: Aculeatum describes the bristling locust. | opus: JER.51.27 rough locusts -> quasi bruchum aculeatum
+H5583	ls:adjuvo	council codex+opus	codex: Adjuvantes means helping the builders. | opus: EZR.5.2 helping them -> adjuvantes eos
+H5588	ls:iniquus	council codex+opus	codex: Iniquos renders the divided or double-minded people in the psalm. | opus: PSA.119.113 the double-minded -> iniquos odio habui
+H5615	ls:litteratura	council codex+opus	codex: Litteraturam renders the psalmist's ability to count or write. | opus: PSA.71.15 I know not the numbers -> non cognovi litteraturam
+H5627	ls:praevaricatio	council codex+opus	codex: Praevaricatio and transgressio express revolt or wrongdoing. | opus: revolt/wrong -> praevaricationis (DEU.19.16), praevaricationem (ISA.1.5, JER.28.16); ISA.59.13 calumniam et transgressionem
+H5627	ls:transgressio	council codex+opus	codex: Praevaricatio and transgressio express revolt or wrongdoing. | opus: revolt/wrong -> praevaricationis (DEU.19.16), praevaricationem (ISA.1.5, JER.28.16); ISA.59.13 calumniam et transgressionem
+H5675	ls:trans	council codex+opus	codex: Trans flumen means beyond the river. | opus: Aramaic 'beyond (the River)' -> trans flumen (EZR.7.25 etc.)
+H5701	ls:compatior	council codex+opus	codex: Compatiebatur describes the soul grieving for the poor. | opus: JOB.30.25 was not my soul grieved -> compatiebatur anima mea
+H5702	-	council codex+opus	codex: The idea of refraining from marriage is paraphrased as growing old before marrying. | opus: RUT.1.13 would you shut yourselves off -> paraphrased 'ante eritis vetulae quam nubatis'
+H5707	ls:testis1	council codex+opus	codex: Testis and testimonium mean witness and testimony. | opus: witness -> testis (50 links; testis1, not testicle), testimonium (GEN.31.44, falsum testimonium)
+H5707	ls:testimonium	council codex+opus	codex: Testis and testimonium mean witness and testimony. | opus: witness -> testis (50 links; testis1, not testicle), testimonium (GEN.31.44, falsum testimonium)
+H5719	ls:delicatus	council codex+opus	codex: Delicata addresses the voluptuous woman. | opus: ISA.47.8 you lover of pleasures -> audi haec delicata
+H5728	ls:necdum	council codex+opus	codex: Necdum renders not yet born. | opus: ECC.4.3 not yet -> qui necdum natus est
+H5732	ls:tempus	council codex+opus	codex: Tempus renders the appointed time in Daniel. | opus: Aramaic time(s) -> mutat tempora (DAN.2.21), usque ad tempus et tempora (DAN.7.25, 7.12)
+H5756	ls:conforto	council codex+opus	codex: Strengthening oneself and gathering animals render the cited contexts. | opus: flee for safety -> confortamini (JER.4.6, 6.1, ISA.10.31); EXO.9.19 gather -> congrega jumenta
+H5756	ls:congrego	council codex+opus	codex: Strengthening oneself and gathering animals render the cited contexts. | opus: flee for safety -> confortamini (JER.4.6, 6.1, ISA.10.31); EXO.9.19 gather -> congrega jumenta
+H5770	ls:aspicio	council codex+opus	codex: Aspiciebat describes Saul watching David with ill regard. | opus: 1SA.18.9 Saul eyed David -> non rectis oculis Saul aspiciebat
+H5771	ls:iniquitas	council codex+opus	codex: Iniquitas and peccatum render guilt and sin. | opus: iniquity -> iniquitas (203 links); peccatum (LEV.26.43)
+H5771	ls:peccatum	council codex+opus	codex: Iniquitas and peccatum render guilt and sin. | opus: iniquity -> iniquitas (203 links); peccatum (LEV.26.43)
+H5772	ls:pudicitia	council codex+opus	codex: Pudicitiae renders the conjugal obligation in Exodus. | opus: EXO.21.10 her marital right -> pretium pudicitiae
+H5773	ls:vertigo	council codex+opus	codex: Spiritus vertiginis renders the spirit of distortion. | opus: ISA.19.14 spirit of distortion -> spiritum vertiginis
+H5781	ls:strideo	council codex+opus	codex: Stridebo describes the groaning under a heavy load. | opus: AMO.2.13 I press/totter -> stridebo ... sicut stridet plaustrum
+H5791	ls:supplanto	council codex+opus	codex: These verbs express perverting justice, overturning or falsifying. | opus: pervert -> perverteret (LAM.3.36), supplantat judicium / subvertit (JOB.8.3), vias peccatorum disperdet (PSA.146.9), AMO.8.5 supponamus stateras dolosas
+H5791	ls:subverto	council codex+opus	codex: These verbs express perverting justice, overturning or falsifying. | opus: pervert -> perverteret (LAM.3.36), supplantat judicium / subvertit (JOB.8.3), vias peccatorum disperdet (PSA.146.9), AMO.8.5 supponamus stateras dolosas
+H5791	ls:perverto	council codex+opus	codex: These verbs express perverting justice, overturning or falsifying. | opus: pervert -> perverteret (LAM.3.36), supplantat judicium / subvertit (JOB.8.3), vias peccatorum disperdet (PSA.146.9), AMO.8.5 supponamus stateras dolosas
+H5791	ls:disperdo	council codex+opus	codex: These verbs express perverting justice, overturning or falsifying. | opus: pervert -> perverteret (LAM.3.36), supplantat judicium / subvertit (JOB.8.3), vias peccatorum disperdet (PSA.146.9), AMO.8.5 supponamus stateras dolosas
+H5791	ls:suppono	council codex+opus	codex: These verbs express perverting justice, overturning or falsifying. | opus: pervert -> perverteret (LAM.3.36), supplantat judicium / subvertit (JOB.8.3), vias peccatorum disperdet (PSA.146.9), AMO.8.5 supponamus stateras dolosas
+H5794	ls:fortis	council codex+opus	codex: Strong, fierce, bold and harsh express the forceful qualities in context. | opus: strong -> fortissimis (PSA.18.18); fierce of face -> impudens facie (DAN.8.23), gentem procacissimam (DEU.28.50); fierce anger -> pertinax (GEN.49.7)
+H5794	ls:procax	council codex+opus	codex: Strong, fierce, bold and harsh express the forceful qualities in context. | opus: strong -> fortissimis (PSA.18.18); fierce of face -> impudens facie (DAN.8.23), gentem procacissimam (DEU.28.50); fierce anger -> pertinax (GEN.49.7)
+H5794	ls:impudens	council codex+opus	codex: Strong, fierce, bold and harsh express the forceful qualities in context. | opus: strong -> fortissimis (PSA.18.18); fierce of face -> impudens facie (DAN.8.23), gentem procacissimam (DEU.28.50); fierce anger -> pertinax (GEN.49.7)
+H5794	ls:pertinax	council codex+opus	codex: Strong, fierce, bold and harsh express the forceful qualities in context. | opus: strong -> fortissimis (PSA.18.18); fierce of face -> impudens facie (DAN.8.23), gentem procacissimam (DEU.28.50); fierce anger -> pertinax (GEN.49.7)
+H5868	ls:fortitudo	council codex+opus	codex: Fortitudine spiritus renders the strength of the wind. | opus: ISA.11.15 with his scorching wind -> in fortitudine spiritus sui
+H5905	-	council codex+opus	codex: Hirsemes is the place name; Sara is a different place. | opus: Josh 19:41 Hirsemes; no L&S entry (Sara is a different name in the same verse)
+H5940	ls:pilum	council codex+opus	codex: Pilo is the pestle striking in the mortar. | opus: PRO.27.22 with a pestle -> feriente desuper pilo (pilum 'pestle')
+H5961	ls:arcanus1	council codex+opus	codex: Arcana renders the musical term in Chronicles. | opus: upon Alamoth -> in nablis arcana cantabant (1CH.15.20), pro arcanis (PSA.46.1)
+H5965	ls:fruor	council codex+opus	codex: Fruamur expresses taking delight in Song of Songs. | opus: PRO.7.18 delight ourselves with love -> fruamur cupitis amplexibus; other verses paraphrased
+H5995	ls:faenum	council codex+opus	codex: Foenum renders the cut grain or hay. | opus: sheaves -> quasi foenum post tergum metentis (JER.9.22), plaustrum onustum foeno (AMO.2.13), MIC.4.12, ZEC.12.6
+H6004	ls:obscuro	council codex+opus	codex: Obscuratum and absconditum render darkening and hiding. | opus: LAM.4.1 how is the gold dimmed -> obscuratum est aurum; EZK.28.3 no secret is hidden -> absconditum
+H6004	ls:abscondo	council codex+opus	codex: Obscuratum and absconditum render darkening and hiding. | opus: LAM.4.1 how is the gold dimmed -> obscuratum est aurum; EZK.28.3 no secret is hidden -> absconditum
+H6075	ls:contenebro	council codex+opus	codex: Being blinded and unbelieving render the presumption in these contexts. | opus: presumed -> contenebrati ascenderunt (NUM.14.44, read as 'dark'); HAB.2.4 puffed up -> qui incredulus est
+H6075	ls:incredulus	council codex+opus	codex: Being blinded and unbelieving render the presumption in these contexts. | opus: presumed -> contenebrati ascenderunt (NUM.14.44, read as 'dark'); HAB.2.4 puffed up -> qui incredulus est
+H6095	ls:attonitus	council codex+opus	codex: Attonitis oculis renders the fixed or closed eyes. | opus: PRO.16.30 he shuts his eyes -> attonitis oculis
+H6128	ls:obligatio	council codex+opus	codex: Obligationes and devios describe the crooked or diverted paths. | opus: crooked ways -> per calles devios (JDG.5.6), declinantes in obligationes (PSA.125.5)
+H6128	ls:devius	council codex+opus	codex: Obligationes and devios describe the crooked or diverted paths. | opus: crooked ways -> per calles devios (JDG.5.6), declinantes in obligationes (PSA.125.5)
+H6143	ls:perversus	council codex+opus	codex: Perverso and pravum describe the crooked or perverse mouth. | opus: crooked mouth -> os pravum (PRO.4.24), ore perverso (PRO.6.12); apostata renders beliyya'al
+H6143	ls:pravus	council codex+opus	codex: Perverso and pravum describe the crooked or perverse mouth. | opus: crooked mouth -> os pravum (PRO.4.24), ore perverso (PRO.6.12); apostata renders beliyya'al
+H6157	ls:musca1	council codex+opus	codex: Muscae and coenomyia denote the swarm of flies. | opus: swarms -> omne genus muscarum (EXO.8.17, 5 links), coenomyiam (PSA.78.45, 105.31)
+H6157	ls:coenomyia	council codex+opus	codex: Muscae and coenomyia denote the swarm of flies. | opus: swarms -> omne genus muscarum (EXO.8.17, 5 links), coenomyiam (PSA.78.45, 105.31)
+H6176	ls:myrice1	council codex+opus	codex: Myricae renders the desert shrub. | opus: juniper/shrub -> quasi myricae in deserto (JER.17.6, 48.6)
+H6192	ls:congrego	council codex+opus	codex: Congregatae describes the waters heaped together. | opus: EXO.15.8 the waters piled up -> congregatae sunt aquae; unda renders nozelim
+H6205	ls:caligo1	council codex+opus	codex: Caliginem and nebula render the dark cloud. | opus: caligo 14 links Ex 20:21; 1Ki 8:12 in nebula
+H6205	ls:nebula	council codex+opus	codex: Caliginem and nebula render the dark cloud. | opus: caligo 14 links Ex 20:21; 1Ki 8:12 in nebula
+H6216	ls:calumniator	council codex+opus	codex: Calumniatoris denotes the oppressor. | opus: JER.22.3 from the hand of the oppressor -> de manu calumniatoris
+H6226	ls:fumigo	council codex+opus	codex: Fumigantium and fumantem describe smoking objects. | opus: smoking -> montem fumantem (EXO.20.18), titionum fumigantium (ISA.7.4)
+H6226	ls:fumo	council codex+opus	codex: Fumigantium and fumantem describe smoking objects. | opus: smoking -> montem fumantem (EXO.20.18), titionum fumigantium (ISA.7.4)
+H6233	ls:calumnia	council codex+opus	codex: Calumnia and calumniari express oppression or extortion. | opus: oppression -> a calumniis hominum (PSA.119.134, 9 links), calumniati sunt (EZK.22.7)
+H6233	ls:calumnior	council codex+opus	codex: Calumnia and calumniari express oppression or extortion. | opus: oppression -> a calumniis hominum (PSA.119.134, 9 links), calumniati sunt (EZK.22.7)
+H6243	ls:viginti	council codex+opus	codex: Twenty corresponds to viginti. | opus: DAN.6.1 one hundred and twenty satraps -> centum viginti satrapas
+H6247	-	council codex+opus	codex: The ivory body is described without a separate word for the plate. | opus: SNG.5.14 'eshet shen' (plate of ivory) folded into 'venter ejus eburneus'; eburneus renders shen, distinctus renders me'ullefet
+H6261	ls:paratus1	council codex+opus	codex: Hominem paratum renders the prepared man. | opus: LEV.16.21 a timely (ready) man -> per hominem paratum
+H6332	ls:sors	council codex+opus	codex: Sors and sortium translate the Hebrew lot and Purim. | opus: Pur -> sors quae hebraice dicitur phur (EST.3.7), phurim id est sortium (EST.9.26); phur itself is a transliteration
+H6348	ls:vesanus	council codex+opus	codex: The prophets are vesani and the reckless men vagi. | opus: reckless -> prophetae ejus vesani (ZEP.3.4), viros inopes et vagos (JDG.9.4)
+H6348	ls:vagus	council codex+opus	codex: The prophets are vesani and the reckless men vagi. | opus: reckless -> prophetae ejus vesani (ZEP.3.4), viros inopes et vagos (JDG.9.4)
+H6361	ls:bracae	council codex+opus	codex: Braccis names the garments worn in the furnace. | opus: DAN.3.21 their garments -> cum braccis suis
+H6375	ls:dissolutio	council codex+opus	codex: Dissolutio geniculorum renders the knees' tottering. | opus: NAM.2.11 knees knock -> dissolutio geniculorum
+H6378	ls:lenticula	council codex+opus	codex: Lenticulam olei is the flask of oil. | opus: vial of oil -> lenticulam olei (1SA.10.1, 2KI.9.1, 9.3)
+H6391	ls:divido	council codex+opus	codex: Diviso contra se Ruben renders the divisions of Reuben. | opus: divisions of Reuben -> diviso contra se Ruben (JDG.5.15-16); 2CH.35.5 paraphrased
+H6393	ls:habena	council codex+opus	codex: Habenæ renders the chariot fittings in Nahum. | opus: NAM.2.4 chariots with flaming steel -> igneae habenae currus
+H6416	-	council codex+opus	codex: Iniquitas maxima paraphrases the judicial characterization without a word for judgment. | opus: JOB.31.28 an iniquity for the judge -> 'iniquitas maxima'; no word renders pelili
+H6433	ls:os1	council codex+opus	codex: Os is the mouth. | opus: Aramaic mouth -> os lacus (DAN.6.17), os loquens (DAN.7.8, 7.20); os1 mouth, not os2 bone
+H6436	ls:balsamum	council codex+opus	codex: Balsamum renders this trade good in Ezekiel. | opus: EZK.27.17 pannag -> balsamum
+H6439	-	council codex+opus	codex: Phanuel is the name in the verse, with no corresponding entry shown. | opus: Phanuel (Gen 32:31); no L&S entry, Indus unrelated
+H6445	ls:delicate	council codex+opus	codex: Delicate nutrit expresses pampering the servant. | opus: PRO.29.21 pampers his servant -> qui delicate nutrit servum suum
+H6446	ls:talaris	council codex+opus	codex: Talari and polymitam describe the distinctive tunic. | opus: Gen 37:23 and 2Sa 13:18 tunica talari; Gen 37:3 tunicam polymitam
+H6446	ls:polymitus	council codex+opus	codex: Talari and polymitam describe the distinctive tunic. | opus: Gen 37:23 and 2Sa 13:18 tunica talari; Gen 37:3 tunicam polymitam
+H6447	ls:articulus	council codex+opus	codex: Articulos manus renders the part of the hand seen writing. | opus: Aramaic palm of the hand -> articulos manus scribentis (DAN.5.5, 5.24)
+H6451	ls:firmamentum	council codex+opus	codex: Firmamentum renders the abundance in the psalm. | opus: PSA.72.16 abundance of grain -> et erit firmamentum in terra
+H6466	ls:operor	council codex+opus	codex: Operatus, perfecisti and facere express doing or making. | opus: work/do -> operatus es, operantur iniquitatem (42 links; operor, opero is only a collateral form), facio, PSA.31.20 perfecisti
+H6466	ls:perficio	council codex+opus	codex: Operatus, perfecisti and facere express doing or making. | opus: work/do -> operatus es, operantur iniquitatem (42 links; operor, opero is only a collateral form), facio, PSA.31.20 perfecisti
+H6466	ls:facio	council codex+opus	codex: Operatus, perfecisti and facere express doing or making. | opus: work/do -> operatus es, operantur iniquitatem (42 links; operor, opero is only a collateral form), facio, PSA.31.20 perfecisti
+H6493	ls:prudens	council codex+opus	codex: Prudens and seeing express the figurative and literal senses. | opus: the seeing -> excaecant etiam prudentes (EXO.23.8), videntem et caecum (EXO.4.11)
+H6493	ls:video	council codex+opus	codex: Prudens and seeing express the figurative and literal senses. | opus: the seeing -> excaecant etiam prudentes (EXO.23.8), videntem et caecum (EXO.4.11)
+H6498	ls:colocynthis	council codex+opus	codex: Colocynthidas names the wild gourds. | opus: 2KI.4.39 wild gourds -> colocynthidas agri
+H6538	ls:gryps	council codex+opus	codex: Gryphem names the forbidden bird. | opus: ossifrage -> gryphem (LEV.11.13, DEU.14.12)
+H6563	ls:exitus2	council codex+opus	codex: Exitibus renders crossroads, dilaceratione plunder. | opus: crossway -> in exitibus (OBA.1.14); NAM.3.1 full of plunder -> dilaceratione plena; rapina there renders teref
+H6563	ls:dilaceratio	council codex+opus	codex: Exitibus renders crossroads, dilaceratione plunder. | opus: crossway -> in exitibus (OBA.1.14); NAM.3.1 full of plunder -> dilaceratione plena; rapina there renders teref
+H6574	ls:stercus	council codex+opus	codex: Stercora names the excrement. | opus: JDG.3.22 the dung came out -> alvi stercora proruperunt
+H6581	ls:cresco	council codex+opus	codex: Creverit describes the spreading lesion. | opus: spread (of leprosy) -> si creverit (LEV.13.22, 13.27; 'cerno' is a lemmatizer slip for crevit from cresco)
+H6582	ls:confringo	council codex+opus	codex: Confregit me renders tearing the speaker apart. | opus: LAM.3.11 pulled me in pieces -> confregit me
+H6585	ls:gradior	council codex+opus	codex: Gradior denotes stepping or marching. | opus: ISA.27.4 I would step through it -> gradiar super eam
+H6587	ls:gradus	council codex+opus	codex: Uno gradu renders one step. | opus: 1SA.20.3 a step between me and death -> uno tantum gradu ego morsque dividimur
+H6609	ls:jaculum	council codex+opus	codex: Jacula renders the weapons in the psalm. | opus: PSA.55.22 drawn swords -> et ipsi sunt jacula
+H6610	ls:aperio	council codex+opus	codex: Apertum os and aperire os render opening the mouth. | opus: opening of the mouth -> aperire os (EZK.16.63), apertum os (EZK.29.21)
+H6612	ls:parvulus	council codex+opus	codex: Parvuli and infantia render the simple and simplicity. | opus: simple -> parvulos (PSA.116.6, PSA.19.8, 8 links), PRO.1.22 simplicity -> diligitis infantiam
+H6612	ls:infantia	council codex+opus	codex: Parvuli and infantia render the simple and simplicity. | opus: simple -> parvulos (PSA.116.6, PSA.19.8, 8 links), PRO.1.22 simplicity -> diligitis infantiam
+H6614	ls:fascia	council codex+opus	codex: Fascia pectorali denotes the garment. | opus: ISA.3.24 instead of a robe -> pro fascia pectorali cilicium; crispanti renders miqsheh
+H6615	ls:illecebra	council codex+opus	codex: Plena illecebris renders the woman's folly in Proverbs. | opus: PRO.9.13 simple (pethayyut) -> plenaque illecebris; clamosa renders homiyyah
+H6618	ls:perversus	council codex+opus	codex: Perversa renders the twisted generation. | opus: DEU.32.5 crooked and twisted -> prava atque perversa; perversa renders pethaltol
+H6626	ls:divido	council codex+opus	codex: Divides minutatim renders breaking into pieces. | opus: LEV.2.6 break it in pieces -> divides eam minutatim
+H6683	ls:profundus	council codex+opus	codex: Profundo denotes the deep. | opus: ISA.44.27 to the deep -> qui dico profundo (substantive profundum of profundus, not the verb profundo)
+H6695	ls:angustiae	council codex+opus	codex: Angustiae expresses distress or straits. | opus: distress -> in angustia temporum (DAN.9.25), tribulatio et angustia (PRO.1.27, ISA.30.6)
+H6699	ls:figura	council codex+opus	codex: Figuram and descriptionem describe the design of the house. | opus: EZK.43.11 the form of the house -> figuram domus; its forms -> omnem descriptionem ejus
+H6699	ls:descriptio	council codex+opus	codex: Figuram and descriptionem describe the design of the house. | opus: EZK.43.11 the form of the house -> figuram domus; its forms -> omnem descriptionem ejus
+H6716	ls:trieris	council codex+opus	codex: Trieribus names the ships. | opus: ships -> in trieribus (NUM.24.24), trieres (DAN.11.30)
+H6723	ls:invius	council codex+opus	codex: Invia, inaquoso and sicco render the dry place. | opus: dry land -> deserta et invia (ISA.35.1, 8 links), in inaquoso (PSA.78.17), in sicco (PSA.105.41)
+H6723	ls:inaquosus	council codex+opus	codex: Invia, inaquoso and sicco render the dry place. | opus: dry land -> deserta et invia (ISA.35.1, 8 links), in inaquoso (PSA.78.17), in sicco (PSA.105.41)
+H6723	ls:siccus	council codex+opus	codex: Invia, inaquoso and sicco render the dry place. | opus: dry land -> deserta et invia (ISA.35.1, 8 links), in inaquoso (PSA.78.17), in sicco (PSA.105.41)
+H6724	ls:sitis	council codex+opus	codex: In siti renders the parched place. | opus: dry place -> sicut rivi aquarum in siti (ISA.32.2), aestus in siti (ISA.25.5)
+H6736	ls:error	council codex+opus	codex: Errores renders the idols made by their makers. | opus: ISA.45.16 makers of idols -> fabricatores errorum; fabricator renders charash
+H6748	ls:assus	council codex+opus	codex: Assas igni means roasted over fire. | opus: roast -> carnes assas igni (EXO.12.8, 12.9)
+H6754	ls:imago	council codex+opus	codex: Imaginem renders the image or likeness. | opus: image -> ad imaginem (GEN.1.26, 11 links; imaginor is a lemmatizer slip), in imagine (PSA.39.7), imaginem idolorum (AMO.5.26)
+H6772	ls:sitis	council codex+opus	codex: Sitim aquæ denotes thirst for water. | opus: thirst -> sitim aquae (AMO.8.11), in siti
+H6795	ls:suspiro	council codex+opus	codex: Suspiravit renders alighting in context and defixit driving down the peg. | opus: she alighted -> suspiravit (JOS.15.18, JDG.1.14); JDG.4.21 it went down into the ground -> defixit usque ad terram
+H6795	ls:defigo	council codex+opus	codex: Suspiravit renders alighting in context and defixit driving down the peg. | opus: she alighted -> suspiravit (JOS.15.18, JDG.1.14); JDG.4.21 it went down into the ground -> defixit usque ad terram
+H6804	ls:rostrum	council codex+opus	codex: Rostra aurea renders the golden tubes. | opus: ZEC.4.12 golden pipes -> duo rostra aurea
+H6816	ls:statuarius	council codex+opus	codex: Opere statuario describes the sculpted work. | opus: 2CH.3.10 sculptured work -> opere statuario (statuarius, not statualis 'sculptor')
+H6824	ls:fetor	council codex+opus	codex: Fœtore sanguinis renders the outflow of blood. | opus: EZK.32.6 your flowing blood -> foetore sanguinis tui
+H6843	ls:contritio	council codex+opus	codex: Contritio renders doom and sertum the diadem. | opus: diadem -> sertum exsultationis (ISA.28.5); doom -> venit contritio (EZK.7.7, 7.10)
+H6843	ls:sertum	council codex+opus	codex: Contritio renders doom and sertum the diadem. | opus: diadem -> sertum exsultationis (ISA.28.5); doom -> venit contritio (EZK.7.7, 7.10)
+H6861	ls:pera	council codex+opus	codex: Pera sua is the bag holding grain. | opus: 2KI.4.42 in his sack -> frumentum novum in pera sua
+H6866	ls:comburo	council codex+opus	codex: Comburetur expresses burning. | opus: EZK.20.47 (21.3) faces shall be scorched -> comburetur in ea omnis facies
+H6875	ls:resina	council codex+opus	codex: Resinam names the aromatic balm. | opus: balm -> resinam (GEN.37.25, JER.8.22 etc.), all 6 links
+H6898	ls:lupanar	council codex+opus	codex: Lupanar renders the tent entered in Numbers. | opus: NUM.25.8 into the tent -> ingressus est in lupanar
+H6907	ls:fundus	council codex+opus	codex: Fundum calicis renders the bottom of the cup. | opus: ISA.51.17, 51.22 the bowl of the cup -> usque ad fundum calicis; soporis renders tar'elah
+H6917	-	council codex+opus	codex: Cadumim is transliterated as a name without an L&S entry. | opus: JDG.5.21 the ancient river -> left as the name 'torrens Cadumim'
+H6922	ls:sanctus	council codex+opus	codex: Sanctorum qualifies the gods as holy. | opus: Aramaic holy -> spiritum deorum sanctorum (DAN.4.5); 'sanctor' is a lemmatizer slip for sanctorum
+H6928	ls:ante	council codex+opus	codex: Ante expresses formerly. | opus: former time -> exstructum ante hos annos (EZR.5.11), sicut et ante facere consueverat (DAN.6.10)
+H6941	ls:tristis	council codex+opus	codex: Tristes renders those walking mournfully. | opus: MAL.3.14 walked as mourners -> ambulavimus tristes coram Domino
+H6945	ls:effeminatus	council codex+opus	codex: Effeminati and scortator designate the male prostitutes. | opus: male cult prostitutes -> effeminati (1KI.14.24, 15.12, 22.47, 2KI.23.7); DEU.23.18 nec scortator
+H6945	ls:scortator	council codex+opus	codex: Effeminati and scortator designate the male prostitutes. | opus: male cult prostitutes -> effeminati (1KI.14.24, 15.12, 22.47, 2KI.23.7); DEU.23.18 nec scortator
+H7009	ls:erectio	council codex+opus	codex: Erectio renders their uprising or substance in Job. | opus: JOB.22.20 our adversaries -> succisa est erectio eorum
+H7021	ls:hedera	council codex+opus	codex: Hederam names the plant sheltering Jonah. | opus: Jonah's plant -> hederam (JON.4.6-10), all links
+H7050	ls:funda	council codex+opus	codex: Funda is a sling; tentoria and cortinas render hangings. | opus: hangings -> tentoria (EXO.27.9, 11 links), cortinas atrii (EXO.35.17); sling -> funda (1SA.17.40)
+H7050	ls:tentorium	council codex+opus	codex: Funda is a sling; tentoria and cortinas render hangings. | opus: hangings -> tentoria (EXO.27.9, 11 links), cortinas atrii (EXO.35.17); sling -> funda (1SA.17.40)
+H7050	ls:cortina	council codex+opus	codex: Funda is a sling; tentoria and cortinas render hangings. | opus: hangings -> tentoria (EXO.27.9, 11 links), cortinas atrii (EXO.35.17); sling -> funda (1SA.17.40)
+H7051	ls:fundibularius	council codex+opus	codex: Fundibulariis names the slingers. | opus: 2KI.3.25 slingers -> fundibularii
+H7052	ls:levis1	council codex+opus	codex: Levissimo describes the despised insubstantial food. | opus: NUM.21.5 this worthless food -> super cibo isto levissimo; nauseat renders quts
+H7082	ls:distringo	council codex+opus	codex: Distringet renders stripping the fruit. | opus: EZK.17.9 strip off its fruit -> fructus ejus distringet
+H7083	ls:atramentarium	council codex+opus	codex: Atramentarium scriptoris is the scribe's inkhorn. | opus: inkhorn -> atramentarium scriptoris (EZK.9.2, 9.3, 9.11)
+H7086	ls:acetabulum	council codex+opus	codex: Acetabula are dishes on the table. | opus: dishes/chargers -> acetabula (EXO.25.29, NUM.7), all 16 links
+H7088	ls:praecido	council codex+opus	codex: Præcisa est renders the life cut off. | opus: ISA.38.12 I have rolled up my life -> praecisa est velut a texente vita mea
+H7098	ls:summitas	council codex+opus	codex: Summitates and extrema denote ends or edges. | opus: ends -> in summitatibus (EXO.26.4, 9 links), extrema (EXO.28.25)
+H7098	ls:extremus	council codex+opus	codex: Summitates and extrema denote ends or edges. | opus: ends -> in summitatibus (EXO.26.4, 9 links), extrema (EXO.28.25)
+H7101	ls:dux	council codex+opus	codex: Duces, princeps and præceptor denote leaders. | opus: ruler/commander -> princeps (PRO.25.15, ISA.22.3, JOS.10.24), duces (MIC.3.1), nec praeceptorem (PRO.6.7)
+H7101	ls:princeps1	council codex+opus	codex: Duces, princeps and præceptor denote leaders. | opus: ruler/commander -> princeps (PRO.25.15, ISA.22.3, JOS.10.24), duces (MIC.3.1), nec praeceptorem (PRO.6.7)
+H7101	ls:praeceptor	council codex+opus	codex: Duces, princeps and præceptor denote leaders. | opus: ruler/commander -> princeps (PRO.25.15, ISA.22.3, JOS.10.24), duces (MIC.3.1), nec praeceptorem (PRO.6.7)
+H7106	ls:rado	council codex+opus	codex: Radi describes scraping the house. | opus: LEV.14.41 cause the house to be scraped -> radi intrinsecus ('radius' is a lemmatizer slip for radi)
+H7154	-	council codex+opus	codex: Cariathbaal is a distinct place name. | opus: place Cariathbaal (Josh 15:60); Baal the deity is only a component
+H7165	ls:fibula	council codex+opus	codex: Fibulas, circulos and annulos name the fastenings. | opus: clasps -> fibulas aeneas (EXO.26.11), circulos aureos (EXO.26.6), annulos (EXO.39.33)
+H7165	ls:circulus	council codex+opus	codex: Fibulas, circulos and annulos name the fastenings. | opus: clasps -> fibulas aeneas (EXO.26.11), circulos aureos (EXO.26.6), annulos (EXO.39.33)
+H7165	ls:anulus1	council codex+opus	codex: Fibulas, circulos and annulos name the fastenings. | opus: clasps -> fibulas aeneas (EXO.26.11), circulos aureos (EXO.26.6), annulos (EXO.39.33)
+H7166	ls:talus	council codex+opus	codex: Tali denotes ankles and vestigia footsteps. | opus: 2Sa 22:37 non deficient tali mei; Ps 18:37 non sunt infirmata vestigia mea
+H7166	ls:vestigium	council codex+opus	codex: Tali denotes ankles and vestigia footsteps. | opus: 2Sa 22:37 non deficient tali mei; Ps 18:37 non sunt infirmata vestigia mea
+H7168	ls:pars	council codex+opus	codex: Partes are torn pieces; pannis are rags. | opus: 1Ki 11:30 scidit in duodecim partes, 2Ki 2:12 in duas partes; Prov 23:21 vestietur pannis
+H7168	ls:pannus	council codex+opus	codex: Partes are torn pieces; pannis are rags. | opus: 1Ki 11:30 scidit in duodecim partes, 2Ki 2:12 in duas partes; Prov 23:21 vestietur pannis
+H7201	-	council codex+opus	codex: Ixion is the bird name here; the L&S Ixion entry is a mythological person. | opus: DEU.14.13 glede -> 'ixion', a bird name borrowed from the Greek; L&S Ixion is only the mythological king
+H7208	-	council codex+opus	codex: Reumah is a person; Roma is an unrelated name. | opus: Reumah (Gen 22:24); no L&S entry, Roma unrelated
+H7209	-	council codex+opus	codex: The Latin compares the sky to cast bronze without mentioning a mirror. | opus: JOB.37.18 strong as a molten mirror -> 'quasi aere fusi'; no word renders re'i (solidissimi renders chazaqim)
+H7222	ls:primarius	council codex+opus	codex: Lapidem primarium renders the chief stone. | opus: ZEC.4.7 the top stone -> educet lapidem primarium
+H7226	ls:caput	council codex+opus	codex: Ad caput denotes the place at the head. | opus: place at the head -> ad caput ejus (1SA.19.13, 26.7-16), ad caput suum (1KI.19.6)
+H7234	ls:intexo	council codex+opus	codex: Intexui describes spreading the bed with cords. | opus: PRO.7.16 I have spread my couch -> intexui funibus lectulum meum
+H7243	ls:quartus	council codex+opus	codex: Quartus means fourth; quadrangulatos describes four-sided posts. | opus: fourth -> dies quartus (GEN.1.19 etc.; 'quattuor' is a lemmatizer slip for quartus); 1KI.6.33 foursquare -> postes quadrangulatos
+H7243	ls:quadrangulatus	council codex+opus	codex: Quartus means fourth; quadrangulatos describes four-sided posts. | opus: fourth -> dies quartus (GEN.1.19 etc.; 'quattuor' is a lemmatizer slip for quartus); 1KI.6.33 foursquare -> postes quadrangulatos
+H7256	ls:quartus	council codex+opus	codex: Quartam specifies the fourth generation. | opus: fourth generation -> in tertiam et quartam generationem/progeniem (NUM.14.18, EXO.34.7); generatio/progenies are added nouns
+H7269	ls:festinatio	council codex+opus	codex: In festinatione renders the trembling haste. | opus: EZK.12.18 with quaking -> aquam tuam in festinatione bibe
+H7289	ls:theristrum	council codex+opus	codex: Theristra and pallium name the wrappers. | opus: veil -> theristra (ISA.3.23), tulerunt pallium meum (SNG.5.7)
+H7289	ls:pallium	council codex+opus	codex: Theristra and pallium name the wrappers. | opus: veil -> theristra (ISA.3.23), tulerunt pallium meum (SNG.5.7)
+H7334	ls:secretus	council codex+opus	codex: Secretum meum renders the repeated expression in Isaiah. | opus: ISA.24.16 my leanness -> secretum meum mihi (read as raz 'secret'; substantive of secretus)
+H7335	ls:attonitus	council codex+opus	codex: Attonitos describes the eyes in Job. | opus: JOB.15.12 why do your eyes flash -> attonitos habes oculos
+H7352	ls:procul	council codex+opus	codex: Procul means far away. | opus: EZR.6.6 be far from there -> procul recedite ab illis
+H7360	ls:porphyrio	council codex+opus	codex: Porphyrionem names the listed bird. | opus: carrion vulture -> porphyrionem (LEV.11.18, DEU.14.17)
+H7370	ls:eructo	council codex+opus	codex: Eructavit describes the heart pouring forth a word. | opus: PSA.45.2 my heart overflows -> eructavit cor meum
+H7383	ls:ptisana	council codex+opus	codex: Ptisanas denotes pounded grain. | opus: grain -> quasi siccans ptisanas (2SA.17.19), PRO.27.22 quasi ptisanas
+H7400	ls:criminator	council codex+opus	codex: Criminator and detractores name slanderers; fraudulenter describes the talebearer. | opus: talebearer -> qui ambulat fraudulenter (PRO.11.13, 20.19, JER.6.28, 9.4), non eris criminator (LEV.19.16), viri detractores (EZK.22.9)
+H7400	ls:detractor	council codex+opus	codex: Criminator and detractores name slanderers; fraudulenter describes the talebearer. | opus: talebearer -> qui ambulat fraudulenter (PRO.11.13, 20.19, JER.6.28, 9.4), non eris criminator (LEV.19.16), viri detractores (EZK.22.9)
+H7400	ls:fraudulenter	council codex+opus	codex: Criminator and detractores name slanderers; fraudulenter describes the talebearer. | opus: talebearer -> qui ambulat fraudulenter (PRO.11.13, 20.19, JER.6.28, 9.4), non eris criminator (LEV.19.16), viri detractores (EZK.22.9)
+H7407	ls:conturbatio	council codex+opus	codex: Conturbatione hominum renders the threatening plotting of men. | opus: PSA.31.21 from the plots of men -> a conturbatione hominum
+H7413	ls:prostibulum	council codex+opus	codex: Prostibulum renders the raised cult place in Ezekiel. | opus: high place -> fecisti tibi prostibulum (EZK.16.24), destruent prostibula tua (EZK.16.39); 16.25 signum prostitutionis
+H7419	ls:sanies	council codex+opus	codex: Sanie tua renders the mass of remains. | opus: EZK.32.5 your heaped carcass -> implebo colles tuos sanie tua
+H7439	ls:sono	council codex+opus	codex: Sonabit describes the quiver rattling. | opus: JOB.39.23 the quiver rattles -> sonabit pharetra; vibrabit renders the flashing spear
+H7443	ls:struthio	council codex+opus	codex: Struthionis names the ostrich. | opus: JOB.39.13 ostrich's wing -> penna struthionis
+H7465	ls:putridus	council codex+opus	codex: Dens putridus renders the broken or ruined tooth. | opus: PRO.25.19 a broken tooth -> dens putridus
+H7471	ls:pascualis	council codex+opus	codex: Boves pascuales are pasture-fed cattle. | opus: 1KI.4.23 (5.3) pasture-fed oxen -> boves pascuales
+H7474	ls:amica	council codex+opus	codex: Amica mea addresses the beloved companion. | opus: my darling -> amica mea (SNG.1.9 etc., 9 links; 'amico' is a lemmatizer slip, the verb is wrong)
+H7475	ls:afflictio	council codex+opus	codex: Afflictio spiritus renders striving of spirit. | opus: striving -> afflictio spiritus (ECC.1.17, 2.22, 4.16), all links
+H7477	ls:consopio	council codex+opus	codex: Consopiti sunt renders the condition of the drivers in Nahum. | opus: NAM.2.4 the spears are brandished (hor'alu) -> agitatores consopiti sunt; consopiti renders the verb
+H7483	ls:hinnitus	council codex+opus	codex: Hinnitum renders the horse's mane or trembling in Job. | opus: JOB.39.19 clothe his neck with a mane -> circumdabis collo ejus hinnitum
+H7488	ls:frondosus	council codex+opus	codex: These describe leafy, flourishing or fruitful vegetation. | opus: green tree -> lignum frondosum (DEU.12.2, 9 links), frondentium (JER.17.2), olivam uberem (JER.11.16), lectulus floridus (SNG.1.16), lignum nemorosum (2KI.17.10)
+H7488	ls:frondeo	council codex+opus	codex: These describe leafy, flourishing or fruitful vegetation. | opus: green tree -> lignum frondosum (DEU.12.2, 9 links), frondentium (JER.17.2), olivam uberem (JER.11.16), lectulus floridus (SNG.1.16), lignum nemorosum (2KI.17.10)
+H7488	ls:nemorosus	council codex+opus	codex: These describe leafy, flourishing or fruitful vegetation. | opus: green tree -> lignum frondosum (DEU.12.2, 9 links), frondentium (JER.17.2), olivam uberem (JER.11.16), lectulus floridus (SNG.1.16), lignum nemorosum (2KI.17.10)
+H7488	ls:floridus	council codex+opus	codex: These describe leafy, flourishing or fruitful vegetation. | opus: green tree -> lignum frondosum (DEU.12.2, 9 links), frondentium (JER.17.2), olivam uberem (JER.11.16), lectulus floridus (SNG.1.16), lignum nemorosum (2KI.17.10)
+H7488	ls:uber2	council codex+opus	codex: These describe leafy, flourishing or fruitful vegetation. | opus: green tree -> lignum frondosum (DEU.12.2, 9 links), frondentium (JER.17.2), olivam uberem (JER.11.16), lectulus floridus (SNG.1.16), lignum nemorosum (2KI.17.10)
+H7518	-	council codex+opus	codex: The verse paraphrases the silver without a word for a piece. | opus: PSA.68.31 with pieces of silver -> paraphrased 'eos qui probati sunt argento'; no word for rats
+H7547	ls:pigmentum	council codex+opus	codex: Pigmenta names the scented preparations. | opus: ISA.57.9 perfumes -> multiplicasti pigmenta tua
+H7548	ls:unguentarius	council codex+opus	codex: Unguentarias names female perfumers. | opus: 1SA.8.13 perfumers -> filias faciet sibi unguentarias
+H7583	ls:contemplor	council codex+opus	codex: Contemplabatur describes gazing at her. | opus: GEN.24.21 gazing at her -> contemplabatur eam tacitus
+H7595	ls:petitio	council codex+opus	codex: Petitio denotes the request or matter. | opus: DAN.4.14 the decision -> sermo sanctorum et petitio
+H7600	ls:opulentus	council codex+opus	codex: Opulentæ and superbia render ease and arrogance. | opus: at ease -> mulieres opulentae (ISA.32.9, 32.11, AMO.6.1, ZEC.1.15, 5 links); arrogance -> superbia tua (ISA.37.29)
+H7600	ls:superbia	council codex+opus	codex: Opulentæ and superbia render ease and arrogance. | opus: at ease -> mulieres opulentae (ISA.32.9, 32.11, AMO.6.1, ZEC.1.15, 5 links); arrogance -> superbia tua (ISA.37.29)
+H7607	ls:caro2	council codex+opus	codex: Caro and corpus denote flesh; affinis and proximam denote kin. | opus: flesh -> carnes (PSA.78.20, 78.27), corpus tuum (PRO.5.11); kin -> proximam sanguinis sui (LEV.18.6), affinis (LEV.25.49)
+H7607	ls:corpus	council codex+opus	codex: Caro and corpus denote flesh; affinis and proximam denote kin. | opus: flesh -> carnes (PSA.78.20, 78.27), corpus tuum (PRO.5.11); kin -> proximam sanguinis sui (LEV.18.6), affinis (LEV.25.49)
+H7607	ls:affinis	council codex+opus	codex: Caro and corpus denote flesh; affinis and proximam denote kin. | opus: flesh -> carnes (PSA.78.20, 78.27), corpus tuum (PRO.5.11); kin -> proximam sanguinis sui (LEV.18.6), affinis (LEV.25.49)
+H7607	ls:proximus	council codex+opus	codex: Caro and corpus denote flesh; affinis and proximam denote kin. | opus: flesh -> carnes (PSA.78.20, 78.27), corpus tuum (PRO.5.11); kin -> proximam sanguinis sui (LEV.18.6), affinis (LEV.25.49)
+H7608	ls:caro2	council codex+opus	codex: Caro illius identifies her flesh or kin. | opus: LEV.18.17 they are near kinswomen -> quia caro illius sunt
+H7609	-	council codex+opus	codex: Sheerah is a distinct person from Sara. | opus: 1Ch 7:24 Sara (Sheerah); L&S Sara points to Sarra, Abraham's wife, a different name
+H7625	ls:tribus	council codex+opus	codex: Tribus denotes a tribe. | opus: EZR.6.17 the tribes of Israel -> juxta numerum tribuum
+H7637	ls:septimus	council codex+opus	codex: Septimo means seventh. | opus: seventh -> die septimo (GEN.2.2 etc., 91 links; 'septem' is a lemmatizer slip for the ordinal)
+H7690	ls:multus	council codex+opus	codex: Multus, nimius and satis express quantity or degree. | opus: Aramaic great/much -> munera multa (DAN.2.6, 2.48), altitudo nimia (DAN.4.7), satis conturbatus (DAN.5.9, 6.14)
+H7690	ls:nimius	council codex+opus	codex: Multus, nimius and satis express quantity or degree. | opus: Aramaic great/much -> munera multa (DAN.2.6, 2.48), altitudo nimia (DAN.4.7), satis conturbatus (DAN.5.9, 6.14)
+H7690	ls:satis	council codex+opus	codex: Multus, nimius and satis express quantity or degree. | opus: Aramaic great/much -> munera multa (DAN.2.6, 2.48), altitudo nimia (DAN.4.7), satis conturbatus (DAN.5.9, 6.14)
+H7710	ls:percutio	council codex+opus	codex: Percussæ uredine renders blighted by scorching. | opus: blasted ears -> spicae percussae uredine (GEN.41.6, 41.23, 41.27); tenues renders daqqot
+H7753	ls:saepio	council codex+opus	codex: Sepiam and vallasti describe hedging or fencing around. | opus: hedge -> sepiam viam tuam spinis (HOS.2.6; 'sepia' is a slip for the verb), vallasti eum (JOB.1.10)
+H7753	ls:vallo	council codex+opus	codex: Sepiam and vallasti describe hedging or fencing around. | opus: hedge -> sepiam viam tuam spinis (HOS.2.6; 'sepia' is a slip for the verb), vallasti eum (JOB.1.10)
+H7791	ls:murus	council codex+opus	codex: Murum is the wall in both cited verses. | opus: wall -> transgrediar murum (PSA.18.30), discurrerunt super murum (GEN.49.22)
+H7806	ls:retorqueo	council codex+opus	codex: Retorta describes the twisted linen. | opus: fine twined linen -> de bysso retorta (EXO.26.1 etc., 19 links; retorta is the participle of retorqueo)
+H7813	-	council codex+opus	codex: The water for swimming is paraphrased as a deep torrent that cannot be forded. | opus: EZK.47.5 waters to swim in -> paraphrased 'intumuerant aquae profundi torrentis qui non potest transvadari'
+H7826	ls:leaena1	council codex+opus	codex: Leaena renders the lion in the cited verses. | opus: lion -> vox leaenae (JOB.4.10, 10.16, PRO.26.13, HOS.5.14, 13.7), all links
+H7848	-	council codex+opus	codex: Setim renders acacia but has no L&S entry; lignum is wood. | opus: acacia -> ligna setim (EXO.25.5 etc., 27 links): a transliteration with no L&S entry
+H7853	ls:detraho	council codex+opus	codex: Detrahebant and adversaretur express opposition or accusation. | opus: be an adversary -> detrahebant mihi (PSA.38.21, 109.4, 5 links), ut adversaretur ei (ZEC.3.1)
+H7853	ls:adversor	council codex+opus	codex: Detrahebant and adversaretur express opposition or accusation. | opus: be an adversary -> detrahebant mihi (PSA.38.21, 109.4, 5 links), ut adversaretur ei (ZEC.3.1)
+H7871	ls:moror1	council codex+opus	codex: Moraretur expresses his sojourn. | opus: 2SA.19.32 while he stayed at Mahanaim -> cum moraretur in castris
+H7875	ls:calx2	council codex+opus	codex: Calce is lime in Deuteronomy; cinerem renders it as ashes in Amos. | opus: lime -> calce (DEU.27.2, 27.4; calx2 lime, not calx1 heel); burned to lime -> usque ad cinerem (AMO.2.1), incendio cinis (ISA.33.12)
+H7875	ls:cinis	council codex+opus	codex: Calce is lime in Deuteronomy; cinerem renders it as ashes in Amos. | opus: lime -> calce (DEU.27.2, 27.4; calx2 lime, not calx1 heel); burned to lime -> usque ad cinerem (AMO.2.1), incendio cinis (ISA.33.12)
+H7880	ls:arbor1	council codex+opus	codex: Arborum and virgultum render the shrub in the cited passages. | opus: shrub -> omne virgultum agri (GEN.2.5), subter unam arborum (GEN.21.15)
+H7880	ls:virgultum	council codex+opus	codex: Arborum and virgultum render the shrub in the cited passages. | opus: shrub -> omne virgultum agri (GEN.2.5), subter unam arborum (GEN.21.15)
+H7897	ls:ornatus2	council codex+opus	codex: Ornatu is the woman's attire. | opus: PRO.7.10 attire of a harlot -> ornatu meretricio (noun ornatus; meretricius renders zonah)
+H7900	ls:tentorium	council codex+opus	codex: Tentorium renders the booth in Lamentations. | opus: LAM.2.6 his booth -> dissipavit quasi hortum tentorium suum
+H7901	ls:dormio	council codex+opus	codex: These verbs express sleeping, sexual union, or lying down in the aligned passages. | opus: lie down -> dormivit (GEN.19.33, 138 links; 'dormeo' is a lemmatizer slip for dormio), jacebat (1SA.3.2), coire (GEN.26.10), cuba mecum (2SA.13.11)
+H7901	ls:coeo	council codex+opus	codex: These verbs express sleeping, sexual union, or lying down in the aligned passages. | opus: lie down -> dormivit (GEN.19.33, 138 links; 'dormeo' is a lemmatizer slip for dormio), jacebat (1SA.3.2), coire (GEN.26.10), cuba mecum (2SA.13.11)
+H7901	ls:jaceo	council codex+opus	codex: These verbs express sleeping, sexual union, or lying down in the aligned passages. | opus: lie down -> dormivit (GEN.19.33, 138 links; 'dormeo' is a lemmatizer slip for dormio), jacebat (1SA.3.2), coire (GEN.26.10), cuba mecum (2SA.13.11)
+H7901	ls:cubo	council codex+opus	codex: These verbs express sleeping, sexual union, or lying down in the aligned passages. | opus: lie down -> dormivit (GEN.19.33, 138 links; 'dormeo' is a lemmatizer slip for dormio), jacebat (1SA.3.2), coire (GEN.26.10), cuba mecum (2SA.13.11)
+H7907	ls:gallus1	council codex+opus	codex: Gallo renders the disputed Hebrew word as a rooster. | opus: JOB.38.36 understanding to the mind (sekvi) -> quis dedit gallo intelligentiam
+H7908	ls:sterilitas	council codex+opus	codex: Sterilitatem renders loss of children as barrenness. | opus: bereavement -> sterilitatem animae meae (PSA.35.12), sterilitas (ISA.47.8-9)
+H7932	ls:habito	council codex+opus	codex: Habitantes and commorantes express dwelling in the cited verse. | opus: Aramaic dwell -> qui habitare fecit nomen suum (EZR.6.12), in ramis ejus commorantes (DAN.4.18)
+H7932	ls:commoror	council codex+opus	codex: Habitantes and commorantes express dwelling in the cited verse. | opus: Aramaic dwell -> qui habitare fecit nomen suum (EZR.6.12), in ramis ejus commorantes (DAN.4.18)
+H7948	ls:junctura	council codex+opus	codex: Juncturas renders the frame's joinings. | opus: frames/ledges -> sculpturae inter juncturas (1KI.7.28), in juncturis (1KI.7.29)
+H7952	ls:neglego	council codex+opus	codex: Negligere and illudas render neglect and misleading. | opus: 2Ch 29:11 nolite negligere; 2Ki 4:28 ne illudas me
+H7952	ls:illudo	council codex+opus	codex: Negligere and illudas render neglect and misleading. | opus: 2Ch 29:11 nolite negligere; 2Ki 4:28 ne illudas me
+H7980	ls:dominor	council codex+opus	codex: Dominatur and depresserunt render ruling or oppressing. | opus: Eccl 2:19 dominabitur, Eccl 8:9 dominatur; Neh 5:15 depresserunt populum; Eccl 5:18, 6:2 potestatem tribuit is a periphrasis
+H7980	ls:deprimo	council codex+opus	codex: Dominatur and depresserunt render ruling or oppressing. | opus: Eccl 2:19 dominabitur, Eccl 8:9 dominatur; Neh 5:15 depresserunt populum; Eccl 5:18, 6:2 potestatem tribuit is a periphrasis
+H7986	ls:procax	council codex+opus	codex: Procacis describes the domineering woman. | opus: EZK.16.30 an imperious harlot -> mulieris meretricis et procacis
+H7989	ls:princeps1	council codex+opus	codex: Princeps identifies Joseph as ruler. | opus: ruler -> Joseph erat princeps (GEN.42.6), decem principes civitatis (ECC.7.19), ab ore principis (ECC.10.5)
+H8080	ls:incrasso	council codex+opus	codex: Incrassatus and impinguati render growing fat; excaeca renders making the heart dull. | opus: grow fat -> incrassatus est (DEU.32.15, JER.5.28), impinguati sunt (NEH.9.25); ISA.6.10 make fat the heart -> excaeca cor
+H8080	ls:impinguo	council codex+opus	codex: Incrassatus and impinguati render growing fat; excaeca renders making the heart dull. | opus: grow fat -> incrassatus est (DEU.32.15, JER.5.28), impinguati sunt (NEH.9.25); ISA.6.10 make fat the heart -> excaeca cor
+H8080	ls:excaeco	council codex+opus	codex: Incrassatus and impinguati render growing fat; excaeca renders making the heart dull. | opus: grow fat -> incrassatus est (DEU.32.15, JER.5.28), impinguati sunt (NEH.9.25); ISA.6.10 make fat the heart -> excaeca cor
+H8082	ls:pinguis	council codex+opus	codex: Pinguis and robustos describe fertile land and stout men. | opus: fat/rich -> pinguis panis (GEN.49.20), humum pinguem (NEH.9.25); lusty men -> omnes robustos (JDG.3.29)
+H8082	ls:robustus	council codex+opus	codex: Pinguis and robustos describe fertile land and stout men. | opus: fat/rich -> pinguis panis (GEN.49.20), humum pinguem (NEH.9.25); lusty men -> omnes robustos (JDG.3.29)
+H8109	ls:vigilia	council codex+opus	codex: Vigilias renders the watches of the eyes. | opus: PSA.77.5 you hold my eyelids -> anticipaverunt vigilias oculi mei
+H8114	-	council codex+opus	codex: Semeria and Samarias are personal names, distinct from the place Samaria. | opus: Semeria/Samarias (Ezra 10:32, 41); L&S Samaria is the region, a different name
+H8220	ls:infirmitas	council codex+opus	codex: Infirmitate manuum renders slackness of the hands. | opus: ECC.10.18 through idleness of hands -> in infirmitate manuum
+H8228	ls:inundatio	council codex+opus	codex: Inundationem maris renders the abundance of the sea. | opus: DEU.33.19 the abundance of the seas -> inundationem maris
+H8229	ls:impetus	council codex+opus	codex: The passages use impetus, inundatio, and globus for a mass or abundance. | opus: abundance/company -> inundatio camelorum (ISA.60.6), impetu aquarum (JOB.22.11, 38.34), globum Jehu (2KI.9.17)
+H8229	ls:inundatio	council codex+opus	codex: The passages use impetus, inundatio, and globus for a mass or abundance. | opus: abundance/company -> inundatio camelorum (ISA.60.6), impetu aquarum (JOB.22.11, 38.34), globum Jehu (2KI.9.17)
+H8229	ls:globus	council codex+opus	codex: The passages use impetus, inundatio, and globus for a mass or abundance. | opus: abundance/company -> inundatio camelorum (ISA.60.6), impetu aquarum (JOB.22.11, 38.34), globum Jehu (2KI.9.17)
+H8265	ls:nutus	council codex+opus	codex: Nutibus oculorum expresses ogling with the eyes. | opus: ISA.3.16 ogling eyes -> nutibus oculorum ibant
+H8276	ls:convolvo	council codex+opus	codex: Convolutae and perplexi describe intertwined things. | opus: intertwined -> convolutae sunt (LAM.1.14), nervi perplexi sunt (JOB.40.17)
+H8276	ls:perplexus	council codex+opus	codex: Convolutae and perplexi describe intertwined things. | opus: intertwined -> convolutae sunt (LAM.1.14), nervi perplexi sunt (JOB.40.17)
+H8291	ls:flagellum	council codex+opus	codex: Flagella ejus renders the vine shoots. | opus: ISA.16.8 its tendrils -> flagella ejus usque ad Jazer pervenerunt (flagellum 'vine shoot'); exciderunt renders halemu
+H8299	ls:propago2	council codex+opus	codex: Propagines and ramus denote shoots or branches. | opus: Gen 40:10 tres propagines; Joel 1:7 albi facti sunt rami ejus
+H8299	ls:ramus	council codex+opus	codex: Propagines and ramus denote shoots or branches. | opus: Gen 40:10 tres propagines; Joel 1:7 albi facti sunt rami ejus
+H8307	ls:pravitas	council codex+opus	codex: Pravitate and desideria render stubbornness of the heart. | opus: stubbornness of heart -> in pravitate cordis (DEU.29.18, JER 9 links), secundum desideria cordis (PSA.81.13)
+H8307	ls:desiderium	council codex+opus	codex: Pravitate and desideria render stubbornness of the heart. | opus: stubbornness of heart -> in pravitate cordis (DEU.29.18, JER 9 links), secundum desideria cordis (PSA.81.13)
+H8323	ls:dominor	council codex+opus	codex: Dominatus fueris, praeerunt, and imperant express rule. | opus: rule -> nisi et dominatus fueris (NUM.16.13; perfect of dominor), principes praeerunt (ISA.32.1), principes imperant (PRO.8.16)
+H8323	ls:praesum	council codex+opus	codex: Dominatus fueris, praeerunt, and imperant express rule. | opus: rule -> nisi et dominatus fueris (NUM.16.13; perfect of dominor), principes praeerunt (ISA.32.1), principes imperant (PRO.8.16)
+H8323	ls:impero	council codex+opus	codex: Dominatus fueris, praeerunt, and imperant express rule. | opus: rule -> nisi et dominatus fueris (NUM.16.13; perfect of dominor), principes praeerunt (ISA.32.1), principes imperant (PRO.8.16)
+H8345	ls:sextus1	council codex+opus	codex: Sextus and sexta mean sixth in the cited verses. | opus: sixth -> dies sextus (GEN.1.31 etc., 20 links; sextus1 ordinal, not the name Sextus), sexta sors (JOS.19.32)
+H8358	ls:luxuria	council codex+opus	codex: Luxuriam renders the drinking revelry as excess. | opus: ECC.10.17 not for drunkenness -> et non ad luxuriam
+H8365	ls:obturo	council codex+opus	codex: Obt uratus renders the disputed eye condition as closed. | opus: the man whose eye is opened -> cujus obturatus est oculus (NUM.24.3, 24.15; read as 'closed')
+H8374	ls:detestor	council codex+opus	codex: Detestor means I abhor. | opus: AMO.6.8 I abhor the pride of Jacob -> detestor ego superbiam Jacob (detestor; detesto is the rare active form)
+H8411	ls:semper	council codex+opus	codex: Semper renders continually. | opus: Aramaic continually -> Deus tuus cui tu servis semper (DAN.6.16, 6.20)
+H8417	ls:pravitas	council codex+opus	codex: Pravitatem renders the error found in the angels. | opus: JOB.4.18 he charges his angels with error -> in angelis suis reperit pravitatem
+H8432	ls:medium	council codex+opus	codex: In medio, inter, and mediam express the midst in the cited verses. | opus: midst -> in medio (275 links; 'medio' is medius/medium, not the verb medio), per medium (GEN.15.10), inter illos (EXO.29.46)
+H8432	ls:inter	council codex+opus	codex: In medio, inter, and mediam express the midst in the cited verses. | opus: midst -> in medio (275 links; 'medio' is medius/medium, not the verb medio), per medium (GEN.15.10), inter illos (EXO.29.46)
+H8432	ls:medius1	council codex+opus	codex: In medio, inter, and mediam express the midst in the cited verses. | opus: midst -> in medio (275 links; 'medio' is medius/medium, not the verb medio), per medium (GEN.15.10), inter illos (EXO.29.46)
+H8437	ls:abduco	council codex+opus	codex: Qui abduxerunt nos renders those who carried us away. | opus: PSA.137.3 our tormentors -> et qui abduxerunt nos
+H8473	-	council codex+opus	codex: The breastplate comparison is omitted in the cited verse. | opus: EXO.28.32, 39.23 like the opening of a coat of mail -> paraphrased 'sicut fieri solet in extremis vestium partibus'; textilem renders ma'aseh oreg
+H8476	ls:ianthinus	council codex+opus	codex: Janthinas describes the skins corresponding to the Hebrew material. | opus: tachash skins -> pelles janthinas (EXO.25.5 etc., 14 links; Jerome renders it as a colour)
+H8499	ls:solium	council codex+opus	codex: Solium renders God's seat or dwelling place. | opus: JOB.23.3 even to his seat -> veniam usque ad solium ejus
+H8508	ls:fabrica	council codex+opus	codex: Fabricam and similitudinis render the design or pattern. | opus: pattern -> metiantur fabricam (EZK.43.10); seal of perfection -> signaculum similitudinis (EZK.28.12)
+H8508	ls:similitudo	council codex+opus	codex: Fabricam and similitudinis render the design or pattern. | opus: pattern -> metiantur fabricam (EZK.43.10); seal of perfection -> signaculum similitudinis (EZK.28.12)
+H8517	ls:nix	council codex+opus	codex: Nix is the snow in Daniel. | opus: DAN.7.9 white as snow -> candidum quasi nix
+H8530	ls:propugnaculum	council codex+opus	codex: Propugnaculis renders the tower's defensive features. | opus: SNG.4.4 built for an armoury -> aedificata est cum propugnaculis
+H8534	ls:elate2	council codex+opus	codex: Elatae renders the hanging palm branches used to describe locks. | opus: SNG.5.11 his locks are wavy -> comae ejus sicut elatae palmarum (elate2 'palm spathe/fir', not the adverb)
+H8546	ls:interimo	council codex+opus	codex: Interemptorum and mortificatorum describe those doomed to death. | opus: those appointed to death -> filios interemptorum (PSA.102.21), filios mortificatorum (PSA.79.11)
+H8546	ls:mortifico	council codex+opus	codex: Interemptorum and mortificatorum describe those doomed to death. | opus: those appointed to death -> filios interemptorum (PSA.102.21), filios mortificatorum (PSA.79.11)
+H8557	ls:fluo	council codex+opus	codex: Fluit describes melting wax flowing away. | opus: PSA.58.9 a snail that melts away -> sicut cera quae fluit
+H8558	ls:palma1	council codex+opus	codex: Palmae are the palm trees. | opus: palm tree -> septuaginta palmae (EXO.15.27, 7 links), spatulas palmarum (LEV.23.40); palma1 palm, not parma 'shield'
+H8560	ls:palma1	council codex+opus	codex: Palma is the palm tree in the cited verses. | opus: palm tree -> sedebat sub palma (JDG.4.5), in similitudinem palmae (JER.10.5)
+H8561	ls:palma1	council codex+opus	codex: Palmas are carved palm figures. | opus: palm ornaments -> cherubim et palmas (1KI.6.29, EZK 40-41, 13 links)
+H8571	ls:extremus	council codex+opus	codex: Extremum auriculae is the tip of the ear. | opus: tip of the ear -> super extremum auriculae (EXO.29.20, LEV.8.23-24, 14.14 etc.); auricula renders ozen
+H8600	ls:dissipatio	council codex+opus	codex: Dissipationes renders dispersions. | opus: JER.25.34 your dispersions -> et dissipationes vestrae
+H8602	ls:insulsus	council codex+opus	codex: Insulsum renders tasteless; stulta renders foolish things. | opus: Job 6:6 insulsum, Lam 2:14 stulta render tâphêl; Ezek's 'absque temperamento' is a periphrasis, temperamentum alone is not the equivalent
+H8602	ls:stultus	council codex+opus	codex: Insulsum renders tasteless; stulta renders foolish things. | opus: Job 6:6 insulsum, Lam 2:14 stulta render tâphêl; Ezek's 'absque temperamento' is a periphrasis, temperamentum alone is not the equivalent
+H8625	ls:appendo	council codex+opus	codex: Appensus es explains the inscription as weighed. | opus: Dan 5:27 Thecel: appensus es; Dan 5:25 transliterated Thecel (no L&S entry)
+H8665	ls:strictus	council codex+opus	codex: Strictam describes the closely woven garment. | opus: Ex 28:4 lineam strictam renders checkered tunic
+H8671	ls:nonus	council codex+opus	codex: Nonum and nono mean ninth. | opus: ninth = nonus (nonum annum Lev 25:22); novem is the lemmatizer folding nonus into the cardinal

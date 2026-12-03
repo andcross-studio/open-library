@@ -1,0 +1,431 @@
+[
+  {
+    "name": "East-West Schism (Catholic/Orthodox)",
+    "track": "movements",
+    "start": "16 July 1054",
+    "defining_event": "Cardinal Humbert of Silva Candida, a legate of Pope Leo IX, placed a bull of excommunication against Patriarch Michael Cerularius on the altar of Hagia Sophia; Cerularius later convened a synod and excommunicated the legates.",
+    "age": "Age 3, The Dark Ages (681–29 May 1453)",
+    "description": "The traditional date of the breach between the Western (Roman Catholic) and Eastern (Orthodox) churches, marked by mutual excommunications in Constantinople after a long period of growing estrangement.",
+    "citations": [
+      {
+        "title": "Encyclopaedia Britannica, “East-West Schism”",
+        "url": "https://www.britannica.com/event/Schism-of-1054",
+        "supports": "Calls the 1054 mutual excommunications by Pope Leo IX and Patriarch Michael Cerularius a watershed that precipitated the final separation of the Eastern and Western churches."
+      },
+      {
+        "title": "Encyclopaedia Britannica, “Michael Cerularius”",
+        "url": "https://www.britannica.com/biography/Michael-Cerularius",
+        "supports": "Gives the date 16 July 1054 for Humbert’s excommunication of Cerularius in Hagia Sophia, and Cerularius’s synodal excommunication of the legates in response."
+      },
+      {
+        "title": "George T. Dennis, “1054 The East-West Schism,” Christian History / Christianity Today",
+        "url": "https://www.christianitytoday.com/1990/10/1054-east-west-schism/",
+        "supports": "Narrates Saturday, 16 July 1054, in Hagia Sophia, and argues that serious scholarship no longer treats 1054 as the actual beginning of the schism, which was a longer process."
+      }
+    ],
+    "notes": "Traditionally dated 16 July 1054, but historians widely treat that day as a dramatic episode in a longer separation, not a clean founding moment. Dennis notes that negotiations continued afterward and that a definitive break is often placed later (for example after the Latin sack of Constantinople in 1204). The mutual sentences of 1054 were formally revoked in 1965 by Pope Paul VI and Patriarch Athenagoras I.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Lutheran",
+    "track": "movements",
+    "start": "31 October 1517",
+    "defining_event": "Martin Luther’s Ninety-five Theses, propositions for debate on indulgences, dated 31 October 1517 at Wittenberg.",
+    "age": "Age 4, The Reformation (from 1453; end not yet decided)",
+    "description": "The first major Protestant tradition, tracing its teaching to Martin Luther and the sixteenth-century Reformation that followed his 1517 protest over indulgences.",
+    "citations": [
+      {
+        "title": "Encyclopaedia Britannica, “Ninety-five Theses”",
+        "url": "https://www.britannica.com/event/Ninety-five-Theses",
+        "supports": "Dates the theses to 31 October 1517; notes that the tradition of posting them on the Castle Church door has been questioned; treats the writing of the theses as the conventional beginning of the Protestant Reformation and of Reformation Day."
+      },
+      {
+        "title": "Hans J. Hillerbrand, “Lutheranism,” Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Lutheranism",
+        "supports": "Defines Lutheranism as the branch of Christianity that traces its interpretation to Luther and the Reformation sparked by his call for reform, the first major Protestant tradition to break with the Roman Catholic Church."
+      }
+    ],
+    "notes": "The date of the theses is standard; whether Luther nailed them to the church door is disputed. The name “Lutheran” was first used by opponents, as early as 1519. A later defining text is the Augsburg Confession of 1530.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Baptist",
+    "track": "movements",
+    "start": "1609",
+    "defining_event": "John Smyth’s English Separatist congregation in Amsterdam adopted believer’s baptism; Smyth baptized himself and then others, including Thomas Helwys, forming what Baptist bodies commemorate as the first Baptist congregation.",
+    "age": "Age 4, The Reformation (from 1453; end not yet decided)",
+    "description": "A Protestant movement that insists baptism is for believers, which took organized form when English Separatists in Amsterdam rejected infant baptism in 1609.",
+    "citations": [
+      {
+        "title": "Baptist World Alliance, General Council Resolution 2009.1 “Appreciation”",
+        "url": "https://baptistworld.org/bwa-resolutions/appreciation/",
+        "supports": "Commemorates the 400th anniversary of “the first Baptist congregation, formed in Amsterdam in 1609,” and names John Smyth and Thomas Helwys as pastors of that church."
+      },
+      {
+        "title": "Encyclopaedia Britannica, “John Smyth”",
+        "url": "https://www.britannica.com/biography/John-Smyth",
+        "supports": "States that Smyth went with his followers to Amsterdam in 1608, adopted Baptist principles, and baptized first himself and then others, including Thomas Helwys."
+      },
+      {
+        "title": "John Smyth, The Character of the Beast (1609), EEBO / University of Michigan",
+        "url": "https://quod.lib.umich.edu/cgi/t/text/text-idx?c=eebo2&idno=A12552.0001.001",
+        "supports": "Primary 1609 publication in which Smyth argued that infants are not to be baptized and that converts are to be admitted to the church by baptism."
+      }
+    ],
+    "notes": "Smyth’s group arrived in Amsterdam in 1608; the baptism and the dating of the first Baptist congregation are placed in 1609. Smyth later sought admission to a Dutch Mennonite church and was not followed in that step by Helwys, who returned to England about 1612 and gathered what is usually called the first Baptist church on English soil, at Spitalfields.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Methodist",
+    "track": "movements",
+    "start": "24 May 1738",
+    "defining_event": "John Wesley’s Aldersgate Street experience in London, recorded in his journal for 24 May 1738, after which the evangelical Methodist revival is commonly dated.",
+    "age": "Age 4 or 5, boundary not yet decided; most likely Age 5, The Awakenings",
+    "description": "An evangelical movement within the Church of England, led by John and Charles Wesley, which grew from Wesley’s 1738 assurance of faith into organized societies and, after his death, a separate church.",
+    "citations": [
+      {
+        "title": "The Methodist Church in Britain, “Assurance of God’s love”",
+        "url": "https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/assurance-of-gods-love/",
+        "supports": "Quotes Wesley’s journal for 24 May 1738, including the Aldersgate Street meeting and the words “I felt my heart strangely warmed.”"
+      },
+      {
+        "title": "The Methodist Church in Britain, “Aldersgate — what changed for the Wesleys?”",
+        "url": "https://www.methodist.org.uk/for-churches/resources/articles/aldersgate-what-changed-for-the-wesleys/",
+        "supports": "Identifies 24 May as Wesley Day and says that from the Aldersgate experience “flowed the beginnings of the Methodist-led evangelical revival.”"
+      },
+      {
+        "title": "Methodist Heritage, “History of Methodism”",
+        "url": "https://www.methodistheritage.org.uk/methodist-history/history-of-methodism/",
+        "supports": "Places Wesley’s May 1738 experience after a period of searching, then dates his invitation to open-air preaching in Bristol and the building of the New Room and the London Foundery work to 1739."
+      }
+    ],
+    "notes": "The nickname “Methodist” was already applied to the Oxford Holy Club around 1729. The organized societies and field preaching that made the movement public are often dated to 1739. Because the Reformation/Awakenings boundary is still undecided, 1738 sits in the open interval; the First Great Awakening is commonly dated from the 1730s, so this item most likely falls in Age 5, The Awakenings.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Presbyterian",
+    "track": "movements",
+    "start": "August 1560",
+    "defining_event": "The Scottish Parliament approved the Scots Confession and, days later, passed acts rejecting papal authority in Scotland, condemning contrary doctrine and practice, and outlawing the Mass.",
+    "age": "Age 4, The Reformation (from 1453; end not yet decided)",
+    "description": "The Reformed church tradition governed by assemblies of ministers and elders, given national form in Scotland in 1560 under John Knox’s Calvinist reform.",
+    "citations": [
+      {
+        "title": "Church of Scotland, “History of the Church of Scotland”",
+        "url": "https://www.churchofscotland.org.uk/about-us/our-faith/history",
+        "supports": "Dates the Reformation of 1560 to Parliament’s approval of the confession drafted by Knox and five other ministers in August 1560, and to acts four days later rejecting the pope’s authority and outlawing the Mass. Notes that a full Presbyterian system was adopted in 1592 and finally settled in 1690."
+      },
+      {
+        "title": "Encyclopaedia Britannica, “Church of Scotland”",
+        "url": "https://www.britannica.com/topic/Church-of-Scotland",
+        "supports": "States that the national church accepted the Presbyterian faith during the sixteenth-century Reformation; attributes the Calvinistic tone to John Knox; and records that a parliament in August 1560 abolished papal authority, adopted the Scots Confession, and forbade the Mass."
+      }
+    ],
+    "notes": "1560 is the Scottish Reformation date most often used for Presbyterian origins. A complete Presbyterian system of kirk session, presbytery, synod, and General Assembly was adopted in 1592; after a century of alternation with episcopacy, Presbyterianism was permanently established in 1690. The wider Reformed tradition is older and traces to Zwingli and Calvin in Switzerland.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Assemblies of God",
+    "track": "movements",
+    "start": "2–12 April 1914",
+    "defining_event": "The first General Council, held at Hot Springs, Arkansas, organized the General Council of the Assemblies of God and elected Eudorus N. Bell chairman and J. Roswell Flower secretary.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "A Pentecostal fellowship formed at Hot Springs in 1914 so that independent Pentecostal ministers and churches could work together on missions, doctrine, training, and legal standing.",
+    "citations": [
+      {
+        "title": "Assemblies of God (USA), “History”",
+        "url": "https://ag.org/About/About-the-AG/History",
+        "supports": "States that founding ministers met in Hot Springs, Arkansas, on 2–12 April 1914 to promote unity and doctrinal stability, establish legal standing, coordinate missions, and found a ministerial training school, and that they elected Bell and Flower as the first officers."
+      },
+      {
+        "title": "Darrin J. Rodgers, “Fully Committed: 100 Years of the Assemblies of God,” Flower Pentecostal Heritage Center",
+        "url": "https://ifphc.org/About/AG-History",
+        "supports": "Official archival history stating that the Assemblies of God was organized in April 1914 in Hot Springs, Arkansas, and that about 300 men and women took part."
+      }
+    ],
+    "notes": "The fellowship formed in the wake of the earlier Pentecostal revival, including Azusa Street (1906–09). A Statement of Fundamental Truths affirming Trinitarian doctrine was adopted in 1916 after a dispute over Oneness theology.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Foursquare (International Church of the Foursquare Gospel)",
+    "track": "movements",
+    "start": "1 January 1923",
+    "defining_event": "Aimee Semple McPherson opened Angelus Temple in Los Angeles, the first Foursquare church.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "A Pentecostal denomination founded by Aimee Semple McPherson, beginning with Angelus Temple in 1923 and later incorporated as the International Church of the Foursquare Gospel.",
+    "citations": [
+      {
+        "title": "The Foursquare Church, “History”",
+        "url": "https://www.foursquare.org/about/history/",
+        "supports": "Official timeline: “Jan. 1923 — First Foursquare church, Angelus Temple, opens its doors in Los Angeles.” Also records that after 100 churches had been established, steps were taken in December 1927 to incorporate what became the International Church of the Foursquare Gospel."
+      },
+      {
+        "title": "The Foursquare Church, “Foursquare celebrates 100 years of ministry throughout 2023”",
+        "url": "https://resources.foursquare.org/foursquare-celebrates-100-years-of-ministry-on-jan-1/",
+        "supports": "States that Angelus Temple, “Foursquare’s founding church, opened its doors 100 years ago, Jan. 1, 1923, in Los Angeles.”"
+      }
+    ],
+    "notes": "1923 is the official founding date used by the denomination (the opening of Angelus Temple). The corporate body, the International Church of the Foursquare Gospel, was organized in December 1927.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Church of God in Christ (COGIC)",
+    "track": "movements",
+    "start": "1897; reorganized November 1907",
+    "defining_event": "In 1897 Charles Harrison Mason and associates formed a holiness church and adopted the name Church of God in Christ. After Mason received a Pentecostal experience at the Azusa Street revival in 1907, he and those who accepted speaking in tongues as evidence of Spirit baptism convened the first Pentecostal General Assembly in Memphis in November 1907.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "An African American Holiness-Pentecostal denomination begun as a holiness church in 1897 and reorganized as a Pentecostal body in Memphis in 1907 under Charles Harrison Mason.",
+    "citations": [
+      {
+        "title": "Church of God in Christ, “Our History”",
+        "url": "https://www.cogic.org/about-us/our-history/",
+        "supports": "Official history: the name “Church of God in Christ” was adopted in 1897; Mason attended the Azusa Street revival in March 1907; after a split with C. P. Jones and others over tongues, Mason called a conference of ministers who believed in Spirit baptism according to Acts 2:1–4 and organized the first Pentecostal General Assembly, with Mason chosen General Overseer and Chief Apostle."
+      },
+      {
+        "title": "Randolph Meade Walker, “Church of God in Christ (COGIC),” Tennessee Encyclopedia",
+        "url": "https://tennesseeencyclopedia.net/entries/church-of-god-in-christ-cogic/",
+        "supports": "Treats November 1907 in Memphis as the official founding date of the Pentecostal General Assembly, while dating the name and earlier holiness church to 1897."
+      }
+    ],
+    "notes": "Both dates are required: 1897 for the holiness church and the name, November 1907 for the Pentecostal reorganization that today’s COGIC counts as its official founding. The non-Pentecostal faction under C. P. Jones became the Church of Christ (Holiness) U.S.A. The official COGIC narrative does not itself give the month “November”; that comes from the Tennessee Encyclopedia.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Latter Rain movement (New Order of the Latter Rain)",
+    "track": "pentecostal_progression",
+    "start": "12 February 1948",
+    "defining_event": "An outbreak of prophecy, laying on of hands, and spiritual gifts among staff and students at Sharon Orphanage and Schools (including the Bible school) in North Battleford, Saskatchewan.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "A mid-twentieth-century Pentecostal revival that began at Sharon in North Battleford in February 1948 and emphasized prophecy, laying on of hands for spiritual gifts, and the restoration of apostles and prophets.",
+    "citations": [
+      {
+        "title": "Revival Library, “1948 Saskatchewan Revival”",
+        "url": "https://revival-library.org/histories/1948-saskatchewan-revival/",
+        "supports": "Dates the beginning to Thursday, 12 February 1948, at Sharon Orphanage and Schools in North Battleford, and quotes Ern Hawtin’s contemporary account in the Sharon Star of the first day’s events and of further manifestations on 14 February."
+      },
+      {
+        "title": "Richard Riss, “The Latter Rain Movement of 1948,” Pneuma 4, no. 1 (1982): 32–45",
+        "url": "https://brill.com/view/journals/pneu/4/1/article-p32_5.xml",
+        "supports": "The standard scholarly article on the 1948 movement; the journal page confirms author, title, year, and pagination. (The full text was not open in this pass, so the exact start date is taken from the Sharon Star account as quoted in the Revival Library article, not from a page-level reading of Riss.)"
+      }
+    ],
+    "notes": "Early participants often spoke of a move of the Spirit rather than of a “New Order”; “Latter Rain” and “New Order of the Latter Rain” were names applied as the movement spread. Many existing Pentecostal denominations, including the Assemblies of God, later rejected aspects of its teaching on apostles, prophets, and directed prophecy.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Jesus People",
+    "track": "pentecostal_progression",
+    "start": "1967",
+    "defining_event": "The Living Room coffeehouse mission in San Francisco’s Haight-Ashbury, opened by Ted Wise and fellow “street Christians” with help from Baptist pastor John MacDonald, during the Summer of Love.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "A youth evangelical movement that joined hippie counterculture with conservative Protestant Christianity, beginning in San Francisco’s Haight-Ashbury in 1967 and then spreading widely, especially in Southern California.",
+    "citations": [
+      {
+        "title": "Larry Eskridge, “‘Jesus People’ – a movement born from the ‘Summer of Love,’” The Conversation, 15 September 2017",
+        "url": "https://theconversation.com/jesus-people-a-movement-born-from-the-summer-of-love-82421",
+        "supports": "By the leading historian of the movement: dates Ted Wise’s conversion to late 1965, and the opening of The Living Room, a block north of Haight and Ashbury, as the mission to runaway youth in 1967; notes the later Southern California expansion and institutional descendants such as Calvary Chapel and the Vineyard."
+      },
+      {
+        "title": "John G. Turner, review of Larry Eskridge, God’s Forever Family (Oxford University Press), Christianity Today, 11 July 2013",
+        "url": "https://www.christianitytoday.com/2013/07/gods-forever-family-they-got-high-on-jesus-instead/",
+        "supports": "Summarizes Eskridge’s account that the movement began in the Bay Area; Christian Life magazine introduced Ted Wise and his circle to the country in January 1968; Calvary Chapel’s welcome of Lonnie Frisbee marked the Southern California flowering."
+      }
+    ],
+    "notes": "A precise day is not usually given. Wise’s conversion is dated to late 1965; the public street mission that historians treat as the movement’s start is The Living Room in 1967. The better-known Calvary Chapel / Chuck Smith phase in Orange County followed, from about 1968. National visibility peaked around 1971–72.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Charismatic movement",
+    "track": "pentecostal_progression",
+    "start": "3 April 1960",
+    "defining_event": "Episcopal priest Dennis J. Bennett announced to St. Mark’s Episcopal Church in Van Nuys, California, that he had received the baptism of the Holy Spirit and spoken in tongues.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "The spread of Pentecostal experience — especially Spirit baptism and spiritual gifts — inside historic Protestant and Catholic churches, conventionally dated from Dennis Bennett’s announcement at St. Mark’s, Van Nuys, in April 1960.",
+    "citations": [
+      {
+        "title": "Regent University Library, “Rev. Dennis J. Bennett Papers: Description”",
+        "url": "https://libguides.regent.edu/djbennett",
+        "supports": "States that “the beginning of the charismatic renewal is often marked by April 3, 1960,” when Bennett announced from the pulpit at St. Mark’s, Van Nuys, that he had received the Baptism of the Holy Spirit and spoken in tongues."
+      },
+      {
+        "title": "Connie Dawson, “Century of the Holy Spirit,” Christian History, no. 153 (2024)",
+        "url": "https://christianhistoryinstitute.org/magazine/article/ch153-century-of-the-spirit",
+        "supports": "Dates the start of this stream to April 1960, when Bennett told his Van Nuys parish he had been baptized in the Holy Spirit and spoken in tongues, was forced to resign, and moved to a Seattle parish; Time magazine coverage followed."
+      },
+      {
+        "title": "David Yamane, “Charismatic Movement,” Encyclopedia of Religion and Society, Hartford Institute",
+        "url": "https://hirr.hartfordinternational.edu/articles/4201/",
+        "supports": "Places Bennett’s Spirit baptism among charismatic laypersons in 1959 and his resignation, which gained national attention including Time coverage, in 1960."
+      }
+    ],
+    "notes": "April 3, 1960 (a Sunday) is the usual public starting date. Some accounts date Bennett’s own experience to 1959. Earlier mid-century contacts between Pentecostals and mainline clergy (for example the Full Gospel Business Men’s Fellowship, from 1952) are part of the background. A distinct Catholic charismatic beginning is usually dated to the Duquesne Weekend, 18 February 1967.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "The River (Rodney Howard-Browne)",
+    "track": "pentecostal_progression",
+    "start": "April 1989",
+    "defining_event": "Weeklong meetings led by Rodney Howard-Browne at a church of about 250 members in Clifton Park, New York, north of Albany, after which he and contemporary reporters dated the outbreak of his U.S. revival, later associated with “holy laughter.”",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "The U.S. revival meetings of South African evangelist Rodney Howard-Browne, which began in upstate New York in 1989 and later fed a stream of 1990s revivals sometimes called “the river.”",
+    "citations": [
+      {
+        "title": "Revival Ministries International, “About Drs. Rodney & Adonica Howard-Browne”",
+        "url": "https://www.revival.com/a/6153-about-drs-rodney-adonica-howard-browne",
+        "supports": "Official biography: Rodney visited America twice in 1987 to preach; the family moved in December 1987. After fifteen months of travel from January 1988, “in the sixteenth month, April 1989, the glory of God was poured out in a Tuesday morning service in a church in upstate New York.” Also states that they founded The River at Tampa Bay on December 1, 1996."
+      },
+      {
+        "title": "Julia Duin, “An Evening with Rodney Howard Browne,” Christian Research Journal 17, no. 3 (1995), Christian Research Institute",
+        "url": "https://www.equip.org/articles/an-evening-with-rodney-howard-browne/",
+        "supports": "Contemporary 1995 report: Howard-Browne “arrived in this country in December 1987,” kept a low profile for about 18 months, and “his ministry took off at an unexpected event at a church north of Albany, New York in April 1989.”"
+      },
+      {
+        "title": "Rodney Howard-Browne, interview with Rob Buckingham, originally broadcast 29 March 1998, reprinted in Renewal Journal",
+        "url": "https://renewaljournal.com/2011/08/09/amazed-by-miracles-byrodney-howard-brown/",
+        "supports": "Howard-Browne’s own wording: “We’d moved to America in December ‘87”; “in April 1989 we went to [a town called] Clifton Park to a church with about 250 members,” where people began falling, crying, laughing, and rolling on the floor."
+      }
+    ],
+    "notes": "The sources do not support revival meetings in upstate New York in 1986 or early 1987. They agree that Howard-Browne arrived in the United States from South Africa in December 1987 (after two preaching visits to America earlier in 1987, which the official biography does not locate in upstate New York) and that the first revival outbreak he and contemporary reporters attach to his U.S. ministry was in April 1989, on a Tuesday morning, at a church in Clifton Park, in the Albany area. 1986–87 is close to the arrival date, but not to those meetings. A later ministry schedule page also says the revival started in April 1989 in Clifton Park “in the old store front Church” (http://chroniclesofrevival.com/rmi-schedule-1989.htm). His Tampa congregation, The River at Tampa Bay, was founded later, on 1 December 1996, and is entered separately below. Child entries record later meetings in this lineage.",
+    "izak_interpretation": null,
+    "parent": null,
+    "connected_via": null
+  },
+  {
+    "name": "Lakeland (Carpenter’s Home Church)",
+    "track": "pentecostal_progression",
+    "start": "March 1993",
+    "defining_event": "Rodney Howard-Browne began a planned one-week series of meetings at Carpenter’s Home Church in Lakeland, Florida, invited by pastor Karl Strader; the meetings were extended for weeks as large crowds attended.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "Extended revival meetings led by Rodney Howard-Browne at Carpenter’s Home Church in Lakeland in 1993, which drew national and international visitors and widened the reach of his ministry.",
+    "citations": [
+      {
+        "title": "Julia Duin, “An Evening with Rodney Howard Browne,” Christian Research Journal 17, no. 3 (1995), Christian Research Institute",
+        "url": "https://www.equip.org/articles/an-evening-with-rodney-howard-browne/",
+        "supports": "Dates the “watershed moment” to spring 1993, when Assemblies of God pastor Karl Strader asked Howard-Browne to preach at Carpenter’s Home Church; he was scheduled for one week and stayed for four; Duin also writes “Since March of 1993” of the church’s subsequent growth."
+      },
+      {
+        "title": "Steve Strang, interview with Stephen Strader, “How Florida Is Key to an Outpouring of Revival,” Charisma, 18 July 2019",
+        "url": "https://mycharisma.com/spiritled-living/how-florida-is-key-to-an-outpouring-of-revival/",
+        "supports": "The host pastor’s son recalls that the 1993 meetings, scheduled for one week, had amounted to “16 weeks of revival” by January 1994."
+      },
+      {
+        "title": "Revival Ministries International meeting list, “1993 Revival Meetings,” Chronicles of Revival",
+        "url": "http://chroniclesofrevival.com/rmi-schedule-1993.htm",
+        "supports": "States that in March 1993 Karl Strader invited Howard-Browne to Carpenter’s Home Church, and that “the meetings continued for six weeks.”"
+      }
+    ],
+    "notes": "Sources agree the meetings began in March (spring) 1993 at Carpenter’s Home Church and were extended beyond the planned week. They disagree on length: Julia Duin, writing in 1995, says Howard-Browne was scheduled for one week and stayed for four; a later Revival Ministries schedule page says the meetings continued for six weeks; Stephen Strader, the host pastor’s son, said years later that the church had logged 16 weeks of revival by January 1994, which may count return visits spread over the following months. This is a direct Howard-Browne event, not a later offshoot.",
+    "izak_interpretation": null,
+    "parent": "The River (Rodney Howard-Browne)",
+    "connected_via": "Karl Strader, pastor of Carpenter’s Home Church, who invited Howard-Browne; Howard-Browne led the meetings in person."
+  },
+  {
+    "name": "Toronto Airport Vineyard (Toronto Blessing)",
+    "track": "pentecostal_progression",
+    "start": "20 January 1994",
+    "defining_event": "Randy Clark, a Vineyard pastor from St. Louis, spoke at a meeting of the Toronto Airport Vineyard, then a small church meeting near Pearson International Airport, and an extended outpouring began that became known as the Toronto Blessing.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "A prolonged revival at the Toronto Airport Vineyard beginning 20 January 1994, after Randy Clark ministered there following his earlier contact with Rodney Howard-Browne.",
+    "citations": [
+      {
+        "title": "Catch the Fire, “Our Story”",
+        "url": "https://catchthefire.com/our-story",
+        "supports": "Official successor-body history: “20 January, 1994 — Randy Clark speaks at a Holy Spirit Weekend and the Holy Spirit came powerfully initiating the Toronto Blessing,” at the church then known as Toronto Airport Vineyard, meeting at the end of a runway at Pearson International Airport, led by John and Carol Arnott."
+      },
+      {
+        "title": "Joe Maxwell, “Is Laughing for the Lord Holy?,” Christianity Today, 24 October 1994",
+        "url": "https://www.christianitytoday.com/1994/10/is-laughing-for-lord-holy/",
+        "supports": "Contemporary report: in 1993 Randy Clark attended a Tulsa conference led by Rodney Howard-Browne; John Arnott later learned that Clark had “experienced powerful manifestations in ministry since Howard-Browne prayed for him,” and invited him to Toronto; the first meeting was 20 January, with about 120 present."
+      },
+      {
+        "title": "Hank Hanegraaff, “The Counterfeit Revival: Rodney Howard-Browne and the ‘Toronto Blessing’ (Part 1),” Christian Research Journal 19, no. 4 (July–August 1997), Christian Research Institute",
+        "url": "https://www.equip.org/articles/the-counterfeit-revival/",
+        "supports": "Dates Howard-Browne’s meetings at Kenneth Hagin’s Rhema Bible Training Center, near Tulsa, to August 1993, and recounts that Randy Clark “fell under the power” as Howard-Browne prayed for him there, then was invited by John Arnott and spoke at the Toronto Airport Vineyard on 20 January 1994. (A critical article, used here only for this chronology, which it draws from Clark’s own 1994 talks.)"
+      }
+    ],
+    "notes": "Howard-Browne himself did not preach at the Toronto church. The documented link is Randy Clark, who encountered Howard-Browne at Kenneth Hagin’s Rhema Bible Church near Tulsa in August 1993 (the month is given in Hanegraaff’s 1997 reconstruction from Clark’s talks; the October 1994 Christianity Today report says “last year” and names Tulsa). A footnote in the same article records a later tradition, from Guy Chevreau, that Howard-Browne also spoke to Clark at a subsequent Lakeland meeting. Arnott also had prior contact with Claudio Freidzon in Argentina, and Hanegraaff notes that Howard-Browne had prayed for Arnott in June 1993.",
+    "izak_interpretation": null,
+    "parent": "The River (Rodney Howard-Browne)",
+    "connected_via": "Randy Clark, who received prayer from Rodney Howard-Browne at Rhema Bible Church near Tulsa in August 1993, then was invited by John Arnott to Toronto."
+  },
+  {
+    "name": "Brownsville / Pensacola revival",
+    "track": "pentecostal_progression",
+    "start": "18 June 1995",
+    "defining_event": "On Father’s Day, evangelist Steve Hill was the guest speaker at Brownsville Assembly of God in Pensacola, Florida, during a service at which pastor John Kilpatrick and many in the congregation were affected, and nightly revival meetings followed.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "A multi-year revival at Brownsville Assembly of God in Pensacola that began on Father’s Day, 18 June 1995, when Steve Hill preached after receiving prayer at Holy Trinity Brompton, a church already touched by the Toronto Blessing.",
+    "citations": [
+      {
+        "title": "Amanda Tellefsen and David G. Bromley, “Brownsville Revival,” World Religions and Spirituality Project",
+        "url": "https://wrldrels.org/2016/10/08/brownsville-revival/",
+        "supports": "Timeline entry: “1995 (June 18): Steve Hill appeared as a guest speaker at Brownsville Assembly, marking the beginning of the Brownsville Revival.” Also notes two years of prayer for revival under Kilpatrick from 1993."
+      },
+      {
+        "title": "Connie Dawson, “Century of the Holy Spirit,” Christian History, no. 153 (2024)",
+        "url": "https://christianhistoryinstitute.org/magazine/article/ch153-century-of-the-spirit",
+        "supports": "Traces the connection: Eleanor Mumford carried the Toronto meetings to England; Nicky Gumbel and then vicar Sandy Millar of Holy Trinity Brompton were prayed for; Steve Hill visited HTB, was prayed for by Millar, and on Father’s Day 1995 recounted that story at Brownsville."
+      },
+      {
+        "title": "Steve Beard, “The Good News Interview with Steve Hill,” Good News Magazine, July/August 1996",
+        "url": "https://goodnewsmag.org/the-good-news-interview-with-steve-hill/",
+        "supports": "Contemporary interview with Hill: revival meetings at Brownsville “launched…on Fathers Day 1995.” Hill recounts going to Holy Trinity Brompton after reading about it in Time, and that the vicar (named in the interview as “Sandy Miller,” i.e. Sandy Millar) “laid his hands on my head and it was over.” Hill does not mention Rodney Howard-Browne or a prayer over John Kilpatrick."
+      }
+    ],
+    "notes": "Father’s Day 1995 fell on Sunday, 18 June; that is the date used by the World Religions and Spirituality Project, and Hill’s 1996 interview also dates the launch to Father’s Day 1995. A further search was made for any published source in which John Kilpatrick was prayed for by Rodney Howard-Browne. None was found. The well-attested path is Toronto Blessing to Holy Trinity Brompton, then Steve Hill to Brownsville. The Kilpatrick / Howard-Browne prayer link remains unsourced and is not treated as fact. (A World magazine article was also offered as a lead but returned HTTP 403 and could not be verified.)",
+    "izak_interpretation": null,
+    "parent": "The River (Rodney Howard-Browne)",
+    "connected_via": "Steve Hill (via Holy Trinity Brompton / Toronto): Hill received prayer from Sandy Millar at Holy Trinity Brompton after the Toronto Blessing had reached that church, then preached at Brownsville on 18 June 1995."
+  },
+  {
+    "name": "The River at Tampa Bay",
+    "track": "pentecostal_progression",
+    "start": "1 December 1996",
+    "defining_event": "Rodney and Adonica Howard-Browne held the first Sunday morning service of The River at Tampa Bay Church in Tampa, Florida, with about 575 people present.",
+    "age": "Age 6, The Pentecostal Age (from July 1867)",
+    "description": "The church founded in Tampa on 1 December 1996 by Rodney and Adonica Howard-Browne as a home congregation of their revival ministry.",
+    "citations": [
+      {
+        "title": "The River at Tampa Bay Church, “About The River” (revival.com)",
+        "url": "https://www.revival.com/river/about",
+        "supports": "Official church page: “The River at Tampa Bay Church was founded on December 1, 1996.” Names Rodney and Adonica Howard-Browne as senior pastors and founders, and says more than 575 people joined them for the first Sunday morning service that day."
+      },
+      {
+        "title": "The River at Tampa Bay Church, “About The River” (church site)",
+        "url": "https://www.riverchurchtampabay.com/about-the-river",
+        "supports": "Current church site repeats the same founding date, founders, and first-service attendance of more than 575."
+      },
+      {
+        "title": "Rodney Howard-Browne, “Look What the Lord Has Done,” 3 December 2017",
+        "url": "https://www.revival.com/a/Look-what-the-Lord-has-Done-2",
+        "supports": "Howard-Browne’s own account: the family arrived in America in December 1987; in October 1996 he says he was told to start the church; “We started the church on December 1, 1996, with 575 people in attendance.”"
+      }
+    ],
+    "notes": "This is a church plant by Howard-Browne’s own ministry, not a later revival that others carried elsewhere. The official biography at revival.com/a/6153-about-drs-rodney-adonica-howard-browne also states that they founded the church on 1 December 1996.",
+    "izak_interpretation": null,
+    "parent": "The River (Rodney Howard-Browne)",
+    "connected_via": "Founded directly by Rodney and Adonica Howard-Browne."
+  }
+]

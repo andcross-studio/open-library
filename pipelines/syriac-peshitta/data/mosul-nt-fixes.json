@@ -1,0 +1,277 @@
+{
+  "description": "Reviewed OCR verse-boundary fixes for Mosul 1891 Vol. 3 NT (bibliasacrajuxta03unse.pdf), verified directly against the 300-ppi scans. Only splits verses where a single-glyph Syriac verse numeral (mostly 10 'ܝ:' or 20 'ܟ:') dropped in OCR, plus Heb.4.12 top line clipped at page border p372. Genuine Mosul versification differences and Peshitta omissions (e.g. Acts 8:37, 15:34, 28:29; Mark 8:39; Rom 16:24-27) are preserved untouched and mapped in peshitta.py.",
+  "ops": [
+    {
+      "op": "replace",
+      "osis": "Matt.1.1",
+      "pdf_page": 13,
+      "why": "Scan-verified p13 right col: `ܕܕ݂ܵܘܝܼܕ݂` (OCR misread second Dalath `ܕ݂` as Waw `ܘ` -> `ܕܘܵܘܝܕ݂`) and vocalization marks",
+      "text": "ܟܬ݂ܵܒ݂ܵܐ ܕܝܠܝܼܕ݂ܘܼܬܹܗ ܕܝܸܫܘܿܥ ܡܫܝܼܚܵܐ ܒܪܹܗ ܕܕ݂ܵܘܝܼܕ݂ ܒܪܹܗ ܕܐܲܒ݂ܪܵܗܵܡ."
+    },
+    {
+      "op": "replace",
+      "osis": "Matt.2.9",
+      "pdf_page": 14,
+      "why": "Split dropped single-letter numeral `ܝ:` (v.10) on p14 left col y=3953",
+      "text": "ܗܸܢܘܿܢ ܕܹܝܢ ܟܲܕ݂ ܫܡܲܥܘ ܡ̣ܢܡܲܠܟܵܐ. ܐܸܙܲܠܘ. ܘܗܵܐ ܟܵܘܟ݁ܒ݂ܵܐ ܗܵܘ ܕܲܚܙܵܘ ܒܡܲܕ݂ܢܚܵܐ ܐܙܲܠ ܗ̄ܘܵܐ ܩܕ݂ܵܡܲܝܗܘܿܢ. ܥܕܲܡܵܐ ܕܐܸܬ݂ܵܐ ܩܵܡ ܠܥܸܠ. ܡ̣ܢ ܐܲܝܟܵܐ ܕܐܝܼܬ݂ܵܘܗܝ ܛܲܠܝܵܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Matt.2.9",
+      "osis": "Matt.2.10",
+      "pdf_page": 14,
+      "why": "Restored v.10 after dropped `ܝ:` on p14 left col y=3953",
+      "text": "ܟܲܕ݂ ܕܹܝܢ ܚܙܵܐܘܼܗܝ ܠܟ݂ܵܘܟ݁ܒ݂ܵܐ. ܚܕ݂ܝܼܘ ܚܲܕ݂ܘܼܬ݂ܵܐ ܪܲܒ݁ܬ݂ܵܐ ܕܛܵܒ݂."
+    },
+    {
+      "op": "replace",
+      "osis": "Matt.26.49",
+      "pdf_page": 58,
+      "why": "Split dropped single-letter numeral `ܢ:` (v.50) on p58 line 50",
+      "text": "ܘܡܸܚܕ݂ܵܐ ܩܪܸܒ݂ ܠܘܵܬ݂ ܝܑܲܫܘܿܥ. ܘܐܸܡܲܪ: ܫܠܵܡ ܪܲܒ݁ܝܼ. ܘܢܲܫܩܹܗ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Matt.26.49",
+      "osis": "Matt.26.50",
+      "pdf_page": 58,
+      "why": "Restored v.50 after dropped `ܢ:` on p58 line 50",
+      "text": "ܗܘ ܕܹܝܢ ܝܲܫܘܿܥ ܐܸܡܲܪ ܠܹܗ: ܥܲܠ ܗܵܝ̇ ܕܐܸܬܲܝܬ݁. ܚܲܒ݂ܪܝ. ܗܵܝܕܹܝܢ ܐܸܬ݂ܩܲܪܲܒ݂ܘ. ܘܐܲܪܡܝܼܘ ܐܝܼܕܲܝ̈ܗܘܿܢ ܥܲܠ ܝܲܫܘܿܥ. ܘܐܲܚܕ݁ܘܼܗܝ."
+    },
+    {
+      "op": "replace",
+      "osis": "Luke.8.33",
+      "pdf_page": 117,
+      "why": "Split fused `ܠܕܢܟܲܕ݂` (`ܠܕ: ܟܲܕ݂`, v.34) on p118 top",
+      "text": "ܘܲܢܦܲܩܘ ܫܹܐܕܹ̈ܐ ܡ̣ܢ ܓܲܒ݂ܪܵܐ. ܘܥܲܠܘ ܒܚܙܝܼܪܹ̈ܐ. ܘܬܸܪܝܲܬ ܒܲܩܪܐ ܗܵܝ ܥܠܵܗ̇ ܠܲܫܩܝܼܦܵܐ ܘܲܢܦܲܠܘ ܒܝܲܡܬ݂ܵܐ. ܘܐܸܬ݂ܚܲܢܲܩܘ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Luke.8.33",
+      "osis": "Luke.8.34",
+      "pdf_page": 118,
+      "why": "Restored v.34 from fused `ܠܕܢܟܲܕ݂` on p118",
+      "text": "ܟܲܕ݂ ܚܙܵܘ ܕܹܝܢ ܪܵܥܵܘܵܬ݂ܵܐ ܡܸܕܸܡ ܕܲܗܘܵܐ. ܥܪܲܩ̣ܘ ܘܐܸܫܬܲܥܝܼܘ ܒܲܡܕ݂ܝܼ̈ܢܵܬ݂ܵܐ ܘܲܒ݂ܩܘܼܪ̈ܝܵܐ."
+    },
+    {
+      "op": "replace",
+      "osis": "Luke.11.19",
+      "pdf_page": 125,
+      "why": "Split dropped single-letter numeral `ܟ:` (v.20) on p125 line 32",
+      "text": "ܘܐܸܢ ܐܸܢܵܐ ܒܲܒ݂ܥܸܠܙܒ݂ܘܿܒ݂ ܡܲܦܸܩ ܐ̄ܢܵܐ ܕܲܝܘܹ̈ܐ. ܒܢܲܝ̈ܟ݁ܘܿܢ ܒܡܵܢܵܐ ܡܲܦܩܝܼܢ. ܡܸܛܠ ܗܵܢܵܐ ܗܸܢܘܿܢ ܢܸܗܘܘܿܢ ܠܟ݂ܘܿܢ ܕܲܝܵܢܹ̈ܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Luke.11.19",
+      "osis": "Luke.11.20",
+      "pdf_page": 125,
+      "why": "Restored v.20 after dropped `ܟ:` on p125 line 32",
+      "text": "ܐܸܢ ܕܹܝܢ ܒܸܨܒ݂ܥܵܐ ܕܐܲܠܵܗܵܐ ܡܲܦܸܩ ܐ̄ܢܵܐ ܕܲܝܘܹ̈ܐ. ܩܸܪܒܲܬ݂ ܠܵܗ̇ ܥܠܲܝܟ݁ܘܿܢ ܡܲܠܟ݁ܘܼܬܹܗ ܕܐܲܠܵܗܵܐ."
+    },
+    {
+      "op": "replace",
+      "osis": "John.1.1",
+      "pdf_page": 156,
+      "why": "Scan-verified p156 right col: `ܡܸܠܬ݂ܵܐ` (OCR doubled Taw -> `ܡܸܠܬ݂ܬ݂ܐ` / `ܡܸܠܬ݂ܬܐ`) and full East Syriac vocalization",
+      "text": "ܒܪܹܫܝܼܬ݂ ܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘܵܐ ܡܸܠܬ݂ܵܐ. ܘܗܘܼ ܡܸܠܬ݂ܵܐ ܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘܵܐ ܠܘܵܬ݂ ܐܲܠܵܗܵܐ. ܘܐܲܠܵܗܵܐ ܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘܵܐ ܗܘܼ ܡܸܠܬ݂ܵܐ."
+    },
+    {
+      "op": "replace",
+      "osis": "John.11.19",
+      "pdf_page": 179,
+      "why": "Split dropped single-letter numeral `ܟ:` (v.20) on p179 line 56",
+      "text": "ܘܣܲܓ݁ܝܼ̈ܐܹܐ ܡ̣ܢ ܝܗ̄ܘܼܕ݂ܵܝܹ̈ܐ ܐܲܬܝܼܐܝܼܢ ܗ̄ܘ̣ܵܘ ܠܘܵܬ݂ ܡܵܪܬܵܐ ܘܡܲܪܝܲܡ ܕܢܸܡܠܘܿܢ ܒܠܸܒ݁ܗܹܝܢ ܡܸܛܠ ܐܲܚܘܼܗܹܝܢ."
+    },
+    {
+      "op": "insert_after",
+      "after": "John.11.19",
+      "osis": "John.11.20",
+      "pdf_page": 179,
+      "why": "Restored v.20 after dropped `ܟ:` on p179 line 56",
+      "text": "ܡܵܪܬܵܐ ܕܹܝܢ ܟܲܕ݂ ܫܸܡܥܲܬ ܕܝܼܫܘܿܥ ܐܸܬ݂ܵܐ. ܢܸܦܩܲܬ ܠܐܘܼܪܥܹܗ. ܡܲܪܝܲܡ ܕܹܝܢ ܒܒܲܝܬܵܐ ܝܵܬ݂ܒܵܐ ܗ̄ܘܵܬ݂."
+    },
+    {
+      "op": "replace",
+      "osis": "John.13.5",
+      "pdf_page": 184,
+      "why": "Split dropped single-letter numeral `ܘ:` (v.6) on p184 line 12",
+      "text": "ܘܐܲܪܡܝܼ ܡܲܝܵܐ ܒܲܡܫܵܓ݂ܬܵܐ. ܘܫܲܪܝܼ ܠܲܡܫܵܓ݂ܘܼ ܪܸ̈ܓ݂ܠܹܐ ܕܬܲܠܡܝܼܕ݂ܵܘ̈ܗܝ. ܘܲܡܫܵܘܹܐ ܗ̄ܘܵܐ ܒܣܸܕ݁ܘܿܢܵܐ ܕܲܡܚܸܐ ܒܚܲܨܵܘ̈ܗܝ."
+    },
+    {
+      "op": "insert_after",
+      "after": "John.13.5",
+      "osis": "John.13.6",
+      "pdf_page": 184,
+      "why": "Restored v.6 after dropped `ܘ:` on p184 line 12",
+      "text": "ܟܲܕ݂ ܕܹܝܢ ܐܸܬ݂ܵܐ ܠܘܵܬ݂ ܫܸܡܥܘܿܢ ܟܹܐܦܵܐ. ܐܵܡܲܪ ܠܹܗ ܫܸܡܥܘܿܢ: ܐܲܢ̄ܬ݁ ܡܵܪܝ ܪܸ̈ܓ݂ܠܲܝ ܡܫܝܼܓ݂ ܐܲܢ̄ܬ݁ ܠܝܼ."
+    },
+    {
+      "op": "replace",
+      "osis": "John.21.19",
+      "pdf_page": 198,
+      "why": "Split dropped single-letter numeral `ܟ:` (v.20) on p198 line 41",
+      "text": "ܗܵܕܹܐ ܕܹܝܢ ܐܸܡܲܪ ܕܲܢܚܵܘܹܐ ܒܐܲܝܢܵܐ ܡܵܘܬܵܐ ܥܬ݂ܝܼܕ݂ ܕܲܢܫܲܒܲܚ ܠܐܲܠܵܗܵܐ. ܘܟܲܕ݂ ܐܸܡܲܪ ܗܵܠܹܝܢ. ܐܸܡܲܪ ܠܹܗ: ܬܵܐ ܒܵܬܲܪܝ."
+    },
+    {
+      "op": "insert_after",
+      "after": "John.21.19",
+      "osis": "John.21.20",
+      "pdf_page": 198,
+      "why": "Restored v.20 after dropped `ܟ:` on p198 line 41",
+      "text": "ܘܐܸܬ݂ܦ̄ܢܝܼ ܫܸܡܥܘܿܢ. ܘܲܚܙܵܐ ܠܬܲܠܡܝܼܕ݂ܵܐ ܗܵܘ ܕܪܵܚܹ̇ܡ ܗ̄ܘܵܐ ܝܲܫܘܿܥ. ܕܐܵܬܹܐ ܒܵܬ݂ܪܹܗ. ܗܵܘ ܕܲܢܦܠ ܗ̄ܘܵܐ ܒܲܚܫܵܡܝܼܬ݂ܵܐ ܥܲܠ ܚܲܕ݂ܝܹܗ ܕܝܼܫܘܿܥ. ܘܐܸܡܲܪ: ܡܵܪܝ. ܡܲܢܘܼ ܡܲܫܠܸܡܠܵܟ."
+    },
+    {
+      "op": "replace",
+      "osis": "Rom.3.19",
+      "pdf_page": 261,
+      "why": "Split dropped single-letter numeral `ܟ:` (v.20) on p261 line 15",
+      "text": "ܝܵܕ݂ܥ̇ܝܼܢ ܚ̄ܢܲܢ ܕܹܝܢ ܕܡܸܕܸܡ ܕܐܸܡܲܪ ܢܵܡܘܿܣܵܐ ܠܐܲܝܠܹܝܢ ܕܲܒ݂ܢܵܡܘܿܣܵܐ ܐܸܢܘܿܢ ܐܸܡܲܪ. ܕܟ݂ܠ ܦܘܼܡ ܢܸܣܬ݁ܟܲܪ. ܘܥܵܥܡܵܐ ܟܠܹܗ ܢܸܬ݂ܚܲܝܲܒ݂ ܠܐܲܠܵܗܵܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Rom.3.19",
+      "osis": "Rom.3.20",
+      "pdf_page": 261,
+      "why": "Restored v.20 after dropped `ܟ:` on p261 line 15",
+      "text": "ܡܸܛܠ ܕܡ̣ܢ ܥܒ݂ܵܕ݂ܵܘ̈ܗܝ ܕܢܵܡܘܿܣܵܐ ܠܵܐ ܡܸܙܕܲܕܲܩ ܟܠ ܒܣܲܪ ܩܕ݂ܵܡܵܘܗܝ. ܡ̣ܢ ܢܵܡܘܿܣܵܐ ܓܹܝܪ ܐܸܬ݂ܝܲܕ݂ܥܲܬ ܚܛܝܼܬ݂ܵܐ."
+    },
+    {
+      "op": "replace",
+      "osis": "Rom.6.19",
+      "pdf_page": 265,
+      "why": "Split dropped single-letter numeral `ܟ:` (v.20) on p265",
+      "text": "ܐܲܝܟ ܕܒܹܝܬ݂ ܒܢܲܝ̈ܢܵܫܵܐ ܐܵܡܲܪ ܐ̄ܢܵܐ ܡܸܛܠ ܟܪܝܼܗܘܼܬ݂ܵܐ ܕܒܸܣܪܟ݂ܘܿܢ. ܕܐܲܝܟܲܢܵܐ ܕܛܲܝܸܒ݂ܬ݁ܘܿܢ ܗܲܕܵܡܲܝ̈ܟ݁ܘܿܢ ܠܥܲܒ݂ܕܲܘܼܬ݂ܵܐ ܕܛܲܢܦܘܼܬ݂ܵܐ ܘܲܕ݂ܥܵܘܠܵܐ. ܗܵܟܲܢܵܐ ܐܵܦ ܗܵܫܐ ܛܲܝܸܒ݂ܘ ܗܲܕܵܡܲܝ̈ܟ݁ܘܿܢ ܠܥܲܒ݂ܕܲܘܼܬ݂ܵܐ ܕܟܹܐܢܘܼܬ݂ܵܐ ܘܲܕ݂ܩܲܕܝܼܫܘܼܬ݂ܵܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Rom.6.19",
+      "osis": "Rom.6.20",
+      "pdf_page": 265,
+      "why": "Restored v.20 after dropped `ܟ:` on p265",
+      "text": "ܟܲܕ݂ ܥܲܒ݂̈ܕܹܐ ܗ̄ܘܲܝܬܘܿܢ ܓܹܝܪ ܕܲܚܛܝܼܬ݂ܵܐ. ܡܚܲܪܪܹ̈ܐ ܗܸܘܲܝܬܘܿܢ ܠܟܹܐܢܘܼܬ݂ܵܐ."
+    },
+    {
+      "op": "rename",
+      "from": "1Cor.5.9",
+      "to": "1Cor.5.10",
+      "why": "p284 line 30 (`: ܠܵܐ ܕܹܝܢ...`) is v.10; v.9 had dropped `ܛ:` inside v.8"
+    },
+    {
+      "op": "replace",
+      "osis": "1Cor.5.8",
+      "pdf_page": 284,
+      "why": "Split dropped single-letter numeral `ܛ:` (v.9) on p284",
+      "text": "ܡܛܠ ܗܵܢܵܐ ܢܸܥܒܸ݁ܕ݂ ܥܲܕ݂ܥܹܕ݂ܵܐ. ܠܵܐ ܒܲܚܡܝܼܪܵܐ ܥܲܬܝܼܩܵܐ. ܘܠܵܐ ܒܲܚܡܝܼܪܵܐ ܕܒ݂ܝܼܫܘܼܬ݂ܵܐ ܘܲܕ݂ܡܲܪܝܼܪܘܼܬ݂ܵܐ. ܐܸܠܵܐ ܒܲܚܡܝܼܪܵܐ ܕܕܲܟ݂ܝܘܼܬ݂ܵܐ ܘܲܕ݂ܩܲܕ݁ܝܼܫܘܼܬ݂ܵܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "1Cor.5.8",
+      "osis": "1Cor.5.9",
+      "pdf_page": 284,
+      "why": "Restored v.9 after dropped `ܛ:` on p284",
+      "text": "ܟܬ݂ܒܹ݁ܬ݂ ܠܟ݂ܘܿܢ ܒܐܸܓܲܪܬܵܐ ܕܠܵܐ ܬܸܬ݂ܚܲܠܛܘܼܢ ܥܲܡ ܪܙܲܢܵܝܹ̈ܐ."
+    },
+    {
+      "op": "replace",
+      "osis": "2Cor.3.6",
+      "pdf_page": 303,
+      "why": "Split dropped single-letter numeral `ܙ:` (v.7) at top of p304",
+      "text": "ܗܵܘ ܕܐܲܫܘܝܲܢ ܕܢܸܗܘܸܐ ܡܫܲܡܫܵܢܹ̈ܐ ܕܲܕ݂ܝܵܬܹܩܹܐ ܚܕܲܬܵܐ. ܠܵܐ ܒܲܟ݂ܬ݂ܵܒ݂ܵܐ ܐܸܠܵܐ ܒܪܘܼܚܵܐ. ܟܬ݂ܵܒ݂ܵܐ ܓܹܝܪ ܩܵܛܲ̇ܠ. ܪܘܼܚܵܐ ܕܹܝܢ ܡܲܚܝܵܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "2Cor.3.6",
+      "osis": "2Cor.3.7",
+      "pdf_page": 304,
+      "why": "Restored v.7 after dropped `ܙ:` at top of p304",
+      "text": "ܕܐܸܢ ܓܹܝܪ ܬܸܫܡܸܫܬܵܐ ܕܡܵܘܬܵܐ ܒܲܟ݂ܬ݂ܵܒ݂ܵܐ ܐܸܬ݂ܪܲܫܡܲܬܸ ܒܟܹܐܦܹ̈ܐ ܘܲܗܘܵܬ݂ ܒܬܫܒ݁ܘܿܚܬܵܐ. ܐܲܝܟܲܢܵܐ ܕܠܵܐ ܢܸܫܟ݁ܚܘܼܢ ܒܢܲܝ̈ ܝܼܵܤܪܝܹܠ ܠܲܡܚܵܪ ܒܦܲܪܨܘܿܦܹܗ ܕܡܘܼܫܹܐ. ܡܸܛܠ ܫܘܼܒ݂ܚܵܐ ܕܦܲܪܨܘܿܦܹܗ ܗܵܘ ܕܐܸܬ݂ܒܲܛܲܠ."
+    },
+    {
+      "op": "replace",
+      "osis": "Gal.1.19",
+      "pdf_page": 317,
+      "why": "Split dropped single-letter numeral `ܟ:` (v.20) on p317 line 17",
+      "text": "ܠܲܐ̄ܚܪܹܝܢ ܕܹܝܢ ܡ̣ܢ ܫܠܝܼܝܹ̈ܐ ܠܵܐ ܚܙܹܲܝܬ݂. ܐܠܵܐ ܐܸܢ ܠܝܲܥܩܘܿܒ݂ ܐܲܚܘܼܗܝ ܕܡܵܪܲܢ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Gal.1.19",
+      "osis": "Gal.1.20",
+      "pdf_page": 317,
+      "why": "Restored v.20 after dropped `ܟ:` on p317 line 17",
+      "text": "ܗܵܠܹܝܢ ܕܹܝܢ ܕܟ݂ܵܬܹ̇ܒ݂ ܐ̄ܢܵܐ ܠܟ݂ܘܿܢ. ܗܵܐ ܩܕ݂ܵܡ ܐܲܠܵܗܵܐ ܕܠܵܐ ܡܟܲܕܸܒ݂ ܐ̄ܢܵܐ."
+    },
+    {
+      "op": "replace",
+      "osis": "Eph.3.9",
+      "pdf_page": 326,
+      "why": "Split dropped single-letter numeral `ܝ:` (v.10) on p326 line 60",
+      "text": "ܘܐܲܢܗܲܪ ܠܟ݂ܠ ܐ̄ܢܵܫ ܐܲܝܕܵܐ ܗ̄ܝ̣ ܡܕܲܒ݁ܪܵܢܘܼܬ݂ܵܐ ܕܐ̄ܪܵܙܵܐ ܗܵܘ ܕܲܟ݂ܣܹܐ ܗ̄ܘܵܐ ܡ̣ܢ ܥܵܠܡܹ̈ܐ ܒܐܲܠܵܗܵܐ ܕܟ݂ܠ ܒܪܵܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Eph.3.9",
+      "osis": "Eph.3.10",
+      "pdf_page": 326,
+      "why": "Restored v.10 after dropped `ܝ:` on p326 line 60",
+      "text": "ܕܲܒ݂ܝܲܕ݂ ܥܹܕܬܵܐ ܬܸܬ݂ܝܼܕܲܥ ܚܸܟ݂ܡܬܹܗ ܕܐܲܠܵܗܵܐ. ܡܲܠܝܲܬ݂ ܦܘܼܪ̈ܫܵܢܹܐ ܠܐܲܪ̈ܟ݁ܘܿܣ ܘܲܠܫܘܼܠܛܵܢܹ̈ܐ ܕܒܲܫܡܲܝܵܐ."
+    },
+    {
+      "op": "rename",
+      "from": "2Thess.1.9",
+      "to": "2Thess.1.10",
+      "why": "p349 line 29 (`: ܡܵܐ ܕܐܵܬܹܐ...`) is v.10; v.9 had `ܓ:` misread inside v.8"
+    },
+    {
+      "op": "replace",
+      "osis": "2Thess.1.8",
+      "pdf_page": 349,
+      "why": "Split v.9 (`ܛ:` misread as `ܓ:`) from v.8 on p349",
+      "text": "ܡܐ ܕܥܵܒ݁ܕ ܬܒܲܥܬ݂ܵܐ ܒܓ݂ܵܘܙܵܠܵܐ ܕܢܘܼܪܐ ܡ̣ܢ ܗܵܢܘܿܢ ܕܠܵܐ ܝܵܟ݁ܥܘ ܠܐܲܠܵܗܵܐ. ܘܡ̣ܢ ܗܵܢܘܿܢ ܕܠܵܐ ܐܸܫܬܵܘܕܲܥܘ ܠܲܣܒܲܪܬܹܗ ܕܡܵܪܲܢ ܝܲܫܘܿܥ ܡܫܝܼܚܵܐ."
+    },
+    {
+      "op": "insert_after",
+      "after": "2Thess.1.8",
+      "osis": "2Thess.1.9",
+      "pdf_page": 349,
+      "why": "Restored v.9 after `ܛ:` misread as `ܓ:` on p349",
+      "text": "ܕܗܸܹܢܘܿܢ ܒܕܝܢܵܐ ܢܬ݂ܦܲܪܥܘܼܢ ܐܲܒܕܵܢܵܐ ܕܲܠܥܵܠܲܡ ܡ̣ܢ ܦܲܪܨܘܿܦܹܗ ܕܡܵܪܲܢ ܘܡ̣ܢ ܫܘܼܒ݂ܚܵܐ ܕܚܲܝܠܹܗ."
+    },
+    {
+      "op": "replace",
+      "osis": "Heb.4.11",
+      "pdf_page": 372,
+      "why": "Split Heb.4.12 whose top line at p372 left col (`ܝܒ: ܚܲܝܵܐ ܗ̄ܝ ܓܹܝܪ ܡܸܠܬܹܗ ܕܐܲܠܵܗܵܐ`) touched the top border",
+      "text": "ܢܸܬ݂ܚܲܦܛ ܗܵܟܹܝܠ ܕܢܸܥܘܿܠ ܠܗܵܝ̇ ܢܝܵܚܬܵܐ. ܕܠܵܐ ܢܸܦܸܠ ܒܲܕ݂ܡܘܼܬ݂ܵܐ ܕܗܵܢܘܿܢ ܕܠܵܐ ܐܬܛܦܝܼܣܘ."
+    },
+    {
+      "op": "insert_after",
+      "after": "Heb.4.11",
+      "osis": "Heb.4.12",
+      "pdf_page": 372,
+      "why": "Restored Heb.4.12 opening line visually verified from 300-ppi scan p372 left col top",
+      "text": "ܚܲܝܵܐ ܗ̄ܝ ܓܹܝܪ ܡܸܠܬܹܗ ܕܐܲܠܵܗܵܐ ܘܟ݂ܠ ܣܵܥܪܐ. ܘܚܲܪܝܦܵܐ ܛܵܒ݂ ܡ̣ܢ ܣܲܦܣܹܪܐ ܕܲܬ݂ܪܹܝܢ ܦܘܼܡܝ̈ܗ̇. ܘܥܵܐܠܵܐ ܥܕܲܡܵܐ ܠܦܘܼܪܫܵܢܵܐ ܕܢܲܦܫܵܐ ܘܲܕ݂ܪܘܼܚܵܐ ܘܲܕ݂ܫܵܪ̈ܝܵܬ݂ܵܐ ܘܲܕ݂ܡܘܼܚܵܐ ܘܲܕ݂ܓܲܪ̈ܡܹܐ. ܘܕ݂ܵܝܢܵܐ ܡܲܚܫ̈ܒ݂ܵܬ݂ܵܐ ܘܬܲܪ̈ܥܝܵܬ݂ܵܐ ܕܠܸܒܵܐ."
+    },
+    {
+      "op": "replace",
+      "osis": "1John.5.9",
+      "pdf_page": 409,
+      "why": "Rejoin second half of 1John.5.9 and split fused `ܝܟܠ` (`ܝ: ܟܠ`, v.10) on p409 line 21",
+      "text": "ܐܸܢ ܣܵܗܕ݁ܘܼܬ݂ܵܐ ܕܲܒ݂ܢܲܝ̈ܢܵܫܵܐ ܡܩܲܒ݁ܠܝܼܢ ܚܢܲܢ. ܚܲܕ݂ ܟܡܵܐ ܣܵܗܕܘܼܬܹܗ ܕܐܲܠܵܗܵܐ ܕܪܲܒܵܐ ܗ̄ܝ. ܘܗܵܕ݂ܲܐ ܗ̄ܝ ܣܵܗܕܘܼܬܹܗ ܕܐܲܠܵܗܵܐ ܕܐܲܣܗܸܕ݂ ܥܲܠ ܒܪܹܗ."
+    },
+    {
+      "op": "replace",
+      "osis": "1John.5.10",
+      "pdf_page": 409,
+      "why": "Cleanly start 1John.5.10 from fused `ܝܟܠ` on p409 line 21",
+      "text": "ܟܠ ܡܲܢ ܕܲܡܗܲܝܡܸܢ ܒܲܒ݂ܪܹܗ ܕܐܲܠܵܗܵܐ. ܐܝܼܬ݂ ܠܹܗ ܗܵܕܹܐ ܤܵܗܕܘܼܬ݂ܵܐ ܒܢܲܦܫܹܗ. ܘܟ݂ܠ ܕܠܵܐ ܡܗܲܝܡܸܢ ܠܐܲܠܵܗܵܐ. ܕܲܓܵܠܵܐ ܥܲܒ݂ܕܹܗ. ܒܲܕ݂ܠܵܐ ܗܲܝܡܸܢ ܠܤܵܗܕ݁ܘܼܬ݂ܵܐ ܕܐܲܣܗܸܕ݂ ܐܲܠܵܗܵܐ ܥܲܠ ܒܪܹܗ."
+    },
+    {
+      "op": "replace",
+      "osis": "Rev.22.21",
+      "pdf_page": 438,
+      "why": "Scan-verified p438 left col bottom: split space between `ܕܡܵܪܲܢ` and `ܝܼܫܘܿܥ` (OCR fused `ܕܡܵܪܲܢܝܼܫܘܿܥ`)",
+      "text": "ܛܲܝܒ݁ܘܼܬܹܗ ܕܡܵܪܲܢ ܝܼܫܘܿܥ ܡܫܝܼܚܵܐ ܥܲܡ ܟܠܗܘܿܢ ܩܲܕ݁ܝܼܫܹ̈ܐ. ܐܵܡܹܝܢ."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+__pycache__/
+# the pinned inputs and the build (fetch.py, build.py): never committed
+.data/

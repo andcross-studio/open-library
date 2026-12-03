@@ -1,0 +1,23 @@
+# The marks OL's Swete comparison added (decisions maintainers 34): 20 of 135, seed 3434, labelled by hand by lane XR
+# (Claude Opus 5.5) as precision-sample.tsv. Columns: n, from, to, link, type, note.
+n	from	to	link	type	note
+1	Acts.7.30	Exod.3.2	1	1	
+2	1Pet.2.24	Isa.53.5	1	0	quotes Isa 53:5, drawn as an allusion
+3	Acts.7.13	Gen.45.1	1	1	
+4	Matt.1.4	1Chr.2.10	1	1	the genealogy (Ruth 4, 1 Chr 2)
+5	Matt.27.46	Ps.22.1	1	0	quotes Ps 22:1, drawn as an allusion
+6	Rev.10.5	Deut.32.40	1	1	
+7	Phil.2.12	Ps.2.11	0	0	"fear and trembling" is Paul's stock phrase
+8	1Cor.15.25	Ps.110.1	1	1	
+9	Jude.1.7	Gen.19.24	1	1	
+10	Rev.3.12	1Kgs.7.21	0	0	
+11	Matt.18.22	Gen.4.24	1	1	
+12	Matt.13.44	Isa.55.1	0	0	
+13	Rev.11.18	Ps.115.13	1	1	
+14	Rom.10.5	Neh.9.29	1	1	Lev 18:5 as Neh 9:29 repeats it
+15	Acts.1.12	Zech.14.4	0	0	a place name only
+16	Mark.15.29	Lam.2.15	1	1	also Ps 22:7
+17	2Cor.3.16	Exod.34.34	1	1	
+18	Gal.4.22	Gen.21.10	1	0	a summary under a formula
+19	Eph.1.22	Ps.8.6	1	1	
+20	Heb.13.11	Lev.9.11	1	1	Lev 16:27 the closer source

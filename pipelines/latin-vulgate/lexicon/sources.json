@@ -1,0 +1,97 @@
+{
+  "comment": "Pinned inputs for the Latin lexicon (a 'Strong's for Latin': every entry linked to a LiLa Lemma Bank ID). fetch.py downloads each into pipelines/latin-vulgate/lexicon/.data/raw/ (git-ignored; or $LATLEX_RAW) and refuses a file whose sha256 differs. Only the commercially safe set (THIRD_PARTY.md) may be added here; when a pin changes, re-check that source's licence in the same reviewed PR.",
+  "sources": [
+    {
+      "id": "lila",
+      "file": "LiLa_Lemma-Bank-V1.2.zip",
+      "url": "https://zenodo.org/api/records/8300851/files/CIRCSE/LiLa_Lemma-Bank-V1.2.zip/content",
+      "sha256": "c09f782c28608d818583e2dbc6821b3e6c4b8f0fb5bfc870890c2b5db22066b2",
+      "member": "rdf/lemmaBank.ttl",
+      "role": "the ID layer: lemma and hypolemma IDs, written forms, part of speech, gender, inflection type, variant links",
+      "title": "LiLa Lemma Bank V1.2 (CIRCSE, Università Cattolica del Sacro Cuore), Zenodo doi:10.5281/zenodo.8300851 (git 65d4795)",
+      "licence": "CC BY-SA 4.0 (the zip's LICENSE and README; Zenodo release notes: 'License updated (CC-BY-SA)').",
+      "note": "Explicitly pinned to Zenodo V1.2 CC BY-SA 4.0 release (never the older non-commercial CLARIN-IT dump)."
+    },
+    {
+      "id": "ls",
+      "file": "lat.ls.perseus-eng2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml",
+      "sha256": "933ba8fde0ef06823f69a130c95ba6f345ece3cb1603514b17972d1edd421d32",
+      "role": "Lewis & Short entries (headwords, grammar, definitions)",
+      "title": "Lewis & Short, A Latin Dictionary (Clarendon Press, 1879), Perseus Digital Library TEI XML, PerseusDL/lexica git 1c34cdf (Greek in Unicode)",
+      "licence": "The 1879 text: public domain. The Perseus encoding: CC BY-SA 4.0 (the file's <availability> and the repository's license.md); credit the Perseus Digital Library with a link to http://www.perseus.tufts.edu/ and to the GitHub repository."
+    },
+    {
+      "id": "elem",
+      "file": "viaf2845558.viaf001.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/lat/viaf2845558/viaf001/viaf2845558.viaf001.xml",
+      "sha256": "f6087b2fcfc0d10d4a74a946bcbb45ded41b1e68ce112a39eb5b95817475195e",
+      "role": "Lewis, An Elementary Latin Dictionary (1890) entries",
+      "title": "Charlton T. Lewis, An Elementary Latin Dictionary (1890), Perseus Digital Library TEI XML, PerseusDL/lexica git 1c34cdf",
+      "licence": "The 1890 text: public domain. The Perseus encoding: CC BY-SA 4.0 (as for Lewis & Short)."
+    },
+    {
+      "id": "perseus-license",
+      "file": "perseus-lexica-license.md",
+      "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/license.md",
+      "sha256": "ccf0e8ce183761bf82700126cc45a4e907b2cede024e65e3fef5c2338b9b7063",
+      "role": "the licence text of the Perseus lexica, kept beside the inputs as the record of the grant",
+      "title": "PerseusDL/lexica license.md (CC BY-SA 4.0 legal code), git 1c34cdf",
+      "licence": "CC BY-SA 4.0 legal code"
+    },
+    {
+      "id": "scan-ls-text",
+      "file": "ls1879_hocr_searchtext.txt.gz",
+      "url": "https://archive.org/download/latindictionaryf00andr/latindictionaryf00andr_hocr_searchtext.txt.gz",
+      "sha256": "d8ce0faeb61971a42237680a4b50c5d3ca1b341e29d02c3cc380b80abe6f8ae1",
+      "role": "evidence only (never shipped): the 1879 printed Lewis & Short, to cite the leaf and page of a correction and locate an entry for review",
+      "title": "Lewis & Short, A Latin Dictionary (Oxford: Clarendon Press, 1879), Internet Archive scan latindictionaryf00andr (https://archive.org/details/latindictionaryf00andr)",
+      "licence": "The 1879 book: public domain. The scan's OCR and page map are Internet Archive derivatives of a public-domain book, used at build time to cite pages; nothing from them is committed or shipped."
+    },
+    {
+      "id": "scan-ls-index",
+      "file": "ls1879_hocr_pageindex.json.gz",
+      "url": "https://archive.org/download/latindictionaryf00andr/latindictionaryf00andr_hocr_pageindex.json.gz",
+      "sha256": "3ee1bd8da8151fb432f0bd7c121e46d57742c99ff4d70d8a36a1d8d9e0b5d21a",
+      "role": "evidence only (never shipped): the 1879 printed Lewis & Short, to cite the leaf and page of a correction and locate an entry for review",
+      "title": "Lewis & Short, A Latin Dictionary (Oxford: Clarendon Press, 1879), Internet Archive scan latindictionaryf00andr (https://archive.org/details/latindictionaryf00andr)",
+      "licence": "The 1879 book: public domain. The scan's OCR and page map are Internet Archive derivatives of a public-domain book, used at build time to cite pages; nothing from them is committed or shipped."
+    },
+    {
+      "id": "scan-ls-pages",
+      "file": "ls1879_page_numbers.json",
+      "url": "https://archive.org/download/latindictionaryf00andr/latindictionaryf00andr_page_numbers.json",
+      "sha256": "4bce6c25774bacc86f0232070b674d61d339320dce883b6c9690c1ab272f12db",
+      "role": "evidence only (never shipped): the 1879 printed Lewis & Short, to cite the leaf and page of a correction and locate an entry for review",
+      "title": "Lewis & Short, A Latin Dictionary (Oxford: Clarendon Press, 1879), Internet Archive scan latindictionaryf00andr (https://archive.org/details/latindictionaryf00andr)",
+      "licence": "The 1879 book: public domain. The scan's OCR and page map are Internet Archive derivatives of a public-domain book, used at build time to cite pages; nothing from them is committed or shipped."
+    },
+    {
+      "id": "scan-elem-text",
+      "file": "elem1890_hocr_searchtext.txt.gz",
+      "url": "https://archive.org/download/lewis-an-elementary-latin-dictionary-1890/Lewis%2C%20An%20Elementary%20Latin%20Dictionary%20%281890%29_hocr_searchtext.txt.gz",
+      "sha256": "5cd579cce8489ad86bc2941efce933c63341ffaf3dec90afa226e10193c5a6d3",
+      "role": "evidence only (never shipped): the 1890 printed Lewis, Elementary Latin Dictionary",
+      "title": "Charlton T. Lewis, An Elementary Latin Dictionary (New York: American Book Company, 1890), Internet Archive scan lewis-an-elementary-latin-dictionary-1890",
+      "licence": "The 1890 book: public domain. The scan's OCR and page map are Internet Archive derivatives of a public-domain book, used at build time to cite pages; nothing from them is committed or shipped."
+    },
+    {
+      "id": "scan-elem-index",
+      "file": "elem1890_hocr_pageindex.json.gz",
+      "url": "https://archive.org/download/lewis-an-elementary-latin-dictionary-1890/Lewis%2C%20An%20Elementary%20Latin%20Dictionary%20%281890%29_hocr_pageindex.json.gz",
+      "sha256": "69c181f3f09e157f1cfcf26255bf6cf06317b57403f1bcf2607947d0b55713ef",
+      "role": "evidence only (never shipped): the 1890 printed Lewis, Elementary Latin Dictionary",
+      "title": "Charlton T. Lewis, An Elementary Latin Dictionary (New York: American Book Company, 1890), Internet Archive scan lewis-an-elementary-latin-dictionary-1890",
+      "licence": "The 1890 book: public domain. The scan's OCR and page map are Internet Archive derivatives of a public-domain book, used at build time to cite pages; nothing from them is committed or shipped."
+    },
+    {
+      "id": "scan-elem-pages",
+      "file": "elem1890_page_numbers.json",
+      "url": "https://archive.org/download/lewis-an-elementary-latin-dictionary-1890/Lewis%2C%20An%20Elementary%20Latin%20Dictionary%20%281890%29_page_numbers.json",
+      "sha256": "9855b449fca53acee3da404b8cf9a64a8d9b3149531551d1a03fcb131f16264c",
+      "role": "evidence only (never shipped): the 1890 printed Lewis, Elementary Latin Dictionary",
+      "title": "Charlton T. Lewis, An Elementary Latin Dictionary (New York: American Book Company, 1890), Internet Archive scan lewis-an-elementary-latin-dictionary-1890",
+      "licence": "The 1890 book: public domain. The scan's OCR and page map are Internet Archive derivatives of a public-domain book, used at build time to cite pages; nothing from them is committed or shipped."
+    }
+  ]
+}

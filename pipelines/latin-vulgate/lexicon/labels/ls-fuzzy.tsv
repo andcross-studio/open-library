@@ -1,0 +1,52 @@
+# Precision sample: ls, stage fuzzy, seed 20261113 (sample.py). Labels y / n / ? are model-labelled (an AI model, Claude Opus 5.5), not by people.
+entry	headword	pos	cls	gender	gloss	lila	lila_label	lila_pos	lila_infl	lila_gender	lila_lemma	why	label	note
+ls:Antarados	Antărădos	proper_noun	n2	f	a harbor and town in the northern part of Phœnicia and over against the island o	lemma:18748	antaradus	proper_noun	n2	f		pos+cls+gender+rule greek-os	y	
+ls:Baudos	Baudŏs	proper_noun	n2	m	a river in Syria	lemma:771	baudus	proper_noun	n2	m		pos+cls+gender+rule greek-os	y	
+ls:Bizya	Bizўa	proper_noun	n1	f	a town in Thrace	lemma:1147	bizye	proper_noun	n1e	f		pos+cls+gender+rule greek-a	y	
+ls:Cisthena	Cisthēna	proper_noun	n1	f	a town of Æolis	lemma:3287	cisthene	proper_noun	n1e	f		pos+cls+gender+rule greek-a	y	
+ls:Georgos	Gĕōrgos	proper_noun	n2	m	the title of a comedy by Menander	lemma:7996	georgus	proper_noun	n2	m		pos+cls+gender+rule greek-os	?	the title of Menander's comedy; LiLa's georgus is a name with no gloss
+ls:Naxos	Naxos	proper_noun	n2	f	Ariadne's crown, a constellation	lemma:15487	naxus	proper_noun	n2	f		pos+cls+gender+rule greek-os	y	
+ls:Necepsus	Nĕcepsus	proper_noun	n2	m	a mythic astrologer in Egypt, a disciple of Æsculapius and Anubis	lemma:15521	nechepsus	proper_noun	n2	m		pos+cls+gender+skeleton	y	
+ls:Nostos	Nostos	proper_noun	n2	m	name of a Roman slave	lemma:15996	nostus	proper_noun	n2	m		pos+cls+gender+rule greek-os	y	
+ls:Posideum	Pŏsīdēum	proper_noun	n2	n	A promontory of Ionia	lemma:19187	posidium	proper_noun	n2n	n		pos+cls+gender+rule e-i	y	
+ls:Rotomagi	Rotomăgi	proper_noun	n2	m	a city in Gallia Lugdunensis	lemma:20341	rotomagus	proper_noun	n2	m		pos+cls+gender+rule plural-i	y	
+ls:Serrheum	Serrhēum	proper_noun	n2	n	a promontory in Thrace	lemma:21438	serrheon	proper_noun	n2ne	n		pos+cls+gender+rule greek-um	y	
+ls:Sirae	Sirae	proper_noun	n1	f	a town of the Odomantic region in Thrace	lemma:21800	sirrhae	proper_noun	n1	f		pos+cls+gender+skeleton	y	
+ls:Surae	Surae	proper_noun	n1	m	a people of India	lemma:22551	sura	proper_noun	n1	m		pos+cls+gender+rule plural-ae	?	a people of India; LiLa's sura (m.) may be the Roman cognomen
+ls:Temnos	Tēmnos	proper_noun	n2	m	a town in Æolia	lemma:23091	temnus	proper_noun	n2	fm		pos+cls+gender+rule greek-os	y	
+ls:Tenedos	Tĕnĕdos	adjective	n2	f	a celebrated island in the Ægean Sea	lemma:23109	tenedus	proper_noun	n2	f		pos~proper_noun+cls+gender+rule greek-os	y	
+ls:Tmaros	Tmărŏs	adjective	n2	m	a mountain in Epirus	lemma:23828	tmarus	proper_noun	n2	m		pos~proper_noun+cls+gender+rule greek-os	y	
+ls:Vocio	Vocio	proper_noun	n3	m	a king of the Norici	lemma:25250	uoccio	proper_noun	n3	m		pos+cls+gender+skeleton	y	
+ls:Zacharias	Zachărīas	proper_noun	n1	m	i	lemma:25430	zacharia	proper_noun	n1	m		pos+cls+gender+rule greek-as	y	
+ls:acaustus	ăcaustus	adjective	a12		incombustible	lemma:87078	acaustos	adjective	n6			pos+cls+rule greek-us	y	
+ls:argutiae	argūtĭae	noun	n1	f	That which is clear to the senses	lemma:89951	argutia	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:asplenum	asplēnum	noun	n2	n	miltwort	lemma:90271	asplenon	noun	n2ne	n		pos+cls+gender+rule greek-um	y	
+ls:biuri	bĭūri	noun	n2	m	the name of rodent animals found in Campania	lemma:91679	biurus	noun	n2	m		pos+cls+gender+rule plural-i	y	
+ls:cinnamolgos	cinnămolgos	noun	n2	m	a bird in Arabia	lemma:94022	cinnamolgus	noun	n2	m		pos+cls+gender+rule greek-os	y	
+ls:corchoros	corchŏros	noun	n2	m	a poor kind of pulse, growing wild	lemma:96575	corchorus	noun	n2e	m		pos+cls+gender+rule greek-os	y	
+ls:cotoriae	cōtōrĭae	noun	n1	f	a whetstonequarry	lemma:96781	cotoria	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:epoptae	ĕpoptae	noun	n1	m	beholders; persons fully initiated into the Eleusinian mysteries	lemma:49456	epopta	noun	n1	m		pos+cls+gender+rule plural-ae	y	
+ls:fricae	frĭcae	noun	n1	f	a kind of stones in Sicily	lemma:53605	frica	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:holoschoenos	hŏloschoenos	noun	n2	m	a sort of rush	lemma:105604	holoschoenus	noun	n2	m		pos+cls+gender+rule greek-os	y	
+ls:hormenos	hormĕnos	noun	n2	m	wild asparagus	lemma:105991	horminos	noun	n2e	m		pos+cls+gender+rule e-i	?	wild asparagus; LiLa's horminos may be horminum (clary)
+ls:hypopodium	hўpŏpŏdĭum	noun	n2	n	a footstool	lemma:105927	hypopodion	noun	n2ne	n		pos+cls+gender+rule greek-um	y	
+ls:lixulae	lixŭlae	noun	n1	f	a round pancake made of flour, cheese, and water	lemma:110705	lixula	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:manicae	mănĭcae	noun	n1	f	the long sleeve of a tunic	lemma:111493	manica	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:maniolae	mānĭŏlae	noun	n1	f	little bugaboos	lemma:111506	maniola	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:melimela	mĕlĭmēla	noun	n2	n	honey-apples	lemma:111902	melimelum	noun	n2ne	n		pos+cls+gender+rule plural-a	y	
+ls:melofolia	mēlŏfŏlĭa	noun	n2	n	apples with a leaf on the side	lemma:111959	melofolium	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+ls:mergae	mergae	noun	n1	f	a rich crop of fisticuffs	lemma:112118	merga	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:minaciae	mĭnācĭae	noun	n1	f	menaces, threats	lemma:112363	minacia	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:nucamenta	nŭcāmenta	noun	n2	n	fir-cones	lemma:113925	nucamentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+ls:nugulae	nūgŭlae	noun	n1	f	jokes, jests, trifles	lemma:113960	nugula	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:offerumenta2	offĕrŭmenta	noun	n2	n	offerings	lemma:114800	offerumentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+ls:peraticum	pĕrātĭcum	noun	n2	n	a species of the bdellium-tree	lemma:117917	piraticum	noun	n2n	n		pos+cls+gender+rule e-i	?	a bdellium; LiLa's piraticum has no gloss to compare
+ls:polimenta	pŏlīmenta	noun	n2	n	the testicles	lemma:118284	polimentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+ls:pyralis	pўrălis	noun	n3	f	a winged insect that was supposed to live in fire	lemma:120642	pyrallis	noun	n3	f		pos+cls+gender+skeleton	y	
+ls:sandaligerulae	sandălĭgĕrŭlae	noun	n1	f	maids who carried their mistresses	lemma:123334	sandaligerula	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:scalarii	scālārĭi	noun	n2	m	stairmakers	lemma:123586	scalarius	noun	n2	m		pos+cls+gender+rule plural-i	y	
+ls:schematismos	schēmătismos	noun	n2	m	a figurative	lemma:123685	schematismus	noun	n2	m		pos+cls+gender+rule greek-os	y	
+ls:scopulae	scōpŭlae	noun	n1	f	a little broom	lemma:123789	scopula	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+ls:subjacentia	subjăcentia	noun	n1	f	absolute objectiveness	lemma:82878	subiacentiae	noun	n1	f		pos+cls+gender+skeleton+greek-a	y	
+ls:surrostrani	sur-rostrāni	noun	n2	m	people who hang about the forum near the rostra	lemma:126316	subrostranus	noun	n2	m		pos+cls+gender+rule plural-i	y	
+ls:terriculamenta	terrĭcŭlāmenta	noun	n2	n	things that excite terror	lemma:127929	terriculamentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	

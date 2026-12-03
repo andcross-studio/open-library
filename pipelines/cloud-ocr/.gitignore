@@ -1,0 +1,11 @@
+.data/
+__pycache__/
+*.pyc
+*.pdf
+*.jp2
+*.tar.gz
+*.zip
+*.safetensors
+*.mlmodel
+*.traineddata
+*.sqlite

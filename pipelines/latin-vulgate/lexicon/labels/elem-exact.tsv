@@ -1,0 +1,52 @@
+# Precision sample: elem, stage exact, seed 20261113 (sample.py). Labels y / n / ? are model-labelled (an AI model, Claude Opus 5.5), not by people.
+entry	headword	pos	cls	gender	gloss	lila	lila_label	lila_pos	lila_infl	lila_gender	lila_lemma	why	label	note
+elem:absonus	ab-sonus	adjective			deviating from the right tone, discordant, inharmonious	lemma:87020	absonus	adjective	n6			pos	y	
+elem:advenio	ad-veniō	verb	v4		to come to, reach, arrive at	lemma:87654	aduenio	verb	v4r			pos+cls	y	
+elem:angustus	angustus	adjective			narrow, strait, contracted	lemma:89054	angustus	adjective	n6			pos	y	
+elem:araneosus	arāneōsus	adjective			full of spiders' webs.	lemma:89752	araneosus	adjective	n6			pos	y	
+elem:circumfundo	circum-fundō	verb	v3		to pour around	lemma:97606	circumfundo	verb	v3r			pos+cls	y	
+elem:circumvagus	circum-vagus	adjective			wandering about, flowing around	lemma:94291	circumuagus	adjective	n6			pos	y	
+elem:concedo	con-cēdō	verb	v3		to go away, pass, give way, depart, retire, withdraw, remove	lemma:95456	concedo	verb	v3r			pos+cls	y	
+elem:concurro	con-currō	verb	v3		to run together, assemble, flock together	lemma:95609	concurro	verb	v3r			pos+cls	y	
+elem:condisco	con-discō	verb	v3		to learn well, learn thoroughly	lemma:95665	condisco	verb	v3r			pos+cls	y	
+elem:crotalum	crotalum	noun	n2	n	a rattle, bell, castanet	lemma:97020	crotalum	noun	n2n	n		pos+cls+gender	y	
+elem:cunae	cūnae	noun	n1	f	a cradle	lemma:140849	cunae	noun	n1	f		pos+cls+gender	y	
+elem:dextera	dextera	noun	n1	f	the right hand	lemma:97858	dextera	noun	n1	f		pos+cls+gender	y	
+elem:dica	dica	noun	n1	f	a lawsuit, judicial process, action	lemma:99280	dica	noun	n1	f		pos+cls+gender	y	
+elem:dissimulo	dis-simulō	verb	v1		to make unlike, disguise	lemma:99810	dissimulo	verb	v1r			pos+cls	y	
+elem:dromas	dromas	noun	n3	m	a dromedary	lemma:100147	dromas	noun	n3e	fm		pos+cls+gender	y	
+elem:elementum	elementum	noun	n2	n	a first principle, simple substance, element	lemma:100793	elementum	noun	n2n	n		pos+cls+gender	y	
+elem:equiria	equīria	noun	n2	n	annual races in the Campus Martius, in honor of Mars	lemma:49492	equiria	noun	n1	f		pos+cls n2≠n1+gender≠	y	
+elem:escensio	ēscēnsiō	noun	n3	f	an ascension, mounting, climbing, going up	lemma:101516	escensio	noun	n3	f		pos+cls+gender	y	
+elem:exulcero	ex-ulcerō	verb	v1		to make worse, exasperate, embitter	lemma:102485	exulcero	verb	v1r			pos+cls	y	
+elem:faenus	faenus	noun		n	the profit of capital, interest, usury	lemma:102816	faenus	noun	n3n	n		pos+gender	y	
+elem:gradatim	gradātim	adverb			step by step, by degrees, little by little, gradually	lemma:104793	gradatim	adverb	i			pos	y	
+elem:habito	habitō	verb	v1		to dwell, abide, reside, live	lemma:105055	habito	verb	v1r			pos+cls	y	
+elem:herba	herba	noun	n1	f	an herb, grass, green blades, herbage, turf	lemma:105343	herba	noun	n1	f		pos+cls+gender	y	
+elem:implumis	implūmis	adjective	a3		without feathers, unfledged, callow	lemma:106621	implumis	adjective	n7			pos+cls	y	
+elem:improbulus	improbulus	adjective			somewhat wicked, a trifle impudent	lemma:106684	improbulus	adjective	n6			pos	y	
+elem:incresco	in-crēscō	verb	v3		to grow upon	lemma:107185	incresco	verb	v3r			pos+cls	y	
+elem:interverto	inter-vertō	verb	v3		to turn aside, divert, intercept, embezzle, squander	lemma:108688	interuerto	verb	v3r			pos+cls	y	
+elem:iteratio	iterātiō	noun	n3	f	a repetition	lemma:109135	iteratio	noun	n3	f		pos+cls+gender	y	
+elem:lacinia	lacinia	noun	n1	f	a lappet, flap, edge, hem	lemma:109664	lacinia	noun	n1	f		pos+cls+gender	y	
+elem:mastigia	mastīgia	noun	n1	m	a scoundrel, rascal, rogue	lemma:111674	mastigia	noun	n1e	m		pos+cls+gender	y	
+elem:minae	minae	noun	n1	f	projecting points, pinnacles	lemma:112364	minae	noun	n1	f		pos+cls+gender	y	
+elem:multifidus	multifidus	adjective			many-cleft, divided into many parts	lemma:112935	multifidus	adjective	n6			pos	y	
+elem:negotiosus	negōtiōsus	adjective			full of business, busy	lemma:113565	negotiosus	adjective	n6			pos	y	
+elem:obsurdesco	ob-surdēscō	verb	v3		to become deaf	lemma:114487	obsurdesco	verb	v3r			pos+cls	y	
+elem:offensio	offēnsiō	noun	n3	f	a striking against, tripping, stumbling	lemma:114790	offensio	noun	n3	f		pos+cls+gender	y	
+elem:ostreosus	ostreōsus	adjective			abounding in oysters	lemma:115398	ostreosus	adjective	n6			pos	y	
+elem:peramplus	per-amplus	adjective			very large, huge	lemma:116597	peramplus	adjective	n6			pos	y	
+elem:petiturio	petīturiō	verb	v4		to be eager for office	lemma:117548	petiturio	verb	v4r			pos+cls	y	
+elem:pontificatus	pontificātus	noun	n4	m	the office of a high-priest, pontificate	lemma:118420	pontificatus	noun	n4	m		pos+cls+gender	y	
+elem:proceritas	prōcēritās	noun	n3	f	a high growth, height, tallness	lemma:119587	proceritas	noun	n3	f		pos+cls+gender	y	
+elem:sacro	sacrō	verb	v1		to set apart as sacred, consecrate, dedicate, devote	lemma:123101	sacro	verb	v1r			pos+cls	y	
+elem:sanctor	sānctor	noun	n3	m	an establisher, ordainer	lemma:123330	sanctor	noun	n3	m		pos+cls+gender	y	
+elem:sellularius	sellulārius	noun		m	a mechanic who works at a stool, sedentary artisan	lemma:124083	sellularius	adjective	n6i			pos~adjective	y	
+elem:sextarius	sextārius	noun	n2	m	the sixth part	lemma:124667	sextarius	noun	n2	m		pos+cls+gender	y	
+elem:sibilo	sībilō				to hiss, whistle	lemma:124683	sibilo	verb	v1r			form	y	
+elem:spectator	spectātor	noun	n3	m	a looker-on, beholder, observer, spectator	lemma:125295	spectator	noun	n3	m		pos+cls+gender	y	
+elem:sulcus	sulcus	noun	n2	m	a furrow	lemma:126678	sulcus	noun	n2	m		pos+cls+gender	y	
+elem:suppudet	suppudet				to be somewhat ashamed	lemma:127055	suppudet	verb	v2e			form	y	
+elem:sutilis	sūtilis	adjective	a3		sewed together, fastened together	lemma:127157	sutilis	adjective	n7			pos+cls	y	
+elem:uxor	uxor	noun	n3	f	a wife, spouse, consort	lemma:130980	uxor	noun	n3	f		pos+cls+gender	y	

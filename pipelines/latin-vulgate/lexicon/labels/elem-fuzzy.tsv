@@ -1,0 +1,47 @@
+# Precision sample: elem, stage fuzzy, seed 20261113 (sample.py). Labels y / n / ? are model-labelled (an AI model, Claude Opus 5.5), not by people.
+entry	headword	pos	cls	gender	gloss	lila	lila_label	lila_pos	lila_infl	lila_gender	lila_lemma	why	label	note
+elem:Appenninicola	Appennīnicola	proper_noun	n1	m	an inhabitant of the Apennines	lemma:19805	apenninicola	proper_noun	n1	fm		pos+cls+gender+skeleton	y	
+elem:Appenninigena	Appennīnigena	adjective			born on the Apennines	lemma:19811	apenninigena	proper_noun	n1	fm		pos~proper_noun+skeleton	y	
+elem:Armoricae	Armoricae	proper_noun	n1	f	maritime	lemma:23992	armorica	proper_noun	n1	f		pos+cls+gender+rule plural-ae+lila-dup lemma:31979	y	
+elem:Pleas	Plēas					lemma:18927	plias	proper_noun	n3	f		form+rule e-i	y	
+elem:Stoicidae	Stōicidae	proper_noun		m	sons of Stoics, would-be Stoics	lemma:22264	stoicida	proper_noun	n1	m		pos+gender+rule plural-ae	y	
+elem:adfluenter	adfluenter	adverb			lavishly, abundantly	hypolemma:111628	affluenter	adverb	i		lemma:88030 affluo	pos+skeleton	y	
+elem:amissum	āmissum	noun	n2	n	a loss	lemma:91182	admissum	noun	n2n	n		pos+cls+gender+skeleton	n	a loss (amitto), linked to admissum a crime: another word; overridden in data/overrides.tsv
+elem:argutiae	argūtiae	noun	n1	f	liveliness, animation	lemma:89951	argutia	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:aspreta	asprēta	noun	n2	n	rough places	lemma:90277	aspretum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:baltea	baltea	noun	n2	n	a girdle, belt, sword-belt, shoulder-band, baldric	lemma:91296	balteum	noun	n2ne	n		pos+cls+gender+rule plural-a	y	
+elem:bigae	bīgae	noun	n1	f	a span of horses, pair, two horses harnessed to an open car	lemma:91584	biga	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:codicilli	cōdicillī	noun	n2	m	a writingtablet, note-book	lemma:97575	codicillus	noun	n2	m		pos+cls+gender+rule plural-i	y	
+elem:conlecticius	conlēctīcius	adjective			gathered in haste, huddled together	lemma:94823	collecticius	adjective	n6i			pos+skeleton	y	
+elem:cottidiano	cottīdiānō	adverb			daily	hypolemma:113077	cotidiano	adverb	i		lemma:96793 cottidianus	pos+skeleton	y	
+elem:derecte	dērēctē	adverb			directly, straight	hypolemma:111618	directe	adverb	i		lemma:99575 dirigo	pos+rule e-i	y	
+elem:dumeta	dūmēta	noun	n2	n	thorn bushes, a thorn-hedge, thicket	lemma:100239	dumetum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:epiredia	epirēdia	noun	n2	n	traces	lemma:101286	epiraedium	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:faenilia	faenilia	noun		n	a hay-loft	lemma:141526	fenilia	noun	n3n	n		pos+gender+skeleton	y	
+elem:ferramenta	ferramenta	noun	n2	n	implements of iron, tools shod with iron, irons	lemma:103133	ferramentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:fidiculae	fidiculae	noun	n1	f	a small stringed instrument, small lute	lemma:103267	fidicula	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:fluenta	fluenta	noun	n2	n	a flow, flood, stream, river	lemma:104217	fluentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:intellegenter	intellegenter	adverb			intelligently, appreciatively	hypolemma:113181	intelligenter	adverb	i		lemma:108367 intellego	pos+rule e-i	y	
+elem:libamenta	lībāmenta	noun	n2	n	a portion offered to the gods, libation	lemma:110361	libamentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:manicae	manicae	noun	n1	f	long sleeves, tunicsleeves, gloves	lemma:111493	manica	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:mariscae	mariscae	noun	n1	f	the piles	lemma:111623	marisca	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:melimela	melimēla	noun	n2	n	honeyapples, must-apples	lemma:111902	melimelum	noun	n2ne	n		pos+cls+gender+rule plural-a	y	
+elem:paenitendus	paenitendus	adjective			to be repented of, blamable, objectionable	hypolemma:114473	poenitendus	adjective	n6		lemma:115624 paeniteo	pos+skeleton	y	
+elem:prodromos	prodromos	noun	n2	m	a forerunner, advance-messenger	lemma:119680	prodromus	noun	n2	m		pos+cls+gender+rule greek-os	y	
+elem:propylaea	propylaea	noun		n	a gateway, entrance; esp., the Propylaea to the Parthenon	lemma:141024	propylaeum	noun	n2n	n		pos+gender+rule plural-a	y	
+elem:pytiso	pȳtīsō	verb	v1		to spit out	lemma:120674	pytisso	verb	v1r			pos+cls+skeleton	y	
+elem:quadrigae	quadrīgae	noun	n1	f	a team of four, four-abreast, four-in-hand, four-horse team	lemma:120989	quadriga	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:quadrigulae	quadrīgulae	noun	n1	f	a little four-horse team	lemma:120997	quadrigula	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:retinacula	retinācula	noun	n2	n	a holdfast, band, tether, halter, halser, rope, cable	lemma:121963	retinaculum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:rhetoricoteros	rhētoricōteros	adjective			more oratorical	lemma:121457	rhetoricus	adjective	n6			pos+rule greek-os	?	a Greek comparative (more oratorical); linking it to rhetoricus is defensible but not the same form
+elem:rorarii	rōrāriī	noun	n2	m	light-armed troops, who made the first attack and retired behind the triarii, sk	lemma:122997	rorarius	noun	n2	m		pos+cls+gender+rule plural-i	y	
+elem:scapulae	scapulae	noun	n1	f	the shoulder-blades, shoulders	lemma:123634	scapula	noun	n1	f		pos+cls+gender+rule plural-ae+lila-dup lemma:127359	y	
+elem:sentes	sentēs	noun	n3	m	thorns, briers, bramble-bushes, prickly brush	lemma:124354	sentis	noun	n3	m		pos+cls+gender+rule plural-es	y	
+elem:serperastra	serperastra	noun	n2	n	knee-splints, knee-bandages (to straighten the legs of children): hence (of offi	lemma:124514	serperastrum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:tegumenta	tegumenta	noun	n2	n	a cover, coverings, clothing	lemma:127730	tegimentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:trechedipna	trechedīpna	noun	n2	n	Greek slippers (worn by parasites)	lemma:128743	trechedipnum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:tyrotarichos	tȳrotarīchos	noun	n2	m	a ragout of cheese and salt-fish	lemma:129354	tyrotarichus	noun	n2e	m		pos+cls+gender+rule greek-os	y	
+elem:velamenta	vēlāmenta	noun	n2	n	olive-branches wound with woollen fillets	lemma:129700	uelamentum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:versutiae	versūtiae	noun	n1	f	cunning, craftiness, subtlety	lemma:129945	uersutia	noun	n1	f		pos+cls+gender+rule plural-ae	y	
+elem:virecta	virecta	noun	n2	n	a green place, greensward, grass-plats	lemma:130306	uirectum	noun	n2n	n		pos+cls+gender+rule plural-a	y	
+elem:vocivos	vocīvos	adjective			vacant, unoccupied	lemma:129467	uaciuus	adjective	n6			pos+rule greek-os	y	

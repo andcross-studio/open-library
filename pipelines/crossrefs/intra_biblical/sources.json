@@ -1,0 +1,81 @@
+{
+  "comment": "Pinned inputs for the intra-biblical references dataset (decisions maintainers 33). fetch.py downloads each into pipelines/crossrefs/intra_biblical/.data/raw/ (git-ignored) and refuses a file whose sha256 differs. eBible.org regenerates its zips; when one changes, re-check the licence page and update the pin in a reviewed PR.",
+  "sources": [
+    {
+      "id": "tsk",
+      "file": "crosswire-TSK.zip",
+      "url": "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/TSK.zip",
+      "sha256": "6784c7099465995a8e66f02ead82b0bca66603c1bdeaf8332949774b7bfd4293",
+      "role": "candidate links",
+      "title": "The Treasury of Scripture Knowledge (Canne, Browne, Blayney, Scott and others, c. 1880), CrossWire SWORD module TSK 1.4",
+      "licence": "Public domain (module DistributionLicense=Public Domain)"
+    },
+    {
+      "id": "openbible",
+      "file": "openbible-cross-references.zip",
+      "url": "https://a.openbible.info/data/cross-references.zip",
+      "sha256": "d31c71a7b124227769a0bc8a24f048f53b327294e47033e64b5d2ae4aaf12b87",
+      "role": "candidate links and their votes",
+      "title": "OpenBible.info cross references",
+      "licence": "CC BY 4.0 (attribution required; https://www.openbible.info/labs/cross-references/): \"Cross references: OpenBible.info, CC BY (www.openbible.info)\""
+    },
+    {
+      "id": "tahot",
+      "files": ["tahot-gen-deu.txt", "tahot-jos-est.txt", "tahot-job-sng.txt", "tahot-isa-mal.txt"],
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/",
+      "names": [
+        "TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+        "TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+        "TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+        "TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt"
+      ],
+      "sha256": [
+        "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70",
+        "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7",
+        "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8",
+        "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540"
+      ],
+      "role": "verification: the Hebrew (Leningrad/WLC-based) text, word by word with Strong's numbers",
+      "title": "STEPBible TAHOT, Translators Amalgamated Hebrew OT (Tyndale House, Cambridge), git 5de0a47",
+      "licence": "CC BY 4.0: \"STEPBible.org, Tyndale House, Cambridge, CC BY 4.0\""
+    },
+    {
+      "id": "tagnt",
+      "files": ["tagnt-mat-jhn.txt", "tagnt-act-rev.txt"],
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/",
+      "names": [
+        "TAGNT Mat-Jhn - Translators Amalgamated Greek NT - STEPBible.org CC-BY.txt",
+        "TAGNT Act-Rev - Translators Amalgamated Greek NT - STEPBible.org CC-BY.txt"
+      ],
+      "sha256": [
+        "d4c0c820fdf9f2b450c9f96ce6103d6875028affd2e44094d753f1329ca1fd85",
+        "122040eeeaeba50d6abbf67b39cacaff687211bda69b080e5d53927c830d9968"
+      ],
+      "role": "verification: the Greek NT (the words of the NA text, type N), with lemmas and Strong's numbers",
+      "title": "STEPBible TAGNT, Translators Amalgamated Greek NT (Tyndale House, Cambridge), git 5de0a47",
+      "licence": "CC BY 4.0: \"STEPBible.org, Tyndale House, Cambridge, CC BY 4.0\""
+    },
+    {
+      "id": "lxx",
+      "file": "grcbrent_usfm.zip",
+      "url": "https://ebible.org/Scriptures/grcbrent_usfm.zip",
+      "sha256": "9de434f4922f85a475276e4754f6d114dee0f3bf5323d90dcd559a1f8286e9a4",
+      "role": "verification: the Septuagint Greek, in its own (LXX) versification",
+      "title": "The Greek Septuagint, Brenton's edition (1851; the Vatican text), eBible.org grcbrent, source files of 4 Nov 2026",
+      "licence": "Public domain"
+    },
+    {
+      "id": "brenton-en",
+      "file": "eng-Brenton_usfm.zip",
+      "url": "https://ebible.org/Scriptures/eng-Brenton_usfm.zip",
+      "sha256": "40115b0d0bdbfd26d8810aa6753e9d70fdddc248358800af4aea26a140d5b63f",
+      "role": "the hand-check sheet: Brenton's English beside the LXX Greek",
+      "title": "Brenton's English Septuagint (1851), eBible.org eng-Brenton",
+      "licence": "Public domain"
+    }
+  ],
+  "english": {
+    "comment": "English wording (BSB, KJV) comes from the app's content pack, itself built from pinned public-domain sources (research/ios-spikes/vector-db/scripts/fetch.py). build.py records the pack's sha256 in the export manifest.",
+    "default": "apps/ios/Packages/AndcrossContent/Sources/AndcrossContent/Resources/Pack/bundle-app.sqlite"
+  }
+}

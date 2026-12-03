@@ -1,0 +1,465 @@
+# Curated Classical Syriac NT lexicon overrides and headword/gloss repairs.
+# Pure Public Domain: classical Syriac grammar + William Jennings (1926) + J. Payne Smith (1903).
+# Zero SEDRA, ETCBC, CAL, NC, or ND data.
+# Columns: consonantal_key<TAB>lemma<TAB>pos<TAB>short_gloss<TAB>definition<TAB>jennings_id<TAB>ps_id
+consonantal_key	lemma	pos	short_gloss	definition	jennings_id	ps_id
+ܐܒܐ	ܐܲܒ݂ܵܐ	noun:m	father	Father; ancestor, forefather; title of reverence (Abba).	syr:jennings:00003	
+ܐܒܕ	ܐܒܲܕ݂	verb	perish, lose	To perish, be lost, come to ruin; Aphel: to destroy, lose.	syr:jennings:00005	syr:ps:00010
+ܐܒܕܢܐ	ܐܲܒ݂ܕܵܢܵܐ	noun:m	destruction, perdition	Perdition, destruction, ruin, waste, loss.	syr:jennings:00006	
+ܐܒܪܗܡ	ܐܲܒ݂ܪܵܗܵܡ	proper	Abraham	Abraham, the patriarch.	syr:jennings:00014	
+ܐܓܪܐ	ܐܲܓ݂ܪܵܐ	noun:m	wage, reward	Hire, wage, reward, recompense.		
+ܐܓܪܦܘܣ	ܐܲܓ݂ܪܹܦܘܿܣ	proper	Agrippa	Herod Agrippa, king of Judea.		
+ܐܓܪܬܐ	ܐܸܓܲܪܬܵܐ	noun:f	letter, epistle	A letter, written epistle.		
+ܐܕܢܐ	ܐܸܕ݂ܢܵܐ	noun:f	ear	The ear, organ of hearing.		syr:ps:00067
+ܐܘ	ܐܵܘ	conj	or	Or, either.		syr:ps:00116
+ܐܘ	ܐܘܿ	interj	O!	Interjection of address: O!	syr:jennings:00029	
+ܐܘܠܨܢܐ	ܐܘܼܠܨܵܢܵܐ	noun:m	affliction, distress	Affliction, tribulation, distress, straitness, persecution.		
+ܐܘܢܓܠܝܘܢ	ܐܹܘܲܢܓܲܠܝܼܘܿܢ	noun:m	gospel	The Gospel, good news (Greek loanword).		syr:ps:00146
+ܐܘܪܚܐ	ܐܘܼܪܚܵܐ	noun:f	way, road	A way, road, path, journey; manner of life.	syr:jennings:00057	
+ܐܘܪܫܠܡ	ܐܘܿܪܸܫܠܸܡ	proper	Jerusalem	Jerusalem, the holy city.	syr:jennings:00064	
+ܐܙܠ	ܐܸܙܲܠ	verb	go, depart	To go, go away, depart, walk, journey.	syr:jennings:00067	syr:ps:00212
+ܐܚܐ	ܐܲܚܵܐ	noun:m	brother	A brother, kinsman, fellow believer.	syr:jennings:00068	
+ܐܚܒ	ܐܲܚܸܒ݂	verb	love	Aphel of ܚܒܒ: to love, cherish, show affection to.		syr:ps:00216
+ܐܚܕ	ܐܸܚܲܕ݂	verb	seize, hold	To take hold of, seize, apprehend, keep, shut.	syr:jennings:00070	
+ܐܚܪܝܐ	ܐ̄ܚܪܵܝܵܐ	adj	last, latter	Last, hindmost, final, latter.		syr:ps:00231
+ܐܚܪܢܐ	ܐ̄ܚܪܹܢܵܐ	adj	other, another	Another, other, different.	syr:jennings:00078	
+ܐܝܕܐ	ܐܝܼܕ݂ܵܐ	noun:f	hand, power	Hand; power, agency, care (with ܒܝܕ: through, by means of).		
+ܐܝܕܐ	ܐܲܝܕܵܐ	interrog	which? (f.)	Interrogative and relative pronoun (fem. sg.): which, what.		syr:ps:00251
+ܐܝܟ	ܐܲܝܟ	prep	as, like	As, like, according to, about.		
+ܐܝܟܐ	ܐܲܝܟܵܐ	adv	where	Where, whither.	syr:jennings:00084	
+ܐܝܟܢܐ	ܐܲܝܟܲܢܵܐ	adv	how, as	How, in what manner, as, so that.	syr:jennings:00085	syr:ps:00274
+ܐܝܠܝܢ	ܐܲܝܠܹܝܢ	pron	who, which (pl.)	Plural relative/interrogative pronoun: who, which, those who.	syr:jennings:00087	
+ܐܝܢܐ	ܐܲܝܢܵܐ	pron	who, which	Relative and interrogative pronoun: who, which, what.	syr:jennings:00087	
+ܐܝܣܪܐܝܠ	ܐܝܼܣܪܵܐܹܝܠ	proper	Israel	Israel, the patriarch Jacob and the people of Israel.	syr:jennings:01007	
+ܐܝܣܪܝܠ	ܐܝܼܣܪܵܝܹܠ	proper	Israel	Israel, the people of Israel.	syr:jennings:01007	
+ܐܝܬ	ܐܝܼܬ݂	part	there is, exists	Existential particle: there is, exists (with suffixes: is, are).	syr:jennings:00098	syr:ps:00310
+ܐܟܚܕܐ	ܐܲܟ݂ܚܕ݂ܵܐ	adv	together	Together, as one, at once.	syr:jennings:00105	
+ܐܟܠ	ܐܸܟ݂ܲܠ	verb	eat, consume	To eat, devour, consume.		syr:ps:00651
+ܐܟܠܩܪܨܐ	ܐܵܟܹܠܩܲܪܨܵܐ	noun:m	devil, accuser	The devil, accuser, slanderer (lit. eater of fragments).		
+ܐܟܣܢܝܐ	ܐܲܟ݂ܣܢܵܝܵܐ	noun:m	stranger, guest	A stranger, foreigner, guest (Greek loanword).		
+ܐܠܐ	ܐܸܠܵܐ	conj	but, except	But, except, unless, rather, only.		
+ܐܠܗܐ	ܐܲܠܵܗܵܐ	noun:m	God	God, the Supreme Deity.	syr:jennings:00115	syr:ps:00374
+ܐܠܘ	ܐܸܠܘܼ	conj	if only, though	Conditional particle: if, if only, were it that.		syr:ps:00381
+ܐܠܝܫܒܥ	ܐܸܠܝܼܫܒܲܥ	proper	Elizabeth	Elizabeth, mother of John the Baptist.		
+ܐܠܦܐ	ܐܸܠܦܵܐ	noun:f	boat, ship	A ship, boat, vessel.	syr:jennings:00136	
+ܐܠܦܐ	ܐܲܠܦܵܐ	num	thousand	One thousand.		syr:ps:00403
+ܐܡܐ	ܐܸܡܵܐ	noun:f	mother	A mother.		
+ܐܡܝܢ	ܐܵܡܹܝܢ	part	amen, truly	Amen, verily, truly, so be it.		syr:ps:00430
+ܐܡܪ	ܐܸܡܲܪ	verb	say, speak	To say, speak, tell, declare, command.	syr:jennings:00143	syr:ps:00447
+ܐܡܪܐ	ܐܸܡܪܵܐ	noun:m	lamb	A lamb, young sheep.	syr:jennings:00144	
+ܐܡܬܝ	ܐܸܡܲܬ݂ܝ	adv	when	When, whenever, at what time.		syr:ps:00451
+ܐܢ	ܐܸܢ	conj	if	Conditional conjunction: if, whether.		
+ܐܢܐ	ܐܸܢܵܐ	pron	I	First-person singular personal pronoun: I (enclitic copula: am).	syr:jennings:00148	
+ܐܢܘܢ	ܐܸܢܘܿܢ	pron	them (m.)	Third-person masc. plural enclitic pronoun: them, they.		
+ܐܢܛܝܘܟܝ	ܐܲܢܛܝܼܘܿܟ݂ܝ	proper	Antioch	Antioch, city in Syria or Pisidia.		
+ܐܢܝܢ	ܐܸܢܹܝܢ	pron	them (f.)	Third-person fem. plural enclitic pronoun: them, they.		
+ܐܢܫ	ܐ̄ܢܵܫ	noun:m	person, anyone	A person, man, someone, anyone.	syr:jennings:00161	syr:ps:00491
+ܐܢܫܐ	ܐ̄ܢܵܫܵܐ	noun:m	people, men	Mankind, people, men, human beings.	syr:jennings:00161	syr:ps:00491
+ܐܢܬ	ܐܲܢ̄ܬ݁	pron	you	Second-person masculine singular personal pronoun: you, thou.		syr:ps:00496
+ܐܢܬܘܢ	ܐܲܢ̄ܬ݁ܘܿܢ	pron	you (pl.)	Second-person masculine plural personal pronoun: you, ye.		syr:ps:00496
+ܐܢܬܘܦܛܘܣ	ܐܲܢܬܹܘܦܛܘܿܣ	noun:m	proconsul	Proconsul, Roman provincial governor (Greek ἀνθύπατος).		
+ܐܢܬܝ	ܐܲܢ̄ܬ݁ܝ	pron	you (f.)	Second-person feminine singular personal pronoun: you, thou.		syr:ps:00496
+ܐܢܬܝܢ	ܐܲܢ̄ܬܹ݁ܝܢ	pron	you (f.pl.)	Second-person feminine plural personal pronoun: you, ye.		syr:ps:00496
+ܐܢܬܬܐ	ܐܲܢ̄ܬ݁ܬ݂ܵܐ	noun:f	woman, wife	A woman, wife.	syr:jennings:00165	
+ܐܢܢܩܐ	ܐܵܢܲܢܩܹܐ	noun:f	necessity, distress	Necessity, compulsion, distress (Greek ἀνάγκη).		
+ܐܢܛܝܟܝܐ	ܐܲܢܛܝܼܵܟ݂ܝܵܐ	proper	Antioch	Antioch, city in Syria or Pisidia.		
+ܐܓܪܦܐ	ܐܲܓ݂ܪܹܦܵܐ	proper	Agrippa	Herod Agrippa, king of Judea.		
+ܐܪܟܘܣ	ܐܲܪ̈ܟ݁ܘܿܣ	noun:m	ruler, principality	Ruler, authority, principality (Greek ἀρχή/ἄρχων).		
+ܒܥܠܙܒܘܒ	ܒܥܸܠܙܒ݂ܘܿܒ݂	proper	Beelzebul	Beelzebul, prince of demons.		
+ܓܥܠ	ܐܲܓ݂ܥܸܠ	verb	entrust, commit	Aphel ܐܲܓ݂ܥܸܠ: to entrust, commit, deliver in trust.		
+ܗܕܡܐ	ܗܲܕܵܡܵܐ	noun:m	member, limb	A member, limb of the body.		
+ܗܠܠܘܝܗ	ܗܲܠܸܠܘܼܝܲܗ	interj	Hallelujah	Hallelujah, praise the Lord.		
+ܚܒܠ	ܚܲܒܸܠ	verb	corrupt, destroy	Pael: to corrupt, destroy; Ethpaal ܐܸܬ݂ܚܲܒܲܠ: be corrupted, perish.		
+ܛܡܐܘܬܐ	ܛܲܡܐܘܼܬ݂ܵܐ	noun:f	uncleanness, impurity	Uncleanness, impurity, defilement.		
+ܛܥܡ	ܛܥܸܡ	verb	taste	To taste, experience.		
+ܝܠܦ	ܝܼܠܸܦ	verb	learn, teach	To learn; Pael ܐܲܠܸܦ: to teach, instruct.		
+ܡܓܘܫܐ	ܡܓ݂ܘܼܫܵܐ	noun:m	Magus, wise man	A Magus, wise man, astrologer.		
+ܡܨܥܝܐ	ܡܸܨܥܵܝܵܐ	noun:m	mediator, middle	Mediator, intermediary; middle.		
+ܡܫܠܡܢܘܬܐ	ܡܲܫܠܡܵܢܘܼܬ݂ܵܐ	noun:f	tradition	Tradition, handing down, delivery.		
+ܣܡܠܐ	ܣܸܡܵܠܵܐ	noun:f	left hand	The left hand, left side.		
+ܦܪܗܣܝܐ	ܦܲܪܗܹܣܝܵܐ	noun:f	boldness, openness	Boldness, confidence, openness, freedom of speech (Greek παρρησία).		
+ܨܠܒ	ܨܠܲܒ݂	verb	crucify	To crucify, hang on a cross.		
+ܩܘܐ	ܩܵܘܝܼ	verb	remain, abide, wait	Pael verb: to remain, abide, continue, wait for.		
+ܪܗܛ	ܪܗܸܛ	verb	run	To run, hasten, strive.		
+ܫܢܩ	ܫܲܢܸܩ	verb	torment, afflict	Pael: to torment, torture; Ethpaal: be tormented.		
+ܫܥܒܕ	ܫܲܥܒܸܕ݂	verb	subject, subdue	Shaphel: to subject, subdue; Eshtaphal ܐܸܫܬܲܥܒܲܕ݂: submit, be subject.		
+ܫܪܪ	ܫܲܪܲܪ	verb	confirm, establish	Pael: to confirm, establish, strengthen; Ethpaal: be confirmed.		
+ܐܣܛܪܛܝܘܛܐ	ܐܸܣܛܪܵܛܝܼܘܿܛܵܐ	noun:m	soldier	A soldier (Greek loanword).		
+ܐܣܝ	ܐܲܣܝܼ	verb	heal, cure	Pael verb: to heal, cure, make whole.	syr:jennings:00167	
+ܐܣܪ	ܐܸܣܲܪ	verb	bind, tie	To bind, fasten, tie, imprison.	syr:jennings:00197	
+ܐܦ	ܐܵܦ	conj	also, even	Also, too, even, moreover.		
+ܐܦܝܐ	ܐܲܦܹ̈ܐ	noun:f	face, presence	Face, countenance, surface, presence.		
+ܐܦܠܐ	ܐܵܦܠܵܐ	conj	neither, nor	Not even, neither, nor.		
+ܐܦܢ	ܐܵܦܸܢ	conj	although, even if	Although, even though, even if.		
+ܐܦܣܘܣ	ܐܲܦܸܣܘܿܣ	proper	Ephesus	Ephesus, city in Asia Minor.		
+ܐܪܒܥܐ	ܐܲܪܒ݁ܥܵܐ	num	four	Four.	syr:jennings:00225	
+ܐܪܒܥܣܪܐ	ܐܲܪܒ݁ܲܥܸܣܪܹ̈ܐ	num	fourteen	Fourteen.		
+ܐܪܙܐ	ܐ̄ܪܵܙܵܐ	noun:m	mystery, secret	A secret, mystery, sacrament, symbol.		
+ܐܪܥܐ	ܐܲܪܥܵܐ	noun:f	earth, land	The earth, land, ground, region, country.	syr:jennings:00251	
+ܐܬܐ	ܐܸܬ݂ܵܐ	verb	come	To come, arrive; Aphel: to bring.	syr:jennings:00261	
+ܐܬܐ	ܐܵܬ݂ܵܐ	noun:f	sign, wonder	A sign, token, miracle, wonder.		
+ܐܬܪܐ	ܐܲܬ݂ܪܵܐ	noun:m	place, region	A place, locality, region, country, room.		syr:ps:00796
+ܒ	ܒ	prep	in, by, with	Inseparable preposition: in, at, on, among, by, with, through.	syr:jennings:00265	syr:ps:00804
+ܒܗܬ	ܒܗܸܬ݂	verb	be ashamed	To be ashamed, put to shame, confounded.	syr:jennings:00277	
+ܒܛܠ	ܒܛܸܠ	verb	cease, abolish	To cease, fail, be idle; Pael: to abolish, bring to nought.	syr:jennings:00299	
+ܒܝܕ	ܒܝܲܕ݂	prep	through, by	Through, by means of, by the hand of.		syr:ps:01041
+ܒܝܢܬ	ܒܲܝܢܵܬ݂	prep	between, among	Between, among, amidst.		syr:ps:01060
+ܒܝܫܐ	ܒܝܼܫܵܐ	adj	evil, wicked	Evil, bad, wicked; the evil one.	syr:jennings:00306	
+ܒܝܬ	ܒܹܝܬ݂	noun:m	house of	Construct state of ܒܲܝܬܵܐ: house, household, place of.		
+ܒܝܬܐ	ܒܲܝܬܵܐ	noun:m	house, home	A house, dwelling, household, family, temple.		
+ܒܠܚܘܕ	ܒܲܠܚܘܿܕ݂	adv	only, alone	Only, alone, by oneself.		syr:ps:01113
+ܒܠܥܕ	ܒܸܠܥܵܕ݂	prep	without, apart from	Without, apart from, besides.		
+ܒܢܐ	ܒܢܵܐ	verb	build, edify	To build, construct, edify.		
+ܒܣܝܡܐ	ܒܲܣܝܼܡܵܐ	adj	kind, sweet	Kind, gentle, pleasant, sweet, gracious.	syr:jennings:00326	
+ܒܣܪܐ	ܒܸܣܪܵܐ	noun:m	flesh, body	Flesh, meat, the human body, mortal nature.		syr:ps:01176
+ܒܥܐ	ܒܥܵܐ	verb	seek, ask	To seek, search for, ask, entreat, desire, require.		
+ܒܥܠܕܒܒܐ	ܒܥܸܠܕܲܒ݂ܵܒ݂ܵܐ	noun:m	enemy	An enemy, adversary, foe.		
+ܒܪܐ	ܒܪܵܐ	noun:m	son	A son, child, descendant (pl. ܒܢܲܝ̈ܵܐ).	syr:jennings:00357	
+ܒܪܐ	ܒܪܵܐ	verb	create	To create, make.		
+ܒܪܝܬܐ	ܒܪܝܼܬ݂ܵܐ	noun:f	creation, creature	Creation, creature, the created world.		
+ܒܪܟ	ܒܲܪܸܟ	verb	bless, kneel	Peal: to kneel; Pael: to bless, praise.		
+ܒܪܢܒܐ	ܒܲܪܢܵܒ݂ܵܐ	proper	Barnabas	Barnabas, companion of Paul.		
+ܒܪܢܫܐ	ܒܲܪܢܵܫܵܐ	noun:m	man, human being	A man, human being, person (lit. son of man).		
+ܒܪܬܐ	ܒܲܪܬ݂ܵܐ	noun:f	daughter	A daughter (pl. ܒܢܵܬ݂ܵܐ).		
+ܒܬܪ	ܒܵܬ݂ܲܪ	prep	after, behind	After, behind, following.		
+ܓܒܪܐ	ܓܲܒ݂ܪܵܐ	noun:m	man, husband	A man, husband, adult male.		
+ܓܝܪ	ܓܹܝܪ	conj	for, indeed	Postpositive explanatory conjunction: for, because, indeed (Greek γάρ).		
+ܓܠܐ	ܓܠܵܐ	verb	reveal, uncover	To uncover, reveal, disclose, manifest; Ethpeel: be revealed.		
+ܓܠܝܠܐ	ܓܠܝܼܠܵܐ	proper	Galilee	Galilee, northern region of Palestine.		
+ܓܠܝܠܝܐ	ܓܠܝܼܠܵܝܵܐ	adj	Galilean	Galilean, a native of Galilee.		
+ܕ	ܕ	part	of, that, who	Inseparable relative/genitive/conjunction particle: who, which, that, of.		
+ܕܐܬܐ	ܕܵܐܬܹܐ	adj	coming, future	Coming, future (relative + participle of ܐܬܐ).		syr:ps:01801
+ܕܘܝܕ	ܕܵܘܝܼܕ݂	proper	David	King David of Israel.		syr:ps:01871
+ܕܘܟܬܐ	ܕܘܼܟ݁ܬ݂ܵܐ	noun:f	place, spot	A place, spot, locality, stead.		syr:ps:01884
+ܕܚܠ	ܕܚܸܠ	verb	fear, revere	To fear, be afraid, dread, revere.	syr:jennings:00522	syr:ps:01954
+ܕܚܠܬܐ	ܕܸܚܠܬ݂ܵܐ	noun:f	fear, reverence	Fear, dread, awe, reverence.		syr:ps:01955
+ܕܝܠ	ܕܝܼܠ	part	of, belonging to	Possessive particle (with suffixes): my, your, his, our, their, own.	syr:jennings:00529	
+ܕܝܢ	ܕܹܝܢ	conj	but, now, however	Postpositive conjunction: but, now, however, then, and (Greek δέ).	syr:jennings:00530	
+ܕܝܢ	ܕܵܢ	verb	judge	To judge, pass sentence, contend, govern.		
+ܕܝܢܐ	ܕܝܼܢܵܐ	noun:m	judgment, justice	Judgment, sentence, justice, lawsuit, condemnation.	syr:jennings:00531	syr:ps:02009
+ܕܝܢܐ	ܕܲܝܵܢܵܐ	noun:m	judge	A judge, magistrate.		syr:ps:02012
+ܕܟܪ	ܕܟܲܪ	verb	remember	To remember, recall, call to mind; Ethpeel: remember.		syr:ps:02038
+ܕܠܡܐ	ܕܲܠܡܵܐ	conj	lest, perhaps	Lest, that not, perhaps, whether.	syr:jennings:00555	
+ܕܡܐ	ܕܡܵܐ	noun:m	blood	Blood, bloodshed, lineage.	syr:jennings:00556	syr:ps:02068
+ܕܡܐ	ܕܡܵܐ	verb	be like, resemble	To be like, resemble, seem; Pael: to liken, compare.		
+ܕܡܘܬܐ	ܕܡܘܼܬ݂ܵܐ	noun:f	likeness, form	Likeness, image, form, manner, pattern.	syr:jennings:00558	syr:ps:02078
+ܕܡܟ	ܕܡܸܟ	verb	sleep	To sleep, fall asleep, die.		
+ܕܡܪ	ܕܡܲܪ	verb	marvel, wonder	Ethpaal ܐܬܕܡܪ: to marvel, wonder, be amazed.	syr:jennings:00563	
+ܗܐ	ܗܵܐ	interj	behold, lo	Interjection: behold! lo! look!	syr:jennings:00587	
+ܗܕܐ	ܗܵܕܹܐ	dem	this (f.)	Feminine singular demonstrative pronoun: this.		
+ܗܘ	ܗܘܼ	pron	he, it	Third-person masculine singular pronoun: he, it (and copula).	syr:jennings:00601	
+ܗܘ	ܗܵܘ	dem	that (m.)	Masculine singular distal demonstrative: that, that one.	syr:jennings:00601	
+ܗܘܐ	ܗܘܵܐ	verb	be, become	To be, become, happen, come to pass; auxiliary verb.	syr:jennings:00602	syr:ps:02233
+ܗܝ	ܗܝܼ	pron	she, it (f.)	Third-person feminine singular pronoun: she, it.		syr:ps:02268
+ܗܝ	ܗܵܝ	dem	that (f.)	Feminine singular distal demonstrative: that.		syr:ps:02268
+ܗܝܕܝܢ	ܗܵܝܕܹܝܢ	adv	then, at that time	Then, thereupon, at that time.		
+ܗܝܟܠܐ	ܗܲܝܟ݁ܠܵܐ	noun:m	temple, palace	The Temple, sanctuary, palace.		syr:ps:02278
+ܗܝܡܢ	ܗܲܝܡܸܢ	verb	believe, trust	To believe, have faith, trust; pass. part.: faithful, believer.	syr:jennings:00612	
+ܗܝܡܢܘܬܐ	ܗܲܝܡܵܢܘܼܬ݂ܵܐ	noun:f	faith, belief	Faith, belief, trust, faithfulness.	syr:jennings:00613	
+ܗܟܝܠ	ܗܵܟܹܝܠ	conj	therefore, then	Therefore, then, so, accordingly.		syr:ps:02284
+ܗܟܢܐ	ܗܵܟܲܢܵܐ	adv	thus, so	Thus, so, in this manner, likewise.	syr:jennings:00615	syr:ps:02285
+ܗܠܝܢ	ܗܵܠܹܝܢ	dem	these	Plural proximal demonstrative pronoun: these.		
+ܗܠܟ	ܗܲܠܸܟ	verb	walk, conduct	Pael verb: to walk, go, conduct oneself, live.		syr:ps:02289
+ܗܢܐ	ܗܵܢܵܐ	dem	this (m.)	Masculine singular proximal demonstrative pronoun: this.		syr:ps:02305
+ܗܢܘ	ܗܵܢܵܘ	pron	that is, this is	Contraction of ܗܵܢܵܐ ܗܘܼ: this is, that is to say.		
+ܗܢܘܢ	ܗܸܢܘܿܢ	pron	they (m.)	Third-person masculine plural personal pronoun: they; distal dem.: those.		syr:ps:02315
+ܗܢܝܢ	ܗܸܢܹܝܢ	pron	they (f.)	Third-person feminine plural personal pronoun: they; distal dem.: those.		
+ܗܦܟ	ܗܦܲܟ	verb	turn, return	To turn, return, turn back, overturn.	syr:jennings:00627	
+ܗܪܘܕܣ	ܗܹܪܘܿܕ݂ܸܣ	proper	Herod	Herod (the Great, Antipas, or Agrippa).		
+ܗܪܟܐ	ܗܵܪܟܵܐ	adv	here	Here, in this place.		syr:ps:02367
+ܗܫܐ	ܗܵܫܵܐ	adv	now	Now, at this present time.	syr:jennings:00640	syr:ps:02388
+ܘ	ܘ	conj	and	Inseparable coordinating conjunction: and, also, but.		
+ܘܝ	ܘܵܝ	interj	woe!	Interjection of lamentation or warning: woe! alas!		syr:ps:02396
+ܘܠܐ	ܘܵܠܹܐ	verb	it is fitting	Defective impersonal verb: it is fitting, right, necessary, ought.		syr:ps:02398
+ܙܒܢ	ܙܒܲܢ	verb	buy, redeem	To buy, purchase; Pael: to sell.	syr:jennings:00652	
+ܙܒܢܐ	ܙܲܒ݂ܢܵܐ	noun:m	time, season	Time, period, season, occasion.	syr:jennings:00653	
+ܙܕܝܩܐ	ܙܲܕ݁ܝܼܩܵܐ	adj	righteous, just	Righteous, just, upright.		syr:ps:02435
+ܙܕܩ	ܙܕܲܩ	verb	be right, justify	To be right, fitting; Pael: justify; Ethpaal: be justified.		
+ܙܗܪ	ܙܗܲܪ	verb	warn, beware	Ethpeel ܐܙܕܗܪ: to take heed, beware; Pael/Aphel: to warn, shine.		
+ܙܝܙܢܐ	ܙܝܼܙܵܢܵܐ	noun:m	weed, tare	Darnel, tare, weed among wheat.		
+ܙܟܪܝܐ	ܙܟܲܪܝܵܐ	proper	Zechariah	Zechariah, father of John the Baptist or prophet.		
+ܙܢܝܐ	ܙܲܢܵܝܵܐ	noun:m	fornicator, immoral	Fornicator, adulterer, sexually immoral person.		syr:ps:02530
+ܙܥܘܪܐ	ܙܥܘܿܪܵܐ	adj	small, little	Small, little, few, young, least.		
+ܙܪܥܐ	ܙܲܪܥܵܐ	noun:m	seed, offspring	Seed, sowing, offspring, descendants.	syr:jennings:00692	
+ܚܒܝܒܐ	ܚܲܒ݁ܝܼܒ݂ܵܐ	adj	beloved, dear	Beloved, dear, friend.		syr:ps:02628
+ܚܕ	ܚܲܕ݂	num	one, a certain	Cardinal numeral (m.): one, a certain, each.		
+ܚܕܐ	ܚܕ݂ܵܐ	num	one (f.)	Cardinal numeral (f.): one, a certain.		syr:ps:02675
+ܚܕܐ	ܚܕ݂ܝܼ	verb	rejoice, be glad	To rejoice, be glad, delight.	syr:jennings:00717	
+ܚܕܘܬܐ	ܚܲܕ݂ܘܼܬ݂ܵܐ	noun:f	joy, gladness	Joy, gladness, mirth, rejoicing.		syr:ps:02680
+ܚܕܬܐ	ܚܲܕ݂ܬ݂ܵܐ	adj	new, fresh	New, fresh, renewed.		
+ܚܘܒܐ	ܚܘܼܒܵܐ	noun:m	love	Love, charity, affection, lovingkindness.		syr:ps:02706
+ܚܘܒܐ	ܚܵܘܒܵܐ	noun:m	debt, sin	Debt, obligation, guilt, sin, wrong.	syr:jennings:00730	syr:ps:02705
+ܚܙܐ	ܚܙܵܐ	verb	see, behold	To see, look, behold, perceive; Ethpeel: appear, be seen.		
+ܚܛܐ	ܚܛܵܐ	verb	sin, err	To sin, miss the mark, err, transgress.		
+ܚܛܗܐ	ܚܛܵܗܵܐ	noun:m	sin, offense	Sin, transgression, offense.	syr:jennings:00769	syr:ps:02855
+ܚܛܝܬܐ	ܚܛܝܼܬ݂ܵܐ	noun:f	sin	Sin, guilt, sinful act.	syr:jennings:00770	syr:ps:02869
+ܚܝܐ	ܚܲܝܹ̈ܐ	noun:m	life, salvation	Life, living, eternal life, salvation.	syr:jennings:00778	
+ܚܝܐ	ܚܝܵܐ	verb	live, be saved	To live, recover, be saved; Aphel: to give life, save.	syr:jennings:00776	
+ܚܝܒܘܬܐ	ܚܲܝܵܒ݂ܘܼܬ݂ܵܐ	noun:f	condemnation, guilt	Condemnation, guilt, obligation, debt.		
+ܚܝܘܬܐ	ܚܲܝܘܼܬ݂ܵܐ	noun:f	beast, living creature	Living creature, animal, wild beast.	syr:jennings:00781	
+ܚܝܠܐ	ܚܲܝܠܵܐ	noun:m	power, strength	Strength, power, might, miracle, host, army.	syr:jennings:00785	
+ܚܟܡܬܐ	ܚܸܟ݂ܡܬ݂ܵܐ	noun:f	wisdom	Wisdom, understanding, skill.		
+ܚܠܦ	ܚܠܵܦ	prep	for, instead of	For, on behalf of, instead of, in place of.	syr:jennings:00808	
+ܚܡܫܐ	ܚܲܡܫܵܐ	num	five	Five.		
+ܚܢܢ	ܚܢܲܢ	pron	we	First-person plural personal pronoun: we.		
+ܚܢܢܐ	ܚܢܵܢܵܐ	noun:m	mercy, grace	Grace, mercy, compassion, kindness, favor.	syr:jennings:00831	
+ܚܣܡ	ܚܣܲܡ	verb	envy, be jealous	To envy, be jealous, emulate.		syr:ps:03073
+ܚܫܒ	ܚܫܲܒ݂	verb	think, reckon	To think, reckon, count, impute, suppose; Ethpeel: be reckoned.	syr:jennings:00885	syr:ps:03210
+ܚܫܘܟܐ	ܚܸܫܘܿܟ݂ܵܐ	noun:m	darkness	Darkness, gloom, obscurity.		syr:ps:03216
+ܚܬܪ	ܚܬܲܪ	verb	be proud, boast	Ethpaal ܐܬܚܬܪ: to be puffed up, proud, boastful.	syr:jennings:00897	syr:ps:03260
+ܛܒ	ܛܵܒ݂	adv	very, greatly	Very, greatly, exceedingly, much.	syr:jennings:00900	
+ܛܒܐ	ܛܵܒ݂ܵܐ	adj	good	Good, upright, virtuous, kind.		syr:ps:03276
+ܛܘܗܡܐ	ܛܘܿܗܡܵܐ	noun:m	family, tribe	Race, stock, kindred, family, tribe.		
+ܛܘܪܐ	ܛܘܼܪܵܐ	noun:m	mountain, hill	A mountain, hill, mount.		
+ܛܝܒ	ܛܲܝܸܒ݂	verb	prepare, make ready	Pael verb: to prepare, make ready.	syr:jennings:00929	
+ܛܝܒܘܬܐ	ܛܲܝܒ݁ܘܼܬ݂ܵܐ	noun:f	grace, favor	Grace, favor, kindness, goodness, gift.	syr:jennings:00930	
+ܛܠܝܐ	ܛܲܠܝܵܐ	noun:m	child, youth	A child, boy, youth, servant.		syr:ps:03426
+ܛܥܐ	ܛܥܵܐ	verb	go astray, err	To wander, err, go astray, forget; Aphel: lead astray, deceive.		syr:ps:03473
+ܝܒܒ	ܝܲܒܸ݁ܒ݂	verb	sound trumpet, shout	Pael verb: to sound a trumpet, shout aloud.		
+ܝܕܥ	ܝܼܕܲܥ	verb	know, recognize	To know, perceive, understand, recognize; Aphel: make known.		
+ܝܕܥܬܐ	ܝܼܕܲܥܬ݂ܵܐ	noun:f	knowledge	Knowledge, understanding, insight.	syr:jennings:00976	
+ܝܗܒ	ܝܲܗ݇ܒ݂	verb	give, grant	To give, grant, deliver, put (imperf. ܢܸܬܸ݁ܠ, imp. ܗܲܒ݂).		
+ܝܗܘܕ	ܝܼܗܘܼܕ݂	proper	Judea, Judah	Judea, Judah.	syr:jennings:00979	
+ܝܗܘܕܐ	ܝܼܗܘܼܕ݂ܵܐ	proper	Judas, Judah	Judah, Judas, Jude.	syr:jennings:00979	
+ܝܗܘܕܝܐ	ܝܼܗܘܼܕ݂ܵܝܵܐ	adj	Jew, Jewish	Jew, Judean, Jewish.		
+ܝܘܚܢܢ	ܝܘܿܚܲܢܵܢ	proper	John	John (the Baptist, the Apostle, or Mark).		
+ܝܘܠܦܢܐ	ܝܘܼܠܦܵܢܵܐ	noun:m	teaching, doctrine	Teaching, doctrine, instruction, learning.		
+ܝܘܡܐ	ܝܵܘܡܵܐ	noun:m	day	A day, time (pl. ܝܵܘ̈ܡܵܬ݂ܵܐ).	syr:jennings:00985	
+ܝܘܡܢܐ	ܝܵܘܡܵܢܵܐ	adv	today	Today, this day.		
+ܝܘܪܕܢܢ	ܝܘܿܪܕܲܢܵܢ	proper	Jordan	The Jordan River.		
+ܝܚܝܕܝܐ	ܝܼܚܝܼܕ݂ܵܝܵܐ	adj	only-begotten, sole	Only, sole, unique, only-begotten.		
+ܝܠܕ	ܝܼܠܸܕ݂	verb	bear, beget	To bear, give birth to; Aphel ܐܲܘܠܸܕ݂: to beget; Ethpeel: be born.		
+ܝܠܝܕܘܬܐ	ܝܲܠܝܼܕ݂ܘܼܬ݂ܵܐ	noun:f	birth, genealogy	Birth, nativity, origin, genealogy.		
+ܝܡܐ	ܝܲܡܵܐ	noun:m	sea, lake	The sea, lake.	syr:jennings:01001	
+ܝܡܝܢܐ	ܝܲܡܝܼܢܵܐ	noun:f	right hand	The right hand, right side.	syr:jennings:01002	
+ܝܥܩܘܒ	ܝܲܥܩܘܿܒ݂	proper	James, Jacob	Jacob the patriarch; James the apostle or brother of the Lord.		
+ܝܨܦ	ܝܼܨܸܦ	verb	be anxious, care	To care for, be anxious, take thought for.		
+ܝܩܝܪܐ	ܝܲܩܝܼܪܵܐ	adj	heavy, precious	Heavy, weighty, burdensome, precious, honored.		
+ܝܩܪ	ܝܲܩܲܪ	verb	honor, be heavy	Peal: to be heavy; Pael: to honor, revere, glorify.		syr:ps:03742
+ܝܫܘܥ	ܝܼܫܘܿܥ	proper	Jesus	Jesus (Yeshua), the Christ; also Joshua.		
+ܝܬܒ	ܝܼܬ݂ܸܒ݂	verb	sit, dwell	To sit, sit down, dwell, remain.		syr:ps:03774
+ܝܬܝܪ	ܝܲܬܝܼܪ	adj	more, greater	More, abundant, exceeding, superior.		
+ܝܬܝܪܐܝܬ	ܝܲܬܝܼܪܵܐܝܼܬ݂	adv	exceedingly, more	Exceedingly, abundantly, all the more, especially.		
+ܟܐܢܘܬܐ	ܟܹܐܢܘܼܬ݂ܵܐ	noun:f	righteousness, justice	Righteousness, justice, uprightness, equity.	syr:jennings:01038	
+ܟܐܦܐ	ܟܹܐܦܵܐ	noun:f	stone, rock, Cephas	A stone, rock; proper name Cephas (Peter).		syr:ps:03808
+ܟܕ	ܟܲܕ݂	conj	when, while, as	Temporal/circumstantial conjunction: when, while, as, although.		
+ܟܕܘ	ܟܲܕ݁ܘܼ	adv	enough, already	Enough, sufficient, already, now.		
+ܟܗܢܐ	ܟܵܗܢܵܐ	noun:m	priest	A priest.	syr:jennings:01051	
+ܟܘܟܒܐ	ܟܵܘܟ݁ܒ݂ܵܐ	noun:m	star	A star.		
+ܟܘܬܝܢܐ	ܟܘܿܬܝܼܢܵܐ	noun:f	tunic, coat	A tunic, coat, shirt.		
+ܟܝܠܝܪܟܐ	ܟܝܼܠܝܲܪܟܵܐ	noun:m	tribune, chiliarch	A military tribune, commander of a thousand (Greek χιλίαρχος).		
+ܟܠ	ܟܠ	part	all, every, whole	Quantifier: all, every, whole, each, everyone.		
+ܟܠܡܐ	ܟܠܡܵܐ	pron	whatever	Whatever, whatsoever, all that.		
+ܟܠܡܕܡ	ܟܠܡܸܕܸܡ	pron	everything	Everything, all things.		
+ܟܠܡܢ	ܟܠܡܲܢ	pron	whoever	Whoever, whosoever, everyone who.		
+ܟܠܢܫ	ܟܠܢܵܫ	pron	everyone	Everyone, every person.		
+ܟܡܐ	ܟܡܵܐ	adv	how much, how many	How much? how many? how! as much as.		
+ܟܢܘܫܬܐ	ܟܢܘܼܫܬܵܐ	noun:f	synagogue, assembly	Synagogue, congregation, assembly.	syr:jennings:01088	
+ܟܢܫ	ܟܢܲܫ	verb	gather, assemble	To gather, assemble, collect; Ethpeel: be gathered together.	syr:jennings:01093	
+ܟܢܫܐ	ܟܸܢܫܵܐ	noun:m	crowd, multitude	A crowd, multitude, company, assembly.	syr:jennings:01094	
+ܟܣܦܐ	ܟܸܣܦܵܐ	noun:m	silver, money	Silver, money, coins.		
+ܟܦܪ	ܟܦܲܪ	verb	deny, renounce	To deny, disown, renounce; wipe away.		
+ܟܦܪܢܚܘܡ	ܟܦܲܪܢܵܚܘܿܡ	proper	Capernaum	Capernaum, town on the Sea of Galilee.		
+ܟܪܙ	ܐܲܟ݂ܪܸܙ	verb	preach, proclaim	Aphel ܐܲܟ݂ܪܸܙ: to preach, proclaim, herald.	syr:jennings:01109	
+ܟܬܒ	ܟܬ݂ܲܒ݂	verb	write	To write, record, inscribe.		syr:ps:04158
+ܟܬܒܐ	ܟܬ݂ܵܒ݂ܵܐ	noun:m	book, scripture	A book, writing, letter, Scripture.	syr:jennings:01123	
+ܟܬܝܒ	ܟܬ݂ܝܼܒ݂	verb	written	Peal passive participle of ܟܬܒ: written, recorded.	syr:jennings:01126	
+ܠ	ܠ	prep	to, for	Inseparable preposition and direct-object marker: to, unto, for, toward.	syr:jennings:01132	syr:ps:04178
+ܠܐ	ܠܵܐ	neg	not, no	Negative particle: not, no.		
+ܠܒܐ	ܠܸܒܵܐ	noun:m	heart, mind	The heart, mind, inner self, understanding.		syr:ps:04192
+ܠܒܒ	ܠܲܒܸ݁ܒ݂	verb	take courage, comfort	Pael: to encourage, comfort; Ethpaal: take courage, be of good cheer.		
+ܠܘܛܬܐ	ܠܵܘܛܬ݂ܵܐ	noun:f	curse	A curse, malediction.		
+ܠܘܩܒܠ	ܠܘܼܩܒܲܠ	prep	against, opposite	Opposite, over against, before, against.		syr:ps:04320
+ܠܘܩܕܡ	ܠܘܼܩܕܲܡ	adv	first, beforehand	First, at first, previously, beforehand.	syr:jennings:01170	
+ܠܘܬ	ܠܘܵܬ݂	prep	with, toward, to	Toward, to, with, beside, in the presence of.	syr:jennings:01173	
+ܠܚܡܐ	ܠܲܚܡܵܐ	noun:m	bread, food	Bread, loaf, food.		
+ܠܝܬ	ܠܲܝܬ݁	part	there is not	Negative existential particle (ܠܐ + ܐܝܬ): there is not, is not.		syr:ps:04396
+ܠܠܝܐ	ܠܸܠܝܵܐ	noun:m	night	Night, nighttime.		syr:ps:04413
+ܠܡܐ	ܠܡܵܐ	part	perhaps, surely not	Interrogative particle expecting negative answer; lest, whether.	syr:jennings:01185	
+ܠܥܙܪ	ܠܵܥܵܙܲܪ	proper	Lazarus	Lazarus (of Bethany, or the beggar in Luke 16).		
+ܠܥܠ	ܠܥܸܠ	adv	above, upward	Above, on high, upward.		
+ܠܥܠܡ	ܠܥܵܠܲܡ	adv	forever	Forever, eternally, to eternity.		
+ܡܐ	ܡܵܐ	conj	when, what	When, as soon as; interrogative: what?	syr:jennings:01203	
+ܡܐܐ	ܡܵܐܐ	num	hundred	One hundred.	syr:jennings:01204	
+ܡܐܢܐ	ܡܵܐܢܵܐ	noun:m	vessel, garment	A vessel, utensil, instrument, garment.		syr:ps:04530
+ܡܕܝܢܬܐ	ܡܕ݂ܝܼܢ̄ܬܵܐ	noun:f	city, town	A city, town.	syr:jennings:01236	syr:ps:04769
+ܡܕܡ	ܡܸܕܸܡ	pron	something, anything	Something, anything (with ܠܐ: nothing).	syr:jennings:01239	
+ܡܘܗܒܬܐ	ܡܵܘܗܲܒ݂ܬ݂ܵܐ	noun:f	gift	A gift, present, grant.	syr:jennings:01251	
+ܡܘܫܐ	ܡܘܼܫܹܐ	proper	Moses	Moses, prophet and lawgiver of Israel.		
+ܡܘܬܐ	ܡܵܘܬܵܐ	noun:m	death	Death.	syr:jennings:01272	
+ܡܚܕܐ	ܡܸܚܕ݂ܵܐ	adv	immediately, at once	Immediately, forthwith, straightway, at once.		syr:ps:05181
+ܡܚܫܒܬܐ	ܡܲܚܫܲܒ݂ܬ݂ܵܐ	noun:f	thought, reasoning	A thought, reasoning, purpose, intention, device.		
+ܡܛܠ	ܡܸܛܠ	prep	because of, for	Preposition/conjunction: because of, on account of, for the sake of, concerning.		
+ܡܝܐ	ܡܲܝܵܐ	noun:m	water	Water (plural in form).	syr:jennings:01310	
+ܡܝܬ	ܡܝܼܬ݂	verb	die	To die; pass. adj. ܡܝܼܬ݂ܵܐ: dead.	syr:jennings:01319	
+ܡܝܬܐ	ܡܝܼܬ݂ܵܐ	adj	dead	Dead, deceased.	syr:jennings:01319	
+ܡܟܝܠ	ܡܸܟܹ݁ܝܠ	adv	now, henceforth	Henceforth, now, therefore, from this time on.		syr:ps:05454
+ܡܠܐ	ܡܠܵܐ	verb	fill, be full	To be full, fill, fulfill, complete; Ethpeel: be fulfilled.	syr:jennings:01338	
+ܡܠܐܟܐ	ܡܲܠܲܐܟ݂ܵܐ	noun:m	angel, messenger	An angel, messenger.		syr:ps:05544
+ܡܠܟܐ	ܡܲܠܟܵܐ	noun:m	king	A king, sovereign, ruler.		syr:ps:05623
+ܡܠܟܘܬܐ	ܡܲܠܟ݁ܘܼܬ݂ܵܐ	noun:f	kingdom, reign	Kingdom, reign, sovereignty, dominion.	syr:jennings:01360	
+ܡܠܠ	ܡܲܠܸܠ	verb	speak, talk	Pael verb: to speak, talk, utter, converse.		syr:ps:05634
+ܡܠܬܐ	ܡܸܠܬ݂ܵܐ	noun:f	word, saying	A word, saying, speech, logos, matter (pl. ܡܸܠܹ̈ܐ).	syr:jennings:01340	
+ܡܡܠܠܐ	ܡܲܡܠܠܵܐ	noun:m	speech, word	Speech, discourse, language, talk.	syr:jennings:01368	
+ܡܢ	ܡ̣ܢ	prep	from, out of	From, out of, of, than, since, by.		
+ܡܢ	ܡܲܢ	interrog	who?	Interrogative and indefinite pronoun: who? whoever.		
+ܡܢܐ	ܡܵܢܵܐ	interrog	what? why?	Interrogative pronoun: what? why?		
+ܡܢܘ	ܡܲܢܘܼ	interrog	who is?	Contraction of ܡܲܢ ܗܘܼ: who is? who?		
+ܡܢܬܐ	ܡܢܵܬ݂ܵܐ	noun:f	portion, part	A part, portion, share, lot, way (pl. ܡܢܵܘܵ̈ܬ݂ܵܐ / ܡܢܵܘܵ̈ܢ).	syr:jennings:01386	
+ܡܥܡܘܕܝܬܐ	ܡܲܥܡܘܿܕ݂ܝܼܬ݂ܵܐ	noun:f	baptism	Baptism, washing.		
+ܡܪܐ	ܡܵܪܵܐ	noun:m	lord, master	Lord, master, owner (with suffixes: ܡܵܪܲܢ our Lord, ܡܵܪܝ my Lord).	syr:jennings:01452	
+ܡܪܝܐ	ܡܵܪܝܵܐ	noun:m	Lord	The Lord (divine title for God and Christ).	syr:jennings:01452	
+ܡܪܝܡ	ܡܲܪܝܲܡ	proper	Mary	Mary (mother of Jesus, Magdalene, or of Bethany).	syr:jennings:01476	
+ܡܫܝܚܐ	ܡܫܝܼܚܵܐ	noun:m	Christ, Messiah	The Anointed One, Messiah, Christ.	syr:jennings:01496	
+ܡܫܡܫܢܐ	ܡܫܲܡܫܵܢܵܐ	noun:m	servant, deacon	A servant, minister, attendant, deacon.		syr:ps:06594
+ܡܬܠܐ	ܡܲܬ݂ܠܵܐ	noun:m	parable, proverb	A parable, proverb, similitude.	syr:jennings:01540	
+ܢܒܐ	ܐܸܬ݂ܢܲܒ݁ܝܼ	verb	prophesy	Ethpaal verb: to prophesy, speak by inspiration.	syr:jennings:01551	
+ܢܒܝܐ	ܢܒ݂ܝܼܵܐ	noun:m	prophet	A prophet.		
+ܢܓܝܪܐ	ܢܲܓܝܼܪܵܐ	adj	long, patient	Long, enduring (with ܪܘܼܚܵܐ: longsuffering, patient).		
+ܢܘܗܪܐ	ܢܘܼܗܪܵܐ	noun:m	light	Light, brightness, illumination.		syr:ps:07275
+ܢܘܪܐ	ܢܘܼܪܵܐ	noun:f	fire	Fire, flame.		
+ܢܚܬ	ܢܚܸܬ݂	verb	go down, descend	To go down, come down, descend; Aphel: bring down.	syr:jennings:01585	
+ܢܛܪ	ܢܛܲܪ	verb	keep, guard	To keep, guard, preserve, observe, watch.	syr:jennings:01589	
+ܢܝܩܕܡܘܣ	ܢܝܼܩܵܕܹܡܘܿܣ	proper	Nicodemus	Nicodemus, Pharisee and member of the Sanhedrin.		
+ܢܡܘܣܐ	ܢܵܡܘܿܣܵܐ	noun:m	law	Law, the Mosaic Law, custom (Greek νόμος).	syr:jennings:01607	
+ܢܣܒ	ܢܣܲܒ݂	verb	take, receive	To take, receive, accept, marry.	syr:jennings:01610	
+ܢܦܠ	ܢܦܲܠ	verb	fall	To fall, fall down, collapse, happen.	syr:jennings:01622	
+ܢܦܩ	ܢܦܲܩ	verb	go out, depart	To go out, come forth, depart; Aphel ܐܲܦܸܩ: bring out, cast out.	syr:jennings:01623	syr:ps:07543
+ܢܦܫܐ	ܢܲܦ݂ܫܵܐ	noun:f	soul, life, self	Soul, life, living being, self.		syr:ps:07549
+ܢܨܪܝܐ	ܢܵܨܪܵܝܵܐ	adj	Nazarene	Nazarene, of Nazareth.		
+ܢܨܪܬ	ܢܵܨܪܲܬ݂	proper	Nazareth	Nazareth, town in Galilee.		
+ܣܒܪ	ܣܒܲܪ	verb	think, hope, preach	Peal: to think, suppose, hope; Pael ܣܲܒܲܪ: preach good news, announce.		syr:ps:07737
+ܣܒܪܐ	ܣܲܒ݂ܪܵܐ	noun:m	hope, expectation	Hope, expectation, confidence.	syr:jennings:01661	
+ܣܒܪܬܐ	ܣܒܲܪܬ݂ܵܐ	noun:f	gospel, good news	Good news, glad tidings, the Gospel.	syr:jennings:01662	
+ܣܓܕ	ܣܓܸܕ݂	verb	worship, bow down	To bow down, prostrate oneself, worship.		
+ܣܓܝ	ܣܲܓ݁ܝܼ	adv	much, very	Much, greatly, very, exceedingly.		
+ܣܓܝܐܐ	ܣܲܓ݁ܝܼܵܐܐ	adj	many, much	Many, numerous, much, great, abundant.	syr:jennings:01667	
+ܣܗܕ	ܣܗܸܕ݂	verb	testify, witness	Peal/Aphel: to witness, testify, bear witness.		syr:ps:07781
+ܣܗܕܘܬܐ	ܣܵܗܕ݁ܘܼܬ݂ܵܐ	noun:f	testimony, witness	Testimony, witness, evidence.		syr:ps:07784
+ܣܛܢܐ	ܣܵܛܵܢܵܐ	proper	Satan	Satan, the adversary.		
+ܣܝܒܪ	ܣܲܝܒ݁ܲܪ	verb	endure, bear	Quadriliteral verb: to endure, bear patiently, sustain.		
+ܣܝܡ	ܣܵܡ	verb	put, set, place	Hollow verb ܣܵܡ: to put, place, set, lay, appoint.	syr:jennings:01692	
+ܣܟܠ	ܐܸܣܬܲܟܲܠ	verb	understand, perceive	Ethpaal ܐܸܣܬܲܟܲܠ: to understand, perceive, consider, discern.	syr:jennings:01729	
+ܣܟܪܝܘܛܐ	ܣܟܲܪܝܘܿܛܵܐ	proper	Iscariot	Iscariot, surname of Judas.		
+ܣܠܩ	ܣܠܸܩ	verb	go up, ascend	To go up, ascend, rise; Aphel ܐܲܣܸܩ: bring up, offer up.		syr:ps:08191
+ܣܡ	ܣܵܡ	verb	put, set, place	To put, place, set, lay, appoint.	syr:jennings:01692	
+ܣܥܪ	ܣܥܲܪ	verb	do, visit, accomplish	To visit, do, perform, accomplish.		
+ܣܦܪܐ	ܣܵܦ݂ܪܵܐ	noun:m	scribe, scholar	A scribe, scholar, teacher of the law.	syr:jennings:01778	
+ܥܒܕ	ܥܒܲܕ݂	verb	do, make	To do, make, perform, work, act.		
+ܥܒܕܐ	ܥܲܒ݂ܕܵܐ	noun:m	servant, slave	A servant, slave, bondservant.		
+ܥܒܕܐ	ܥܒ݂ܵܕ݂ܵܐ	noun:m	work, deed	A deed, work, action, matter.		syr:ps:08595
+ܥܒܕܘܬܐ	ܥܲܒ݂ܕ݁ܘܼܬ݂ܵܐ	noun:f	slavery, bondage	Servitude, slavery, bondage.		syr:ps:08597
+ܥܒܪ	ܥܒܲܪ	verb	pass, cross over	To pass by, pass away, cross over, transgress.		
+ܥܕܟܝܠ	ܥܕܲܟܹ݁ܝܠ	adv	still, yet	Still, yet, until now (with ܠܐ: not yet).		
+ܥܕܡܐ	ܥܕܲܡܵܐ	prep	until, as far as	Until, up to, as far as, even to.		syr:ps:08665
+ܥܕܥܕܐ	ܥܲܕ݂ܥܹܕ݂ܵܐ	noun:m	feast, festival	A feast, religious festival.		
+ܥܕܬܐ	ܥܹܕܬܵܐ	noun:f	church, assembly	Church, congregation, assembly.		syr:ps:08678
+ܥܘܬܪܐ	ܥܘܼܬ݂ܪܵܐ	noun:m	riches, wealth	Riches, wealth, abundance.		syr:ps:08810
+ܥܝܢܐ	ܥܲܝܢܵܐ	noun:f	eye, spring	The eye; spring of water.	syr:jennings:01881	syr:ps:08870
+ܥܠ	ܥܲܠ	prep	upon, on, about	Upon, on, over, above, against, concerning, about.	syr:jennings:01893	syr:ps:08890
+ܥܠ	ܥܲܠ	verb	enter, go in	Geminate verb ܥܠܠ: to enter, go in, come in.		syr:ps:08889
+ܥܠܡܐ	ܥܵܠܡܵܐ	noun:m	world, age, eternity	World, age, era, eternity (ܠܥܠܡ: forever).	syr:jennings:01897	syr:ps:08925
+ܥܠܬܐ	ܥܸܠܬ݂ܵܐ	noun:f	cause, reason	Cause, reason, pretext, accusation, occasion.		
+ܥܡ	ܥܲܡ	prep	with	With, together with, alongside.		syr:ps:08950
+ܥܡܐ	ܥܲܡܵܐ	noun:m	people, nation	A people, nation, crowd (pl. ܥܲܡ̈ܡܹܐ: Gentiles, nations).	syr:jennings:01900	
+ܥܡܕ	ܥܡܲܕ݂	verb	be baptized	To be baptized, immerse; Aphel ܐܲܥܡܸܕ݂: to baptize.		syr:ps:08954
+ܥܡܡܐ	ܥܲܡ̈ܡܹܐ	noun:m	nations, Gentiles	Peoples, nations, the Gentiles (plural of ܥܲܡܵܐ).		
+ܥܢܐ	ܥܢܵܐ	verb	answer, reply	To answer, reply, respond.	syr:jennings:01919	
+ܥܬܝܕ	ܥܬ݂ܝܼܕ݂	adj	ready, about to	Ready, prepared, about to, destined, future.		syr:ps:09249
+ܦܐܪܐ	ܦܹܐܪܵܐ	noun:m	fruit	Fruit, produce, result.		syr:ps:09311
+ܦܓܪܐ	ܦܲܓ݂ܪܵܐ	noun:m	body	The body, physical body.	syr:jennings:01970	
+ܦܘܠܘܣ	ܦܵܘܠܘܿܣ	proper	Paul	Paul, the apostle to the Gentiles.		
+ܦܘܡܐ	ܦܘܼܡܵܐ	noun:m	mouth	Mouth, opening, speech.		
+ܦܘܩܕܢܐ	ܦܘܼܩܕܵܢܵܐ	noun:m	commandment, order	A commandment, command, precept, decree.		syr:ps:09508
+ܦܛܪܘܣ	ܦܸܛܪܘܿܣ	proper	Peter	Peter, the apostle (Greek Πέτρος).		
+ܦܝܠܛܘܣ	ܦܝܼܠܵܛܘܿܣ	proper	Pilate	Pontius Pilate, Roman prefect of Judea.	syr:jennings:02016	
+ܦܠܚ	ܦܠܲܚ	verb	work, serve, till	To work, labor, serve, cultivate.	syr:jennings:02039	
+ܦܢܛܩܘܣܛܐ	ܦܲܢܛܹܩܘܿܣܛܹܐ	proper	Pentecost	The Feast of Pentecost.	syr:jennings:02051	
+ܦܥܠܐ	ܦܵܥܠܵܐ	noun:m	worker, laborer	A laborer, workman, worker.		
+ܦܩܕ	ܦܩܲܕ݂	verb	command, order	To command, charge, enjoin, visit, appoint.		syr:ps:09921
+ܦܪܘܩܐ	ܦܵܪܘܿܩܵܐ	noun:m	Savior, deliverer	Savior, deliverer, redeemer.	syr:jennings:02075	syr:ps:10028
+ܦܪܝܫܐ	ܦܪܝܼܫܵܐ	noun:m	Pharisee	A Pharisee; also passive part.: separated, set apart.		syr:ps:10072
+ܦܪܨܘܦܐ	ܦܲܪܨܘܿܦܵܐ	noun:m	face, person	Face, countenance, person, presence (Greek πρόσωπον).		
+ܦܪܩ	ܦܪܲܩ	verb	save, redeem	To save, rescue, deliver, depart.		syr:ps:10160
+ܦܪܫ	ܦܪܲܫ	verb	separate, distinguish	To separate, set apart, divide, distinguish.		syr:ps:10179
+ܦܬܚ	ܦܬ݂ܲܚ	verb	open	To open; Ethpeel: be opened.	syr:jennings:02115	
+ܨܒܐ	ܨܒ݂ܵܐ	verb	will, desire, wish	To will, wish, desire, be willing, delight in.		syr:ps:10292
+ܨܒܝܢܐ	ܨܸܒ݂ܝܵܢܵܐ	noun:m	will, desire	Will, pleasure, purpose, desire, good will.		
+ܨܠܐ	ܨܲܠܝܼ	verb	pray	Pael verb: to pray, entreat, make supplication.		
+ܩܒܠ	ܩܲܒܸ݁ܠ	verb	receive, accept	Pael verb: to receive, accept, welcome, endure.		
+ܩܕܝܡ	ܩܕ݂ܝܼܡ	adv	formerly, of old	Formerly, of old, beforehand (ܡܢ ܩܕܝܡ: from of old).		syr:ps:10534
+ܩܕܝܫܐ	ܩܲܕ݁ܝܼܫܵܐ	adj	holy, saint	Holy, sacred; pl.: the saints, holy ones.	syr:jennings:02292	
+ܩܕܡ	ܩܕ݂ܵܡ	prep	before, in front of	Before, in the presence of, in front of.		syr:ps:10541
+ܩܕܡ	ܩܲܕܸܡ	verb	precede, anticipate	Peal/Pael: to go before, precede, anticipate.	syr:jennings:02168	
+ܩܕܡܝܐ	ܩܲܕ݂ܡܵܝܵܐ	adj	first, former	First, foremost, former.		syr:ps:10547
+ܩܘܕܫܐ	ܩܘܼܕ݂ܫܵܐ	noun:m	holiness, sanctuary	Holiness, sanctity, holy place (ܪܘܚܐ ܕܩܘܕܫܐ: Holy Spirit).		syr:ps:10599
+ܩܘܡ	ܩܵܡ	verb	stand, rise	Hollow verb ܩܵܡ: to rise, stand, arise; Aphel ܐܲܩܝܼܡ: raise up, establish.	syr:jennings:02154	
+ܩܛܠ	ܩܛܲܠ	verb	kill, slay	To kill, slay, put to death.		
+ܩܝܡ	ܩܵܐܹܡ	verb	stand, rise	Active participle of ܩܘܡ: standing, enduring, alive.	syr:jennings:02154	syr:ps:10913
+ܩܠܐ	ܩܵܠܵܐ	noun:m	voice, sound	A voice, sound, cry.	syr:jennings:02238	
+ܩܠܝܠ	ܩܲܠܝܼܠ	adj	little, few, brief	Little, small, few, a short time, quickly.	syr:jennings:02241	
+ܩܡ	ܩܵܡ	verb	stand, arise	Hollow verb: to rise, stand up, arise; Aphel: raise up.		
+ܩܥܐ	ܩܥܵܐ	verb	cry out, shout	To cry aloud, shout, call out.	syr:jennings:02261	
+ܩܪܐ	ܩܪܵܐ	verb	call, read	To call, summon, name, invoke, read aloud.		syr:ps:11206
+ܩܪܒ	ܩܪܸܒ݂	verb	draw near, approach	To draw near, approach; Pael: bring near, offer.	syr:jennings:02272	syr:ps:11211
+ܩܪܨܐ	ܩܲܪܨܵܐ	noun:m	accusation, slander	Accusation, calumny, slander (with ܐܟܠ: accuse, slander).		
+ܩܫܝܫܐ	ܩܲܫܝܼܫܵܐ	noun:m	elder, presbyter	An elder, presbyter, older man.		
+ܪܒ	ܪܲܒ	adj	great, chief	Construct/absolute of ܪܲܒܵܐ: great, chief, master.		syr:ps:11470
+ܪܒܐ	ܪܲܒܵܐ	adj	great, large	Great, large, mighty, chief, loud (f. ܪܲܒ݁ܬ݂ܵܐ).		syr:ps:11470
+ܪܒܐ	ܪܒ݂ܵܐ	verb	grow, increase	To grow, grow up, increase; Pael: bring up, rear.		syr:ps:11474
+ܪܒܟܗܢܐ	ܪܲܒ݁ܟܵܗܢܹ̈ܐ	noun:m	chief priest	Chief priest, high priest.		
+ܪܒܟܘܡܪܐ	ܪܲܒ݁ܟ݁ܘܼܡܪܹ̈ܐ	noun:m	high priest	High priest, chief priest.		
+ܪܓܝܓܬܐ	ܪܓ݂ܝܼܓ݂ܬ݂ܵܐ	noun:f	desire, lust	Desire, longing, lust, coveting.		
+ܪܓܠܐ	ܪܸܓ݂ܠܵܐ	noun:f	foot	The foot, leg.		
+ܪܕܦ	ܪܕܲܦ	verb	persecute, pursue	To pursue, chase, persecute, drive out.		
+ܪܘܚܐ	ܪܘܼܚܵܐ	noun:f	spirit, wind	Spirit, breath, wind; the Holy Spirit.	syr:jennings:02331	syr:ps:11604
+ܪܚܡ	ܪܚܸܡ	verb	love, have mercy	To love, delight in; Ethpaal: have mercy, show compassion.		syr:ps:11714
+ܪܡܐ	ܪܡܵܐ	verb	cast, put, throw	To cast, throw, put, lay; Aphel ܐܲܪܡܝܼ: cast, pour, lay upon.		syr:ps:11793
+ܪܫܐ	ܪܹܫܵܐ	noun:m	head, beginning	Head, chief, top, beginning, sum.	syr:jennings:02366	
+ܪܫܝܬܐ	ܪܹܫܝܼܬ݂ܵܐ	noun:f	beginning, firstfruits	Beginning, origin, firstfruits (ܒܪܹܫܝܼܬ݂: in the beginning).		syr:ps:11924
+ܫܐܠ	ܫܐܸܠ	verb	ask, request	To ask, inquire, request, entreat, borrow.	syr:jennings:02409	syr:ps:11975
+ܫܒܗܪ	ܐܸܫܬܲܒ݂ܗܲܪ	verb	boast, glory	Eshtaphal verb: to boast, glory, vaunt oneself.		syr:ps:12000
+ܫܒܚ	ܫܲܒܲܚ	verb	praise, glorify	Pael verb: to praise, glorify, extol; Ethpaal: be glorified.		
+ܫܒܥܐ	ܫܲܒ݂ܥܵܐ	num	seven	Seven.		syr:ps:12035
+ܫܒܩ	ܫܒܲܩ	verb	leave, forgive	To leave, forsake, let go, permit, forgive, remit.		
+ܫܒܬܐ	ܫܲܒ݁ܬ݂ܵܐ	noun:f	Sabbath, week	The Sabbath day; a week.		syr:ps:12062
+ܫܓܫ	ܫܓܲܫ	verb	trouble, disturb	To trouble, disturb, agitate; Ethpeel: be troubled, boisterous.		
+ܫܕܪ	ܫܲܕܲܪ	verb	send	Pael verb: to send, dispatch, commission.		syr:ps:12100
+ܫܘܐ	ܫܘܵܐ	verb	be worthy, equal	To be worthy, sufficient, equal, fit; Aphel: make worthy.	syr:jennings:02434	
+ܫܘܒܗܪܐ	ܫܘܼܒ݂ܗܵܪܵܐ	noun:m	boasting, glory	Boasting, pride, ground of glorying.		
+ܫܘܒܚܐ	ܫܘܼܒ݂ܚܵܐ	noun:m	glory, praise	Glory, praise, splendor, honor.	syr:jennings:02437	
+ܫܘܠܛܢܐ	ܫܘܼܠܛܵܢܵܐ	noun:m	authority, power	Authority, power, rule, jurisdiction, dominion.		syr:ps:12211
+ܫܟܚ	ܐܸܫܟܲܚ	verb	find, be able	Aphel ܐܸܫܟܲܚ: to find, discover, be able, can.	syr:jennings:02498	
+ܫܠܝܚܐ	ܫܠܝܼܚܵܐ	noun:m	apostle, envoy	An apostle, messenger, envoy.		syr:ps:12538
+ܫܠܡ	ܫܠܸܡ	verb	complete, agree, deliver	Peal: to be complete, agree, end; Aphel ܐܲܫܠܸܡ: deliver up, betray.	syr:jennings:02518	
+ܫܠܡܐ	ܫܠܵܡܵܐ	noun:m	peace, greeting	Peace, welfare, greeting, salutation.	syr:jennings:02521	
+ܫܠܡܐ	ܫܲܠܡܵܐ	adj	whole, complete	Whole, entire, complete, sound, perfect.	syr:jennings:02520	
+ܫܡܐ	ܫܡܵܐ	noun:m	name	A name, title, renown (pl. ܫܡܵܗܹ̈ܐ).	syr:jennings:02525	
+ܫܡܗ	ܫܲܡܲܗ	verb	name, call	Pael verb: to name, call, designate.	syr:jennings:02526	
+ܫܡܝܐ	ܫܡܲܝܵܐ	noun:m	heaven, sky	Heaven, the heavens, sky.		syr:ps:12586
+ܫܡܥ	ܫܡܲܥ	verb	hear, listen, obey	To hear, listen, heed, obey.	syr:jennings:02535	
+ܫܡܥܘܢ	ܫܸܡܥܘܿܢ	proper	Simon, Simeon	Simon (Peter, or others); Simeon.	syr:jennings:02537	
+ܫܡܫ	ܫܲܡܸܫ	verb	serve, minister	Pael verb: to serve, minister, attend upon, officiate.		
+ܫܢܬܐ	ܫܲܢ̄ܬܵܐ	noun:f	year	A year (pl. ܫܢܝܼ̈ܢ / ܫܢܲܝ̈ܵܐ).		syr:ps:12616
+ܫܥܬܐ	ܫܵܥܬ݂ܵܐ	noun:f	hour, moment	An hour, moment, time.	syr:jennings:02547	
+ܫܦܝܪ	ܫܲܦ݁ܝܼܪ	adj	good, fair, well	Fair, beautiful, good, noble, well.		syr:ps:12714
+ܫܩܠ	ܫܩܲܠ	verb	take up, carry	To lift up, take up, carry, bear, remove.		syr:ps:12760
+ܫܪܐ	ܫܪܵܐ	verb	loose, dwell, begin	Peal: to loose, untie, dismiss, dwell; Pael ܫܲܪܝܼ: to begin.	syr:jennings:02560	
+ܫܪܝܪܐ	ܫܲܪܝܼܪܵܐ	adj	true, steadfast	True, firm, steadfast, faithful, certain.		syr:ps:12846
+ܫܪܪܐ	ܫܪܵܪܵܐ	noun:m	truth, certainty	Truth, faithfulness, certainty, reality.	syr:jennings:02571	
+ܬܘܒ	ܬܘܼܒ݂	adv	again, also	Again, once more, further, also, still.		syr:ps:13042
+ܬܘܒ	ܬܵܒ݂	verb	repent, return	Hollow verb: to turn back, return, repent.	syr:jennings:02604	
+ܬܚܝܬ	ܬܚܹܝܬ݂	prep	under, beneath	Under, beneath, below.	syr:jennings:02636	
+ܬܚܦܝܬܐ	ܬܲܚܦܝܼܬ݂ܵܐ	noun:f	veil, covering	A veil, covering, cloak.		
+ܬܠܡܝܕܐ	ܬܲܠܡܝܼܕ݂ܵܐ	noun:m	disciple	A disciple, learner, follower.	syr:jennings:02653	
+ܬܠܬ	ܬܠܵܬ݂	num	three	Three (m. ܬܠܵܬ݂ܵܐ, f. ܬܠܵܬ݂).		syr:ps:13242
+ܬܡܢ	ܬܲܡܵܢ	adv	there	There, in that place, yonder.		syr:ps:13266
+ܬܪܝܢ	ܬܪܹܝܢ	num	two	Two (m. ܬܪܹܝܢ, f. ܬܲܪܬܹܝܢ).	syr:jennings:02679	
+ܬܪܢܓܠܐ	ܬܲܪܢܵܓ݂ܠܵܐ	noun:m	rooster, cock	A rooster, cock.		
+ܬܪܥܐ	ܬܲܪܥܵܐ	noun:m	door, gate	A door, gate, entrance.	syr:jennings:02684	
+ܬܪܥܝܬܐ	ܬܲܪܥܝܼܬ݂ܵܐ	noun:f	mind, thought	Mind, thought, opinion, understanding.		
+ܬܪܥܣܪ	ܬܪܸܥܣܲܪ	num	twelve	Twelve (m. ܬܪܸܥܣܲܪ, f. ܬܲܪܬܲܥܸܣܪܹ̈ܐ).		syr:ps:13419
+ܬܪܬܥܣܪܐ	ܬܲܪܬܲܥܸܣܪܹ̈ܐ	num	twelve	Twelve (feminine form).		syr:ps:13419
+ܬܪܬܝܢ	ܬܲܪܬܹܝܢ	num	two (f.)	Two (feminine).		syr:ps:12989
+ܬܫܒܘܚܬܐ	ܬܸܫܒ݁ܘܿܚܬܵܐ	noun:f	glory, praise	Glory, praise, honor, hymn of praise.		
+ܬܫܡܫܬܐ	ܬܸܫܡܸܫܬܵܐ	noun:f	service, ministry	Service, ministry, attendance, worship.		syr:ps:13433

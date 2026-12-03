@@ -1,0 +1,52 @@
+# Precision sample: ls, stage exact, seed 20261113 (sample.py). Labels y / n / ? are model-labelled (an AI model, Claude Opus 5.5), not by people.
+entry	headword	pos	cls	gender	gloss	lila	lila_label	lila_pos	lila_infl	lila_gender	lila_lemma	why	label	note
+ls:Clausala	Clausala	proper_noun	n1	f	a river of Illyria	lemma:138498	clausala	proper_noun	n1	f		pos+cls+gender	y	
+ls:Cynosuris	Cўnŏsūris					lemma:4339	cynosuris	proper_noun	n3	f		bare	y	
+ls:Damon	Dāmon	proper_noun	n3	m	A Pythagorean, celebrated on account of the friendship between him and Phintias	lemma:136354	damon	proper_noun	n3	m		pos+cls+gender	y	
+ls:Melantheus	Mĕlanthēus					lemma:140956	melantheus	adjective	n6			bare	y	
+ls:Nasamones	Năsămōnes	proper_noun	n3	m	Hannibal	lemma:15381	nasamones	proper_noun	n3	fm		pos+cls+gender	y	
+ls:Nymphaeum1	Nymphaeum	proper_noun	n2	n	a promontory and seaport in Illyria, on the borders of Macedonia	lemma:16132	nymphaeum	proper_noun	n2n	n		pos+cls+gender+homograph	y	
+ls:Ophion2	Ŏphīon	proper_noun	n3	m	of Pentheus	lemma:16663	ophion	proper_noun	n3	m		pos+cls+gender+homograph	y	
+ls:Opitergium	Ŏpĭtergĭum	proper_noun	n2	n	a city of Italy	lemma:16710	opitergium	proper_noun	n2n	n		pos+cls+gender	y	
+ls:Peripateticus	Pĕrĭpătētĭcus	adjective	a12	m	of	lemma:138577	peripateticus	adjective	n6			pos+cls	y	
+ls:Phalerum	Phălērum	proper_noun	n2	n	the oldest harbor of Athens	lemma:18283	phalerum	proper_noun	n2n	n		pos+cls+gender	y	
+ls:Publicola	Publĭcŏla					lemma:19589	publicola	proper_noun	n1	m		bare	y	
+ls:Tarraco	Tarrăco	adjective	n3	f	a town in Spain	lemma:22886	tarraco	proper_noun	n3	m		pos~proper_noun+cls+gender≠	y	
+ls:Theognis	Thĕognis	proper_noun	n3	m	an ancient Greek poet	lemma:23386	theognis	proper_noun	n3	m		pos+cls+gender	y	
+ls:Verrius1	Verrĭus	adjective	a12			lemma:24910	uerrius	adjective	n6i			pos+cls	y	
+ls:abjuro	ab-jūro	verb	v1		abjured	lemma:86905	abiuro	verb	v1r			pos+cls	y	
+ls:adamantinus	ădămantĭnus	adjective	a12		hard as steel	lemma:87359	adamantinus	adjective	n6			pos+cls	y	
+ls:aduncitas	ăduncĭtas	noun	n3	f	the curvature of a point inwards	lemma:87715	aduncitas	noun	n3	f		pos+cls+gender	y	
+ls:anthropophagus	anthrōpŏphăgus	noun	n2	m	a man-eater	lemma:137001	anthropophagus	noun	n2	m		pos+cls+gender	y	
+ls:botruosus	bō^trŭōsus	adjective	a12		full of clusters	lemma:91809	botruosus	adjective	n6			pos+cls	y	
+ls:canta	canta					lemma:38784	canta	noun	n1	f		bare	?	a bare cross-reference entry; LiLa's canta (noun) cannot be confirmed from either record
+ls:cloaca	clŏāca	noun	n1	f	much ado about nothing	lemma:94537	cloaca	noun	n1	f		pos+cls+gender	y	
+ls:colo2	cōlo	verb	v1		to spread out a fish-net	lemma:94915	colo	verb	v1r			pos+cls+homograph	y	
+ls:cur	cūr	adverb			for what reason, wherefore, why, to what purpose, from what motive	lemma:97300	cur	adverb	i			pos	y	
+ls:dirutio	dīrŭtĭo	noun	n3	f	a destruction	lemma:99582	dirutio	noun	n3	f		pos+cls+gender	y	
+ls:ebriolus	ēbrĭŏlus	adjective	a12		a little intoxicated	lemma:100496	ebriolus	adjective	n6			pos+cls	y	
+ls:fatigatio	fătīgātĭo	noun	n3	f	the wearied	lemma:102994	fatigatio	noun	n3	f		pos+cls+gender	y	
+ls:hystrix	hystrix	noun	n3	f	a porcupine	lemma:105952	hystrix	noun	n3	f		pos+cls+gender	y	
+ls:illibabilis	illībābĭlis	adjective	a3		incapable of diminution	lemma:106237	illibabilis	adjective	n7			pos+cls	y	
+ls:indigitamenta	indĭgĭtāmenta	noun	n2	n	religious books containing the names of the gods and prescribing the mode of wor	lemma:107348	indigitamenta	noun	n2n	n		pos+cls+gender	y	
+ls:inhisco	in-hisco	verb	v3			lemma:107847	inhisco	verb	v3r			pos+cls	y	
+ls:interpateo	inter-pătĕo	verb	v2		to be open between	lemma:108575	interpateo	verb	v2r			pos+cls	y	
+ls:jurandum	jūrandum	noun	n2	n	an oath	lemma:109253	iurandum	noun	n2n	n		pos+cls+gender	y	
+ls:lapio	lăpĭo	verb			to turn into stone, make hard like stone, to petrify, harden	lemma:109910	lapio	verb	v4r			pos	y	
+ls:murmuro	murmŭro	verb	v1		muttered	lemma:113093	murmuro	verb	v1r			pos+cls	y	
+ls:noceo	nŏcĕo	verb	v2		it does no harm	lemma:113754	noceo	verb	v2r			pos+cls	y	
+ls:oniros	ŏnīros	noun	n2	m	the wild poppy	lemma:114982	oniros	noun	n2e	m		pos+cls+gender	y	
+ls:partitudo	partĭtūdo	noun	n3	f	a bearing	lemma:116119	partitudo	noun	n3	f		pos+cls+gender	y	
+ls:pellicio	pellĭcĭo	verb	v3		have brought over to your side	lemma:116443	pellicio	verb	v4r			pos+cls v3≠v4	y	
+ls:peplis	peplis	noun	n3	f	the name of two plants	lemma:116562	peplis	noun	n3e	f		pos+cls+gender	y	
+ls:pernicialis	pernĭcĭālis	adjective	a3		destructive	lemma:117117	pernicialis	adjective	n7			pos+cls	y	
+ls:putus1	pŭtus	adjective	a12		pure and clear	lemma:120627	putus	adjective	n6			pos+cls+homograph	y	
+ls:racemarius	răcēmārĭus	adjective	a12		that bear nothing but stalks	lemma:121369	racemarius	adjective	n6i			pos+cls	y	
+ls:regno	regno	verb	v1		to lord it	lemma:122541	regno	verb	v1r			pos+cls	y	
+ls:rhectae	† rhēctae	noun	n1	m	a kind of earthquake	lemma:122025	rhectae	noun	n1e	m		pos+cls+gender	y	
+ls:sedecies	sē-dĕcĭes	numeral			sixteen times	lemma:123999	sedecies	adverb	i			pos~adverb	y	
+ls:sericatus	sērĭcātus	adjective	a12		clothed in Seric stuffs	lemma:124478	sericatus	adjective	n6			pos+cls	y	
+ls:surrancidus	sur-rancĭdus	adjective	a12		somewhat rank	lemma:138025	surrancidus	adjective	n6			pos+cls	y	
+ls:traditus2	trādĭtus	noun	n4	m	a tradition	lemma:129419	traditus	noun	n4	m		pos+cls+gender+homograph	y	
+ls:tudicula	tŭdĭcŭla	noun	n1	f	a small machine for bruising olives	lemma:129184	tudicula	noun	n1	f		pos+cls+gender	y	
+ls:undevicesimus	undēvīcēsĭmus	adjective	a12		the nineteenth	lemma:130631	undeuicensimus	adjective	n6			pos+cls	y	

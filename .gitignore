@@ -1,0 +1,49 @@
+# Build & runtime data directories (never commit raw scans, models, or binaries)
+.data/
+dist/
+build/
+
+# Binary & large archive artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.xz
+*.pdf
+*.zip
+*.safetensors
+*.mlmodel
+*.traineddata
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.zst
+*.bin
+*.pt
+*.pth
+*.onnx
+*.jp2
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets, local env, OS files
+.env
+.env.*
+keyring_pass.cfg
+.DS_Store
+Thumbs.db
