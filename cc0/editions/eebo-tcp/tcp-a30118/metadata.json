@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30118",
+  "title": "The acceptable sacrifice, or, The excellency of a broken heart shewing the nature, signs and proper effects of a contrite spirit / being the last works of that eminent preacher and faithful minister of Jesus Christ, Mr. John Bunyan of Bedford ; with a preface ... by a eminent minister of the Gospel in London.",
+  "author": "Bunyan, John, 1628-1688.",
+  "author_short": "Bunyan, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1688,
+  "date_end": 1688,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30118 (1689)",
+  "translator": null,
+  "pub_year": 1689,
+  "author_death_year": 1688,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30118/master/A30118.xml",
+  "records": 494,
+  "death_year": 1688
+}

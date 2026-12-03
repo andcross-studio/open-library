@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a39660",
+  "title": "Englands duty under the present gospel liberty from Revel. III, vers. 20 : wherein is opened the admirable condescension and patience of Christ in waiting upon trifling and obstinate sinners, the wretched state of the unconverted, the nature of evangelical faith ..., the riches of free grace in the offers of Christ ..., the invaluable priviledges of union and communion granted to all who receive him ... / by John Flavell ...",
+  "author": "Flavel, John, 1630?-1691.",
+  "author_short": "Flavel, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1689,
+  "date_end": 1689,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A39660 (1689)",
+  "translator": null,
+  "pub_year": 1689,
+  "author_death_year": 1691,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A39660/master/A39660.xml",
+  "records": 1078,
+  "death_year": 1691
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a59663",
+  "title": "The first principles of the oracles of God collected by Thomas Shephard ...",
+  "author": "Shepard, Thomas, 1605-1649.",
+  "author_short": "Shepard, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1649,
+  "date_end": 1649,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A59663 (1655)",
+  "translator": null,
+  "pub_year": 1655,
+  "author_death_year": 1649,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A59663/master/A59663.xml",
+  "records": 335,
+  "death_year": 1649
+}

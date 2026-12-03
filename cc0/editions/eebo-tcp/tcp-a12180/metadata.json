@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a12180",
+  "title": "Christs exaltation purchast by humiliation Wherein you may see mercy and misery meete together. Very vsefull I. For instructing the ignorant. II. For comforting the weake. III. For confirming the strong. By R. Sibbs D.D. and preacher of Grayes-Inne, London. Published by T.G. and P.N.",
+  "author": "Sibbes, Richard, 1577-1635.",
+  "author_short": "Sibbes, Richard",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1635,
+  "date_end": 1635,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A12180 (1639)",
+  "translator": null,
+  "pub_year": 1639,
+  "author_death_year": 1635,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A12180/master/A12180.xml",
+  "records": 173,
+  "death_year": 1635
+}

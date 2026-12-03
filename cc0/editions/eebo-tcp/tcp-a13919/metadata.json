@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a13919",
+  "title": "A goodly treatise of faith, hope, and charite necessary for all Christe[n] me[n] to know and to exercyse themselues therein tra[n]slated into englyshe; Profitelic en troostelic boexken. English.",
+  "author": "Coverdale, Miles, 1488-1568.",
+  "author_short": "Coverdale, Miles",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1537,
+  "date_end": 1537,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A13919 (1537)",
+  "translator": null,
+  "pub_year": 1537,
+  "author_death_year": 1568,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A13919/master/A13919.xml",
+  "records": 371,
+  "death_year": 1568
+}

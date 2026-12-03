@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a35812",
+  "title": "Devotions for the helpe and assistance of all Christian people in all occasions and necessities.",
+  "author": "Taylor, Jeremy, 1613-1667.",
+  "author_short": "Taylor, Jeremy",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1644,
+  "date_end": 1644,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A35812 (1644)",
+  "translator": null,
+  "pub_year": 1644,
+  "author_death_year": 1667,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A35812/master/A35812.xml",
+  "records": 181,
+  "death_year": 1667
+}

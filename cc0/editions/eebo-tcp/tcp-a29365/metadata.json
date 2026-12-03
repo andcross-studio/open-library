@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a29365",
+  "title": "Babylons downfall a sermon lately preached at Westminster before sundry of the honourable House of Commons / by William Bridge ...",
+  "author": "Bridge, William, 1600?-1670.",
+  "author_short": "Bridge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1641,
+  "date_end": 1641,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A29365 (1641)",
+  "translator": null,
+  "pub_year": 1641,
+  "author_death_year": 1670,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A29365/master/A29365.xml",
+  "records": 120,
+  "death_year": 1670
+}

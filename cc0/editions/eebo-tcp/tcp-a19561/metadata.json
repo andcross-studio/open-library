@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19561",
+  "title": "All the submyssyons, and recantations of Thomas Cranmer, late Archebyshop of Canterburye truely set forth both in Latyn and Englysh, agreable to the originalles, wrytten and subscribed with his owne hande. Visum [et] examinatum per reuerendum patrem [et] dominum, dominum edmundum episcopum London. Anno, M.D.LVI.",
+  "author": "Cranmer, Thomas, 1489-1556.",
+  "author_short": "Cranmer, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1556,
+  "date_end": 1556,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19561 (1556)",
+  "translator": null,
+  "pub_year": 1556,
+  "author_death_year": 1556,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19561/master/A19561.xml",
+  "records": 25,
+  "death_year": 1556
+}

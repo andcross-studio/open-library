@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a47381",
+  "title": "The articles of the faith of the Church of Christ, or, Congregation meeting at Horsley-down Benjamin Keach, pastor, as asserted this 10th of the 6th month, 1697.",
+  "author": "Keach, Benjamin, 1640-1704.",
+  "author_short": "Keach, Benjamin",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1697,
+  "date_end": 1697,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A47381 (1697)",
+  "translator": null,
+  "pub_year": 1697,
+  "author_death_year": 1704,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A47381/master/A47381.xml",
+  "records": 249,
+  "death_year": 1704
+}

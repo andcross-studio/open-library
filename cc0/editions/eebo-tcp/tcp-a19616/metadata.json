@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19616",
+  "title": "Scala cœli Nineteen sermons concerning prayer. The first sixe guiding to the true doore: the residue teaching how so to knocke thereat that wee may enter. The former part containing a preparation to prayer, the latter an exposition vpon the seuerall petitions of the Lords prayer.",
+  "author": "Andrewes, Lancelot, 1555-1626.",
+  "author_short": "Andrewes, Lancelot",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1611,
+  "date_end": 1611,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19616 (1611)",
+  "translator": null,
+  "pub_year": 1611,
+  "author_death_year": 1626,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19616/master/A19616.xml",
+  "records": 898,
+  "death_year": 1626
+}

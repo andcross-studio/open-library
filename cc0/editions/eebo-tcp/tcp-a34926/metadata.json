@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a34926",
+  "title": "The judgment of Archbishop Cranmer concerning the peoples right to, and discreet use of the H. Scriptures",
+  "author": "Cranmer, Thomas, 1489-1556.",
+  "author_short": "Cranmer, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1556,
+  "date_end": 1556,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A34926 (1689)",
+  "translator": null,
+  "pub_year": 1689,
+  "author_death_year": 1556,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A34926/master/A34926.xml",
+  "records": 9,
+  "death_year": 1556
+}

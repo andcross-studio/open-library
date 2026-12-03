@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a25280",
+  "title": "An analyticall exposition of both the epistles of the Apostle Peter illustrated by doctrines out of every text and applyed by their uses for a further progresse in holinesse / by ... William Ames ...",
+  "author": "Ames, William, 1576-1633.",
+  "author_short": "Ames, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1633,
+  "date_end": 1633,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A25280 (1641)",
+  "translator": null,
+  "pub_year": 1641,
+  "author_death_year": 1633,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A25280/master/A25280.xml",
+  "records": 2489,
+  "death_year": 1633
+}

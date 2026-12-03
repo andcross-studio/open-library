@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a57965",
+  "title": "Christs napkin: or, A sermon preached in Kirkcubright at the Communion, May 12. 1633. By that flower of the Church; famous, famous, Mr. Samuel Rutherfurd. Never before printed",
+  "author": "Rutherford, Samuel, 1600?-1661.",
+  "author_short": "Rutherford, Samuel",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1660,
+  "date_end": 1660,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A57965 (1660)",
+  "translator": null,
+  "pub_year": 1660,
+  "author_death_year": 1661,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A57965/master/A57965.xml",
+  "records": 19,
+  "death_year": 1661
+}

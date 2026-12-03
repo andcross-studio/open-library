@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a88025",
+  "title": "A letter sent to the Right Honourable, the Lord Mayor of the City of London, by Lieutenant Colonel Kiffin, Captain Gosfright, Captain Hewling, and Lieutenant Lomes, touching the seizing of their persons, and searching their houses for arms; and also shewing the forgery and falsehood of a scandalous pamphlet, intituled A manifesto and declaration of the Anabaptists, and other congregational churches, &c. published Febr. 28. 1659.",
+  "author": "Kiffin, William, 1616-1701.",
+  "author_short": "Kiffin, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1660,
+  "date_end": 1660,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A88025 (1660)",
+  "translator": null,
+  "pub_year": 1660,
+  "author_death_year": 1701,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A88025/master/A88025.xml",
+  "records": 12,
+  "death_year": 1701
+}

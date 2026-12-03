@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a26854",
+  "title": "Richard Baxter his account to his dearly beloved, the inhabitants of Kidderminster, of the causes of his being forbidden by the Bishop of Worcester to preach within his diocess with the Bishop of Worcester's letter in answer thereunto : and some short animadversions upon the said bishops letter.; Account to his dearly beloved, the inhabitants of Kidderminster, of the causes of his being forbidden by the Bishop of Worcester to preach within his diocess",
+  "author": "Baxter, Richard, 1615-1691.",
+  "author_short": "Baxter, Richard",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1662,
+  "date_end": 1662,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A26854 (1662)",
+  "translator": null,
+  "pub_year": 1662,
+  "author_death_year": 1691,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A26854/master/A26854.xml",
+  "records": 134,
+  "death_year": 1691
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a20529",
+  "title": "Foure godlie and fruitful sermons two preached at Draiton in Oxford-shire, at a fast, enioyned by authoritie, by occasion of the pestilence then dangerously dispearsed. Likewise two other sermons on the twelfth Psalme. VVhereunto is annexed a briefe tract of zeale. / By I. Dod. R. Cleauer.",
+  "author": "Dod, John, 1549?-1645.",
+  "author_short": "Dod, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1611,
+  "date_end": 1611,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A20529 (1611)",
+  "translator": null,
+  "pub_year": 1611,
+  "author_death_year": 1645,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A20529/master/A20529.xml",
+  "records": 609,
+  "death_year": 1645
+}

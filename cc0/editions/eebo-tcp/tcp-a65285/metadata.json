@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a65285",
+  "title": "A body of practical divinity consisting of above one hundred seventy six sermons on the lesser catechism composed by the reverend assembly of divines at Westminster : with a supplement of some sermons on several texts of Scripture / by Thomas Watson ...",
+  "author": "Watson, Thomas, d. 1686.",
+  "author_short": "Watson, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1686,
+  "date_end": 1686,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A65285 (1692)",
+  "translator": null,
+  "pub_year": 1692,
+  "author_death_year": 1686,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A65285/master/A65285.xml",
+  "records": 4986,
+  "death_year": 1686
+}

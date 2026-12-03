@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a09956",
+  "title": "The deformed forme of a formall profession. Or, The description of a true and false christian either excusing, or accusing him, for his pious, or pretended conversation. Shewing that there is a powerfull godlynes necessary to salvation, and that many have but the forme, but not the power thereof. In handling whereof these three things are plainely and powerfully explained and applyed. what godlines is. what the power of it. what the reasons why some have but the forme thereof. together with the meanes, and marks, both how to attaine, and to try our selves whether we have the power thereof or not. By that late faithfull and worthy minister of Iesus Christ. Iohn Preston. Doctor in divinity, chaplaine in ordinary to his Maiestie, master of Emmanuel Colledge in Cambridge, and sometimes preacher of Lincolnes Inne.",
+  "author": "Preston, John, 1587-1628.",
+  "author_short": "Preston, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1628,
+  "date_end": 1628,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A09956 (1632)",
+  "translator": null,
+  "pub_year": 1632,
+  "author_death_year": 1628,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A09956/master/A09956.xml",
+  "records": 53,
+  "death_year": 1628
+}

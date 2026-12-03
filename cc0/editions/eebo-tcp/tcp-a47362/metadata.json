@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a47362",
+  "title": "Antichrist stormed, or, Mystery Babylon the great whore, and great city, proved to be the present Church of Rome wherein all objections are fully answered : to which is added, the time of the end, or a clear explanation of Scripture prophecies, with the judgment of divers learned men concerning the final ruine of the Romish Church, that it will be in this present age : together with an account of the two witnesses, who they are, with their killing, resurrection & ascention : also an examination and confutation of what Mr. Jurieu hath lately written concerning the effusion of the vials ... : likewise a brief review of D. Tho. Goodwins exposition of the 11th chapter of the Revelations, concerning the witnesses, and of that street in which they should lie slain, proving it to be meant of Great Brittain : and a brief collection of divers strange prophecies, some very antient / by Benj. Keach ... ; to which is annext, a short treatise in two parts : 1. The calculation of Scripture numbers by Scripture only, without the help of humane history, 2. Upon the witnesses, giving light to the whole book.",
+  "author": "Keach, Benjamin, 1640-1704.",
+  "author_short": "Keach, Benjamin",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1689,
+  "date_end": 1689,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A47362 (1689)",
+  "translator": null,
+  "pub_year": 1689,
+  "author_death_year": 1704,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A47362/master/A47362.xml",
+  "records": 594,
+  "death_year": 1704
+}

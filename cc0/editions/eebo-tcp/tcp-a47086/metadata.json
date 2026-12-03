@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a47086",
+  "title": "A trumpet blown in Zion, or, An allarm in God's holy mountain containing an exposition of that metaphorical Scripture, Matth. III, 12 : lately delivered in two sermons ... / by Benjamin Keach ...",
+  "author": "Keach, Benjamin, 1640-1704.",
+  "author_short": "Keach, Benjamin",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1694,
+  "date_end": 1694,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A47086 (1694)",
+  "translator": null,
+  "pub_year": 1694,
+  "author_death_year": 1704,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A47086/master/A47086.xml",
+  "records": 458,
+  "death_year": 1704
+}

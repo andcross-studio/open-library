@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a04474",
+  "title": "A replie vnto M. Hardinges ansvveare by perusinge whereof the discrete, and diligent reader may easily see, the weake, and vnstable groundes of the Romaine religion, whiche of late hath beene accompted Catholique. By Iohn Iewel Bishoppe of Sarisburie.",
+  "author": "Jewel, John, 1522-1571.",
+  "author_short": "Jewel, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1565,
+  "date_end": 1565,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A04474 (1565)",
+  "translator": null,
+  "pub_year": 1565,
+  "author_death_year": 1571,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A04474/master/A04474.xml",
+  "records": 8688,
+  "death_year": 1571
+}

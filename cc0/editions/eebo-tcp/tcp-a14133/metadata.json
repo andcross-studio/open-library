@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14133",
+  "title": "An exposycyon vpon the v.vi.vii. chapters of Mathewe which thre chapters are the keye and the dore of the scrypture, and the restoring agayne of Moses lawe corrupt by ye scrybes and pharyses. And the exposycyon is the restorynge agayne of Chrystes lawe corrupte by the Papystes. Item before the boke, thou hast a prologe very necessary, conteynynge the whole sum of the couenaunt made betwene God and vs, vpon whiche we be baptysed to kepe it. And after thou haste a table that ledeth the by the notes in the margentes, vnto al that is intreated of in the booke.; Exposicion uppon the v.vi.vii. chapters of Mathew.",
+  "author": "Tyndale, William, d. 1536.",
+  "author_short": "Tyndale, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1536,
+  "date_end": 1536,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14133 (1536)",
+  "translator": null,
+  "pub_year": 1536,
+  "author_death_year": 1536,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14133/master/A14133.xml",
+  "records": 505,
+  "death_year": 1536
+}

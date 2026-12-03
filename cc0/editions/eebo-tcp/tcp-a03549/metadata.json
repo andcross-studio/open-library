@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a03549",
+  "title": "The second tome of homilees of such matters as were promised, and intituled in the former part of homilees. Set out by the aucthoritie of the Queenes Maiestie: and to be read in euery parishe church agreeably.; Certain sermons or homilies appointed to be read in churches. Book 2.",
+  "author": "Jewel, John, 1522-1571.",
+  "author_short": "Jewel, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1571,
+  "date_end": 1571,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A03549 (1571)",
+  "translator": null,
+  "pub_year": 1571,
+  "author_death_year": 1571,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A03549/master/A03549.xml",
+  "records": 1276,
+  "death_year": 1571
+}

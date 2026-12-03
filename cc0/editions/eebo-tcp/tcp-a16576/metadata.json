@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a16576",
+  "title": "An exhortacion to the carienge of Chrystes crosse wyth a true and brefe confutacion of false and papisticall doctryne.",
+  "author": "Bradford, John, 1510?-1555.",
+  "author_short": "Bradford, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A16576 (1555)",
+  "translator": null,
+  "pub_year": 1555,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A16576/master/A16576.xml",
+  "records": 450,
+  "death_year": 1555
+}

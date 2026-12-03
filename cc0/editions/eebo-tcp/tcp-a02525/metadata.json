@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a02525",
+  "title": "Contemplations vpon the principall passages of the holy storie. The first volume, in foure bookes by J.H. ...",
+  "author": "Hall, Joseph, 1574-1656.",
+  "author_short": "Hall, Joseph",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1612,
+  "date_end": 1612,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A02525 (1612)",
+  "translator": null,
+  "pub_year": 1612,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A02525/master/A02525.xml",
+  "records": 251,
+  "death_year": 1656
+}

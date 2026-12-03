@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a09965",
+  "title": "Foure godly and learned treatises Intituled, I. A remedy against covetousnesse. II. An elegant and lively description of spirituall death and life. III. The doctrine of selfe-deniall. IV. Vpon the sacrament of the Lords Supper. Delivered in sundry sermons, by that late famous preacher, and worthy instrument of Gods glory, Iohn Preston, Doctor of Divinitie, chaplaine in ordinarie to his Majestie; master of Emanuel Colledge, and sometime preacher of Lincolnes Inne.",
+  "author": "Preston, John, 1587-1628.",
+  "author_short": "Preston, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1628,
+  "date_end": 1628,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A09965 (1633)",
+  "translator": null,
+  "pub_year": 1633,
+  "author_death_year": 1628,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A09965/master/A09965.xml",
+  "records": 1084,
+  "death_year": 1628
+}

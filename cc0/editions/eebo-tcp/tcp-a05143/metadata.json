@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a05143",
+  "title": "27 sermons preached by the ryght Reuerende father in God and constant matir [sic] of Iesus Christe, Maister Hugh Latimer, as well such as in tymes past haue bene printed, as certayne other commyng to our handes of late, whych were yet neuer set forth in print. Faithfully perused [and] allowed accordying to the order appoynted in the Quenes Maiesties iniunctions. 1. Hys sermon Ad clerum. 2. Hys fourth sermon vpon the plough. 3. Hys. 7. sermons before kyng Edward. 4 Hys sermon at Stamforde. 5. Hys last sermon before kyng Edward. 6. Hys. 7. sermons vpon the Lordes prayer. 7. Hys other. 9. sermons vpon certayne Gospels and Epistles; Fruitfull sermons.",
+  "author": "Latimer, Hugh, 1485?-1555.",
+  "author_short": "Latimer, Hugh",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A05143 (1562)",
+  "translator": null,
+  "pub_year": 1562,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A05143/master/A05143.xml",
+  "records": 2705,
+  "death_year": 1555
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14239",
+  "title": "A sermon preached before the Commos-House [sic] of Parliament, in Saint Margarets Church at Westminster, the 18. of February. 1620. By Iames Vssher. Professor of Diuinitie in the Vniuersitie of Dublin, in Ireland; Substance of that which was delivered in a sermon before the Commons House of Parliament, in St. Margarets Church at Westminster, the 18. of February, 1620",
+  "author": "Ussher, James, 1581-1656.",
+  "author_short": "Ussher, James",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1624,
+  "date_end": 1624,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14239 (1624)",
+  "translator": null,
+  "pub_year": 1624,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14239/master/A14239.xml",
+  "records": 207,
+  "death_year": 1656
+}

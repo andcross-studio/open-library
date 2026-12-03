@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a51838",
+  "title": "Christs temptation and transfiguration practically explained and improved in several sermons / by the late Reverend Tho. Manton ...",
+  "author": "Manton, Thomas, 1620-1677.",
+  "author_short": "Manton, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1677,
+  "date_end": 1677,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A51838 (1685)",
+  "translator": null,
+  "pub_year": 1685,
+  "author_death_year": 1677,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A51838/master/A51838.xml",
+  "records": 815,
+  "death_year": 1677
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01980",
+  "title": "A recovery from apostacy Set out in a sermon preached in Stepny Church neere London at the receiving of a penitent renegado into the Church, Octob. 21. 1638. By William Gouge D.D. and min. in Black-Friers London Herein is the history of the surprizall and admirable escape of the said penitent.",
+  "author": "Gouge, William, 1578-1653.",
+  "author_short": "Gouge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1639,
+  "date_end": 1639,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01980 (1639)",
+  "translator": null,
+  "pub_year": 1639,
+  "author_death_year": 1653,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01980/master/A01980.xml",
+  "records": 518,
+  "death_year": 1653
+}

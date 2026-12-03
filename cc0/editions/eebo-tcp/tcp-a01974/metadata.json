@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01974",
+  "title": "Gods three arrovves plague, famine, svvord, in three treatises. I. A plaister for the plague. II. Dearths death. III. The Churches conquest over the sword. By William Gouge Doctor in Divinity, and preacher of Gods Word in Black-Friers, London.",
+  "author": "Gouge, William, 1578-1653.",
+  "author_short": "Gouge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1631,
+  "date_end": 1631,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01974 (1631)",
+  "translator": null,
+  "pub_year": 1631,
+  "author_death_year": 1653,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01974/master/A01974.xml",
+  "records": 4411,
+  "death_year": 1653
+}

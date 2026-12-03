@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a41521",
+  "title": "A discourse of the true nature of the Gospel demonstrating that it is no new law, but a pure doctrine of grace : in answer to the Reverend Mr. Lorimer's Apology / by Tho. Goodwin ...",
+  "author": "Goodwin, Thomas, 1600-1680.",
+  "author_short": "Goodwin, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1680,
+  "date_end": 1680,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A41521 (1695)",
+  "translator": null,
+  "pub_year": 1695,
+  "author_death_year": 1680,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A41521/master/A41521.xml",
+  "records": 291,
+  "death_year": 1680
+}

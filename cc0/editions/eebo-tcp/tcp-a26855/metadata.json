@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a26855",
+  "title": "Additional notes on the life and death of Sir Matthew Hale, the late universally honoured and loved Lord Chief Justice of the Kings Bench written by Richard Baxter at the request of Edward Stephens, Esq. ...",
+  "author": "Baxter, Richard, 1615-1691.",
+  "author_short": "Baxter, Richard",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1682,
+  "date_end": 1682,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A26855 (1682)",
+  "translator": null,
+  "pub_year": 1682,
+  "author_death_year": 1691,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A26855/master/A26855.xml",
+  "records": 54,
+  "death_year": 1691
+}

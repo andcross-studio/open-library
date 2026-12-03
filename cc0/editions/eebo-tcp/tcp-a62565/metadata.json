@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a62565",
+  "title": "The indispensable necessity of the knowledge of the Holy Scripture in order to man's eternal salvation and ignorance therein, the mother of idolatry and superstition asserted in a sermon / preached by John Tillotson ...",
+  "author": "Tillotson, John, 1630-1694.",
+  "author_short": "Tillotson, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1687,
+  "date_end": 1687,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A62565 (1687)",
+  "translator": null,
+  "pub_year": 1687,
+  "author_death_year": 1694,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A62565/master/A62565.xml",
+  "records": 65,
+  "death_year": 1694
+}

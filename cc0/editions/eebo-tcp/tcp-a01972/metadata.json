@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01972",
+  "title": "An exposition on the vvhole fifth chapter of S. Iohns Gospell also notes on other choice places of Scripture, taken by a reuerend diuine, now with God, and found in his study after his death, written with his owne hand ...",
+  "author": "Gouge, William, 1578-1653.",
+  "author_short": "Gouge, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1630,
+  "date_end": 1630,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01972 (1630)",
+  "translator": null,
+  "pub_year": 1630,
+  "author_death_year": 1653,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01972/master/A01972.xml",
+  "records": 2692,
+  "death_year": 1653
+}

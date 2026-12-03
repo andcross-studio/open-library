@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a68658",
+  "title": "A brief declaracion of the Lordes Supper, written by the syngular learned man, and most constaunt martir of Iesus Christ, Nicholas Ridley Bishop of London prisoner in Oxforde, a litel before he suffred deathe for the true testimonie of Christ",
+  "author": "Ridley, Nicholas, 1500?-1555.",
+  "author_short": "Ridley, Nicholas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A68658 (1555)",
+  "translator": null,
+  "pub_year": 1555,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A68658/master/A68658.xml",
+  "records": 127,
+  "death_year": 1555
+}

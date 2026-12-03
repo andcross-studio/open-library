@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19563",
+  "title": "An aunsvvere by the Reuerend Father in God Thomas Archbyshop of Canterbury, primate of all England and metropolitane, vnto a craftie and sophisticall cauillation, deuised by Stephen Gardiner Doctour of Law, late Byshop of Winchester agaynst the true and godly doctrine of the most holy sacrament, of the body and bloud of our sauiour Iesu Christ Wherein is also, as occasion serueth, aunswered such places of the booke of Doct. Richard Smith, as may seeme any thyng worthy the aunsweryng. Here is also the true copy of the booke written, and in open court deliuered, by D. Stephen Gardiner ...; Answer of the Most Reverend Father in God Thomas Archebyshop of Canterburye, primate of all Englande and metropolitane unto a crafty and sophisticall cavillation devised by Stephen Gardiner doctour of law, late byshop of Winchester, agaynst the trewe and godly doctrine of the moste holy sacrament of the body and bloud of our saviour Jesu Christe",
+  "author": "Cranmer, Thomas, 1489-1556.",
+  "author_short": "Cranmer, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1556,
+  "date_end": 1556,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19563 (1580)",
+  "translator": null,
+  "pub_year": 1580,
+  "author_death_year": 1556,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19563/master/A19563.xml",
+  "records": 4000,
+  "death_year": 1556
+}

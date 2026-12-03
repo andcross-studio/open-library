@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a19566",
+  "title": "A confutatio[n] of vnwritte[n] verities both bi the holye scriptures and moste auncient autors, and also probable arguments, and pithy reasons, with plaine aunswers to al (or at the least) to the moste part and strongest argumentes, which the aduersaries of gods truth, either haue, or can bryng forth for the profe and defence of the same vnwritten vanities, verities as they would haue them called: made up by Thomas Cranmer ... translated and set forth, by E.P. The contentes whereof, thou shalte find in the next side folowinge.",
+  "author": "Cranmer, Thomas, 1489-1556.",
+  "author_short": "Cranmer, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1556,
+  "date_end": 1556,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A19566 (1556)",
+  "translator": null,
+  "pub_year": 1556,
+  "author_death_year": 1556,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A19566/master/A19566.xml",
+  "records": 509,
+  "death_year": 1556
+}

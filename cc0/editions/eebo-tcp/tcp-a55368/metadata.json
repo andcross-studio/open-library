@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a55368",
+  "title": "Annotations upon the Holy Bible. Vol. II wherein the sacred text is inserted, and various readings annex'd, together with the parallel scriptures, the more difficult terms in each verse are explained, seeming contradictions reconciled, questions and doubts resolved, and the whole text opened : being a continuation of Mr. Pool's work by certain judicious and learned divines.",
+  "author": "Poole, Matthew, 1624-1679.",
+  "author_short": "Poole, Matthew",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1679,
+  "date_end": 1679,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A55368 (1685)",
+  "translator": null,
+  "pub_year": 1685,
+  "author_death_year": 1679,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A55368/master/A55368.xml",
+  "records": 50225,
+  "death_year": 1679
+}

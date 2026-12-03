@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a44670",
+  "title": "A calm and sober enquiry concerning the possibility of a Trinity in the Godhead in a letter to a person of worth : occasioned by the lately published considerations on the explications of the doctrine of the Trinity by Dr. Wallis, Dr. Sherlock, Dr. S--th, Dr. Cudworth, &c. ...",
+  "author": "Howe, John, 1630-1705.",
+  "author_short": "Howe, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1694,
+  "date_end": 1694,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A44670 (1694)",
+  "translator": null,
+  "pub_year": 1694,
+  "author_death_year": 1705,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A44670/master/A44670.xml",
+  "records": 231,
+  "death_year": 1705
+}

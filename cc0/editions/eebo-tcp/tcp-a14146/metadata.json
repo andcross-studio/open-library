@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14146",
+  "title": "The parable of the wycked mammon Compiled in the yere of our lorde .M.d.xxxvi. W.T.",
+  "author": "Tyndale, William, d. 1536.",
+  "author_short": "Tyndale, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1536,
+  "date_end": 1536,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14146 (1547)",
+  "translator": null,
+  "pub_year": 1547,
+  "author_death_year": 1536,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14146/master/A14146.xml",
+  "records": 301,
+  "death_year": 1536
+}

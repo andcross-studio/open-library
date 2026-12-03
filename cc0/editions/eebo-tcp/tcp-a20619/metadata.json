@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a20619",
+  "title": "An anatomy of the vvorld Wherein, by occasion of the vntimely death of Mistris Elizabeth Drury the frailty and the decay of this whole world is represented.",
+  "author": "Donne, John, 1572-1631.",
+  "author_short": "Donne, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1611,
+  "date_end": 1611,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A20619 (1611)",
+  "translator": null,
+  "pub_year": 1611,
+  "author_death_year": 1631,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A20619/master/A20619.xml",
+  "records": 583,
+  "death_year": 1631
+}

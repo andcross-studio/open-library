@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30567",
+  "title": "The difference between the spots of the godly and of the wicked preached by Mr. Jeremiah Burroughs at Cripple Gate.",
+  "author": "Burroughs, Jeremiah, 1599-1646.",
+  "author_short": "Burroughs, Jeremiah",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1646,
+  "date_end": 1646,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30567 (1668)",
+  "translator": null,
+  "pub_year": 1668,
+  "author_death_year": 1646,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30567/master/A30567.xml",
+  "records": 142,
+  "death_year": 1646
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a34701",
+  "title": "Upon the death of that aged, pious, sincere-hearted Christian, John Alden, Esq. late magistrate of New-Plimouth Colony, who died Sept. 12th, 1687, being about eighty nine years of age.",
+  "author": "Cotton, John, 1640-1699.",
+  "author_short": "Cotton, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1687,
+  "date_end": 1687,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A34701 (1687)",
+  "translator": null,
+  "pub_year": 1687,
+  "author_death_year": 1699,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A34701/master/A34701.xml",
+  "records": 103,
+  "death_year": 1699
+}

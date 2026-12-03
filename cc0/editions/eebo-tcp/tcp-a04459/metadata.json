@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a04459",
+  "title": "An apologie or answere in defence of the Churche of Englande with a briefe and plaine declaration of the true religion professed and vsed in the same.; Apologia Ecclesiae Anglicanae. English",
+  "author": "Jewel, John, 1522-1571.",
+  "author_short": "Jewel, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1564,
+  "date_end": 1564,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A04459 (1564)",
+  "translator": null,
+  "pub_year": 1564,
+  "author_death_year": 1571,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A04459/master/A04459.xml",
+  "records": 325,
+  "death_year": 1571
+}

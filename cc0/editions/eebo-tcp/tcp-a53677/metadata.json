@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a53677",
+  "title": "The church of Rome, no safe guide, or, Reasons to prove that no rational man, who takes due care of his own eternal salvation, can give himself up unto the conduct of that church in matters of religion by John Owen ...",
+  "author": "Owen, John, 1616-1683.",
+  "author_short": "Owen, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1679,
+  "date_end": 1679,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A53677 (1679)",
+  "translator": null,
+  "pub_year": 1679,
+  "author_death_year": 1683,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A53677/master/A53677.xml",
+  "records": 93,
+  "death_year": 1683
+}

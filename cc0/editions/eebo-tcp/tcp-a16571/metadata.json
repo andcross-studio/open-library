@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a16571",
+  "title": "All the examinacions of the constante martir of God M. Iohn Bradforde before the Lorde Chauncellour, B. of Winchester the B. of London, [and] other co[m]missioners: whervnto ar annexed, his priuate talk [and] conflictes in prison after his condemnacion, with the Archbishop of york, the B. of Chichester, Alfonsus, and King Philips confessour, two Spanishe freers, and sundry others. With his modest learned and godly answeres. Anno. Domini 1561",
+  "author": "Bradford, John, 1510?-1555.",
+  "author_short": "Bradford, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1555,
+  "date_end": 1555,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A16571 (1561)",
+  "translator": null,
+  "pub_year": 1561,
+  "author_death_year": 1555,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A16571/master/A16571.xml",
+  "records": 41,
+  "death_year": 1555
+}

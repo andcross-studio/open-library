@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14227",
+  "title": "An ansvver to a challenge made by a Iesuite in Ireland Wherein the iudgement of antiquity in the points questioned is truely delivered, and the noveltie of the now romish doctrine plainly discovered. By Iames Vssher Bishop of Meath.",
+  "author": "Ussher, James, 1581-1656.",
+  "author_short": "Ussher, James",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1624,
+  "date_end": 1624,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14227 (1624)",
+  "translator": null,
+  "pub_year": 1624,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14227/master/A14227.xml",
+  "records": 2531,
+  "death_year": 1656
+}

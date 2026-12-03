@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a64619",
+  "title": "The annals of the world deduced from the origin of time, and continued to the beginning of the Emperour Vespasians reign, and the totall destruction and abolition of the temple and common-wealth of the Jews : containing the historie of the Old and New Testament, with that of the Macchabees, also the most memorable affairs of Asia and Egypt, and the rise of the empire of the Roman Caesars under C. Julius, and Octavianus : collected from all history, as well sacred, as prophane, and methodically digested / by ... James Ussher ...; Annales Veteris et Novi Testamenti. English",
+  "author": "Ussher, James, 1581-1656.",
+  "author_short": "Ussher, James",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1656,
+  "date_end": 1656,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A64619 (1658)",
+  "translator": null,
+  "pub_year": 1658,
+  "author_death_year": 1656,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A64619/master/A64619.xml",
+  "records": 7828,
+  "death_year": 1656
+}

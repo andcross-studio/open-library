@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a30566",
+  "title": "Christ inviting sinners to come to him for rest by Jeremiah Burroughes.",
+  "author": "Burroughs, Jeremiah, 1599-1646.",
+  "author_short": "Burroughs, Jeremiah",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1646,
+  "date_end": 1646,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A30566 (1659)",
+  "translator": null,
+  "pub_year": 1659,
+  "author_death_year": 1646,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A30566/master/A30566.xml",
+  "records": 770,
+  "death_year": 1646
+}

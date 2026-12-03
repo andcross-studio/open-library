@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a09958",
+  "title": "The doctrine of the saints infirmities Delivered in severall sermons by John Preston Doctor in Divinity, Mr. of Emanuel-Colledge in Cambridge. And late preacher of Lincolnes Inne.",
+  "author": "Preston, John, 1587-1628.",
+  "author_short": "Preston, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1628,
+  "date_end": 1628,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A09958 (1636)",
+  "translator": null,
+  "pub_year": 1636,
+  "author_death_year": 1628,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A09958/master/A09958.xml",
+  "records": 380,
+  "death_year": 1628
+}

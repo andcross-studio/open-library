@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a01894",
+  "title": "Aggravation of sinne and sinning against knowledge. Mercie. Delivered in severall sermons upon divers occasions. By Tho: Goodvvin B.D.",
+  "author": "Goodwin, Thomas, 1600-1680.",
+  "author_short": "Goodwin, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1637,
+  "date_end": 1637,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A01894 (1637)",
+  "translator": null,
+  "pub_year": 1637,
+  "author_death_year": 1680,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A01894/master/A01894.xml",
+  "records": 364,
+  "death_year": 1680
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a14825",
+  "title": "An eglogue vpon the death of the right honorable Sir Francis Walsingham late principall secretarie to her Maiestie, and of her most honourable priuie councell. VVritten first in latine by Thomas Watson gentleman, and now by himselfe translated into English.; Meliboeus. English",
+  "author": "Watson, Thomas, 1557?-1592.",
+  "author_short": "Watson, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1590,
+  "date_end": 1590,
+  "century": 16,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A14825 (1590)",
+  "translator": null,
+  "pub_year": 1590,
+  "author_death_year": 1592,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A14825/master/A14825.xml",
+  "records": 231,
+  "death_year": 1592
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a09365",
+  "title": "The whole treatise of the cases of conscience distinguished into three bookes: the first whereof is revised and corrected in sundrie places, and the other two annexed. Taught and deliuered by M. W. Perkins in his holy-day lectures, carefully examined by his owne briefes, and now published together for the common good, by T. Pickering Bachelour of Diuinitie. Whereunto is adioyned a twofold table: one of the heads and number of the questions propounded and resolued; another of the principall texts of Scripture vvhich are either explaned, or vindicated from corrupt interpretation.; Cases of conscience",
+  "author": "Perkins, William, 1558-1602.",
+  "author_short": "Perkins, William",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1602,
+  "date_end": 1602,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A09365 (1606)",
+  "translator": null,
+  "pub_year": 1606,
+  "author_death_year": 1602,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A09365/master/A09365.xml",
+  "records": 2237,
+  "death_year": 1602
+}

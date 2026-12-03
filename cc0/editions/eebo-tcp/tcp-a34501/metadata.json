@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a34501",
+  "title": "A Copy of a remonstrance lately delivered in to the assembly by Thomas Goodwin, Ierem. Burroughs, William Greenhill, William Bridge, Philip Nie, Sidrach Simson, and William Carter declaring the grounds and reasons of their declining to bring into the assembly their modell of church-government.",
+  "author": "Goodwin, Thomas, 1600-1680.",
+  "author_short": "Goodwin, Thomas",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1645,
+  "date_end": 1645,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A34501 (1645)",
+  "translator": null,
+  "pub_year": 1645,
+  "author_death_year": 1680,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A34501/master/A34501.xml",
+  "records": 15,
+  "death_year": 1680
+}

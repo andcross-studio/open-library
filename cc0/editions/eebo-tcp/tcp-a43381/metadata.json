@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a43381",
+  "title": "A priest to the temple, or, The country parson his character, and rule of holy life. The authour, Mr G.H.",
+  "author": "Herbert, George, 1593-1633.",
+  "author_short": "Herbert, George",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "anglican",
+  "streams": [
+    "anglican"
+  ],
+  "date_start": 1633,
+  "date_end": 1633,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A43381 (1652)",
+  "translator": null,
+  "pub_year": 1652,
+  "author_death_year": 1633,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A43381/master/A43381.xml",
+  "records": 76,
+  "death_year": 1633
+}

@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a44674",
+  "title": "A discourse of an unconverted man's enmity, against God Preached to a country congregation, by J.H. And publish'd by one who wrote it from his mouth.",
+  "author": "Howe, John, 1630-1705.",
+  "author_short": "Howe, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1700,
+  "date_end": 1700,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A44674 (1700)",
+  "translator": null,
+  "pub_year": 1700,
+  "author_death_year": 1705,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A44674/master/A44674.xml",
+  "records": 80,
+  "death_year": 1705
+}

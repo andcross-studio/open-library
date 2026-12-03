@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a47399",
+  "title": "[The ax laid to the root, or, One blow more at the foundation of infant baptism and church-membership containing an exposition of that metaphorical text of Holy Scripture, Mat. 3, 10].",
+  "author": "Keach, Benjamin, 1640-1704.",
+  "author_short": "Keach, Benjamin",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "baptist",
+  "streams": [
+    "baptist"
+  ],
+  "date_start": 1693,
+  "date_end": 1693,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A47399 (1693)",
+  "translator": null,
+  "pub_year": 1693,
+  "author_death_year": 1704,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A47399/master/A47399.xml",
+  "records": 312,
+  "death_year": 1704
+}

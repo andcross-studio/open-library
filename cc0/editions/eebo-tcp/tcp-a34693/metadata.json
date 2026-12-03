@@ -1,0 +1,26 @@
+{
+  "contract": "andcross-book/1",
+  "volume": "tcp-a34693",
+  "title": "Singing of Psalmes a Gospel-ordinance, or, A Treatise wherein are handled these particulars 1. Touching the duty itselfe, 2. Touching the matter to be sung, 3. Touching the singers, 4. Touching the manner of singing / by John Cotton ...",
+  "author": "Cotton, John, 1584-1652.",
+  "author_short": "Cotton, John",
+  "age_id": "reformation",
+  "track": null,
+  "stream_id": "reformed",
+  "streams": [
+    "reformed"
+  ],
+  "date_start": 1650,
+  "date_end": 1650,
+  "century": 17,
+  "language": "en",
+  "is_original": true,
+  "edition": "EEBO-TCP A34693 (1650)",
+  "translator": null,
+  "pub_year": 1650,
+  "author_death_year": 1652,
+  "license": "cc0-1.0",
+  "source_url": "https://raw.githubusercontent.com/textcreationpartnership/A34693/master/A34693.xml",
+  "records": 307,
+  "death_year": 1652
+}
