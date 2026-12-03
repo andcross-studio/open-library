@@ -25,10 +25,12 @@
     {
       "work": "aristides-apology-1891",
       "title": "The Apology of Aristides on Behalf of the Christians (Syriac & Greek, Texts & Studies I.1)",
-      "edition": "J. Rendel Harris & J. Armitage Robinson (Cambridge University Press, 1891)",
+      "edition": "J. Rendel Harris & J. Armitage Robinson (Cambridge University Press, 2nd ed., 1893)",
       "source_url": "https://archive.org/details/apologyofaristid00arisrich",
       "license": "Public Domain",
       "artifact": "aristides-apology-1891.tar.gz",
+      "syriac_reading_order": "aristides-apology-syriac-harris-1893.jsonl",
+      "source_pdf_sha256": "bd3a0b8ca58f8a029ef22cc2532f1eaa306e00a0969bfd2e05f61e698b384823",
       "pdf_pages": 170,
       "pages_with_detected_lines": 162
     },
