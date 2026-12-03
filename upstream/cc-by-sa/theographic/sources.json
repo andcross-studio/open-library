@@ -1,0 +1,13 @@
+{
+  "revision": "4886c5adb73e2237463cc35d3e97cb4a8614fabd",
+  "repository": "https://github.com/robertrouse/theographic-bible-metadata",
+  "license": "CC-BY-SA-4.0",
+  "files": {
+    "people.json": "3b250b9effb71a5b99ee0aa73dd650fc5e441242c509a4cd781dee55b0507448",
+    "places.json": "bd49b5e416a7bfaaedeb8ecc8004e04a1c4cec417e4e790cd3d42d949bc0de84",
+    "events.json": "dfc50b7486fceb2979e576ba8654aa16ceb7484415775319e9bdd284ef4033ba",
+    "peopleGroups.json": "3f0acd8f867fd0eaa15fc7f6f6287cae7dd92cf94a34e9d685967b4985d0e080",
+    "easton.json": "7cb128e76fc942f368dd0f2aeb9ff95f6345295f35b6e03c784ba909191c3cf6",
+    "verses.json": "5cc1282fa32a96c2f06f10e68dceb7c4696971a1254e25a8b7eed69745c36542"
+  }
+}
