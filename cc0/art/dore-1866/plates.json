@@ -2653,8 +2653,8 @@
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.095,
-        "ink_d": -0.042,
+        "paper_d": -0.091,
+        "ink_d": -0.043,
         "flat_d": 4.0,
         "flat": false,
         "chroma_d": -9.0,
@@ -2663,31 +2663,31 @@
         "pass": true
        },
        "bottom": {
-        "paper_d": -0.09,
-        "ink_d": -0.001,
-        "flat_d": 14.0,
+        "paper_d": -0.092,
+        "ink_d": -0.002,
+        "flat_d": 15.0,
         "flat": false,
-        "chroma_d": -9.9,
+        "chroma_d": -10.0,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "left": {
-        "paper_d": 0.021,
-        "ink_d": 0.004,
-        "flat_d": 4.0,
+        "paper_d": 0.004,
+        "ink_d": 0.011,
+        "flat_d": 22.0,
         "flat": false,
-        "chroma_d": -18.3,
+        "chroma_d": -14.9,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "right": {
-        "paper_d": 0.01,
-        "ink_d": -0.015,
-        "flat_d": 6.0,
+        "paper_d": -0.004,
+        "ink_d": 0.043,
+        "flat_d": 4.0,
         "flat": false,
-        "chroma_d": -9.3,
+        "chroma_d": -7.1,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
@@ -2696,8 +2696,8 @@
      },
      "pass": true
     },
-    "pixels_sha256": "3497901557c8241118b06184cc2b76b1a894d0b3abb979e18aa67e0e490d0b26",
-    "processed_sha256": "00b47897c578f860437d6c7c20186846d2224cf67b7b99a3c0abb19f7209b22e"
+    "pixels_sha256": "dc6142842dbc4e58675b42a59a1933ffe5530bcd2396f4a33bc2c13e8abeeb7d",
+    "processed_sha256": "6facf26c7ac6eb4155b739737e7dfa30be9f05de955c8109e3fc07de1b3301d4"
    },
    "files": {
     "original": {
@@ -2712,8 +2712,8 @@
     },
     "colourized": {
      "path": "colourized/dore-009.png",
-     "sha256": "1b29e7ff63989081c19d79004dada943353bfe4b7ffedeefc21d67e2e005a346",
-     "bytes": 16704279
+     "sha256": "2f73cd864958407edd0921b7a92c7e49ff254db34138916401b1a870506fc845",
+     "bytes": 16835750
     },
     "thumbnail": {
      "path": "thumbnails/dore-009.jpg",
@@ -2722,8 +2722,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-009-colour.jpg",
-     "sha256": "5349241ca3d20f43665649887c779ab69b4f07ce286755965ec89b161489384e",
-     "bytes": 109683
+     "sha256": "1588a0514d773b2b6fa98714472172e159ca269a046a9122c9e05c5453a574f3",
+     "bytes": 107822
     }
    },
    "thumbnail": "thumbnails/dore-009.jpg"
@@ -6932,37 +6932,37 @@
         "ink_d": -0.007,
         "flat_d": 4.0,
         "flat": false,
-        "chroma_d": -4.0,
+        "chroma_d": -3.7,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "bottom": {
-        "paper_d": 0.193,
+        "paper_d": 0.195,
         "ink_d": -0.102,
         "flat_d": 68.0,
         "flat": false,
-        "chroma_d": -7.2,
+        "chroma_d": -7.6,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "left": {
-        "paper_d": 0.01,
-        "ink_d": 0.029,
+        "paper_d": 0.008,
+        "ink_d": 0.028,
         "flat_d": 6.0,
         "flat": false,
-        "chroma_d": -17.8,
+        "chroma_d": -19.5,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "right": {
-        "paper_d": -0.179,
-        "ink_d": 0.134,
-        "flat_d": 23.0,
+        "paper_d": -0.168,
+        "ink_d": 0.059,
+        "flat_d": 4.0,
         "flat": false,
-        "chroma_d": -5.8,
+        "chroma_d": -4.7,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
@@ -6971,8 +6971,8 @@
      },
      "pass": true
     },
-    "pixels_sha256": "662b879c2bbbbf6c5bd3e31f6dc3e85f10b9de0ad9419562ec3ef08b7bd68aca",
-    "processed_sha256": "5fe3b5b325e4fa13c53517e77b150eb693894197b953576470cf832afb36fbba"
+    "pixels_sha256": "20c903297e0f296e1ac25e39b50618db70f90bb9bcfe10c8ff820c9b1dfdc4f8",
+    "processed_sha256": "dfa13d975b998ad04e51b36b0a20dd86018df784f023c241e94b636ae4683df3"
    },
    "files": {
     "original": {
@@ -6987,8 +6987,8 @@
     },
     "colourized": {
      "path": "colourized/dore-023.png",
-     "sha256": "d6df7d2cf3f7a5e73970abe7a4a91b0db74988837700cac4cfe7d504a0f3063d",
-     "bytes": 14213082
+     "sha256": "107d06f26f5ef606daa064ac550468ffedda7d8a39e149611898e2ff11e595c6",
+     "bytes": 14283586
     },
     "thumbnail": {
      "path": "thumbnails/dore-023.jpg",
@@ -6997,8 +6997,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-023-colour.jpg",
-     "sha256": "d69b8e36e89e82a1d357994be7f0f766de7cb25f37d16c90cfec0461ccd3b66a",
-     "bytes": 72610
+     "sha256": "5fa26866b451c89111633f58b49be8993f849e49823a049f42eab8cd06c183c0",
+     "bytes": 72820
     }
    },
    "thumbnail": "thumbnails/dore-023.jpg"
@@ -10632,41 +10632,41 @@
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.246,
-        "ink_d": -0.042,
-        "flat_d": 25.0,
+        "paper_d": -0.243,
+        "ink_d": -0.045,
+        "flat_d": 26.0,
         "flat": false,
-        "chroma_d": -1.1,
+        "chroma_d": -5.4,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "bottom": {
-        "paper_d": -0.003,
-        "ink_d": 0.034,
-        "flat_d": 11.0,
+        "paper_d": 0.066,
+        "ink_d": 0.017,
+        "flat_d": 35.0,
         "flat": false,
-        "chroma_d": -10.3,
+        "chroma_d": -10.7,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "left": {
-        "paper_d": 0.018,
-        "ink_d": 0.005,
-        "flat_d": 7.0,
+        "paper_d": 0.016,
+        "ink_d": 0.004,
+        "flat_d": 6.0,
         "flat": false,
-        "chroma_d": -13.8,
+        "chroma_d": -14.0,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
        },
        "right": {
-        "paper_d": 0.008,
-        "ink_d": 0.015,
-        "flat_d": 2.0,
+        "paper_d": 0.01,
+        "ink_d": 0.014,
+        "flat_d": 3.0,
         "flat": false,
-        "chroma_d": -9.1,
+        "chroma_d": -15.2,
         "sliver_segments": [],
         "sliver_px": 0,
         "pass": true
@@ -10675,8 +10675,8 @@
      },
      "pass": true
     },
-    "pixels_sha256": "67a0710ea4093e2ad9a5425f2ab2c5d305f793c158baefc240242e813b178f3d",
-    "processed_sha256": "9062ee0a89d778cd3524eba59295d4b77f6799d6ca17aa0d87c7bc66518d41fe"
+    "pixels_sha256": "3e7a7f0eebb80ef8ab0c1274863218a4c20cda0dd721b658b9eab9fcf8b1e851",
+    "processed_sha256": "5a36891c04a71d06af96f25a7d7a3a489a20e921d0e38e5c6a0d0b49ca15e3d8"
    },
    "files": {
     "original": {
@@ -10691,8 +10691,8 @@
     },
     "colourized": {
      "path": "colourized/dore-035.png",
-     "sha256": "65a9fab8af17c7da8e93ea74e4c82c9496adde7845c0762c36b461e3c76a7d23",
-     "bytes": 12782706
+     "sha256": "49a467126b2ee122b43a95e2f95277d27b3ee60917d41231dba4509a66de8022",
+     "bytes": 12800128
     },
     "thumbnail": {
      "path": "thumbnails/dore-035.jpg",
@@ -10701,8 +10701,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-035-colour.jpg",
-     "sha256": "c78f887c6d5a4768047c54dcebcf1ddc302a2b266ffb86e19831ca75b6742d65",
-     "bytes": 64970
+     "sha256": "456ab31a5ca2d625361263a9834b0932aca207d9d20acf27e584bc749eefb0b1",
+     "bytes": 65023
     }
    },
    "thumbnail": "thumbnails/dore-035.jpg"

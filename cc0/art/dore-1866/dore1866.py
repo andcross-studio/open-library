@@ -400,6 +400,14 @@ def cmd_pack(a: argparse.Namespace) -> int:
             "thumbnail": ("thumbnails", "thumbnails/%s.jpg" % pid, out / "thumbnails" / ("%s.jpg" % pid)),
             "thumbnail_colour": ("thumbnails", "thumbnails/%s-colour.jpg" % pid, out / "thumbnails" / ("%s-colour.jpg" % pid)),
         }
+        if cand["colourized"][2].exists():
+            # a colour plate ships only if it was made from exactly the processed plate that ships
+            proc = cand["processed"][2]
+            from PIL import Image
+            if (not proc.exists() or row["colour"].get("processed_sha256") != sha256_file(proc)
+                    or Image.open(proc).size != Image.open(cand["colourized"][2]).size):
+                raise SystemExit("%s: colourized/%s.png was not made from processed/%s.png (re-run colour.py --only %s)"
+                                 % (pid, pid, pid, pid))
         for key, (variant, name, path) in cand.items():
             if not path.exists():
                 missing.append("%s %s" % (pid, key))
