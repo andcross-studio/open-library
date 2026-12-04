@@ -1,0 +1,2723 @@
+{
+ "format": "andcross-ia-ocr-pins/1",
+ "text_status": "uncorrected IA OCR",
+ "licence": "Public Domain (US: published <= 1930; life+70: every contributor died <= 1955); processing CC0-1.0",
+ "works": [
+  {
+   "ia_identifier": "christiandoctri00denn",
+   "col_id": "col:2919",
+   "title": "The Christian doctrine of reconciliation",
+   "author": "Denney, James, 1856-1917",
+   "pub_year": 1918,
+   "scan_url": "https://archive.org/details/christiandoctri00denn",
+   "title_page_url": "https://archive.org/details/christiandoctri00denn/page/n9",
+   "leaf_url": "https://archive.org/details/christiandoctri00denn/page/n{leaf}",
+   "ia_files": {
+    "christiandoctri00denn_hocr_pageindex.json.gz": {
+     "md5": "90e972685421876bf5ec3ca616be5bf1",
+     "sha1": "36ea981848375773ede946cbffeb36a48de59b81",
+     "size": "4356"
+    },
+    "christiandoctri00denn_hocr_searchtext.txt.gz": {
+     "md5": "2aba8c41fb072cb21fdaecdd3a73c5f2",
+     "sha1": "d974463c4c82fc3e652c47d5defd891bfadd8167",
+     "size": "236358"
+    },
+    "christiandoctri00denn_page_numbers.json": {
+     "md5": "4f8441285cb6c8a362e110a8e3ed0fbf",
+     "sha1": "76e75f338e9771ee56485485df1a8e97ae699c24",
+     "size": "61252"
+    }
+   },
+   "rights_basis": [
+    "US: published 1918 <= 1930",
+    "basis: author-death; life+70: Denney, James, 1856-1917 d. 1917 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1210,
+   "file": "christiandoctri00denn.ia-ocr.jsonl.gz",
+   "file_sha256": "5a056ed53fa0b2a9270b0774ed0f16a14fa578ae9e347d49dc2dca6a6a684031",
+   "file_bytes": 240933
+  },
+  {
+   "ia_identifier": "thewayeverlasti00dennuoft",
+   "col_id": "col:2923",
+   "title": "The way everlasting; sermons",
+   "author": "Denney, James, 1856-1917",
+   "pub_year": 1911,
+   "scan_url": "https://archive.org/details/thewayeverlasti00dennuoft",
+   "title_page_url": "https://archive.org/details/thewayeverlasti00dennuoft/page/n6",
+   "leaf_url": "https://archive.org/details/thewayeverlasti00dennuoft/page/n{leaf}",
+   "ia_files": {
+    "thewayeverlasti00dennuoft_hocr_pageindex.json.gz": {
+     "md5": "720a18e0507c632c5e1e44562e619e96",
+     "sha1": "1c6701b0f7bf355f77dddacbccb34fc4fa2814d0",
+     "size": "4289"
+    },
+    "thewayeverlasti00dennuoft_hocr_searchtext.txt.gz": {
+     "md5": "2a0b71ee92c26faef017f2d98f9010d3",
+     "sha1": "9592fce3dab97dd0b0606d811abed2a814d69b9e",
+     "size": "223325"
+    },
+    "thewayeverlasti00dennuoft_page_numbers.json": {
+     "md5": "d0c6bd6cc622e550bcc5d4e7884b4efb",
+     "sha1": "94c6be313a0528f9424139628dd1c566964cd0bf",
+     "size": "60220"
+    }
+   },
+   "rights_basis": [
+    "US: published 1911 <= 1930",
+    "basis: author-death; life+70: Denney, James, 1856-1917 d. 1917 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 919,
+   "file": "thewayeverlasti00dennuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "316adbaa859e26d409939b4ed1b1f2a0e9db48bce7ce60271c9bf3facebda8e8",
+   "file_bytes": 224575
+  },
+  {
+   "ia_identifier": "ahandbookcongre00dextgoog",
+   "col_id": "col:2948",
+   "title": "A Handbook of Congregationalism",
+   "author": "Henry Martyn Dexter",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/ahandbookcongre00dextgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "ahandbookcongre00dextgoog_djvu.txt": {
+     "md5": "0f0831fb52f47a4c6e79914753a85228",
+     "sha1": "25883b50897104b250f70023563395b8bbde5a87",
+     "size": "390073"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: Henry Martyn Dexter d. 1890 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1576,
+   "file": "ahandbookcongre00dextgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "1bd6142b7fe94db094b18c4b8a4c00ef176c16add1f911f006fb0b94f9234897",
+   "file_bytes": 157368
+  },
+  {
+   "ia_identifier": "parablesofourlor00dods_0",
+   "col_id": "col:3010",
+   "title": "The parables of our Lord : second series : the parables recorded by St. Luke",
+   "author": "Dods, Marcus, 1834-1909",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/parablesofourlor00dods_0",
+   "title_page_url": "https://archive.org/details/parablesofourlor00dods_0/page/n9",
+   "leaf_url": "https://archive.org/details/parablesofourlor00dods_0/page/n{leaf}",
+   "ia_files": {
+    "parablesofourlor00dods_0_hocr_pageindex.json.gz": {
+     "md5": "6f807f3e4a3c666a298e85c4d21530c5",
+     "sha1": "2f8c94f1404adbb1aee946f21762423fb0e2eb1b",
+     "size": "2823"
+    },
+    "parablesofourlor00dods_0_hocr_searchtext.txt.gz": {
+     "md5": "e1450b4f45b241362f0cbb6fa1745e5d",
+     "sha1": "b93ad864f04a25b2210b7efa9d9d7f1efc6f6dd6",
+     "size": "107889"
+    },
+    "parablesofourlor00dods_0_page_numbers.json": {
+     "md5": "6e4cbe5ce7edda58c72251e9a3aa6ef9",
+     "sha1": "fb96666046c9afb690345d4e93a72690bb4d767b",
+     "size": "41430"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Dods, Marcus, 1834-1909 d. 1909 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 547,
+   "file": "parablesofourlor00dods_0.ia-ocr.jsonl.gz",
+   "file_sha256": "51161f0eadc672da7a483ca43d34adf25631fa42d4d41263a9e533cc6a183ffc",
+   "file_bytes": 112871
+  },
+  {
+   "ia_identifier": "dutchanabaptist00doskgoog",
+   "col_id": "col:3039",
+   "title": "The Dutch Anabaptists;",
+   "author": "Dosker, Henry Elias, 1855- [from old catalog]",
+   "pub_year": 1921,
+   "scan_url": "https://archive.org/details/dutchanabaptist00doskgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "dutchanabaptist00doskgoog_djvu.txt": {
+     "md5": "4a3b6c8e3989eb0c604e93e5be9f3a88",
+     "sha1": "9d435b4ae7f08a03d2d7d68558b4ec0ac64ac189",
+     "size": "549988"
+    }
+   },
+   "rights_basis": [
+    "US: published 1921 <= 1930",
+    "basis: author-death; life+70: Dosker, Henry Elias, 1855- [from old catalog] d. 1926 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2130,
+   "file": "dutchanabaptist00doskgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "1e7d2a39bfe5b2e5ba6be6b188d8bf4843618116c927636e5ebe44d1d6fa07fc",
+   "file_bytes": 229471
+  },
+  {
+   "ia_identifier": "cu31924021746833",
+   "col_id": "col:3091",
+   "title": "English hymns : their authors and history ",
+   "author": "Duffield, Samuel Willoughby, 1843-1887",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/cu31924021746833",
+   "title_page_url": "https://archive.org/details/cu31924021746833/page/n6",
+   "leaf_url": "https://archive.org/details/cu31924021746833/page/n{leaf}",
+   "ia_files": {
+    "cu31924021746833_hocr_pageindex.json.gz": {
+     "md5": "1bfb4d735b2b1f2b633cd7e15b19e8af",
+     "sha1": "581098afbbc93d680c702b5f48524f04331053ad",
+     "size": "8282"
+    },
+    "cu31924021746833_hocr_searchtext.txt.gz": {
+     "md5": "9ca5347283c2838eae9b2cc692242cf5",
+     "sha1": "84fa17b0d12221f19310968746453b470a9b1f93",
+     "size": "651582"
+    },
+    "cu31924021746833_page_numbers.json": {
+     "md5": "d3cb91b72605cb0d972ab9cff475bfcc",
+     "sha1": "88483ddf240ecf4e3a3109b608201b6102aa277a",
+     "size": "115011"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Duffield, Samuel Willoughby, 1843-1887 d. 1887 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5143,
+   "file": "cu31924021746833.ia-ocr.jsonl.gz",
+   "file_sha256": "c6c87f815b8b4e207712083898d3719a4e2561d502378bcff0382dbc872ea6fb",
+   "file_bytes": 708408
+  },
+  {
+   "ia_identifier": "colloquiaperipa00dunc",
+   "col_id": "col:3093",
+   "title": "Colloquia peripatetica",
+   "author": "Duncan, John, 1796-1870",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/colloquiaperipa00dunc",
+   "title_page_url": "https://archive.org/details/colloquiaperipa00dunc/page/n5",
+   "leaf_url": "https://archive.org/details/colloquiaperipa00dunc/page/n{leaf}",
+   "ia_files": {
+    "colloquiaperipa00dunc_hocr_pageindex.json.gz": {
+     "md5": "1205b1480ccf8e7f95b37adaf0c32a25",
+     "sha1": "6a82403231b21abfe42e7c14f97a15dc888e3d99",
+     "size": "2318"
+    },
+    "colloquiaperipa00dunc_hocr_searchtext.txt.gz": {
+     "md5": "ff0d0349492236d564f2202466b3d469",
+     "sha1": "1679806713419eca281426df5f36b928e99b8d5c",
+     "size": "106521"
+    },
+    "colloquiaperipa00dunc_page_numbers.json": {
+     "md5": "c6c999dd5ab437ba2ea9fe7fc0f6329b",
+     "sha1": "4bdad0e22cb2b9ca32a8d07cd49713e0f9fbf4a6",
+     "size": "30244"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Duncan, John, 1796-1870 d. 1870 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 665,
+   "file": "colloquiaperipa00dunc.ia-ocr.jsonl.gz",
+   "file_sha256": "adf1401482d2dbc825c67f4f6acebd4828ab75c536015b4ebb4d0b0cba7a3ea3",
+   "file_bytes": 111357
+  },
+  {
+   "ia_identifier": "bub_gb_Po8uAAAAYAAJ_2",
+   "col_id": "col:3120",
+   "title": "The Life of John Calvin",
+   "author": "Thomas Henry Dyer",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/bub_gb_Po8uAAAAYAAJ_2",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "bub_gb_Po8uAAAAYAAJ_djvu.txt": {
+     "md5": "d6cd2af05cde7a6fd0dc61d72f28aa01",
+     "sha1": "b3b64f547961e32340e853cd031e9c77ef476403",
+     "size": "1222286"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Thomas Henry Dyer d. 1888 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3608,
+   "file": "bub_gb_po8uaaaayaaj_2.ia-ocr.jsonl.gz",
+   "file_sha256": "bbcfa12b1a37c522a8b063b3f1faac8bcd9eebd68ff9e0c63a11ed6c27e49369",
+   "file_bytes": 497081
+  },
+  {
+   "ia_identifier": "acommentaryongr03eadigoog",
+   "col_id": "col:3134",
+   "title": "A commentary on the Greek text of the Epistle of Paul to the Colossians",
+   "author": "Eadie, John, 1810-1876",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/acommentaryongr03eadigoog",
+   "title_page_url": "https://archive.org/details/acommentaryongr03eadigoog/page/n7",
+   "leaf_url": "https://archive.org/details/acommentaryongr03eadigoog/page/n{leaf}",
+   "ia_files": {
+    "acommentaryongr03eadigoog_hocr_pageindex.json.gz": {
+     "md5": "4e4ab4d108851837d34f31ac38a7acad",
+     "sha1": "a79185f6e2064213a82d037ca64077bd218fb3b0",
+     "size": "4539"
+    },
+    "acommentaryongr03eadigoog_hocr_searchtext.txt.gz": {
+     "md5": "5d565e3ed794f624ec516c4ce29b4a55",
+     "sha1": "2ef69313b0b2c7f8e6c393c3cfc6416da90339d6",
+     "size": "338819"
+    },
+    "acommentaryongr03eadigoog_page_numbers.json": {
+     "md5": "6a5c25925c6a72dee66007c7a5b9a224",
+     "sha1": "82d60cbedd9438bf9e63ade763b676e1c16e478e",
+     "size": "77792"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Eadie, John, 1810-1876 d. 1876 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1635,
+   "file": "acommentaryongr03eadigoog.ia-ocr.jsonl.gz",
+   "file_sha256": "fbe8d3e978aebef93a4a223693233c014d5f3ed8e67f1bf2f0861c364a75a8ca",
+   "file_bytes": 366899
+  },
+  {
+   "ia_identifier": "acommentaryonthe00eadiuoft",
+   "col_id": "col:3135",
+   "title": "A commentary on the Greek text of the Epistle of Paul to the Ephesians",
+   "author": "Eadie, John, 1810-1876",
+   "pub_year": 1883,
+   "scan_url": "https://archive.org/details/acommentaryonthe00eadiuoft",
+   "title_page_url": "https://archive.org/details/acommentaryonthe00eadiuoft/page/n4",
+   "leaf_url": "https://archive.org/details/acommentaryonthe00eadiuoft/page/n{leaf}",
+   "ia_files": {
+    "acommentaryonthe00eadiuoft_hocr_pageindex.json.gz": {
+     "md5": "d8f9b90122e993a3b6f4ad5eb6ca2af2",
+     "sha1": "b2284fed3ba5a0be9d2effd2d1639552366f3d3a",
+     "size": "6937"
+    },
+    "acommentaryonthe00eadiuoft_hocr_searchtext.txt.gz": {
+     "md5": "4ff89db7cd195aa838c82cbd4a657f8f",
+     "sha1": "f0961996ea2fbca7d5ce57deb98b45c0a3b5822d",
+     "size": "521888"
+    },
+    "acommentaryonthe00eadiuoft_page_numbers.json": {
+     "md5": "27e43de85cc17bd5f7db3f3652a860ef",
+     "sha1": "9178e7e165a3665fde283b35d4642fe6ef59f981",
+     "size": "95052"
+    }
+   },
+   "rights_basis": [
+    "US: published 1883 <= 1930",
+    "basis: author-death; life+70: Eadie, John, 1810-1876 d. 1876 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2336,
+   "file": "acommentaryonthe00eadiuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "a26966ac7e7cbe972490aea8d4bb7967aebb73c06d10f23d4b86e8a5c12f999a",
+   "file_bytes": 562215
+  },
+  {
+   "ia_identifier": "commentaryongreekphil00eadi",
+   "col_id": "col:3137",
+   "title": "A commentary on the Greek text of the Epistle of Paul to the Philippians ..",
+   "author": "Eadie, John, 1810-1876",
+   "pub_year": 1859,
+   "scan_url": "https://archive.org/details/commentaryongreekphil00eadi",
+   "title_page_url": "https://archive.org/details/commentaryongreekphil00eadi/page/n8",
+   "leaf_url": "https://archive.org/details/commentaryongreekphil00eadi/page/n{leaf}",
+   "ia_files": {
+    "commentaryongreekphil00eadi_hocr_pageindex.json.gz": {
+     "md5": "056c9ec995d71b15fabe9a4e23e9bedd",
+     "sha1": "86cf7ddcaad1925aa41e1ffeb6ce8c3ba24310ea",
+     "size": "4343"
+    },
+    "commentaryongreekphil00eadi_hocr_searchtext.txt.gz": {
+     "md5": "0e46aa0356613b45b428a6314aa46ee2",
+     "sha1": "43a9b6b47c881e8bf8b14ae73dc34c8e78bd4193",
+     "size": "312809"
+    },
+    "commentaryongreekphil00eadi_page_numbers.json": {
+     "md5": "e794c6dc09745e81eea1d1ea009244ac",
+     "sha1": "650f9c613efc0bd6e4bf6d3d1e8901933cb8a302",
+     "size": "59720"
+    }
+   },
+   "rights_basis": [
+    "US: published 1859 <= 1930",
+    "basis: author-death; life+70: Eadie, John, 1810-1876 d. 1876 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 958,
+   "file": "commentaryongreekphil00eadi.ia-ocr.jsonl.gz",
+   "file_sha256": "f6ea7e4d4519044d72b33521151d348cfbc5e7364b64bfa84d034f0f0610fca8",
+   "file_bytes": 328804
+  },
+  {
+   "ia_identifier": "worksofthomas01adam",
+   "col_id": "col:35",
+   "title": "The works of Thomas Adams : being the sum of his sermons, meditations, and other divine and moral discourses",
+   "author": "Adams, Thomas, fl. 1612-1653",
+   "pub_year": 1861,
+   "scan_url": "https://archive.org/details/worksofthomas01adam",
+   "title_page_url": "https://archive.org/details/worksofthomas01adam/page/n9",
+   "leaf_url": "https://archive.org/details/worksofthomas01adam/page/n{leaf}",
+   "ia_files": {
+    "worksofthomas01adam_hocr_pageindex.json.gz": {
+     "md5": "b9a28e3bc7af2b5fea8d6f690a2705dd",
+     "sha1": "c8a52b63494ba4220382af7259f0aec125aadbc5",
+     "size": "6824"
+    },
+    "worksofthomas01adam_hocr_searchtext.txt.gz": {
+     "md5": "4176fdc2bb7e93de905153ff3be5e429",
+     "sha1": "2d58bc44512368a89111127a3b8284ce435663dd",
+     "size": "790983"
+    },
+    "worksofthomas01adam_page_numbers.json": {
+     "md5": "5d3728a22e6f68595283775940b1ca04",
+     "sha1": "55a22a18f893ab9513cb2e292f4ffbf6bf92c0de",
+     "size": "91360"
+    }
+   },
+   "rights_basis": [
+    "US: published 1861 <= 1930",
+    "basis: author-death; life+70: Adams, Thomas, fl. 1612-1653 d. 1653 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3027,
+   "file": "worksofthomas01adam.ia-ocr.jsonl.gz",
+   "file_sha256": "56107d67198b35e1643bbc8ca03028bb9090d5c43d3646000b0fa4316e0ee8d4",
+   "file_bytes": 800707
+  },
+  {
+   "ia_identifier": "worksofthomas02adam",
+   "col_id": "col:36",
+   "title": "The works of Thomas Adams : being the sum of his sermons, meditations, and other divine and moral discourses",
+   "author": "Adams, Thomas, fl. 1612-1653",
+   "pub_year": 1861,
+   "scan_url": "https://archive.org/details/worksofthomas02adam",
+   "title_page_url": "https://archive.org/details/worksofthomas02adam/page/n9",
+   "leaf_url": "https://archive.org/details/worksofthomas02adam/page/n{leaf}",
+   "ia_files": {
+    "worksofthomas02adam_hocr_pageindex.json.gz": {
+     "md5": "9861106327313d6cec3a5dc08bf00d06",
+     "sha1": "5244faee8998bf5d57068e79d486b6296c3a6c6e",
+     "size": "7566"
+    },
+    "worksofthomas02adam_hocr_searchtext.txt.gz": {
+     "md5": "c031a8cfa49c79b55ac34f2bed1f243c",
+     "sha1": "006b35028d7b7e7f2b419875c0afb8de17539542",
+     "size": "868650"
+    },
+    "worksofthomas02adam_page_numbers.json": {
+     "md5": "03164e6f1ea9de004595e40b2ac054f3",
+     "sha1": "b1ce904b2c8a818402063e4c1df58e448417d075",
+     "size": "101693"
+    }
+   },
+   "rights_basis": [
+    "US: published 1861 <= 1930",
+    "basis: author-death; life+70: Adams, Thomas, fl. 1612-1653 d. 1653 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3257,
+   "file": "worksofthomas02adam.ia-ocr.jsonl.gz",
+   "file_sha256": "c1a5d4dab0eeca31f25d1688502e6ded8ec8c3ccd499f3255cf14e19dd6919a3",
+   "file_bytes": 874996
+  },
+  {
+   "ia_identifier": "protestantexiles01agne",
+   "col_id": "col:44",
+   "title": "Protestant exiles from France, chiefly in the reign of Louis XIV; or, The Huguenot refugees and their descendants in Great Britain and Ireland",
+   "author": "Agnew, David C. A. (David Carnegie Andrew), 1821-1887",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/protestantexiles01agne",
+   "title_page_url": "https://archive.org/details/protestantexiles01agne/page/n11",
+   "leaf_url": "https://archive.org/details/protestantexiles01agne/page/n{leaf}",
+   "ia_files": {
+    "protestantexiles01agne_hocr_pageindex.json.gz": {
+     "md5": "d9826b7dc2a45049e1c3328a849e3366",
+     "sha1": "d3b97375502fb37049f86d0fb2009647a328043a",
+     "size": "6043"
+    },
+    "protestantexiles01agne_hocr_searchtext.txt.gz": {
+     "md5": "2b2b5f84ab50afee4a64ef431ee65486",
+     "sha1": "4ac6f327e85c07cbf1c99fdda3ea07746752211f",
+     "size": "869894"
+    },
+    "protestantexiles01agne_page_numbers.json": {
+     "md5": "25824e6430caf7a86163c26dc447e61d",
+     "sha1": "fff3e0ab271bee4b343c7daa7392efb1e26ff621",
+     "size": "80839"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Agnew, David C. A. (David Carnegie Andrew), 1821-1887 d. 1887 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5776,
+   "file": "protestantexiles01agne.ia-ocr.jsonl.gz",
+   "file_sha256": "91ec59899876b8f4bee62953478ac60232eae0c3ce6a7dc4e0c63446e8bd0a51",
+   "file_bytes": 919845
+  },
+  {
+   "ia_identifier": "protestantexiles02agne_0",
+   "col_id": "col:45",
+   "title": "Protestant exiles from France, chiefly in the reign of Louis XIV; or, The Huguenot refugees and their descendants in Great Britain and Ireland",
+   "author": "Agnew, David C. A. (David Carnegie Andrew), 1821-1887",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/protestantexiles02agne_0",
+   "title_page_url": "https://archive.org/details/protestantexiles02agne_0/page/n11",
+   "leaf_url": "https://archive.org/details/protestantexiles02agne_0/page/n{leaf}",
+   "ia_files": {
+    "protestantexiles02agne_0_hocr_pageindex.json.gz": {
+     "md5": "50da0309cc1d2faac5285cdf3d102f37",
+     "sha1": "62a65966a9d69665e7d11337a064329c4c9e7fe3",
+     "size": "7202"
+    },
+    "protestantexiles02agne_0_hocr_searchtext.txt.gz": {
+     "md5": "a2323309602c4e2547e9a57e791301d4",
+     "sha1": "f661d51372a6873e53216ef191c6d50571702e5b",
+     "size": "1049168"
+    },
+    "protestantexiles02agne_0_page_numbers.json": {
+     "md5": "e7ffa9eb61966cf7e51c4456eedd2e29",
+     "sha1": "da62fa77570fbf970200eed102cb477fc21b338e",
+     "size": "95502"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Agnew, David C. A. (David Carnegie Andrew), 1821-1887 d. 1887 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 7530,
+   "file": "protestantexiles02agne_0.ia-ocr.jsonl.gz",
+   "file_sha256": "ad2a73efc7f2d56aeb9ec4b31af57b925877852b37702c7d486f188330dc25c7",
+   "file_bytes": 1117612
+  },
+  {
+   "ia_identifier": "lawsfromheavenfo00arnorich",
+   "col_id": "col:459",
+   "title": "Laws from heaven for life on earth : illustrations of the book of Proverbs",
+   "author": "Arnot, William, 1808-1875",
+   "pub_year": 1873,
+   "scan_url": "https://archive.org/details/lawsfromheavenfo00arnorich",
+   "title_page_url": "https://archive.org/details/lawsfromheavenfo00arnorich/page/n4",
+   "leaf_url": "https://archive.org/details/lawsfromheavenfo00arnorich/page/n{leaf}",
+   "ia_files": {
+    "lawsfromheavenfo00arnorich_hocr_pageindex.json.gz": {
+     "md5": "2fa004fe3e2fe779f3892b01a7e79e12",
+     "sha1": "c1f0da10b3205daf84ffc10439c5a168395243c0",
+     "size": "7261"
+    },
+    "lawsfromheavenfo00arnorich_hocr_searchtext.txt.gz": {
+     "md5": "4fe5aaa3de62ebbdb90b63e909404024",
+     "sha1": "96041d23d078d0fef2497e354a4648d5a226b548",
+     "size": "499371"
+    },
+    "lawsfromheavenfo00arnorich_page_numbers.json": {
+     "md5": "1f8c209d52b6513dc7ff09ea12ec415b",
+     "sha1": "de19284afd3ec76a3e95a3a0bd2ac92a6e418385",
+     "size": "101341"
+    }
+   },
+   "rights_basis": [
+    "US: published 1873 <= 1930",
+    "basis: author-death; life+70: Arnot, William, 1808-1875 d. 1875 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1629,
+   "file": "lawsfromheavenfo00arnorich.ia-ocr.jsonl.gz",
+   "file_sha256": "c44a848303f79264a1bb8520eed5fa54b4a2babf47c696ed980e10345b551ae0",
+   "file_bytes": 497929
+  },
+  {
+   "ia_identifier": "journalofrevfran02asbu",
+   "col_id": "col:467",
+   "title": "Journal of Rev. Francis Asbury : bishop of the Methodist Episcopal Church",
+   "author": "Asbury, Francis, 1745-1816",
+   "pub_year": 1852,
+   "scan_url": "https://archive.org/details/journalofrevfran02asbu",
+   "title_page_url": "https://archive.org/details/journalofrevfran02asbu/page/n10",
+   "leaf_url": "https://archive.org/details/journalofrevfran02asbu/page/n{leaf}",
+   "ia_files": {
+    "journalofrevfran02asbu_hocr_pageindex.json.gz": {
+     "md5": "b3c15b02d26a2e864abb7f652ccafd6c",
+     "sha1": "2658d8683115d907e41aa8e15a8f9f1dedc457ba",
+     "size": "6136"
+    },
+    "journalofrevfran02asbu_hocr_searchtext.txt.gz": {
+     "md5": "e81e354afa0a01afb87d473ad3d90c77",
+     "sha1": "92a072b4329757eac4718416ec2b362ef4bdf5b5",
+     "size": "391127"
+    },
+    "journalofrevfran02asbu_page_numbers.json": {
+     "md5": "bdb906525329b167339e225203aa119c",
+     "sha1": "3d795c54b298f6f6cf4e836b78f0b996ddffb4d2",
+     "size": "84853"
+    }
+   },
+   "rights_basis": [
+    "US: published 1852 <= 1930",
+    "basis: author-death; life+70: Asbury, Francis, 1745-1816 d. 1816 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4281,
+   "file": "journalofrevfran02asbu.ia-ocr.jsonl.gz",
+   "file_sha256": "e4d44bc69b34c01f6bd82359d734f0bcc62517fdc64ebc624e524a7117eaf15d",
+   "file_bytes": 440197
+  },
+  {
+   "ia_identifier": "messagedisciple00ainsgoog",
+   "col_id": "col:47",
+   "title": "The Message of the Disciples for the Union of the Church, Including Their Origin and History",
+   "author": "Peter Ainslie",
+   "pub_year": 1913,
+   "scan_url": "https://archive.org/details/messagedisciple00ainsgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "messagedisciple00ainsgoog_djvu.txt": {
+     "md5": "354cc293d32982dad8caf45be5494613",
+     "sha1": "cf8ed1b626e6ec3bbcfe0042fe34600e632058c9",
+     "size": "452155"
+    }
+   },
+   "rights_basis": [
+    "US: published 1913 <= 1930",
+    "basis: author-death; life+70: Peter Ainslie d. 1934 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 890,
+   "file": "messagedisciple00ainsgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "7b9e9435eab2d8aba3d2110aa42b3ad725dd36a662fedd406651d82aca8e6126",
+   "file_bytes": 155054
+  },
+  {
+   "ia_identifier": "methodistmemori00atmogoog",
+   "col_id": "col:543",
+   "title": "The Methodist memorial, an impartial sketch of the lives and characters of the preachers among ...",
+   "author": "Charles Atmore",
+   "pub_year": 1871,
+   "scan_url": "https://archive.org/details/methodistmemori00atmogoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "methodistmemori00atmogoog_djvu.txt": {
+     "md5": "c22a60f4e9ab4ac8d439b13871833868",
+     "sha1": "9395d932e7de996d13a3568f8da4198392683869",
+     "size": "706113"
+    }
+   },
+   "rights_basis": [
+    "US: published 1871 <= 1930",
+    "basis: author-death; life+70: Charles Atmore d. 1826 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1724,
+   "file": "methodistmemori00atmogoog.ia-ocr.jsonl.gz",
+   "file_sha256": "c638397c38df5c234e9cc267bd41a9de69295a4027ff7fd8ae24ad4ce1632a50",
+   "file_bytes": 277934
+  },
+  {
+   "ia_identifier": "bibledoctrineofi00manl",
+   "col_id": "col:5589",
+   "title": "The Bible doctrine of inspiration explained and vindicated",
+   "author": "Manly, Basil, 1825-1892",
+   "pub_year": 1888,
+   "scan_url": "https://archive.org/details/bibledoctrineofi00manl",
+   "title_page_url": "https://archive.org/details/bibledoctrineofi00manl/page/n7",
+   "leaf_url": "https://archive.org/details/bibledoctrineofi00manl/page/n{leaf}",
+   "ia_files": {
+    "bibledoctrineofi00manl_hocr_pageindex.json.gz": {
+     "md5": "b7f818c61e8d9387f0345ab05da6b856",
+     "sha1": "376282baadd76f146188b8457591eb3cd9ca9db6",
+     "size": "3340"
+    },
+    "bibledoctrineofi00manl_hocr_searchtext.txt.gz": {
+     "md5": "14df0d2e69232cefa47e4b752acc4bb2",
+     "sha1": "9b9f25ba0fa65344ec3d7f185f21078c4c7c0211",
+     "size": "145063"
+    },
+    "bibledoctrineofi00manl_page_numbers.json": {
+     "md5": "4fea43ccc5c6dac4800eed42348473ec",
+     "sha1": "2a4b10030ae56fc8c7778be8e3ad80c02ef4fd29",
+     "size": "47359"
+    }
+   },
+   "rights_basis": [
+    "US: published 1888 <= 1930",
+    "basis: author-death; life+70: Manly, Basil, 1825-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 913,
+   "file": "bibledoctrineofi00manl.ia-ocr.jsonl.gz",
+   "file_sha256": "d849d928d644c0cc879e61a27679f97e277092dcdc89e481e91a8b0a7efaf4d9",
+   "file_bytes": 150333
+  },
+  {
+   "ia_identifier": "apleafortheaugs00mannuoft",
+   "col_id": "col:5590",
+   "title": "A plea for the Augsburg Confession : in answer to the objections of the Definite platform ; an address to all ministers and laymen of the evangelical church of the United States",
+   "author": "Mann, W. J. (William Julius), 1819-1892",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/apleafortheaugs00mannuoft",
+   "title_page_url": "https://archive.org/details/apleafortheaugs00mannuoft/page/n8",
+   "leaf_url": "https://archive.org/details/apleafortheaugs00mannuoft/page/n{leaf}",
+   "ia_files": {
+    "apleafortheaugs00mannuoft_hocr_pageindex.json.gz": {
+     "md5": "071b696a83ba6a877191d1895d5fd411",
+     "sha1": "fc7a91c533b22f4f8871772ef622b32bc88835ba",
+     "size": "1010"
+    },
+    "apleafortheaugs00mannuoft_hocr_searchtext.txt.gz": {
+     "md5": "1d37e26ead3cebf50d3e89e38754c573",
+     "sha1": "face1cf2cd1c3570e8969a9449278503df0f80a0",
+     "size": "52637"
+    },
+    "apleafortheaugs00mannuoft_page_numbers.json": {
+     "md5": "cad9c3127c9353b85c48a6f033d2d3ee",
+     "sha1": "79b79e1bec2eaf5dbd02030760a0c4338e278c01",
+     "size": "15006"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Mann, W. J. (William Julius), 1819-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 517,
+   "file": "apleafortheaugs00mannuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "83a8849676afc22f5c96e3035a7bcbc08dd16e0b471b43d37e805c99f378d1bf",
+   "file_bytes": 59567
+  },
+  {
+   "ia_identifier": "cu31924029349234",
+   "col_id": "col:6013",
+   "title": "The lives of Robert and Mary Moffat",
+   "author": "Moffat, John Smith, 1835-1918",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/cu31924029349234",
+   "title_page_url": "https://archive.org/details/cu31924029349234/page/n10",
+   "leaf_url": "https://archive.org/details/cu31924029349234/page/n{leaf}",
+   "ia_files": {
+    "cu31924029349234_hocr_pageindex.json.gz": {
+     "md5": "a85e016b971a48bf8d55fa602a7817d2",
+     "sha1": "6bbad6bab3cd00885986b3028c6b65e920aff03d",
+     "size": "6392"
+    },
+    "cu31924029349234_hocr_searchtext.txt.gz": {
+     "md5": "d7d7e6b80967394950ac7da38aad515b",
+     "sha1": "8f0ff988c66baea232fb919ed36b3f8cf8e11c36",
+     "size": "352427"
+    },
+    "cu31924029349234_page_numbers.json": {
+     "md5": "c2cd113cc1744be9452d743203250cfc",
+     "sha1": "a4a1cbdb5623b6e31e8abf5708cae74c4e89d3d3",
+     "size": "91595"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Moffat, John Smith, 1835-1918 d. 1918 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1667,
+   "file": "cu31924029349234.ia-ocr.jsonl.gz",
+   "file_sha256": "a5ff0d76b3ba606c627c3f5f9d6c6f9c8eec2ba34df937fe6a5ca27ea6b62830",
+   "file_bytes": 352731
+  },
+  {
+   "ia_identifier": "abriefcompendbi00publgoog",
+   "col_id": "col:64",
+   "title": "A brief compend of Bible truth",
+   "author": "Alexander, Archibald, 1772-1851; Presbyterian Church in the U.S.A. (Old School). Board of Publication",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/abriefcompendbi00publgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "abriefcompendbi00publgoog_djvu.txt": {
+     "md5": "336741fdf2626682676a5dc32e48ddbb",
+     "sha1": "7036464389e47da173ac65f18e61d2d8cdf246be",
+     "size": "361987"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "basis: author-death; life+70: Alexander, Archibald, 1772-1851 d. 1851 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1024,
+   "file": "abriefcompendbi00publgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "1ccc6da40073c2191d122282ef6b809c74a14c5e66ba56397cd8c60219fc08c6",
+   "file_bytes": 134578
+  },
+  {
+   "ia_identifier": "evidencesofauth00alex",
+   "col_id": "col:65",
+   "title": "Evidences of the authenticity, inspiration, and canonical authority of the Holy Scriptures",
+   "author": "Alexander, Archibald, 1772-1851; Presbyterian Church in the U.S.A. (Old School). Board of Publication",
+   "pub_year": 1836,
+   "scan_url": "https://archive.org/details/evidencesofauth00alex",
+   "title_page_url": "https://archive.org/details/evidencesofauth00alex/page/n7",
+   "leaf_url": "https://archive.org/details/evidencesofauth00alex/page/n{leaf}",
+   "ia_files": {
+    "evidencesofauth00alex_hocr_pageindex.json.gz": {
+     "md5": "a458dee4bb4aa2bcfb7d589d30a1208a",
+     "sha1": "bb38abdab07569b7eee0ccf195a7498f54cff562",
+     "size": "3856"
+    },
+    "evidencesofauth00alex_hocr_searchtext.txt.gz": {
+     "md5": "0349821468d0ad9aa19d10bb0105f986",
+     "sha1": "51db72f82ee90b10c32a7d03f614d8d21734891f",
+     "size": "228502"
+    },
+    "evidencesofauth00alex_page_numbers.json": {
+     "md5": "a1040bafe26c35482e9e20cb8d568578",
+     "sha1": "c7018aff8632c43a61c862ba22d1fbd516cc9f9d",
+     "size": "54479"
+    }
+   },
+   "rights_basis": [
+    "US: published 1836 <= 1930",
+    "basis: author-death; life+70: Alexander, Archibald, 1772-1851 d. 1851 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 915,
+   "file": "evidencesofauth00alex.ia-ocr.jsonl.gz",
+   "file_sha256": "749d12db860179fdbf6927ae03a4e237769bf378e44e5f4efa17275ec20ba750",
+   "file_bytes": 227583
+  },
+  {
+   "ia_identifier": "convocationbook00sancgoog",
+   "col_id": "col:6504",
+   "title": "The convocation book of MDCVI, commonly called Bishop Overall's convocation book, concerning the government of God's catholic church and the kingdoms of the whole world",
+   "author": "Overall, John, 1560-1619",
+   "pub_year": 1844,
+   "scan_url": "https://archive.org/details/convocationbook00sancgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "convocationbook00sancgoog_djvu.txt": {
+     "md5": "e81978c3fb909bf0394cd13f5e00a859",
+     "sha1": "67c249a39107f05f178d604055e5655a237bc7f1",
+     "size": "764988"
+    }
+   },
+   "rights_basis": [
+    "US: published 1844 <= 1930",
+    "basis: author-death; life+70: Overall, John, 1560-1619 d. 1619 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3087,
+   "file": "convocationbook00sancgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "43163f8747d51ab5b35e6de4ced715f086a6c381cfad2f25d7aeadbed3afbe67",
+   "file_bytes": 321868
+  },
+  {
+   "ia_identifier": "expositionof02owen",
+   "col_id": "col:6523",
+   "title": "An exposition of the Epistle to the Hebrews;",
+   "author": "Owen, John, 1616-1683; Williams, Edward, 1750-1813, ed",
+   "pub_year": 1811,
+   "scan_url": "https://archive.org/details/expositionof02owen",
+   "title_page_url": "https://archive.org/details/expositionof02owen/page/n11",
+   "leaf_url": "https://archive.org/details/expositionof02owen/page/n{leaf}",
+   "ia_files": {
+    "expositionof02owen_hocr_pageindex.json.gz": {
+     "md5": "3323f8771d86227ea6d42fec56e81635",
+     "sha1": "e00ed471634cbee93507be7ef24ded137e49b629",
+     "size": "7291"
+    },
+    "expositionof02owen_hocr_searchtext.txt.gz": {
+     "md5": "861965da62dc194aae0a8343acb29dee",
+     "sha1": "57b0836c4e53adb09aaff88aff518ded6973ecd4",
+     "size": "410054"
+    },
+    "expositionof02owen_page_numbers.json": {
+     "md5": "76179a68d671dce31018cab9b3fe6aee",
+     "sha1": "e61bbb034e333c581d5fedbaff87cbef0decce86",
+     "size": "103302"
+    }
+   },
+   "rights_basis": [
+    "US: published 1811 <= 1930",
+    "basis: author-death; life+70: Owen, John, 1616-1683 d. 1683 (IA creator authority dates); Williams, Edward, 1750-1813, ed d. 1813 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1499,
+   "file": "expositionof02owen.ia-ocr.jsonl.gz",
+   "file_sha256": "d28366b025b92ce21dc3f64e358807c012cb8300247c4aae0db24e675dda86d1",
+   "file_bytes": 404980
+  },
+  {
+   "ia_identifier": "expositionof03owen",
+   "col_id": "col:6524",
+   "title": "An exposition of the Epistle to the Hebrews;",
+   "author": "Owen, John, 1616-1683; Williams, Edward, 1750-1813, ed",
+   "pub_year": 1811,
+   "scan_url": "https://archive.org/details/expositionof03owen",
+   "title_page_url": "https://archive.org/details/expositionof03owen/page/n11",
+   "leaf_url": "https://archive.org/details/expositionof03owen/page/n{leaf}",
+   "ia_files": {
+    "expositionof03owen_hocr_pageindex.json.gz": {
+     "md5": "7fe3e6b1d0b9b3e43b45e6922c5d3aa1",
+     "sha1": "0a5e582f983306075b940ff7e834e532f0d4688c",
+     "size": "8251"
+    },
+    "expositionof03owen_hocr_searchtext.txt.gz": {
+     "md5": "d962186d16cccfa60331999d4c2ff41a",
+     "sha1": "be15784c22f29a55069b79b4045660cb51ebc038",
+     "size": "448659"
+    },
+    "expositionof03owen_page_numbers.json": {
+     "md5": "f4f2ade680ddb0f36923979522d5b4dd",
+     "sha1": "4826161d376dd26393f508bc4366843173cb4be3",
+     "size": "115640"
+    }
+   },
+   "rights_basis": [
+    "US: published 1811 <= 1930",
+    "basis: author-death; life+70: Owen, John, 1616-1683 d. 1683 (IA creator authority dates); Williams, Edward, 1750-1813, ed d. 1813 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2210,
+   "file": "expositionof03owen.ia-ocr.jsonl.gz",
+   "file_sha256": "543ecacd9881af7209a23f8761877c25e1cbd7fdf56a8087978a25834140790a",
+   "file_bytes": 452026
+  },
+  {
+   "ia_identifier": "expositionof04owen",
+   "col_id": "col:6525",
+   "title": "An exposition of the Epistle to the Hebrews;",
+   "author": "Owen, John, 1616-1683; Williams, Edward, 1750-1813, ed",
+   "pub_year": 1811,
+   "scan_url": "https://archive.org/details/expositionof04owen",
+   "title_page_url": "https://archive.org/details/expositionof04owen/page/n9",
+   "leaf_url": "https://archive.org/details/expositionof04owen/page/n{leaf}",
+   "ia_files": {
+    "expositionof04owen_hocr_pageindex.json.gz": {
+     "md5": "3c79b119434f8bb60f21285def91414f",
+     "sha1": "9c9e053b3baf9d125a8530114ee9d63f18d632d9",
+     "size": "6145"
+    },
+    "expositionof04owen_hocr_searchtext.txt.gz": {
+     "md5": "1a7ddb48805bb32f19f3ed09137f07d1",
+     "sha1": "1bd871aecd51bf725a7a0130a570fbaf0662994e",
+     "size": "345318"
+    },
+    "expositionof04owen_page_numbers.json": {
+     "md5": "c5fdf08ef75287a6f103f134bbd5b287",
+     "sha1": "c68a23ca1ed2102ba237a3ccaf6a9ba24e825e56",
+     "size": "86669"
+    }
+   },
+   "rights_basis": [
+    "US: published 1811 <= 1930",
+    "basis: author-death; life+70: Owen, John, 1616-1683 d. 1683 (IA creator authority dates); Williams, Edward, 1750-1813, ed d. 1813 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2595,
+   "file": "expositionof04owen.ia-ocr.jsonl.gz",
+   "file_sha256": "bf96ba139f11fbfff19cd099cf9dd100b11ae2f5a2a3f8bf54883ce113fff990",
+   "file_bytes": 358500
+  },
+  {
+   "ia_identifier": "newengl01back",
+   "col_id": "col:657",
+   "title": "A history of New England : with particular reference to the denomination of Christians called Baptists",
+   "author": "Backus, Isaac, 1724-1806",
+   "pub_year": 1871,
+   "scan_url": "https://archive.org/details/newengl01back",
+   "title_page_url": "https://archive.org/details/newengl01back/page/n9",
+   "leaf_url": "https://archive.org/details/newengl01back/page/n{leaf}",
+   "ia_files": {
+    "newengl01back_hocr_pageindex.json.gz": {
+     "md5": "80ec8325b7e7c6d2b3c2ebf6fb2ab581",
+     "sha1": "f4dcf73604ea37f66fbd439211780edc50525e1c",
+     "size": "6920"
+    },
+    "newengl01back_hocr_searchtext.txt.gz": {
+     "md5": "a9e5c8091556e7b2c23c3db53acb0732",
+     "sha1": "26269d583fad7c202bb02173ee15bd55118835f1",
+     "size": "541982"
+    },
+    "newengl01back_page_numbers.json": {
+     "md5": "2b1261297d9964419659413550ba22f1",
+     "sha1": "356aba1a35249cf010f9578255ecff113026befb",
+     "size": "96065"
+    }
+   },
+   "rights_basis": [
+    "US: published 1871 <= 1930",
+    "basis: author-death; life+70: Backus, Isaac, 1724-1806 d. 1806 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2722,
+   "file": "newengl01back.ia-ocr.jsonl.gz",
+   "file_sha256": "e5d27bfd7508dc4b60c76caeddafc9772aa99a0bd90d33ea3c6b498d30abec27",
+   "file_bytes": 546700
+  },
+  {
+   "ia_identifier": "newengl02back",
+   "col_id": "col:658",
+   "title": "A history of New England : with particular reference to the denomination of Christians called Baptists",
+   "author": "Backus, Isaac, 1724-1806",
+   "pub_year": 1871,
+   "scan_url": "https://archive.org/details/newengl02back",
+   "title_page_url": "https://archive.org/details/newengl02back/page/n9",
+   "leaf_url": "https://archive.org/details/newengl02back/page/n{leaf}",
+   "ia_files": {
+    "newengl02back_hocr_pageindex.json.gz": {
+     "md5": "ae286e16e34fb9665a6b583836df08e2",
+     "sha1": "6d5507ee3f19844468269d0e81652c866608d767",
+     "size": "7419"
+    },
+    "newengl02back_hocr_searchtext.txt.gz": {
+     "md5": "52ca1d4a9424bbdf10014d0c2a12b548",
+     "sha1": "ec0a5116c8d102058b4d0d82876be6fbf3ff7045",
+     "size": "541639"
+    },
+    "newengl02back_page_numbers.json": {
+     "md5": "05c0c31972ecf8569a95db0e47294f5a",
+     "sha1": "9da5ef32f6e96591ddf187fc8f0d242d745ccc26",
+     "size": "103390"
+    }
+   },
+   "rights_basis": [
+    "US: published 1871 <= 1930",
+    "basis: author-death; life+70: Backus, Isaac, 1724-1806 d. 1806 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2476,
+   "file": "newengl02back.ia-ocr.jsonl.gz",
+   "file_sha256": "1b0e50ef8dad1c3a01866f00f05dec92d58b92ddb410f82d51b7133533a4b054",
+   "file_bytes": 536922
+  },
+  {
+   "ia_identifier": "brokenhomeorless00palm",
+   "col_id": "col:6616",
+   "title": "The broken home ; or, Lessons in sorrow",
+   "author": "Palmer, B. M. (Benjamin Morgan), 1818-1902",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/brokenhomeorless00palm",
+   "title_page_url": "https://archive.org/details/brokenhomeorless00palm/page/n7",
+   "leaf_url": "https://archive.org/details/brokenhomeorless00palm/page/n{leaf}",
+   "ia_files": {
+    "brokenhomeorless00palm_hocr_pageindex.json.gz": {
+     "md5": "ccd343c9aa539258998e50ffc917ec6e",
+     "sha1": "f9c5dd942725f9908b44cebdc740298ea9a5f29f",
+     "size": "2086"
+    },
+    "brokenhomeorless00palm_hocr_searchtext.txt.gz": {
+     "md5": "8202b29b6b1001724bc5cd4aca7ba465",
+     "sha1": "1bf3494f41dcc9097d13477fa9029afdee501255",
+     "size": "71783"
+    },
+    "brokenhomeorless00palm_page_numbers.json": {
+     "md5": "1eedd729ef41bab5e3dd074f879fad6f",
+     "sha1": "8b11b716d4466a1d2497c2441a08112b0258253c",
+     "size": "30500"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "basis: author-death; life+70: Palmer, B. M. (Benjamin Morgan), 1818-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 614,
+   "file": "brokenhomeorless00palm.ia-ocr.jsonl.gz",
+   "file_sha256": "9c718944e7725af35ad645c98b6f05f09088f18663fa7bacd89c7aa97d3124d4",
+   "file_bytes": 76378
+  },
+  {
+   "ia_identifier": "familyinitscivil00palm",
+   "col_id": "col:6617",
+   "title": "The family in its civil and churchly aspects; an essay in two parts",
+   "author": "Palmer, B. M. (Benjamin Morgan), 1818-1902",
+   "pub_year": 1876,
+   "scan_url": "https://archive.org/details/familyinitscivil00palm",
+   "title_page_url": "https://archive.org/details/familyinitscivil00palm/page/n7",
+   "leaf_url": "https://archive.org/details/familyinitscivil00palm/page/n{leaf}",
+   "ia_files": {
+    "familyinitscivil00palm_hocr_pageindex.json.gz": {
+     "md5": "9db5277c6598d15fe6a03912897a314a",
+     "sha1": "1aa4c788f692086d9c42c13aa6c82c356f02039a",
+     "size": "3513"
+    },
+    "familyinitscivil00palm_hocr_searchtext.txt.gz": {
+     "md5": "db5ff8d9bc8a13c9440fd7bd5b28821b",
+     "sha1": "0fa3ce0e6f2acdbe574ab9946a67b8ea45ab5950",
+     "size": "106373"
+    },
+    "familyinitscivil00palm_page_numbers.json": {
+     "md5": "d2d6edc636b215d018faccd1cc2c61f4",
+     "sha1": "f54677e366bff758cd659e082afad37dcdd79361",
+     "size": "51937"
+    }
+   },
+   "rights_basis": [
+    "US: published 1876 <= 1930",
+    "basis: author-death; life+70: Palmer, B. M. (Benjamin Morgan), 1818-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 406,
+   "file": "familyinitscivil00palm.ia-ocr.jsonl.gz",
+   "file_sha256": "1de3770a8c029b892d844017f26ddbdf16ba96b3589cb3f864bc4286ceed389e",
+   "file_bytes": 106482
+  },
+  {
+   "ia_identifier": "southherperilher00palm",
+   "col_id": "col:6619",
+   "title": "The South: her peril, and her duty. A discourse",
+   "author": "Palmer, Benjamin Morgan, 1781-1847. [from old catalog]",
+   "pub_year": 1860,
+   "scan_url": "https://archive.org/details/southherperilher00palm",
+   "title_page_url": "https://archive.org/details/southherperilher00palm/page/n5",
+   "leaf_url": "https://archive.org/details/southherperilher00palm/page/n{leaf}",
+   "ia_files": {
+    "southherperilher00palm_hocr_pageindex.json.gz": {
+     "md5": "514f105b9d8fbbad71a70e7910d32ada",
+     "sha1": "abe3b23ba032ecdea9bb4e12b63853dd3e3b3184",
+     "size": "358"
+    },
+    "southherperilher00palm_hocr_searchtext.txt.gz": {
+     "md5": "36e7e078c51b8fcef29beec320f7df75",
+     "sha1": "f7e771990f193eed3b0839857d130e795b57c467",
+     "size": "19500"
+    },
+    "southherperilher00palm_page_numbers.json": {
+     "md5": "6cc646029dc9040d46c9a25fa9be9165",
+     "sha1": "96485d44263dd36c1506e00c0e13254cae76ec40",
+     "size": "4544"
+    }
+   },
+   "rights_basis": [
+    "US: published 1860 <= 1930",
+    "basis: author-death; life+70: Palmer, Benjamin Morgan, 1781-1847. [from old catalog] d. 1847 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 64,
+   "file": "southherperilher00palm.ia-ocr.jsonl.gz",
+   "file_sha256": "70423607b3820d512fc20020857cd6295e1b761a92d896cab76c37c6c67279f2",
+   "file_bytes": 20124
+  },
+  {
+   "ia_identifier": "faithanditseffe00palmgoog",
+   "col_id": "col:6626",
+   "title": "Faith and Its Effects; Or, Fragments from My Portfolio ...",
+   "author": "Phoebe Palmer",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/faithanditseffe00palmgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "faithanditseffe00palmgoog_djvu.txt": {
+     "md5": "0909601af9f38c18e7e7e8c36f326611",
+     "sha1": "ca34f6ccde6673c2ecfada44702f0adc21c5585d",
+     "size": "526261"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Phoebe Palmer d. 1874 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1783,
+   "file": "faithanditseffe00palmgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "fc73eebf6bf2eb426a8e2a914c93ff70a3a4a4d3147184c90434d8275b841b77",
+   "file_bytes": 225037
+  },
+  {
+   "ia_identifier": "cihm_93545",
+   "col_id": "col:6627",
+   "title": "Four years in the old world [microform] : comprising the travels, incidents, and evangelistic labors of Dr. and Mrs. Palmer in England, Ireland, Scotland and Wales",
+   "author": "Palmer, Phoebe, 1807-1874",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/cihm_93545",
+   "title_page_url": "https://archive.org/details/cihm_93545/page/n12",
+   "leaf_url": "https://archive.org/details/cihm_93545/page/n{leaf}",
+   "ia_files": {
+    "cihm_93545_hocr_pageindex.json.gz": {
+     "md5": "41d7ae53a4a49edb883469a0ec83be52",
+     "sha1": "52ef202ddc449b401b99fb8cf6140fb881d22b22",
+     "size": "8917"
+    },
+    "cihm_93545_hocr_searchtext.txt.gz": {
+     "md5": "df3cc8208f89d2780394f82f573a4956",
+     "sha1": "6738b56aefe34cb2d77c111d382b4271a3de5cc4",
+     "size": "476945"
+    },
+    "cihm_93545_page_numbers.json": {
+     "md5": "51e00cb87f0f02cf2644ff7fdf424beb",
+     "sha1": "f6435b5813c27d7ca77f94dad342b9d7ab863474",
+     "size": "125547"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Palmer, Phoebe, 1807-1874 d. 1874 (IA creator authority dates)",
+    "front matter through the title page (leaf n12) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4978,
+   "file": "cihm_93545.ia-ocr.jsonl.gz",
+   "file_sha256": "76e5c0db20180f18c762b04d72ee0a28c23756b18e7edf78e9736a80f4af0ba2",
+   "file_bytes": 559771
+  },
+  {
+   "ia_identifier": "cihm_49433",
+   "col_id": "col:6628",
+   "title": "Incidental illustrations of the economy of salvation, its doctrines and duties [microform]",
+   "author": "Palmer, Phoebe, 1807-1874",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/cihm_49433",
+   "title_page_url": "https://archive.org/details/cihm_49433/page/n12",
+   "leaf_url": "https://archive.org/details/cihm_49433/page/n{leaf}",
+   "ia_files": {
+    "cihm_49433_hocr_pageindex.json.gz": {
+     "md5": "039400f245a7b90582f9c3be4b96a9f1",
+     "sha1": "c08749a9fc02b3b6d315bb6ff9227024da7eed7f",
+     "size": "4753"
+    },
+    "cihm_49433_hocr_searchtext.txt.gz": {
+     "md5": "27ce6d492ca0ad1ec201a2fc331dd973",
+     "sha1": "bff90d062590d4120d1c48b9881cf366e8fc3f7d",
+     "size": "237256"
+    },
+    "cihm_49433_page_numbers.json": {
+     "md5": "e414a8ac027f3b403e758c9d3ec89ba4",
+     "sha1": "f3c4a734bc9e7ab86719b354434108af1051d99f",
+     "size": "67404"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Palmer, Phoebe, 1807-1874 d. 1874 (IA creator authority dates)",
+    "front matter through the title page (leaf n12) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2365,
+   "file": "cihm_49433.ia-ocr.jsonl.gz",
+   "file_sha256": "df9fab9ed6187e666c98c9586dcff1a1cdca964d9e73abb524f3bfb3732bb0db",
+   "file_bytes": 275963
+  },
+  {
+   "ia_identifier": "presenttomychri00palmgoog",
+   "col_id": "col:6630",
+   "title": "Present to my Christian friend on entire devotion to God",
+   "author": "Phoebe Palmer",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/presenttomychri00palmgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "presenttomychri00palmgoog_djvu.txt": {
+     "md5": "194ef3f61f430f921e158a1604dad6a5",
+     "sha1": "f2221f73f0db8d51dc03490ccc43d8b1c3de9f0d",
+     "size": "197864"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "basis: author-death; life+70: Phoebe Palmer d. 1874 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 675,
+   "file": "presenttomychri00palmgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "3460a0eac05a73a385ea3d305c59139d27370d735df79df4d7310e81e06785be",
+   "file_bytes": 80765
+  },
+  {
+   "ia_identifier": "a603101200palmuoft",
+   "col_id": "col:6633",
+   "title": "Dissertations on subjects relating to the \"Orthodox\" or \"Eastern-Catholic\" communion",
+   "author": "Palmer, William, 1811-1879",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/a603101200palmuoft",
+   "title_page_url": "https://archive.org/details/a603101200palmuoft/page/n4",
+   "leaf_url": "https://archive.org/details/a603101200palmuoft/page/n{leaf}",
+   "ia_files": {
+    "a603101200palmuoft_hocr_pageindex.json.gz": {
+     "md5": "3eebea35bd2aee59fec1ff434c44b1ea",
+     "sha1": "7eddb096fd2ece43d22400f47618d6eaa78f54b2",
+     "size": "4296"
+    },
+    "a603101200palmuoft_hocr_searchtext.txt.gz": {
+     "md5": "40a31e64a3d10fbd8bced20d33980c13",
+     "sha1": "30bb150b13815250d3b12b25d8bd6f9119332222",
+     "size": "286505"
+    },
+    "a603101200palmuoft_page_numbers.json": {
+     "md5": "2a229bf3c292735c7e38ed717f90376c",
+     "sha1": "ea5f0803905332d026d08bb2f31cc5646531e259",
+     "size": "60055"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "basis: author-death; life+70: Palmer, William, 1811-1879 d. 1879 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 961,
+   "file": "a603101200palmuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "cd41750cee4a800f805f419fde0a8ceb8f39aa3b488152007022b176afcbcf1e",
+   "file_bytes": 282453
+  },
+  {
+   "ia_identifier": "a603103800palmuoft",
+   "col_id": "col:6634",
+   "title": "Notes of a visit to the Russian church in the years 1840, 1841",
+   "author": "Palmer, William, 1811-1879; Newman, John Henry, 1801-1890",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/a603103800palmuoft",
+   "title_page_url": "https://archive.org/details/a603103800palmuoft/page/n10",
+   "leaf_url": "https://archive.org/details/a603103800palmuoft/page/n{leaf}",
+   "ia_files": {
+    "a603103800palmuoft_hocr_pageindex.json.gz": {
+     "md5": "18aa95464d97119f711403bdd426baf0",
+     "sha1": "eafb63fce66074c100408296969c7f8f41495566",
+     "size": "7752"
+    },
+    "a603103800palmuoft_hocr_searchtext.txt.gz": {
+     "md5": "cbfcbc37b6905378c367bd2a0fd0e1b8",
+     "sha1": "1ee03664aba77a68a9ac530d833f905302ce7df2",
+     "size": "311757"
+    },
+    "a603103800palmuoft_page_numbers.json": {
+     "md5": "02902a200ac7531c921f8240006c1b3a",
+     "sha1": "9f4b677fc33154a0a827b844acc73669cd8a57c1",
+     "size": "110841"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Palmer, William, 1811-1879 d. 1879 (IA creator authority dates); Newman, John Henry, 1801-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2526,
+   "file": "a603103800palmuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "fab14098e0765a6e16806e0c9805a6cad7896359db105706b547cf59bdc1a7bd",
+   "file_bytes": 337042
+  },
+  {
+   "ia_identifier": "adclerumadvicestyp00park",
+   "col_id": "col:6643",
+   "title": "Ad clerum : advices to a young preacher",
+   "author": "Parker, Joseph, 1830-1902",
+   "pub_year": 1873,
+   "scan_url": "https://archive.org/details/adclerumadvicestyp00park",
+   "title_page_url": "https://archive.org/details/adclerumadvicestyp00park/page/n9",
+   "leaf_url": "https://archive.org/details/adclerumadvicestyp00park/page/n{leaf}",
+   "ia_files": {
+    "adclerumadvicestyp00park_hocr_pageindex.json.gz": {
+     "md5": "82727cdc6e3db174552ab42826427c49",
+     "sha1": "aa8a177b9e0a2df17bf69934b00cab82002c85c1",
+     "size": "3457"
+    },
+    "adclerumadvicestyp00park_hocr_searchtext.txt.gz": {
+     "md5": "5559c0e7cfbc9d778faee1a1ec1d87bc",
+     "sha1": "6a5b0c67ae7ac1d62607ad9b2fa38f10aa8be24b",
+     "size": "210466"
+    },
+    "adclerumadvicestyp00park_page_numbers.json": {
+     "md5": "cda4cd2efe02d79b00e9df392ae7d66c",
+     "sha1": "7ddd37b92facf356c156278432fd65b38a6add46",
+     "size": "48711"
+    }
+   },
+   "rights_basis": [
+    "US: published 1873 <= 1930",
+    "basis: author-death; life+70: Parker, Joseph, 1830-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 631,
+   "file": "adclerumadvicestyp00park.ia-ocr.jsonl.gz",
+   "file_sha256": "41d45b988b8b5a15efbb0734ddad063067a842cbb973df750e6045e10baf20e0",
+   "file_bytes": 207709
+  },
+  {
+   "ia_identifier": "apostoliclifeas00parkgoog",
+   "col_id": "col:6644",
+   "title": "Apostolic life as revealed in the Acts of the Apostles",
+   "author": "Parker, Joseph, 1830-1902",
+   "pub_year": 1883,
+   "scan_url": "https://archive.org/details/apostoliclifeas00parkgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "apostoliclifeas00parkgoog_djvu.txt": {
+     "md5": "8559db4cb2c080bc4489251d54b9617f",
+     "sha1": "2deadfbcfa972d1e27711cf6ffef26c2b2684efe",
+     "size": "860792"
+    }
+   },
+   "rights_basis": [
+    "US: published 1883 <= 1930",
+    "basis: author-death; life+70: Parker, Joseph, 1830-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1411,
+   "file": "apostoliclifeas00parkgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "48c7b02780d15468a1d26ab155d5be9127d3faabdd3fedbdd7907dc7427994fa",
+   "file_bytes": 334969
+  },
+  {
+   "ia_identifier": "eccedeuswithcon00parkgoog",
+   "col_id": "col:6645",
+   "title": "Ecce Deus: With Controversial Notes on Ecce Homo",
+   "author": "Joseph Parker",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/eccedeuswithcon00parkgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "eccedeuswithcon00parkgoog_djvu.txt": {
+     "md5": "2aab02591b8f2beb1bb8e2f3ef60066e",
+     "sha1": "71e82b84ce776e0c249997e9cdba36a6505c8591",
+     "size": "624687"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "basis: author-death; life+70: Joseph Parker d. 1902 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1399,
+   "file": "eccedeuswithcon00parkgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "774e8281bb298e4f5e04de13c224a9c03f28012c1053efb3d87cc48777aae919",
+   "file_bytes": 243769
+  },
+  {
+   "ia_identifier": "nonelikeitpleafo00park",
+   "col_id": "col:6647",
+   "title": "None like it : a plea for the old sword",
+   "author": "Parker, Joseph, 1830-1902",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/nonelikeitpleafo00park",
+   "title_page_url": "https://archive.org/details/nonelikeitpleafo00park/page/n9",
+   "leaf_url": "https://archive.org/details/nonelikeitpleafo00park/page/n{leaf}",
+   "ia_files": {
+    "nonelikeitpleafo00park_hocr_pageindex.json.gz": {
+     "md5": "5ab0b85e27aa5997780657a1405d3fc1",
+     "sha1": "08110ae1c524989640e2d9fbaf78a972c460b8bb",
+     "size": "3359"
+    },
+    "nonelikeitpleafo00park_hocr_searchtext.txt.gz": {
+     "md5": "45dca20b417359739690fbb7e1eb720a",
+     "sha1": "9f889323cee94a4288504d68fe4b89d09fcdee23",
+     "size": "119502"
+    },
+    "nonelikeitpleafo00park_page_numbers.json": {
+     "md5": "e16a2ac2f3cb767b1a897bdef515d20f",
+     "sha1": "6158bb7072a557ea0a5e2df71dcb5caea9e73d5e",
+     "size": "48524"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: Parker, Joseph, 1830-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 394,
+   "file": "nonelikeitpleafo00park.ia-ocr.jsonl.gz",
+   "file_sha256": "689b5bda6c94288fc37dad031b55fa90c1c3350854b9eaed73237ec17c2445b3",
+   "file_bytes": 118985
+  },
+  {
+   "ia_identifier": "pulpitnoteswithi00park",
+   "col_id": "col:6648",
+   "title": "Pulpit notes : with an introductory essay on the preaching of Jesus Christ",
+   "author": "Parker, Joseph, 1830-1902",
+   "pub_year": 1873,
+   "scan_url": "https://archive.org/details/pulpitnoteswithi00park",
+   "title_page_url": "https://archive.org/details/pulpitnoteswithi00park/page/n15",
+   "leaf_url": "https://archive.org/details/pulpitnoteswithi00park/page/n{leaf}",
+   "ia_files": {
+    "pulpitnoteswithi00park_hocr_pageindex.json.gz": {
+     "md5": "e287242925c8592e7ac275359f3e64c6",
+     "sha1": "07900e8d8e3150a38ee3ca3bbae67d6a62a7924f",
+     "size": "4031"
+    },
+    "pulpitnoteswithi00park_hocr_searchtext.txt.gz": {
+     "md5": "95864c48b50938ddc1f47a4a2904f80b",
+     "sha1": "ff5420b06144f95cfbae78a5859fae8077277740",
+     "size": "154401"
+    },
+    "pulpitnoteswithi00park_page_numbers.json": {
+     "md5": "f258da8b592c7c5054ac450eacb0a79a",
+     "sha1": "9700696dbcb759f729929536fb367bd63744d509",
+     "size": "57813"
+    }
+   },
+   "rights_basis": [
+    "US: published 1873 <= 1930",
+    "basis: author-death; life+70: Parker, Joseph, 1830-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (leaf n15) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 957,
+   "file": "pulpitnoteswithi00park.ia-ocr.jsonl.gz",
+   "file_sha256": "58ee5bb759af896a98060c4a1548aaa2fa6100b3f9e6d473c1dc7aaaa27874cc",
+   "file_bytes": 160939
+  },
+  {
+   "ia_identifier": "arkgodtransient00parkgoog",
+   "col_id": "col:6649",
+   "title": "The ark of God: the transient symbol of an eternal truth with various pulpit ...",
+   "author": "Joseph Parker",
+   "pub_year": 1877,
+   "scan_url": "https://archive.org/details/arkgodtransient00parkgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "arkgodtransient00parkgoog_djvu.txt": {
+     "md5": "34e1b58ac52f55e539718216ebd013f5",
+     "sha1": "21bec3620cd6eb3535cec42350d3b4fa3c906fd8",
+     "size": "577629"
+    }
+   },
+   "rights_basis": [
+    "US: published 1877 <= 1930",
+    "basis: author-death; life+70: Joseph Parker d. 1902 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1718,
+   "file": "arkgodtransient00parkgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "30cf5046d2f0546ac8b1bc35e42f4d3489ac5d89026306b53338810eba55bc7d",
+   "file_bytes": 236379
+  },
+  {
+   "ia_identifier": "bookofjob00parkrich",
+   "col_id": "col:6650",
+   "title": "The Book of Job",
+   "author": "Parker, Joseph D.D",
+   "pub_year": 1900,
+   "scan_url": "https://archive.org/details/bookofjob00parkrich",
+   "title_page_url": "https://archive.org/details/bookofjob00parkrich/page/n6",
+   "leaf_url": "https://archive.org/details/bookofjob00parkrich/page/n{leaf}",
+   "ia_files": {
+    "bookofjob00parkrich_hocr_pageindex.json.gz": {
+     "md5": "10d104de82f6024db3764127fa8b77f8",
+     "sha1": "cbd72d9846e72129e31e7d7cbef482ea68eca4b3",
+     "size": "5826"
+    },
+    "bookofjob00parkrich_hocr_searchtext.txt.gz": {
+     "md5": "42bd8c6c3ff603038357cb52516b2dfa",
+     "sha1": "b79584e5b6d4bdc85c75f54d8745eedbbae259bd",
+     "size": "434540"
+    },
+    "bookofjob00parkrich_page_numbers.json": {
+     "md5": "678370a17b65945f37577e31e8f4994b",
+     "sha1": "e06d9fedaabfed3c83baf9442154fbbd5c4b9c19",
+     "size": "80807"
+    }
+   },
+   "rights_basis": [
+    "US: published 1900 <= 1930",
+    "basis: author-death; life+70: Parker, Joseph D.D d. 1902 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1474,
+   "file": "bookofjob00parkrich.ia-ocr.jsonl.gz",
+   "file_sha256": "e2c21eed65987116a879a8ce9dcf5114977aeed04020eabcfb654d46aed2d9d9",
+   "file_bytes": 433246
+  },
+  {
+   "ia_identifier": "citytemplesermon00park",
+   "col_id": "col:6651",
+   "title": "The city temple : sermons preached in the Poultry Chapel, London, 1869-70",
+   "author": "Parker, Joseph, 1830-1902",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/citytemplesermon00park",
+   "title_page_url": "https://archive.org/details/citytemplesermon00park/page/n5",
+   "leaf_url": "https://archive.org/details/citytemplesermon00park/page/n{leaf}",
+   "ia_files": {
+    "citytemplesermon00park_hocr_pageindex.json.gz": {
+     "md5": "e8789e111883f30cf7d83b4b3c620cba",
+     "sha1": "ed75ca125e494bdb4dc97d5cc88790b01f8877a8",
+     "size": "10053"
+    },
+    "citytemplesermon00park_hocr_searchtext.txt.gz": {
+     "md5": "76aa3d1fdc052034e1a5306ba2be210f",
+     "sha1": "76462911e6c90b367fb5952e49e46185fee36b15",
+     "size": "846946"
+    },
+    "citytemplesermon00park_page_numbers.json": {
+     "md5": "53606c980c25a7c31e86f22ec9e448f0",
+     "sha1": "10d04d319185a7b3424d310c8ee31d4bc75f581e",
+     "size": "136372"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Parker, Joseph, 1830-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3204,
+   "file": "citytemplesermon00park.ia-ocr.jsonl.gz",
+   "file_sha256": "aac7c6edcf2a281bbedf49e73f3e75dae6b8a8eb3ac73014fb5f9a24af1d0033",
+   "file_bytes": 849983
+  },
+  {
+   "ia_identifier": "tynechyldemylif00park",
+   "col_id": "col:6656",
+   "title": "Tyne Chylde: my life and teaching, partly in the daylight of fact, partly in the limelight of fancy",
+   "author": "Parker, Joseph, 1830-1902",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/tynechyldemylif00park",
+   "title_page_url": "https://archive.org/details/tynechyldemylif00park/page/n5",
+   "leaf_url": "https://archive.org/details/tynechyldemylif00park/page/n{leaf}",
+   "ia_files": {
+    "tynechyldemylif00park_hocr_pageindex.json.gz": {
+     "md5": "56542ee2e21fdb322911a82f05932d00",
+     "sha1": "ee035534615fac018e6d10d64a1506ead4534899",
+     "size": "4282"
+    },
+    "tynechyldemylif00park_hocr_searchtext.txt.gz": {
+     "md5": "879e985ca9c59e6efe4f553092f2df92",
+     "sha1": "221c3d92340c034098c07c0fc1c740f736dd1bf0",
+     "size": "294412"
+    },
+    "tynechyldemylif00park_page_numbers.json": {
+     "md5": "3c80ba0cc0def627893bea4a7e83174f",
+     "sha1": "cf9c8b9bbf97f7bea8aba4a38309c0f957d30e6d",
+     "size": "60029"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Parker, Joseph, 1830-1902 d. 1902 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1608,
+   "file": "tynechyldemylif00park.ia-ocr.jsonl.gz",
+   "file_sha256": "033ef11e7e579771b3882a888e3d16677e89ab85e147482deb94935b4b99b361",
+   "file_bytes": 303334
+  },
+  {
+   "ia_identifier": "thestoryofjohngp00patouoft",
+   "col_id": "col:6667",
+   "title": "The story of John G. Paton : told for young folks, or, Thirty years among South Sea cannibals",
+   "author": "Paton, John Gibson, 1824-1907; Paton, James, 1843-1906",
+   "pub_year": 1890,
+   "scan_url": "https://archive.org/details/thestoryofjohngp00patouoft",
+   "title_page_url": "https://archive.org/details/thestoryofjohngp00patouoft/page/n8",
+   "leaf_url": "https://archive.org/details/thestoryofjohngp00patouoft/page/n{leaf}",
+   "ia_files": {
+    "thestoryofjohngp00patouoft_hocr_pageindex.json.gz": {
+     "md5": "d2846b87bd5e2f13a90f1bb7719a2c34",
+     "sha1": "b3144bc2d03f707a4ca67edf49ba10982e860a3f",
+     "size": "5574"
+    },
+    "thestoryofjohngp00patouoft_hocr_searchtext.txt.gz": {
+     "md5": "3a7770bcfc336b60ed2011187ae0f8b9",
+     "sha1": "b84d40dc5838c8ef45d49e003bcf322ca8f76c41",
+     "size": "270775"
+    },
+    "thestoryofjohngp00patouoft_page_numbers.json": {
+     "md5": "3c307e6cbaa0321c807b04b1509363b5",
+     "sha1": "8db193fbdc943566667cc9c9c80fd5f7fe2ba947",
+     "size": "79256"
+    }
+   },
+   "rights_basis": [
+    "US: published 1890 <= 1930",
+    "basis: author-death; life+70: Paton, John Gibson, 1824-1907 d. 1907 (IA creator authority dates); Paton, James, 1843-1906 d. 1906 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1368,
+   "file": "thestoryofjohngp00patouoft.ia-ocr.jsonl.gz",
+   "file_sha256": "5e9048625227a8b90553a262818aa62689b367f91f1e241e72e4aa5c6715c9c6",
+   "file_bytes": 282448
+  },
+  {
+   "ia_identifier": "memoirslifeandc02swargoog",
+   "col_id": "col:6682",
+   "title": "Memoirs of the Life and Correspondence of the Reverend Christian Frederick Swartz: To which is ...",
+   "author": "Hugh Pearson ,  Christian Frederick Swartz",
+   "pub_year": 1835,
+   "scan_url": "https://archive.org/details/memoirslifeandc02swargoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "memoirslifeandc02swargoog_djvu.txt": {
+     "md5": "273f5c4d196044302774896264735ec7",
+     "sha1": "a1fd75bc0172a2a3940384cd62740c3a59dd0a98",
+     "size": "942837"
+    }
+   },
+   "rights_basis": [
+    "US: published 1835 <= 1930",
+    "basis: author-death; life+70: Hugh Pearson ,  Christian Frederick Swartz d. 1856 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2528,
+   "file": "memoirslifeandc02swargoog.ia-ocr.jsonl.gz",
+   "file_sha256": "8297b0b46478c91a3b615a68f7ee5cb5757c2060ddb28214b6412c1b4198f9d2",
+   "file_bytes": 363122
+  },
+  {
+   "ia_identifier": "expositionofcre00pear",
+   "col_id": "col:6683",
+   "title": "An exposition of the creed",
+   "author": "Pearson, John, 1613-1686",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/expositionofcre00pear",
+   "title_page_url": "https://archive.org/details/expositionofcre00pear/page/n5",
+   "leaf_url": "https://archive.org/details/expositionofcre00pear/page/n{leaf}",
+   "ia_files": {
+    "expositionofcre00pear_hocr_pageindex.json.gz": {
+     "md5": "f8e60457516f1719dedcaac785f362d7",
+     "sha1": "6ae44e324ea9d10c999af2627b3ac81290db8cfb",
+     "size": "10541"
+    },
+    "expositionofcre00pear_hocr_searchtext.txt.gz": {
+     "md5": "4334f86422925d9ab627bfed3449cb41",
+     "sha1": "d3b4ea52659484891aa36f6d9db52228f6432eb1",
+     "size": "956042"
+    },
+    "expositionofcre00pear_page_numbers.json": {
+     "md5": "564d03962a04c077534f05e0ef188bf2",
+     "sha1": "c8f57a0bad6ad781db9b740d0d0d27a1483e33c9",
+     "size": "139617"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Pearson, John, 1613-1686 d. 1686 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6904,
+   "file": "expositionofcre00pear.ia-ocr.jsonl.gz",
+   "file_sha256": "4efd28c2c58fbb2bc34a226d2af2bf5bc9d6f0b198ffa2912323224af1777d91",
+   "file_bytes": 1060281
+  },
+  {
+   "ia_identifier": "scripturedoctrin00peck_4",
+   "col_id": "col:6684",
+   "title": "The Scripture doctrine of Christian perfection stated and defended : with a critical and historical examination of the controversy, both ancient and modern ; also practical illustrations and advices in a series of lectures",
+   "author": "Peck, George, 1797-1876",
+   "pub_year": 1843,
+   "scan_url": "https://archive.org/details/scripturedoctrin00peck_4",
+   "title_page_url": "https://archive.org/details/scripturedoctrin00peck_4/page/n13",
+   "leaf_url": "https://archive.org/details/scripturedoctrin00peck_4/page/n{leaf}",
+   "ia_files": {
+    "scripturedoctrin00peck_4_hocr_pageindex.json.gz": {
+     "md5": "a3232d011139a034c21e06f725723ff2",
+     "sha1": "03e5fba9a6e50dd731398bba308fe8028286a9d0",
+     "size": "5889"
+    },
+    "scripturedoctrin00peck_4_hocr_searchtext.txt.gz": {
+     "md5": "495fb1c0e0da433697282878a977243f",
+     "sha1": "ecef6436e7b9a336a09b97611766a32338f558c5",
+     "size": "320406"
+    },
+    "scripturedoctrin00peck_4_page_numbers.json": {
+     "md5": "ce56579f66ebc4ca3ab2767e185bfa82",
+     "sha1": "692f29cc23dec2781eb404651643fd641e392e52",
+     "size": "82830"
+    }
+   },
+   "rights_basis": [
+    "US: published 1843 <= 1930",
+    "basis: author-death; life+70: Peck, George, 1797-1876 d. 1876 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2076,
+   "file": "scripturedoctrin00peck_4.ia-ocr.jsonl.gz",
+   "file_sha256": "5a983dd577c7855f392b7c83e21b5966a073c2fe56ad1b77a55fea7617309965",
+   "file_bytes": 354375
+  },
+  {
+   "ia_identifier": "centralideaofchr00peck",
+   "col_id": "col:6685",
+   "title": "The central idea of Christianity",
+   "author": "Peck, Jesse T. (Jesse Truesdell), 1811-1883",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/centralideaofchr00peck",
+   "title_page_url": "https://archive.org/details/centralideaofchr00peck/page/n7",
+   "leaf_url": "https://archive.org/details/centralideaofchr00peck/page/n{leaf}",
+   "ia_files": {
+    "centralideaofchr00peck_hocr_pageindex.json.gz": {
+     "md5": "f3d04a73a48fe03179386fbecd039af9",
+     "sha1": "9ce30244694980effdc3bfa52b1884a46a7835c4",
+     "size": "4905"
+    },
+    "centralideaofchr00peck_hocr_searchtext.txt.gz": {
+     "md5": "03d50779d0a0fc22a06705968296bc39",
+     "sha1": "082ed7069689e06fb62518ad983084691193c5f7",
+     "size": "261445"
+    },
+    "centralideaofchr00peck_page_numbers.json": {
+     "md5": "e80be133d24892bd68581e11d8bd9cef",
+     "sha1": "fde4dc14b71116cfd4b2737f2f5cda0b72e2f909",
+     "size": "69499"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Peck, Jesse T. (Jesse Truesdell), 1811-1883 d. 1883 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 843,
+   "file": "centralideaofchr00peck.ia-ocr.jsonl.gz",
+   "file_sha256": "85e1f9799c82b60fcaea9ebe58f6da45aa4490de378e3aa8f2627acf8421174e",
+   "file_bytes": 259459
+  },
+  {
+   "ia_identifier": "notesonecclesiol00peck",
+   "col_id": "col:6689",
+   "title": "Notes on ecclesiology",
+   "author": "Peck, Thomas E. (Thomas Ephraim), 1822-1893",
+   "pub_year": 1892,
+   "scan_url": "https://archive.org/details/notesonecclesiol00peck",
+   "title_page_url": "https://archive.org/details/notesonecclesiol00peck/page/n2",
+   "leaf_url": "https://archive.org/details/notesonecclesiol00peck/page/n{leaf}",
+   "ia_files": {
+    "notesonecclesiol00peck_hocr_pageindex.json.gz": {
+     "md5": "616ce5588aa85d267a22b71962075835",
+     "sha1": "6a4f02cfbf026a670ac33dbaab7a23a83f91d974",
+     "size": "2648"
+    },
+    "notesonecclesiol00peck_hocr_searchtext.txt.gz": {
+     "md5": "4744a4085e137d7b3a24938f00f80369",
+     "sha1": "e9302d340d76d16667f37e29ddb8e9b8a533115d",
+     "size": "158687"
+    },
+    "notesonecclesiol00peck_page_numbers.json": {
+     "md5": "b630e0e0f8a0a138cfd2717555195777",
+     "sha1": "1f295ed6e4d4f80edb4619b2aed65f8bfb7ecca5",
+     "size": "37390"
+    }
+   },
+   "rights_basis": [
+    "US: published 1892 <= 1930",
+    "basis: author-death; life+70: Peck, Thomas E. (Thomas Ephraim), 1822-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 633,
+   "file": "notesonecclesiol00peck.ia-ocr.jsonl.gz",
+   "file_sha256": "0944b5c2c1a25a20d1f386183d09b019e3d4ec9bc4c8d54225ed01ec4202fc87",
+   "file_bytes": 159048
+  },
+  {
+   "ia_identifier": "christiandoctrin00pend",
+   "col_id": "col:6695",
+   "title": "Christian doctrines : a compendium of theology",
+   "author": "Pendleton, J. M. (James Madison), 1811-1891",
+   "pub_year": 1878,
+   "scan_url": "https://archive.org/details/christiandoctrin00pend",
+   "title_page_url": "https://archive.org/details/christiandoctrin00pend/page/n5",
+   "leaf_url": "https://archive.org/details/christiandoctrin00pend/page/n{leaf}",
+   "ia_files": {
+    "christiandoctrin00pend_hocr_pageindex.json.gz": {
+     "md5": "0f8019e0c770788efaff0e9727428650",
+     "sha1": "9536569ae59c122071870820664251577c0770c1",
+     "size": "5274"
+    },
+    "christiandoctrin00pend_hocr_searchtext.txt.gz": {
+     "md5": "a7763c52beedf0f306daaeddaea2329a",
+     "sha1": "82c7e775b10525c07e58e6bc4d3cb345bea909ec",
+     "size": "286741"
+    },
+    "christiandoctrin00pend_page_numbers.json": {
+     "md5": "43a86fc7313d98cc63afad0ca5a00877",
+     "sha1": "8fd4222d31282d2451e484f5b1751283e6390aa4",
+     "size": "73931"
+    }
+   },
+   "rights_basis": [
+    "US: published 1878 <= 1930",
+    "basis: author-death; life+70: Pendleton, J. M. (James Madison), 1811-1891 d. 1891 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1877,
+   "file": "christiandoctrin00pend.ia-ocr.jsonl.gz",
+   "file_sha256": "93be6064ea8cb8cac185246bb58e2032b033ad6d4a55dd288dd3ed17fedcf8f6",
+   "file_bytes": 292877
+  },
+  {
+   "ia_identifier": "churchmanualdesi00pend",
+   "col_id": "col:6696",
+   "title": "Church manual, designed for the use of Baptist churches",
+   "author": "Pendleton, J. M. (James Madison) 1811-1891",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/churchmanualdesi00pend",
+   "title_page_url": "https://archive.org/details/churchmanualdesi00pend/page/n5",
+   "leaf_url": "https://archive.org/details/churchmanualdesi00pend/page/n{leaf}",
+   "ia_files": {
+    "churchmanualdesi00pend_hocr_pageindex.json.gz": {
+     "md5": "29539d3fed3f54dd93f5f51151f3898c",
+     "sha1": "5fd90b12fa7a0d3cef07b6da6371a27c687f284e",
+     "size": "2256"
+    },
+    "churchmanualdesi00pend_hocr_searchtext.txt.gz": {
+     "md5": "4ceed4ac4f18cac5c00d63c84e7a2085",
+     "sha1": "dc30888d6685415a727a2e8c0403321eb893724c",
+     "size": "93448"
+    },
+    "churchmanualdesi00pend_page_numbers.json": {
+     "md5": "edef44b5970608f9ac77d795027b81c0",
+     "sha1": "8d7b7bcf7cd2ce199240348132138f71601886a6",
+     "size": "32152"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "basis: author-death; life+70: Pendleton, J. M. (James Madison) 1811-1891 d. 1891 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 613,
+   "file": "churchmanualdesi00pend.ia-ocr.jsonl.gz",
+   "file_sha256": "8df261030e2b73bb4758198bf272828234a885fb7c325835350432dced90f7eb",
+   "file_bytes": 97133
+  },
+  {
+   "ia_identifier": "lettersofisaacpe00peniiala",
+   "col_id": "col:6697",
+   "title": "Letters of Isaac Penington : an eminent minister of the gospel in the Society of Friends",
+   "author": "Penington, Isaac, 1616-1679",
+   "pub_year": 1829,
+   "scan_url": "https://archive.org/details/lettersofisaacpe00peniiala",
+   "title_page_url": "https://archive.org/details/lettersofisaacpe00peniiala/page/n8",
+   "leaf_url": "https://archive.org/details/lettersofisaacpe00peniiala/page/n{leaf}",
+   "ia_files": {
+    "lettersofisaacpe00peniiala_hocr_pageindex.json.gz": {
+     "md5": "6ba82fe2cef02f06e46c5425dbe1a8a5",
+     "sha1": "23c44874be9dd3afe1c8dbf60be9d7e0c843b190",
+     "size": "4225"
+    },
+    "lettersofisaacpe00peniiala_hocr_searchtext.txt.gz": {
+     "md5": "6961061a22011c89ce074e0310c01f35",
+     "sha1": "79b130565b35c514cd5fa66221b1050b3c6c9fea",
+     "size": "187535"
+    },
+    "lettersofisaacpe00peniiala_page_numbers.json": {
+     "md5": "a793d237851be8708bc418a22bf2ebe2",
+     "sha1": "ed54d45ce2ca5ce099bf65ca9538979c87a547cf",
+     "size": "59900"
+    }
+   },
+   "rights_basis": [
+    "US: published 1829 <= 1930",
+    "basis: author-death; life+70: Penington, Isaac, 1616-1679 d. 1679 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1068,
+   "file": "lettersofisaacpe00peniiala.ia-ocr.jsonl.gz",
+   "file_sha256": "5b40e203dd859643bec20dcbfc5019d41b831135aa1beb248791d8e684f1888e",
+   "file_bytes": 194060
+  },
+  {
+   "ia_identifier": "practicalsermon00alex",
+   "col_id": "col:67",
+   "title": "Practical sermons: to be read in families and social meetings",
+   "author": "Alexander, Archibald, 1772-1851; Presbyterian Church in the U.S.A. (Old School). Board of Publication",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/practicalsermon00alex",
+   "title_page_url": "https://archive.org/details/practicalsermon00alex/page/n11",
+   "leaf_url": "https://archive.org/details/practicalsermon00alex/page/n{leaf}",
+   "ia_files": {
+    "practicalsermon00alex_hocr_pageindex.json.gz": {
+     "md5": "ab4e829e3672840b436c75c963316e36",
+     "sha1": "2bdcfdc20e44fbca28ebe8bc3ad41c6de1508b4a",
+     "size": "7071"
+    },
+    "practicalsermon00alex_hocr_searchtext.txt.gz": {
+     "md5": "bbdaab77a691b99c1cbc15b24fda91bf",
+     "sha1": "136799634ecf221a52623390cf25cd08a5aa356f",
+     "size": "336627"
+    },
+    "practicalsermon00alex_page_numbers.json": {
+     "md5": "218afd0021fb59f84f0dd6c316372da3",
+     "sha1": "2f42ed985c8a773d17d797e292b5bf8dde0b7730",
+     "size": "100191"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Alexander, Archibald, 1772-1851 d. 1851 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1062,
+   "file": "practicalsermon00alex.ia-ocr.jsonl.gz",
+   "file_sha256": "9553d0a619a64bcf3453b9e22b8af63590d95ca57d8a085bb98e12e5d249a392",
+   "file_bytes": 332850
+  },
+  {
+   "ia_identifier": "2158809c-8a67-4358-8585-6ae62ab5e34c",
+   "col_id": "col:6711",
+   "title": "A text book of the origin and history, &c.&c. of the colored people ",
+   "author": "Pennington, James W.C.",
+   "pub_year": 1841,
+   "scan_url": "https://archive.org/details/2158809c-8a67-4358-8585-6ae62ab5e34c",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "2158809c-8a67-4358-8585-6ae62ab5e34c_djvu.txt": {
+     "md5": "480df023b13e0d95b6bbd02bc70ed444",
+     "sha1": "a6af198b5dfaf0201e319eb621c756d5c163b9ab",
+     "size": "86845"
+    }
+   },
+   "rights_basis": [
+    "US: published 1841 <= 1930",
+    "basis: author-death; life+70: Pennington, James W.C. d. 1870 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 289,
+   "file": "2158809c-8a67-4358-8585-6ae62ab5e34c.ia-ocr.jsonl.gz",
+   "file_sha256": "1731d4f176e335255a28c302948a646612a59f93341b22a6c911315a4372e73f",
+   "file_bytes": 36552
+  },
+  {
+   "ia_identifier": "histamerica01perr",
+   "col_id": "col:6753",
+   "title": "The history of the American Episcopal Church, 1587-1883",
+   "author": "Perry, William Stevens, 1832-1898",
+   "pub_year": 1885,
+   "scan_url": "https://archive.org/details/histamerica01perr",
+   "title_page_url": "https://archive.org/details/histamerica01perr/page/n9",
+   "leaf_url": "https://archive.org/details/histamerica01perr/page/n{leaf}",
+   "ia_files": {
+    "histamerica01perr_hocr_pageindex.json.gz": {
+     "md5": "c20789bb859aa278ed412c7294f45422",
+     "sha1": "a783353227f960cc0e7aa969809ca88393d91e1a",
+     "size": "8743"
+    },
+    "histamerica01perr_hocr_searchtext.txt.gz": {
+     "md5": "dd01ff91716d62440e62ca6e40a4d478",
+     "sha1": "89b68977d13d13aa3a087cb42799e01da5ae45a1",
+     "size": "853966"
+    },
+    "histamerica01perr_page_numbers.json": {
+     "md5": "16260ba85e9cc80d93e9514419aa998b",
+     "sha1": "ee9e066d6c1129fc2946eb6020ae7bd9b89983a2",
+     "size": "119752"
+    }
+   },
+   "rights_basis": [
+    "US: published 1885 <= 1930",
+    "basis: author-death; life+70: Perry, William Stevens, 1832-1898 d. 1898 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5083,
+   "file": "histamerica01perr.ia-ocr.jsonl.gz",
+   "file_sha256": "50f1f26bc60962eb16ab00671ff25f739d6decf093a58f790abc6ef598fb8346",
+   "file_bytes": 883838
+  },
+  {
+   "ia_identifier": "americanepiscopa02perr",
+   "col_id": "col:6754",
+   "title": "The history of the American Episcopal Church, 1587-1883",
+   "author": "Perry, William Stevens, 1832-1898",
+   "pub_year": 1885,
+   "scan_url": "https://archive.org/details/americanepiscopa02perr",
+   "title_page_url": "https://archive.org/details/americanepiscopa02perr/page/n9",
+   "leaf_url": "https://archive.org/details/americanepiscopa02perr/page/n{leaf}",
+   "ia_files": {
+    "americanepiscopa02perr_hocr_pageindex.json.gz": {
+     "md5": "803e51dc778d046b88b2d72b7e9cecf8",
+     "sha1": "3e10e01e07f42e3a4dac2bdaea606bc35db4cf06",
+     "size": "9042"
+    },
+    "americanepiscopa02perr_hocr_searchtext.txt.gz": {
+     "md5": "8ef517c8f0dfdd51b1fbe6b5ad07531e",
+     "sha1": "75a73efb265e993eeb2c8f998b94357265882d57",
+     "size": "1045809"
+    },
+    "americanepiscopa02perr_page_numbers.json": {
+     "md5": "d208517bb756dd3d27582a5620bc13ec",
+     "sha1": "be3be72e416dfde37b16fe4c58c6b50623c3c4c1",
+     "size": "123094"
+    }
+   },
+   "rights_basis": [
+    "US: published 1885 <= 1930",
+    "basis: author-death; life+70: Perry, William Stevens, 1832-1898 d. 1898 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 8212,
+   "file": "americanepiscopa02perr.ia-ocr.jsonl.gz",
+   "file_sha256": "d8e759f47b15b03103c1f2a69ab426a705b4ac8cc03dc01e1dc4f737c8c61c50",
+   "file_bytes": 1104946
+  },
+  {
+   "ia_identifier": "historyofhuguen01bair",
+   "col_id": "col:676",
+   "title": "History of the Huguenot emigration to America",
+   "author": "Baird, Charles Washington, 1828-1887",
+   "pub_year": 1885,
+   "scan_url": "https://archive.org/details/historyofhuguen01bair",
+   "title_page_url": "https://archive.org/details/historyofhuguen01bair/page/n13",
+   "leaf_url": "https://archive.org/details/historyofhuguen01bair/page/n{leaf}",
+   "ia_files": {
+    "historyofhuguen01bair_hocr_pageindex.json.gz": {
+     "md5": "a1c21a78c431418e65f7df552f6f5093",
+     "sha1": "c094b70b5cc483162044b7912b30d11fab9d8da7",
+     "size": "4615"
+    },
+    "historyofhuguen01bair_hocr_searchtext.txt.gz": {
+     "md5": "628e3c564fb8da71f1afd4285ae593cd",
+     "sha1": "a2f62148bfc30feabe368ffe6b21a05941cf2fdb",
+     "size": "255212"
+    },
+    "historyofhuguen01bair_page_numbers.json": {
+     "md5": "a24d1b84f095680d129a6f39bbcd7207",
+     "sha1": "c39d8d48188967c2d057008e13522e836e8c6c41",
+     "size": "67049"
+    }
+   },
+   "rights_basis": [
+    "US: published 1885 <= 1930",
+    "basis: author-death; life+70: Baird, Charles Washington, 1828-1887 d. 1887 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1423,
+   "file": "historyofhuguen01bair.ia-ocr.jsonl.gz",
+   "file_sha256": "123a223daf98bc1a10461b80f494f0e4b3d713f047323a0b7bbd12d885c99230",
+   "file_bytes": 259811
+  },
+  {
+   "ia_identifier": "theoryofpreachi1882phel",
+   "col_id": "col:6761",
+   "title": "The theory of preaching : lectures on homiletics",
+   "author": "Phelps, Austin, 1820-1890",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/theoryofpreachi1882phel",
+   "title_page_url": "https://archive.org/details/theoryofpreachi1882phel/page/n9",
+   "leaf_url": "https://archive.org/details/theoryofpreachi1882phel/page/n{leaf}",
+   "ia_files": {
+    "theoryofpreachi1882phel_hocr_pageindex.json.gz": {
+     "md5": "46706df60e57a63def81a63055a69cc9",
+     "sha1": "78abc31a6569ae9f015fef238b9b65e6cae14a61",
+     "size": "7936"
+    },
+    "theoryofpreachi1882phel_hocr_searchtext.txt.gz": {
+     "md5": "25d4bdc8ddf1f5526af2825bd1b90b9d",
+     "sha1": "b997c3f77c68bfd9a087afefce12d36ba7daec2f",
+     "size": "423651"
+    },
+    "theoryofpreachi1882phel_page_numbers.json": {
+     "md5": "58a75f5fd522cb01ac651e2e6681af9b",
+     "sha1": "4c9c1d7270ddbb91d03e8d2dbb6b05fd9d7ac296",
+     "size": "110757"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Phelps, Austin, 1820-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1928,
+   "file": "theoryofpreachi1882phel.ia-ocr.jsonl.gz",
+   "file_sha256": "154b614a9d56e548c2235c8349e2ea26f14f4ce8997d81f150de6aa758a181ad",
+   "file_bytes": 424618
+  },
+  {
+   "ia_identifier": "apocryphalactso00pick",
+   "col_id": "col:6775",
+   "title": "The apocryphal acts of Paul, Peter, John, Andrew and Thomas",
+   "author": "Pick, Bernhard, 1842-1917",
+   "pub_year": 1909,
+   "scan_url": "https://archive.org/details/apocryphalactso00pick",
+   "title_page_url": "https://archive.org/details/apocryphalactso00pick/page/n5",
+   "leaf_url": "https://archive.org/details/apocryphalactso00pick/page/n{leaf}",
+   "ia_files": {
+    "apocryphalactso00pick_hocr_pageindex.json.gz": {
+     "md5": "e90c234880f872870b006f3bf0b8bed3",
+     "sha1": "d7863e50ceb124e7c2624b0cf73d940ce20a160e",
+     "size": "4811"
+    },
+    "apocryphalactso00pick_hocr_searchtext.txt.gz": {
+     "md5": "bf2a77990c6d40a8426f4899a613d5f3",
+     "sha1": "2466dbb42174dc71c2dc5d2e693a4dfc7d1de3ad",
+     "size": "238268"
+    },
+    "apocryphalactso00pick_page_numbers.json": {
+     "md5": "1de86d2a9234cac07691446433b13353",
+     "sha1": "71b64d5ce358533feca48cc52ee7151fdc64fee1",
+     "size": "68082"
+    }
+   },
+   "rights_basis": [
+    "US: published 1909 <= 1930",
+    "basis: author-death; life+70: Pick, Bernhard, 1842-1917 d. 1917 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1478,
+   "file": "apocryphalactso00pick.ia-ocr.jsonl.gz",
+   "file_sha256": "6b36140947300a2ce9292359dfb2330e07ff6c036171229a778ac47d8c93caf5",
+   "file_bytes": 246615
+  },
+  {
+   "ia_identifier": "forwardmovement00piergoog",
+   "col_id": "col:6780",
+   "title": "Forward movements of the last half century",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1900,
+   "scan_url": "https://archive.org/details/forwardmovement00piergoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "forwardmovement00piergoog_djvu.txt": {
+     "md5": "f3d9a9f83d338efae3d8a47e8d9277f4",
+     "sha1": "fcd9c2c5635df801eb0bb588ec45947bf13d1120",
+     "size": "833095"
+    }
+   },
+   "rights_basis": [
+    "US: published 1900 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2238,
+   "file": "forwardmovement00piergoog.ia-ocr.jsonl.gz",
+   "file_sha256": "e2d4a34ac71c606d6326cd171d5ec070ac3b442fd6f48f608393221cad7cc3f4",
+   "file_bytes": 339998
+  },
+  {
+   "ia_identifier": "keystowordorhelp00pier",
+   "col_id": "col:6783",
+   "title": "Keys to the word : or, Help to Bible study",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1887,
+   "scan_url": "https://archive.org/details/keystowordorhelp00pier",
+   "title_page_url": "https://archive.org/details/keystowordorhelp00pier/page/n7",
+   "leaf_url": "https://archive.org/details/keystowordorhelp00pier/page/n{leaf}",
+   "ia_files": {
+    "keystowordorhelp00pier_hocr_pageindex.json.gz": {
+     "md5": "d607118a5312def6d7b67bb1efefa14a",
+     "sha1": "6a41c08117b5d21664901d224252a8c95da1a4de",
+     "size": "2037"
+    },
+    "keystowordorhelp00pier_hocr_searchtext.txt.gz": {
+     "md5": "3a414b7e85f273e1aac90575975e370f",
+     "sha1": "941698b48b375cfed41b04ffd65e73da44a1e8fb",
+     "size": "68138"
+    },
+    "keystowordorhelp00pier_page_numbers.json": {
+     "md5": "793713c288cdc4d2b5c2dc1e14a1b26d",
+     "sha1": "d9faf2aa6df4d2b4d5e7de0bb68862d66e7c64fa",
+     "size": "29627"
+    }
+   },
+   "rights_basis": [
+    "US: published 1887 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 635,
+   "file": "keystowordorhelp00pier.ia-ocr.jsonl.gz",
+   "file_sha256": "953efd0ece13c650c9ecf78ba0d370530896d694a4174d5a69506244adc6ccaa",
+   "file_bytes": 74975
+  },
+  {
+   "ia_identifier": "knowingscripture00pier",
+   "col_id": "col:6784",
+   "title": "Knowing the Scriptures : rules and methods of Bible study",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1910,
+   "scan_url": "https://archive.org/details/knowingscripture00pier",
+   "title_page_url": "https://archive.org/details/knowingscripture00pier/page/n9",
+   "leaf_url": "https://archive.org/details/knowingscripture00pier/page/n{leaf}",
+   "ia_files": {
+    "knowingscripture00pier_hocr_pageindex.json.gz": {
+     "md5": "2ffaa5955563526cc084f813c479ad4e",
+     "sha1": "86a7634c2470dcb04a64ce4ba56b99a5d5466485",
+     "size": "5575"
+    },
+    "knowingscripture00pier_hocr_searchtext.txt.gz": {
+     "md5": "cb5d0d100ce24c9a9e2de058bded5ee2",
+     "sha1": "ab482a1c4e5da6279ef7ccd823acbd6a2077d949",
+     "size": "294670"
+    },
+    "knowingscripture00pier_page_numbers.json": {
+     "md5": "e3c2bf7ca8fa7d3ac40a439ca13e9996",
+     "sha1": "58cacb6c732535a18837fc0b98794b405089ee55",
+     "size": "80984"
+    }
+   },
+   "rights_basis": [
+    "US: published 1910 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3271,
+   "file": "knowingscripture00pier.ia-ocr.jsonl.gz",
+   "file_sha256": "ca6472c00bd74daac72f1973defd6064fca1359494500b70b4e144bf2e4a9ac6",
+   "file_bytes": 329359
+  },
+  {
+   "ia_identifier": "lessonsinschoolo00pier",
+   "col_id": "col:6785",
+   "title": "Lessons in the school of prayer : as taught by the Lord Jesus Christ Himself : arranged and classified with reference to their original order",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/lessonsinschoolo00pier",
+   "title_page_url": "https://archive.org/details/lessonsinschoolo00pier/page/n5",
+   "leaf_url": "https://archive.org/details/lessonsinschoolo00pier/page/n{leaf}",
+   "ia_files": {
+    "lessonsinschoolo00pier_hocr_pageindex.json.gz": {
+     "md5": "9485f86f881462c10d4c1e11fa948832",
+     "sha1": "a3f7b4bfd5fda21a0d5e73abd40b922e43c94b9f",
+     "size": "1918"
+    },
+    "lessonsinschoolo00pier_hocr_searchtext.txt.gz": {
+     "md5": "e00c363ccfacd37910abf627a7ad6137",
+     "sha1": "18a5c7d79d53705117d8c8101b6a576ba7102169",
+     "size": "60032"
+    },
+    "lessonsinschoolo00pier_page_numbers.json": {
+     "md5": "d414b18a6af5c85d264c141622cc92ca",
+     "sha1": "62947387a70a48f4e80045e593bf102b40fd5815",
+     "size": "27698"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 373,
+   "file": "lessonsinschoolo00pier.ia-ocr.jsonl.gz",
+   "file_sha256": "a7a2d91890ec1494c5df471ad4613d5fddff8ba76d19a56c4bf3f0d9962d1622",
+   "file_bytes": 63150
+  },
+  {
+   "ia_identifier": "cu31924031280641",
+   "col_id": "col:6786",
+   "title": "Many infallible proofs : a series of chapters on the evidences of Christianity, or, The written and living Word of God",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/cu31924031280641",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924031280641_djvu.txt": {
+     "md5": "e06f41f14197abe3a1fb4623b354696c",
+     "sha1": "cacff4d2e1f8e5ed48a2bcc408007abc8d974c5f",
+     "size": "515989"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1433,
+   "file": "cu31924031280641.ia-ocr.jsonl.gz",
+   "file_sha256": "00e748ce666b244dee9facdf9a404062c9d6c8733de3a634c8401ba28028c7b7",
+   "file_bytes": 208501
+  },
+  {
+   "ia_identifier": "divineartofpreac00pier",
+   "col_id": "col:6787",
+   "title": "The divine art of preaching. Lectures delivered at the \"Pastor's college,\" connected with the Metropolitan tabernacle, London, England, from January to June, 1892",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1892,
+   "scan_url": "https://archive.org/details/divineartofpreac00pier",
+   "title_page_url": "https://archive.org/details/divineartofpreac00pier/page/n7",
+   "leaf_url": "https://archive.org/details/divineartofpreac00pier/page/n{leaf}",
+   "ia_files": {
+    "divineartofpreac00pier_hocr_pageindex.json.gz": {
+     "md5": "4caa4d302b3586795d3d7a051139af4c",
+     "sha1": "7c75f17bce4730a066392a0bccb6746ceac53fac",
+     "size": "2339"
+    },
+    "divineartofpreac00pier_hocr_searchtext.txt.gz": {
+     "md5": "da7b5cf30d40afd413a821dd70abc997",
+     "sha1": "0894f2d401d5fe14bba35a485b4dcd676c6a0147",
+     "size": "92661"
+    },
+    "divineartofpreac00pier_page_numbers.json": {
+     "md5": "9ac0a02decacf58d2db5b346841eff04",
+     "sha1": "20acfc2d812290351fbac082fa92cdfe3c85becb",
+     "size": "33059"
+    }
+   },
+   "rights_basis": [
+    "US: published 1892 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 634,
+   "file": "divineartofpreac00pier.ia-ocr.jsonl.gz",
+   "file_sha256": "c86ca080183135ed965da5b9ae3040aeb12e57c44b228f5261c373ab0f836f26",
+   "file_bytes": 96800
+  },
+  {
+   "ia_identifier": "miraclesofmissio00pier",
+   "col_id": "col:6788",
+   "title": "The miracles of missions : or, The modern marvels in the history of missionary enterprise",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/miraclesofmissio00pier",
+   "title_page_url": "https://archive.org/details/miraclesofmissio00pier/page/n9",
+   "leaf_url": "https://archive.org/details/miraclesofmissio00pier/page/n{leaf}",
+   "ia_files": {
+    "miraclesofmissio00pier_hocr_pageindex.json.gz": {
+     "md5": "da63439570cf7454dbb56b4f6714942b",
+     "sha1": "58560d9e43e6d0d6d055f69039689a5ac8fdde8c",
+     "size": "3636"
+    },
+    "miraclesofmissio00pier_hocr_searchtext.txt.gz": {
+     "md5": "433564287506ba0758e189c9fc4e1a86",
+     "sha1": "ff352563c319668ff6ea4a583afbc1c1c186a177",
+     "size": "119756"
+    },
+    "miraclesofmissio00pier_page_numbers.json": {
+     "md5": "e72079f3493ecf4a8b51b21861bbbe3c",
+     "sha1": "a51777ce5fb6b0dbcf669586e87ecac24ecfe647",
+     "size": "53173"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 596,
+   "file": "miraclesofmissio00pier.ia-ocr.jsonl.gz",
+   "file_sha256": "940b9316f14c4cfa39d8f15c2379a22a0d1212b71801aec662bd9c410500f71b",
+   "file_bytes": 121262
+  },
+  {
+   "ia_identifier": "cu31924023022522",
+   "col_id": "col:6789",
+   "title": "The modern mission century viewed as a cycle of divine working : a review of the missions of the nineteenth century with reference to the superintending providence of God",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1901,
+   "scan_url": "https://archive.org/details/cu31924023022522",
+   "title_page_url": "https://archive.org/details/cu31924023022522/page/n6",
+   "leaf_url": "https://archive.org/details/cu31924023022522/page/n{leaf}",
+   "ia_files": {
+    "cu31924023022522_hocr_pageindex.json.gz": {
+     "md5": "bea9f11ca414789ecca76c9ee9fd1aec",
+     "sha1": "6053f346a7307355882c6e881a6e2de54f7af8fc",
+     "size": "6340"
+    },
+    "cu31924023022522_hocr_searchtext.txt.gz": {
+     "md5": "b36ebd66c23344373af8e536896d87e3",
+     "sha1": "55d8b4275c97d9bdfe6405f5bfc8e3e1fbefd2f8",
+     "size": "349445"
+    },
+    "cu31924023022522_page_numbers.json": {
+     "md5": "1a2a3a3f6e952a9f95b9dea82889a3d1",
+     "sha1": "10141eef0cb6eecdbc3cdcc32b16748b5532eb08",
+     "size": "91246"
+    }
+   },
+   "rights_basis": [
+    "US: published 1901 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1651,
+   "file": "cu31924023022522.ia-ocr.jsonl.gz",
+   "file_sha256": "c63bdc3b7804c307c8db1b2ae47b99ecbe0df86931604c55e52d0dbedc3db902",
+   "file_bytes": 360680
+  },
+  {
+   "ia_identifier": "huguenotsandhen00unkngoog",
+   "col_id": "col:679",
+   "title": "The Huguenots and Henry of Navarre",
+   "author": "Henry Martyn Baird",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/huguenotsandhen00unkngoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "huguenotsandhen00unkngoog_djvu.txt": {
+     "md5": "6eaeed37e3b7b9f795c43c5e4a7ee9d7",
+     "sha1": "ae072db9cc09661bb17bfe56d87af50bb6f321ec",
+     "size": "1165798"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Henry Martyn Baird d. 1906 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3239,
+   "file": "huguenotsandhen00unkngoog.ia-ocr.jsonl.gz",
+   "file_sha256": "7e5a5ea71fef5c3b8e15d595ff067a3d57d8d5281e7b8bc0191a123db042658d",
+   "file_bytes": 491027
+  },
+  {
+   "ia_identifier": "newactsofapostl00pier",
+   "col_id": "col:6790",
+   "title": "The new acts of the Apostles",
+   "author": "Pierson, Arthur T. (Arthur Tappan), 1837-1911",
+   "pub_year": 1894,
+   "scan_url": "https://archive.org/details/newactsofapostl00pier",
+   "title_page_url": "https://archive.org/details/newactsofapostl00pier/page/n7",
+   "leaf_url": "https://archive.org/details/newactsofapostl00pier/page/n{leaf}",
+   "ia_files": {
+    "newactsofapostl00pier_hocr_pageindex.json.gz": {
+     "md5": "be6c3337839fdb08ca723962ddf18ddf",
+     "sha1": "b472d8617f7b6924a3c6968bde21453a761e3553",
+     "size": "5905"
+    },
+    "newactsofapostl00pier_hocr_searchtext.txt.gz": {
+     "md5": "0915c6a9bebdd3e5d3d6f3ebb07f3c55",
+     "sha1": "ada92aec4590d1eea201686c77b9d2c839daae12",
+     "size": "347335"
+    },
+    "newactsofapostl00pier_page_numbers.json": {
+     "md5": "795359c9ddf433955fd2b7f07709ad74",
+     "sha1": "0a605fc866b237e98a995f6b1604f8497a23828c",
+     "size": "84545"
+    }
+   },
+   "rights_basis": [
+    "US: published 1894 <= 1930",
+    "basis: author-death; life+70: Pierson, Arthur T. (Arthur Tappan), 1837-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1616,
+   "file": "newactsofapostl00pier.ia-ocr.jsonl.gz",
+   "file_sha256": "28a020ba508139e569408f7f7eacb671c8c7cf0d94b3e247ea7a6f85d5abbc2a",
+   "file_bytes": 355284
+  },
+  {
+   "ia_identifier": "practicaltruths00alex",
+   "col_id": "col:68",
+   "title": "Practical truths",
+   "author": "Alexander, Archibald, 1772-1851; American Tract Society",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/practicaltruths00alex",
+   "title_page_url": "https://archive.org/details/practicaltruths00alex/page/n11",
+   "leaf_url": "https://archive.org/details/practicaltruths00alex/page/n{leaf}",
+   "ia_files": {
+    "practicaltruths00alex_hocr_pageindex.json.gz": {
+     "md5": "2878b5df5b2e91cb828817f4c504f49d",
+     "sha1": "8a61c4df4e195a1e98092e23edab795e347f2b9c",
+     "size": "4910"
+    },
+    "practicaltruths00alex_hocr_searchtext.txt.gz": {
+     "md5": "d3eac39ec65cb77be5b3bddfa65a05e5",
+     "sha1": "ff287db2246b02ba2f8eb3554219c81a1f370860",
+     "size": "250647"
+    },
+    "practicaltruths00alex_page_numbers.json": {
+     "md5": "985448a41f67cf60ff72a560d407d232",
+     "sha1": "68fbdb439902dba8223fac9856df2342a608bd50",
+     "size": "69928"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "basis: author-death; life+70: Alexander, Archibald, 1772-1851 d. 1851 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1125,
+   "file": "practicaltruths00alex.ia-ocr.jsonl.gz",
+   "file_sha256": "6b767b2bedb044e82e38ce46b1f3ebd22ea3407373f9045d297d433f1448199e",
+   "file_bytes": 254083
+  },
+  {
+   "ia_identifier": "huguenotsandhenr02bairuoft",
+   "col_id": "col:680",
+   "title": "The Huguenots and Henry of Navarre",
+   "author": "Baird, Henry Martyn, 1832-1906",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/huguenotsandhenr02bairuoft",
+   "title_page_url": "https://archive.org/details/huguenotsandhenr02bairuoft/page/n6",
+   "leaf_url": "https://archive.org/details/huguenotsandhenr02bairuoft/page/n{leaf}",
+   "ia_files": {
+    "huguenotsandhenr02bairuoft_hocr_pageindex.json.gz": {
+     "md5": "b0f1745c92da1b68e5f10381310894dd",
+     "sha1": "df79ed715bb8a0c0436b428e3632482ce9f3a4dd",
+     "size": "6912"
+    },
+    "huguenotsandhenr02bairuoft_hocr_searchtext.txt.gz": {
+     "md5": "d88b575216ede7638ece70e04fdbe502",
+     "sha1": "3ef00193133bf5b142fde1f5abe7653d6d0eb91f",
+     "size": "534624"
+    },
+    "huguenotsandhenr02bairuoft_page_numbers.json": {
+     "md5": "179469beb27cb9c3952e972229a637c3",
+     "sha1": "3df15cc53b04bc80785155a1f616a152e396fc9e",
+     "size": "96105"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Baird, Henry Martyn, 1832-1906 d. 1906 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3403,
+   "file": "huguenotsandhenr02bairuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "47bb1b63245aa1e60ef75b1a4bc8b0bec6bfc48cd115e312b7ba822915bf7668",
+   "file_bytes": 564314
+  },
+  {
+   "ia_identifier": "baird-the-huguenots-and-the-revocation-of-the-edict-of-nantes-v-1",
+   "col_id": "col:681",
+   "title": "The Huguenots and the revocation of the Edict of Nantes v 1",
+   "author": "Henry Martyn Baird",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/baird-the-huguenots-and-the-revocation-of-the-edict-of-nantes-v-1",
+   "title_page_url": "https://archive.org/details/baird-the-huguenots-and-the-revocation-of-the-edict-of-nantes-v-1/page/n6",
+   "leaf_url": "https://archive.org/details/baird-the-huguenots-and-the-revocation-of-the-edict-of-nantes-v-1/page/n{leaf}",
+   "ia_files": {
+    "Baird The Huguenots and the revocation of the Edict of Nantes v 1_hocr_pageindex.json.gz": {
+     "md5": "8aaf8f3b7f41e3de8db3313fa3f85d9e",
+     "sha1": "7a57553a67aabfcea62ef69f3bbe82eccbf04bc6",
+     "size": "7432"
+    },
+    "Baird The Huguenots and the revocation of the Edict of Nantes v 1_hocr_searchtext.txt.gz": {
+     "md5": "f32b1df4c21ee0fb0fe5c8ef0c4c6840",
+     "sha1": "c9e02c9f659280388c26064ebaafc0ac59a5d211",
+     "size": "553131"
+    },
+    "Baird The Huguenots and the revocation of the Edict of Nantes v 1_page_numbers.json": {
+     "md5": "59aabad3a0811eebedc614bce411199e",
+     "sha1": "5fbaf70acdccf9422f9dc24df6c93b5653c258f5",
+     "size": "127100"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Henry Martyn Baird d. 1906 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3050,
+   "file": "baird-the-huguenots-and-the-revocation-of-the-ed-d26dfe79.ia-ocr.jsonl.gz",
+   "file_sha256": "96c6c5f684b6b1ec49c6004e8b48e31cb6eaac700ef7a85ce2cf2c789b7884c5",
+   "file_bytes": 612264
+  },
+  {
+   "ia_identifier": "huguenotsrevocat02bairuoft",
+   "col_id": "col:682",
+   "title": "The Huguenots and the revocation of the Edict of Nantes",
+   "author": "Baird, Henry Martyn, 1832-1906",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/huguenotsrevocat02bairuoft",
+   "title_page_url": "https://archive.org/details/huguenotsrevocat02bairuoft/page/n8",
+   "leaf_url": "https://archive.org/details/huguenotsrevocat02bairuoft/page/n{leaf}",
+   "ia_files": {
+    "huguenotsrevocat02bairuoft_hocr_pageindex.json.gz": {
+     "md5": "4dfc547ef96dab3698ece38618e63f91",
+     "sha1": "de38a14bacf500d4bae44d75b7e7b619501af649",
+     "size": "7875"
+    },
+    "huguenotsrevocat02bairuoft_hocr_searchtext.txt.gz": {
+     "md5": "63c430ff80375ac103561c76471c7815",
+     "sha1": "d2c401dd45e2ba1e25a2ddff840196ea867bc30c",
+     "size": "621256"
+    },
+    "huguenotsrevocat02bairuoft_page_numbers.json": {
+     "md5": "e40890596fe4f1f46bb890519ff134de",
+     "sha1": "ae5dc1f4e141ad5c9259b91a6b8fe58a2c24f0b8",
+     "size": "109460"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Baird, Henry Martyn, 1832-1906 d. 1906 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3746,
+   "file": "huguenotsrevocat02bairuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "6ca280acb4f236800e7fc9713c84cbb75ad8c14f4f8dc8e3e993c48f85ffddf5",
+   "file_bytes": 645128
+  }
+ ]
+}

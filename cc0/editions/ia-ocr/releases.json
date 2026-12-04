@@ -87,6 +87,33 @@
      "sha256": "f83100ed35c87300d32c30477c6984e25f98fa6ec2a169d9d8d84ff241eb44eb"
     }
    ]
+  },
+  {
+   "tag": "ia-ocr-uncorrected-b09-r20261204T053357Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b09-r20261204T053357Z",
+   "batch": "batch09",
+   "works": 78,
+   "buckets": {
+    "cc0-pd": 78
+   },
+   "pins": "batch09.pins.json",
+   "assets": [
+    {
+     "name": "SHA256SUMS.txt",
+     "bytes": 232,
+     "sha256": "f00999b01c99e04f69566e5710052aa215b0c6f16879ae709d49d20b171757ab"
+    },
+    {
+     "name": "open-library-ia-ocr-uncorrected-b09-r20261204T053357Z-reference-cc0-pd.tar.gz",
+     "bytes": 27924084,
+     "sha256": "f9e314ad12333edabe5941fa970a56d1d60a85fa2e5805e16d07565328a63256"
+    },
+    {
+     "name": "release-manifest.json",
+     "bytes": 528,
+     "sha256": "a3b16845ce817aa2ad8a346258e0cd2c703d8a988a9f2d1601d3a0abc90d133d"
+    }
+   ]
   }
  ]
 }
