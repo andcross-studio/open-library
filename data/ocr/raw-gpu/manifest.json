@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-john-climacus-pg88-r20261204T231643Z",
+   "title": "S. Joannis Climaci Opera Omnia (Scala Paradisi) — Patrologia Graeca, Vol. 88 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-john-climacus-pg88-r20261204T231643Z",
+   "assets": {
+    "ocr-manifest.json": "c4a5c733a77a4bbc81e225d66c3cb80ac94e67acbcc07a3da9d082a8fb144217",
+    "open-library-raw-ocr-john-climacus-pg88-r20261204T231643Z-reference-cc0-pd.tar.gz": "a4f08a1821e3394d9d1ab9cb70f2e5a29b990506f42bd65288575235e9ff73c5",
+    "release-manifest.json": "450cfef6502eb0f4618e170098c58722041012a90671f98d801d1a40924f9397"
+   },
+   "works": [
+    {
+     "work": "john-climacus-pg88",
+     "title": "S. Joannis Climaci Opera Omnia (Scala Paradisi) — Patrologia Graeca, Vol. 88",
+     "author": "John Climacus",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 88 (Paris, 1864)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20088.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 143211416,
+      "sha1_ia": "7f467724c215b192ed650b6816770c424213f7c8"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "fe290a19e959df206d9eb2803b10e4495acf25a11adf1b230920bf400c847786",
+     "pdf_pages": 1093,
+     "pages_with_detected_lines": 1092
+    }
+   ]
   }
  ]
 }
