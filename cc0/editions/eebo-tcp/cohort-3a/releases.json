@@ -1,0 +1,29 @@
+{
+ "collection": "eebo-tcp",
+ "cohort": "3a",
+ "works": 1973,
+ "releases": [
+  {
+   "tag": "eebo-tcp-c3p1-r20261204T052040Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-c3p1-r20261204T052040Z",
+   "asset": "open-library-eebo-tcp-c3p1-r20261204T052040Z-reference-cc0-pd.tar.gz",
+   "sha256": "32dac5051d934902badb624724590230f10b653b587d769644722c35e5decfca",
+   "bytes": 195041500,
+   "works": 987,
+   "first": "tcp-a00094",
+   "last": "tcp-a60706",
+   "bucket": "cc0-pd"
+  },
+  {
+   "tag": "eebo-tcp-c3p2-r20261204T052040Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-c3p2-r20261204T052040Z",
+   "asset": "open-library-eebo-tcp-c3p2-r20261204T052040Z-reference-cc0-pd.tar.gz",
+   "sha256": "5d2c3f7896ff60711aa9321f29bd84e8779b9522fefda3d2ded193d88a7ecabf",
+   "bytes": 125896855,
+   "works": 986,
+   "first": "tcp-a60768",
+   "last": "tcp-b26348",
+   "bucket": "cc0-pd"
+  }
+ ]
+}
