@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aphrahat-parisot-1894-v1-r20261204T193624Z",
+   "title": "Aphraatis Sapientis Persae Demonstrationes I–XXII (Patrologia Syriaca, Pars I, Tomus I) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aphrahat-parisot-1894-v1-r20261204T193624Z",
+   "assets": {
+    "ocr-manifest.json": "0fd94fec54ae54a4c1dc6a9a178e4623881e22e6491ac50f4ce99651f547fd27",
+    "open-library-raw-ocr-aphrahat-parisot-1894-v1-r20261204T193624Z-reference-cc0-pd.tar.gz": "b54426bb526ac534e78917190295c7836325e85add632e69451e06cfa5d1e8a9",
+    "release-manifest.json": "7b96e2f88cf76a81cc201a0218649c3277df39cd6d60d0e563715841693f7adc"
+   },
+   "works": [
+    {
+     "work": "aphrahat-parisot-1894-v1",
+     "title": "Aphraatis Sapientis Persae Demonstrationes I–XXII (Patrologia Syriaca, Pars I, Tomus I)",
+     "author": "Aphrahat the Persian Sage",
+     "edition": "Jean Parisot & René Graffin, Patrologia Syriaca I.1 (Paris: Firmin-Didot, 1894)",
+     "language": "syr",
+     "source_url": "https://archive.org/details/patrologiasyriac01graf",
+     "scan": {
+      "url": "https://archive.org/download/patrologiasyriac01graf/patrologiasyriac01graf.pdf",
+      "details_url": "https://archive.org/details/patrologiasyriac01graf",
+      "bytes": 40935387,
+      "sha1_ia": "2475886c265db091183a10305a803228a9afe885"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-mosul-syriac",
+      "file": "mosul_east_syriac.safetensors",
+      "license": "Apache-2.0",
+      "doi": "10.5281/zenodo.24615674",
+      "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+     },
+     "jsonl_sha256": "4dff2a1fd1f9411948b59633253152eca1184617942509d170be32c693618c4b",
+     "pdf_pages": 634,
+     "pages_with_detected_lines": 617
+    }
+   ]
   }
  ]
 }
