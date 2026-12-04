@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-isaac-nineveh-bedjan-1909-r20261204T190900Z",
+   "title": "Mar Isaacus Ninivita: De Perfectione Religiosa (Ascetical Homilies, Syriac) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isaac-nineveh-bedjan-1909-r20261204T190900Z",
+   "assets": {
+    "ocr-manifest.json": "aa1e688eedf9af9ce515d894959272b68600b32fe31df7adcac79b251cec7d16",
+    "open-library-raw-ocr-isaac-nineveh-bedjan-1909-r20261204T190900Z-reference-cc0-pd.tar.gz": "fe475847a03c44f35b61b114a74b9776a2d544c24711748ddb2d86e36436d9f9",
+    "release-manifest.json": "4ed4153d6e834577b736330e0f41cfb786276b8d5d594e3a60ba2a83db12edaa"
+   },
+   "works": [
+    {
+     "work": "isaac-nineveh-bedjan-1909",
+     "title": "Mar Isaacus Ninivita: De Perfectione Religiosa (Ascetical Homilies, Syriac)",
+     "author": "Isaac of Nineveh",
+     "edition": "Paul Bedjan (Paris / Leipzig: Otto Harrassowitz, 1909)",
+     "language": "syr",
+     "source_url": "https://archive.org/details/deperfectionerel0000isaa",
+     "scan": {
+      "url": "https://archive.org/download/deperfectionerel0000isaa/deperfectionerel0000isaa.pdf",
+      "details_url": "https://archive.org/details/deperfectionerel0000isaa",
+      "bytes": 27844706,
+      "sha1_ia": "d6d9d2c3f7737bc9475ec145bc7f6e310ddb388e"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-mosul-syriac",
+      "file": "mosul_east_syriac.safetensors",
+      "license": "Apache-2.0",
+      "doi": "10.5281/zenodo.24615674",
+      "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+     },
+     "jsonl_sha256": "28ee60045d8c7175083ce7d6c2745a94e3086310656e29a321d6a84792426e2a",
+     "pdf_pages": 672,
+     "pages_with_detected_lines": 667
+    }
+   ]
   }
  ]
 }
