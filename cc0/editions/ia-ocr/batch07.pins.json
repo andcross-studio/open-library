@@ -1,0 +1,3097 @@
+{
+ "format": "andcross-ia-ocr-pins/1",
+ "text_status": "uncorrected IA OCR",
+ "licence": "Public Domain (US: published <= 1930; life+70: every contributor died <= 1955); processing CC0-1.0",
+ "works": [
+  {
+   "ia_identifier": "sermonsonvariou00bensgoog",
+   "col_id": "col:1005",
+   "title": "Sermons on Various Occasions: And Most of Them on the Principal Subjects of Genuine Christianity",
+   "author": "Joseph Benson",
+   "pub_year": 1817,
+   "scan_url": "https://archive.org/details/sermonsonvariou00bensgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "sermonsonvariou00bensgoog_djvu.txt": {
+     "md5": "ca172233b1c838f1803b8ab9efeb08f5",
+     "sha1": "52b501c554676e485b5b93bb7916bde4589ab79e",
+     "size": "1124262"
+    }
+   },
+   "rights_basis": [
+    "US: published 1817 <= 1930",
+    "basis: author-death; life+70: Joseph Benson d. 1821 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2266,
+   "file": "sermonsonvariou00bensgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "0218adc067f80f824b60b99c84cd422d8fc5522b78663a1c0528c296a0a41756",
+   "file_bytes": 449047
+  },
+  {
+   "ia_identifier": "in.ernet.dli.2015.39136",
+   "col_id": "col:1048",
+   "title": "Gaspard De Coligny",
+   "author": "Besant, Walter",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/in.ernet.dli.2015.39136",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "2015.39136.Gaspard-De-Coligny_djvu.txt": {
+     "md5": "5cdb85b55e56dec87e83de175966e7fe",
+     "sha1": "e7a27106cab8e41be6e60ce60626b554526f7dab",
+     "size": "337642"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Besant, Walter d. 1901 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1068,
+   "file": "in.ernet.dli.2015.39136.ia-ocr.jsonl.gz",
+   "file_sha256": "d14eaa6c1cdb92bf026fa7b86e4b7d410f7d9d462eebb8a5b493ea8c71598bd1",
+   "file_bytes": 141222
+  },
+  {
+   "ia_identifier": "worksofrevebicke00bick",
+   "col_id": "col:1062",
+   "title": "The works of Rev. E. Bickersteth : containing Scripture help, Treatise on prayer, The Christian hearer, The chief concerns of man for time and eternity, Treatise on the Lord's Supper, and The Christian student",
+   "author": "Bickersteth, Edward, 1786-1850",
+   "pub_year": 1832,
+   "scan_url": "https://archive.org/details/worksofrevebicke00bick",
+   "title_page_url": "https://archive.org/details/worksofrevebicke00bick/page/n5",
+   "leaf_url": "https://archive.org/details/worksofrevebicke00bick/page/n{leaf}",
+   "ia_files": {
+    "worksofrevebicke00bick_hocr_pageindex.json.gz": {
+     "md5": "fbff9b7decdef3ee0e93f127dbe89e18",
+     "sha1": "2f23d3cdff05e7866a2d01035ae27eecf3823e5b",
+     "size": "8355"
+    },
+    "worksofrevebicke00bick_hocr_searchtext.txt.gz": {
+     "md5": "cf35e852d58ba2166dab8d8c98d08c92",
+     "sha1": "8a25ca1ef5e9baa952e2083428d40816d8e84e48",
+     "size": "1080534"
+    },
+    "worksofrevebicke00bick_page_numbers.json": {
+     "md5": "bdadde4a5e2f808fc4a123c0aea91032",
+     "sha1": "1aa384477147bcdc6ea930d8c4178dff55dc4712",
+     "size": "110651"
+    }
+   },
+   "rights_basis": [
+    "US: published 1832 <= 1930",
+    "basis: author-death; life+70: Bickersteth, Edward, 1786-1850 d. 1850 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 7011,
+   "file": "worksofrevebicke00bick.ia-ocr.jsonl.gz",
+   "file_sha256": "298b7cfd52df48df82b9b66d9559d59b8795debad1ed9cbab0cbfb2de4b0d919",
+   "file_bytes": 1112062
+  },
+  {
+   "ia_identifier": "OriginesEcclesiasticaeV1",
+   "col_id": "col:1065",
+   "title": "Origines Ecclesiasticæ The Antiquities Of The Christian Church. With Two Sermons And Two Letters On The Nature And Necessity Of Absolution, Volume 1",
+   "author": "Bingham, Joseph, 1668-1723",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/OriginesEcclesiasticaeV1",
+   "title_page_url": "https://archive.org/details/OriginesEcclesiasticaeV1/page/n7",
+   "leaf_url": "https://archive.org/details/OriginesEcclesiasticaeV1/page/n{leaf}",
+   "ia_files": {
+    "OriginesEcclesiasticaeV1_hocr_pageindex.json.gz": {
+     "md5": "99c2e064ee604df9d5baed31cbfdbc99",
+     "sha1": "b8b1ff2adb982aba36a43cf093db2cf1b6013b67",
+     "size": "9579"
+    },
+    "OriginesEcclesiasticaeV1_hocr_searchtext.txt.gz": {
+     "md5": "0f68842d215fa5fc618e9a401b5dcfe5",
+     "sha1": "221e0d285bcdc238313b9248ba6215f8b3a3adec",
+     "size": "1626562"
+    },
+    "OriginesEcclesiasticaeV1_page_numbers.json": {
+     "md5": "0f1f13ec2317cb0128b7651afe0094e0",
+     "sha1": "f0db0bada1c25ec3df706a68c46a1a35340a1ffe",
+     "size": "158005"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Bingham, Joseph, 1668-1723 d. 1723 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 13058,
+   "file": "originesecclesiasticaev1.ia-ocr.jsonl.gz",
+   "file_sha256": "779af6d78adee3b13184c8e63f93c1eafab5afcb7cdb3aac56e55f2fc7799f2d",
+   "file_bytes": 1720129
+  },
+  {
+   "ia_identifier": "OriginesEcclesiasticaeV2",
+   "col_id": "col:1066",
+   "title": "Origines Ecclesiasticæ The Antiquities Of The Christian Church. With Two Sermons And Two Letters On The Nature And Necessity Of Absolution, Volume 2",
+   "author": "Bingham, Joseph, 1668-1723",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/OriginesEcclesiasticaeV2",
+   "title_page_url": "https://archive.org/details/OriginesEcclesiasticaeV2/page/n5",
+   "leaf_url": "https://archive.org/details/OriginesEcclesiasticaeV2/page/n{leaf}",
+   "ia_files": {
+    "OriginesEcclesiasticaeV2_hocr_pageindex.json.gz": {
+     "md5": "76f0e7430772dffd2add6ca0984c5824",
+     "sha1": "71d757c52bdfc6f97df705246c96f84b676f7fed",
+     "size": "8138"
+    },
+    "OriginesEcclesiasticaeV2_hocr_searchtext.txt.gz": {
+     "md5": "226802631790c6317a7ce78368ee20c6",
+     "sha1": "d49f53c0ce6621c8d624560f281d20a886c2df8c",
+     "size": "1431375"
+    },
+    "OriginesEcclesiasticaeV2_page_numbers.json": {
+     "md5": "0954e685c350feaf1b376db69f3595c2",
+     "sha1": "94fedbbc48b4695d39270b4fbc0dee3dd353eb38",
+     "size": "134246"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Bingham, Joseph, 1668-1723 d. 1723 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 11784,
+   "file": "originesecclesiasticaev2.ia-ocr.jsonl.gz",
+   "file_sha256": "13d21b9b012837592a1a1d23ccb246d790c77ba1a654d142bfb1192eb71c4bdf",
+   "file_bytes": 1512964
+  },
+  {
+   "ia_identifier": "theologicalcompe00binn",
+   "col_id": "col:1067",
+   "title": "The theological compend : containing a system of divinity : or, a brief view of the evidences, doctrines, morals, and institutions of Christianity. Designed for the benefit of families, Bible classes, and Sunday schools",
+   "author": "Binney, Amos, 1802-1878",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/theologicalcompe00binn",
+   "title_page_url": "https://archive.org/details/theologicalcompe00binn/page/n7",
+   "leaf_url": "https://archive.org/details/theologicalcompe00binn/page/n{leaf}",
+   "ia_files": {
+    "theologicalcompe00binn_hocr_pageindex.json.gz": {
+     "md5": "57f8a09c8f207d83dc121318e6028fc9",
+     "sha1": "50089d4c35c3a3384e768d9942e9c0bb7d102d18",
+     "size": "1622"
+    },
+    "theologicalcompe00binn_hocr_searchtext.txt.gz": {
+     "md5": "3212597b08176e14668300cdfe1347d7",
+     "sha1": "433f47aa9cfb36be25f84e389c8edaa6c8fa967e",
+     "size": "64932"
+    },
+    "theologicalcompe00binn_page_numbers.json": {
+     "md5": "5ae2383f40dd299454f9c892162f68a9",
+     "sha1": "f482da87ea83d01ac46c7783de18b3eaaa70eff8",
+     "size": "23564"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "basis: author-death; life+70: Binney, Amos, 1802-1878 d. 1878 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1128,
+   "file": "theologicalcompe00binn.ia-ocr.jsonl.gz",
+   "file_sha256": "7c48a02bb0af7865631994ebc4f19a7a9b568b45d98ada01764db2b3d92d849b",
+   "file_bytes": 81429
+  },
+  {
+   "ia_identifier": "psalmstheirhisto00binn",
+   "col_id": "col:1068",
+   "title": "The Psalms : their history, teachings, and use",
+   "author": "Binnie, William, 1823-1886",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/psalmstheirhisto00binn",
+   "title_page_url": "https://archive.org/details/psalmstheirhisto00binn/page/n7",
+   "leaf_url": "https://archive.org/details/psalmstheirhisto00binn/page/n{leaf}",
+   "ia_files": {
+    "psalmstheirhisto00binn_hocr_pageindex.json.gz": {
+     "md5": "66cbc3a2fd66f1d0f29b4ec0be3b3184",
+     "sha1": "9df3c5efe583c390a11a58757ae4b70c5660fad8",
+     "size": "5061"
+    },
+    "psalmstheirhisto00binn_hocr_searchtext.txt.gz": {
+     "md5": "cb24258a9dac2c078c91059875dc0a83",
+     "sha1": "aeb79026c016c3a160a2f7ead1ebc1628d446ca5",
+     "size": "327876"
+    },
+    "psalmstheirhisto00binn_page_numbers.json": {
+     "md5": "dd96e6d06953c08908fa88028f9c7765",
+     "sha1": "a390d2915050f56dac0082817a1a07b3f5e2cd7f",
+     "size": "71614"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Binnie, William, 1823-1886 d. 1886 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1956,
+   "file": "psalmstheirhisto00binn.ia-ocr.jsonl.gz",
+   "file_sha256": "76e09b4ea0fffbaf71bb4f0e060e360efa13223deaad5ebc7d8eed0b327958de",
+   "file_bytes": 340766
+  },
+  {
+   "ia_identifier": "commentaryonbook00bona",
+   "col_id": "col:1132",
+   "title": "A commentary on the book of Leviticus : expository and practical : with critical notes",
+   "author": "Bonar, Andrew A. (Andrew Alexander), 1810-1892",
+   "pub_year": 1851,
+   "scan_url": "https://archive.org/details/commentaryonbook00bona",
+   "title_page_url": "https://archive.org/details/commentaryonbook00bona/page/n7",
+   "leaf_url": "https://archive.org/details/commentaryonbook00bona/page/n{leaf}",
+   "ia_files": {
+    "commentaryonbook00bona_hocr_pageindex.json.gz": {
+     "md5": "739bdfc75a90fc1b45d249617bee47ec",
+     "sha1": "34c89c99270e9fadb3d7aaa2bf61586f1d8c0bab",
+     "size": "6351"
+    },
+    "commentaryonbook00bona_hocr_searchtext.txt.gz": {
+     "md5": "ebfde32cde25e136242892247adcbf02",
+     "sha1": "83c12368b6e566525c5c4a7f27768fd31fd490fe",
+     "size": "357445"
+    },
+    "commentaryonbook00bona_page_numbers.json": {
+     "md5": "f69e010e68dd93dee3ef8dab89ed5b62",
+     "sha1": "168b7b19d95961e67fae0258a204a33b401499e5",
+     "size": "89407"
+    }
+   },
+   "rights_basis": [
+    "US: published 1851 <= 1930",
+    "basis: author-death; life+70: Bonar, Andrew A. (Andrew Alexander), 1810-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2065,
+   "file": "commentaryonbook00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "3ebe390a19cc89d24d386827cd68dc06dd5ed9bee3b60418ed7230668bfc43a8",
+   "file_bytes": 368910
+  },
+  {
+   "ia_identifier": "christhischurchi00bona",
+   "col_id": "col:1133",
+   "title": "Christ and His Church in the Book of Psalms",
+   "author": "Bonar, Andrew A. (Andrew Alexander), 1810-1892",
+   "pub_year": 1859,
+   "scan_url": "https://archive.org/details/christhischurchi00bona",
+   "title_page_url": "https://archive.org/details/christhischurchi00bona/page/n7",
+   "leaf_url": "https://archive.org/details/christhischurchi00bona/page/n{leaf}",
+   "ia_files": {
+    "christhischurchi00bona_hocr_pageindex.json.gz": {
+     "md5": "ee0a927949c570d902711990797dded5",
+     "sha1": "61fba55d69264967ad606791bb666f83de2d1acb",
+     "size": "5881"
+    },
+    "christhischurchi00bona_hocr_searchtext.txt.gz": {
+     "md5": "57ec56fc0f165a6602fe2f27e33dfffa",
+     "sha1": "a2055e643d113ed250dda2a42bad899d699fd44f",
+     "size": "414142"
+    },
+    "christhischurchi00bona_page_numbers.json": {
+     "md5": "28aa09cd0da87d63cfea3e26de134b39",
+     "sha1": "9d96032437763c6358d048e3570951c2c7e5d39a",
+     "size": "81829"
+    }
+   },
+   "rights_basis": [
+    "US: published 1859 <= 1930",
+    "basis: author-death; life+70: Bonar, Andrew A. (Andrew Alexander), 1810-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6257,
+   "file": "christhischurchi00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "9f7ba323b7d2d734c1dbf561244ee80be9e4ba4b26a2ee47de5ae5817a47f576",
+   "file_bytes": 484795
+  },
+  {
+   "ia_identifier": "memoirremainsofr1892mche",
+   "col_id": "col:1136",
+   "title": "Memoir and remains of the Rev. Robert Murray McCheyne",
+   "author": "M'Cheyne, Robert Murray, 1813-1843; Bonar, Andrew A. (Andrew Alexander), 1810-1892",
+   "pub_year": 1892,
+   "scan_url": "https://archive.org/details/memoirremainsofr1892mche",
+   "title_page_url": "https://archive.org/details/memoirremainsofr1892mche/page/n2",
+   "leaf_url": "https://archive.org/details/memoirremainsofr1892mche/page/n{leaf}",
+   "ia_files": {
+    "memoirremainsofr1892mche_hocr_pageindex.json.gz": {
+     "md5": "be52b18a4b9f76020313f034a873c4b3",
+     "sha1": "5212ba8031e504c785b232b9aa685a6daa915103",
+     "size": "8458"
+    },
+    "memoirremainsofr1892mche_hocr_searchtext.txt.gz": {
+     "md5": "a5c4c3af2133176e6c6e78905beffe84",
+     "sha1": "6eb52f669cf92f56b788a1c6c711674a84aaaeda",
+     "size": "616802"
+    },
+    "memoirremainsofr1892mche_page_numbers.json": {
+     "md5": "daaf1be9b6470184612cefe10a622ab5",
+     "sha1": "c5dd81782706f174986922f10149427ae8939f91",
+     "size": "116186"
+    }
+   },
+   "rights_basis": [
+    "US: published 1892 <= 1930",
+    "basis: author-death; life+70: M'Cheyne, Robert Murray, 1813-1843 d. 1843 (IA creator authority dates); Bonar, Andrew A. (Andrew Alexander), 1810-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3233,
+   "file": "memoirremainsofr1892mche.ia-ocr.jsonl.gz",
+   "file_sha256": "17798e18bf4f1fcfe9433a35345e64c742e1ce1156f5e60a1c4593cd874b9317",
+   "file_bytes": 633555
+  },
+  {
+   "ia_identifier": "narrativeofvisit00bona",
+   "col_id": "col:1137",
+   "title": "Narrative of a visit to the Holy Land : and, mission of inquiry to the Jews",
+   "author": "Bonar, Andrew A. (Andrew Alexander), 1810-1892; M'Cheyne, Robert Murray, 1813-1843",
+   "pub_year": 1878,
+   "scan_url": "https://archive.org/details/narrativeofvisit00bona",
+   "title_page_url": "https://archive.org/details/narrativeofvisit00bona/page/n5",
+   "leaf_url": "https://archive.org/details/narrativeofvisit00bona/page/n{leaf}",
+   "ia_files": {
+    "narrativeofvisit00bona_hocr_pageindex.json.gz": {
+     "md5": "d24de4b80e0cfd1b1bc22a14ab89cbeb",
+     "sha1": "d91c0a6d2fed9d49db163ab5e577228e0fc6dc3a",
+     "size": "7432"
+    },
+    "narrativeofvisit00bona_hocr_searchtext.txt.gz": {
+     "md5": "eb038cb2bce132bbe00ce1ed37252d16",
+     "sha1": "7a39dcc538c796a757331769e652e2665321a787",
+     "size": "565064"
+    },
+    "narrativeofvisit00bona_page_numbers.json": {
+     "md5": "d446d4f71acf9313990d6b76a64edb45",
+     "sha1": "b48bb1f8e9eae04811278011dd5f52c7dcaca6c8",
+     "size": "102180"
+    }
+   },
+   "rights_basis": [
+    "US: published 1878 <= 1930",
+    "basis: author-death; life+70: Bonar, Andrew A. (Andrew Alexander), 1810-1892 d. 1892 (IA creator authority dates); M'Cheyne, Robert Murray, 1813-1843 d. 1843 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2474,
+   "file": "narrativeofvisit00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "8a241d6d52cb83eab4e567ffc0d1911b219569dced9ebc111459c0c3cab11615",
+   "file_bytes": 557942
+  },
+  {
+   "ia_identifier": "brookbesorwords00bonagoog",
+   "col_id": "col:1140",
+   "title": "The brook Besor: words for those who must tarry at home",
+   "author": "Andrew Alexander Bonar",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/brookbesorwords00bonagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "brookbesorwords00bonagoog_djvu.txt": {
+     "md5": "bdfc687a4554ea4f28be9bbad27272de",
+     "sha1": "d390a6d54dec1c9eda3bc99c0363f1eacb7b60e6",
+     "size": "107224"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Andrew Alexander Bonar d. 1892 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 606,
+   "file": "brookbesorwords00bonagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "b37600d98d6300355efe0f0030a3c2d45d5f79873c3452e301f4d0460e78fc0a",
+   "file_bytes": 47849
+  },
+  {
+   "ia_identifier": "daysandnightsin00bonagoog",
+   "col_id": "col:1143",
+   "title": "Days and nights in the East; or, Illustrations of Bible scenes",
+   "author": "Horatius Bonar",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/daysandnightsin00bonagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "daysandnightsin00bonagoog_djvu.txt": {
+     "md5": "9bafccc7c59e948f8cea900a513417b4",
+     "sha1": "ac357e39dc1a6aeeaa392d067114ae794b605618",
+     "size": "615763"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Horatius Bonar d. 1891 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1541,
+   "file": "daysandnightsin00bonagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "3f14f1144f3a9ffc66f9f5a1b91b4c5b89181d4dfb5a8fd6605488f0ec317f5f",
+   "file_bytes": 256436
+  },
+  {
+   "ia_identifier": "familysermons00bona",
+   "col_id": "col:1145",
+   "title": "Family sermons",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1863,
+   "scan_url": "https://archive.org/details/familysermons00bona",
+   "title_page_url": "https://archive.org/details/familysermons00bona/page/n8",
+   "leaf_url": "https://archive.org/details/familysermons00bona/page/n{leaf}",
+   "ia_files": {
+    "familysermons00bona_hocr_pageindex.json.gz": {
+     "md5": "668f8adc3a59a5a92d81c4222132b5e5",
+     "sha1": "f81f9644877ee7825d19612df0c858faafffc895",
+     "size": "5928"
+    },
+    "familysermons00bona_hocr_searchtext.txt.gz": {
+     "md5": "9e3006f67834bd809b1946bae81898d5",
+     "sha1": "84e4ebfc1dd00de9e5957974ce3b48f9ac1ef7f2",
+     "size": "259260"
+    },
+    "familysermons00bona_page_numbers.json": {
+     "md5": "63906870bab4a832d145b91d3623f9b1",
+     "sha1": "40cc207707a8d3b6b7e31ae83334de5481420ab8",
+     "size": "83717"
+    }
+   },
+   "rights_basis": [
+    "US: published 1863 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1224,
+   "file": "familysermons00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "346756befb9b0bfaf28fe76ea1da89da0e3e0c5a1a4723c25308af73deedbad6",
+   "file_bytes": 262245
+  },
+  {
+   "ia_identifier": "faithnhope00bona",
+   "col_id": "col:1149",
+   "title": "Hymns of faith and hope",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/faithnhope00bona",
+   "title_page_url": "https://archive.org/details/faithnhope00bona/page/n9",
+   "leaf_url": "https://archive.org/details/faithnhope00bona/page/n{leaf}",
+   "ia_files": {
+    "faithnhope00bona_hocr_pageindex.json.gz": {
+     "md5": "fc11efe594e6d3ea4e8e0cb708f16ef4",
+     "sha1": "037ffbddc8a7ec8888b6404325d726a9b33af260",
+     "size": "3410"
+    },
+    "faithnhope00bona_hocr_searchtext.txt.gz": {
+     "md5": "4654f96746bc9e2fe062cc04b3696193",
+     "sha1": "f48760336e5802163fa6ccd99ec88a0cb10af878",
+     "size": "77061"
+    },
+    "faithnhope00bona_page_numbers.json": {
+     "md5": "83deab846ff67b53987fa4b7b51caed6",
+     "sha1": "59a7a38d3891110b6a59d3ed89dc47b70c6ec080",
+     "size": "50698"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2206,
+   "file": "faithnhope00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "c63f4c75ce768ed923db5eafcf6f2832c853e35971a7e8acde61801fcd2e9935",
+   "file_bytes": 104133
+  },
+  {
+   "ia_identifier": "hymnsnativityan00bonagoog",
+   "col_id": "col:1150",
+   "title": "Hymns of the Nativity, and other pieces",
+   "author": "Horatius Bonar",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/hymnsnativityan00bonagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "hymnsnativityan00bonagoog_djvu.txt": {
+     "md5": "04f56bd1135c1db28c3d52f297000c3d",
+     "sha1": "c4f0d37d8d24722d12583d28b6c97bab70bbee5c",
+     "size": "88848"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Horatius Bonar d. 1891 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1185,
+   "file": "hymnsnativityan00bonagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "2bf1981b75283e3433b09225f0b81d4f32d3dde5dfd1b2879027084d79363ba6",
+   "file_bytes": 47518
+  },
+  {
+   "ia_identifier": "kelsotracts00bona",
+   "col_id": "col:1151",
+   "title": "Kelso tracts",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/kelsotracts00bona",
+   "title_page_url": "https://archive.org/details/kelsotracts00bona/page/n5",
+   "leaf_url": "https://archive.org/details/kelsotracts00bona/page/n{leaf}",
+   "ia_files": {
+    "kelsotracts00bona_hocr_pageindex.json.gz": {
+     "md5": "5a0ed81270e9f6c42e8ff18c7e6a4d66",
+     "sha1": "8c42cedd35e1544f7242ac73424a795361a1b43f",
+     "size": "2585"
+    },
+    "kelsotracts00bona_hocr_searchtext.txt.gz": {
+     "md5": "1919373bbf2e828c2e5f55615f6fdaa5",
+     "sha1": "372406909ec7ad759cc0f3df1c2544bc3d0ff1d3",
+     "size": "184110"
+    },
+    "kelsotracts00bona_page_numbers.json": {
+     "md5": "db0988e672e60c87328110347edf9b43",
+     "sha1": "290f0a3f927aa79ac67351d9e6da47bb5844f302",
+     "size": "35833"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 971,
+   "file": "kelsotracts00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "a24369710343dc2da480ac341f811c9b10a88ea264a3986f96079e3bed68cd54",
+   "file_bytes": 188507
+  },
+  {
+   "ia_identifier": "lifeofrevjohnmil00bona",
+   "col_id": "col:1152",
+   "title": "Life of the Rev. John Milne of Perth",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/lifeofrevjohnmil00bona",
+   "title_page_url": "https://archive.org/details/lifeofrevjohnmil00bona/page/n2",
+   "leaf_url": "https://archive.org/details/lifeofrevjohnmil00bona/page/n{leaf}",
+   "ia_files": {
+    "lifeofrevjohnmil00bona_hocr_pageindex.json.gz": {
+     "md5": "059498a5e5672c1ac85f5130e34db468",
+     "sha1": "f7c741008d1f938504f89b5719667b7eab51df31",
+     "size": "5476"
+    },
+    "lifeofrevjohnmil00bona_hocr_searchtext.txt.gz": {
+     "md5": "7f0b7449d5a4342cb25e91588cabba5d",
+     "sha1": "94dcf5a5bd97b1e25b16351622af65e246e4bd28",
+     "size": "330873"
+    },
+    "lifeofrevjohnmil00bona_page_numbers.json": {
+     "md5": "68922cbaf7ca3f6fd78ce88cc8663abb",
+     "sha1": "8a15c1454ff9f635a1e3e2ad856f992dbeca0712",
+     "size": "77128"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1769,
+   "file": "lifeofrevjohnmil00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "a5cd31bebd31bd47097c62aa2591bb836116444bc6533d0aa706a8e9f3076456",
+   "file_bytes": 340347
+  },
+  {
+   "ia_identifier": "lightandtruthor02bonagoog",
+   "col_id": "col:1156",
+   "title": "Light and Truth: Or, Bible Thoughts and Themes",
+   "author": "Horatius Bonar",
+   "pub_year": 1881,
+   "scan_url": "https://archive.org/details/lightandtruthor02bonagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lightandtruthor02bonagoog_djvu.txt": {
+     "md5": "a428a63523daccd50b6b2216b4a6997b",
+     "sha1": "ed47b3cd05d2b7d6d48af961ec22239b496dfa2b",
+     "size": "392413"
+    }
+   },
+   "rights_basis": [
+    "US: published 1881 <= 1930",
+    "basis: author-death; life+70: Horatius Bonar d. 1891 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1283,
+   "file": "lightandtruthor02bonagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "d016f725d0473c5d52e2aa9058c6cad8677ba2a464848eee25e748f0e668537a",
+   "file_bytes": 163151
+  },
+  {
+   "ia_identifier": "cu31924013438134",
+   "col_id": "col:1159",
+   "title": "My old letters",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1878,
+   "scan_url": "https://archive.org/details/cu31924013438134",
+   "title_page_url": "https://archive.org/details/cu31924013438134/page/n2",
+   "leaf_url": "https://archive.org/details/cu31924013438134/page/n{leaf}",
+   "ia_files": {
+    "cu31924013438134_hocr_pageindex.json.gz": {
+     "md5": "6175132bf6a22fbca2305ff01ccd8450",
+     "sha1": "dfec00379082675627771e263e59ab5d9fc5bd98",
+     "size": "4557"
+    },
+    "cu31924013438134_hocr_searchtext.txt.gz": {
+     "md5": "fc3d623027f479baa88aab6fb0317bc8",
+     "sha1": "40e65348a258dfe209adf457220e85921afd4aa6",
+     "size": "216612"
+    },
+    "cu31924013438134_page_numbers.json": {
+     "md5": "4f40773d915599ecf8e5f1d143ed2557",
+     "sha1": "ca83f2bff29964a4dc9e4f5ef1d90a5eedd72136",
+     "size": "65418"
+    }
+   },
+   "rights_basis": [
+    "US: published 1878 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1489,
+   "file": "cu31924013438134.ia-ocr.jsonl.gz",
+   "file_sha256": "2c32c3cd616e2c8825391e7c648009bdaf2a0684b1c74b2344e593fff6412bd4",
+   "file_bytes": 234336
+  },
+  {
+   "ia_identifier": "propheticalland00bonagoog",
+   "col_id": "col:1160",
+   "title": "Prophetical Landmarks: Containing Data for Helping to Determine the Question of Christ's Pre ...",
+   "author": "Horatius Bonar",
+   "pub_year": 1847,
+   "scan_url": "https://archive.org/details/propheticalland00bonagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "propheticalland00bonagoog_djvu.txt": {
+     "md5": "8717a597bcda5e9c7ecf0c4ea44d0c5a",
+     "sha1": "27ea1fb0e803a5422d85c669efd7d4b099403ca6",
+     "size": "576909"
+    }
+   },
+   "rights_basis": [
+    "US: published 1847 <= 1930",
+    "basis: author-death; life+70: Horatius Bonar d. 1891 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1425,
+   "file": "propheticalland00bonagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "325dda8cb0265bb3e2c3fec151327805397c794c5411b3067a7b35cf12b83fe6",
+   "file_bytes": 222822
+  },
+  {
+   "ia_identifier": "bloodofcross00bona",
+   "col_id": "col:1165",
+   "title": "The blood of the cross",
+   "author": "Bonar, Horatius, 1808-1890",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/bloodofcross00bona",
+   "title_page_url": "https://archive.org/details/bloodofcross00bona/page/n7",
+   "leaf_url": "https://archive.org/details/bloodofcross00bona/page/n{leaf}",
+   "ia_files": {
+    "bloodofcross00bona_hocr_pageindex.json.gz": {
+     "md5": "319f343580e1fcc23a400a50bd256eaa",
+     "sha1": "a33503c186fda0bb4394da7c97bf305399fbe6d0",
+     "size": "2191"
+    },
+    "bloodofcross00bona_hocr_searchtext.txt.gz": {
+     "md5": "fc3e9eae85c222cb6f7af08a6b83c6f4",
+     "sha1": "3359e1bd9afb1292b81db8cff2e77174a2ca28f3",
+     "size": "52338"
+    },
+    "bloodofcross00bona_page_numbers.json": {
+     "md5": "fcc5e82e16e57415220a9735d5eb9a79",
+     "sha1": "67d7466fb53663377824d0171833ad1228d09a02",
+     "size": "28885"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 485,
+   "file": "bloodofcross00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "b2a62e4bb6702f0b61106136b6ccd16739fd7ab0b3a28d98e8ce980832c20b3c",
+   "file_bytes": 56826
+  },
+  {
+   "ia_identifier": "christofgod00bona",
+   "col_id": "col:1166",
+   "title": "The Christ of God",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1874,
+   "scan_url": "https://archive.org/details/christofgod00bona",
+   "title_page_url": "https://archive.org/details/christofgod00bona/page/n2",
+   "leaf_url": "https://archive.org/details/christofgod00bona/page/n{leaf}",
+   "ia_files": {
+    "christofgod00bona_hocr_pageindex.json.gz": {
+     "md5": "3d2d119875e9781008794e749e75ba50",
+     "sha1": "c1c4c19d0f162607d5665de21a0590041a4b3142",
+     "size": "2785"
+    },
+    "christofgod00bona_hocr_searchtext.txt.gz": {
+     "md5": "3e91c9526fe17d9b80d4b45f11d1e9b6",
+     "sha1": "48d711ab2a91fbb387fd77f1bcdde34336d6edd2",
+     "size": "103694"
+    },
+    "christofgod00bona_page_numbers.json": {
+     "md5": "5057ae2d30f9ea9c9540c5cf7c4ba2f1",
+     "sha1": "37a3a82f67d191b95921ae2934e4185bcac201b4",
+     "size": "39710"
+    }
+   },
+   "rights_basis": [
+    "US: published 1874 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 878,
+   "file": "christofgod00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "d811aeac29cb6b8b331da55600bed1e9035010b2bc50d97475cf3e8e672c7b1a",
+   "file_bytes": 113414
+  },
+  {
+   "ia_identifier": "desertofsinainot00bonauoft",
+   "col_id": "col:1167",
+   "title": "The desert of Sinai: notes of a spring-journey from Cairo to Beersheba",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/desertofsinainot00bonauoft",
+   "title_page_url": "https://archive.org/details/desertofsinainot00bonauoft/page/n9",
+   "leaf_url": "https://archive.org/details/desertofsinainot00bonauoft/page/n{leaf}",
+   "ia_files": {
+    "desertofsinainot00bonauoft_hocr_pageindex.json.gz": {
+     "md5": "f94795460907063a2d8e02cf9b386054",
+     "sha1": "3dc3578eb06a6b2e50e4057c1b25a0eaf0597dd1",
+     "size": "5234"
+    },
+    "desertofsinainot00bonauoft_hocr_searchtext.txt.gz": {
+     "md5": "aec5c64c3cc1d97300ea3f69b4ae97fa",
+     "sha1": "5e95fda45418478c6d2c93df4be278885dfc8491",
+     "size": "290245"
+    },
+    "desertofsinainot00bonauoft_page_numbers.json": {
+     "md5": "01761b7f1e5416227d440ba2504b3636",
+     "sha1": "99531c6858021f621d2d00afed35cdaa21d559a3",
+     "size": "74360"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1294,
+   "file": "desertofsinainot00bonauoft.ia-ocr.jsonl.gz",
+   "file_sha256": "04bbbdfd072704245fb1855783f4d919cb1815a9f70243f192562ab2a89e9dc0",
+   "file_bytes": 294484
+  },
+  {
+   "ia_identifier": "everlastingrigh00bonagoog",
+   "col_id": "col:1168",
+   "title": "The everlasting righteousness; or, How shall man be just with God?.",
+   "author": "Horatius Bonar",
+   "pub_year": 1873,
+   "scan_url": "https://archive.org/details/everlastingrigh00bonagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "everlastingrigh00bonagoog_djvu.txt": {
+     "md5": "5ba508b441282494e5329ea63702d254",
+     "sha1": "ba7d21b1d626ab2923dcf600a6a0f50dad9d82f4",
+     "size": "306458"
+    }
+   },
+   "rights_basis": [
+    "US: published 1873 <= 1930",
+    "basis: author-death; life+70: Horatius Bonar d. 1891 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1058,
+   "file": "everlastingrigh00bonagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "da6614da606ad71ee4a72ead9c7926747a6713bbfb9fd682b19802adde738715",
+   "file_bytes": 118207
+  },
+  {
+   "ia_identifier": "landofpromisenot00bona",
+   "col_id": "col:1169",
+   "title": "The land of promise; notes of a Spring-journey from Beersheba to Sidon",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/landofpromisenot00bona",
+   "title_page_url": "https://archive.org/details/landofpromisenot00bona/page/n11",
+   "leaf_url": "https://archive.org/details/landofpromisenot00bona/page/n{leaf}",
+   "ia_files": {
+    "landofpromisenot00bona_hocr_pageindex.json.gz": {
+     "md5": "4f87899ce83ce924b553ef03a420bafc",
+     "sha1": "f1a9a10f3fca5a30a96d47373f899766805133c7",
+     "size": "7279"
+    },
+    "landofpromisenot00bona_hocr_searchtext.txt.gz": {
+     "md5": "5fd3e906ec3b5a4b9228972feef14bde",
+     "sha1": "21b8596783eb5e66a07ad6b1cf776ca3d132e06a",
+     "size": "446812"
+    },
+    "landofpromisenot00bona_page_numbers.json": {
+     "md5": "c606f2305acf819a8214fbf065bd0ac8",
+     "sha1": "6a17d0f933832acc2d66f94ea1b6eef67da5e14c",
+     "size": "101967"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2822,
+   "file": "landofpromisenot00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "21a45ec72197c22138839854d3597951b054c51bff4a9531594425d4b24871c2",
+   "file_bytes": 467221
+  },
+  {
+   "ia_identifier": "lifeworkofrevgth00bona",
+   "col_id": "col:1170",
+   "title": "The life and work of the Rev. G. Theophilus Dodds : missionary in connection with the McAll Mission, France",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1884,
+   "scan_url": "https://archive.org/details/lifeworkofrevgth00bona",
+   "title_page_url": "https://archive.org/details/lifeworkofrevgth00bona/page/n9",
+   "leaf_url": "https://archive.org/details/lifeworkofrevgth00bona/page/n{leaf}",
+   "ia_files": {
+    "lifeworkofrevgth00bona_hocr_pageindex.json.gz": {
+     "md5": "7eaff95d932354744e94181cb7bdc218",
+     "sha1": "bea6ff85cd203845c57fdf2b96182d957bce14e6",
+     "size": "5657"
+    },
+    "lifeworkofrevgth00bona_hocr_searchtext.txt.gz": {
+     "md5": "80770a3177879047666a95ec2f3285a2",
+     "sha1": "9b48f043d7143cc28e9880664458bce63291e5cd",
+     "size": "294477"
+    },
+    "lifeworkofrevgth00bona_page_numbers.json": {
+     "md5": "2692d89ac74f9efcf8af5bfcf2dc96e2",
+     "sha1": "3341747c04f628c3ef267c94b425fbf536da3922",
+     "size": "80145"
+    }
+   },
+   "rights_basis": [
+    "US: published 1884 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1746,
+   "file": "lifeworkofrevgth00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "6a7d1da3bd72580054468c61b3f8af20af2fb3b33b5eea0faa782515f0b9d7e4",
+   "file_bytes": 309340
+  },
+  {
+   "ia_identifier": "nightofweepingor00bonaiala",
+   "col_id": "col:1172",
+   "title": "The night of weeping : or, Words for the suffering family of God",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1852,
+   "scan_url": "https://archive.org/details/nightofweepingor00bonaiala",
+   "title_page_url": "https://archive.org/details/nightofweepingor00bonaiala/page/n2",
+   "leaf_url": "https://archive.org/details/nightofweepingor00bonaiala/page/n{leaf}",
+   "ia_files": {
+    "nightofweepingor00bonaiala_hocr_pageindex.json.gz": {
+     "md5": "381463393794258a594ba5729a1249e7",
+     "sha1": "3bb257c67133e55c4f46d13b65018a5705503795",
+     "size": "2240"
+    },
+    "nightofweepingor00bonaiala_hocr_searchtext.txt.gz": {
+     "md5": "8c7b58a42f8dc8e36070986bdc70c073",
+     "sha1": "d0e804e6b90c94769bd3d3e099dd9fa207fd3651",
+     "size": "84087"
+    },
+    "nightofweepingor00bonaiala_page_numbers.json": {
+     "md5": "08e8327556214fb98a4148a881a9cfc5",
+     "sha1": "3b50bb9f1ba98ad1a9f461ca7f9fc89f739baff4",
+     "size": "32087"
+    }
+   },
+   "rights_basis": [
+    "US: published 1852 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 399,
+   "file": "nightofweepingor00bonaiala.ia-ocr.jsonl.gz",
+   "file_sha256": "167b3c6b8490f2a9841fd6a8bcc1e16d789b8c2c89a33719ebf54a980c9c3509",
+   "file_bytes": 86164
+  },
+  {
+   "ia_identifier": "whitefields00bona",
+   "col_id": "col:1174",
+   "title": "White fields of France : or, the story of Mr. M'All's mission to the working-men of Paris and Lyons",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/whitefields00bona",
+   "title_page_url": "https://archive.org/details/whitefields00bona/page/n5",
+   "leaf_url": "https://archive.org/details/whitefields00bona/page/n{leaf}",
+   "ia_files": {
+    "whitefields00bona_hocr_pageindex.json.gz": {
+     "md5": "1bf5ef935635ead5c5c74cdfcd811488",
+     "sha1": "ade25e8de5eb1c885ba65302f69c26d6b0af257e",
+     "size": "4187"
+    },
+    "whitefields00bona_hocr_searchtext.txt.gz": {
+     "md5": "289d52622ffdfbd0d84f7ff76c15ebfc",
+     "sha1": "8fe01a58d3183dd62643d53b32546f449ec6af6d",
+     "size": "215943"
+    },
+    "whitefields00bona_page_numbers.json": {
+     "md5": "642089eafb3bcf30f1a54464cb0cf39b",
+     "sha1": "018859d154d576e8a9675d56bc80027007a1a2f1",
+     "size": "60340"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1515,
+   "file": "whitefields00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "35712f116970ad86fbf4afc585cf18657129e252c4fcff817328762723bd369c",
+   "file_bytes": 230062
+  },
+  {
+   "ia_identifier": "untilday00bona",
+   "col_id": "col:1175",
+   "title": "\"Until the day break\" : and other hymns and poems left behind",
+   "author": "Bonar, Horatius, 1808-1889",
+   "pub_year": 1890,
+   "scan_url": "https://archive.org/details/untilday00bona",
+   "title_page_url": "https://archive.org/details/untilday00bona/page/n9",
+   "leaf_url": "https://archive.org/details/untilday00bona/page/n{leaf}",
+   "ia_files": {
+    "untilday00bona_hocr_pageindex.json.gz": {
+     "md5": "d7bc9dc146e1961979a7b228e0383aed",
+     "sha1": "de3963503142ec6a52d49aab04b996aa44ef33f2",
+     "size": "3510"
+    },
+    "untilday00bona_hocr_searchtext.txt.gz": {
+     "md5": "21747fbdb2ea291eb85f317e0e0af06a",
+     "sha1": "fb4e7d74ef4cd7fdc4da94fe5235c07e7a9e293b",
+     "size": "51735"
+    },
+    "untilday00bona_page_numbers.json": {
+     "md5": "9af31a4b51461072a8ad5bb115818bd3",
+     "sha1": "4940856786b9a5c7ff0f4e8b109f34397ed0e959",
+     "size": "53005"
+    }
+   },
+   "rights_basis": [
+    "US: published 1890 <= 1930",
+    "basis: author-death; life+70: Bonar, Horatius, 1808-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1552,
+   "file": "untilday00bona.ia-ocr.jsonl.gz",
+   "file_sha256": "e5e2d149fd86e4252bb917969e4da399dc09b887530592f18787049652d3ab2c",
+   "file_bytes": 71915
+  },
+  {
+   "ia_identifier": "wordspeaceandwe00bonagoog",
+   "col_id": "col:1176",
+   "title": "Words of peace and welcome",
+   "author": "Horatius Bonar",
+   "pub_year": 1860,
+   "scan_url": "https://archive.org/details/wordspeaceandwe00bonagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "wordspeaceandwe00bonagoog_djvu.txt": {
+     "md5": "759fcbdc0ac8292b9e2e25597cab7bce",
+     "sha1": "a27779d24b3d391e13eb5dcc100b7d25d01fe8af",
+     "size": "98115"
+    }
+   },
+   "rights_basis": [
+    "US: published 1860 <= 1930",
+    "basis: author-death; life+70: Horatius Bonar d. 1891 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 485,
+   "file": "wordspeaceandwe00bonagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "813bb94347de78625824706c0030907af1a73c77de326fec153a32d6e8956e82",
+   "file_bytes": 43475
+  },
+  {
+   "ia_identifier": "reignofgrace00boot",
+   "col_id": "col:1187",
+   "title": "The reign of grace",
+   "author": "Booth, Abraham, 1734-1806",
+   "pub_year": 1809,
+   "scan_url": "https://archive.org/details/reignofgrace00boot",
+   "title_page_url": "https://archive.org/details/reignofgrace00boot/page/n5",
+   "leaf_url": "https://archive.org/details/reignofgrace00boot/page/n{leaf}",
+   "ia_files": {
+    "reignofgrace00boot_hocr_pageindex.json.gz": {
+     "md5": "3550ed2b916d18be531a8bc7073f0df3",
+     "sha1": "1639139d67349a1d7eabfdc28f61e158ad04126f",
+     "size": "3857"
+    },
+    "reignofgrace00boot_hocr_searchtext.txt.gz": {
+     "md5": "ec7b00137e04fb41363c5dd555a2f021",
+     "sha1": "6bb938e1c4e193070806c80c9591fe8d1b3851ca",
+     "size": "216827"
+    },
+    "reignofgrace00boot_page_numbers.json": {
+     "md5": "94e3a2a9608903a1484cac4183bc6563",
+     "sha1": "65dc8e869a999cad37ca1a0284083653dde83873",
+     "size": "54561"
+    }
+   },
+   "rights_basis": [
+    "US: published 1809 <= 1930",
+    "basis: author-death; life+70: Booth, Abraham, 1734-1806 d. 1806 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1074,
+   "file": "reignofgrace00boot.ia-ocr.jsonl.gz",
+   "file_sha256": "8172c6d499de3d21d2bca943b5462421d90fbb0793418bc59bb4498192e27512",
+   "file_bytes": 220673
+  },
+  {
+   "ia_identifier": "aggressivechrist00boot_0",
+   "col_id": "col:1189",
+   "title": "Aggressive Christianity",
+   "author": "Booth, Catherine. [from old catalog]",
+   "pub_year": 1883,
+   "scan_url": "https://archive.org/details/aggressivechrist00boot_0",
+   "title_page_url": "https://archive.org/details/aggressivechrist00boot_0/page/n7",
+   "leaf_url": "https://archive.org/details/aggressivechrist00boot_0/page/n{leaf}",
+   "ia_files": {
+    "aggressivechrist00boot_0_hocr_pageindex.json.gz": {
+     "md5": "5feea360f49238fc67a9fd90c21dd93a",
+     "sha1": "f34624e90e930536cce133c88cafb0fc5b248b16",
+     "size": "2197"
+    },
+    "aggressivechrist00boot_0_hocr_searchtext.txt.gz": {
+     "md5": "a198f7476d55353887e995e5a492934f",
+     "sha1": "ca38f592a051a18858bc501094bf88d7cbe4c9c7",
+     "size": "112541"
+    },
+    "aggressivechrist00boot_0_page_numbers.json": {
+     "md5": "f4dd00a83e3f6d0ba95970bfc0333663",
+     "sha1": "44d20b128bdaa653abe337cc75e3ab750548df93",
+     "size": "31511"
+    }
+   },
+   "rights_basis": [
+    "US: published 1883 <= 1930",
+    "basis: author-death; life+70: Booth, Catherine. [from old catalog] d. 1890 (col-triage)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 633,
+   "file": "aggressivechrist00boot_0.ia-ocr.jsonl.gz",
+   "file_sha256": "0a4e07fa017faacac653d4c5ee35b283be5d6ed94579739912d1395f53a11887",
+   "file_bytes": 116517
+  },
+  {
+   "ia_identifier": "lifeanddeathbei00bootgoog",
+   "col_id": "col:1190",
+   "title": "Life and Death: Being Reports of Addresses Delivered in London",
+   "author": "Catherine Mumford Booth",
+   "pub_year": 1890,
+   "scan_url": "https://archive.org/details/lifeanddeathbei00bootgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lifeanddeathbei00bootgoog_djvu.txt": {
+     "md5": "a32a83b9c9e3adbe2f7ea36d256ea985",
+     "sha1": "f91b5c0b30ea5ac68acfd024745764e157f9e2f1",
+     "size": "278715"
+    }
+   },
+   "rights_basis": [
+    "US: published 1890 <= 1930",
+    "basis: author-death; life+70: Catherine Mumford Booth d. 1890 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 905,
+   "file": "lifeanddeathbei00bootgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "6b85ba72775eb08a5a72a1ed15d6afa953206793396936ba41664fd2e559e54f",
+   "file_bytes": 113013
+  },
+  {
+   "ia_identifier": "papersonaggress00bootgoog",
+   "col_id": "col:1191",
+   "title": "Papers on Aggressive Christianity",
+   "author": "Catherine Mumford Booth",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/papersonaggress00bootgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "papersonaggress00bootgoog_djvu.txt": {
+     "md5": "215a4949f345b6326007dd43e80b2295",
+     "sha1": "5e48830a159505348dfa676c92021722e8c83822",
+     "size": "298695"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "basis: author-death; life+70: Catherine Mumford Booth d. 1890 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 729,
+   "file": "papersonaggress00bootgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "6b2606b88f5294138d5ea8f48945abd59e8199b6ee4cf96e8ac798dbe80746ea",
+   "file_bytes": 115627
+  },
+  {
+   "ia_identifier": "papersongodlines00boot",
+   "col_id": "col:1192",
+   "title": "Papers on Godliness : being reports of a series of addresses delivered at James's Hall, London, W., during 1881.",
+   "author": "Booth, Catherine Mumford, 1829-1890",
+   "pub_year": 1890,
+   "scan_url": "https://archive.org/details/papersongodlines00boot",
+   "title_page_url": "https://archive.org/details/papersongodlines00boot/page/n7",
+   "leaf_url": "https://archive.org/details/papersongodlines00boot/page/n{leaf}",
+   "ia_files": {
+    "papersongodlines00boot_hocr_pageindex.json.gz": {
+     "md5": "48150475af923e9b55824a329ec8b0c0",
+     "sha1": "d33f0fa82c937e52ff53311b2dbad2fe8cdfcae7",
+     "size": "2279"
+    },
+    "papersongodlines00boot_hocr_searchtext.txt.gz": {
+     "md5": "5b9531af03c7e0e1b1f312280633e924",
+     "sha1": "58f5ad7e09cc2d6b456705e195a3bbaa7c8d2247",
+     "size": "99589"
+    },
+    "papersongodlines00boot_page_numbers.json": {
+     "md5": "e5963d90ccb8e108d0e3004c72f7f4c2",
+     "sha1": "89b46daa730653568e4607d769055a901524dd78",
+     "size": "33446"
+    }
+   },
+   "rights_basis": [
+    "US: published 1890 <= 1930",
+    "basis: author-death; life+70: Booth, Catherine Mumford, 1829-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 599,
+   "file": "papersongodlines00boot.ia-ocr.jsonl.gz",
+   "file_sha256": "7f9614755f9e624a5bfcfbfc1091c392a11bd503258dcfc5e3ee61de049215a4",
+   "file_bytes": 104889
+  },
+  {
+   "ia_identifier": "papersonpractica00boot",
+   "col_id": "col:1193",
+   "title": "Papers on practical religion",
+   "author": "Booth, Catherine Mumford, 1829-1890",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/papersonpractica00boot",
+   "title_page_url": "https://archive.org/details/papersonpractica00boot/page/n7",
+   "leaf_url": "https://archive.org/details/papersonpractica00boot/page/n{leaf}",
+   "ia_files": {
+    "papersonpractica00boot_hocr_pageindex.json.gz": {
+     "md5": "7b90c547c97f9195a72d737aa0280cbd",
+     "sha1": "f455f268b7b326ebfd1fd6a5eda0a7120c08a046",
+     "size": "2688"
+    },
+    "papersonpractica00boot_hocr_searchtext.txt.gz": {
+     "md5": "f3a018e185559ea69f62c4f3136de7fb",
+     "sha1": "51fda871e4e9a583f77e2a6148eafd084114180c",
+     "size": "126312"
+    },
+    "papersonpractica00boot_page_numbers.json": {
+     "md5": "ed13cf0e7a4a2f266b9ea6e3768a573e",
+     "sha1": "06d812802820262f45c3e9c5de24f8d8c239a35b",
+     "size": "39678"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "basis: author-death; life+70: Booth, Catherine Mumford, 1829-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 883,
+   "file": "papersonpractica00boot.ia-ocr.jsonl.gz",
+   "file_sha256": "9f5100e9f7b81143a4a0df8c753f7154c2b2d09bc11d39543fa202ec46eb4d71",
+   "file_bytes": 134938
+  },
+  {
+   "ia_identifier": "popularchristian01boot",
+   "col_id": "col:1194",
+   "title": "Popular Christianity :",
+   "author": "Booth, Catherine Mumford, 1829-1890",
+   "pub_year": 1904,
+   "scan_url": "https://archive.org/details/popularchristian01boot",
+   "title_page_url": "https://archive.org/details/popularchristian01boot/page/n5",
+   "leaf_url": "https://archive.org/details/popularchristian01boot/page/n{leaf}",
+   "ia_files": {
+    "popularchristian01boot_hocr_pageindex.json.gz": {
+     "md5": "44f7328f7004f0328c9ca0087e91bf0e",
+     "sha1": "0bd441f6c347f9de032cceb7eb8d60fe03abe33e",
+     "size": "2540"
+    },
+    "popularchristian01boot_hocr_searchtext.txt.gz": {
+     "md5": "4d491ee27f0e80afa031e9dc3191c96a",
+     "sha1": "7e989fb2c6ede623aaabb3167b0775b914839312",
+     "size": "114931"
+    },
+    "popularchristian01boot_page_numbers.json": {
+     "md5": "01a09a763e03307fcc707fc456aa0875",
+     "sha1": "901f8ebc97baa0f6ebb15d8870051cab3e459a42",
+     "size": "36362"
+    }
+   },
+   "rights_basis": [
+    "US: published 1904 <= 1930",
+    "basis: author-death; life+70: Booth, Catherine Mumford, 1829-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 759,
+   "file": "popularchristian01boot.ia-ocr.jsonl.gz",
+   "file_sha256": "2eb82728a1f3a8ca9794605ec44ee6815bbd934f3103a27b80954a46fa7beccc",
+   "file_bytes": 128260
+  },
+  {
+   "ia_identifier": "salvationarmyinr00boot",
+   "col_id": "col:1195",
+   "title": "The Salvation Army in relation to the church and state : and other addresses delivered at Cannon Street Hotel, City",
+   "author": "Booth, Catherine Mumford, 1829-1890",
+   "pub_year": 1883,
+   "scan_url": "https://archive.org/details/salvationarmyinr00boot",
+   "title_page_url": "https://archive.org/details/salvationarmyinr00boot/page/n9",
+   "leaf_url": "https://archive.org/details/salvationarmyinr00boot/page/n{leaf}",
+   "ia_files": {
+    "salvationarmyinr00boot_hocr_pageindex.json.gz": {
+     "md5": "3bee0936d2254a6ffdf112c32edebd69",
+     "sha1": "5abc5b120d885637631f307621b54c05054ed363",
+     "size": "1287"
+    },
+    "salvationarmyinr00boot_hocr_searchtext.txt.gz": {
+     "md5": "76ea0d49a44a4e217081c44c33e1609c",
+     "sha1": "db5001cbf7f5554860fd03818e01d473e039b5a2",
+     "size": "49245"
+    },
+    "salvationarmyinr00boot_page_numbers.json": {
+     "md5": "e35f5f4745531772385f3dffd8d9a9ef",
+     "sha1": "5da9d10cffe2e25aa365e3d53e95102c2a3904b6",
+     "size": "17681"
+    }
+   },
+   "rights_basis": [
+    "US: published 1883 <= 1930",
+    "basis: author-death; life+70: Booth, Catherine Mumford, 1829-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 198,
+   "file": "salvationarmyinr00boot.ia-ocr.jsonl.gz",
+   "file_sha256": "2eb5c5732e4e704eabc4d7280265bd6287f71e02ddf55bb64834603ee1069096",
+   "file_bytes": 50294
+  },
+  {
+   "ia_identifier": "lifeofcatherineb01boot",
+   "col_id": "col:1198",
+   "title": "The life of Catherine Booth : the mother of the Salvation Army",
+   "author": "Booth Tucker, Frederick St. George de Lautour, 1853-1929",
+   "pub_year": 1892,
+   "scan_url": "https://archive.org/details/lifeofcatherineb01boot",
+   "title_page_url": "https://archive.org/details/lifeofcatherineb01boot/page/n7",
+   "leaf_url": "https://archive.org/details/lifeofcatherineb01boot/page/n{leaf}",
+   "ia_files": {
+    "lifeofcatherineb01boot_hocr_pageindex.json.gz": {
+     "md5": "22c214a9d28382fa2627de5e70ac00c6",
+     "sha1": "ff83eb4f2dd18c71a4ea9e991f7ba66fe9aeab38",
+     "size": "8688"
+    },
+    "lifeofcatherineb01boot_hocr_searchtext.txt.gz": {
+     "md5": "8948b531358776da9b026b920a79e5e9",
+     "sha1": "5df15ae3c1c0ef5cc746b63d506e63c933a43a0a",
+     "size": "521436"
+    },
+    "lifeofcatherineb01boot_page_numbers.json": {
+     "md5": "9c52e239f9f4e974389339cc0fd23d6b",
+     "sha1": "e467e1e16cbebd340d1844fc78ac53765ca86685",
+     "size": "119945"
+    }
+   },
+   "rights_basis": [
+    "US: published 1892 <= 1930",
+    "basis: author-death; life+70: Booth Tucker, Frederick St. George de Lautour, 1853-1929 d. 1929 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4344,
+   "file": "lifeofcatherineb01boot.ia-ocr.jsonl.gz",
+   "file_sha256": "92eeca4c84b6e4bcc180cae2590608fff40bb8095a5f797cee61e7b94988b3c7",
+   "file_bytes": 561575
+  },
+  {
+   "ia_identifier": "lifeofcatherineb02boot",
+   "col_id": "col:1199",
+   "title": "The life of Catherine Booth : the mother of the Salvation Army",
+   "author": "Booth Tucker, Frederick St. George de Lautour, 1853-1929",
+   "pub_year": 1892,
+   "scan_url": "https://archive.org/details/lifeofcatherineb02boot",
+   "title_page_url": "https://archive.org/details/lifeofcatherineb02boot/page/n7",
+   "leaf_url": "https://archive.org/details/lifeofcatherineb02boot/page/n{leaf}",
+   "ia_files": {
+    "lifeofcatherineb02boot_hocr_pageindex.json.gz": {
+     "md5": "3941261c6ee91f95ce3ca60963cbf1b1",
+     "sha1": "0d763cbe42d45b8253c0fa8ba2c98cac19643212",
+     "size": "9023"
+    },
+    "lifeofcatherineb02boot_hocr_searchtext.txt.gz": {
+     "md5": "599109be2403152bbf7f65fb0ff080be",
+     "sha1": "b0749861ffe703f779104a88543703e072c58323",
+     "size": "561561"
+    },
+    "lifeofcatherineb02boot_page_numbers.json": {
+     "md5": "36797b01befb0589a1eb1f37a72ee86b",
+     "sha1": "053f40096194563278c22f8dc21d4b92cdf9e686",
+     "size": "125298"
+    }
+   },
+   "rights_basis": [
+    "US: published 1892 <= 1930",
+    "basis: author-death; life+70: Booth Tucker, Frederick St. George de Lautour, 1853-1929 d. 1929 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4623,
+   "file": "lifeofcatherineb02boot.ia-ocr.jsonl.gz",
+   "file_sha256": "9c38f88fdb689e782fac5b20678a87afdaa8cd3efb5886907b05be4f8660dfbc",
+   "file_bytes": 603493
+  },
+  {
+   "ia_identifier": "viewofcovenantof00bost",
+   "col_id": "col:1212",
+   "title": "A view of the covenant of grace from the sacred records : wherein the parties in that covenant, the making of it, its parts conditionary and promissory, and the administration thereof, are distinctly considered : together with the trial of a personal inbeing in it, and the way of enstating sinners therein unto their eternal salvation : to which is subjoin'd, a memorial concerning personal and family fasting and humiliation, presented to saints and sinners",
+   "author": "Boston, Thomas, 1677-1732",
+   "pub_year": 1734,
+   "scan_url": "https://archive.org/details/viewofcovenantof00bost",
+   "title_page_url": "https://archive.org/details/viewofcovenantof00bost/page/n5",
+   "leaf_url": "https://archive.org/details/viewofcovenantof00bost/page/n{leaf}",
+   "ia_files": {
+    "viewofcovenantof00bost_hocr_pageindex.json.gz": {
+     "md5": "611011b75bbf331c325dee18e2268d15",
+     "sha1": "9067b05886270f0538841d485c9d9b918c269edf",
+     "size": "5926"
+    },
+    "viewofcovenantof00bost_hocr_searchtext.txt.gz": {
+     "md5": "6875e352b95ffed2a19e651e9a0af5da",
+     "sha1": "a1c42d8a3351d98bb00f79c033adc0a647e3465b",
+     "size": "313351"
+    },
+    "viewofcovenantof00bost_page_numbers.json": {
+     "md5": "395de131d9667332d4fb5f8aa89747cd",
+     "sha1": "a33b901e5f6dd56eb5df2f8ba993df19d1a16888",
+     "size": "84290"
+    }
+   },
+   "rights_basis": [
+    "US: published 1734 <= 1930",
+    "basis: author-death; life+70: Boston, Thomas, 1677-1732 d. 1732 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1941,
+   "file": "viewofcovenantof00bost.ia-ocr.jsonl.gz",
+   "file_sha256": "3f6f8a13766d8af950da4581cb29750a2d6f4907ef27cac686482b55cd283029",
+   "file_bytes": 323857
+  },
+  {
+   "ia_identifier": "memoirsoflifeti00bost",
+   "col_id": "col:1215",
+   "title": "Memoirs of the life, time, and writings, of the reverend and learned Thomas Boston, A.M. : Divided into twelve periods, to which are added some original papers, and letters to and from the author",
+   "author": "Boston, Thomas, 1677-1732",
+   "pub_year": 1899,
+   "scan_url": "https://archive.org/details/memoirsoflifeti00bost",
+   "title_page_url": "https://archive.org/details/memoirsoflifeti00bost/page/n9",
+   "leaf_url": "https://archive.org/details/memoirsoflifeti00bost/page/n{leaf}",
+   "ia_files": {
+    "memoirsoflifeti00bost_hocr_pageindex.json.gz": {
+     "md5": "749851fbf9fe1148845c3dfaab90d191",
+     "sha1": "be31cde13c29fcb8f9d0c57799874c11a64d76d3",
+     "size": "7203"
+    },
+    "memoirsoflifeti00bost_hocr_searchtext.txt.gz": {
+     "md5": "059ad70b90db103cf2b0e0d5a3d096eb",
+     "sha1": "adda7cfb812041d387b92a185b56905534f6097b",
+     "size": "537435"
+    },
+    "memoirsoflifeti00bost_page_numbers.json": {
+     "md5": "5b0d7d3a2e8721c5f1f9d0eed0a8efcd",
+     "sha1": "b58617dd9920e334385c3a5c37bf666ef282abdb",
+     "size": "99709"
+    }
+   },
+   "rights_basis": [
+    "US: published 1899 <= 1930",
+    "basis: author-death; life+70: Boston, Thomas, 1677-1732 d. 1732 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2234,
+   "file": "memoirsoflifeti00bost.ia-ocr.jsonl.gz",
+   "file_sha256": "2410030b7b6e1e93f173c69e8e1b00e0f934b60cc05cb54a1325b399b9ed6f24",
+   "file_bytes": 543392
+  },
+  {
+   "ia_identifier": "ineffablegloryth00boun",
+   "col_id": "col:1244",
+   "title": "The ineffable glory; thoughts on the resurrection",
+   "author": "Bounds, Edward M. (Edward McKendree), 1835-1913",
+   "pub_year": 1921,
+   "scan_url": "https://archive.org/details/ineffablegloryth00boun",
+   "title_page_url": "https://archive.org/details/ineffablegloryth00boun/page/n7",
+   "leaf_url": "https://archive.org/details/ineffablegloryth00boun/page/n{leaf}",
+   "ia_files": {
+    "ineffablegloryth00boun_hocr_pageindex.json.gz": {
+     "md5": "57b5a6ff3a1be094a407ee61b97e7944",
+     "sha1": "a191614960b44062a9e5664c543ff0bbed56fff4",
+     "size": "1800"
+    },
+    "ineffablegloryth00boun_hocr_searchtext.txt.gz": {
+     "md5": "389788f37ec90c2ff5c38bbc3e4d61cd",
+     "sha1": "45e3d72e7b4b8ba151fb90021abe6e82e829e212",
+     "size": "65336"
+    },
+    "ineffablegloryth00boun_page_numbers.json": {
+     "md5": "95c33061dfea7e683b33f64486cfe4a2",
+     "sha1": "c5e6628457b7b85628dadc65a4fce765a1fecc30",
+     "size": "25763"
+    }
+   },
+   "rights_basis": [
+    "US: published 1921 <= 1930",
+    "basis: author-death; life+70: Bounds, Edward M. (Edward McKendree), 1835-1913 d. 1913 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 332,
+   "file": "ineffablegloryth00boun.ia-ocr.jsonl.gz",
+   "file_sha256": "d8f02d90c809612b1566d08ad31f3450557153808ce8a8d8142df873082dafee",
+   "file_bytes": 67015
+  },
+  {
+   "ia_identifier": "resurrection00boun",
+   "col_id": "col:1246",
+   "title": "The resurrection",
+   "author": "Bounds, Edward M. (Edward McKendree), 1835-1913",
+   "pub_year": 1907,
+   "scan_url": "https://archive.org/details/resurrection00boun",
+   "title_page_url": "https://archive.org/details/resurrection00boun/page/n7",
+   "leaf_url": "https://archive.org/details/resurrection00boun/page/n{leaf}",
+   "ia_files": {
+    "resurrection00boun_hocr_pageindex.json.gz": {
+     "md5": "494dfdb9f66a5bed2188bbb5c00ef86d",
+     "sha1": "0c46c9a5cde16dbcd7d47360cb44c9fb26cafd23",
+     "size": "2174"
+    },
+    "resurrection00boun_hocr_searchtext.txt.gz": {
+     "md5": "83201347c176dcaffd16c7ae1c979cd1",
+     "sha1": "b5857761319313ccb8b27e3c10b04fd7fa1fac9c",
+     "size": "63521"
+    },
+    "resurrection00boun_page_numbers.json": {
+     "md5": "f14e74bb9421bca18f97c7eba8475b3a",
+     "sha1": "79edee0b28c821ccc9f7c7745784ee38ee9b1274",
+     "size": "31345"
+    }
+   },
+   "rights_basis": [
+    "US: published 1907 <= 1930",
+    "basis: author-death; life+70: Bounds, Edward M. (Edward McKendree), 1835-1913 d. 1913 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 552,
+   "file": "resurrection00boun.ia-ocr.jsonl.gz",
+   "file_sha256": "755e513edfd4c079ba3be660329ead1891c0d5ec96c332bac58fc82849868541",
+   "file_bytes": 68497
+  },
+  {
+   "ia_identifier": "ASPC0001935300",
+   "col_id": "col:1249",
+   "title": "A condensed anti-slavery Bible argument.",
+   "author": "Bourne, George, 1780-1845",
+   "pub_year": 1845,
+   "scan_url": "https://archive.org/details/ASPC0001935300",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "ASPC0001935300_djvu.txt": {
+     "md5": "150d876a8a0d21ca6b0f907e18e4596d",
+     "sha1": "8d2a075af9afb7e3c8c2cece9fb229d60902b806",
+     "size": "229724"
+    }
+   },
+   "rights_basis": [
+    "US: published 1845 <= 1930",
+    "basis: author-death; life+70: Bourne, George, 1780-1845 d. 1845 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 428,
+   "file": "aspc0001935300.ia-ocr.jsonl.gz",
+   "file_sha256": "462b9040725785c060b66042951e9df8da806f3d4365af0147ebd61b7ec8305d",
+   "file_bytes": 81991
+  },
+  {
+   "ia_identifier": "28273920.4845.emory.edu",
+   "col_id": "col:1252",
+   "title": "Africa and the American Negro : addresses and proceedings of the Congress on Africa, held under the auspices of the Stewart Missionary Foundation for Africa of Gammon Theological Seminary, in connection with the Cotton States and International Exposition, December 13-15, 1895",
+   "author": "Congress on Africa (1895 : Atlanta, Ga.); Bowen, J. W. E. (John Wesley Edward), 1855-1933; Stewart Missionary Foundation for Africa; Gammon Theological Seminary",
+   "pub_year": 1896,
+   "scan_url": "https://archive.org/details/28273920.4845.emory.edu",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "28273920_4845_djvu.txt": {
+     "md5": "71b311717b2d3801adc12673048e6b32",
+     "sha1": "b06a39d87583c06655a90cab79da1a0e5dfe4767",
+     "size": "691411"
+    }
+   },
+   "rights_basis": [
+    "US: published 1896 <= 1930",
+    "basis: author-death; life+70: Bowen, J. W. E. (John Wesley Edward), 1855-1933 d. 1933 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1750,
+   "file": "28273920.4845.emory.edu.ia-ocr.jsonl.gz",
+   "file_sha256": "ca5b005392385a64b2ec3315569f4cceba2635765298ccc458e61b86e6359142",
+   "file_bytes": 275923
+  },
+  {
+   "ia_identifier": "adescriptionqua00bowngoog",
+   "col_id": "col:1253",
+   "title": "A description of the qualifications necessary to a gospel minister",
+   "author": "Samuel Bownas",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/adescriptionqua00bowngoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "adescriptionqua00bowngoog_djvu.txt": {
+     "md5": "d57879bc156c7fd68ee5161fb4db1cfe",
+     "sha1": "9eaa87edd7a5b437606944fcd748a1bf4b6504d9",
+     "size": "194715"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "basis: author-death; life+70: Samuel Bownas d. 1753 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 525,
+   "file": "adescriptionqua00bowngoog.ia-ocr.jsonl.gz",
+   "file_sha256": "ad9c08b536d31aae265082f3350935ec310df00300dd1cf3353be22a403a2e22",
+   "file_bytes": 80819
+  },
+  {
+   "ia_identifier": "lifetravelsandc00bowngoog",
+   "col_id": "col:1254",
+   "title": "The life, travels, and Christian experiences in the work of the ministry, of Samuel Bownas",
+   "author": "Samuel Bownas",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/lifetravelsandc00bowngoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lifetravelsandc00bowngoog_djvu.txt": {
+     "md5": "b68f2db41b7aea799ab15cfe2c34ed60",
+     "sha1": "4df8333b704266704a642fecdb512e77601f09d4",
+     "size": "398551"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "basis: author-death; life+70: Samuel Bownas d. 1753 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 950,
+   "file": "lifetravelsandc00bowngoog.ia-ocr.jsonl.gz",
+   "file_sha256": "42cf3c6e7059b6af23479538b9b212083c48fc428d7a33afc9897c9de7d4a59d",
+   "file_bytes": 147575
+  },
+  {
+   "ia_identifier": "cu31924029464553",
+   "col_id": "col:1299",
+   "title": "The second period of Quakerism",
+   "author": "Braithwaite, William C. (William Charles), 1862-1922",
+   "pub_year": 1919,
+   "scan_url": "https://archive.org/details/cu31924029464553",
+   "title_page_url": "https://archive.org/details/cu31924029464553/page/n2",
+   "leaf_url": "https://archive.org/details/cu31924029464553/page/n{leaf}",
+   "ia_files": {
+    "cu31924029464553_hocr_pageindex.json.gz": {
+     "md5": "4cf5d8a50c4c4a809d49dceedfd07af4",
+     "sha1": "130c80f39defcbf87adf62b7484460f9f7ff74c2",
+     "size": "8963"
+    },
+    "cu31924029464553_hocr_searchtext.txt.gz": {
+     "md5": "d06ce3dfcdb67dc373243a7107fcabdf",
+     "sha1": "dfe8903acf7b8a8c0d316a097feca24cb2b53e42",
+     "size": "682828"
+    },
+    "cu31924029464553_page_numbers.json": {
+     "md5": "88063ba15b45978bb4739372d85ce8d4",
+     "sha1": "d979e55ee17d559a5b1be14377f5674d2da2cc39",
+     "size": "123685"
+    }
+   },
+   "rights_basis": [
+    "US: published 1919 <= 1930",
+    "basis: author-death; life+70: Braithwaite, William C. (William Charles), 1862-1922 d. 1922 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4923,
+   "file": "cu31924029464553.ia-ocr.jsonl.gz",
+   "file_sha256": "5a26758a7701826e193f9e5cc0342f0f7ecc7bed93b90983a1655e3abe9a9d6f",
+   "file_bytes": 727979
+  },
+  {
+   "ia_identifier": "bramhallsworks01bramuoft",
+   "col_id": "col:1300",
+   "title": "The works of the Most Reverend Father in God, John Bramhall, D.D., sometime Lord Archibishop of Armagh, Primate and Metropolitan of all Ireland",
+   "author": "Bramhall, John, 1594-1663",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/bramhallsworks01bramuoft",
+   "title_page_url": "https://archive.org/details/bramhallsworks01bramuoft/page/n6",
+   "leaf_url": "https://archive.org/details/bramhallsworks01bramuoft/page/n{leaf}",
+   "ia_files": {
+    "bramhallsworks01bramuoft_hocr_pageindex.json.gz": {
+     "md5": "190e0f1d3b5dfc4ad1d4ed27ff8fb52c",
+     "sha1": "6a489c2b45630f7d3dbc6a0f30e0c285d8aa1e37",
+     "size": "5575"
+    },
+    "bramhallsworks01bramuoft_hocr_searchtext.txt.gz": {
+     "md5": "b862dcd4a91eada54b3078bfee212ed1",
+     "sha1": "552a16347b69f1645fd19f8f5bc0be6cc2732903",
+     "size": "428719"
+    },
+    "bramhallsworks01bramuoft_page_numbers.json": {
+     "md5": "b56d5336770e6fa28287d77853b19886",
+     "sha1": "7152151386167bf0d36b53ee814bcbdf6e92cdb0",
+     "size": "77783"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Bramhall, John, 1594-1663 d. 1663 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4059,
+   "file": "bramhallsworks01bramuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "19220c2ad63decfd3ce1781ce314dd8255d30ae28c3c83a45de431362f5dd8c0",
+   "file_bytes": 475232
+  },
+  {
+   "ia_identifier": "bramhallsworks02bramuoft",
+   "col_id": "col:1301",
+   "title": "The works of the Most Reverend Father in God, John Bramhall, D.D., sometime Lord Archibishop of Armagh, Primate and Metropolitan of all Ireland",
+   "author": "Bramhall, John, 1594-1663",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/bramhallsworks02bramuoft",
+   "title_page_url": "https://archive.org/details/bramhallsworks02bramuoft/page/n6",
+   "leaf_url": "https://archive.org/details/bramhallsworks02bramuoft/page/n{leaf}",
+   "ia_files": {
+    "bramhallsworks02bramuoft_hocr_pageindex.json.gz": {
+     "md5": "c97f7e684393da90f6e3e04aa2c37058",
+     "sha1": "d93fc882c795dd500a0bd8b6d979c2e68342ef12",
+     "size": "8178"
+    },
+    "bramhallsworks02bramuoft_hocr_searchtext.txt.gz": {
+     "md5": "feb9237b1d5a847108d8528b872b2f4e",
+     "sha1": "dc9e1fb4923af77b5c68543a2028be5a21b4d811",
+     "size": "586092"
+    },
+    "bramhallsworks02bramuoft_page_numbers.json": {
+     "md5": "b70fc79fb9eef9104fe5a53ce6d8096a",
+     "sha1": "46c2db06078b5c3c2f79153268a82b2734301439",
+     "size": "113001"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Bramhall, John, 1594-1663 d. 1663 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6409,
+   "file": "bramhallsworks02bramuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "6f489f31329a7c29477b88bd6f6a8e7fd1830ca2bcd75ec9a4b65ec093dea6ee",
+   "file_bytes": 660209
+  },
+  {
+   "ia_identifier": "hearttalksonholi00breniala",
+   "col_id": "col:1310",
+   "title": "Heart talks on holiness",
+   "author": "Brengle, S. L. (Samuel Logan), 1860-1936",
+   "pub_year": 1918,
+   "scan_url": "https://archive.org/details/hearttalksonholi00breniala",
+   "title_page_url": "https://archive.org/details/hearttalksonholi00breniala/page/n4",
+   "leaf_url": "https://archive.org/details/hearttalksonholi00breniala/page/n{leaf}",
+   "ia_files": {
+    "hearttalksonholi00breniala_hocr_pageindex.json.gz": {
+     "md5": "aadf6d73d602e8aead5772e99163ae53",
+     "sha1": "6818932d9f320520a77e80c84bfa126ace5a9116",
+     "size": "2368"
+    },
+    "hearttalksonholi00breniala_hocr_searchtext.txt.gz": {
+     "md5": "8652335dbfa78023f85944e999455b67",
+     "sha1": "d4fee9a0fa78c9ec391f2cb79c16d7da27fa231e",
+     "size": "96023"
+    },
+    "hearttalksonholi00breniala_page_numbers.json": {
+     "md5": "191f724ab06451ec6447f807c0e81e40",
+     "sha1": "cce301828a6a89c50c766146c4812614b7e76653",
+     "size": "34056"
+    }
+   },
+   "rights_basis": [
+    "US: published 1918 <= 1930",
+    "basis: author-death; life+70: Brengle, S. L. (Samuel Logan), 1860-1936 d. 1936 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 613,
+   "file": "hearttalksonholi00breniala.ia-ocr.jsonl.gz",
+   "file_sha256": "5d2b3ba761355f6017d46d1359d4a6ffdefda33745df6d9b74ce527ebc0d5f59",
+   "file_bytes": 100143
+  },
+  {
+   "ia_identifier": "LoveSlaves_20190507",
+   "col_id": "col:1312",
+   "title": "Love Slaves",
+   "author": "Samuel Brengle",
+   "pub_year": 1923,
+   "scan_url": "https://archive.org/details/LoveSlaves_20190507",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "LoveSlaves_djvu.txt": {
+     "md5": "4e04428bc975fef56fb2cdafa8e85e1a",
+     "sha1": "f71a29d5a53d7cc0f8dfdbd3855aa49b209f7f3b",
+     "size": "198995"
+    }
+   },
+   "rights_basis": [
+    "US: published 1923 <= 1930",
+    "basis: author-death; life+70: Samuel Brengle d. 1936 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 961,
+   "file": "loveslaves_20190507.ia-ocr.jsonl.gz",
+   "file_sha256": "b1544d7224db30019108055ac2f7e059589f5a1d87cbdee718fb35ce8f437870",
+   "file_bytes": 89599
+  },
+  {
+   "ia_identifier": "wayofholiness00bren",
+   "col_id": "col:1314",
+   "title": "The way of holiness",
+   "author": "Brengle, Samuel Logan, 1860-1936",
+   "pub_year": 1902,
+   "scan_url": "https://archive.org/details/wayofholiness00bren",
+   "title_page_url": "https://archive.org/details/wayofholiness00bren/page/n9",
+   "leaf_url": "https://archive.org/details/wayofholiness00bren/page/n{leaf}",
+   "ia_files": {
+    "wayofholiness00bren_hocr_pageindex.json.gz": {
+     "md5": "23cdd84578880f75e2ca72bcee125b77",
+     "sha1": "c08fd4ff677d3354327b2dc3452b11db5157d86e",
+     "size": "1355"
+    },
+    "wayofholiness00bren_hocr_searchtext.txt.gz": {
+     "md5": "029475e1cd76b3168e4f226129a1e6b6",
+     "sha1": "043e50b43bdcf5efa777006650c45bb38066a504",
+     "size": "44362"
+    },
+    "wayofholiness00bren_page_numbers.json": {
+     "md5": "736d7dc2ad29977ded35f9d88a99c6ad",
+     "sha1": "e03fe92c4871df8c4173ea86dc569b6f4d970cb0",
+     "size": "19632"
+    }
+   },
+   "rights_basis": [
+    "US: published 1902 <= 1930",
+    "basis: author-death; life+70: Brengle, Samuel Logan, 1860-1936 d. 1936 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 505,
+   "file": "wayofholiness00bren.ia-ocr.jsonl.gz",
+   "file_sha256": "6406fdd21526a0d4f83c9c3d286c20a2c295c331068877c2cc15b0cca1d6636e",
+   "file_bytes": 50163
+  },
+  {
+   "ia_identifier": "expositionpsalm01bridgoog",
+   "col_id": "col:1336",
+   "title": "Exposition of Psalm CXIX",
+   "author": "Charles Bridges",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/expositionpsalm01bridgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "expositionpsalm01bridgoog_djvu.txt": {
+     "md5": "2874e42661d3fd9d367ebbe9a143c529",
+     "sha1": "6876f4a990f8142f59134b04e4fb74764d060576",
+     "size": "982668"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Charles Bridges d. 1869 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2796,
+   "file": "expositionpsalm01bridgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "773ce0be442b2f436fb43345cf4b8af3ee82d492a04e97662d760725edc44de5",
+   "file_bytes": 430968
+  },
+  {
+   "ia_identifier": "expositionofbook1850brid",
+   "col_id": "col:1338",
+   "title": "An exposition of the Book of Proverbs",
+   "author": "Bridges, Charles, 1794-1869",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/expositionofbook1850brid",
+   "title_page_url": "https://archive.org/details/expositionofbook1850brid/page/n7",
+   "leaf_url": "https://archive.org/details/expositionofbook1850brid/page/n{leaf}",
+   "ia_files": {
+    "expositionofbook1850brid_hocr_pageindex.json.gz": {
+     "md5": "a3e00675234cbac3e9e7729aa7d817b9",
+     "sha1": "fa8c479a1d9e3a93bc315afb84460ca29facc96e",
+     "size": "7206"
+    },
+    "expositionofbook1850brid_hocr_searchtext.txt.gz": {
+     "md5": "64966e22069b964c723d91e3d0792ec3",
+     "sha1": "cc3d101fecf15a9a9da4d3d19a8da131c80495c8",
+     "size": "779663"
+    },
+    "expositionofbook1850brid_page_numbers.json": {
+     "md5": "f86fedf29c0376f84a870e5f63f91c39",
+     "sha1": "ef2dca38cd9d0df0971f1b87cea3eab622624686",
+     "size": "97418"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Bridges, Charles, 1794-1869 d. 1869 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6487,
+   "file": "expositionofbook1850brid.ia-ocr.jsonl.gz",
+   "file_sha256": "0d97425015046cee0ceca9d3a5b3003bd074a8db2342ce2ad54f8b6c5c3d7e11",
+   "file_bytes": 841789
+  },
+  {
+   "ia_identifier": "christianministr00brid",
+   "col_id": "col:1339",
+   "title": "The Christian ministry : with an inquiry into the causes of its inefficiency",
+   "author": "Bridges, Charles, 1794-1869",
+   "pub_year": 1847,
+   "scan_url": "https://archive.org/details/christianministr00brid",
+   "title_page_url": "https://archive.org/details/christianministr00brid/page/n7",
+   "leaf_url": "https://archive.org/details/christianministr00brid/page/n{leaf}",
+   "ia_files": {
+    "christianministr00brid_hocr_pageindex.json.gz": {
+     "md5": "5bdd0e99fbeef5af97d96bf3fbf6a4be",
+     "sha1": "649079d14db179ed49f43a62c0990093cbc6bdf6",
+     "size": "6253"
+    },
+    "christianministr00brid_hocr_searchtext.txt.gz": {
+     "md5": "ab3de4f1668fb3c04cbfade9199c089c",
+     "sha1": "111b2596da7403096096cc5fb60515553e690342",
+     "size": "584596"
+    },
+    "christianministr00brid_page_numbers.json": {
+     "md5": "ec2aa5eab736174ddb223081d0fd1be2",
+     "sha1": "7bb99a0fdbff5c6e3eb203d0f4d915a3f21977da",
+     "size": "85521"
+    }
+   },
+   "rights_basis": [
+    "US: published 1847 <= 1930",
+    "basis: author-death; life+70: Bridges, Charles, 1794-1869 d. 1869 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2954,
+   "file": "christianministr00brid.ia-ocr.jsonl.gz",
+   "file_sha256": "0107b415ac9c07f05403a84b974aa1b177da758e16e0c1014bbf2f981e654ddd",
+   "file_bytes": 597786
+  },
+  {
+   "ia_identifier": "memoirjamespeti00broagoog",
+   "col_id": "col:1372",
+   "title": "Memoir of James Petigru Boyce, D.D., LL.D.: Late President of the Southern Baptist Theological ...",
+   "author": "John Albert Broadus",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/memoirjamespeti00broagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "memoirjamespeti00broagoog_djvu.txt": {
+     "md5": "d60efd33fd2a291241a9ff13fc334674",
+     "sha1": "694a2ad4478bf4c7e7a813927c953db2b853fe47",
+     "size": "779248"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: John Albert Broadus d. 1895 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1618,
+   "file": "memoirjamespeti00broagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "d339eadec77c020c6db7ddc17263d1ead86d244815feeeae340fc81b36f8f329",
+   "file_bytes": 300528
+  },
+  {
+   "ia_identifier": "livespuritansco00broogoog",
+   "col_id": "col:1374",
+   "title": "The lives of the Puritans",
+   "author": "Brook, Benjamin",
+   "pub_year": 1813,
+   "scan_url": "https://archive.org/details/livespuritansco00broogoog",
+   "title_page_url": "https://archive.org/details/livespuritansco00broogoog/page/n13",
+   "leaf_url": "https://archive.org/details/livespuritansco00broogoog/page/n{leaf}",
+   "ia_files": {
+    "livespuritansco00broogoog_hocr_pageindex.json.gz": {
+     "md5": "09fdb143ea3a0f3da2e2c4670ba27f79",
+     "sha1": "b96be5bc3d9dd5a0f5b9c2e4c2fa95b030c532ca",
+     "size": "5944"
+    },
+    "livespuritansco00broogoog_hocr_searchtext.txt.gz": {
+     "md5": "ef9054840c4cad6e3903b50abf4ac5a9",
+     "sha1": "3e1462cb4966df538f56c8ee4f9717656f2ae15f",
+     "size": "425201"
+    },
+    "livespuritansco00broogoog_page_numbers.json": {
+     "md5": "8adf5fe193ba42effe632c3adaf827e6",
+     "sha1": "3b4ee677aac90c7e9b6211326f5ff356a4dc3c3c",
+     "size": "84422"
+    }
+   },
+   "rights_basis": [
+    "US: published 1813 <= 1930",
+    "basis: author-death; life+70: Brook, Benjamin d. 1848 (col-triage)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3255,
+   "file": "livespuritansco00broogoog.ia-ocr.jsonl.gz",
+   "file_sha256": "6152be13aeb208e96697d4141a66ace516c0bfb6bbf56291eee4235f0ed72545",
+   "file_bytes": 484270
+  },
+  {
+   "ia_identifier": "christmassongsa00broogoog",
+   "col_id": "col:1378",
+   "title": "Christmas songs and Easter carols",
+   "author": "Brooks, Phillips, 1835-1893",
+   "pub_year": 1904,
+   "scan_url": "https://archive.org/details/christmassongsa00broogoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "christmassongsa00broogoog_djvu.txt": {
+     "md5": "5efa258ae51281d7c47b2ce031322cc2",
+     "sha1": "4065593e6f19580d9bc7be3e5f632c890dc500c3",
+     "size": "13197"
+    }
+   },
+   "rights_basis": [
+    "US: published 1904 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 153,
+   "file": "christmassongsa00broogoog.ia-ocr.jsonl.gz",
+   "file_sha256": "dd81a3d6da1afe7cd2ebb3d46a2a786881e160225620e937abf95e3072bdebea",
+   "file_bytes": 6426
+  },
+  {
+   "ia_identifier": "lecturesonpreac00broogoog",
+   "col_id": "col:1380",
+   "title": "Lectures on Preaching, Delivered Before the Divinity School of Yale College in January and ...",
+   "author": "Phillips Brooks",
+   "pub_year": 1877,
+   "scan_url": "https://archive.org/details/lecturesonpreac00broogoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lecturesonpreac00broogoog_djvu.txt": {
+     "md5": "ebb3c0578a4e0416276f4b9854777e7e",
+     "sha1": "08951f530c822eea2d223f908ecf516f432b3ae6",
+     "size": "415714"
+    }
+   },
+   "rights_basis": [
+    "US: published 1877 <= 1930",
+    "basis: author-death; life+70: Phillips Brooks d. 1893 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 813,
+   "file": "lecturesonpreac00broogoog.ia-ocr.jsonl.gz",
+   "file_sha256": "78f431326d4d84ccec9fa0f3d805da8de31b978e008b4d98e9ff5bea59f48d02",
+   "file_bytes": 155318
+  },
+  {
+   "ia_identifier": "sermons0broo",
+   "col_id": "col:1383",
+   "title": "Sermons",
+   "author": "Brooks, Phillips, 1835-1893",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/sermons0broo",
+   "title_page_url": "https://archive.org/details/sermons0broo/page/n9",
+   "leaf_url": "https://archive.org/details/sermons0broo/page/n{leaf}",
+   "ia_files": {
+    "sermons0broo_hocr_pageindex.json.gz": {
+     "md5": "9c4a0dbc5d2b5d1caf837f499b95adab",
+     "sha1": "904d7c6c677f330abbb1f1bda2f7e6c30f028cbf",
+     "size": "4551"
+    },
+    "sermons0broo_hocr_searchtext.txt.gz": {
+     "md5": "0d0b65f20dd9f752396f2d897f021cc3",
+     "sha1": "789a03af9684c3b497b29a44bbb86932b0b11a87",
+     "size": "224705"
+    },
+    "sermons0broo_page_numbers.json": {
+     "md5": "1d19d19bfd4ad3c8e03fbc9b149202a9",
+     "sha1": "5c6bd90fce4b3b09696d6131270cd3097af76500",
+     "size": "64690"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 651,
+   "file": "sermons0broo.ia-ocr.jsonl.gz",
+   "file_sha256": "538654b80cf0b6f12478a3c6ab80957c10b2f04e02af6c9eabe364da5f4e7211",
+   "file_bytes": 219991
+  },
+  {
+   "ia_identifier": "battleoflifeot00broo",
+   "col_id": "col:1387",
+   "title": "The battle of life, and other sermons",
+   "author": "Brooks, Phillips, 1835-1893",
+   "pub_year": 1910,
+   "scan_url": "https://archive.org/details/battleoflifeot00broo",
+   "title_page_url": "https://archive.org/details/battleoflifeot00broo/page/n2",
+   "leaf_url": "https://archive.org/details/battleoflifeot00broo/page/n{leaf}",
+   "ia_files": {
+    "battleoflifeot00broo_hocr_pageindex.json.gz": {
+     "md5": "2d3d9518b0f57276467e93fdeae5e5e5",
+     "sha1": "be95b08fef88bf69d270e10ec5fff35cf0f3f8b8",
+     "size": "4646"
+    },
+    "battleoflifeot00broo_hocr_searchtext.txt.gz": {
+     "md5": "56bfa1ed51d7869f40a0579a03e29fc3",
+     "sha1": "0f63eeb59d887eecc011cab1906fc592b926f321",
+     "size": "225697"
+    },
+    "battleoflifeot00broo_page_numbers.json": {
+     "md5": "9a03b32c8cb64ea5ec6f913ac7627824",
+     "sha1": "07be84865c0f80dc92d1fd42e07eade50eb488c3",
+     "size": "66157"
+    }
+   },
+   "rights_basis": [
+    "US: published 1910 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 638,
+   "file": "battleoflifeot00broo.ia-ocr.jsonl.gz",
+   "file_sha256": "4c165c116d871b1270409c98332f031dfcc377f35826d3a974bfb65c72669de6",
+   "file_bytes": 221433
+  },
+  {
+   "ia_identifier": "candleoflordothe00broo",
+   "col_id": "col:1388",
+   "title": "The candle of the Lord, and other sermons",
+   "author": "Brooks, Phillips, 1835-1893",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/candleoflordothe00broo",
+   "title_page_url": "https://archive.org/details/candleoflordothe00broo/page/n13",
+   "leaf_url": "https://archive.org/details/candleoflordothe00broo/page/n{leaf}",
+   "ia_files": {
+    "candleoflordothe00broo_hocr_pageindex.json.gz": {
+     "md5": "1915b9901239c527b1b869d24fd074ea",
+     "sha1": "ad6be7fc6e6c7526a7b00f39bd01ce6e9a0b50aa",
+     "size": "4670"
+    },
+    "candleoflordothe00broo_hocr_searchtext.txt.gz": {
+     "md5": "75ef732393ca00b90c059d9de10292cb",
+     "sha1": "2586a640cc52ee495ce52ee7a7a3ed56b8f49540",
+     "size": "238533"
+    },
+    "candleoflordothe00broo_page_numbers.json": {
+     "md5": "882dfa517d3172aec55c20d9a9822ab0",
+     "sha1": "b113aab00539f38e93e11697a49f9776a3d7c451",
+     "size": "66148"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 593,
+   "file": "candleoflordothe00broo.ia-ocr.jsonl.gz",
+   "file_sha256": "e31a34d1d3246788f3500ee4e96e2f3c93e973f68dd578698b9c188db8c2d89d",
+   "file_bytes": 232683
+  },
+  {
+   "ia_identifier": "in.ernet.dli.2015.168826",
+   "col_id": "col:1390",
+   "title": "The Influence Of Jesus",
+   "author": "Phillips Brooks",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/in.ernet.dli.2015.168826",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "2015.168826.The-Influence-Of-Jesus_djvu.txt": {
+     "md5": "fa778d125834b7cd164c14e9a1197123",
+     "sha1": "541bd76ff17c0efda2b1483bc6bccee17de359a9",
+     "size": "306331"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Phillips Brooks d. 1893 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 701,
+   "file": "in.ernet.dli.2015.168826.ia-ocr.jsonl.gz",
+   "file_sha256": "f7918efa6fd264c1fbcb0e60377ebe11b9bec4bdfd26a6c59385d181f630413e",
+   "file_bytes": 115917
+  },
+  {
+   "ia_identifier": "moreabundantlife00broo",
+   "col_id": "col:1392",
+   "title": "The more abundant life : Lenten readings",
+   "author": "Brooks, Phillips, 1835-1893; Jay, W. M. L., 1833-1909",
+   "pub_year": 1905,
+   "scan_url": "https://archive.org/details/moreabundantlife00broo",
+   "title_page_url": "https://archive.org/details/moreabundantlife00broo/page/n9",
+   "leaf_url": "https://archive.org/details/moreabundantlife00broo/page/n{leaf}",
+   "ia_files": {
+    "moreabundantlife00broo_hocr_pageindex.json.gz": {
+     "md5": "8613266bfd9e9d2dc275cf33d0bb775b",
+     "sha1": "098409b4058f7c74fac4182d643078ecc7f330e4",
+     "size": "3128"
+    },
+    "moreabundantlife00broo_hocr_searchtext.txt.gz": {
+     "md5": "139b6a7be833cc2a4db172ee69979efa",
+     "sha1": "0c3eea6c29a91d91f7b707fbefa2bd7e87f78cf9",
+     "size": "113915"
+    },
+    "moreabundantlife00broo_page_numbers.json": {
+     "md5": "5eff713e5157f86c57d0724bd68c326b",
+     "sha1": "a1b23d51eaad96424c4a840cd19a164f83a7a094",
+     "size": "44699"
+    }
+   },
+   "rights_basis": [
+    "US: published 1905 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates); Jay, W. M. L., 1833-1909 d. 1909 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 716,
+   "file": "moreabundantlife00broo.ia-ocr.jsonl.gz",
+   "file_sha256": "e42552e225b0bbb11578d0da05e4f798362228727caa062cf64ef54718a9c11f",
+   "file_bytes": 118996
+  },
+  {
+   "ia_identifier": "mysteryofiniquit00broouoft",
+   "col_id": "col:1393",
+   "title": "The mystery of iniquity : and other sermons",
+   "author": "Brooks, Phillips, 1835-1893",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/mysteryofiniquit00broouoft",
+   "title_page_url": "https://archive.org/details/mysteryofiniquit00broouoft/page/n4",
+   "leaf_url": "https://archive.org/details/mysteryofiniquit00broouoft/page/n{leaf}",
+   "ia_files": {
+    "mysteryofiniquit00broouoft_hocr_pageindex.json.gz": {
+     "md5": "1a095ce9ec7a589902e8194e8e042d3a",
+     "sha1": "69b7a9f428231fb362f936aa1cda755f5c493946",
+     "size": "4818"
+    },
+    "mysteryofiniquit00broouoft_hocr_searchtext.txt.gz": {
+     "md5": "937465205006eb9b063231fc991bdbe9",
+     "sha1": "55941192879f62e8ac770e537770c989cd9cc019",
+     "size": "236255"
+    },
+    "mysteryofiniquit00broouoft_page_numbers.json": {
+     "md5": "fe51f5013ba340e57f8eb6f8ec4221be",
+     "sha1": "ec972337bf5174fbe10a664bd077b1f79a2f097e",
+     "size": "68167"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1031,
+   "file": "mysteryofiniquit00broouoft.ia-ocr.jsonl.gz",
+   "file_sha256": "6c244419932b3c0ed9fdc90201e60142ace1a207288d663d35b763ad5342f6e7",
+   "file_bytes": 239225
+  },
+  {
+   "ia_identifier": "in.ernet.dli.2015.157216",
+   "col_id": "col:1394",
+   "title": "The Purpose And Use Of Comfort And Other Sermons",
+   "author": "Rt. Rev. Phillips Brooks",
+   "pub_year": 1906,
+   "scan_url": "https://archive.org/details/in.ernet.dli.2015.157216",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "2015.157216.The-Purpose-And-Use-Of-Comfort-And-Other-Sermons_djvu.txt": {
+     "md5": "f8cb64b6691b68c42433d9c48076404d",
+     "sha1": "b0a430c37dccb351ffd4df1e1830805c8ca348b2",
+     "size": "660833"
+    }
+   },
+   "rights_basis": [
+    "US: published 1906 <= 1930",
+    "basis: author-death; life+70: Rt. Rev. Phillips Brooks d. 1893 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1161,
+   "file": "in.ernet.dli.2015.157216.ia-ocr.jsonl.gz",
+   "file_sha256": "91dbbe78591171338007318b654b6f0638eb74c828b6728986ed2bce9ae81bc0",
+   "file_bytes": 248429
+  },
+  {
+   "ia_identifier": "spiritualmanand00broouoft",
+   "col_id": "col:1395",
+   "title": "The spiritual man and other sermons",
+   "author": "Brooks, Phillips, 1835-1893",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/spiritualmanand00broouoft",
+   "title_page_url": "https://archive.org/details/spiritualmanand00broouoft/page/n4",
+   "leaf_url": "https://archive.org/details/spiritualmanand00broouoft/page/n{leaf}",
+   "ia_files": {
+    "spiritualmanand00broouoft_hocr_pageindex.json.gz": {
+     "md5": "3cddba92ae9822ff77ca3c49039ed8f3",
+     "sha1": "26d756bea4b0924221b96ebe8f6d57fde94d75ce",
+     "size": "3952"
+    },
+    "spiritualmanand00broouoft_hocr_searchtext.txt.gz": {
+     "md5": "fffc50cd17865458561f37aac337cc7d",
+     "sha1": "a2809a498a6e6db7861e346f1048412adaa4766f",
+     "size": "161446"
+    },
+    "spiritualmanand00broouoft_page_numbers.json": {
+     "md5": "ca237d1e12a412ff47606217a6abaa86",
+     "sha1": "804eccf50a51b64691ef87425e710139339f1746",
+     "size": "56034"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 646,
+   "file": "spiritualmanand00broouoft.ia-ocr.jsonl.gz",
+   "file_sha256": "a47411306d5eb1c3721c9926dcafb89cebcf7926df471641eefaeef29af48223",
+   "file_bytes": 163793
+  },
+  {
+   "ia_identifier": "tolerance00broo",
+   "col_id": "col:1396",
+   "title": "Tolerance",
+   "author": "Brooks, Phillips, 1835-1893",
+   "pub_year": 1887,
+   "scan_url": "https://archive.org/details/tolerance00broo",
+   "title_page_url": "https://archive.org/details/tolerance00broo/page/n7",
+   "leaf_url": "https://archive.org/details/tolerance00broo/page/n{leaf}",
+   "ia_files": {
+    "tolerance00broo_hocr_pageindex.json.gz": {
+     "md5": "b8498a721dc133fcf9a2bcfdc4b242da",
+     "sha1": "05a64903e10291ab82be275f887b0541d7a62ac0",
+     "size": "1405"
+    },
+    "tolerance00broo_hocr_searchtext.txt.gz": {
+     "md5": "aced22d97918a6e19499fc56080b0e84",
+     "sha1": "5b73920930f1266677dce34585ad17741c87b908",
+     "size": "41631"
+    },
+    "tolerance00broo_page_numbers.json": {
+     "md5": "1f0334ee9cf175ccd71cc712ff05a0c8",
+     "sha1": "575a8583e1396af9dabee0f1e151821ff2ece940",
+     "size": "20935"
+    }
+   },
+   "rights_basis": [
+    "US: published 1887 <= 1930",
+    "basis: author-death; life+70: Brooks, Phillips, 1835-1893 d. 1893 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 291,
+   "file": "tolerance00broo.ia-ocr.jsonl.gz",
+   "file_sha256": "8ae34123479c44db95d111f75f033fe20bb8c840bb2cf86459c6e3e47f0730f7",
+   "file_bytes": 45435
+  },
+  {
+   "ia_identifier": "privatethoughtso00adamuoft",
+   "col_id": "col:14",
+   "title": "Private thoughts on religion and other subjects connected with it, with a sketch of his life and character",
+   "author": "Adam, Thomas, 1701-1784",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/privatethoughtso00adamuoft",
+   "title_page_url": "https://archive.org/details/privatethoughtso00adamuoft/page/n7",
+   "leaf_url": "https://archive.org/details/privatethoughtso00adamuoft/page/n{leaf}",
+   "ia_files": {
+    "privatethoughtso00adamuoft_hocr_pageindex.json.gz": {
+     "md5": "37d88f8ae8ad0ed6e6af5d0a73b6d868",
+     "sha1": "0fcf7e17924da48d9728d6a59f7566d5bfae57bd",
+     "size": "3870"
+    },
+    "privatethoughtso00adamuoft_hocr_searchtext.txt.gz": {
+     "md5": "403d810e952e190d7f22b92ad080dfdc",
+     "sha1": "d8f4511e1d16068ffec3d68b39102d0740cb04fb",
+     "size": "163070"
+    },
+    "privatethoughtso00adamuoft_page_numbers.json": {
+     "md5": "8bc998ce5ffe47fe3bd77e4ffd0d6f89",
+     "sha1": "d1ff961d107d0f3826a620d8fe22dbf0dcaf6850",
+     "size": "51144"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Adam, Thomas, 1701-1784 d. 1784 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1667,
+   "file": "privatethoughtso00adamuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "324db4aff1418c162737c945419307184b7f08511f395d90211cd4943b4e2242",
+   "file_bytes": 178455
+  },
+  {
+   "ia_identifier": "completeworksoft01broo",
+   "col_id": "col:1409",
+   "title": "Complete works of Thomas Brooks",
+   "author": "Brooks, Thomas, 1608-1680; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/completeworksoft01broo",
+   "title_page_url": "https://archive.org/details/completeworksoft01broo/page/n7",
+   "leaf_url": "https://archive.org/details/completeworksoft01broo/page/n{leaf}",
+   "ia_files": {
+    "completeworksoft01broo_hocr_pageindex.json.gz": {
+     "md5": "c73cf1b45eca26f2db29eb7e4140eec8",
+     "sha1": "8f3ed30b50db8a357e9266b33427355e3d49dd2b",
+     "size": "7047"
+    },
+    "completeworksoft01broo_hocr_searchtext.txt.gz": {
+     "md5": "eda821cfd209111d74ec4d52e8342526",
+     "sha1": "f37cf573e8d1503a19bd17bfc6499db9727de904",
+     "size": "698602"
+    },
+    "completeworksoft01broo_page_numbers.json": {
+     "md5": "aa2f3ce7b17c53fe656193a74a6fb171",
+     "sha1": "74c1f77db052e69a94007c80afb0c50a971f53c2",
+     "size": "95037"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Brooks, Thomas, 1608-1680 d. 1680 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4146,
+   "file": "completeworksoft01broo.ia-ocr.jsonl.gz",
+   "file_sha256": "e0b829247a84e8f1ca79b592198fd42554317a55a15f704f6cfc2f3d2f71a3d1",
+   "file_bytes": 723236
+  },
+  {
+   "ia_identifier": "completeworksoft02broouoft",
+   "col_id": "col:1410",
+   "title": "The complete works of Thomas Brooks",
+   "author": "Brooks, Thomas, 1608-1680; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/completeworksoft02broouoft",
+   "title_page_url": "https://archive.org/details/completeworksoft02broouoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksoft02broouoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksoft02broouoft_hocr_pageindex.json.gz": {
+     "md5": "e82c278301d70e041f075d4ce879e8fa",
+     "sha1": "b70141b1f531eccd44fa5a4c95baf0e3483781da",
+     "size": "6959"
+    },
+    "completeworksoft02broouoft_hocr_searchtext.txt.gz": {
+     "md5": "40de81a69d30406720c2ae54db6c2f48",
+     "sha1": "16204c59ef3cb116307de6332599f693803d2c3c",
+     "size": "691035"
+    },
+    "completeworksoft02broouoft_page_numbers.json": {
+     "md5": "267fca17d1285cfbbafd23d582c7fbd1",
+     "sha1": "767cf38a7dfe1d56c1c1cb6c0dd50ae493feb5a0",
+     "size": "94009"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Brooks, Thomas, 1608-1680 d. 1680 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3529,
+   "file": "completeworksoft02broouoft.ia-ocr.jsonl.gz",
+   "file_sha256": "d40e78c3fc9ce9867ee969261977e51a02d93d454b45cc8c000c15994db2ce5d",
+   "file_bytes": 704380
+  },
+  {
+   "ia_identifier": "completeworksoft03broo",
+   "col_id": "col:1411",
+   "title": "Complete works of Thomas Brooks",
+   "author": "Brooks, Thomas, 1608-1680; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/completeworksoft03broo",
+   "title_page_url": "https://archive.org/details/completeworksoft03broo/page/n7",
+   "leaf_url": "https://archive.org/details/completeworksoft03broo/page/n{leaf}",
+   "ia_files": {
+    "completeworksoft03broo_hocr_pageindex.json.gz": {
+     "md5": "f5c12a7c6a4ae606ba2798857e1459bb",
+     "sha1": "ec7c930dd88dc769522a0d8e0d153127b507c768",
+     "size": "6610"
+    },
+    "completeworksoft03broo_hocr_searchtext.txt.gz": {
+     "md5": "1b0b8061f0eb5b010be78d4e3d6e30c1",
+     "sha1": "912c2115e88394f52e6c4d970aca16bfa9ad2641",
+     "size": "666310"
+    },
+    "completeworksoft03broo_page_numbers.json": {
+     "md5": "5f06273751bba1160c543d13a0648925",
+     "sha1": "8d7a4bd02085c075a1921be4d05a969a14a02efd",
+     "size": "88575"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Brooks, Thomas, 1608-1680 d. 1680 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3308,
+   "file": "completeworksoft03broo.ia-ocr.jsonl.gz",
+   "file_sha256": "2fb204cb36c8d25e19df1e5c7098c8af9b9d572a5da5ed1e65b40ea08faf94d6",
+   "file_bytes": 678931
+  },
+  {
+   "ia_identifier": "completeworksoft04broo",
+   "col_id": "col:1412",
+   "title": "Complete works of Thomas Brooks",
+   "author": "Brooks, Thomas, 1608-1680; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/completeworksoft04broo",
+   "title_page_url": "https://archive.org/details/completeworksoft04broo/page/n9",
+   "leaf_url": "https://archive.org/details/completeworksoft04broo/page/n{leaf}",
+   "ia_files": {
+    "completeworksoft04broo_hocr_pageindex.json.gz": {
+     "md5": "384235cd5fbba075039b4de178c272e9",
+     "sha1": "1be6b26643541f9e0b96dc4074f53a22e99c4985",
+     "size": "5861"
+    },
+    "completeworksoft04broo_hocr_searchtext.txt.gz": {
+     "md5": "ec7dda8621f70808b9bbee1693fd7e06",
+     "sha1": "e2823d6c724a54bdd9895818db4dda39d23ced5c",
+     "size": "585201"
+    },
+    "completeworksoft04broo_page_numbers.json": {
+     "md5": "d26d291e2c54d4374b0963ce3ac67923",
+     "sha1": "f0918330308b81773f654a8c11c182dc7ebc98fa",
+     "size": "79025"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Brooks, Thomas, 1608-1680 d. 1680 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1713,
+   "file": "completeworksoft04broo.ia-ocr.jsonl.gz",
+   "file_sha256": "46c31958cd759bbf5037b0d66e86403833eea3fa2e0a526e14bcdf80b8b975d5",
+   "file_bytes": 573906
+  },
+  {
+   "ia_identifier": "completeworksoft06broo",
+   "col_id": "col:1414",
+   "title": "Complete works of Thomas Brooks",
+   "author": "Brooks, Thomas, 1608-1680; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/completeworksoft06broo",
+   "title_page_url": "https://archive.org/details/completeworksoft06broo/page/n7",
+   "leaf_url": "https://archive.org/details/completeworksoft06broo/page/n{leaf}",
+   "ia_files": {
+    "completeworksoft06broo_hocr_pageindex.json.gz": {
+     "md5": "bd12e9f7c5802b469946496445955e4f",
+     "sha1": "6cb7e7c6db09c3e6412e5b9357029c5ddcb4c8e2",
+     "size": "6514"
+    },
+    "completeworksoft06broo_hocr_searchtext.txt.gz": {
+     "md5": "ac066b9fc8e876e49870d1bba2d32fff",
+     "sha1": "b4b04120737104ff83fbd8ed3fc74454fb8dedd4",
+     "size": "683815"
+    },
+    "completeworksoft06broo_page_numbers.json": {
+     "md5": "f8fc35e9a670d82c70aede7b58fbe91e",
+     "sha1": "6bc8ee4af364023e87132343ceef1464ea93e796",
+     "size": "88491"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Brooks, Thomas, 1608-1680 d. 1680 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3188,
+   "file": "completeworksoft06broo.ia-ocr.jsonl.gz",
+   "file_sha256": "97fe49e26001a83c691a359565a6a75e1d4fa76dd6307b1ef15c4caeb0aa0d2b",
+   "file_bytes": 684973
+  },
+  {
+   "ia_identifier": "bub_gb_IECgAAAAMAAJ",
+   "col_id": "col:1449",
+   "title": "A history of the Huguenots",
+   "author": "Browning, W. S. (William Shergold), d. 1874",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/bub_gb_IECgAAAAMAAJ",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "bub_gb_IECgAAAAMAAJ_djvu.txt": {
+     "md5": "e073d28506dcfe2de2b7ee7ac7570c1c",
+     "sha1": "777aaed86e3efb77b6c80bbf16dd1633c80dcaa2",
+     "size": "2148904"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Browning, W. S. (William Shergold), d. 1874 d. 1874 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5543,
+   "file": "bub_gb_iecgaaaamaaj.ia-ocr.jsonl.gz",
+   "file_sha256": "122588086814c9b57d999efe278d9e710505a75417ce8521bd78004e4245584f",
+   "file_bytes": 872629
+  },
+  {
+   "ia_identifier": "cu31924029466251",
+   "col_id": "col:1456",
+   "title": "A history of the German Baptist brethren in Europe and America",
+   "author": "Brumbaugh, Martin Grove, 1862-1930",
+   "pub_year": 1899,
+   "scan_url": "https://archive.org/details/cu31924029466251",
+   "title_page_url": "https://archive.org/details/cu31924029466251/page/n8",
+   "leaf_url": "https://archive.org/details/cu31924029466251/page/n{leaf}",
+   "ia_files": {
+    "cu31924029466251_hocr_pageindex.json.gz": {
+     "md5": "8b76654b8b0a4bf9da4936660ced0383",
+     "sha1": "22f9d584e7ea0624a5d4b576da801d2f4fe07c09",
+     "size": "6754"
+    },
+    "cu31924029466251_hocr_searchtext.txt.gz": {
+     "md5": "73bbc226f8b1aba4afdf16a8f1107ec6",
+     "sha1": "9c04f84448117519630320c676400c7fa5221618",
+     "size": "282609"
+    },
+    "cu31924029466251_page_numbers.json": {
+     "md5": "9399a083a9fb32f575d6973fef0797bd",
+     "sha1": "5991731d8adf3a1ab303f863536e03d766c11a80",
+     "size": "101416"
+    }
+   },
+   "rights_basis": [
+    "US: published 1899 <= 1930",
+    "basis: author-death; life+70: Brumbaugh, Martin Grove, 1862-1930 d. 1930 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2640,
+   "file": "cu31924029466251.ia-ocr.jsonl.gz",
+   "file_sha256": "bed2f7823bb25980a0401379cec132a6fc2c7efe8d10bb638a1683835e5eb41f",
+   "file_bytes": 311325
+  },
+  {
+   "ia_identifier": "officeworkofholy00buch",
+   "col_id": "col:1463",
+   "title": "The office and work of the Holy Spirit",
+   "author": "Buchanan, James, 1804-1870",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/officeworkofholy00buch",
+   "title_page_url": "https://archive.org/details/officeworkofholy00buch/page/n2",
+   "leaf_url": "https://archive.org/details/officeworkofholy00buch/page/n{leaf}",
+   "ia_files": {
+    "officeworkofholy00buch_hocr_pageindex.json.gz": {
+     "md5": "2e3c064b409ba4a4ca69f727dcbe8d9b",
+     "sha1": "be4ff979c284b50b022e7a268e7849b7cc1a6e09",
+     "size": "6542"
+    },
+    "officeworkofholy00buch_hocr_searchtext.txt.gz": {
+     "md5": "64bd4953e0b08ac4ffcb5e40633d8124",
+     "sha1": "a18555a1baa189e30b82b63359f3deafe6343577",
+     "size": "289442"
+    },
+    "officeworkofholy00buch_page_numbers.json": {
+     "md5": "36559b5e31fba2ccae19f1d47af9f35c",
+     "sha1": "7fc3682b7e194b5363d5681c4873df15b7bd4c20",
+     "size": "91592"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Buchanan, James, 1804-1870 d. 1870 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1229,
+   "file": "officeworkofholy00buch.ia-ocr.jsonl.gz",
+   "file_sha256": "9c34bc80ae6ed28f7085953ded2446c02c1486ed3fb3dbd192d907f13d049e58",
+   "file_bytes": 309081
+  },
+  {
+   "ia_identifier": "tenyearsconflict184901buch",
+   "col_id": "col:1464",
+   "title": "The ten years' conflict; being the history of the disruption of the Church of Scotland",
+   "author": "Buchanan, Robert, 1804-1870",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/tenyearsconflict184901buch",
+   "title_page_url": "https://archive.org/details/tenyearsconflict184901buch/page/n7",
+   "leaf_url": "https://archive.org/details/tenyearsconflict184901buch/page/n{leaf}",
+   "ia_files": {
+    "tenyearsconflict184901buch_hocr_pageindex.json.gz": {
+     "md5": "d8f519480d20c0385de09bc8963320da",
+     "sha1": "87a07b96216491706b090f1c5120881e36705e9d",
+     "size": "6221"
+    },
+    "tenyearsconflict184901buch_hocr_searchtext.txt.gz": {
+     "md5": "31e0674988eeacc986f0bda63580a1d7",
+     "sha1": "4c07e1c881796005df5dbc5bccd3cfe4528c5432",
+     "size": "365873"
+    },
+    "tenyearsconflict184901buch_page_numbers.json": {
+     "md5": "fb211c064ab92d7dce7ed8f5693cf562",
+     "sha1": "cfb5c716fb4fc8e7354b52714121fb18b4e41df5",
+     "size": "87331"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "basis: author-death; life+70: Buchanan, Robert, 1804-1870 d. 1870 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3867,
+   "file": "tenyearsconflict184901buch.ia-ocr.jsonl.gz",
+   "file_sha256": "c200f994f387b0f40d728a38068c5e29b5fae2bf07cd8677e0e69f56da61162d",
+   "file_bytes": 412058
+  },
+  {
+   "ia_identifier": "tenyearsconflict184902buch",
+   "col_id": "col:1465",
+   "title": "The ten years' conflict; being the history of the disruption of the Church of Scotland",
+   "author": "Buchanan, Robert, 1804-1870",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/tenyearsconflict184902buch",
+   "title_page_url": "https://archive.org/details/tenyearsconflict184902buch/page/n2",
+   "leaf_url": "https://archive.org/details/tenyearsconflict184902buch/page/n{leaf}",
+   "ia_files": {
+    "tenyearsconflict184902buch_hocr_pageindex.json.gz": {
+     "md5": "100f679f8c6a41624894ead77f070063",
+     "sha1": "8f8993c2de4505f82bc4a13c34323bb606e69b0e",
+     "size": "8339"
+    },
+    "tenyearsconflict184902buch_hocr_searchtext.txt.gz": {
+     "md5": "1561a9615afd6591ac590a099d366efd",
+     "sha1": "e81b0a660a39e6890d70b71b3ba6fa3e60c5d387",
+     "size": "516646"
+    },
+    "tenyearsconflict184902buch_page_numbers.json": {
+     "md5": "b7774d377ccf35632609e5af3d42062d",
+     "sha1": "12d6db26a97f49b56cb6d05e61da48a1fcca3b65",
+     "size": "115907"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "basis: author-death; life+70: Buchanan, Robert, 1804-1870 d. 1870 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5676,
+   "file": "tenyearsconflict184902buch.ia-ocr.jsonl.gz",
+   "file_sha256": "1d91f8fe1e725d6e046aa415cc90dc468c50964fe9f0987d60191ecfcfafcb28",
+   "file_bytes": 578730
+  },
+  {
+   "ia_identifier": "harmoniaapostpt100bulluoft",
+   "col_id": "col:1477",
+   "title": "Harmonia apostolica : or, Two dissertations, in the former of which the doctrine of St. James on justification by works is explained and defended, in the latter, the agreement of St. Paul with St. James is clearly shewn",
+   "author": "Bull, George, 1634-1710",
+   "pub_year": 1844,
+   "scan_url": "https://archive.org/details/harmoniaapostpt100bulluoft",
+   "title_page_url": "https://archive.org/details/harmoniaapostpt100bulluoft/page/n6",
+   "leaf_url": "https://archive.org/details/harmoniaapostpt100bulluoft/page/n{leaf}",
+   "ia_files": {
+    "harmoniaapostpt100bulluoft_hocr_pageindex.json.gz": {
+     "md5": "6d7985ec732f599c4df09c2bc15574fa",
+     "sha1": "8bfda4b2caa1803c54c876003bd8f6973806e6bd",
+     "size": "3499"
+    },
+    "harmoniaapostpt100bulluoft_hocr_searchtext.txt.gz": {
+     "md5": "1e9752894505556a542c9e3f73235254",
+     "sha1": "a9152626e8a75d580e117907268ce15089a376d1",
+     "size": "238985"
+    },
+    "harmoniaapostpt100bulluoft_page_numbers.json": {
+     "md5": "69bce73de2530e49ff8e58705ee00e84",
+     "sha1": "014e273e705eaeb608ac4ce2fd1ac61b9b2a1ac0",
+     "size": "48947"
+    }
+   },
+   "rights_basis": [
+    "US: published 1844 <= 1930",
+    "basis: author-death; life+70: Bull, George, 1634-1710 d. 1710 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2418,
+   "file": "harmoniaapostpt100bulluoft.ia-ocr.jsonl.gz",
+   "file_sha256": "effbea00e636e0628c7897e477b614818d008cb13ff4359a5043be06f53f5b44",
+   "file_bytes": 259641
+  },
+  {
+   "ia_identifier": "cu31924029277047",
+   "col_id": "col:1479",
+   "title": "Figures of speech used in the Bible, explained and illustrated",
+   "author": "Bullinger, E. W. (Ethelbert William), 1837-1913",
+   "pub_year": 1898,
+   "scan_url": "https://archive.org/details/cu31924029277047",
+   "title_page_url": "https://archive.org/details/cu31924029277047/page/n8",
+   "leaf_url": "https://archive.org/details/cu31924029277047/page/n{leaf}",
+   "ia_files": {
+    "cu31924029277047_hocr_pageindex.json.gz": {
+     "md5": "fd62735274e05410907182d29fff732b",
+     "sha1": "781b26213bef013117e580af2c16231e41720da9",
+     "size": "14331"
+    },
+    "cu31924029277047_hocr_searchtext.txt.gz": {
+     "md5": "449340227cd0fd721c8388b71ac72c6d",
+     "sha1": "f0e8f92fc94368ed7b2366500377db4726aa4981",
+     "size": "843234"
+    },
+    "cu31924029277047_page_numbers.json": {
+     "md5": "e121c4a12833795eaf40a5ee05faecc0",
+     "sha1": "cb958b39c50f62c6b365bf6abcd4743939d09fc3",
+     "size": "199195"
+    }
+   },
+   "rights_basis": [
+    "US: published 1898 <= 1930",
+    "basis: author-death; life+70: Bullinger, E. W. (Ethelbert William), 1837-1913 d. 1913 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 13115,
+   "file": "cu31924029277047.ia-ocr.jsonl.gz",
+   "file_sha256": "81a7efa35cd1cb00f59343faf856f9c1c46d6b9b374b9683835e687d2e968f2f",
+   "file_bytes": 961284
+  },
+  {
+   "ia_identifier": "McGillLibrary-rbsc_number-in-scripture_BS534B831895-22197",
+   "col_id": "col:1482",
+   "title": "Number in Scripture; its supernatural design and spiritual significance",
+   "author": "Bullinger, E. W. (Ethelbert William), 1837-1913",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/McGillLibrary-rbsc_number-in-scripture_BS534B831895-22197",
+   "title_page_url": "https://archive.org/details/McGillLibrary-rbsc_number-in-scripture_BS534B831895-22197/page/n6",
+   "leaf_url": "https://archive.org/details/McGillLibrary-rbsc_number-in-scripture_BS534B831895-22197/page/n{leaf}",
+   "ia_files": {
+    "rbsc_number-in-scripture_BS534B831895_hocr_pageindex.json.gz": {
+     "md5": "2ac4076acb202cc7ab0c022267af1859",
+     "sha1": "79043295217008ecdfce28e6ed869a6776770278",
+     "size": "3873"
+    },
+    "rbsc_number-in-scripture_BS534B831895_hocr_searchtext.txt.gz": {
+     "md5": "e5b9ac0da31bb7ceb3d05c239a7d4b6d",
+     "sha1": "ab40365a4f90f490ea035d0f45fd76907b3bfba8",
+     "size": "226829"
+    },
+    "rbsc_number-in-scripture_BS534B831895_page_numbers.json": {
+     "md5": "abee95a2441467b4b6cf4baaa119e431",
+     "sha1": "6fd49b765834876efc52fc4d7ca250666d62804b",
+     "size": "54686"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Bullinger, E. W. (Ethelbert William), 1837-1913 d. 1913 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3350,
+   "file": "mcgilllibrary-rbsc_number-in-scripture_bs534b831895-22197.ia-ocr.jsonl.gz",
+   "file_sha256": "0f02986ead3dadfdf18ade7514bcc922e8b28004e52be782c4c219268d8e1521",
+   "file_bytes": 283628
+  },
+  {
+   "ia_identifier": "10448686bsb",
+   "col_id": "col:1597",
+   "title": "The history of the French, Walloon, Dutch and other foreign Protestant Refugees settled in England",
+   "author": "Burn, John Southerden",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/10448686bsb",
+   "title_page_url": "https://archive.org/details/10448686bsb/page/n4",
+   "leaf_url": "https://archive.org/details/10448686bsb/page/n{leaf}",
+   "ia_files": {
+    "10448686bsb_hocr_pageindex.json.gz": {
+     "md5": "4260e2f1b3fcfbff16bebdafb0f81888",
+     "sha1": "79def07813188bcf7c8200a7db149ddb7c94c84c",
+     "size": "3660"
+    },
+    "10448686bsb_hocr_searchtext.txt.gz": {
+     "md5": "bd84fcf4efa5180815c9469fcbd542e8",
+     "sha1": "45edea8feec1a120ad0f74ed06f2ecf48b44dd7e",
+     "size": "215364"
+    },
+    "10448686bsb_page_numbers.json": {
+     "md5": "ec63c0cb2ae3dbe829954cdbc268e402",
+     "sha1": "29cee73ca11ea3f2231297eb7703716a02eda993",
+     "size": "51417"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "basis: author-death; life+70: Burn, John Southerden d. 1870 (col-triage)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2426,
+   "file": "10448686bsb.ia-ocr.jsonl.gz",
+   "file_sha256": "eafeecf8e3e76fa812a9146e304a415cc3118ad9daaac4888c24f2a7afaf547d",
+   "file_bytes": 253707
+  },
+  {
+   "ia_identifier": "originprinciples00burn",
+   "col_id": "col:1609",
+   "title": "The origin and principles of the Christians, Rev. ed.",
+   "author": "Burnett, J. F. (John Franklin), 1851-1929.",
+   "pub_year": 1911,
+   "scan_url": "https://archive.org/details/originprinciples00burn",
+   "title_page_url": "https://archive.org/details/originprinciples00burn/page/n4",
+   "leaf_url": "https://archive.org/details/originprinciples00burn/page/n{leaf}",
+   "ia_files": {
+    "originprinciples00burn_hocr_pageindex.json.gz": {
+     "md5": "ce4dc6d603055b9300edb6b9fbc266c5",
+     "sha1": "5a8109d5089006c871e8802e07b73dea6ef0e4dd",
+     "size": "821"
+    },
+    "originprinciples00burn_hocr_searchtext.txt.gz": {
+     "md5": "35f40aa094d32e1516516105f5c0bd94",
+     "sha1": "b4d6013f4ab646c7172429e9215c7ea37ddb5aa7",
+     "size": "28203"
+    },
+    "originprinciples00burn_page_numbers.json": {
+     "md5": "79a1c78e4450fae3bc3289299d5b8d40",
+     "sha1": "1bce79e2545961f94e0aa465985189782996d4d0",
+     "size": "11512"
+    }
+   },
+   "rights_basis": [
+    "US: published 1911 <= 1930",
+    "basis: author-death; life+70: Burnett, J. F. (John Franklin), 1851-1929. d. 1929 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 188,
+   "file": "originprinciples00burn.ia-ocr.jsonl.gz",
+   "file_sha256": "c229b5c2f011871b189f35c89ddd3e72bdcf12c43afb9dbc60d974a9858bca40",
+   "file_bytes": 30020
+  },
+  {
+   "ia_identifier": "cu31924067113799",
+   "col_id": "col:1610",
+   "title": "A history of the Anabaptists in Switzerland",
+   "author": "Burrage, Henry S. (Henry Sweetser), 1837-1926",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/cu31924067113799",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924067113799_djvu.txt": {
+     "md5": "ab1c875c14242313a9780eaaf1e3eeb2",
+     "sha1": "5bccd14fe7d6ad91501671596b706d725b04b03c",
+     "size": "321820"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Burrage, Henry S. (Henry Sweetser), 1837-1926 d. 1926 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1187,
+   "file": "cu31924067113799.ia-ocr.jsonl.gz",
+   "file_sha256": "b8db0c71b83ce21f7b12b67d74970c8db70190bf1280534e631c6c98bdff0b89",
+   "file_bytes": 132131
+  },
+  {
+   "ia_identifier": "acriticalandexe00burtgoog",
+   "col_id": "col:1639",
+   "title": "A critical and exegetical commentary on the Epistle to the Galatians",
+   "author": "Burton, Ernest DeWitt, 1856-1925",
+   "pub_year": 1920,
+   "scan_url": "https://archive.org/details/acriticalandexe00burtgoog",
+   "title_page_url": "https://archive.org/details/acriticalandexe00burtgoog/page/n7",
+   "leaf_url": "https://archive.org/details/acriticalandexe00burtgoog/page/n{leaf}",
+   "ia_files": {
+    "acriticalandexe00burtgoog_hocr_pageindex.json.gz": {
+     "md5": "ec067bb81a96c6eb04ef4b89ffed36a8",
+     "sha1": "f3184534fa056c1befe156f8edb5f903f8d554ae",
+     "size": "7946"
+    },
+    "acriticalandexe00burtgoog_hocr_searchtext.txt.gz": {
+     "md5": "15009dea579ba149c8fb7b31736659e5",
+     "sha1": "e62ec4a924525e25e378dff61536c211240bbc01",
+     "size": "631261"
+    },
+    "acriticalandexe00burtgoog_page_numbers.json": {
+     "md5": "c5863b6f855c00f3d88c900bc53dbd48",
+     "sha1": "b6f045c0bb32ade8caa7c8a01a11efe1e7942441",
+     "size": "123588"
+    }
+   },
+   "rights_basis": [
+    "US: published 1920 <= 1930",
+    "basis: author-death; life+70: Burton, Ernest DeWitt, 1856-1925 d. 1925 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2900,
+   "file": "acriticalandexe00burtgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "08a2f550b7862c3704af78504e96023e28a32e94806de655a241cc75f6a1f690",
+   "file_bytes": 676096
+  },
+  {
+   "ia_identifier": "india.history.resource.52663",
+   "col_id": "col:1749",
+   "title": "The History of the Kirk of Scotland, containing the Appendix and General Index, Vol. VIII",
+   "author": "Calderwood, David",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/india.history.resource.52663",
+   "title_page_url": "https://archive.org/details/india.history.resource.52663/page/n6",
+   "leaf_url": "https://archive.org/details/india.history.resource.52663/page/n{leaf}",
+   "ia_files": {
+    "52663_hocr_pageindex.json.gz": {
+     "md5": "1da24c043d867052704031c013420506",
+     "sha1": "c174e1fd3f0b0797085a63b3ff30bc3bd5ca690f",
+     "size": "6744"
+    },
+    "52663_hocr_searchtext.txt.gz": {
+     "md5": "1dbae322de892b52478ce7b541a0af58",
+     "sha1": "53539b5ce8235a85230c4a85d0032facdd5f8c6e",
+     "size": "411327"
+    },
+    "52663_page_numbers.json": {
+     "md5": "de0268739e1b02fa9246cace2a62a159",
+     "sha1": "1b950670013deeb9406e0785389192f8b4f6a843",
+     "size": "95211"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "basis: author-death; life+70: Calderwood, David d. 1650 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4593,
+   "file": "india.history.resource.52663.ia-ocr.jsonl.gz",
+   "file_sha256": "d1af3c584426a7e1e658492571ccd1963499074c68efaf17cf8621100059f244",
+   "file_bytes": 491325
+  }
+ ]
+}

@@ -33,5 +33,33 @@
    "reason": "rights tightening (RIGHTS RECALL 2026-12-04): works with an unproven author/translator/editor death year, anonymous or corporate works without a logged identity search, and anthologies were withdrawn; the passing works are re-released below"
   }
  ],
- "releases": []
+ "releases": [
+  {
+   "tag": "ia-ocr-uncorrected-b07-r20261204T052810Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b07-r20261204T052810Z",
+   "batch": "batch07",
+   "works": 90,
+   "buckets": {
+    "cc0-pd": 90
+   },
+   "pins": "batch07.pins.json",
+   "assets": [
+    {
+     "name": "SHA256SUMS.txt",
+     "bytes": 232,
+     "sha256": "eafff95f5c33db4823f0c9a65f67d1c7c896c75e61ffd560576249c595e4f745"
+    },
+    {
+     "name": "open-library-ia-ocr-uncorrected-b07-r20261204T052810Z-reference-cc0-pd.tar.gz",
+     "bytes": 30477410,
+     "sha256": "b05a22aaf45180ddb3f9a5bed5a146356634300b88b02474720a31e00cc0b1e1"
+    },
+    {
+     "name": "release-manifest.json",
+     "bytes": 528,
+     "sha256": "18834a4f1f85a93aa922bb1490ba7b6734217a6b6a5cdb5ca00703c6bfd5eed3"
+    }
+   ]
+  }
+ ]
 }
