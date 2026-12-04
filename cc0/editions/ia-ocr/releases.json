@@ -1,0 +1,33 @@
+{
+ "format": "andcross-ia-ocr-releases/1",
+ "text_status": "uncorrected IA OCR",
+ "releases": [
+  {
+   "tag": "ia-ocr-uncorrected-b01-r20261204T030200Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b01-r20261204T030200Z",
+   "batch": "batch01",
+   "works": 75,
+   "buckets": {
+    "cc0-pd": 75
+   },
+   "pins": "batch01.pins.json",
+   "assets": [
+    {
+     "name": "SHA256SUMS.txt",
+     "bytes": 232,
+     "sha256": "599d19a4989d8611775e4465a76e1296852d84616ea061e8f086166faf70030b"
+    },
+    {
+     "name": "open-library-ia-ocr-uncorrected-b01-r20261204T030200Z-reference-cc0-pd.tar.gz",
+     "bytes": 33234260,
+     "sha256": "55230290a2264243585669adcd19cd20511d01271691e59878034e37f1f3661e"
+    },
+    {
+     "name": "release-manifest.json",
+     "bytes": 528,
+     "sha256": "93141aa33fd1b693a0851e39169c2416d6d4416c839236002bdd4e92762286b6"
+    }
+   ]
+  }
+ ]
+}
