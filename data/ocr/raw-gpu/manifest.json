@@ -297,6 +297,45 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-isaac-nineveh-wensinck-1923-r20261204T165842Z",
+   "title": "Mystic Treatises by Isaac of Nineveh, Translated from Bedjan's Syriac Text — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isaac-nineveh-wensinck-1923-r20261204T165842Z",
+   "assets": {
+    "ocr-manifest.json": "30abf4d2accde774c1fd9d79d4259a1a5167ed48118372a70d4d07c194b9dc62",
+    "open-library-raw-ocr-isaac-nineveh-wensinck-1923-r20261204T165842Z-reference-cc0-pd.tar.gz": "e2fa70d594b4b7d8c32d5c656345aa09eaa3496309fe2725386883219f2b0149",
+    "release-manifest.json": "1f7880e0078ddd905487cc952c5e64a6676f9be581dc626fb9869253ce2d95ce"
+   },
+   "works": [
+    {
+     "work": "isaac-nineveh-wensinck-1923",
+     "title": "Mystic Treatises by Isaac of Nineveh, Translated from Bedjan's Syriac Text",
+     "author": "Isaac of Nineveh",
+     "edition": "A. J. Wensinck, trans. (Amsterdam: Koninklijke Akademie van Wetenschappen, 1923)",
+     "language": "en",
+     "source_url": "https://archive.org/details/IsaacOfNinevehMysticTreatises",
+     "scan": {
+      "url": "https://archive.org/download/IsaacOfNinevehMysticTreatises/isaac_of_nineveh_mystical_treatises.pdf",
+      "details_url": "https://archive.org/details/IsaacOfNinevehMysticTreatises",
+      "bytes": 16554875,
+      "sha1_ia": "7e080498b0e94927fd2af256c01378a425e99612",
+      "sha256": "f44b21638b4cef905a87c2da10a59ab73ce52c798bacf2c7d83fa43630eeb957"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "9fba3234fd152038b40e9825313c33c19d5356a794bc86e3e9c5cf87bb35263f",
+     "pdf_pages": 402,
+     "pages_with_detected_lines": 400
+    }
+   ]
   }
  ]
 }
