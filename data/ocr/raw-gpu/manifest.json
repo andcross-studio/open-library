@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-narsai-mingana-1905-v1-r20261204T213702Z",
+   "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen I — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-narsai-mingana-1905-v1-r20261204T213702Z",
+   "assets": {
+    "ocr-manifest.json": "0c2b28c102df628770d70e3cd6e79f4e233cf0791f1f4a740553ea8d88af38a1",
+    "open-library-raw-ocr-narsai-mingana-1905-v1-r20261204T213702Z-reference-cc0-pd.tar.gz": "20e678ce33ed71a9eb2074d75c1d3bcf1d1fbb802e9a88b064ee036af5ccb3b6",
+    "release-manifest.json": "ec5e288602bc33beb83870df54ddcff9b4388542ce0d8876b0f3ecb501fe80c7"
+   },
+   "works": [
+    {
+     "work": "narsai-mingana-1905-v1",
+     "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen I",
+     "author": "Narsai of Nisibis",
+     "edition": "Alphonse Mingana (Mosul: Typis Fratrum Praedicatorum, 1905)",
+     "language": "syr",
+     "source_url": "https://archive.org/details/narsaidoctorissy0000nars",
+     "scan": {
+      "url": "https://archive.org/download/narsaidoctorissy0000nars/narsaidoctorissy0000nars.pdf",
+      "details_url": "https://archive.org/details/narsaidoctorissy0000nars",
+      "bytes": 78868824,
+      "sha1_ia": "17c09ac2faf9390800445894ead6808bf4496ae6"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-mosul-syriac",
+      "file": "mosul_east_syriac.safetensors",
+      "license": "Apache-2.0",
+      "doi": "10.5281/zenodo.24615674",
+      "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+     },
+     "jsonl_sha256": "02b10e3ecb6caa45d12cf7aa0e8c9852b7df04f62581ab71dcd1506d2e619ac6",
+     "pdf_pages": 857,
+     "pages_with_detected_lines": 843
+    }
+   ]
   }
  ]
 }
