@@ -21,7 +21,7 @@ death-year table and the recorded corrections.
 **Release:** [restore-classics-r1-r20261204T143319Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r1-r20261204T143319Z), one `cc0-pd` archive,
 SHA-256 `2d50fc38d66f99365904976fe582f738ac1d4bffd1161b45c93419946c21b81e`.
 
-**Uncorrected OCR.** Six of the texts (Teresa ×2, Martyrs' Mirror, Procopius, Bernard) are the Internet Archive's own
+**Uncorrected OCR.** Five of the texts (Teresa ×2, Martyrs' Mirror, Procopius, Bernard) are the Internet Archive's own
 OCR of a library scan. They are uncorrected, apart from recorded fixes to printed heads, and their archive items carry
 the flags `uncorrected` and `unproofread`. The Luther and Helvetic texts are CCEL ThML; Lawrence is Project Gutenberg.
 
