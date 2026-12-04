@@ -10,3 +10,5 @@ fields, are available in the [checksummed EEBO-TCP release](https://github.com/a
 
 [Cohort 2](cohort-2/) adds 3,916 works as four checksummed GitHub Release archives, with the
 source pins and the reason for each selection.
+
+[Cohort 3a](cohort-3a/) adds 1,973 works, mostly TCP Phase II texts, as two release archives.
