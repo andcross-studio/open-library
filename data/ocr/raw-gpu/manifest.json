@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-narsai-mingana-1905-v2-r20261204T220532Z",
+   "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen II — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-narsai-mingana-1905-v2-r20261204T220532Z",
+   "assets": {
+    "ocr-manifest.json": "d5c970196218fcd877c3f6cd5f978038fc3ea68f0d5cfca51533cbc970dae6ec",
+    "open-library-raw-ocr-narsai-mingana-1905-v2-r20261204T220532Z-reference-cc0-pd.tar.gz": "cdc57dcf2f36e9b986ac33626c040a15ae7182ceb18766f5ea7d31cf3212c647",
+    "release-manifest.json": "2e7a4ca3726a4f1791742a65f7f5fec6b8541930f7d7850365b0eda90f6c4622"
+   },
+   "works": [
+    {
+     "work": "narsai-mingana-1905-v2",
+     "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen II",
+     "author": "Narsai of Nisibis",
+     "edition": "Alphonse Mingana (Mosul: Typis Fratrum Praedicatorum, 1905)",
+     "language": "syr",
+     "source_url": "https://archive.org/details/MinganaNarsaiVol2",
+     "scan": {
+      "url": "https://archive.org/download/MinganaNarsaiVol2/MinganaNarsai_vol2.pdf",
+      "details_url": "https://archive.org/details/MinganaNarsaiVol2",
+      "bytes": 1789162388,
+      "sha1_ia": "995a03ae8453b81978cee0f96d4d29c48a969154"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-mosul-syriac",
+      "file": "mosul_east_syriac.safetensors",
+      "license": "Apache-2.0",
+      "doi": "10.5281/zenodo.24615674",
+      "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+     },
+     "jsonl_sha256": "8ad10e346add790ff6ec09061d1b5bb5f9207bb59955d79b7267f502dcd52c8e",
+     "pdf_pages": 430,
+     "pages_with_detected_lines": 422
+    }
+   ]
   }
  ]
 }
