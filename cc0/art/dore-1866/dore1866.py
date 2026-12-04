@@ -63,6 +63,7 @@ RECIPE = HERE / "recipe.json"
 RELEASE = HERE / "release.json"
 UA = "andcross-open-library/1.0 (public-domain art pinning)"
 VARIANTS = ("originals", "processed", "colourized", "thumbnails")
+MAX_PART_BYTES = 1_900_000_000  # input bytes per archive part, under GitHub's 2 GiB release-asset limit
 LICENSE_NOTE = (
     "The plates: Gustave Doré (1832-1883), La Sainte Bible selon la Vulgate (Tours: Alfred Mame et fils, 1866). The "
     "engravings and faithful photographic reproductions of them are in the public domain. andcross's edits (the "
@@ -175,6 +176,12 @@ def level_lut(black: int, white: int, gamma: float) -> List[int]:
     return lut
 
 
+def jpeg_bytes(im, quality: int, subsampling: int) -> bytes:
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=quality, progressive=True, optimize=True, subsampling=subsampling)
+    return buf.getvalue()
+
+
 def bars() -> Dict[str, Any]:
     return load_json(RECIPE)["acceptance"]
 
@@ -280,9 +287,7 @@ def cmd_thumbs(a: argparse.Namespace) -> int:
         for kind, src, suffix in (("bw", out / "processed", ""), ("colour", out / "colourized", "-colour")):
             f = src / ("%s.png" % row["id"])
             if not f.exists():
-                if kind == "bw":
-                    raise SystemExit("%s: no processed image (run render)" % row["id"])
-                continue
+                continue  # not cut (it failed a bar), or no colour that passed
             im = Image.open(f)
             im.load()
             im = im.convert("RGB" if kind == "colour" else "L")
@@ -412,21 +417,35 @@ def cmd_pack(a: argparse.Namespace) -> int:
     for variant in VARIANTS:
         if not files[variant]:
             continue
-        name = "dore-1866-%s-%s.tar.gz" % (tag.replace("dore-1866-", ""), variant)
-        manifest = {"format": "andcross-open-release/1", "collection": "dore-1866", "tag": tag, "variant": variant,
-                    "license": "Public Domain (plates) / CC0-1.0 (andcross edits)",
-                    "files": [{"path": n, "sha256": sha256_file(pth), "bytes": pth.stat().st_size}
-                              for n, pth in sorted(files[variant])]}
-        extra = [("MANIFEST.json", (json.dumps(manifest, ensure_ascii=False, indent=1) + "\n").encode("utf-8")),
-                 ("NOTICE.txt", (LICENSE_NOTE + "\n").encode("utf-8")),
-                 ("plates.json", table), ("README.md", readme)]
-        dest = dist / name
-        write_targz(dest, files[variant], extra)
-        assets[variant] = {"name": name, "sha256": sha256_file(dest), "bytes": dest.stat().st_size,
-                           "files": len(files[variant])}
-        print("%s %d files %d bytes" % (name, len(files[variant]), assets[variant]["bytes"]), flush=True)
+        # one archive per variant, split into numbered parts where it would pass GitHub's 2 GiB asset limit
+        parts: List[List[Tuple[str, Path]]] = [[]]
+        size = 0
+        for n, pth in sorted(files[variant]):
+            b = pth.stat().st_size
+            if parts[-1] and size + b > MAX_PART_BYTES:
+                parts.append([])
+                size = 0
+            parts[-1].append((n, pth))
+            size += b
+        for i, members in enumerate(parts, 1):
+            key = variant if len(parts) == 1 else "%s-%d" % (variant, i)
+            name = "dore-1866-%s-%s.tar.gz" % (tag.replace("dore-1866-", ""), key)
+            manifest = {"format": "andcross-open-release/1", "collection": "dore-1866", "tag": tag, "variant": variant,
+                        "part": i, "parts": len(parts),
+                        "license": "Public Domain (plates) / CC0-1.0 (andcross edits)",
+                        "files": [{"path": n, "sha256": sha256_file(pth), "bytes": pth.stat().st_size}
+                                  for n, pth in members]}
+            extra = [("MANIFEST.json", (json.dumps(manifest, ensure_ascii=False, indent=1) + "\n").encode("utf-8")),
+                     ("NOTICE.txt", (LICENSE_NOTE + "\n").encode("utf-8")),
+                     ("plates.json", table), ("README.md", readme)]
+            dest = dist / name
+            write_targz(dest, members, extra)
+            assets[key] = {"name": name, "variant": variant, "part": i, "parts": len(parts),
+                           "sha256": sha256_file(dest), "bytes": dest.stat().st_size, "files": len(members)}
+            print("%s %d files %d bytes" % (name, len(members), assets[key]["bytes"]), flush=True)
     (dist / "plates.json").write_bytes(table)
-    assets["table"] = {"name": "plates.json", "sha256": sha256_bytes(table), "bytes": len(table), "files": 1}
+    assets["table"] = {"name": "plates.json", "variant": "table", "part": 1, "parts": 1, "sha256": sha256_bytes(table),
+                       "bytes": len(table), "files": 1}
     sums = "".join("%s  %s\n" % (v["sha256"], v["name"]) for v in sorted(assets.values(), key=lambda v: v["name"]))
     (dist / "SHA256SUMS.txt").write_text(sums, encoding="utf-8")
     rel = {"format": "andcross-open-release/1", "collection": "dore-1866", "repo": "andcross-studio/open-library",
@@ -463,10 +482,10 @@ def cmd_verify(a: argparse.Namespace) -> int:
         for f in row.get("files", {}).values():
             want[f["path"]] = f["sha256"]
     seen = set()
-    for key in VARIANTS:
-        if key not in rel["assets"]:
+    for key, asset in sorted(rel["assets"].items()):
+        if asset.get("variant") not in VARIANTS:
             continue
-        with tarfile.open(dist / rel["assets"][key]["name"], "r:gz") as tf:
+        with tarfile.open(dist / asset["name"], "r:gz") as tf:
             for m in safe_members(tf):
                 if m.name in ("MANIFEST.json", "NOTICE.txt", "plates.json", "README.md"):
                     continue

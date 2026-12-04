@@ -1,0 +1,64 @@
+{
+ "format": "andcross-open-release/1",
+ "collection": "dore-1866",
+ "repo": "andcross-studio/open-library",
+ "tag": "dore-1866-v1",
+ "license": "Public Domain (plates) / CC0-1.0 (andcross edits)",
+ "plates": 243,
+ "assets": {
+  "colourized-1": {
+   "name": "dore-1866-v1-colourized-1.tar.gz",
+   "variant": "colourized",
+   "part": 1,
+   "parts": 2,
+   "sha256": "f657000ffd4b18e24928182a30f60626a8aceded2605acf8aedcf90a43785605",
+   "bytes": 1891634337,
+   "files": 119
+  },
+  "colourized-2": {
+   "name": "dore-1866-v1-colourized-2.tar.gz",
+   "variant": "colourized",
+   "part": 2,
+   "parts": 2,
+   "sha256": "430287027ab8220c874c80e2b94d3ef1f96e9a1ffe9db7396a458879b6942748",
+   "bytes": 1673304897,
+   "files": 109
+  },
+  "originals": {
+   "name": "dore-1866-v1-originals.tar.gz",
+   "variant": "originals",
+   "part": 1,
+   "parts": 1,
+   "sha256": "7397c342e0ef7cacea39428e5a418b59951ea4175fc29c1d3cdaac8d1a8cd8cd",
+   "bytes": 1114666778,
+   "files": 243
+  },
+  "processed": {
+   "name": "dore-1866-v1-processed.tar.gz",
+   "variant": "processed",
+   "part": 1,
+   "parts": 1,
+   "sha256": "2570e99a31fa4dca56f723f5ccb4bf25dbb38737081ed0b1a9514601392ac198",
+   "bytes": 1229966942,
+   "files": 229
+  },
+  "table": {
+   "name": "plates.json",
+   "variant": "table",
+   "part": 1,
+   "parts": 1,
+   "sha256": "821adb8ed46eaed9cf1d85627dbeee6631c9c836e8a40de2b47c1a1d87b2dd86",
+   "bytes": 1591019,
+   "files": 1
+  },
+  "thumbnails": {
+   "name": "dore-1866-v1-thumbnails.tar.gz",
+   "variant": "thumbnails",
+   "part": 1,
+   "parts": 1,
+   "sha256": "4bf49615add0f067a2b8501d3421f7e4111b8f31be1b1365ea5859f29925a95f",
+   "bytes": 41432027,
+   "files": 457
+  }
+ }
+}
