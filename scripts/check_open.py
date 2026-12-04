@@ -67,6 +67,8 @@ def iter_repo_files(root: Path) -> List[Path]:
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS)
         for name in sorted(filenames):
+            if name == ".git":  # a linked worktree's pointer file (gitdir: <local path>), not repo content
+                continue
             files.append(Path(dirpath) / name)
     return files
 
