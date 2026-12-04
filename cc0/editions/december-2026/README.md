@@ -13,6 +13,7 @@ edition and coverage.
 | Richard Allen, The Life, Experience, and Gospel Labours (1833) | [Normalized text](docsouth/allen-life-and-gospel-labours.content.01.jsonl) and [edition metadata](docsouth/allen-life-and-gospel-labours.meta.json) | [UNC DocSouth source](https://docsouth.unc.edu/neh/allen/allen.xml) |
 | Sojourner Truth, Narrative of Sojourner Truth (1850) | [Normalized text](docsouth/sojourner-truth-narrative-1850.content.01.jsonl) and [edition metadata](docsouth/sojourner-truth-narrative-1850.meta.json) | [UNC DocSouth source](https://docsouth.unc.edu/neh/truth50/truth50.xml) |
 | William J. Simmons, Men of Mark (1887) | [Normalized text and edition metadata](docsouth/) | [UNC DocSouth source](https://docsouth.unc.edu/neh/simmons/simmons.xml) |
+| CCEL public-domain classics | 227 works in release archive ([pins](../ccel-pd/)) | [CCEL cohort 1](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-c1-r20261204T022819Z) |
 | EEBO-TCP | 307 CC0 works in release archive | [EEBO-TCP Christian works](https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-r20261203T135243Z) |
 | Latin–English Early Historians | Alignment database and edition manifest in release archive | [Early Historians interlinear](https://github.com/andcross-studio/open-library/releases/tag/early-historians-latin-interlinear-v2) |
 | Greek and Syriac page OCR | Unproofread source pages in release archives | [OCR sources and page manifest](https://github.com/andcross-studio/open-library/releases/tag/historical-greek-syriac-ocr-v1) |
