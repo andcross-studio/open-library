@@ -1,6 +1,6 @@
 # CCEL public-domain classics
 
-Public-domain Christian classics from the [Christian Classics Ethereal Library](https://ccel.org/) (CCEL), normalized to `andcross-book/1`: 297 works. The texts are published as release archives; git holds the pins, the death-year table and the rights evidence.
+Public-domain Christian classics from the [Christian Classics Ethereal Library](https://ccel.org/) (CCEL), normalized to `andcross-book/1`: 298 works. The texts are published as release archives; git holds the pins, the death-year table and the rights evidence.
 
 | Cohort | Works | Release | Archive SHA-256 |
 |---|---:|---|---|
@@ -10,6 +10,7 @@ Public-domain Christian classics from the [Christian Classics Ethereal Library](
 | reinstated (anonymous ruling) | 7 | [ccel-pd-r1-r20261204T092300Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r1-r20261204T092300Z) | `c68734271f5ef3899c51b76341802eadf07e3f529af486aead7b8df87eb092cf` |
 | reinstated (printed ≤ 1870) | 5 | [ccel-pd-r2-r20261204T115004Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r2-r20261204T115004Z) | `566cc9fb146d8fc86a40ff954d1548cf2be8f2ac7db10b5663cec9cac91f23c3` |
 | reinstated (printed ≤ 1870, corrected) | 1 | [ccel-pd-r3-r20261204T120241Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r3-r20261204T120241Z) | `2d1b5588b31bdd89aa296f1eae9bde43aa01ede8859bed18c60520078b162f89` |
+| Calvin, *Institutes* (Beveridge 1845) | 1 | [ccel-pd-calvin-r20261204T132341Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-calvin-r20261204T132341Z) | `6454a6a87f364b2a60cbb2328cee5c09b56a9be624975aff82f47d88c656d8dd` |
 
 These releases supersede two earlier sets, both deleted with their tags:
 - `ccel-pd-c1-r20261204T022819Z`, recalled after a rights recheck of translations and editors;

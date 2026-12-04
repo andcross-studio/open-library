@@ -1,0 +1,90 @@
+{
+ "wave": "ccel-pd-calvin",
+ "description": "Calvin, Institutes (Beveridge 1845), reinstated properly in the CCEL lane",
+ "policy": "see tools/ccel-pd/README.md",
+ "sources": [
+  {
+   "id": "ccel-calvin-institutes",
+   "resource_id": "ccel:calvin-institutes",
+   "work_id": "ccel-calvin-institutes",
+   "title": "Institutes of the Christian Religion",
+   "author": "John Calvin",
+   "author_short": "Calvin",
+   "age_id": "reformation",
+   "stream_id": "reformed",
+   "streams": [
+    "reformed"
+   ],
+   "category_lane": "reformer",
+   "date_start": 1564,
+   "date_end": 1845,
+   "century": 16,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/calvin/institutes.xml",
+   "local_file": "ccel/calvin__institutes.xml",
+   "edition": "A New Translation by Henry Beveridge, Esq. Edinburgh: Printed for the Calvin Translation Society, 1845 (CCEL transcribes a reprint of this translation; its 1953 introduction by John Murray, d. 1975, is omitted)",
+   "translator": "Henry Beveridge",
+   "editor": null,
+   "pub_year": 1845,
+   "orig_pub_year": 1845,
+   "death_year": 1863,
+   "author_death_year": 1564,
+   "translator_death_year": 1863,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "rights_basis": "author-death",
+   "license_notes": "Translator Henry Beveridge (d. 1863; deaths.json, Wikidata). Earliest dated printing of this translation: Edinburgh, Calvin Translation Society, M.DCCC.XLV (IA institutesofchrbeve01calv, instituteschrist01calvuoft; 92% of our sampled Book I passages). John Murray's introduction (1953 reprint; Murray d. 1975) is omitted. Rights basis: author-death (Calvin d. 1564, Beveridge d. 1863).",
+   "ccel_cohort": "calvin",
+   "bytes": 4979278,
+   "sha256": "d7995178c1fe1723d1124126010e430f12d0444239ad7f9a7c8c818aa9766717",
+   "parser_config": {
+    "skip_div_ids": [
+     "ii.i",
+     "ii.iv",
+     "ii.v",
+     "ii.vi",
+     "ii.vii",
+     "ii.xiii"
+    ]
+   },
+   "rights_evidence": {
+    "translator": "Henry Beveridge",
+    "translator_death_year": 1863,
+    "translator_source": "tools/ccel-pd/deaths.json (Wikidata Q16743446)",
+    "printings": [
+     {
+      "url": "https://archive.org/details/institutesofchrbeve01calv",
+      "title_page": "A NEW TRANSLATION, BY HENRY BEVERIDGE, ESQ. VOLUME FIRST. EDINBURGH: PRINTED FOR THE CALVIN TRANSLATION SOCIETY. M.DCCC.XLV.",
+      "text_sha256": "26b30348aa22a9b89e488094696bba2479bccb861576b0ef27c5b50ffd595471",
+      "same_text_share": 0.92
+     },
+     {
+      "url": "https://archive.org/details/instituteschrist01calvuoft",
+      "title_page": "A NEW TRANSLATION, BY HENRY BEVERIDGE, ESQ. VOLUME FIRST. EDINBURGH: PRINTED FOR THE CALVIN TRANSLATION SOCIETY. M.DCCC.XLV.",
+      "text_sha256": "4c4448e2fe87dba2b512f9313537273536aade1f78782151559e336b40338b95",
+      "same_text_share": 0.92
+     }
+    ],
+    "not_allen": "John Allen's 1813/1816 translation (IA institutesofchr181601calv and others) shares 0-8% of our sampled Book I passages",
+    "omitted": "div ii.i, Introduction by the Rev. John Murray (1898-1975): in copyright, not published"
+   }
+  }
+ ],
+ "held_back": [
+  {
+   "ccel": "calvin/institutio1",
+   "reasons": [
+    "page-image stub: the ThML body holds only an index of print pages (1,796 characters); no text to publish"
+   ]
+  },
+  {
+   "ccel": "calvin/institutio2",
+   "reasons": [
+    "page-image stub: the ThML body holds only an index of print pages (1,915 characters); Latin Tholuck 1834 edition"
+   ]
+  }
+ ]
+}
