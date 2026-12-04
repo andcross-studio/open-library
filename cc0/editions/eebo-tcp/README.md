@@ -7,3 +7,6 @@ records. Adjacent edition metadata identifies the text and its source.
 
 The full normalized records, including the original and corrected display
 fields, are available in the [checksummed EEBO-TCP release](https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-r20261203T135243Z).
+
+[Cohort 2](cohort-2/) adds 3,916 works as four checksummed GitHub Release archives, with the
+source pins and the reason for each selection.

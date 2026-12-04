@@ -1,0 +1,51 @@
+{
+ "collection": "eebo-tcp",
+ "cohort": 2,
+ "works": 3916,
+ "releases": [
+  {
+   "tag": "eebo-tcp-c2p1-r20261204T022243Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-c2p1-r20261204T022243Z",
+   "asset": "open-library-eebo-tcp-c2p1-r20261204T022243Z-reference-cc0-pd.tar.gz",
+   "sha256": "19f4a9cc2a42a7ba1c9701e3bc78fe6986f254b09f145a83c32063f1707c165b",
+   "bytes": 327975599,
+   "works": 979,
+   "first": "tcp-a00033",
+   "last": "tcp-a26888",
+   "bucket": "cc0-pd"
+  },
+  {
+   "tag": "eebo-tcp-c2p2-r20261204T022243Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-c2p2-r20261204T022243Z",
+   "asset": "open-library-eebo-tcp-c2p2-r20261204T022243Z-reference-cc0-pd.tar.gz",
+   "sha256": "daf5d1f2e797255058fa8d75fc77772926850e4c0e80bb21a7ea6729d1a44613",
+   "bytes": 314574226,
+   "works": 979,
+   "first": "tcp-a26892",
+   "last": "tcp-a49262",
+   "bucket": "cc0-pd"
+  },
+  {
+   "tag": "eebo-tcp-c2p3-r20261204T022243Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-c2p3-r20261204T022243Z",
+   "asset": "open-library-eebo-tcp-c2p3-r20261204T022243Z-reference-cc0-pd.tar.gz",
+   "sha256": "6640bd97678244ab824ce2627193a1129f0d78b8ae4037f4a75fd75920619d5c",
+   "bytes": 321003580,
+   "works": 979,
+   "first": "tcp-a49353",
+   "last": "tcp-a80611",
+   "bucket": "cc0-pd"
+  },
+  {
+   "tag": "eebo-tcp-c2p4-r20261204T022243Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/eebo-tcp-c2p4-r20261204T022243Z",
+   "asset": "open-library-eebo-tcp-c2p4-r20261204T022243Z-reference-cc0-pd.tar.gz",
+   "sha256": "ebc905c783d02856d70ad250d012a4721dbdb4ff269e99ed71fb70eee135c3e7",
+   "bytes": 162427272,
+   "works": 979,
+   "first": "tcp-a80622",
+   "last": "tcp-n37435",
+   "bucket": "cc0-pd"
+  }
+ ]
+}
