@@ -8,15 +8,20 @@ The books come from the Christian Open Library catalogue, matched to Internet Ar
 
 ## Rights
 
-Every work is public domain in both jurisdictions we check:
+Every work is public domain in both jurisdictions we check, proven per work (`rights_basis` in the pins):
 
 - **USA:** published in or before 1930;
-- **life + 70 countries:** every author, translator and editor died in or before 1955. An edition printed by 1870 settles
-  this by age. A corporate author (a church, conference or society) is settled by its publication year.
+- **life + 70 countries:** every named author, translator, editor and reviser has a proven death year in or before 1955
+  (`basis: author-death`, with the evidence). A date alone settles nothing.
 
-The check uses the Archive's metadata (date, creator) against the scan's front matter, through the title page. Any
-item whose front matter shows a later year, or names a translator or editor whose death year is not recorded, stays
-out. Our processing (selection, page links, JSON form) is dedicated to the public domain under CC0 1.0.
+Withheld until proven (never released): anonymous or corporate works without a logged identity search (the
+anonymous-works rule), anthologies and hymnals unless every contributor is proven, and any work whose front matter
+through the title page shows a later year or names a translator or editor without a proven death year. "Public domain
+in country X" bases do not count. Our processing (selection, page links, JSON form) is dedicated to the public domain
+under CC0 1.0.
+
+On 2026-12-04 the first six releases (batches 01–06) were recalled when these tests were tightened. The works that pass
+are re-released as batches 07 onward (`releases.json` lists both).
 
 ## Files
 
