@@ -1,0 +1,73 @@
+{
+  "source": {
+    "id": "wesley-ot-notes",
+    "work_id": "wesley-ot-notes",
+    "resource_id": "book:wesley-ot-notes",
+    "title": "Explanatory Notes upon the Old Testament",
+    "author": "John Wesley",
+    "author_short": "Wesley",
+    "age_id": "awakenings",
+    "stream_id": "wesleyan-holiness",
+    "streams": [
+      "wesleyan-holiness",
+      "methodist",
+      "commentary"
+    ],
+    "date_start": 1765,
+    "date_end": 1766,
+    "century": 18,
+    "language": "en",
+    "is_original": true,
+    "format": "thml",
+    "url": "https://www.ccel.org/ccel/wesley/notes.xml",
+    "local_file": "ccel/wesley_notes.xml",
+    "edition": "Explanatory Notes upon the Old Testament (Bristol, 1765–1766)",
+    "translator": null,
+    "editor": null,
+    "orig_pub_year": 1765,
+    "pub_year": 1765,
+    "author_death_year": 1791,
+    "translator_death_year": null,
+    "editor_death_year": null,
+    "death_year": 1791,
+    "license": "Public Domain",
+    "rights": {
+      "basis": "author-death",
+      "evidence": "John Wesley (d. 1791), sole author; Explanatory Notes upon the Old Testament (Bristol: William Pine, 1765–1766); no translator or editor; text: CCEL ThML https://www.ccel.org/ccel/wesley/notes.xml, SHA-256 c4534a8964bb8900256ade116209e2bb114caab6100b098b20bf68b682e3fdce, division ii."
+    },
+    "bytes": 7645294,
+    "sha256": "c4534a8964bb8900256ade116209e2bb114caab6100b098b20bf68b682e3fdce"
+  },
+  "edition_id": "wesley-ot-1765-ccel-en",
+  "scope": "Old Testament division (ii) of the pinned CCEL transcription, Genesis to Malachi",
+  "producer": "theology-books tools/historic-books/split_wesley_ot.py",
+  "release": {
+    "release_id": "r20261204T160215Z",
+    "resource_id": "book:wesley-ot-notes",
+    "version": 1,
+    "content_hash": "4a5c035ebbc1e66c555f32a7edd295a856159ff2e5dbfd152248cef0db652dce"
+  },
+  "chapter_targets": 928,
+  "chapter_gaps": [
+    "2Sam.24"
+  ],
+  "passages": 17080,
+  "paragraphs": 14286,
+  "headings": 2794,
+  "characters": 3929102,
+  "chapter_linked_paragraphs": 14185,
+  "github_release": {
+    "tag": "wesley-notes-ot-r20261204T160215Z",
+    "url": "https://github.com/andcross-studio/open-library/releases/tag/wesley-notes-ot-r20261204T160215Z",
+    "assets": [
+      {
+        "name": "open-library-wesley-notes-ot-r20261204T160215Z-reference-cc0-pd.tar.gz",
+        "sha256": "2f40800aa2b6b5c36c9f9ef27b24604418e90b0328ffe09a7b8d07c681e289af",
+        "bytes": 2281437,
+        "bucket": "cc0-pd"
+      }
+    ],
+    "text_in_archive": "files/wesley-ot-notes/wesley-ot-notes.points.jsonl",
+    "unproofread": true
+  }
+}
