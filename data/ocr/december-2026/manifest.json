@@ -34,12 +34,44 @@
     {
       "work": "jennings-syriac-lexicon-1926",
       "title": "Lexicon to the Syriac New Testament (Peshitta)",
-      "edition": "William Jennings (Oxford: Clarendon Press, 1926)",
+      "edition": "William Jennings, revised by Ulric Gantillon (Oxford: Clarendon Press, 1926)",
       "source_url": "https://archive.org/details/lexicontosyriacn0000jenn",
       "license": "Public Domain",
       "artifact": "jennings-syriac-lexicon-1926.tar.gz",
       "pdf_pages": 252,
-      "pages_with_detected_lines": 248
+      "pages_with_detected_lines": 248,
+      "source_pdf_sha256": "8f816ef06f43d6c14abc1dabe4cb2104b6ed796fdb6e9b1e787e3045c5603d69",
+      "contributors": [
+        {
+          "role": "author",
+          "name": "William Jennings",
+          "died": "1927-02-27"
+        },
+        {
+          "role": "reviser",
+          "name": "Ulric Gantillon (James Ulric Innes Gantillon)",
+          "died": "1934-07-20"
+        }
+      ],
+      "rights_evidence": "jennings-syriac-lexicon-1926.rights.json",
+      "proofread": {
+        "text": "jennings-syriac-lexicon-1926.proofread.jsonl",
+        "corrections": "jennings-syriac-lexicon-1926.corrections.jsonl",
+        "corrections_license": "CC0-1.0",
+        "method": "every printed line of every page read against the 360 dpi scan, with 720 dpi zooms for Syriac vowel points, by a vision model (claude-opus-5-5); diplomatic text, West Syriac vowels on their above code points, printed misprints kept and listed",
+        "pages_with_text": 248,
+        "corrections_by_kind": {
+          "ocr": 7808,
+          "print": 14
+        },
+        "raw_ocr_cer": 0.5843,
+        "lexicon": {
+          "tsv": "../../lexicon/syriac/jennings-1926.tsv",
+          "corrections": "../../lexicon/syriac/jennings-1926.corrections.jsonl",
+          "rows_corrected": 2101,
+          "rows": 2693
+        }
+      }
     },
     {
       "work": "aristides-apology-1891",
