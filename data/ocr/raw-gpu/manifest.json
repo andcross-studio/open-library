@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v04-r20261204T182050Z",
+   "title": "Summa Theologiae, Pars Prima (qq. 1–49) — Editio Leonina, Tomus IV — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v04-r20261204T182050Z",
+   "assets": {
+    "ocr-manifest.json": "f9b6477f71b4a9975a88d9604666b68814dc2cf2c4cf6d4cda88b7150bc997c1",
+    "open-library-raw-ocr-aquinas-st-leonina-v04-r20261204T182050Z-reference-cc0-pd.tar.gz": "96a65b420991ca2fe7a53e5894eee399e625828b88ca26037ac700f6e89ae4b3",
+    "release-manifest.json": "884d346d94a6e4f021b69fd3459a6be31de81c8a80329398057bd79401a21483"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v04",
+     "title": "Summa Theologiae, Pars Prima (qq. 1–49) — Editio Leonina, Tomus IV",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. IV (Rome: Typographia Polyglotta S. C. de Propaganda Fide, 1888; ed. T. M. Zigliara)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui04thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui04thom",
+      "bytes": 50128370,
+      "sha1_ia": "77934e420e403be6b7064f8477a450d33e3697f6"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "875ce375f7290ec6d5b200467f09052eab3d9dd958fe4c5e184ea1d79f4e1860",
+     "pdf_pages": 532,
+     "pages_with_detected_lines": 524
+    }
+   ]
   }
  ]
 }
