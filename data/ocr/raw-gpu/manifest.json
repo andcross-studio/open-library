@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v05-r20261204T184731Z",
+   "title": "Summa Theologiae, Pars Prima (qq. 50–119) — Editio Leonina, Tomus V — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v05-r20261204T184731Z",
+   "assets": {
+    "ocr-manifest.json": "7c967d92989c5c73a99c38e3ac87bfbf2bcf5aa46e0c7dce325e856dd515bbe8",
+    "open-library-raw-ocr-aquinas-st-leonina-v05-r20261204T184731Z-reference-cc0-pd.tar.gz": "c3bf0041770f63b8daca17816956a40ac4c0a0ae87f4a355bc909022952b2c92",
+    "release-manifest.json": "254277fd5ff411db081b6183e57874f5aa581e495d59e278d0b6691be3fadc19"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v05",
+     "title": "Summa Theologiae, Pars Prima (qq. 50–119) — Editio Leonina, Tomus V",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. V (Rome: Typographia Polyglotta, 1889; ed. T. M. Zigliara)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui5thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui5thom/operaomniaiussui5thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui5thom",
+      "bytes": 418902093,
+      "sha1_ia": "2d0df5e84df66626a428abcc7a543f2ee2e0d29f"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "a6378c7fc81d7c99dd2669b5af23f55baf935a113e98d40ef976fa9ec3a771a0",
+     "pdf_pages": 585,
+     "pages_with_detected_lines": 585
+    }
+   ]
   }
  ]
 }
