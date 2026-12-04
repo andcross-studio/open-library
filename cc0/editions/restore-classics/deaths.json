@@ -91,6 +91,36 @@
    "note": "LC authority citation note: '(Robert Scarlett Grignon, 1822-1885, R. S. Grignon was an English clergyman)'; source citation 'page 2 (translated by R.S. Grignon)'",
    "source": "http://id.loc.gov/authorities/names/no2019157047"
   },
+  "hannah whitall smith|editor|1895": {
+   "name": "Hannah Whitall Smith",
+   "role": "editor",
+   "edition_year": 1895,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "death": 1911,
+   "birth": 1832,
+   "method": "wikidata",
+   "qid": "Q537714",
+   "lastrevid": 2567388079,
+   "label": "Hannah Whitall Smith",
+   "description": "American writer (1832–1911)",
+   "source": "https://www.wikidata.org/w/index.php?title=Q537714&oldid=2567388079"
+  },
+  "hannah whitall smith|translator|1895": {
+   "name": "Hannah Whitall Smith",
+   "role": "translator",
+   "edition_year": 1895,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "death": 1911,
+   "birth": 1832,
+   "method": "wikidata",
+   "qid": "Q537714",
+   "lastrevid": 2567388079,
+   "label": "Hannah Whitall Smith",
+   "description": "American writer (1832–1911)",
+   "source": "https://www.wikidata.org/w/index.php?title=Q537714&oldid=2567388079"
+  },
   "hayter lewis|editor|1888": {
    "name": "Hayter Lewis",
    "role": "editor",
