@@ -1,0 +1,1247 @@
+{
+ "wave": "ccel-pd-c3",
+ "description": "CCEL public-domain theology classics not yet held (tools/ccel-pd): Puritans, Reformers, early Methodists, Fathers beyond ANF/NPNF, catechisms and confessions, devotional classics. ThML pinned by SHA-256.",
+ "policy": "Dual-jurisdiction worldwide PD: print edition <= 1930 and every named author/translator/editor died <= 1955; unnamed translations only in editions <= 1925; anything CCEL marks as copyrighted is excluded.",
+ "sources": [
+  {
+   "id": "ccel-beveridge-w-thoughts",
+   "resource_id": "ccel:beveridge-w-thoughts",
+   "work_id": "ccel-beveridge-w-thoughts",
+   "title": "Private Thoughts Upon Religion and a Christian Life; to which is Added the Necessity and Advantage of Frequent Communion. Volume I.",
+   "author": "William Beveridge",
+   "author_short": "Beveridge",
+   "age_id": "reformation",
+   "stream_id": "anglican",
+   "streams": [
+    "anglican"
+   ],
+   "category_lane": "puritan",
+   "date_start": 1708,
+   "date_end": 1834,
+   "century": 18,
+   "language": "en",
+   "is_original": true,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/beveridge_w/thoughts.xml",
+   "local_file": "ccel/beveridge_w__thoughts.xml",
+   "edition": "London: John Hatchard and Son (1834)",
+   "translator": null,
+   "editor": "R. CATTERMOLE",
+   "pub_year": 1834,
+   "orig_pub_year": 1834,
+   "death_year": 1858,
+   "author_death_year": 1708,
+   "translator_death_year": null,
+   "editor_death_year": 1858,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1834; William Beveridge d. 1708. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: editor R. CATTERMOLE d. 1858 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 638828,
+   "sha256": "967395128e4b172dfc79b5e41bd5cc05f9b83dddccd7b60ac3642c00c4923113"
+  },
+  {
+   "id": "ccel-murray-deeper",
+   "resource_id": "ccel:murray-deeper",
+   "work_id": "ccel-murray-deeper",
+   "title": "Deeper Christian Life",
+   "author": "Andrew Murray",
+   "author_short": "Murray",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "devotional",
+   "date_start": 1895,
+   "date_end": 1895,
+   "century": 19,
+   "language": "en",
+   "is_original": true,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/murray/deeper.xml",
+   "local_file": "ccel/murray__deeper.xml",
+   "edition": "Fleming H. Revell, 1895",
+   "translator": null,
+   "editor": null,
+   "pub_year": 1895,
+   "orig_pub_year": 1895,
+   "death_year": 1917,
+   "author_death_year": 1917,
+   "translator_death_year": null,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1895; Andrew Murray d. 1917 (death years from tools/ccel-pd/deaths.json). Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955.",
+   "ccel_cohort": "c3",
+   "bytes": 144125,
+   "sha256": "4029d44c9d78db4977dc0b4c92b08884cc3aa0062445c3767b9a8772e47b6521"
+  },
+  {
+   "id": "ccel-murray-waiting",
+   "resource_id": "ccel:murray-waiting",
+   "work_id": "ccel-murray-waiting",
+   "title": "Waiting On God!",
+   "author": "Andrew Murray",
+   "author_short": "Murray",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "devotional",
+   "date_start": 1894,
+   "date_end": 1894,
+   "century": 19,
+   "language": "en",
+   "is_original": true,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/murray/waiting.xml",
+   "local_file": "ccel/murray__waiting.xml",
+   "edition": "New York: Fleming H. Revell, 1894",
+   "translator": null,
+   "editor": null,
+   "pub_year": 1894,
+   "orig_pub_year": 1894,
+   "death_year": 1917,
+   "author_death_year": 1917,
+   "translator_death_year": null,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1894; Andrew Murray d. 1917 (death years from tools/ccel-pd/deaths.json). Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955.",
+   "ccel_cohort": "c3",
+   "bytes": 243444,
+   "sha256": "5a8dfb834cad410ee3b832ddd88d6f1535b2a22286b3ed2a2c29a37ff868ff39"
+  },
+  {
+   "id": "ccel-tolstoy-sergius",
+   "resource_id": "ccel:tolstoy-sergius",
+   "work_id": "ccel-tolstoy-sergius",
+   "title": "Father Sergius",
+   "author": "Lev Nikolayevich Tolstoy",
+   "author_short": "Tolstoy",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1898,
+   "date_end": 1898,
+   "century": 19,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/tolstoy/sergius.xml",
+   "local_file": "ccel/tolstoy__sergius.xml",
+   "edition": "Title page imprint dated 1898",
+   "translator": "Louise Maude; Aylmer Maude",
+   "editor": null,
+   "pub_year": 1898,
+   "orig_pub_year": 1898,
+   "death_year": 1939,
+   "author_death_year": 1910,
+   "translator_death_year": 1939,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1898; Lev Nikolayevich Tolstoy d. 1910. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator Louise Maude d. 1939; translator Aylmer Maude d. 1938 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 120342,
+   "sha256": "e3a75f17bc9e604c322aadd1f14f9b03de1525ffd343643649ec09ef570761ff"
+  },
+  {
+   "id": "ccel-luther-smalcald",
+   "resource_id": "ccel:luther-smalcald",
+   "work_id": "ccel-luther-smalcald",
+   "title": "Smalcald Articles",
+   "author": "Martin Luther",
+   "author_short": "Luther",
+   "age_id": "reformation",
+   "stream_id": "lutheran",
+   "streams": [
+    "lutheran"
+   ],
+   "category_lane": "reformer",
+   "date_start": 1546,
+   "date_end": 1921,
+   "century": 16,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/luther/smalcald.xml",
+   "local_file": "ccel/luther__smalcald.xml",
+   "edition": "St. Louis: Concordia Publishing House, 1921",
+   "translator": "F. Bente; W. H. T. Dau",
+   "editor": null,
+   "pub_year": 1921,
+   "orig_pub_year": 1921,
+   "death_year": 1944,
+   "author_death_year": 1546,
+   "translator_death_year": 1944,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1921; Martin Luther d. 1546. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator F. Bente d. 1930; translator W. H. T. Dau d. 1944 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 99864,
+   "sha256": "7abe80b607c6095adf7427123671de206e1cf6b50afd9c966b942380ccc65270"
+  },
+  {
+   "id": "ccel-murray-lords-table",
+   "resource_id": "ccel:murray-lords-table",
+   "work_id": "ccel-murray-lords-table",
+   "title": "Lord's Table",
+   "author": "Andrew Murray",
+   "author_short": "Murray",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "devotional",
+   "date_start": 1897,
+   "date_end": 1897,
+   "century": 19,
+   "language": "en",
+   "is_original": true,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/murray/lords_table.xml",
+   "local_file": "ccel/murray__lords_table.xml",
+   "edition": "Title page imprint dated 1897",
+   "translator": null,
+   "editor": null,
+   "pub_year": 1897,
+   "orig_pub_year": 1897,
+   "death_year": 1917,
+   "author_death_year": 1917,
+   "translator_death_year": null,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1897; Andrew Murray d. 1917 (death years from tools/ccel-pd/deaths.json). Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955.",
+   "ccel_cohort": "c3",
+   "bytes": 143256,
+   "sha256": "847c80e1a48969b647e92d5ea848f04b6f6bbe03c2081117d1fff02b2473e047"
+  },
+  {
+   "id": "ccel-therese-poems",
+   "resource_id": "ccel:therese-poems",
+   "work_id": "ccel-therese-poems",
+   "title": "Poems of St. Teresa, Carmelite of Lisieux, known as the 'Little Flower of Jesus'",
+   "author": "St. Therese of Lisieux",
+   "author_short": "Therese",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "devotional",
+   "date_start": 1897,
+   "date_end": 1907,
+   "century": 19,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/therese/poems.xml",
+   "local_file": "ccel/therese__poems.xml",
+   "edition": "Title page imprint dated 1907",
+   "translator": "S.L. EMERY",
+   "editor": null,
+   "pub_year": 1907,
+   "orig_pub_year": 1907,
+   "death_year": 1912,
+   "author_death_year": 1897,
+   "translator_death_year": 1912,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1907; St. Therese of Lisieux d. 1897. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator S.L. EMERY d. 1912 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 355923,
+   "sha256": "7079ee6c9aa9450b47401d203ce01d28e2a6b7d81b840756adbfca22ebbdfacf"
+  },
+  {
+   "id": "ccel-suso-susolife",
+   "resource_id": "ccel:suso-susolife",
+   "work_id": "ccel-suso-susolife",
+   "title": "Life of Blessed Henry Suso by Himself.",
+   "author": "Heinrich Seuse (or Henry Suso)",
+   "author_short": "Seuse",
+   "age_id": "dark-ages",
+   "stream_id": "catholic",
+   "streams": [
+    "catholic"
+   ],
+   "category_lane": "devotional",
+   "date_start": 1366,
+   "date_end": 1865,
+   "century": 14,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/suso/susolife.xml",
+   "local_file": "ccel/suso__susolife.xml",
+   "edition": "London: Burns, Lambert, and Oates (1865)",
+   "translator": "THOMAS FRANCIS KNOX",
+   "editor": null,
+   "pub_year": 1865,
+   "orig_pub_year": 1865,
+   "death_year": 1882,
+   "author_death_year": 1366,
+   "translator_death_year": 1882,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1865; Heinrich Seuse (or Henry Suso) d. 1366. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator THOMAS FRANCIS KNOX d. 1882 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 475872,
+   "sha256": "dba92c1bfba569c87af2fae2dce78d77ddb0bf2e87def3feb70716e12e0f7bb7"
+  },
+  {
+   "id": "ccel-harnack-monasticism",
+   "resource_id": "ccel:harnack-monasticism",
+   "work_id": "ccel-harnack-monasticism",
+   "title": "Monasticism: Its Ideals and History and The Confessions of St Augustine",
+   "author": "Adolf Harnack",
+   "author_short": "Harnack",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1911,
+   "date_end": 1911,
+   "century": 20,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/harnack/monasticism.xml",
+   "local_file": "ccel/harnack__monasticism.xml",
+   "edition": "Originally published by Williams and Norgate in 1911",
+   "translator": "E. E. KELLETT",
+   "editor": null,
+   "pub_year": 1911,
+   "orig_pub_year": 1911,
+   "death_year": 1950,
+   "author_death_year": 1930,
+   "translator_death_year": 1950,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1911; Adolf Harnack d. 1930. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator E. E. KELLETT d. 1950 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 186039,
+   "sha256": "6cb4c16531a14940176f8ebe84c40aa562a2e2f5e250307cb97ab06f781ad43e"
+  },
+  {
+   "id": "ccel-luckock-h-studies",
+   "resource_id": "ccel:luckock-h-studies",
+   "work_id": "ccel-luckock-h-studies",
+   "title": "Studies in the Book of Common Prayer",
+   "author": "H M Luckock",
+   "author_short": "Luckock",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1900,
+   "date_end": 1900,
+   "century": 19,
+   "language": "en",
+   "is_original": true,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/luckock_h/studies.xml",
+   "local_file": "ccel/luckock_h__studies.xml",
+   "edition": "Longmans, Green, and Co., 1900",
+   "translator": null,
+   "editor": null,
+   "pub_year": 1900,
+   "orig_pub_year": 1900,
+   "death_year": 1909,
+   "author_death_year": 1909,
+   "translator_death_year": null,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1900; H M Luckock d. 1909 (death years from tools/ccel-pd/deaths.json). Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955.",
+   "ccel_cohort": "c3",
+   "bytes": 751042,
+   "sha256": "730c3d6b9b2d38490650ccf24e308fac540b48857165485bfb25398cbe2094f5"
+  },
+  {
+   "id": "ccel-neander-a-expo-1john",
+   "resource_id": "ccel:neander-a-expo-1john",
+   "work_id": "ccel-neander-a-expo-1john",
+   "title": "Scriptural Expositions of Dr. Augustus Neander: III. The First Epistle of John, Practically Explained.",
+   "author": "Augustus Neander",
+   "author_short": "Neander",
+   "age_id": "awakenings",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1850,
+   "date_end": 1870,
+   "century": 19,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/neander_a/expo_1john.xml",
+   "local_file": "ccel/neander_a__expo_1john.xml",
+   "edition": "New York: Harper & Brothers, Publishers (1870)",
+   "translator": "MRS. H. C. CONANT",
+   "editor": null,
+   "pub_year": 1870,
+   "orig_pub_year": 1870,
+   "death_year": 1865,
+   "author_death_year": 1850,
+   "translator_death_year": 1865,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1870; Augustus Neander d. 1850. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator MRS. H. C. CONANT d. 1865 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 457603,
+   "sha256": "6ee859bed658af5a9150667cd39643b5922c42ad7894370a7fc93490fad6124a"
+  },
+  {
+   "id": "ccel-neander-a-expo-james",
+   "resource_id": "ccel:neander-a-expo-james",
+   "work_id": "ccel-neander-a-expo-james",
+   "title": "Scriptural Expositions of Dr. Augustus Neander: II. The Epistle of James, Practically Explained.",
+   "author": "Augustus Neander",
+   "author_short": "Neander",
+   "age_id": "awakenings",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1850,
+   "date_end": 1853,
+   "century": 19,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/neander_a/expo_james.xml",
+   "local_file": "ccel/neander_a__expo_james.xml",
+   "edition": "New York: Lewis Colby and Company (1853)",
+   "translator": "MRS. H. C. CONANT",
+   "editor": null,
+   "pub_year": 1853,
+   "orig_pub_year": 1853,
+   "death_year": 1865,
+   "author_death_year": 1850,
+   "translator_death_year": 1865,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1853; Augustus Neander d. 1850. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator MRS. H. C. CONANT d. 1865 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 167946,
+   "sha256": "161c1e55b28797d26bd552e97d6531206664bfdc567bc546203cad13ee0238c1"
+  },
+  {
+   "id": "ccel-neander-a-expo-phil",
+   "resource_id": "ccel:neander-a-expo-phil",
+   "work_id": "ccel-neander-a-expo-phil",
+   "title": "Scriptural Expositions of Dr. Augustus Neander: I. The Epistle of Paul to the Philippians, Practically Explained.",
+   "author": "Augustus Neander",
+   "author_short": "Neander",
+   "age_id": "awakenings",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1850,
+   "date_end": 1853,
+   "century": 19,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/neander_a/expo_phil.xml",
+   "local_file": "ccel/neander_a__expo_phil.xml",
+   "edition": "New York: Lewis Colby and Company (1853)",
+   "translator": "MRS. H. C. CONANT",
+   "editor": null,
+   "pub_year": 1853,
+   "orig_pub_year": 1853,
+   "death_year": 1865,
+   "author_death_year": 1850,
+   "translator_death_year": 1865,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1853; Augustus Neander d. 1850. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator MRS. H. C. CONANT d. 1865 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 197756,
+   "sha256": "9bd4ed3bc5ee47c4d360eb71120e25144508fa85ad47bbb1a09f62e248b90f31"
+  },
+  {
+   "id": "ccel-roberts-bh-holiness",
+   "resource_id": "ccel:roberts-bh-holiness",
+   "work_id": "ccel-roberts-bh-holiness",
+   "title": "Holiness Teachings - The Life And Work of B. T. Roberts",
+   "author": "Benson H. Roberts",
+   "author_short": "Roberts",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1893,
+   "date_end": 1893,
+   "century": 19,
+   "language": "en",
+   "is_original": true,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/roberts_bh/holiness.xml",
+   "local_file": "ccel/roberts_bh__holiness.xml",
+   "edition": "Title page imprint dated 1893",
+   "translator": null,
+   "editor": null,
+   "pub_year": 1893,
+   "orig_pub_year": 1893,
+   "death_year": 1930,
+   "author_death_year": 1930,
+   "translator_death_year": null,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1893; Benson H. Roberts d. 1930 (death years from tools/ccel-pd/deaths.json). Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955.",
+   "ccel_cohort": "c3",
+   "bytes": 442716,
+   "sha256": "af1b710661c370f695d1d451ccbe721ee32d177da2b88085bc8ddcad03fa1bdb"
+  },
+  {
+   "id": "ccel-schmiedel-paul-johannine-writings",
+   "resource_id": "ccel:schmiedel-paul-johannine-writings",
+   "work_id": "ccel-schmiedel-paul-johannine-writings",
+   "title": "Johannine Writings",
+   "author": "Paul W. Schmiedel",
+   "author_short": "Schmiedel",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1908,
+   "date_end": 1908,
+   "century": 20,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/schmiedel_paul/johannine_writings.xml",
+   "local_file": "ccel/schmiedel_paul__johannine_writings.xml",
+   "edition": "London: Adam and Charles Black (1908)",
+   "translator": "MAURICE A. CANNEY",
+   "editor": null,
+   "pub_year": 1908,
+   "orig_pub_year": 1908,
+   "death_year": 1942,
+   "author_death_year": 1935,
+   "translator_death_year": 1942,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1908; Paul W. Schmiedel d. 1935. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Title page names: translator MAURICE A. CANNEY d. 1942 (death years from tools/ccel-pd/deaths.json).",
+   "ccel_cohort": "c3",
+   "bytes": 777601,
+   "sha256": "6af51f9098e7d6a2e9eeacee5ae5203b9fe3b3d11f175f7a0752aebb66203f8f"
+  },
+  {
+   "id": "ccel-tischendorf-origins",
+   "resource_id": "ccel:tischendorf-origins",
+   "work_id": "ccel-tischendorf-origins",
+   "title": "Origin of the Four Gospels",
+   "author": "Constantin von Tischendorf",
+   "author_short": "Tischendorf",
+   "age_id": "pentecostal",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "other",
+   "date_start": 1867,
+   "date_end": 1867,
+   "century": 19,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/tischendorf/origins.xml",
+   "local_file": "ccel/tischendorf__origins.xml",
+   "edition": "Print edition dated 1867",
+   "translator": "William L. Gage",
+   "editor": null,
+   "pub_year": 1867,
+   "orig_pub_year": 1867,
+   "death_year": 1889,
+   "author_death_year": 1874,
+   "translator_death_year": 1889,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "license_notes": "CCEL DC.Rights: not stated. Print edition dated 1867; Constantin von Tischendorf d. 1874; William L. Gage d. 1889 (death years from tools/ccel-pd/deaths.json). Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955.",
+   "ccel_cohort": "c3",
+   "bytes": 427812,
+   "sha256": "593134da369c35661855104e7130f0d0acc18379a7bc4f816b5400aa85049f8c"
+  }
+ ],
+ "held_back": [
+  {
+   "ccel": "luther/translating",
+   "reasons": [
+    "pending by review: modern English translation by Gary Mann (open-library review 2026-12-04)"
+   ]
+  },
+  {
+   "ccel": "decaussade/abandonment",
+   "reasons": [
+    "pending by review: translator E. J. Strickland, death year unproven (open-library review 2026-12-04)"
+   ]
+  },
+  {
+   "ccel": "bible/asv",
+   "reasons": [
+    "ccel-bible-asv: missing translator/editor death_year (must be <= 1955 unless original text or verified anonymous translation published <= 1925)"
+   ]
+  },
+  {
+   "ccel": "bible/douayr",
+   "reasons": [
+    "ccel-bible-douayr: missing translator/editor death_year (must be <= 1955 unless original text or verified anonymous translation published <= 1925)"
+   ]
+  },
+  {
+   "ccel": "otto/ideaholy",
+   "reasons": [
+    "pending by review: translator John W. Harvey died 1967 (open-library review 2026-12-04)"
+   ]
+  },
+  {
+   "ccel": "palgrave/sacredsong",
+   "reasons": [
+    "pending by review: anthology: every contributor's death year must be proven (RIGHTS RECALL 2026-12-04)"
+   ]
+  },
+  {
+   "ccel": "arndt/true",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: A. W. Boehm; translation: translator A. W. Boehm has no proven death year"
+   ]
+  },
+  {
+   "ccel": "bunyan/badman",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: T. Lewys"
+   ]
+  },
+  {
+   "ccel": "grotius/truth",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: JOHN CLARKE; translation: translator JOHN CLARKE has no proven death year"
+   ]
+  },
+  {
+   "ccel": "luther/sermons",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator; editor/reviser Shane Rosenthal has no proven death year"
+   ]
+  },
+  {
+   "ccel": "luther/stpeter_stjude",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: TRANSLATED)"
+   ]
+  },
+  {
+   "ccel": "anselm/meditations",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: M. R. WITH A PREFACE BY HIS GRACE THE ARCHBISHOP OF WESTMINS; translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "bernard/st_malachy",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: TRANSLATIONS)"
+   ]
+  },
+  {
+   "ccel": "ignatius/autobiography",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: Father Hannibal Codretto; translation with no identified translator; editor/reviser J. F. X. O'CONOR has no proven death year"
+   ]
+  },
+  {
+   "ccel": "desales/love",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1997]"
+   ]
+  },
+  {
+   "ccel": "teresa/life",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: David Lewis Third Edition Enlarged With Additional Notes and; translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "andrewes/devotions1",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "therese/autobio",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [2005]"
+   ]
+  },
+  {
+   "ccel": "fenelon/progress",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1997]; translation with no identified translator (cue: FROM THE FRENCH); editor/reviser JAMES W. METCALF has no proven death year"
+   ]
+  },
+  {
+   "ccel": "kempis/founders",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: J. P. ARTHUR LONDON KEGAN PAUL; translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "murray/working",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [2000]"
+   ]
+  },
+  {
+   "ccel": "bangs/history4",
+   "reasons": [
+    "LicensingError: ccel-bangs-history4 block ii.ii.vi-p15: contamination detected: ('deny/therese-taylor', 'John Clarke (T. N. Taylor (d. 1963) & modern Thérèse translations/editions are copyrighted in EU/UK)')"
+   ]
+  },
+  {
+   "ccel": "bavinck/revelation",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "chadwick/mark",
+   "reasons": [
+    "PermissionError: rights pending: text cites 2 modern copyrighted Bible version(s) by siglum"
+   ]
+  },
+  {
+   "ccel": "chesterton/divorce",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: virtus. Now about fighting"
+   ]
+  },
+  {
+   "ccel": "chesterton/longbow",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1993]"
+   ]
+  },
+  {
+   "ccel": "denney/christ_death",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1962]"
+   ]
+  },
+  {
+   "ccel": "farrar/expositordan",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: Merx"
+   ]
+  },
+  {
+   "ccel": "jowett/calvary",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1969]"
+   ]
+  },
+  {
+   "ccel": "kuyper/holy_spirit",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1946]; translation: translator REVEREND HENRI DE VRIES has no proven death year"
+   ]
+  },
+  {
+   "ccel": "kuyper/lecture",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "kuyper/near",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "macdonald/elginbrod",
+   "reasons": [
+    "PermissionError: rights pending: editor/reviser John Bechard has no proven death year"
+   ]
+  },
+  {
+   "ccel": "mcgarvey/acts",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1997, 1998, 2003]"
+   ]
+  },
+  {
+   "ccel": "schaff/dictionarybible",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: Kev. W. Urwick"
+   ]
+  },
+  {
+   "ccel": "schaff/person",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: F. Meyeringh . It is the third part of a larger work of the "
+   ]
+  },
+  {
+   "ccel": "schmid/theology",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1961]"
+   ]
+  },
+  {
+   "ccel": "strong/theology2",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/strong__theology2.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "strong/theology3",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/strong__theology3.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "westcott/epistlehebrews",
+   "reasons": [
+    "PermissionError: rights pending: editor/reviser later hands has no proven death year"
+   ]
+  },
+  {
+   "ccel": "willison/testimony",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1983]"
+   ]
+  },
+  {
+   "ccel": "pascal/memorial",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: translation)"
+   ]
+  },
+  {
+   "ccel": "blois/mirror",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "blois/oratory",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: TRANSLATED)"
+   ]
+  },
+  {
+   "ccel": "blois/spiritual",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator; editor/reviser JOHN EDWARD BOWDEN PRIEST OF has no proven death year"
+   ]
+  },
+  {
+   "ccel": "bullinger/apocalypse",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "calvin/institutio1",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "calvin/institutio2",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "erasmus/against_war",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "benson/psalmody",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: Merelet at our request; translation: translator Merelet at our request has no proven death year; editor/reviser minister has no proven death year"
+   ]
+  },
+  {
+   "ccel": "gregory/life_rule",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: translation)"
+   ]
+  },
+  {
+   "ccel": "bernard/letters",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: Dr. Eales; translation: translator of S. Bernard's works has no proven death year; editor/reviser SAMUEL J. EALES has no proven death year"
+   ]
+  },
+  {
+   "ccel": "cassian/conferences",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: Translation)"
+   ]
+  },
+  {
+   "ccel": "harnack/creed",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: TRANSLATION); editor/reviser THOMAS BAILEY SAUNDERS Wipf has no proven death year"
+   ]
+  },
+  {
+   "ccel": "gardner/cell",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1966]"
+   ]
+  },
+  {
+   "ccel": "browne/religio",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: translated into)"
+   ]
+  },
+  {
+   "ccel": "emmerich/passion",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [2004]"
+   ]
+  },
+  {
+   "ccel": "hilton/treatise",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1995]; translation with no identified translator; editor/reviser Harry Plantinga has no proven death year"
+   ]
+  },
+  {
+   "ccel": "catherine_g/life",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: TRANSLATED)"
+   ]
+  },
+  {
+   "ccel": "barclay/quakers",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: TRANSLATED INTO)"
+   ]
+  },
+  {
+   "ccel": "eckhart/mystische",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "julian/comfort",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "spurgeon/sermons56",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1949, 1963]"
+   ]
+  },
+  {
+   "ccel": "spurgeon/sermons57",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1959]"
+   ]
+  },
+  {
+   "ccel": "tauler/following",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: Susanna Winkworth; translation with no identified translator (cue: translation)"
+   ]
+  },
+  {
+   "ccel": "tauler/meditations",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: A SECULAR PRIEST; translation: translator A SECULAR PRIEST has no proven death year"
+   ]
+  },
+  {
+   "ccel": "winkworth/tauler",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: Translated from)"
+   ]
+  },
+  {
+   "ccel": "tischendorf/gospels",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: RELIGIOUS TRACT SOCIETY IN LONDON; translation: translator RELIGIOUS TRACT SOCIETY IN LONDON has no proven death year"
+   ]
+  },
+  {
+   "ccel": "alexander_w/expositorjohnepistles",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: S. Hieron. Lib. de Vir. Illust."
+   ]
+  },
+  {
+   "ccel": "anonymous/confutatio",
+   "reasons": [
+    "PermissionError: rights pending: editor/reviser J. M. Reu has no proven death year"
+   ]
+  },
+  {
+   "ccel": "bartleman/dew",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/bartleman__dew.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "bartleman/los",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/bartleman__los.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "bartleman/mission",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/bartleman__mission.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "bartleman/plow",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/bartleman__plow.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "bartleman/story",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/bartleman__story.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "bartleman/world",
+   "reasons": [
+    "ValueError: CCEL ThML file build/ccel-sources/ccel/bartleman__world.xml is a page-image-only stub with zero text paragraphs"
+   ]
+  },
+  {
+   "ccel": "burgon/inspiration",
+   "reasons": [
+    "LicensingError: ccel-burgon-inspiration block v.ii-p1: contamination detected: ('deny/banner-of-truth', 'banner of Truth (Banner of Truth paperbacks/modernizations are forbidden)')"
+   ]
+  },
+  {
+   "ccel": "conybeare/lxxgrammar",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [2004]"
+   ]
+  },
+  {
+   "ccel": "dickinson/musicchurch",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1969]; front matter names a translator without a proven death year: Tirard. In spite of the simplicity and frequent coarseness o"
+   ]
+  },
+  {
+   "ccel": "edmundson/church",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [2000]"
+   ]
+  },
+  {
+   "ccel": "gerson/snares",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: BETA. London; translation: translator BETA has no proven death year"
+   ]
+  },
+  {
+   "ccel": "harnack/gospel",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: G. M. CRAIK AND EDITED BY MAURICE A. CANNEY; translation: translator G. M. CRAIK has no proven death year"
+   ]
+  },
+  {
+   "ccel": "harnack/ignatius",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "harnack/origin_nt",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: J. R. WILKINSON; translation: translator J. R. WILKINSON has no proven death year"
+   ]
+  },
+  {
+   "ccel": "harnack/sokrates",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "jowett_b/faith",
+   "reasons": [
+    "PermissionError: rights pending: editor/reviser VERY REV has no proven death year"
+   ]
+  },
+  {
+   "ccel": "maimonides/guide",
+   "reasons": [
+    "PermissionError: rights pending: translation: translator M. FRIEDLÄNDER has no proven death year"
+   ]
+  },
+  {
+   "ccel": "neander_a/life",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: TRANSLATED FROM)"
+   ]
+  },
+  {
+   "ccel": "neander_a/light",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: FROM THE GERMAN OF)"
+   ]
+  },
+  {
+   "ccel": "pressense/early",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: ANNIE HARWOOD. THE APOSTOLIC ERA NEW YORK; translation: translator ANNIE HARWOOD has no proven death year"
+   ]
+  },
+  {
+   "ccel": "quadrupani/light",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: Translated from); editor/reviser MOST REV. P. J. RYAN has no proven death year"
+   ]
+  },
+  {
+   "ccel": "renan/antichrist",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "renan/apostles",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "renan/gospels",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "renan/hadrian_pius",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "renan/lifeofjesus",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "renan/marcus",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "renan/saintpaul",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator"
+   ]
+  },
+  {
+   "ccel": "schleiermach/religion",
+   "reasons": [
+    "LicensingError: ccel-schleiermach-religion block ii.ii-p1: contamination detected: ('deny/barth-bavinck-en', 'Karl Barth (Karl Barth (d. 1968) and modern Bavinck English translations are copyrighted)')"
+   ]
+  },
+  {
+   "ccel": "schleiermach/sermons",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: MARY F. WILSON. NEW YORK; translation: translator MARY F. WILSON. NEW YORK has no proven death year"
+   ]
+  },
+  {
+   "ccel": "temple_f/essays",
+   "reasons": [
+    "LicensingError: ccel-temple-f-essays block iv-p104: contamination detected: ('deny/banner-of-truth', 'banner of truth (Banner of Truth paperbacks/modernizations are forbidden)')"
+   ]
+  },
+  {
+   "ccel": "tolstoy/family",
+   "reasons": [
+    "PermissionError: rights pending: translation: translator Louise Maude has no proven death year; translation: translator Aylmer Maude has no proven death year"
+   ]
+  },
+  {
+   "ccel": "ullmann/sinlessness",
+   "reasons": [
+    "PermissionError: rights pending: translation with no identified translator (cue: Translated)"
+   ]
+  },
+  {
+   "ccel": "wernle_paul/beginnings01",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: G. A. BIENEMANN; translation: translator G. A. BIENEMANN has no proven death year"
+   ]
+  },
+  {
+   "ccel": "wernle_paul/beginnings02",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: G. A. BIENEMANN; translation: translator G. A. BIENEMANN has no proven death year"
+   ]
+  },
+  {
+   "ccel": "white/acts",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1994]"
+   ]
+  },
+  {
+   "ccel": "white/controversy",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1994]"
+   ]
+  },
+  {
+   "ccel": "white/desire",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1994]"
+   ]
+  },
+  {
+   "ccel": "white/prophets",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1994]"
+   ]
+  },
+  {
+   "ccel": "white/steps",
+   "reasons": [
+    "PermissionError: rights pending: front matter names year(s) after 1930: [1994]"
+   ]
+  },
+  {
+   "ccel": "wuttke/ethics1",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: JOHN P. LACROIX. VOLUME I.; translation: translator JOHN P. LACROIX has no proven death year"
+   ]
+  },
+  {
+   "ccel": "wuttke/ethics2",
+   "reasons": [
+    "PermissionError: rights pending: front matter names a translator without a proven death year: JOHN P. LACROIX. VOLUME II.; translation: translator JOHN P. LACROIX has no proven death year; editor/reviser DR. W. F. WARREN. OF has no proven death year"
+   ]
+  }
+ ]
+}
