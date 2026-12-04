@@ -1,0 +1,39 @@
+# The house lexicon of archaic forms in hymn texts (content contract §22.3, lines[].pron). CC0-1.0.
+# One row per form: the form as printed (lowercase, straight apostrophe), its IPA (General American; empty where the
+# spoken form is enough), the spoken form a speech engine says right, and a note. Rows starting with "*" are rules:
+#   *'d   a contracted past tense: the stem + "ed", unsounded (sav'd -> saved); spoken only
+#   *èd   a sounded -ed, marked by the accent in print (belovèd): the stem + "-ed" as its own syllable
+# Matching is case-insensitive, on whole words; curly apostrophes count as straight ones.
+form	ipa	spoken	note
+o'er	ɔɹ	ore	over
+e'er	ɛɹ	air	ever
+ne'er	nɛɹ	nair	never
+e'en	in	een	even
+'tis	tɪz	tiz	it is
+'twas	twʌz	twuz	it was
+'twill	twɪl	twill	it will
+'twere	twɝ	twur	it were
+heav'n	ˈhɛvən	heaven
+heav'nly	ˈhɛvənli	heavenly
+ev'ry	ˈɛvɹi	every
+ev'n	ˈivən	even
+pow'r	ˈpaʊɚ	power
+pow'rs	ˈpaʊɚz	powers
+pow'rful	ˈpaʊɚfəl	powerful
+flow'r	ˈflaʊɚ	flower
+flow'rs	ˈflaʊɚz	flowers
+tow'r	ˈtaʊɚ	tower
+show'r	ˈʃaʊɚ	shower
+show'rs	ˈʃaʊɚz	showers
+giv'n	ˈɡɪvən	given
+forgiv'n	fɚˈɡɪvən	forgiven
+driv'n	ˈdɹɪvən	driven
+ris'n	ˈɹɪzən	risen
+pray'r	pɹɛɹ	prayer
+pray'rs	pɹɛɹz	prayers
+th'	ð	the	before a vowel: th'eternal
+blest	blɛst	blest	the adjective (blessed, one syllable)
+belovèd	bɪˈlʌvɪd	be-love-ed	sounded -ed
+blessèd	ˈblɛsɪd	bless-ed	sounded -ed
+*'d		{stem}ed	contracted past tense, unsounded
+*èd		{stem}-ed	sounded -ed
