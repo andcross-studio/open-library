@@ -1,6 +1,6 @@
 # CCEL public-domain classics
 
-Public-domain Christian classics from the [Christian Classics Ethereal Library](https://ccel.org/) (CCEL), normalized to `andcross-book/1`: 296 works. The texts are published as release archives; git holds the pins, the death-year table and the rights evidence.
+Public-domain Christian classics from the [Christian Classics Ethereal Library](https://ccel.org/) (CCEL), normalized to `andcross-book/1`: 297 works. The texts are published as release archives; git holds the pins, the death-year table and the rights evidence.
 
 | Cohort | Works | Release | Archive SHA-256 |
 |---|---:|---|---|
@@ -9,6 +9,7 @@ Public-domain Christian classics from the [Christian Classics Ethereal Library](
 | 3 | 16 | [ccel-pd-c3-r20261204T063247Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-c3-r20261204T063247Z) | `f6f2739ac1008763e63ffe507965bb415829c7958cd404628a76b444f08eb1c3` |
 | reinstated (anonymous ruling) | 7 | [ccel-pd-r1-r20261204T092300Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r1-r20261204T092300Z) | `c68734271f5ef3899c51b76341802eadf07e3f529af486aead7b8df87eb092cf` |
 | reinstated (printed ≤ 1870) | 5 | [ccel-pd-r2-r20261204T115004Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r2-r20261204T115004Z) | `566cc9fb146d8fc86a40ff954d1548cf2be8f2ac7db10b5663cec9cac91f23c3` |
+| reinstated (printed ≤ 1870, corrected) | 1 | [ccel-pd-r3-r20261204T120241Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r3-r20261204T120241Z) | `2d1b5588b31bdd89aa296f1eae9bde43aa01ede8859bed18c60520078b162f89` |
 
 These releases supersede two earlier sets, both deleted with their tags:
 - `ccel-pd-c1-r20261204T022819Z`, recalled after a rights recheck of translations and editors;
@@ -17,7 +18,8 @@ These releases supersede two earlier sets, both deleted with their tags:
 **Files**
 - The `sources_ccel_pd.*.json` files pin every source ThML file by URL, SHA-256 and bytes. Each entry carries its print edition, its translators and editors, and its `rights_basis`. Each file also lists its held-back works with their reasons.
 - [`deaths.json`](deaths.json) (CC0) gives death years from Wikidata (pinned by QID and entity revision) and Library of Congress name authorities (pinned by URI).
-- [`anon_evidence.json`](anon_evidence.json) (CC0) logs, for each translation that had no named translator, the identity search and the ≤ 1870 printing check, with the reviewed decision.
+- [`corrections.jsonl`](corrections.jsonl) (CC0) holds recorded corrections. Each is an exact-match op with its rule, the reader's note and the reason, and the record keeps its original text. So far there is one: a CCEL transcriber's note removed from Teresa's *Life*.
+- [`anon_evidence.json`](anon_evidence.json) (CC0) logs, for each translation that had no named translator, the identity search and the ≤ 1870 printing check, with the reviewed decision; parked works carry their blocker.
 
 **Rights.** CCEL's own rights field is never evidence. Each work clears on one of three bases:
 - `author-death`: the print edition is dated 1930 or earlier, and every named author, translator, editor and reviser died in 1955 or earlier;

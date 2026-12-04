@@ -601,6 +601,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1872 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "barclay/quakers": {
@@ -1076,6 +1081,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1920 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "blois/mirror": {
@@ -1204,6 +1214,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1872 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "blois/oratory": {
@@ -1356,6 +1371,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1903 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "browne/religio": {
@@ -1730,6 +1750,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1909 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "cassian/conferences": {
@@ -1881,6 +1906,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1894 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "catherine_g/life": {
@@ -2043,6 +2073,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1907 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "erasmus/against_war": {
@@ -2638,6 +2673,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1898 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "harnack/creed": {
@@ -2890,6 +2930,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1901 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "hilton/treatise": {
@@ -3040,6 +3085,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1901 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "ignatius/autobiography": {
@@ -3396,6 +3446,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1900 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "julian/comfort": {
@@ -3559,6 +3614,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1912 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "kempis/founders": {
@@ -3774,6 +3834,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1905 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "kuyper/near": {
@@ -3940,6 +4005,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1918 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "luther/sermons": {
@@ -4227,6 +4297,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1906 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "luther/stpeter_stjude": {
@@ -5306,6 +5381,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "No printing of this English translation found (the 1670 date is the French original's, cited in a modern CCEL introduction); translator unknown.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "quadrupani/light": {
@@ -5393,6 +5473,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1915 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "renan/antichrist": {
@@ -5674,6 +5759,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Cannot clear under the <=1870 rule: the French original, L'Antéchrist (1873), was first published after 1870, so no English printing can be <=1870. No translator identified; needs a named translator with a proven death year.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "renan/apostles": {
@@ -6126,6 +6216,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Cannot clear under the <=1870 rule: the French original, Les Évangiles (1877), was first published after 1870, so no English printing can be <=1870. No translator identified; needs a named translator with a proven death year.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "renan/hadrian_pius": {
@@ -6409,6 +6504,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Cannot clear under the <=1870 rule: the French original, L'Église chrétienne (1879), was first published after 1870, so no English printing can be <=1870. No translator identified; needs a named translator with a proven death year.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "renan/lifeofjesus": {
@@ -6765,6 +6865,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "No dated printing <=1870 of this translation could be checked: English translations exist from 1863/64, but the Internet Archive scans of this text are undated (IA 'lifeofjesusre00rena', catalogue date 1800 = unknown; 50% of our passages) and HathiTrust's catalogue and page viewer sit behind a Cloudflare challenge; Google Books API returned 429. Needs a dated scan (title page year) of this translation.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "renan/marcus": {
@@ -7049,6 +7154,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Cannot clear under the <=1870 rule: the French original, Marc-Aurèle et la fin du monde antique (1882), was first published after 1870, so no English printing can be <=1870. No translator identified; needs a named translator with a proven death year.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "renan/saintpaul": {
@@ -7335,6 +7445,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "No dated printing <=1870 of this translation could be checked: The only matching scan (IA 'saintpaul00renaiala', 75% of our passages) is an undated London: Temple printing catalogued '[1868?]' (impossible: the French original is 1869); HathiTrust behind a Cloudflare challenge, Google Books API 429. Needs a dated scan (title page year) of this translation.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "tauler/following": {
@@ -7522,6 +7637,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1910 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   },
   "teresa/life": {
@@ -8358,6 +8478,11 @@
      "clears": false,
      "why": "no printing of this translation dated <= 1870 found (own imprint or IA text match)"
     }
+   },
+   "parked": {
+    "reason": "Our printing is 1905 (after 1870) and no earlier printing of this translation was found; the translator is unnamed or unproven. Parked until a translator with a proven death year turns up.",
+    "parked": "2026-12-04",
+    "by": "coordinator instruction 2026-12-04: park, record blocker, no further search unless a translator turns up"
    }
   }
  }
