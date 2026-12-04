@@ -297,6 +297,45 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-pseudo-macarius-mason-1921-r20261204T174439Z",
+   "title": "Fifty Spiritual Homilies of St. Macarius the Egyptian — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-pseudo-macarius-mason-1921-r20261204T174439Z",
+   "assets": {
+    "ocr-manifest.json": "59a70158c7fd6f898fd96cd3fa1cd5cbedb85d16b2393a5824f0f2ef0e560b0d",
+    "open-library-raw-ocr-pseudo-macarius-mason-1921-r20261204T174439Z-reference-cc0-pd.tar.gz": "3cd325000a3ff191bef6a4d21801c144641c5a92aafccfdd9a5a0c06c89f830c",
+    "release-manifest.json": "5dd7b5b5741bb6414d80a47514b090ccdbf7aebc9faea878217fbaba2db0811c"
+   },
+   "works": [
+    {
+     "work": "pseudo-macarius-mason-1921",
+     "title": "Fifty Spiritual Homilies of St. Macarius the Egyptian",
+     "author": "Pseudo-Macarius",
+     "edition": "A. J. Mason, trans. (London: SPCK; New York: Macmillan, 1921)",
+     "language": "en",
+     "source_url": "https://archive.org/details/fiftyspiritualho00pseuuoft",
+     "scan": {
+      "url": "https://archive.org/download/fiftyspiritualho00pseuuoft/fiftyspiritualho00pseuuoft.pdf",
+      "details_url": "https://archive.org/details/fiftyspiritualho00pseuuoft",
+      "bytes": 24965537,
+      "sha1_ia": "08cc98652445cdefdfb69b3e11a5fad2a9020d93",
+      "sha256": "d7cccba28ecdafcf0a9edc8c233816fdbe98c1ae8d79d4d866606da5e7d5a236"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "d1ab1080eba4f036fb5743ffb6c64a3259111e1b66d76ca17ad0826cc141742f",
+     "pdf_pages": 392,
+     "pages_with_detected_lines": 392
+    }
+   ]
   }
  ]
 }
