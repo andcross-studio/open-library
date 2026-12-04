@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bede-he-plummer-1896-v2-r20261204T235713Z",
+   "title": "Venerabilis Baedae Opera Historica, Vol. II (Commentary & Indices) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bede-he-plummer-1896-v2-r20261204T235713Z",
+   "assets": {
+    "ocr-manifest.json": "c11ee964712b33ad4e9cdc00de158b7268d3557da1384e2549945c8fc6089321",
+    "open-library-raw-ocr-bede-he-plummer-1896-v2-r20261204T235713Z-reference-cc0-pd.tar.gz": "ab115a826b2bfdbee6dafb51be46bc1e848a0be351f75f7c1540d2221a1b1cbc",
+    "release-manifest.json": "279f738556255ce28f79fe5245d0ac2f19cf2667cb4be1ddf080f80d7ffd0040"
+   },
+   "works": [
+    {
+     "work": "bede-he-plummer-1896-v2",
+     "title": "Venerabilis Baedae Opera Historica, Vol. II (Commentary & Indices)",
+     "author": "Venerable Bede",
+     "edition": "Charles Plummer (Oxford: Clarendon Press, 1896)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operahistorica02bedeuoft",
+     "scan": {
+      "url": "https://archive.org/download/operahistorica02bedeuoft/operahistorica02bedeuoft.pdf",
+      "details_url": "https://archive.org/details/operahistorica02bedeuoft",
+      "bytes": 48964595,
+      "sha1_ia": "318705490a4c5e7283da785108bf3b194ceee84b"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "d4e0de88bb70454892a74e374312332277ff9a442d52b7c97a9348e21248236d",
+     "pdf_pages": 596,
+     "pages_with_detected_lines": 591
+    }
+   ]
   }
  ]
 }
