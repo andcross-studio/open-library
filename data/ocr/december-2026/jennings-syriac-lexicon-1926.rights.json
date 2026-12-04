@@ -1,0 +1,97 @@
+{
+ "work": "jennings-syriac-lexicon-1926",
+ "edition": "William Jennings, Lexicon to the Syriac New Testament (Peshitta), revised by Ulric Gantillon (Oxford: Clarendon Press, 1926)",
+ "rule": "every author, translator, editor and reviser died <= 1955",
+ "status": "PROVEN",
+ "checked": "2026-12-04",
+ "license": "CC0-1.0",
+ "contributors": [
+  {
+   "role": "author",
+   "name_printed": "William Jennings, M.A.",
+   "full_name": "the Reverend William Jennings, clerk",
+   "died": "1927-02-27",
+   "place": "Newlands, Queen's Drive, Windermere, Westmorland",
+   "identity": "The 1926 preface is signed 'W. J., Newlands, Windermere' (scan PDF p. 13); the calendar entry is the Rev. William Jennings of Newlands, Queen's Drive, Windermere.",
+   "evidence": [
+    {
+     "kind": "probate calendar",
+     "primary": true,
+     "citation": "England and Wales, National Probate Calendar (Index of Wills and Administrations), 1927, p. 408, s.v. JENNINGS the reverend William",
+     "transcription": "JENNINGS the reverend William of Newlands Queen's Drive Windermere Westmorland clerk died 27 February 1927 Probate London 14 June to Kenneth Knowles Armstrong of independent means. Effects £1183 4s. 10d.",
+     "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/0047c178-356e-4d02-9691-1dd7ce87ff19/file:content/001801_jennings_1927.pdf",
+     "record": "HMCTS calendar index page /1927/J/001801_jennings_1927",
+     "sha256": "9c1701127ed7a06678426ff53aa89bcbc373afac72082e4f804d506736e64390",
+     "read": "page image read by eye 2026-12-04"
+    },
+    {
+     "kind": "preface signature",
+     "primary": true,
+     "citation": "Jennings 1926, Preface p. 9 (IA lexicontosyriacn0000jenn, PDF p. 13): 'W. J. Newlands, Windermere.'",
+     "url": "https://archive.org/details/lexicontosyriacn0000jenn",
+     "sha256": "8f816ef06f43d6c14abc1dabe4cb2104b6ed796fdb6e9b1e787e3045c5603d69"
+    }
+   ]
+  },
+  {
+   "role": "reviser",
+   "name_printed": "Ulric Gantillon, M.A.",
+   "full_name": "James Ulric Innes Gantillon",
+   "born": "1881 (Mar quarter), Barnsley registration district",
+   "died": "1934-07-20",
+   "place": "181 Banbury Road, Oxford (of 51 Beech Croft Road, Oxford)",
+   "identity": "'Ulric Gantillon, M.A., 51, Beech Croft Road, Oxford' in the Yorkshire Dialect Society members' lists (Transactions pts 30-31, 1929-30) and 'Ulric Gantillon, Beech Croft Road, Oxford' signing a letter in The Jewish Chronicle, 11 Dec 1931; the probate entry is James Ulric Innes Gantillon of 51 Beech Croft Road, Oxford. Born at Barnsley 1881, where his father Francis Edmund Gantillon was curate of Monk Bretton 1879-84 (Venn, ACAD GNTN873FE).",
+   "evidence": [
+    {
+     "kind": "probate calendar",
+     "primary": true,
+     "citation": "England and Wales, National Probate Calendar (Index of Wills and Administrations), 1934, p. 459, s.v. GANTILLON James Ulric Innes (the bold G prints like C; OCR reads CANTILLON)",
+     "transcription": "GANTILLON James Ulric Innes of 51 Beech Croft-road Oxford died 20 July 1934 at 181 Banbury-road Oxford Probate London 7 September to Norman Goodyear solicitor. Effects £3710 3s. 4d.",
+     "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/56185d43-4da7-4934-97d1-84175a982c66/file:content/001386_gammon_1934.pdf",
+     "record": "HMCTS calendar index page /1934/G/001386_gammon_1934",
+     "sha256": "633c61d66c6f6acb90ad039e9b41ef2ffdc1a39237aa6cb769a1bdb6c5eae37f",
+     "read": "page image read by eye 2026-12-04"
+    },
+    {
+     "kind": "GRO death index (FreeBMD transcription)",
+     "primary": true,
+     "citation": "General Register Office, Deaths, Sep quarter 1934, Oxford 3a 1095: Gantillon, James U. I., age 52",
+     "url": "https://www.freebmd.org.uk/cgi/search.pl (Deaths, surname GANTILLON, 1926-1960)"
+    },
+    {
+     "kind": "GRO birth index (FreeBMD transcription)",
+     "primary": true,
+     "citation": "General Register Office, Births, Mar quarter 1881, Barnsley 9c 198a: Gantillon, James Ulric I.",
+     "url": "https://www.freebmd.org.uk/cgi/search.pl (Births, surname GANTILLON, 1876-1890)"
+    },
+    {
+     "kind": "identity",
+     "primary": false,
+     "citation": "Yorkshire Dialect Society Transactions, pt 30 (1929) members' list",
+     "url": "https://archive.org/details/yorkshire-dialect-society-transactions-part-30"
+    },
+    {
+     "kind": "identity",
+     "primary": false,
+     "citation": "The Jewish Chronicle, 11 Dec 1931, no. 3270, letter 'The Rabbinical Synodic Month' from Ulric Gantillon, Beech Croft Road, Oxford",
+     "url": "https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1931-12-11_3270"
+    },
+    {
+     "kind": "family",
+     "primary": false,
+     "citation": "Venn, Alumni Cantabrigienses (ACAD): Gantillon, Francis Edmund (GNTN873FE), curate of Monk Bretton 1879-84, d. 1884",
+     "url": "https://venn.lib.cam.ac.uk/"
+    }
+   ]
+  }
+ ],
+ "searched_earlier_without_result": [
+  "Wikidata",
+  "LoC name authorities",
+  "VIAF 37314121 (no dates)",
+  "Open Library authors",
+  "Cheltenham College Register 1841-1889",
+  "Alumni Oxonienses 1715-1886",
+  "London Gazette (blocked to scripts)"
+ ]
+}
