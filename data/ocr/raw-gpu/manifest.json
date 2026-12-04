@@ -1,264 +1,302 @@
 {
-  "format": "andcross-ocr-source-pages/1",
-  "status": "unproofread OCR",
-  "flags": [
-    "unproofread",
-    "uncorrected"
-  ],
-  "releases": [
+ "format": "andcross-ocr-source-pages/1",
+ "status": "unproofread OCR",
+ "flags": [
+  "unproofread",
+  "uncorrected"
+ ],
+ "releases": [
+  {
+   "tag": "gibson-didascalia-ocr-r20261204T022154Z",
+   "title": "Didascalia Apostolorum in Syriac, Gibson 1903 — raw page OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/gibson-didascalia-ocr-r20261204T022154Z",
+   "assets": {
+    "ocr-manifest.json": "cb7c16561f613534d353f79666a65d45265a9e60fe5481ecce733327a5637f57",
+    "open-library-gibson-didascalia-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f14b37a4aab686d55e251c2d3f8547d0d7415b3545ccedd433990f8b84aa5c9e",
+    "release-manifest.json": "81418c5e09c52ba8359d3cbd45d1f3ba228060404d73ef1c9169c87370fba666"
+   },
+   "works": [
     {
-      "tag": "gibson-didascalia-ocr-r20261204T022154Z",
-      "title": "Didascalia Apostolorum in Syriac, Gibson 1903 — raw page OCR (UNPROOFREAD)",
-      "url": "https://github.com/andcross-studio/open-library/releases/tag/gibson-didascalia-ocr-r20261204T022154Z",
-      "assets": {
-        "ocr-manifest.json": "cb7c16561f613534d353f79666a65d45265a9e60fe5481ecce733327a5637f57",
-        "open-library-gibson-didascalia-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f14b37a4aab686d55e251c2d3f8547d0d7415b3545ccedd433990f8b84aa5c9e",
-        "release-manifest.json": "81418c5e09c52ba8359d3cbd45d1f3ba228060404d73ef1c9169c87370fba666"
-      },
-      "works": [
-        {
-          "work": "didascalia-gibson-1903",
-          "title": "The Didascalia Apostolorum in Syriac (Horae Semiticae I)",
-          "author": "Anonymous (Didascalia Apostolorum)",
-          "edition": "Margaret Dunlop Gibson, Horae Semiticae I (Cambridge University Press, 1903)",
-          "language": "syr",
-          "source_url": "https://archive.org/details/didascaliaaposto0000marg",
-          "scan": {
-            "url": "https://archive.org/download/didascaliaaposto0000marg/didascaliaaposto0000marg.pdf",
-            "details_url": "https://archive.org/details/didascaliaaposto0000marg",
-            "bytes": 18792981,
-            "sha1_ia": "d432af50d67965919cfbbf2b94d06b2aafede4ca"
-          },
-          "license": "Public Domain",
-          "ocr_license": "CC0-1.0",
-          "ocr_model": {
-            "id": "kraken-mosul-syriac",
-            "file": "mosul_east_syriac.safetensors",
-            "license": "Apache-2.0",
-            "doi": "10.5281/zenodo.24615674",
-            "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
-          },
-          "jsonl_sha256": "75a3445529cebcd358d5af119b38d67e1bb0634109be31ccb9e4d7b9eb6f636a",
-          "pdf_pages": 254,
-          "pages_with_detected_lines": 251
-        }
-      ]
-    },
-    {
-      "tag": "migne-pg-cyril-ocr-r20261204T022154Z",
-      "title": "Cyril of Alexandria, Migne PG 68 and 71 — raw page OCR (UNPROOFREAD)",
-      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T022154Z",
-      "assets": {
-        "ocr-manifest.json": "3bee1ed4c71537344bba88df7839854405b49674034f059287507b05c01ce07a",
-        "open-library-migne-pg-cyril-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f8da85a7c1ef80511cf735249b7b624871d89bf73e78d94eafa75f17abb1c25c",
-        "release-manifest.json": "89f5401f7c604943d314c9758da902f28ea0ea2531181a50b04921a7ec2954b7"
-      },
-      "works": [
-        {
-          "work": "cyril-alexandria-pg68",
-          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 68",
-          "author": "Cyril of Alexandria",
-          "edition": "J.-P. Migne, Patrologia Graeca Vol. 68 (Paris, 1859–1864)",
-          "language": "grc",
-          "source_url": "https://archive.org/details/PatrologiaGraeca",
-          "scan": {
-            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20068.pdf",
-            "details_url": "https://archive.org/details/PatrologiaGraeca",
-            "bytes": 80545444,
-            "sha1_ia": "5a05aebb1612296b716b3db148611fd5c933ffe2"
-          },
-          "license": "Public Domain",
-          "ocr_license": "CC0-1.0",
-          "ocr_model": {
-            "id": "kraken-cllg-greek",
-            "file": "cllg_polytonic_greek_v3.safetensors",
-            "license": "CC-BY-4.0",
-            "doi": "10.5281/zenodo.23999544",
-            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-          },
-          "jsonl_sha256": "70e0d8a72f93ef4b29a726eed7c0d568450ddc626e56d8217263237df3ca758a",
-          "pdf_pages": 622,
-          "pages_with_detected_lines": 620
-        },
-        {
-          "work": "cyril-alexandria-pg71",
-          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 71",
-          "author": "Cyril of Alexandria",
-          "edition": "J.-P. Migne, Patrologia Graeca Vol. 71 (Paris, 1859–1864)",
-          "language": "grc",
-          "source_url": "https://archive.org/details/PatrologiaGraeca",
-          "scan": {
-            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20071.pdf",
-            "details_url": "https://archive.org/details/PatrologiaGraeca",
-            "bytes": 71459227,
-            "sha1_ia": "12b410b018487470842092f9b066b6d69704ff28"
-          },
-          "license": "Public Domain",
-          "ocr_license": "CC0-1.0",
-          "ocr_model": {
-            "id": "kraken-cllg-greek",
-            "file": "cllg_polytonic_greek_v3.safetensors",
-            "license": "CC-BY-4.0",
-            "doi": "10.5281/zenodo.23999544",
-            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-          },
-          "jsonl_sha256": "146c6ae9dfbeba7b5a442611c617a7938cfe21f0272f0fd7dca24e540d0d0978",
-          "pdf_pages": 598,
-          "pages_with_detected_lines": 597
-        }
-      ]
-    },
-    {
-      "tag": "migne-pg-cyril-ocr-r20261204T030101Z",
-      "title": "Cyril of Alexandria, Migne PG 72 — raw OCR (UNPROOFREAD)",
-      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T030101Z",
-      "assets": {
-        "ocr-manifest.json": "cf2910cb74a93a147e61f05e2785281d79d889cd25488c10caa745575559d027",
-        "open-library-migne-pg-cyril-ocr-r20261204T030101Z-reference-cc0-pd.tar.gz": "f524e6e2fc7dae294826efb606f078e363c0979a692af39e4b83f54c0832bbee",
-        "release-manifest.json": "1983628556aa7639316006d66cbe276c5e55dc6223d6da2bd860035c06d178b5"
-      },
-      "works": [
-        {
-          "work": "cyril-alexandria-pg72",
-          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 72",
-          "author": "Cyril of Alexandria",
-          "edition": "J.-P. Migne, Patrologia Graeca Vol. 72 (Paris, 1859–1864)",
-          "language": "grc",
-          "source_url": "https://archive.org/details/PatrologiaGraeca",
-          "scan": {
-            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20072.pdf",
-            "details_url": "https://archive.org/details/PatrologiaGraeca",
-            "bytes": 67028618,
-            "sha1_ia": "aba62607d394299844942af751cba3ba622717b4"
-          },
-          "license": "Public Domain",
-          "ocr_license": "CC0-1.0",
-          "ocr_model": {
-            "id": "kraken-cllg-greek",
-            "file": "cllg_polytonic_greek_v3.safetensors",
-            "license": "CC-BY-4.0",
-            "doi": "10.5281/zenodo.23999544",
-            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-          },
-          "jsonl_sha256": "48794cdefd4e051f6eb9acfe1035e27aeffe6bd62e62d621631b90c98e9bab96",
-          "pdf_pages": 534,
-          "pages_with_detected_lines": 531
-        }
-      ]
-    },
-    {
-      "tag": "migne-pg-cyril-ocr-r20261204T035015Z",
-      "title": "Cyril of Alexandria, Migne PG 73 — raw OCR (UNPROOFREAD)",
-      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T035015Z",
-      "assets": {
-        "ocr-manifest.json": "50dc7fd9c03661fc0f6f4ea9529cd5da31b4f525d18050d81bb92450a806f234",
-        "open-library-migne-pg-cyril-ocr-r20261204T035015Z-reference-cc0-pd.tar.gz": "add6a22a5909c22c8571e6ed6e8f08875c7a59e2cc8f7a75d6081a74067db4ca",
-        "release-manifest.json": "0cc289d752938b36a8375817b64b7b87b1eb1f22efa8d7b5d331fa3d8c7f3bb0"
-      },
-      "works": [
-        {
-          "work": "cyril-alexandria-pg73",
-          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 73",
-          "author": "Cyril of Alexandria",
-          "edition": "J.-P. Migne, Patrologia Graeca Vol. 73 (Paris, 1859–1864)",
-          "language": "grc",
-          "source_url": "https://archive.org/details/PatrologiaGraeca",
-          "scan": {
-            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20073.pdf",
-            "details_url": "https://archive.org/details/PatrologiaGraeca",
-            "bytes": 72666966,
-            "sha1_ia": "5b50c094dd9c7e2c39a70c4888a1e3cde1a3beba"
-          },
-          "license": "Public Domain",
-          "ocr_license": "CC0-1.0",
-          "ocr_model": {
-            "id": "kraken-cllg-greek",
-            "file": "cllg_polytonic_greek_v3.safetensors",
-            "license": "CC-BY-4.0",
-            "doi": "10.5281/zenodo.23999544",
-            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-          },
-          "jsonl_sha256": "b3123e1f0531780ba3b5dc1da58a4ad3630fa5da5ad56dcc6ddc9552ea552456",
-          "pdf_pages": 576,
-          "pages_with_detected_lines": 574
-        }
-      ]
-    },
-    {
-      "tag": "migne-pg-cyril-ocr-r20261204T044929Z",
-      "title": "Cyril of Alexandria, Migne PG 69 — raw OCR (UNPROOFREAD)",
-      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T044929Z",
-      "assets": {
-        "ocr-manifest.json": "0e373b604ff488f2967458fbfa11c19603dddc838314042df5cf642dfed1dd16",
-        "open-library-migne-pg-cyril-ocr-r20261204T044929Z-reference-cc0-pd.tar.gz": "54d596cb87ae56ec7686097431faf12a48b2ff769b1fdc5c56de3a9c3aeb8fef",
-        "release-manifest.json": "c5909c4c771964b9130ac42bdec7133e52af7a1812cca1d19f2d67356ed2044e"
-      },
-      "works": [
-        {
-          "work": "cyril-alexandria-pg69",
-          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 69",
-          "author": "Cyril of Alexandria",
-          "edition": "J.-P. Migne, Patrologia Graeca Vol. 69 (Paris, 1859–1864)",
-          "language": "grc",
-          "source_url": "https://archive.org/details/PatrologiaGraeca",
-          "scan": {
-            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20069.pdf",
-            "details_url": "https://archive.org/details/PatrologiaGraeca",
-            "bytes": 84506829,
-            "sha1_ia": "a30b6039d6b1d114151856e16b32f2edaed7fedd"
-          },
-          "license": "Public Domain",
-          "ocr_license": "CC0-1.0",
-          "ocr_model": {
-            "id": "kraken-cllg-greek",
-            "file": "cllg_polytonic_greek_v3.safetensors",
-            "license": "CC-BY-4.0",
-            "doi": "10.5281/zenodo.23999544",
-            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-          },
-          "jsonl_sha256": "7d11dd078989af284e20256e4db15f20284a14bda58298c7578544b26517e98e",
-          "pdf_pages": 694,
-          "pages_with_detected_lines": 692
-        }
-      ]
-    },
-    {
-      "tag": "migne-pg-maximus-ocr-r20261204T022154Z",
-      "title": "Maximus the Confessor, Migne PG 90 — raw page OCR (UNPROOFREAD)",
-      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-maximus-ocr-r20261204T022154Z",
-      "assets": {
-        "ocr-manifest.json": "54ab1a4ed86f02c138c634464f804c1c9107911c8a45d14cca799a02ea5cf35b",
-        "open-library-migne-pg-maximus-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "33dd5bd600e9f959e08e013c206f052e90be831f209f7984f0209942b20bc805",
-        "release-manifest.json": "63d4fe8fa1b31bde4ea4563a8668f791114aa86ffb2f594484da349beb12a269"
-      },
-      "works": [
-        {
-          "work": "maximus-confessor-pg90",
-          "title": "S. Maximi Confessoris Opera Omnia, Tomus I — Patrologia Graeca, Vol. 90",
-          "author": "Maximus the Confessor",
-          "edition": "J.-P. Migne, Patrologia Graeca Vol. 90 (Paris, 1860)",
-          "language": "grc",
-          "source_url": "https://archive.org/details/PatrologiaGraeca",
-          "scan": {
-            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20090.pdf",
-            "details_url": "https://archive.org/details/PatrologiaGraeca",
-            "bytes": 101172974,
-            "sha1_ia": "0132cdafb154b86cc7df9ab36a5d124aa9cf2038"
-          },
-          "license": "Public Domain",
-          "ocr_license": "CC0-1.0",
-          "ocr_model": {
-            "id": "kraken-cllg-greek",
-            "file": "cllg_polytonic_greek_v3.safetensors",
-            "license": "CC-BY-4.0",
-            "doi": "10.5281/zenodo.23999544",
-            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-          },
-          "jsonl_sha256": "f8a7b8b5de862b9b695061b4d5bd54442ba1b3c2241e19eb055b3085e65fe1c6",
-          "pdf_pages": 757,
-          "pages_with_detected_lines": 755
-        }
-      ]
+     "work": "didascalia-gibson-1903",
+     "title": "The Didascalia Apostolorum in Syriac (Horae Semiticae I)",
+     "author": "Anonymous (Didascalia Apostolorum)",
+     "edition": "Margaret Dunlop Gibson, Horae Semiticae I (Cambridge University Press, 1903)",
+     "language": "syr",
+     "source_url": "https://archive.org/details/didascaliaaposto0000marg",
+     "scan": {
+      "url": "https://archive.org/download/didascaliaaposto0000marg/didascaliaaposto0000marg.pdf",
+      "details_url": "https://archive.org/details/didascaliaaposto0000marg",
+      "bytes": 18792981,
+      "sha1_ia": "d432af50d67965919cfbbf2b94d06b2aafede4ca"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-mosul-syriac",
+      "file": "mosul_east_syriac.safetensors",
+      "license": "Apache-2.0",
+      "doi": "10.5281/zenodo.24615674",
+      "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+     },
+     "jsonl_sha256": "75a3445529cebcd358d5af119b38d67e1bb0634109be31ccb9e4d7b9eb6f636a",
+     "pdf_pages": 254,
+     "pages_with_detected_lines": 251
     }
-  ]
+   ]
+  },
+  {
+   "tag": "migne-pg-cyril-ocr-r20261204T022154Z",
+   "title": "Cyril of Alexandria, Migne PG 68 and 71 — raw page OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T022154Z",
+   "assets": {
+    "ocr-manifest.json": "3bee1ed4c71537344bba88df7839854405b49674034f059287507b05c01ce07a",
+    "open-library-migne-pg-cyril-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f8da85a7c1ef80511cf735249b7b624871d89bf73e78d94eafa75f17abb1c25c",
+    "release-manifest.json": "89f5401f7c604943d314c9758da902f28ea0ea2531181a50b04921a7ec2954b7"
+   },
+   "works": [
+    {
+     "work": "cyril-alexandria-pg68",
+     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 68",
+     "author": "Cyril of Alexandria",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 68 (Paris, 1859–1864)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20068.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 80545444,
+      "sha1_ia": "5a05aebb1612296b716b3db148611fd5c933ffe2"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "70e0d8a72f93ef4b29a726eed7c0d568450ddc626e56d8217263237df3ca758a",
+     "pdf_pages": 622,
+     "pages_with_detected_lines": 620
+    },
+    {
+     "work": "cyril-alexandria-pg71",
+     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 71",
+     "author": "Cyril of Alexandria",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 71 (Paris, 1859–1864)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20071.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 71459227,
+      "sha1_ia": "12b410b018487470842092f9b066b6d69704ff28"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "146c6ae9dfbeba7b5a442611c617a7938cfe21f0272f0fd7dca24e540d0d0978",
+     "pdf_pages": 598,
+     "pages_with_detected_lines": 597
+    }
+   ]
+  },
+  {
+   "tag": "migne-pg-cyril-ocr-r20261204T030101Z",
+   "title": "Cyril of Alexandria, Migne PG 72 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T030101Z",
+   "assets": {
+    "ocr-manifest.json": "cf2910cb74a93a147e61f05e2785281d79d889cd25488c10caa745575559d027",
+    "open-library-migne-pg-cyril-ocr-r20261204T030101Z-reference-cc0-pd.tar.gz": "f524e6e2fc7dae294826efb606f078e363c0979a692af39e4b83f54c0832bbee",
+    "release-manifest.json": "1983628556aa7639316006d66cbe276c5e55dc6223d6da2bd860035c06d178b5"
+   },
+   "works": [
+    {
+     "work": "cyril-alexandria-pg72",
+     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 72",
+     "author": "Cyril of Alexandria",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 72 (Paris, 1859–1864)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20072.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 67028618,
+      "sha1_ia": "aba62607d394299844942af751cba3ba622717b4"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "48794cdefd4e051f6eb9acfe1035e27aeffe6bd62e62d621631b90c98e9bab96",
+     "pdf_pages": 534,
+     "pages_with_detected_lines": 531
+    }
+   ]
+  },
+  {
+   "tag": "migne-pg-cyril-ocr-r20261204T035015Z",
+   "title": "Cyril of Alexandria, Migne PG 73 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T035015Z",
+   "assets": {
+    "ocr-manifest.json": "50dc7fd9c03661fc0f6f4ea9529cd5da31b4f525d18050d81bb92450a806f234",
+    "open-library-migne-pg-cyril-ocr-r20261204T035015Z-reference-cc0-pd.tar.gz": "add6a22a5909c22c8571e6ed6e8f08875c7a59e2cc8f7a75d6081a74067db4ca",
+    "release-manifest.json": "0cc289d752938b36a8375817b64b7b87b1eb1f22efa8d7b5d331fa3d8c7f3bb0"
+   },
+   "works": [
+    {
+     "work": "cyril-alexandria-pg73",
+     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 73",
+     "author": "Cyril of Alexandria",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 73 (Paris, 1859–1864)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20073.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 72666966,
+      "sha1_ia": "5b50c094dd9c7e2c39a70c4888a1e3cde1a3beba"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "b3123e1f0531780ba3b5dc1da58a4ad3630fa5da5ad56dcc6ddc9552ea552456",
+     "pdf_pages": 576,
+     "pages_with_detected_lines": 574
+    }
+   ]
+  },
+  {
+   "tag": "migne-pg-cyril-ocr-r20261204T044929Z",
+   "title": "Cyril of Alexandria, Migne PG 69 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T044929Z",
+   "assets": {
+    "ocr-manifest.json": "0e373b604ff488f2967458fbfa11c19603dddc838314042df5cf642dfed1dd16",
+    "open-library-migne-pg-cyril-ocr-r20261204T044929Z-reference-cc0-pd.tar.gz": "54d596cb87ae56ec7686097431faf12a48b2ff769b1fdc5c56de3a9c3aeb8fef",
+    "release-manifest.json": "c5909c4c771964b9130ac42bdec7133e52af7a1812cca1d19f2d67356ed2044e"
+   },
+   "works": [
+    {
+     "work": "cyril-alexandria-pg69",
+     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 69",
+     "author": "Cyril of Alexandria",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 69 (Paris, 1859–1864)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20069.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 84506829,
+      "sha1_ia": "a30b6039d6b1d114151856e16b32f2edaed7fedd"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "7d11dd078989af284e20256e4db15f20284a14bda58298c7578544b26517e98e",
+     "pdf_pages": 694,
+     "pages_with_detected_lines": 692
+    }
+   ]
+  },
+  {
+   "tag": "migne-pg-maximus-ocr-r20261204T022154Z",
+   "title": "Maximus the Confessor, Migne PG 90 — raw page OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-maximus-ocr-r20261204T022154Z",
+   "assets": {
+    "ocr-manifest.json": "54ab1a4ed86f02c138c634464f804c1c9107911c8a45d14cca799a02ea5cf35b",
+    "open-library-migne-pg-maximus-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "33dd5bd600e9f959e08e013c206f052e90be831f209f7984f0209942b20bc805",
+    "release-manifest.json": "63d4fe8fa1b31bde4ea4563a8668f791114aa86ffb2f594484da349beb12a269"
+   },
+   "works": [
+    {
+     "work": "maximus-confessor-pg90",
+     "title": "S. Maximi Confessoris Opera Omnia, Tomus I — Patrologia Graeca, Vol. 90",
+     "author": "Maximus the Confessor",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 90 (Paris, 1860)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20090.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 101172974,
+      "sha1_ia": "0132cdafb154b86cc7df9ab36a5d124aa9cf2038"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "f8a7b8b5de862b9b695061b4d5bd54442ba1b3c2241e19eb055b3085e65fe1c6",
+     "pdf_pages": 757,
+     "pages_with_detected_lines": 755
+    }
+   ]
+  },
+  {
+   "tag": "raw-ocr-cyril-alexandria-pg75-r20261204T084825Z",
+   "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 75 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-cyril-alexandria-pg75-r20261204T084825Z",
+   "assets": {
+    "ocr-manifest.json": "0f9a35c6f9f82fa0e8831d860c66408d8decaca82348c76bbd028b489f1ea8fe",
+    "open-library-raw-ocr-cyril-alexandria-pg75-r20261204T084825Z-reference-cc0-pd.tar.gz": "8cc4ee110da7b929614a38bb16fa5e99e64d9811bec4524df28371a3c59bf9f4",
+    "release-manifest.json": "f0915057bce2faedecd9f0e5093da7a537e73ff687a6cd2d9d073428e13aa8ed"
+   },
+   "works": [
+    {
+     "work": "cyril-alexandria-pg75",
+     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 75",
+     "author": "Cyril of Alexandria",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 75 (Paris, 1859–1864)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20075.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 97252389,
+      "sha1_ia": "8fc07202a4abee32f3382b3f18f60c2e9e66d3bf"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "42e9fe4f4875c508b29bce1cb3f0ae8a8bb319b61b984c9eef918096bc133334",
+     "pdf_pages": 816,
+     "pages_with_detected_lines": 814
+    }
+   ]
+  }
+ ]
 }
