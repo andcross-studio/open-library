@@ -139,6 +139,7 @@ class ReleaseItem:
     attribution: str = ""
     archive_name: str = ""
     note_path: Optional[Path] = None
+    flags: Tuple[str, ...] = ()
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -275,6 +276,12 @@ def validate_item(raw: Mapping[str, Any], base_dir: Path) -> ReleaseItem:
     if not isinstance(language, str):
         raise ReleaseGuardError(f"Item {item_id!r}: language must be a string")
 
+    raw_flags = raw.get("flags", [])
+    if not isinstance(raw_flags, list) or not all(
+        isinstance(f, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*", f) for f in raw_flags
+    ):
+        raise ReleaseGuardError(f"Item {item_id!r}: flags must be a list of lowercase slugs")
+
     return ReleaseItem(
         id=item_id,
         category=category,
@@ -286,6 +293,7 @@ def validate_item(raw: Mapping[str, Any], base_dir: Path) -> ReleaseItem:
         attribution=attribution.strip(),
         archive_name=archive_name,
         note_path=note_path,
+        flags=tuple(sorted(set(raw_flags))),
     )
 
 
@@ -329,7 +337,8 @@ def _build_notice_text(release_tag: str, category: str, bucket: str, items: Sequ
     for it in items:
         attr = f" — Attribution: {it.attribution}" if it.attribution else ""
         lang = f" [{it.language}]" if it.language else ""
-        lines.append(f"  - {it.id}{lang}: {it.title} ({it.license}){attr}")
+        flags = f" [flags: {', '.join(it.flags)}]" if it.flags else ""
+        lines.append(f"  - {it.id}{lang}: {it.title} ({it.license}){attr}{flags}")
     lines.append("")
     return "\n".join(lines)
 
@@ -400,6 +409,9 @@ def build_release(
                     "bytes": len(data),
                     "sha256": sha256_bytes(data),
                 }
+
+                if it.flags:
+                    entry_meta["flags"] = list(it.flags)
 
                 if it.note_path is not None:
                     note_bytes = it.note_path.read_bytes()
