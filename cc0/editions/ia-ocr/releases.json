@@ -1,166 +1,144 @@
 {
  "format": "andcross-ia-ocr-releases/1",
  "text_status": "uncorrected IA OCR",
- "releases": [
+ "recalled": [
   {
    "tag": "ia-ocr-uncorrected-b01-r20261204T030200Z",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b01-r20261204T030200Z",
-   "batch": "batch01",
-   "works": 75,
-   "buckets": {
-    "cc0-pd": 75
-   },
-   "pins": "batch01.pins.json",
-   "assets": [
-    {
-     "name": "SHA256SUMS.txt",
-     "bytes": 232,
-     "sha256": "599d19a4989d8611775e4465a76e1296852d84616ea061e8f086166faf70030b"
-    },
-    {
-     "name": "open-library-ia-ocr-uncorrected-b01-r20261204T030200Z-reference-cc0-pd.tar.gz",
-     "bytes": 33234260,
-     "sha256": "55230290a2264243585669adcd19cd20511d01271691e59878034e37f1f3661e"
-    },
-    {
-     "name": "release-manifest.json",
-     "bytes": 528,
-     "sha256": "93141aa33fd1b693a0851e39169c2416d6d4416c839236002bdd4e92762286b6"
-    }
-   ]
+   "date": "2026-12-04",
+   "reason": "rights tightening (RIGHTS RECALL 2026-12-04): works with an unproven author/translator/editor death year, anonymous or corporate works without a logged identity search, and anthologies were withdrawn; the passing works are re-released below"
   },
   {
    "tag": "ia-ocr-uncorrected-b02-r20261204T030810Z",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b02-r20261204T030810Z",
-   "batch": "batch02",
-   "works": 75,
-   "buckets": {
-    "cc0-pd": 75
-   },
-   "pins": "batch02.pins.json",
-   "assets": [
-    {
-     "name": "SHA256SUMS.txt",
-     "bytes": 232,
-     "sha256": "0730c2ac8439e2ea0456aa8f27dac84dcc384a24c8f1ec68da57b30eae06fe7e"
-    },
-    {
-     "name": "open-library-ia-ocr-uncorrected-b02-r20261204T030810Z-reference-cc0-pd.tar.gz",
-     "bytes": 29521153,
-     "sha256": "b03e6c3a6c3008e94de578a662e5b6e2335964c3e306b77dc2f428f747351559"
-    },
-    {
-     "name": "release-manifest.json",
-     "bytes": 528,
-     "sha256": "18670d1718a1e3344592aead1fc248126faea468ffb450f03b1aba0ae2a04b06"
-    }
-   ]
+   "date": "2026-12-04",
+   "reason": "rights tightening (RIGHTS RECALL 2026-12-04): works with an unproven author/translator/editor death year, anonymous or corporate works without a logged identity search, and anthologies were withdrawn; the passing works are re-released below"
   },
   {
    "tag": "ia-ocr-uncorrected-b03-r20261204T031029Z",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b03-r20261204T031029Z",
-   "batch": "batch03",
-   "works": 75,
-   "buckets": {
-    "cc0-pd": 75
-   },
-   "pins": "batch03.pins.json",
-   "assets": [
-    {
-     "name": "SHA256SUMS.txt",
-     "bytes": 232,
-     "sha256": "7530060fab15a888db97fe85bd9d6f58b36d5245cc9553cb0f51e3e8a1e367cf"
-    },
-    {
-     "name": "open-library-ia-ocr-uncorrected-b03-r20261204T031029Z-reference-cc0-pd.tar.gz",
-     "bytes": 38321346,
-     "sha256": "c74dfbbf0976cd0a090f359a53937a58b51e978573e6de7e2f2e8afabad22691"
-    },
-    {
-     "name": "release-manifest.json",
-     "bytes": 528,
-     "sha256": "41877b77a1b66fdab3b2aa2f0f65b8931a0dede5d7c17f068168ef39f9df1b7b"
-    }
-   ]
+   "date": "2026-12-04",
+   "reason": "rights tightening (RIGHTS RECALL 2026-12-04): works with an unproven author/translator/editor death year, anonymous or corporate works without a logged identity search, and anthologies were withdrawn; the passing works are re-released below"
   },
   {
    "tag": "ia-ocr-uncorrected-b04-r20261204T040537Z",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b04-r20261204T040537Z",
-   "batch": "batch04",
-   "works": 90,
-   "buckets": {
-    "cc0-pd": 90
-   },
-   "pins": "batch04.pins.json",
-   "assets": [
-    {
-     "name": "SHA256SUMS.txt",
-     "bytes": 232,
-     "sha256": "f913d69080db568e3efbe2bb0d741b18aab0fa7774e8ff99728502e42168d74a"
-    },
-    {
-     "name": "open-library-ia-ocr-uncorrected-b04-r20261204T040537Z-reference-cc0-pd.tar.gz",
-     "bytes": 26613567,
-     "sha256": "f41acdcc85d666a271502ff05874ccf43ee0340639985ff5ab38512495787088"
-    },
-    {
-     "name": "release-manifest.json",
-     "bytes": 528,
-     "sha256": "a2fcb62a8ea27717eed9b5a7946961c1d4006cff8b273c836ef19a894eec47e9"
-    }
-   ]
+   "date": "2026-12-04",
+   "reason": "rights tightening (RIGHTS RECALL 2026-12-04): works with an unproven author/translator/editor death year, anonymous or corporate works without a logged identity search, and anthologies were withdrawn; the passing works are re-released below"
   },
   {
    "tag": "ia-ocr-uncorrected-b05-r20261204T040740Z",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b05-r20261204T040740Z",
-   "batch": "batch05",
+   "date": "2026-12-04",
+   "reason": "rights tightening (RIGHTS RECALL 2026-12-04): works with an unproven author/translator/editor death year, anonymous or corporate works without a logged identity search, and anthologies were withdrawn; the passing works are re-released below"
+  },
+  {
+   "tag": "ia-ocr-uncorrected-b06-r20261204T040959Z",
+   "date": "2026-12-04",
+   "reason": "rights tightening (RIGHTS RECALL 2026-12-04): works with an unproven author/translator/editor death year, anonymous or corporate works without a logged identity search, and anthologies were withdrawn; the passing works are re-released below"
+  }
+ ],
+ "releases": [
+  {
+   "tag": "ia-ocr-uncorrected-b07-r20261204T052810Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b07-r20261204T052810Z",
+   "batch": "batch07",
    "works": 90,
    "buckets": {
     "cc0-pd": 90
    },
-   "pins": "batch05.pins.json",
+   "pins": "batch07.pins.json",
    "assets": [
     {
      "name": "SHA256SUMS.txt",
      "bytes": 232,
-     "sha256": "e242d7d0b5928a6aca7e392c7c98d61098406e961591843a28bd526eafd76870"
+     "sha256": "eafff95f5c33db4823f0c9a65f67d1c7c896c75e61ffd560576249c595e4f745"
     },
     {
-     "name": "open-library-ia-ocr-uncorrected-b05-r20261204T040740Z-reference-cc0-pd.tar.gz",
-     "bytes": 37976164,
-     "sha256": "f56a6472c4e0a34400e2f7c404e346963f704bd38d3c1115e96c0781647a8c70"
+     "name": "open-library-ia-ocr-uncorrected-b07-r20261204T052810Z-reference-cc0-pd.tar.gz",
+     "bytes": 30477410,
+     "sha256": "b05a22aaf45180ddb3f9a5bed5a146356634300b88b02474720a31e00cc0b1e1"
     },
     {
      "name": "release-manifest.json",
      "bytes": 528,
-     "sha256": "777fdefc23142a16af3b732ff572bc7d87e4e48aeaed9399f22b0067458337b8"
+     "sha256": "18834a4f1f85a93aa922bb1490ba7b6734217a6b6a5cdb5ca00703c6bfd5eed3"
     }
    ]
   },
   {
-   "tag": "ia-ocr-uncorrected-b06-r20261204T040959Z",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b06-r20261204T040959Z",
-   "batch": "batch06",
-   "works": 86,
+   "tag": "ia-ocr-uncorrected-b08-r20261204T053115Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b08-r20261204T053115Z",
+   "batch": "batch08",
+   "works": 90,
    "buckets": {
-    "cc0-pd": 86
+    "cc0-pd": 90
    },
-   "pins": "batch06.pins.json",
+   "pins": "batch08.pins.json",
    "assets": [
     {
      "name": "SHA256SUMS.txt",
      "bytes": 232,
-     "sha256": "262b1ba2965b192c7bd186d6f7d2ff8001137ec7dc3318defc5bb8725f46d984"
+     "sha256": "afa1f1b8656068cd28821c5847901ab3a9ae96db95690e47451330f726315b5c"
     },
     {
-     "name": "open-library-ia-ocr-uncorrected-b06-r20261204T040959Z-reference-cc0-pd.tar.gz",
-     "bytes": 34656742,
-     "sha256": "714c75d7611a9481837e07f9465889aeb1f511e1fa166e46056f60beadc0c153"
+     "name": "open-library-ia-ocr-uncorrected-b08-r20261204T053115Z-reference-cc0-pd.tar.gz",
+     "bytes": 25601684,
+     "sha256": "897d6652b2ad25183d4cb5c9b890f430d125de6a20c258a7fe6af15a80f8a6a8"
     },
     {
      "name": "release-manifest.json",
      "bytes": 528,
-     "sha256": "4424d3fa8976764d40114b45347541c1b9c9d5514759272be4c7b91f2097d573"
+     "sha256": "f83100ed35c87300d32c30477c6984e25f98fa6ec2a169d9d8d84ff241eb44eb"
+    }
+   ]
+  },
+  {
+   "tag": "ia-ocr-uncorrected-b09-r20261204T053357Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b09-r20261204T053357Z",
+   "batch": "batch09",
+   "works": 78,
+   "buckets": {
+    "cc0-pd": 78
+   },
+   "pins": "batch09.pins.json",
+   "assets": [
+    {
+     "name": "SHA256SUMS.txt",
+     "bytes": 232,
+     "sha256": "f00999b01c99e04f69566e5710052aa215b0c6f16879ae709d49d20b171757ab"
+    },
+    {
+     "name": "open-library-ia-ocr-uncorrected-b09-r20261204T053357Z-reference-cc0-pd.tar.gz",
+     "bytes": 27924084,
+     "sha256": "f9e314ad12333edabe5941fa970a56d1d60a85fa2e5805e16d07565328a63256"
+    },
+    {
+     "name": "release-manifest.json",
+     "bytes": 528,
+     "sha256": "a3b16845ce817aa2ad8a346258e0cd2c703d8a988a9f2d1601d3a0abc90d133d"
+    }
+   ]
+  },
+  {
+   "tag": "ia-ocr-uncorrected-b10-r20261204T053721Z",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/ia-ocr-uncorrected-b10-r20261204T053721Z",
+   "batch": "batch10",
+   "works": 49,
+   "buckets": {
+    "cc0-pd": 49
+   },
+   "pins": "batch10.pins.json",
+   "assets": [
+    {
+     "name": "SHA256SUMS.txt",
+     "bytes": 232,
+     "sha256": "13afec0c82213aede13d0fede4ef1dd30bd6a185172e1578e0a07e1360e83d2e"
+    },
+    {
+     "name": "open-library-ia-ocr-uncorrected-b10-r20261204T053721Z-reference-cc0-pd.tar.gz",
+     "bytes": 19057906,
+     "sha256": "20e592228fb87fa49dada73797541769dbf9324fc325fd775acdaa0dd28314f6"
+    },
+    {
+     "name": "release-manifest.json",
+     "bytes": 528,
+     "sha256": "bad46f48d04accff407906b7b520cf4d06d5c7b862fa2123487f0327490a8ca4"
     }
    ]
   }
