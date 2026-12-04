@@ -1,0 +1,2712 @@
+{
+ "format": "andcross-ia-ocr-pins/1",
+ "text_status": "uncorrected IA OCR",
+ "licence": "Public Domain (US: published <= 1930; life+70: every contributor died <= 1955); processing CC0-1.0",
+ "works": [
+  {
+   "ia_identifier": "slavesongsofunit00alle",
+   "col_id": "col:188",
+   "title": "Slave songs of the United States",
+   "author": "Allen, William Francis, 1830-1889; Ware, Charles Pickard, 1840-1921; Garrison, Lucy McKim, 1842-1877",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/slavesongsofunit00alle",
+   "title_page_url": "https://archive.org/details/slavesongsofunit00alle/page/n9",
+   "leaf_url": "https://archive.org/details/slavesongsofunit00alle/page/n{leaf}",
+   "ia_files": {
+    "slavesongsofunit00alle_hocr_pageindex.json.gz": {
+     "md5": "dd049dce9d67398a1efb7d7c9d02b4b7",
+     "sha1": "7601ef4c6dc5a440bc7a3c7af8fb0cca13bdda55",
+     "size": "2163"
+    },
+    "slavesongsofunit00alle_hocr_searchtext.txt.gz": {
+     "md5": "63fecc730549ea0e90c2d9450d830175",
+     "sha1": "f51b6e0222096fc9b1dea469cb6dff4e849a66c9",
+     "size": "87253"
+    },
+    "slavesongsofunit00alle_page_numbers.json": {
+     "md5": "343c51825b50e90fd35c981beb32bc40",
+     "sha1": "9cdcb82bda76bda970a92c959a502b5b0c5dfffa",
+     "size": "31724"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "EU/UK: edition 1867 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1310,
+   "file": "slavesongsofunit00alle.ia-ocr.jsonl.gz",
+   "file_sha256": "bfc48c4e370e22afaf2a6c980d2dc53b5fd16a47df0c7ecf76d773398c5e4072",
+   "file_bytes": 90552
+  },
+  {
+   "ia_identifier": "millennialharbinger1832",
+   "col_id": "col:1880",
+   "title": "The Millennial Harbinger (1832)",
+   "author": "Alexander Campbell",
+   "pub_year": 1832,
+   "scan_url": "https://archive.org/details/millennialharbinger1832",
+   "title_page_url": "https://archive.org/details/millennialharbinger1832/page/n13",
+   "leaf_url": "https://archive.org/details/millennialharbinger1832/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1832_Vol_03_hocr_pageindex.json.gz": {
+     "md5": "0e339164a851bb2021a7ef639dd35aae",
+     "sha1": "0df6e37daaeafd902f0f8652b528ea6e91be8455",
+     "size": "8023"
+    },
+    "Millennial_Harbinger_1832_Vol_03_hocr_searchtext.txt.gz": {
+     "md5": "12a0fce8edf7eed9fd98aecea95b062c",
+     "sha1": "0849f0ce01c9b08b4f912fec403039364ee9b187",
+     "size": "768072"
+    },
+    "Millennial_Harbinger_1832_Vol_03_page_numbers.json": {
+     "md5": "2373d2e4f3122805fe8c4c254dc0d9cb",
+     "sha1": "08849c92873f4fd01c1f2377a5d2a24584eec2ee",
+     "size": "109239"
+    }
+   },
+   "rights_basis": [
+    "US: published 1832 <= 1930",
+    "EU/UK: edition 1832 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n13) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4523,
+   "file": "millennialharbinger1832.ia-ocr.jsonl.gz",
+   "file_sha256": "741a11e7e11da9fb6aeaeb42ce4d9bac3c51f55195bea5c27b286e5fd447d6ef",
+   "file_bytes": 847224
+  },
+  {
+   "ia_identifier": "millennialharbinger1833",
+   "col_id": "col:1881",
+   "title": "The Millennial Harbinger (1833)",
+   "author": "Alexander Campbell",
+   "pub_year": 1833,
+   "scan_url": "https://archive.org/details/millennialharbinger1833",
+   "title_page_url": "https://archive.org/details/millennialharbinger1833/page/n6",
+   "leaf_url": "https://archive.org/details/millennialharbinger1833/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1833_Vol_04_hocr_pageindex.json.gz": {
+     "md5": "4a05cae24322d4173fee5c91c45f990f",
+     "sha1": "ec5e1712696badbebb7220b6478ee4e7281f59a7",
+     "size": "7871"
+    },
+    "Millennial_Harbinger_1833_Vol_04_hocr_searchtext.txt.gz": {
+     "md5": "237d3d406fd91be6a30b4c9fe8efba08",
+     "sha1": "c28a3a4aec70202ff645175eed58f5b875da4f96",
+     "size": "755469"
+    },
+    "Millennial_Harbinger_1833_Vol_04_page_numbers.json": {
+     "md5": "c7377f34284364a2f52d30ea8271b3ec",
+     "sha1": "54b3211f4e68e6469c0c524e170a991f257526eb",
+     "size": "106295"
+    }
+   },
+   "rights_basis": [
+    "US: published 1833 <= 1930",
+    "EU/UK: edition 1833 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n6) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4001,
+   "file": "millennialharbinger1833.ia-ocr.jsonl.gz",
+   "file_sha256": "fb5b9dfadc761cec418e1d1c7dca734efbe5fa3db91ad75b58c9b9024bc86fde",
+   "file_bytes": 825690
+  },
+  {
+   "ia_identifier": "millennialharbinger1834",
+   "col_id": "col:1882",
+   "title": "The Millennial Harbinger (1834)",
+   "author": "Alexander Campbell",
+   "pub_year": 1834,
+   "scan_url": "https://archive.org/details/millennialharbinger1834",
+   "title_page_url": "https://archive.org/details/millennialharbinger1834/page/n5",
+   "leaf_url": "https://archive.org/details/millennialharbinger1834/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1834_Vol_05_hocr_pageindex.json.gz": {
+     "md5": "9656e59c10374d3ccf700931b3a53fe2",
+     "sha1": "8bd73a0953175c86ad8a93e8ba6ed6932647802d",
+     "size": "7894"
+    },
+    "Millennial_Harbinger_1834_Vol_05_hocr_searchtext.txt.gz": {
+     "md5": "cd8dbcba7b86df1af8777c5376432c2d",
+     "sha1": "7c4a174092a1f97780540029d019fe4a3c5b4ac2",
+     "size": "768438"
+    },
+    "Millennial_Harbinger_1834_Vol_05_page_numbers.json": {
+     "md5": "845f8b29067d0072620b71dfaf95f6cd",
+     "sha1": "196d713e75aee8e9a14a3a8dc004e7178d78e231",
+     "size": "106939"
+    }
+   },
+   "rights_basis": [
+    "US: published 1834 <= 1930",
+    "EU/UK: edition 1834 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4010,
+   "file": "millennialharbinger1834.ia-ocr.jsonl.gz",
+   "file_sha256": "6a63c57ac4913bb1ae71b7f7063111043b0f2f1ea364d1f7984701521c5b16d6",
+   "file_bytes": 836595
+  },
+  {
+   "ia_identifier": "millennialharbinger1835",
+   "col_id": "col:1883",
+   "title": "The Millennial Harbinger (1835)",
+   "author": "Alexander Campbell",
+   "pub_year": 1835,
+   "scan_url": "https://archive.org/details/millennialharbinger1835",
+   "title_page_url": "https://archive.org/details/millennialharbinger1835/page/n5",
+   "leaf_url": "https://archive.org/details/millennialharbinger1835/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1835_Vol_06_hocr_pageindex.json.gz": {
+     "md5": "37240a36910617604c6d114df4391da5",
+     "sha1": "9de306dcf4fecf2c7def26b97e061329ae046c71",
+     "size": "7879"
+    },
+    "Millennial_Harbinger_1835_Vol_06_hocr_searchtext.txt.gz": {
+     "md5": "47495baeacedc8ab3c9dfcb322d25c3e",
+     "sha1": "f4198f0a8c35359ff03bd7cacc99eaf6c5f728a2",
+     "size": "760903"
+    },
+    "Millennial_Harbinger_1835_Vol_06_page_numbers.json": {
+     "md5": "4ba36eecdabf71e84a45c907558a17ac",
+     "sha1": "8745b273a44558c89f737bf1bc06de0ca10dca21",
+     "size": "106467"
+    }
+   },
+   "rights_basis": [
+    "US: published 1835 <= 1930",
+    "EU/UK: edition 1835 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3637,
+   "file": "millennialharbinger1835.ia-ocr.jsonl.gz",
+   "file_sha256": "051a6e69ca97dba943222723a5c87ef68712823c9476d6df491dfc89b7faa547",
+   "file_bytes": 824373
+  },
+  {
+   "ia_identifier": "millennialharbinger1836",
+   "col_id": "col:1884",
+   "title": "The Millennial Harbinger (1836)",
+   "author": "Alexander Campbell",
+   "pub_year": 1836,
+   "scan_url": "https://archive.org/details/millennialharbinger1836",
+   "title_page_url": "https://archive.org/details/millennialharbinger1836/page/n0",
+   "leaf_url": "https://archive.org/details/millennialharbinger1836/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1836_Vol_07_hocr_pageindex.json.gz": {
+     "md5": "4a3f4b3828507fb7314f60844304a449",
+     "sha1": "cf421658a55fed03124c75cb5351394a2d5e07c7",
+     "size": "7709"
+    },
+    "Millennial_Harbinger_1836_Vol_07_hocr_searchtext.txt.gz": {
+     "md5": "14fb0c02c02a71058a302287d0aec7f0",
+     "sha1": "d757cd0ad1d7e385c4f463fb7c0abc3461b9e0fa",
+     "size": "810941"
+    },
+    "Millennial_Harbinger_1836_Vol_07_page_numbers.json": {
+     "md5": "67fb3d1f467807837e0b859c2d05669e",
+     "sha1": "33d3fc9c2cad7baa7d48d89f249c720a0dcc3aa6",
+     "size": "103253"
+    }
+   },
+   "rights_basis": [
+    "US: published 1836 <= 1930",
+    "EU/UK: edition 1836 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n0) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6140,
+   "file": "millennialharbinger1836.ia-ocr.jsonl.gz",
+   "file_sha256": "e333894190a8648ab5f55d80f736f4c4c18329f9af028966f616ecc158cdbbe1",
+   "file_bytes": 920241
+  },
+  {
+   "ia_identifier": "millennialharbinger1837",
+   "col_id": "col:1885",
+   "title": "The Millennial Harbinger (1837)",
+   "author": "Alexander Campbell",
+   "pub_year": 1837,
+   "scan_url": "https://archive.org/details/millennialharbinger1837",
+   "title_page_url": "https://archive.org/details/millennialharbinger1837/page/n5",
+   "leaf_url": "https://archive.org/details/millennialharbinger1837/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1837_Vol_08_hocr_pageindex.json.gz": {
+     "md5": "d3b0afad42b94a71e279da21816d79cd",
+     "sha1": "55811ced4b073f3a46f42d362aedb88962498246",
+     "size": "7452"
+    },
+    "Millennial_Harbinger_1837_Vol_08_hocr_searchtext.txt.gz": {
+     "md5": "c4d5b407d786943d68bb77403b721692",
+     "sha1": "3a656f6bd9bbd574ff22397c7ef98ed8441c2120",
+     "size": "662799"
+    },
+    "Millennial_Harbinger_1837_Vol_08_page_numbers.json": {
+     "md5": "b7eb800eb2ae2d9dbee4ffa2dbc9d4c7",
+     "sha1": "00923cc942b1f3231e45a05d0873edc4c9d73d77",
+     "size": "101403"
+    }
+   },
+   "rights_basis": [
+    "US: published 1837 <= 1930",
+    "EU/UK: edition 1837 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3380,
+   "file": "millennialharbinger1837.ia-ocr.jsonl.gz",
+   "file_sha256": "03aebaec92e3d16546f03766331fb4cfc85a50e62f4355c1916bafdedc562a27",
+   "file_bytes": 721426
+  },
+  {
+   "ia_identifier": "millennialharbinger1838",
+   "col_id": "col:1886",
+   "title": "The Millennial Harbinger (1838)",
+   "author": "Alexander Campbell",
+   "pub_year": 1838,
+   "scan_url": "https://archive.org/details/millennialharbinger1838",
+   "title_page_url": "https://archive.org/details/millennialharbinger1838/page/n4",
+   "leaf_url": "https://archive.org/details/millennialharbinger1838/page/n{leaf}",
+   "ia_files": {
+    "1838_The Millennial Harbinger (OCR)_hocr_pageindex.json.gz": {
+     "md5": "b21e8c1bb380b6e7403c272400652a7e",
+     "sha1": "d360cc28ea4ae06061ed66a1130519515da1d86b",
+     "size": "7173"
+    },
+    "1838_The Millennial Harbinger (OCR)_hocr_searchtext.txt.gz": {
+     "md5": "635da76f6a263ef095e89ddc28864b1b",
+     "sha1": "1a5713dbf2d6afca5caa622f440f704e72887908",
+     "size": "725790"
+    },
+    "1838_The Millennial Harbinger (OCR)_page_numbers.json": {
+     "md5": "e75699e26694159f5349c2ecd0cbc85f",
+     "sha1": "009449dfffd3898af372156208a12b78b1e28b71",
+     "size": "96973"
+    }
+   },
+   "rights_basis": [
+    "US: published 1838 <= 1930",
+    "EU/UK: edition 1838 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n4) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3186,
+   "file": "millennialharbinger1838.ia-ocr.jsonl.gz",
+   "file_sha256": "a0bf27509fe57dd9079ef9625d591bd08609238b5e6b7152699a005430280456",
+   "file_bytes": 779946
+  },
+  {
+   "ia_identifier": "millennialharbinger1840",
+   "col_id": "col:1888",
+   "title": "The Millennial Harbinger (1840)",
+   "author": "Alexander Campbell",
+   "pub_year": 1840,
+   "scan_url": "https://archive.org/details/millennialharbinger1840",
+   "title_page_url": "https://archive.org/details/millennialharbinger1840/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1840/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1840_Vol_11_hocr_pageindex.json.gz": {
+     "md5": "05fd3809c477229049c7660bb9710204",
+     "sha1": "7fc8480d98462d066f7220ff0abaa18179b0b8eb",
+     "size": "7290"
+    },
+    "Millennial_Harbinger_1840_Vol_11_hocr_searchtext.txt.gz": {
+     "md5": "ee44df1589f29752091adae7b3ddf26a",
+     "sha1": "878da6431575fb9ae5a92acf08507ea237e79f2a",
+     "size": "679790"
+    },
+    "Millennial_Harbinger_1840_Vol_11_page_numbers.json": {
+     "md5": "60f807c7ead4aaed7eeba69946442e95",
+     "sha1": "c4c2ab61961dbeddd1520a0c0b7c5b38f3499c5f",
+     "size": "99449"
+    }
+   },
+   "rights_basis": [
+    "US: published 1840 <= 1930",
+    "EU/UK: edition 1840 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4004,
+   "file": "millennialharbinger1840.ia-ocr.jsonl.gz",
+   "file_sha256": "38174d1ca5da5bb0792bfceb7913ca7dde424ef728953ee4b2fb97fff2c85f50",
+   "file_bytes": 748422
+  },
+  {
+   "ia_identifier": "millennialharbinger1841",
+   "col_id": "col:1889",
+   "title": "The Millennial Harbinger (1841)",
+   "author": "Alexander Campbell",
+   "pub_year": 1841,
+   "scan_url": "https://archive.org/details/millennialharbinger1841",
+   "title_page_url": "https://archive.org/details/millennialharbinger1841/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1841/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1841_Vol_12_hocr_pageindex.json.gz": {
+     "md5": "8cf2809b00c1f010d5e66754791aa95d",
+     "sha1": "f392edf81f054b582656f961d222ed6b26192160",
+     "size": "7609"
+    },
+    "Millennial_Harbinger_1841_Vol_12_hocr_searchtext.txt.gz": {
+     "md5": "8576691172d8287b7fc36e2336462189",
+     "sha1": "15e59bfb5e2e9f72cc1b071a4e04f6f3b4d65b83",
+     "size": "699603"
+    },
+    "Millennial_Harbinger_1841_Vol_12_page_numbers.json": {
+     "md5": "5f0c772846bd17c29459644c169a384c",
+     "sha1": "62331e441f388f438368c6d6586ebba6ff7dcfbf",
+     "size": "103518"
+    }
+   },
+   "rights_basis": [
+    "US: published 1841 <= 1930",
+    "EU/UK: edition 1841 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4031,
+   "file": "millennialharbinger1841.ia-ocr.jsonl.gz",
+   "file_sha256": "865a82ddfc84b6405dd60d8454cc34da9cd5b44508c33e9e118db29d213330ae",
+   "file_bytes": 767664
+  },
+  {
+   "ia_identifier": "millennialharbinger1842",
+   "col_id": "col:1890",
+   "title": "The Millennial Harbinger (1842)",
+   "author": "Alexander Campbell",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/millennialharbinger1842",
+   "title_page_url": "https://archive.org/details/millennialharbinger1842/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1842/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1842_Vol_13_hocr_pageindex.json.gz": {
+     "md5": "df016c886ec3b52bc79931cba4e00874",
+     "sha1": "ecd0995218acbc3b550ffb9c39d3eb4150db10a1",
+     "size": "7312"
+    },
+    "Millennial_Harbinger_1842_Vol_13_hocr_searchtext.txt.gz": {
+     "md5": "7f275ff2b1669c18a3046139bcf6f166",
+     "sha1": "267f4c1e82bbf486b9687cbf5bd67be302305096",
+     "size": "693599"
+    },
+    "Millennial_Harbinger_1842_Vol_13_page_numbers.json": {
+     "md5": "3e70a30e5564cbafa4b5296f12d45869",
+     "sha1": "2e7b892bc34a7c0aae8ba75bafc06a8af5b759d6",
+     "size": "99580"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "EU/UK: edition 1842 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4235,
+   "file": "millennialharbinger1842.ia-ocr.jsonl.gz",
+   "file_sha256": "27e56d9f81eacab1b82952726ef8602ad4a3ea6ba19cdd31b3e06b5c125b64c2",
+   "file_bytes": 764819
+  },
+  {
+   "ia_identifier": "millennialharbinger1843",
+   "col_id": "col:1891",
+   "title": "The Millennial Harbinger (1843)",
+   "author": "Alexander Campbell",
+   "pub_year": 1843,
+   "scan_url": "https://archive.org/details/millennialharbinger1843",
+   "title_page_url": "https://archive.org/details/millennialharbinger1843/page/n0",
+   "leaf_url": "https://archive.org/details/millennialharbinger1843/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1843_Vol_14_hocr_pageindex.json.gz": {
+     "md5": "37aba3554880b4a0459a1cbcf04d9356",
+     "sha1": "62b3915abfdec4fa9d42e81397493f82ddfc4b46",
+     "size": "7161"
+    },
+    "Millennial_Harbinger_1843_Vol_14_hocr_searchtext.txt.gz": {
+     "md5": "7ad0f7f45f0a83ba43b5c4062a03112c",
+     "sha1": "749695dd4b9a9b2cce1dab0f71ee8eba54b3ddeb",
+     "size": "694123"
+    },
+    "Millennial_Harbinger_1843_Vol_14_page_numbers.json": {
+     "md5": "39a36f1028c2755f7eb0a67210c7bedc",
+     "sha1": "be5687c02efe465f31a73b8ad048622cf8813aa4",
+     "size": "97493"
+    }
+   },
+   "rights_basis": [
+    "US: published 1843 <= 1930",
+    "EU/UK: edition 1843 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n0) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3926,
+   "file": "millennialharbinger1843.ia-ocr.jsonl.gz",
+   "file_sha256": "fc38f51443d68bc7d7c04971a554fdfdd10be9d8e58a6d189784e8e1cadd3826",
+   "file_bytes": 764768
+  },
+  {
+   "ia_identifier": "millennialharbinger1844",
+   "col_id": "col:1892",
+   "title": "The Millennial Harbinger (1844)",
+   "author": "Alexander Campbell",
+   "pub_year": 1844,
+   "scan_url": "https://archive.org/details/millennialharbinger1844",
+   "title_page_url": "https://archive.org/details/millennialharbinger1844/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1844/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1844_Vol_15_hocr_pageindex.json.gz": {
+     "md5": "ff0bd2c325ee3c1e395461f8f28386e9",
+     "sha1": "cf244fd65b1e0cf66e8216a4768b93b9c09481ba",
+     "size": "7920"
+    },
+    "Millennial_Harbinger_1844_Vol_15_hocr_searchtext.txt.gz": {
+     "md5": "395f57ea0ba02bb166e844424329b3ca",
+     "sha1": "e8bb1d1014b4189a8332c20f98ab2427caee642c",
+     "size": "753777"
+    },
+    "Millennial_Harbinger_1844_Vol_15_page_numbers.json": {
+     "md5": "17c6fc5c6f9a5e42f2a990ad29111e01",
+     "sha1": "da0329754e41237ba16a9c070955a32233d4628d",
+     "size": "107575"
+    }
+   },
+   "rights_basis": [
+    "US: published 1844 <= 1930",
+    "EU/UK: edition 1844 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3769,
+   "file": "millennialharbinger1844.ia-ocr.jsonl.gz",
+   "file_sha256": "7291190a96c41c5918a9a733af6c6d8d952cf1a799ce8ef20a94832f3824cab7",
+   "file_bytes": 819592
+  },
+  {
+   "ia_identifier": "millennialharbinger1845",
+   "col_id": "col:1893",
+   "title": "The Millennial Harbinger (1845)",
+   "author": "Alexander Campbell",
+   "pub_year": 1845,
+   "scan_url": "https://archive.org/details/millennialharbinger1845",
+   "title_page_url": "https://archive.org/details/millennialharbinger1845/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1845/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1845_Vol_16_hocr_pageindex.json.gz": {
+     "md5": "76b72134b82c9636570524e0e9a6bf71",
+     "sha1": "aa6d8f20c05e0251c3c8aa2faea07fa87150f937",
+     "size": "7321"
+    },
+    "Millennial_Harbinger_1845_Vol_16_hocr_searchtext.txt.gz": {
+     "md5": "f96d4c9a5f525c87da62ea584dadd871",
+     "sha1": "d5f30ca0e397493b666bc09ba1b0527f1ec182ed",
+     "size": "694246"
+    },
+    "Millennial_Harbinger_1845_Vol_16_page_numbers.json": {
+     "md5": "f6bdef8f17f6022a20b3c89e4eb18dfe",
+     "sha1": "7b4929de04ef924ffb960badfd8332cd36a53384",
+     "size": "99648"
+    }
+   },
+   "rights_basis": [
+    "US: published 1845 <= 1930",
+    "EU/UK: edition 1845 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3354,
+   "file": "millennialharbinger1845.ia-ocr.jsonl.gz",
+   "file_sha256": "448d9e981425efee46a871d3b9ffa374a4f0dcb4269c8128f2e67594928ec83a",
+   "file_bytes": 753355
+  },
+  {
+   "ia_identifier": "millennialharbinger1846",
+   "col_id": "col:1894",
+   "title": "The Millennial Harbinger (1846)",
+   "author": "Alexander Campbell",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/millennialharbinger1846",
+   "title_page_url": "https://archive.org/details/millennialharbinger1846/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1846/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1846_Vol_17_hocr_pageindex.json.gz": {
+     "md5": "5dfba75089c60476751dbdc19bc74db1",
+     "sha1": "204b6832f664807df7244140ada63aa62a2fcb50",
+     "size": "9113"
+    },
+    "Millennial_Harbinger_1846_Vol_17_hocr_searchtext.txt.gz": {
+     "md5": "f22cca4127753a86ddfc661054aa7c18",
+     "sha1": "4d555b62626bd91af476a99273d63109ed75372e",
+     "size": "813022"
+    },
+    "Millennial_Harbinger_1846_Vol_17_page_numbers.json": {
+     "md5": "dde9b826427c74fc45147112317fd970",
+     "sha1": "f2d729acd54ab948fed3bd6611fedceac364671b",
+     "size": "123833"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "EU/UK: edition 1846 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4260,
+   "file": "millennialharbinger1846.ia-ocr.jsonl.gz",
+   "file_sha256": "eb1e5786946abf4c78012c75b7a1213a5a9f2fa7752880e255c7ad9bb24e8939",
+   "file_bytes": 883873
+  },
+  {
+   "ia_identifier": "millennialharbinger1847",
+   "col_id": "col:1895",
+   "title": "The Millennial Harbinger (1847)",
+   "author": "Alexander Campbell",
+   "pub_year": 1847,
+   "scan_url": "https://archive.org/details/millennialharbinger1847",
+   "title_page_url": "https://archive.org/details/millennialharbinger1847/page/n11",
+   "leaf_url": "https://archive.org/details/millennialharbinger1847/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1847_Vol_18_hocr_pageindex.json.gz": {
+     "md5": "bd061f91a7515e312cdab77facfadc8e",
+     "sha1": "10e93528d3fc3914fc97450fc4a67a915a74f4da",
+     "size": "9209"
+    },
+    "Millennial_Harbinger_1847_Vol_18_hocr_searchtext.txt.gz": {
+     "md5": "7f2299313cd0146dc5e688fde2ec159f",
+     "sha1": "a6135f6ddd23644c611cfb7f6defb41b67637440",
+     "size": "801357"
+    },
+    "Millennial_Harbinger_1847_Vol_18_page_numbers.json": {
+     "md5": "bfb45137282c351463ca9409a8ba5c35",
+     "sha1": "f9e528805d5de5f9496081b0919997c98aa67f84",
+     "size": "124990"
+    }
+   },
+   "rights_basis": [
+    "US: published 1847 <= 1930",
+    "EU/UK: edition 1847 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n11) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4010,
+   "file": "millennialharbinger1847.ia-ocr.jsonl.gz",
+   "file_sha256": "f3c63a72f5f171966f45b65df7d93c463847c32da7ce211d3a8d2a50c5f47d61",
+   "file_bytes": 871354
+  },
+  {
+   "ia_identifier": "millennialharbinger1848",
+   "col_id": "col:1896",
+   "title": "The Millennial Harbinger (1848)",
+   "author": "Alexander Campbell",
+   "pub_year": 1848,
+   "scan_url": "https://archive.org/details/millennialharbinger1848",
+   "title_page_url": "https://archive.org/details/millennialharbinger1848/page/n13",
+   "leaf_url": "https://archive.org/details/millennialharbinger1848/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1848_Vol_19_hocr_pageindex.json.gz": {
+     "md5": "b5d068ac5fecbb3346e0807cd249b509",
+     "sha1": "9dd552192465133a399638d0e888d9473ac5c46c",
+     "size": "9112"
+    },
+    "Millennial_Harbinger_1848_Vol_19_hocr_searchtext.txt.gz": {
+     "md5": "e58c9032f220052fdeb5fbde8d2299dc",
+     "sha1": "747bfee6cf9ffec62da86fbf5b6c8db73a7cad60",
+     "size": "795362"
+    },
+    "Millennial_Harbinger_1848_Vol_19_page_numbers.json": {
+     "md5": "013720abf485cc7504c5865535477a33",
+     "sha1": "ff7b77bdb6e67915ad2278f289fccd8e1daba20e",
+     "size": "123621"
+    }
+   },
+   "rights_basis": [
+    "US: published 1848 <= 1930",
+    "EU/UK: edition 1848 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n13) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3944,
+   "file": "millennialharbinger1848.ia-ocr.jsonl.gz",
+   "file_sha256": "0c8fc4d109d4a0c71c7b744c577d995dd178984ab7d72be3c210fc435fa56409",
+   "file_bytes": 860074
+  },
+  {
+   "ia_identifier": "millennialharbinger1849",
+   "col_id": "col:1897",
+   "title": "The Millennial Harbinger (1849)",
+   "author": "Alexander Campbell",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/millennialharbinger1849",
+   "title_page_url": "https://archive.org/details/millennialharbinger1849/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1849/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1849_Vol_20_hocr_pageindex.json.gz": {
+     "md5": "a212916519ff5e6a2227d618dcc37e9d",
+     "sha1": "3d82baed5fc880b22bd68695a6acf3df2c601199",
+     "size": "9133"
+    },
+    "Millennial_Harbinger_1849_Vol_20_hocr_searchtext.txt.gz": {
+     "md5": "fc76d68cf0e044ccd2acb40cd2cf0e8d",
+     "sha1": "e3fbf148d789a8ce2adf321ac59ba495add8d78b",
+     "size": "778835"
+    },
+    "Millennial_Harbinger_1849_Vol_20_page_numbers.json": {
+     "md5": "01773f5de4fd1f38c1f8c43af77ca6e6",
+     "sha1": "10d6465260fe1ccaab83c4f018386839eafba1af",
+     "size": "123823"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "EU/UK: edition 1849 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4291,
+   "file": "millennialharbinger1849.ia-ocr.jsonl.gz",
+   "file_sha256": "728b80cacedb963ac58f4ac1a590522a5ce98967ac6817a0e22217be4bc85780",
+   "file_bytes": 848210
+  },
+  {
+   "ia_identifier": "millennialharbinger1850",
+   "col_id": "col:1898",
+   "title": "The Millennial Harbinger (1850)",
+   "author": "Alexander Campbell",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/millennialharbinger1850",
+   "title_page_url": "https://archive.org/details/millennialharbinger1850/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1850/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1850_Vol_21_hocr_pageindex.json.gz": {
+     "md5": "99499abe0da48f95bc8642c66c5fa79b",
+     "sha1": "77da815b1a7604c03b3af143f674312b48fdc85f",
+     "size": "9134"
+    },
+    "Millennial_Harbinger_1850_Vol_21_hocr_searchtext.txt.gz": {
+     "md5": "aef2d1166c39f869353249fa91a68ccd",
+     "sha1": "216ef698aeccfc7ffc6962fdff54f87c4a5fda86",
+     "size": "780970"
+    },
+    "Millennial_Harbinger_1850_Vol_21_page_numbers.json": {
+     "md5": "9cf10cc709843ff77d3ffb9331912480",
+     "sha1": "39ae5ebc6fd3aeca7388b0feceee83d3ed3dade4",
+     "size": "123906"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "EU/UK: edition 1850 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3899,
+   "file": "millennialharbinger1850.ia-ocr.jsonl.gz",
+   "file_sha256": "8d37f916c606e9982be1db3f8812a99029cf41ba5847a4d7bd4857446ca06f44",
+   "file_bytes": 847066
+  },
+  {
+   "ia_identifier": "millennialharbinger1851",
+   "col_id": "col:1899",
+   "title": "The Millennial Harbinger (1851)",
+   "author": "Alexander Campbell",
+   "pub_year": 1851,
+   "scan_url": "https://archive.org/details/millennialharbinger1851",
+   "title_page_url": "https://archive.org/details/millennialharbinger1851/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1851/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1851_Vol_22_hocr_pageindex.json.gz": {
+     "md5": "d75d0bfbe9140a22d7e3ed29ea9e043f",
+     "sha1": "d2340ee7b71748c203eff0a3593de75c42f321ac",
+     "size": "9129"
+    },
+    "Millennial_Harbinger_1851_Vol_22_hocr_searchtext.txt.gz": {
+     "md5": "e9530f2be83141e646a898262e271836",
+     "sha1": "f47312bf580fe24114b4e3467a85b7e2144d019e",
+     "size": "774881"
+    },
+    "Millennial_Harbinger_1851_Vol_22_page_numbers.json": {
+     "md5": "a62018911c130f006dd36b991b602d87",
+     "sha1": "09ac223dc2b52d7709e112e7f309cf65ed00b378",
+     "size": "123986"
+    }
+   },
+   "rights_basis": [
+    "US: published 1851 <= 1930",
+    "EU/UK: edition 1851 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3903,
+   "file": "millennialharbinger1851.ia-ocr.jsonl.gz",
+   "file_sha256": "65ccf86d343ff6281228fad89174c8eb04acd3f80cd91d367ff368e58dd02249",
+   "file_bytes": 842726
+  },
+  {
+   "ia_identifier": "millennialharbinger1852",
+   "col_id": "col:1900",
+   "title": "The Millennial Harbinger (1852)",
+   "author": "Alexander Campbell",
+   "pub_year": 1852,
+   "scan_url": "https://archive.org/details/millennialharbinger1852",
+   "title_page_url": "https://archive.org/details/millennialharbinger1852/page/n11",
+   "leaf_url": "https://archive.org/details/millennialharbinger1852/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1852_Vol_23_hocr_pageindex.json.gz": {
+     "md5": "e874d0fe0d50759b9219cf88a16f2965",
+     "sha1": "16f508f02544a10e25c3e10a80d2b20248c069d4",
+     "size": "9067"
+    },
+    "Millennial_Harbinger_1852_Vol_23_hocr_searchtext.txt.gz": {
+     "md5": "7b8adf8ae28a9d7f4a3738810c8a3ddc",
+     "sha1": "8ba355fb0b841fd8a1d2e8cf30a696313859ef1c",
+     "size": "769603"
+    },
+    "Millennial_Harbinger_1852_Vol_23_page_numbers.json": {
+     "md5": "2b213faf3d484849a71922d633d75c1a",
+     "sha1": "fe84a64bfafc15bf436f5a3aa6299df8d86c976f",
+     "size": "123101"
+    }
+   },
+   "rights_basis": [
+    "US: published 1852 <= 1930",
+    "EU/UK: edition 1852 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n11) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3774,
+   "file": "millennialharbinger1852.ia-ocr.jsonl.gz",
+   "file_sha256": "ccb37234be6f9c17ea76bc863afe3a413c32a150e072143537e724cb82c5e70a",
+   "file_bytes": 833999
+  },
+  {
+   "ia_identifier": "millennialharbinger1853",
+   "col_id": "col:1901",
+   "title": "The Millennial Harbinger (1853)",
+   "author": "Alexander Campbell",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/millennialharbinger1853",
+   "title_page_url": "https://archive.org/details/millennialharbinger1853/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1853/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1853_Vol_24_hocr_pageindex.json.gz": {
+     "md5": "be50fdc86d4dc88eaeb89c7453690cdf",
+     "sha1": "9cf8b40911b42393d6458ee12fb190da9f1a8d32",
+     "size": "9172"
+    },
+    "Millennial_Harbinger_1853_Vol_24_hocr_searchtext.txt.gz": {
+     "md5": "c19df0c9a7b6b07c9f64f975c29107d9",
+     "sha1": "4d518caeda730cab5bd45cf6211c3701187ddcb5",
+     "size": "843440"
+    },
+    "Millennial_Harbinger_1853_Vol_24_page_numbers.json": {
+     "md5": "0bb7a771a9d3ff3971d78126aa31ecdb",
+     "sha1": "7b5dc4babedd83d9796aed8dab30266d476248ab",
+     "size": "123545"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "EU/UK: edition 1853 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4223,
+   "file": "millennialharbinger1853.ia-ocr.jsonl.gz",
+   "file_sha256": "a5462084c3d4b055fbd2c298b38c3e55fb20631f5c554516efd8f0c98e6e7849",
+   "file_bytes": 916102
+  },
+  {
+   "ia_identifier": "millennialharbinger1854",
+   "col_id": "col:1902",
+   "title": "The Millennial Harbinger (1854)",
+   "author": "Alexander Campbell",
+   "pub_year": 1854,
+   "scan_url": "https://archive.org/details/millennialharbinger1854",
+   "title_page_url": "https://archive.org/details/millennialharbinger1854/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1854/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1854_Vol_25_hocr_pageindex.json.gz": {
+     "md5": "d2a92868793632af027d5692eebda07a",
+     "sha1": "d3c6867cd7ffc41f855dca77f89e0435c01edb61",
+     "size": "9171"
+    },
+    "Millennial_Harbinger_1854_Vol_25_hocr_searchtext.txt.gz": {
+     "md5": "8d75accdf0f2b2e428d8543968742cb1",
+     "sha1": "3fcadcbf4e32ea846dccc6ab92313f429c38c526",
+     "size": "814959"
+    },
+    "Millennial_Harbinger_1854_Vol_25_page_numbers.json": {
+     "md5": "4d3927860d33bbc7101ec516d64a54e1",
+     "sha1": "c0d8446b163e9a39c219d3e59f96ebf267c5a9df",
+     "size": "123786"
+    }
+   },
+   "rights_basis": [
+    "US: published 1854 <= 1930",
+    "EU/UK: edition 1854 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4349,
+   "file": "millennialharbinger1854.ia-ocr.jsonl.gz",
+   "file_sha256": "2c2ea6e3b1e85c3b36ea54131b5cbd65017675905f23a7783c81ba00590eddb1",
+   "file_bytes": 895887
+  },
+  {
+   "ia_identifier": "millennialharbinger1855",
+   "col_id": "col:1903",
+   "title": "The Millennial Harbinger (1855)",
+   "author": "Alexander Campbell",
+   "pub_year": 1855,
+   "scan_url": "https://archive.org/details/millennialharbinger1855",
+   "title_page_url": "https://archive.org/details/millennialharbinger1855/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1855/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1855_Vol_26_hocr_pageindex.json.gz": {
+     "md5": "c9e6a9fe79e388a3a37a942bfde66a97",
+     "sha1": "f15bcd50649cd50f96c821a4cf28a52492b08bf5",
+     "size": "9104"
+    },
+    "Millennial_Harbinger_1855_Vol_26_hocr_searchtext.txt.gz": {
+     "md5": "42e50ba5ff6adb39280b8c95ed1b8bf8",
+     "sha1": "3a4abf3a784532b26fe8150a03001f7f47a7372e",
+     "size": "795498"
+    },
+    "Millennial_Harbinger_1855_Vol_26_page_numbers.json": {
+     "md5": "a46c4499eddc16cef34ca39315dfc23f",
+     "sha1": "7b005defabdf8540578b781b9a91b6a084ebaeed",
+     "size": "125648"
+    }
+   },
+   "rights_basis": [
+    "US: published 1855 <= 1930",
+    "EU/UK: edition 1855 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4440,
+   "file": "millennialharbinger1855.ia-ocr.jsonl.gz",
+   "file_sha256": "d5dd5e1df12351c9578e19ec83b933ebac189229250de8c6c47c40f4a7dc99c8",
+   "file_bytes": 872503
+  },
+  {
+   "ia_identifier": "millennialharbinger1856",
+   "col_id": "col:1904",
+   "title": "The Millennial Harbinger (1856)",
+   "author": "Alexander Campbell",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/millennialharbinger1856",
+   "title_page_url": "https://archive.org/details/millennialharbinger1856/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1856/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1856_Vol_27_hocr_pageindex.json.gz": {
+     "md5": "b034324dfa41e3bf7ea755e9a0c0874e",
+     "sha1": "609312be0294592ae23b5c79e23a6c8aa123209d",
+     "size": "9033"
+    },
+    "Millennial_Harbinger_1856_Vol_27_hocr_searchtext.txt.gz": {
+     "md5": "d50fee7f09fb78803f48d735f677d5cb",
+     "sha1": "49e7d9b2a465f0898aabccced50fedad0c25edc9",
+     "size": "795114"
+    },
+    "Millennial_Harbinger_1856_Vol_27_page_numbers.json": {
+     "md5": "d0face92ab327a524c1c713d73f50159",
+     "sha1": "d425425f9fa9ee93515c9b20ab64cc88c121d621",
+     "size": "123396"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "EU/UK: edition 1856 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3789,
+   "file": "millennialharbinger1856.ia-ocr.jsonl.gz",
+   "file_sha256": "d0ba59d5c69abac335add22342045feeb8be4c23459d5d1e7894ab73a3cd3649",
+   "file_bytes": 858742
+  },
+  {
+   "ia_identifier": "millennialharbinger1857",
+   "col_id": "col:1905",
+   "title": "The Millennial Harbinger (1857)",
+   "author": "Alexander Campbell",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/millennialharbinger1857",
+   "title_page_url": "https://archive.org/details/millennialharbinger1857/page/n5",
+   "leaf_url": "https://archive.org/details/millennialharbinger1857/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1857_Vol_28_hocr_pageindex.json.gz": {
+     "md5": "758f62cad9ad4604b1872c6eba829039",
+     "sha1": "ef86f82518ad2adf9efd8c19dc1a985083a58c39",
+     "size": "9050"
+    },
+    "Millennial_Harbinger_1857_Vol_28_hocr_searchtext.txt.gz": {
+     "md5": "ede41fc53bd5393b471734b9a9b15e23",
+     "sha1": "04e32ca53ff99ae051241563724fa670d83bcf93",
+     "size": "772382"
+    },
+    "Millennial_Harbinger_1857_Vol_28_page_numbers.json": {
+     "md5": "758b44a98a907c3262b33a07a0c1ba8f",
+     "sha1": "b3a3fde851f0993634fc50f345fa98df7069b7b7",
+     "size": "122773"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "EU/UK: edition 1857 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3826,
+   "file": "millennialharbinger1857.ia-ocr.jsonl.gz",
+   "file_sha256": "4ad633890a6d00848e083ea69ad299b9a914a6d071169ae7c8fe0a44fbf4ecc2",
+   "file_bytes": 837754
+  },
+  {
+   "ia_identifier": "millennialharbinger1858",
+   "col_id": "col:1906",
+   "title": "The Millennial Harbinger (1858)",
+   "author": "Alexander Campbell",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/millennialharbinger1858",
+   "title_page_url": "https://archive.org/details/millennialharbinger1858/page/n8",
+   "leaf_url": "https://archive.org/details/millennialharbinger1858/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1858_Vol_29_hocr_pageindex.json.gz": {
+     "md5": "c8ac74ecf5704d80e9ef73efd47ae98d",
+     "sha1": "9a454529474fa07e25ed44bd461801cac0d848a0",
+     "size": "9161"
+    },
+    "Millennial_Harbinger_1858_Vol_29_hocr_searchtext.txt.gz": {
+     "md5": "a791bc5c98dcf5686bbf1436bc8d6d2c",
+     "sha1": "0da8cabb13c2589fe9fc185add5203e76f589401",
+     "size": "784811"
+    },
+    "Millennial_Harbinger_1858_Vol_29_page_numbers.json": {
+     "md5": "b89bc76d12619706d9d51025a44a8ead",
+     "sha1": "46c7482aa6487719926ea07399e778fc9caf4c22",
+     "size": "124495"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "EU/UK: edition 1858 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n8) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4565,
+   "file": "millennialharbinger1858.ia-ocr.jsonl.gz",
+   "file_sha256": "ea0d2c1d9341041dfd0fa79b04697ec14d239afd4ceb7f076f30ea76e1409b7d",
+   "file_bytes": 861252
+  },
+  {
+   "ia_identifier": "millennialharbinger1859",
+   "col_id": "col:1907",
+   "title": "The Millennial Harbinger (1859)",
+   "author": "Alexander Campbell",
+   "pub_year": 1859,
+   "scan_url": "https://archive.org/details/millennialharbinger1859",
+   "title_page_url": "https://archive.org/details/millennialharbinger1859/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1859/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1859_Vol_30_hocr_pageindex.json.gz": {
+     "md5": "631f59f50ca7cdb63a8a048d582d0da8",
+     "sha1": "e7b35039148b74f9e34ee64f9c5926fd7fca5747",
+     "size": "9098"
+    },
+    "Millennial_Harbinger_1859_Vol_30_hocr_searchtext.txt.gz": {
+     "md5": "71a674668fb2d252e891f15cb0c8025a",
+     "sha1": "840b123ed5fb562a453d7b59a1b369597c478b5e",
+     "size": "787457"
+    },
+    "Millennial_Harbinger_1859_Vol_30_page_numbers.json": {
+     "md5": "c062ab1bfcef400561e88d5dfa038e7d",
+     "sha1": "e134205a7d0345d44608d4d06ef92c6df16237a3",
+     "size": "123657"
+    }
+   },
+   "rights_basis": [
+    "US: published 1859 <= 1930",
+    "EU/UK: edition 1859 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4086,
+   "file": "millennialharbinger1859.ia-ocr.jsonl.gz",
+   "file_sha256": "426a57bfa992af9cc8be0e4ed0c1ebe33e1eecb890caa2a14413e98bc94e365a",
+   "file_bytes": 855727
+  },
+  {
+   "ia_identifier": "millennialharbinger1860",
+   "col_id": "col:1908",
+   "title": "The Millennial Harbinger (1860)",
+   "author": "Alexander Campbell",
+   "pub_year": 1860,
+   "scan_url": "https://archive.org/details/millennialharbinger1860",
+   "title_page_url": "https://archive.org/details/millennialharbinger1860/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1860/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1860_Vol_31_hocr_pageindex.json.gz": {
+     "md5": "4c2ffddab2b4bff434934dd4cdedf390",
+     "sha1": "1ce3f6e7c07212b6eaf737b1f6a6bc6068a53469",
+     "size": "8960"
+    },
+    "Millennial_Harbinger_1860_Vol_31_hocr_searchtext.txt.gz": {
+     "md5": "7b36a36aba82cdabc577cd8467a61abf",
+     "sha1": "b3e6be32b32f05191566cd7f99070bd13c9544c3",
+     "size": "780466"
+    },
+    "Millennial_Harbinger_1860_Vol_31_page_numbers.json": {
+     "md5": "d6d950b5f5b7e43461e536999098b2ac",
+     "sha1": "da3a379c8b77c16a332f4039f7537f514ca89a08",
+     "size": "122789"
+    }
+   },
+   "rights_basis": [
+    "US: published 1860 <= 1930",
+    "EU/UK: edition 1860 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4328,
+   "file": "millennialharbinger1860.ia-ocr.jsonl.gz",
+   "file_sha256": "0174e84a662164524dc23929ec8e1afe42b256bbce5059d336ee676b0b7e7cd8",
+   "file_bytes": 852251
+  },
+  {
+   "ia_identifier": "millennialharbinger1861",
+   "col_id": "col:1909",
+   "title": "The Millennial Harbinger (1861)",
+   "author": "Alexander Campbell",
+   "pub_year": 1861,
+   "scan_url": "https://archive.org/details/millennialharbinger1861",
+   "title_page_url": "https://archive.org/details/millennialharbinger1861/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1861/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1861_Vol_32_hocr_pageindex.json.gz": {
+     "md5": "0e3445fcb2475c1b8872d8a55a7055bd",
+     "sha1": "703ae6efba835669514e1ee6a5aaae180c2aaed6",
+     "size": "8976"
+    },
+    "Millennial_Harbinger_1861_Vol_32_hocr_searchtext.txt.gz": {
+     "md5": "9aeb3e8c954956fb4d8efef046cb6442",
+     "sha1": "ec5feef658ffef36f5778a8638e18a5253156cfe",
+     "size": "768824"
+    },
+    "Millennial_Harbinger_1861_Vol_32_page_numbers.json": {
+     "md5": "6092a6040a8c73a86cc8a605fbfe24d6",
+     "sha1": "c6dce4bed94b4a838042eb222ce05755aa054c47",
+     "size": "122287"
+    }
+   },
+   "rights_basis": [
+    "US: published 1861 <= 1930",
+    "EU/UK: edition 1861 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4376,
+   "file": "millennialharbinger1861.ia-ocr.jsonl.gz",
+   "file_sha256": "3e6972d0d8ccad6e2b390d43e9a199a5e81982ca3c7c6ae430503cb22f7483ad",
+   "file_bytes": 841818
+  },
+  {
+   "ia_identifier": "millennialharbinger1862",
+   "col_id": "col:1910",
+   "title": "The Millennial Harbinger (1862)",
+   "author": "Alexander Campbell",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/millennialharbinger1862",
+   "title_page_url": "https://archive.org/details/millennialharbinger1862/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1862/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1862_Vol_33_hocr_pageindex.json.gz": {
+     "md5": "7a0aeaeaf37fde6bc7ffe9377b0445bc",
+     "sha1": "8d4d31d7617f84b96d5fb11e10cecfda00a86b8b",
+     "size": "7261"
+    },
+    "Millennial_Harbinger_1862_Vol_33_hocr_searchtext.txt.gz": {
+     "md5": "e6acc29f89190d6c512df4f455bf223c",
+     "sha1": "0345a88f3f6e348f60d8955e52fc161b604522b1",
+     "size": "625929"
+    },
+    "Millennial_Harbinger_1862_Vol_33_page_numbers.json": {
+     "md5": "a625ae47e17f1a6ce71bf3922c18d446",
+     "sha1": "635f6bdc7399db939c7ae58c377f5e3069702e0e",
+     "size": "99396"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "EU/UK: edition 1862 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3362,
+   "file": "millennialharbinger1862.ia-ocr.jsonl.gz",
+   "file_sha256": "e8f358af86b3f1b8e06ed6ba77c804adac91c39d831c4dea4272b50ee6beb702",
+   "file_bytes": 681389
+  },
+  {
+   "ia_identifier": "millennialharbinger1863",
+   "col_id": "col:1911",
+   "title": "The Millennial Harbinger (1863)",
+   "author": "Alexander Campbell",
+   "pub_year": 1863,
+   "scan_url": "https://archive.org/details/millennialharbinger1863",
+   "title_page_url": "https://archive.org/details/millennialharbinger1863/page/n5",
+   "leaf_url": "https://archive.org/details/millennialharbinger1863/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1863_Vol_34_hocr_pageindex.json.gz": {
+     "md5": "480151e499dbc912ac5d6a9d491820a4",
+     "sha1": "f89bd9d6d777d77f8e980874f097a31a44ec6c1d",
+     "size": "7221"
+    },
+    "Millennial_Harbinger_1863_Vol_34_hocr_searchtext.txt.gz": {
+     "md5": "4abc41c6eee5d0418e79b8fcd75c0b43",
+     "sha1": "e584b7d3a940dd33b42d8b2d084b78e5c4a625d6",
+     "size": "605425"
+    },
+    "Millennial_Harbinger_1863_Vol_34_page_numbers.json": {
+     "md5": "9a2b9fed2ceb935ca76357d18cf976f9",
+     "sha1": "df375598c81925ee56e5e64da034952f6d079ee3",
+     "size": "98606"
+    }
+   },
+   "rights_basis": [
+    "US: published 1863 <= 1930",
+    "EU/UK: edition 1863 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3315,
+   "file": "millennialharbinger1863.ia-ocr.jsonl.gz",
+   "file_sha256": "a52edaa4e644c37c0939422f0a3c3d64f2800b10e7267109f942ec720ef1b1b9",
+   "file_bytes": 660077
+  },
+  {
+   "ia_identifier": "millennialharbinger1864",
+   "col_id": "col:1912",
+   "title": "The Millennial Harbinger (1864)",
+   "author": "Alexander Campbell",
+   "pub_year": 1864,
+   "scan_url": "https://archive.org/details/millennialharbinger1864",
+   "title_page_url": "https://archive.org/details/millennialharbinger1864/page/n11",
+   "leaf_url": "https://archive.org/details/millennialharbinger1864/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1864_Vol_35_hocr_pageindex.json.gz": {
+     "md5": "3d91f5b45b0fde1478693b739fa759c1",
+     "sha1": "82694d1635f1e9032786cb25e5a9da687ff0b2a6",
+     "size": "7116"
+    },
+    "Millennial_Harbinger_1864_Vol_35_hocr_searchtext.txt.gz": {
+     "md5": "b69e26ed3d8e5a49475dcc4ad49f25b9",
+     "sha1": "db691c246c0266c1b222ca4a79fdef13a2ed88a2",
+     "size": "612782"
+    },
+    "Millennial_Harbinger_1864_Vol_35_page_numbers.json": {
+     "md5": "f6f3788c24458eaaf06767fff8bc7b53",
+     "sha1": "8b8f4d5f26f5398c31b0b403330c08db52fe9da4",
+     "size": "97672"
+    }
+   },
+   "rights_basis": [
+    "US: published 1864 <= 1930",
+    "EU/UK: edition 1864 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n11) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2932,
+   "file": "millennialharbinger1864.ia-ocr.jsonl.gz",
+   "file_sha256": "e42febf745ba519a2b7142595187b02bab1866b653fbe2df0f443622ab56223e",
+   "file_bytes": 660201
+  },
+  {
+   "ia_identifier": "millennialharbinger1865",
+   "col_id": "col:1913",
+   "title": "The Millennial Harbinger (1865)",
+   "author": "Alexander Campbell",
+   "pub_year": 1865,
+   "scan_url": "https://archive.org/details/millennialharbinger1865",
+   "title_page_url": "https://archive.org/details/millennialharbinger1865/page/n5",
+   "leaf_url": "https://archive.org/details/millennialharbinger1865/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1865_Vol_36_hocr_pageindex.json.gz": {
+     "md5": "9cabdcf730d99468c01dfa19c823d346",
+     "sha1": "23a6927d7aa8cbcb21b1552b00a9f22772a47483",
+     "size": "7223"
+    },
+    "Millennial_Harbinger_1865_Vol_36_hocr_searchtext.txt.gz": {
+     "md5": "af00035b67eae99e291beaf26777dc6f",
+     "sha1": "d7e43a4e7747aa5323ae4ff7221dc61fbf8934f6",
+     "size": "633893"
+    },
+    "Millennial_Harbinger_1865_Vol_36_page_numbers.json": {
+     "md5": "ef37b88cb8797cf256e37ecde5197964",
+     "sha1": "1be0fef4313d24a456d402ce3d529bce9a1f1329",
+     "size": "98554"
+    }
+   },
+   "rights_basis": [
+    "US: published 1865 <= 1930",
+    "EU/UK: edition 1865 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2466,
+   "file": "millennialharbinger1865.ia-ocr.jsonl.gz",
+   "file_sha256": "70f10b409fe0f07a99a91db209ff50fb8632d09f4c9c435fd0fd2c1d7a74dc99",
+   "file_bytes": 675541
+  },
+  {
+   "ia_identifier": "millennialharbinger1866",
+   "col_id": "col:1914",
+   "title": "The Millennial Harbinger (1866)",
+   "author": "Alexander Campbell",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/millennialharbinger1866",
+   "title_page_url": "https://archive.org/details/millennialharbinger1866/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1866/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1866_Vol_37_hocr_pageindex.json.gz": {
+     "md5": "ab7f603c6f70ac1114c57ab83c1b7867",
+     "sha1": "a3e3a14562fcd5e9b2e61ff1a3590ce82fccb146",
+     "size": "7177"
+    },
+    "Millennial_Harbinger_1866_Vol_37_hocr_searchtext.txt.gz": {
+     "md5": "51315228b1f8bffb2d954f0ceecaebdb",
+     "sha1": "f6289d6c6d93e6f5db501f0875b0077116aaa8a2",
+     "size": "579290"
+    },
+    "Millennial_Harbinger_1866_Vol_37_page_numbers.json": {
+     "md5": "d005ed14e314ad8ea6fc383ce0c07052",
+     "sha1": "613f2fd8f15e94cbe7c1729531c1a3aa6d7932e9",
+     "size": "100177"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "EU/UK: edition 1866 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2920,
+   "file": "millennialharbinger1866.ia-ocr.jsonl.gz",
+   "file_sha256": "c41e75604647a2025b32f6b0fcb03bcad0d7d311bc7a1f0910a0183c19ba39db",
+   "file_bytes": 628392
+  },
+  {
+   "ia_identifier": "millennialharbinger1867",
+   "col_id": "col:1915",
+   "title": "The Millennial Harbinger (1867)",
+   "author": "Alexander Campbell",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/millennialharbinger1867",
+   "title_page_url": "https://archive.org/details/millennialharbinger1867/page/n13",
+   "leaf_url": "https://archive.org/details/millennialharbinger1867/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1867_Vol_38_hocr_pageindex.json.gz": {
+     "md5": "216fef1e004b56298098efe5f2c6093c",
+     "sha1": "5be244ec42ca7216e06f30e1b2f614d30374fce5",
+     "size": "8717"
+    },
+    "Millennial_Harbinger_1867_Vol_38_hocr_searchtext.txt.gz": {
+     "md5": "fc51c308c605241aa4c9ba96570470a3",
+     "sha1": "354476e83b5ee366ee010be3e57b02af7ce9476e",
+     "size": "685228"
+    },
+    "Millennial_Harbinger_1867_Vol_38_page_numbers.json": {
+     "md5": "c19853529b5f547c841ebf5d7620fd52",
+     "sha1": "419a63f6d3df119ed3505376f68d2b639b7d7f53",
+     "size": "119826"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "EU/UK: edition 1867 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n13) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3928,
+   "file": "millennialharbinger1867.ia-ocr.jsonl.gz",
+   "file_sha256": "4ec11565ad2e8d4e443eab70d98843aa50acb3eb9ac63d867a365cec5c9b951f",
+   "file_bytes": 750531
+  },
+  {
+   "ia_identifier": "millennialharbinger1868",
+   "col_id": "col:1916",
+   "title": "The Millennial Harbinger (1868)",
+   "author": "Alexander Campbell",
+   "pub_year": 1868,
+   "scan_url": "https://archive.org/details/millennialharbinger1868",
+   "title_page_url": "https://archive.org/details/millennialharbinger1868/page/n9",
+   "leaf_url": "https://archive.org/details/millennialharbinger1868/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1868_Vol_39_hocr_pageindex.json.gz": {
+     "md5": "ffd540cb208deaf8ebb8b2ad10201264",
+     "sha1": "48776924aff2e788d92bd1fcb1c049e38458bf00",
+     "size": "7571"
+    },
+    "Millennial_Harbinger_1868_Vol_39_hocr_searchtext.txt.gz": {
+     "md5": "d9b42605016843d26a70ff26858ee1ac",
+     "sha1": "785ea288f7527d72d0b3f1689e98e71cde156cf4",
+     "size": "604666"
+    },
+    "Millennial_Harbinger_1868_Vol_39_page_numbers.json": {
+     "md5": "2ccbe92f10cf992efdde324784ce6d7a",
+     "sha1": "d838aa94fd231e273de04a92848aa5d3c0ebeaee",
+     "size": "104428"
+    }
+   },
+   "rights_basis": [
+    "US: published 1868 <= 1930",
+    "EU/UK: edition 1868 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3310,
+   "file": "millennialharbinger1868.ia-ocr.jsonl.gz",
+   "file_sha256": "ae62cc3d641da5ed2d3f0bcfd6dba4b82e42838449b26b84e138de118dc5633d",
+   "file_bytes": 657764
+  },
+  {
+   "ia_identifier": "millennialharbinger1869",
+   "col_id": "col:1917",
+   "title": "The Millennial Harbinger (1869)",
+   "author": "Alexander Campbell",
+   "pub_year": 1869,
+   "scan_url": "https://archive.org/details/millennialharbinger1869",
+   "title_page_url": "https://archive.org/details/millennialharbinger1869/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1869/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1869_Vol_40_hocr_pageindex.json.gz": {
+     "md5": "e48ea64a36d20ae8ff9918947a47f27a",
+     "sha1": "ef66173509c7f6ef5ef5e5aa0b28bc52792ce2a2",
+     "size": "9012"
+    },
+    "Millennial_Harbinger_1869_Vol_40_hocr_searchtext.txt.gz": {
+     "md5": "745b745829e3460760666b0c95a36c83",
+     "sha1": "f81db8da61fc2bf49cfc9c39a5a2361a9c98e898",
+     "size": "704393"
+    },
+    "Millennial_Harbinger_1869_Vol_40_page_numbers.json": {
+     "md5": "f7ee28558b029dd859cb3147b2467a7b",
+     "sha1": "75c473a68bfa591f42471962b5bd3c8647a4d973",
+     "size": "123664"
+    }
+   },
+   "rights_basis": [
+    "US: published 1869 <= 1930",
+    "EU/UK: edition 1869 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3924,
+   "file": "millennialharbinger1869.ia-ocr.jsonl.gz",
+   "file_sha256": "8a22f8e8b5e8406108f8154df76c3763585d0dec467399298be8de113d241e0e",
+   "file_bytes": 765879
+  },
+  {
+   "ia_identifier": "millennialharbinger1870",
+   "col_id": "col:1918",
+   "title": "The Millennial Harbinger (1870)",
+   "author": "Alexander Campbell",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/millennialharbinger1870",
+   "title_page_url": "https://archive.org/details/millennialharbinger1870/page/n7",
+   "leaf_url": "https://archive.org/details/millennialharbinger1870/page/n{leaf}",
+   "ia_files": {
+    "Millennial_Harbinger_1870_Vol_41_hocr_pageindex.json.gz": {
+     "md5": "dbe84945da4264c26750900eb90497ac",
+     "sha1": "852ad43235641b6ab13978f21d6987ffa58a7190",
+     "size": "9058"
+    },
+    "Millennial_Harbinger_1870_Vol_41_hocr_searchtext.txt.gz": {
+     "md5": "b4a0b21e6ecb56ad4ca85bde59e90f1b",
+     "sha1": "50e3b2df8eb073d46654162a1ef8b25d7f0c798c",
+     "size": "692664"
+    },
+    "Millennial_Harbinger_1870_Vol_41_page_numbers.json": {
+     "md5": "37c9a8602e1ec874915d3800cdfd92bc",
+     "sha1": "15be7c095ea24fbae5e82458affe5d3278943ab4",
+     "size": "123906"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "EU/UK: edition 1870 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3303,
+   "file": "millennialharbinger1870.ia-ocr.jsonl.gz",
+   "file_sha256": "b32679f856e470332ab51aea1ba5dba06da309446adf709593893a83ff5feb67",
+   "file_bytes": 744644
+  },
+  {
+   "ia_identifier": "lifeinarisensav00candgoog",
+   "col_id": "col:1924",
+   "title": "Life in a risen Saviour, discourses on the argument of the 15th chapter of 1st Corinthians",
+   "author": "Robert Smith Candlish",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/lifeinarisensav00candgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lifeinarisensav00candgoog_djvu.txt": {
+     "md5": "955f821910f745dec837e2117c237806",
+     "sha1": "9b6a89a3dee722af40442856cb0f2cc77d0b9ec0",
+     "size": "726571"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "EU/UK: edition 1858 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (OCR text, no page index) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2516,
+   "file": "lifeinarisensav00candgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "cd2156c933b879391c11978ced6bca03bda3bae1202eb5b1c3d2f6f0e91bf61f",
+   "file_bytes": 288849
+  },
+  {
+   "ia_identifier": "atonementitsreal00cand",
+   "col_id": "col:1925",
+   "title": "Atonement : its reality, completeness, and extent /",
+   "author": "Candlish, Robert Smith, 1806-1873",
+   "pub_year": 1861,
+   "scan_url": "https://archive.org/details/atonementitsreal00cand",
+   "title_page_url": "https://archive.org/details/atonementitsreal00cand/page/n7",
+   "leaf_url": "https://archive.org/details/atonementitsreal00cand/page/n{leaf}",
+   "ia_files": {
+    "atonementitsreal00cand_hocr_pageindex.json.gz": {
+     "md5": "06e74731edd2378257a01b68984179ab",
+     "sha1": "288e165c543414ea8d7492a61c9c96f8e224eac0",
+     "size": "4886"
+    },
+    "atonementitsreal00cand_hocr_searchtext.txt.gz": {
+     "md5": "be8efb44e253434708799dc29df3968d",
+     "sha1": "4403c0da4c4d4fff4139bfdd923262ba4057b911",
+     "size": "229630"
+    },
+    "atonementitsreal00cand_page_numbers.json": {
+     "md5": "76d759a2c53143b095272f98bd32f11e",
+     "sha1": "0e269018b7bd3c76dc07fb6289f45fc1d025de7b",
+     "size": "68607"
+    }
+   },
+   "rights_basis": [
+    "US: published 1861 <= 1930",
+    "EU/UK: edition 1861 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n7) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1889,
+   "file": "atonementitsreal00cand.ia-ocr.jsonl.gz",
+   "file_sha256": "4f120c9cc0bc4215ff1a3def34328a216e2cee176d24d46246c41a1be547ce4f",
+   "file_bytes": 252054
+  },
+  {
+   "ia_identifier": "firstepistlejoh00candgoog",
+   "col_id": "col:1926",
+   "title": "The first epistle of John expounded in a series of lectures",
+   "author": "Robert Smith Candlish",
+   "pub_year": 1869,
+   "scan_url": "https://archive.org/details/firstepistlejoh00candgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "firstepistlejoh00candgoog_djvu.txt": {
+     "md5": "8391ec5dec6868c3b4a6161093bd4b5d",
+     "sha1": "05cd758371757316d3d085d783a74d793f94e2b8",
+     "size": "556183"
+    }
+   },
+   "rights_basis": [
+    "US: published 1869 <= 1930",
+    "EU/UK: edition 1869 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (OCR text, no page index) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1406,
+   "file": "firstepistlejoh00candgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "4d3cea42260b8e859b03fdb687917d1f4a8933381128099b9f700ac123cd629f",
+   "file_bytes": 204088
+  },
+  {
+   "ia_identifier": "prayerabrokenhe00candgoog",
+   "col_id": "col:1927",
+   "title": "The prayer of a broken heart, an exposition of the 51st Psalm",
+   "author": "Robert Smith Candlish",
+   "pub_year": 1873,
+   "scan_url": "https://archive.org/details/prayerabrokenhe00candgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "prayerabrokenhe00candgoog_djvu.txt": {
+     "md5": "cfb9678c9de39cf9d4bfcdfce452f912",
+     "sha1": "2879bf60d06cb50bf4cbd8662a3faeee1de32cc3",
+     "size": "124974"
+    }
+   },
+   "rights_basis": [
+    "US: published 1873 <= 1930",
+    "EU/UK life+70: Robert Smith Candlish d. 1873",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 383,
+   "file": "prayerabrokenhe00candgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "2ec3404fbc21683da2e65d20e932e8d82e03c27a4912f0654720d40fcbd708fb",
+   "file_bytes": 48955
+  },
+  {
+   "ia_identifier": "twogreatcommandm00cand",
+   "col_id": "col:1928",
+   "title": "The two great commandments: Love the Lord thy God with all thy heart, and thy neighbor as thyself : illustrated in a series of discourses on the 12th chapter of the Epistle to the Romans ..",
+   "author": "Candlish, Robert Smith, 1806-1873",
+   "pub_year": 1860,
+   "scan_url": "https://archive.org/details/twogreatcommandm00cand",
+   "title_page_url": "https://archive.org/details/twogreatcommandm00cand/page/n5",
+   "leaf_url": "https://archive.org/details/twogreatcommandm00cand/page/n{leaf}",
+   "ia_files": {
+    "twogreatcommandm00cand_hocr_pageindex.json.gz": {
+     "md5": "9b9abe19de5e6dc2836abe7ee4fcfcc6",
+     "sha1": "ad470934f6bf39b08bdaf1ed0ff729d04ff064de",
+     "size": "4490"
+    },
+    "twogreatcommandm00cand_hocr_searchtext.txt.gz": {
+     "md5": "cbd5450f86d1774fbb44cac9aa4835e0",
+     "sha1": "0cc34a5f9ef2729b98934a5a70dca11df8f56d98",
+     "size": "216657"
+    },
+    "twogreatcommandm00cand_page_numbers.json": {
+     "md5": "497ba8accae438fd5cf0d6ca077e51b0",
+     "sha1": "487f57d6c3dc48bc208d26d18f8452c2970c2fb2",
+     "size": "64112"
+    }
+   },
+   "rights_basis": [
+    "US: published 1860 <= 1930",
+    "EU/UK: edition 1860 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 827,
+   "file": "twogreatcommandm00cand.ia-ocr.jsonl.gz",
+   "file_sha256": "4bfa471a173afd2001f9210db45f2acb9cdb7d806f368e5c4c7f74f8dd077bd8",
+   "file_bytes": 215747
+  },
+  {
+   "ia_identifier": "catechismforuseo00cape",
+   "col_id": "col:1934",
+   "title": "Catechism for the use of the Methodist missions :",
+   "author": "Capers, William, 1790-1855",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/catechismforuseo00cape",
+   "title_page_url": "https://archive.org/details/catechismforuseo00cape/page/n1",
+   "leaf_url": "https://archive.org/details/catechismforuseo00cape/page/n{leaf}",
+   "ia_files": {
+    "catechismforuseo00cape_hocr_pageindex.json.gz": {
+     "md5": "3cb8e8ca69d95264aca09eed4bbce8cf",
+     "sha1": "166678d12b22be270c1e89314f4cbe2749abd42b",
+     "size": "511"
+    },
+    "catechismforuseo00cape_hocr_searchtext.txt.gz": {
+     "md5": "f7b948a9bbd2cba885b0813c2e596a74",
+     "sha1": "3c7779c5dc7b125d1ce296b30a1e19c4a7062011",
+     "size": "16100"
+    },
+    "catechismforuseo00cape_page_numbers.json": {
+     "md5": "124cbe42503795005e89bf8b597d7878",
+     "sha1": "5f3ad3b98fb84592e3367839838dd6d662c43b8b",
+     "size": "7570"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "EU/UK: edition 1853 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n1) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 394,
+   "file": "catechismforuseo00cape.ia-ocr.jsonl.gz",
+   "file_sha256": "792580563304c171fc27fe2ee2b35c404d2042fee0cda6f347a36162aec30b36",
+   "file_bytes": 21121
+  },
+  {
+   "ia_identifier": "dli.csl.5094",
+   "col_id": "col:1936",
+   "title": "Memoir of William Carey, D.D",
+   "author": "Carey, Eustace",
+   "pub_year": 1836,
+   "scan_url": "https://archive.org/details/dli.csl.5094",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "5094_djvu.txt": {
+     "md5": "cd3fa783a759cd52b83d61e6b4678904",
+     "sha1": "c09036cc7f15770ef898acf708bceeeaa8317c65",
+     "size": "987232"
+    }
+   },
+   "rights_basis": [
+    "US: published 1836 <= 1930",
+    "EU/UK: edition 1836 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (OCR text, no page index) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2535,
+   "file": "dli.csl.5094.ia-ocr.jsonl.gz",
+   "file_sha256": "f37b5dfcee4076a6933dc21d4647fc5657835ba2a4da155fbc07f9f0a7ca986b",
+   "file_bytes": 398977
+  },
+  {
+   "ia_identifier": "overweightsofjoy00carm",
+   "col_id": "col:1940",
+   "title": "Overweights of joy",
+   "author": "Carmichael, Amy, 1867-1951",
+   "pub_year": 1906,
+   "scan_url": "https://archive.org/details/overweightsofjoy00carm",
+   "title_page_url": "https://archive.org/details/overweightsofjoy00carm/page/n7",
+   "leaf_url": "https://archive.org/details/overweightsofjoy00carm/page/n{leaf}",
+   "ia_files": {
+    "overweightsofjoy00carm_hocr_pageindex.json.gz": {
+     "md5": "dc40ac981add27bb071f07f240db8f9a",
+     "sha1": "3b5724e4e6a57b153b17bba9d06f5838f0c2ee8d",
+     "size": "4529"
+    },
+    "overweightsofjoy00carm_hocr_searchtext.txt.gz": {
+     "md5": "f11cd8cd0ac502ca475190f77596057f",
+     "sha1": "9cf686506cb466ee51335e74da9e6058c793508b",
+     "size": "190650"
+    },
+    "overweightsofjoy00carm_page_numbers.json": {
+     "md5": "ec7fd4f100ee27b481baa0dc150dac77",
+     "sha1": "a5e5e056da8ead92fba8bcb73d087f1890167b9a",
+     "size": "66250"
+    }
+   },
+   "rights_basis": [
+    "US: published 1906 <= 1930",
+    "EU/UK life+70: Carmichael, Amy, 1867-1951 d. 1951",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1230,
+   "file": "overweightsofjoy00carm.ia-ocr.jsonl.gz",
+   "file_sha256": "724afdc3e9084f3bf4016686816f316334a71f87395aac2a8836f094c2178e30",
+   "file_bytes": 202394
+  },
+  {
+   "ia_identifier": "raglandpioneer00carm_0",
+   "col_id": "col:1941",
+   "title": "Ragland, pioneer",
+   "author": "Carmichael, Amy, 1867-1951",
+   "pub_year": 1922,
+   "scan_url": "https://archive.org/details/raglandpioneer00carm_0",
+   "title_page_url": "https://archive.org/details/raglandpioneer00carm_0/page/n1",
+   "leaf_url": "https://archive.org/details/raglandpioneer00carm_0/page/n{leaf}",
+   "ia_files": {
+    "raglandpioneer00carm_0_hocr_pageindex.json.gz": {
+     "md5": "64c40e2f5cf973f990b1119036b8b311",
+     "sha1": "a6e841957b37c06b938ff63d84094e6a50336e3c",
+     "size": "2071"
+    },
+    "raglandpioneer00carm_0_hocr_searchtext.txt.gz": {
+     "md5": "0af59866847cc22fc75b107d8dedaab2",
+     "sha1": "3e576d72d59b41e5c02bb20606b564bf6a4a903e",
+     "size": "71453"
+    },
+    "raglandpioneer00carm_0_page_numbers.json": {
+     "md5": "1cc1b11cd48a60fba870a7260300dd36",
+     "sha1": "7140aad81652c9f1fbcd54fc760babf3c9872724",
+     "size": "30509"
+    }
+   },
+   "rights_basis": [
+    "US: published 1922 <= 1930",
+    "EU/UK life+70: Carmichael, Amy, 1867-1951 d. 1951",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 663,
+   "file": "raglandpioneer00carm_0.ia-ocr.jsonl.gz",
+   "file_sha256": "f572e6db0db8298dc7976660453c20bfd6fffed13dd8921a1e25ae17a991daba",
+   "file_bytes": 79392
+  },
+  {
+   "ia_identifier": "continuationofst00carmiala",
+   "col_id": "col:1943",
+   "title": "The continuation of a story",
+   "author": "Carmichael, Amy, 1867-1951",
+   "pub_year": 1914,
+   "scan_url": "https://archive.org/details/continuationofst00carmiala",
+   "title_page_url": "https://archive.org/details/continuationofst00carmiala/page/n5",
+   "leaf_url": "https://archive.org/details/continuationofst00carmiala/page/n{leaf}",
+   "ia_files": {
+    "continuationofst00carmiala_hocr_pageindex.json.gz": {
+     "md5": "2afb8d1bc4e5eb9457f946d26ff14e65",
+     "sha1": "fc143e0215c1a92b615819af3213959ea124aa99",
+     "size": "634"
+    },
+    "continuationofst00carmiala_hocr_searchtext.txt.gz": {
+     "md5": "df9ca709042231f05e0629db97af112e",
+     "sha1": "2ce49563b2978b60fe556206cef241424926d09e",
+     "size": "35942"
+    },
+    "continuationofst00carmiala_page_numbers.json": {
+     "md5": "f26ddf8a1d7d6c3ee9bbdee69c5a1692",
+     "sha1": "874f0af962145cf13fafa78eb4da22153f16565b",
+     "size": "8888"
+    }
+   },
+   "rights_basis": [
+    "US: published 1914 <= 1930",
+    "EU/UK life+70: Carmichael, Amy, 1867-1951 d. 1951",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 206,
+   "file": "continuationofst00carmiala.ia-ocr.jsonl.gz",
+   "file_sha256": "dda3ee4f9e495edf0ad2a92670dacf8ae1b25f0f2cffb65afb8ae02600209e76",
+   "file_bytes": 38285
+  },
+  {
+   "ia_identifier": "memorialofconvoc00epis",
+   "col_id": "col:1946",
+   "title": "Memorial of the Convocation of the Colored People in the diocese of North Carolina presented to the Diocesan Convention of 1916",
+   "author": "Episcopal Church. Diocese of North Carolina. Convocation of the Colored People; Episcopal Church. Diocese of North Carolina. Convention (100th : 1916)",
+   "pub_year": 1916,
+   "scan_url": "https://archive.org/details/memorialofconvoc00epis",
+   "title_page_url": "https://archive.org/details/memorialofconvoc00epis/page/n1",
+   "leaf_url": "https://archive.org/details/memorialofconvoc00epis/page/n{leaf}",
+   "ia_files": {
+    "memorialofconvoc00epis_hocr_pageindex.json.gz": {
+     "md5": "d3439d0ef36844e68aa59477eb4fcf45",
+     "sha1": "b00c64163e9cc3ab2b52243acccd012784a3a79a",
+     "size": "99"
+    },
+    "memorialofconvoc00epis_hocr_searchtext.txt.gz": {
+     "md5": "c5bb96a1ce12f917c6f1e666c7f8c6b1",
+     "sha1": "1682bd392a1a07ca9f336f2826ef0e1e6fde0a5a",
+     "size": "5220"
+    },
+    "memorialofconvoc00epis_page_numbers.json": {
+     "md5": "b91c9cbf2c6b405f27e1f624695773c2",
+     "sha1": "a074b246d7cb663074bd627a89002ee4983a77df",
+     "size": "831"
+    }
+   },
+   "rights_basis": [
+    "US: published 1916 <= 1930",
+    "EU/UK: corporate author (Episcopal Church. Diocese of North Carolina. Convocation of the Colored People; Episcopal Church. Diocese of North Carolina. Convention (100th : 1916)), published 1916: 70 years from publication",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 28,
+   "file": "memorialofconvoc00epis.ia-ocr.jsonl.gz",
+   "file_sha256": "13d4e401ff9cc8216e18671dcfe7bf214de88086626af0522eadde314c9fe6f7",
+   "file_bytes": 6168
+  },
+  {
+   "ia_identifier": "sanctification00carr",
+   "col_id": "col:1951",
+   "title": "Sanctification",
+   "author": "Carradine, Beverly, 1848-1919",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/sanctification00carr",
+   "title_page_url": "https://archive.org/details/sanctification00carr/page/n7",
+   "leaf_url": "https://archive.org/details/sanctification00carr/page/n{leaf}",
+   "ia_files": {
+    "sanctification00carr_hocr_pageindex.json.gz": {
+     "md5": "3ab3edafd81465e176739418116e77c0",
+     "sha1": "5d32b8248e780e7d16c6a192b1696a2c2af26b93",
+     "size": "2827"
+    },
+    "sanctification00carr_hocr_searchtext.txt.gz": {
+     "md5": "f05d815c9d448e0c4d64af540c0c13c9",
+     "sha1": "b1aced44694d8d1849a8883fadccbe4a8049134a",
+     "size": "107796"
+    },
+    "sanctification00carr_page_numbers.json": {
+     "md5": "b86555861fd1a278681cb8f840519d19",
+     "sha1": "4f2e83d0419195fa605065cbc1d4c9999c124488",
+     "size": "41065"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "EU/UK life+70: Carradine, Beverly, 1848-1919 d. 1919",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 821,
+   "file": "sanctification00carr.ia-ocr.jsonl.gz",
+   "file_sha256": "f3c22462287d8a01a3f8a1d707fece06b1a26569106a372df01d0136e7b8200c",
+   "file_bytes": 113535
+  },
+  {
+   "ia_identifier": "sanctifiedlife00carr",
+   "col_id": "col:1953",
+   "title": "Sanctified life",
+   "author": "Carradine, Beverly, 1848-1919",
+   "pub_year": 1897,
+   "scan_url": "https://archive.org/details/sanctifiedlife00carr",
+   "title_page_url": "https://archive.org/details/sanctifiedlife00carr/page/n7",
+   "leaf_url": "https://archive.org/details/sanctifiedlife00carr/page/n{leaf}",
+   "ia_files": {
+    "sanctifiedlife00carr_hocr_pageindex.json.gz": {
+     "md5": "a83830c027d05ee405dfb2dbe825cb0d",
+     "sha1": "fdf2093baca9d763f1bd03224ccbb92eb69abe40",
+     "size": "3543"
+    },
+    "sanctifiedlife00carr_hocr_searchtext.txt.gz": {
+     "md5": "f711875cc041032d6f58935b39dae911",
+     "sha1": "030ba0c2eac1dcba2db47a5092c01cba9da38623",
+     "size": "152616"
+    },
+    "sanctifiedlife00carr_page_numbers.json": {
+     "md5": "3a8c511d3e1fa3a7c334f3844d9622b0",
+     "sha1": "5dd58fd8e30c2f16a36441834d54e1a51cc9d6fb",
+     "size": "50893"
+    }
+   },
+   "rights_basis": [
+    "US: published 1897 <= 1930",
+    "EU/UK life+70: Carradine, Beverly, 1848-1919 d. 1919",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1073,
+   "file": "sanctifiedlife00carr.ia-ocr.jsonl.gz",
+   "file_sha256": "94427665e2d5834b6e665aedbe5dd62bc344bb5b5a370e04a06d3bee04ba7312",
+   "file_bytes": 162102
+  },
+  {
+   "ia_identifier": "secondblessingin00carr",
+   "col_id": "col:1954",
+   "title": "The second blessing in symbol",
+   "author": "Carradine, Beverly, 1848-1931",
+   "pub_year": 1896,
+   "scan_url": "https://archive.org/details/secondblessingin00carr",
+   "title_page_url": "https://archive.org/details/secondblessingin00carr/page/n9",
+   "leaf_url": "https://archive.org/details/secondblessingin00carr/page/n{leaf}",
+   "ia_files": {
+    "secondblessingin00carr_hocr_pageindex.json.gz": {
+     "md5": "320ac28dac0f24f48537ff6bf0f006ae",
+     "sha1": "608186eccf9a3e5fa274ef81e685b58c21e4566f",
+     "size": "3762"
+    },
+    "secondblessingin00carr_hocr_searchtext.txt.gz": {
+     "md5": "657f80f1e1b82c8471bc607a351c717e",
+     "sha1": "d07511b6465d609547db850bd8a06915f4f18b8a",
+     "size": "142447"
+    },
+    "secondblessingin00carr_page_numbers.json": {
+     "md5": "32a7690d8e1438548ae24204b2c683c1",
+     "sha1": "d0353588a187fb489ce0ac7856b554edac326a15",
+     "size": "52991"
+    }
+   },
+   "rights_basis": [
+    "US: published 1896 <= 1930",
+    "EU/UK life+70: Carradine, Beverly, 1848-1931 d. 1931",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1258,
+   "file": "secondblessingin00carr.ia-ocr.jsonl.gz",
+   "file_sha256": "0e257f3f1508312a0d7b8fe3ec917fa6fd9056debd1008d0e1569f19be861eb8",
+   "file_bytes": 153692
+  },
+  {
+   "ia_identifier": "07304174.emory.edu",
+   "col_id": "col:1956",
+   "title": "Autobiography of Peter Cartwright , the backwoods preacher.",
+   "author": "Cartwright, Peter, 1785-1872",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/07304174.emory.edu",
+   "title_page_url": "https://archive.org/details/07304174.emory.edu/page/n1",
+   "leaf_url": "https://archive.org/details/07304174.emory.edu/page/n{leaf}",
+   "ia_files": {
+    "07304174_hocr_pageindex.json.gz": {
+     "md5": "e35c53916a7a0fe1b0eaa88fa7dabdc3",
+     "sha1": "5bc800aba92616770222288c899721e37edc6067",
+     "size": "6330"
+    },
+    "07304174_hocr_searchtext.txt.gz": {
+     "md5": "6f0b2e8133d2500c0c3912263955aa4b",
+     "sha1": "d8be0b1cc030138ad6a6aff9e9b45eb7d246e9f3",
+     "size": "343639"
+    },
+    "07304174_page_numbers.json": {
+     "md5": "d1ea6ee170f5d8cd2c244e5e89f53b80",
+     "sha1": "55868e5e9aadecc356daafb76663d799515390c1",
+     "size": "89645"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "EU/UK: edition 1856 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n1) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1586,
+   "file": "07304174.emory.edu.ia-ocr.jsonl.gz",
+   "file_sha256": "75c78003e3af227560a34d2dcdc2d7d0294339b03f65e6354844f4bc6bf73404",
+   "file_bytes": 350213
+  },
+  {
+   "ia_identifier": "memoirquaminobu00buccgoog",
+   "col_id": "col:196",
+   "title": "Memoir of Quamino Buccau: A Pious Methodist",
+   "author": "William J. Allinson ,  Quamino Buccau",
+   "pub_year": 1851,
+   "scan_url": "https://archive.org/details/memoirquaminobu00buccgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "memoirquaminobu00buccgoog_djvu.txt": {
+     "md5": "fa1af375bb0c5227aa42ebadf9598f26",
+     "sha1": "0065db3e09e939e3cbe3118dadd8784dfe452813",
+     "size": "44712"
+    }
+   },
+   "rights_basis": [
+    "US: published 1851 <= 1930",
+    "EU/UK: edition 1851 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (OCR text, no page index) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 127,
+   "file": "memoirquaminobu00buccgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "1bce83e3f817920559766733a9410799ed5e5df1324fdeae481d8e9576af5693",
+   "file_bytes": 19746
+  },
+  {
+   "ia_identifier": "memoirsliferevc00mcilgoog",
+   "col_id": "col:1969",
+   "title": "Memoirs of the life of the Rev. Charles Simeon ..",
+   "author": "Simeon, Charles, 1759-1836; Carus, William, 1804-1891, ed; McIlvaine, Charles Pettit, 1799-1873, ed",
+   "pub_year": 1847,
+   "scan_url": "https://archive.org/details/memoirsliferevc00mcilgoog",
+   "title_page_url": "https://archive.org/details/memoirsliferevc00mcilgoog/page/n13",
+   "leaf_url": "https://archive.org/details/memoirsliferevc00mcilgoog/page/n{leaf}",
+   "ia_files": {
+    "memoirsliferevc00mcilgoog_hocr_pageindex.json.gz": {
+     "md5": "2d00654cea0a8761bedf6e09c1000914",
+     "sha1": "477a59026bee51f3d6bcb8ca4bbbe4037267ac59",
+     "size": "6705"
+    },
+    "memoirsliferevc00mcilgoog_hocr_searchtext.txt.gz": {
+     "md5": "fab99769b872330a0c3333b73cf084ad",
+     "sha1": "2e8ae0793211eaefaf463bd92711cb82727efe0f",
+     "size": "641847"
+    },
+    "memoirsliferevc00mcilgoog_page_numbers.json": {
+     "md5": "b5ca26ae44e508cc8e54a7d2117ef501",
+     "sha1": "5c846809ad1e2eb1a2674fdbef1118a35b536216",
+     "size": "92919"
+    }
+   },
+   "rights_basis": [
+    "US: published 1847 <= 1930",
+    "EU/UK: edition 1847 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n13) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3192,
+   "file": "memoirsliferevc00mcilgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "a18f2e0401bcea60dd9a113e5eb3c5c43b34ef41d36158e8ca29870cb8c90bff",
+   "file_bytes": 654040
+  },
+  {
+   "ia_identifier": "greatefficacysi00carvgoog",
+   "col_id": "col:1970",
+   "title": "The great efficacy of simple faith in the atonement of Christ, exemplified in a memoir of Mr. William Carvosso",
+   "author": "Carvosso, William, 1750-1834. [from old catalog]; Carvosso, Benjamin, 1789-1854, [from old catalog] ed",
+   "pub_year": 1837,
+   "scan_url": "https://archive.org/details/greatefficacysi00carvgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "greatefficacysi00carvgoog_djvu.txt": {
+     "md5": "d6ec06f3a63c3fe7e31c13d11ee0bde4",
+     "sha1": "f7b372576466dc465feb112d7a928d3f6184b564",
+     "size": "447317"
+    }
+   },
+   "rights_basis": [
+    "US: published 1837 <= 1930",
+    "EU/UK: edition 1837 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (OCR text, no page index) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1121,
+   "file": "greatefficacysi00carvgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "d5d560ecae195eca11daa3fe7b8b157bf284e80b5f5de8e5ceba85f213dbf89e",
+   "file_bytes": 201311
+  },
+  {
+   "ia_identifier": "spanishprotesta00parkgoog",
+   "col_id": "col:1997",
+   "title": "The Spanish Protestants and their persecution by Philip II, a historical work",
+   "author": "Castro, Adolfo de, 1823-1898; Parker, Thomas, tr",
+   "pub_year": 1851,
+   "scan_url": "https://archive.org/details/spanishprotesta00parkgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "spanishprotesta00parkgoog_djvu.txt": {
+     "md5": "d4933ba104301b1e4f3e30bd189179de",
+     "sha1": "c9caef2c67813b87caa60bd4f19881616fc69df0",
+     "size": "703403"
+    }
+   },
+   "rights_basis": [
+    "US: published 1851 <= 1930",
+    "EU/UK: edition 1851 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (OCR text, no page index) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2271,
+   "file": "spanishprotesta00parkgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "55c3380fc9c4b4b7543fbaf7670a65414b54bbeb253c178e42a440ec7804893c",
+   "file_bytes": 290360
+  },
+  {
+   "ia_identifier": "memoirsofrevjohn00ceci",
+   "col_id": "col:2010",
+   "title": "Memoirs of the Rev. John Newton, late rector of the United Parishes of St. Mary Woolnoth, and St. Mary Woolchurch Haw. Lombard Street : with general remarks on his life, connexions, and character",
+   "author": "Cecil, Richard, 1748-1810",
+   "pub_year": 1809,
+   "scan_url": "https://archive.org/details/memoirsofrevjohn00ceci",
+   "title_page_url": "https://archive.org/details/memoirsofrevjohn00ceci/page/n5",
+   "leaf_url": "https://archive.org/details/memoirsofrevjohn00ceci/page/n{leaf}",
+   "ia_files": {
+    "memoirsofrevjohn00ceci_hocr_pageindex.json.gz": {
+     "md5": "1996293febff1dd67a9b93df5796b8a4",
+     "sha1": "2e52ae73e48f9432803161a6b7f4ae4c8a654fc5",
+     "size": "3169"
+    },
+    "memoirsofrevjohn00ceci_hocr_searchtext.txt.gz": {
+     "md5": "2623f79f9afe1d064ceb822f85d3db1a",
+     "sha1": "f9006a3d74566f01d22a8ad8b7b676e93fbf5fc9",
+     "size": "126412"
+    },
+    "memoirsofrevjohn00ceci_page_numbers.json": {
+     "md5": "ba8137c0d939d59ac3030531154aa812",
+     "sha1": "e9ea37a8a60ef1cea48658b48796be1dc6a02912",
+     "size": "45892"
+    }
+   },
+   "rights_basis": [
+    "US: published 1809 <= 1930",
+    "EU/UK: edition 1809 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n5) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 666,
+   "file": "memoirsofrevjohn00ceci.ia-ocr.jsonl.gz",
+   "file_sha256": "e68b70eb5354d72fcc649c4aa10010581e2eef42c10d38b96010be0ed97c49f3",
+   "file_bytes": 129981
+  },
+  {
+   "ia_identifier": "worksofrevrichar01ceci_0",
+   "col_id": "col:2011",
+   "title": "The works of the Rev. Richard Cecil : with a memoir of his life",
+   "author": "Cecil, Richard, 1748-1810; Pratt, Josiah, 1768-1844",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksofrevrichar01ceci_0",
+   "title_page_url": "https://archive.org/details/worksofrevrichar01ceci_0/page/n15",
+   "leaf_url": "https://archive.org/details/worksofrevrichar01ceci_0/page/n{leaf}",
+   "ia_files": {
+    "worksofrevrichar01ceci_0_hocr_pageindex.json.gz": {
+     "md5": "4ca7ba242345cd2c413bd33d643be6da",
+     "sha1": "829c3ca74cb06fe5414b81c3b6a77481d405d241",
+     "size": "5820"
+    },
+    "worksofrevrichar01ceci_0_hocr_searchtext.txt.gz": {
+     "md5": "a04e55ec2abd1953ef920317e03da654",
+     "sha1": "ab6558048660c9a5c48623d6d458b1198b4a9707",
+     "size": "345237"
+    },
+    "worksofrevrichar01ceci_0_page_numbers.json": {
+     "md5": "5ccd001f43a3f9a029a409e0d81b113a",
+     "sha1": "49d2b878f2f182cb6db1b09eeb81ce9f7bef7c05",
+     "size": "79338"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "EU/UK: edition 1825 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n15) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2275,
+   "file": "worksofrevrichar01ceci_0.ia-ocr.jsonl.gz",
+   "file_sha256": "8f8b81c09b6751a50299ece3766d2db568ad7ff09ad35b2d66cac7e4405a8a1f",
+   "file_bytes": 363780
+  },
+  {
+   "ia_identifier": "worksofrevrichar02ceci_0",
+   "col_id": "col:2012",
+   "title": "The works of the Rev. Richard Cecil : with a memoir of his life",
+   "author": "Cecil, Richard, 1748-1810; Pratt, Josiah, 1768-1844",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksofrevrichar02ceci_0",
+   "title_page_url": "https://archive.org/details/worksofrevrichar02ceci_0/page/n2",
+   "leaf_url": "https://archive.org/details/worksofrevrichar02ceci_0/page/n{leaf}",
+   "ia_files": {
+    "worksofrevrichar02ceci_0_hocr_pageindex.json.gz": {
+     "md5": "560633c803f8def0a5c84ddeca92f117",
+     "sha1": "4242baa47bfc039412edaa7b50b004488750f45e",
+     "size": "5188"
+    },
+    "worksofrevrichar02ceci_0_hocr_searchtext.txt.gz": {
+     "md5": "61c3e2a0c26ddf9b623119477c962fb3",
+     "sha1": "91eb8dd8294389592fe4c8718d7a9d8fa7604c46",
+     "size": "296312"
+    },
+    "worksofrevrichar02ceci_0_page_numbers.json": {
+     "md5": "b9d096dab27c6c570b808c2503a957f2",
+     "sha1": "ec1f0f42a9a589212f80dd58bf67e6830d225ede",
+     "size": "72675"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "EU/UK: edition 1825 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n2) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2379,
+   "file": "worksofrevrichar02ceci_0.ia-ocr.jsonl.gz",
+   "file_sha256": "a4d626c26fcea3a2be61d17b112556615d4a62e8abaa61a81e3aeca958a9cfe9",
+   "file_bytes": 317789
+  },
+  {
+   "ia_identifier": "worksofrevrichar03ceci_0",
+   "col_id": "col:2013",
+   "title": "The works of the Rev. Richard Cecil : with a memoir of his life",
+   "author": "Cecil, Richard, 1748-1810; Pratt, Josiah, 1768-1844",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksofrevrichar03ceci_0",
+   "title_page_url": "https://archive.org/details/worksofrevrichar03ceci_0/page/n2",
+   "leaf_url": "https://archive.org/details/worksofrevrichar03ceci_0/page/n{leaf}",
+   "ia_files": {
+    "worksofrevrichar03ceci_0_hocr_pageindex.json.gz": {
+     "md5": "019b31378c9d5c1d8f2693d099f9627c",
+     "sha1": "5adfefe70dd7c84b55148f703df691bcd2434103",
+     "size": "5675"
+    },
+    "worksofrevrichar03ceci_0_hocr_searchtext.txt.gz": {
+     "md5": "1836109497c11192e3afb552a85036f9",
+     "sha1": "63a8dd44e537a469679e8bafd7dbf4e3817841e0",
+     "size": "307703"
+    },
+    "worksofrevrichar03ceci_0_page_numbers.json": {
+     "md5": "97231b268014d43cf8f6d698d8a9c67b",
+     "sha1": "f716d545e165f990d0de4ca54061e68b2b15f29f",
+     "size": "81804"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "EU/UK: edition 1825 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n2) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2267,
+   "file": "worksofrevrichar03ceci_0.ia-ocr.jsonl.gz",
+   "file_sha256": "48a8e21b6ae18b8fe85d2e80cc2944b0a99f3a992f2e32d0068c0c26ead8312e",
+   "file_bytes": 329458
+  },
+  {
+   "ia_identifier": "bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741",
+   "col_id": "col:2014",
+   "title": "Sacred hymns for the children of God, in the days of their pilgrimage. By J. C.  1741",
+   "author": "Cennick, John",
+   "pub_year": 1741,
+   "scan_url": "https://archive.org/details/bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741",
+   "title_page_url": "https://archive.org/details/bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741/page/n0",
+   "leaf_url": "https://archive.org/details/bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741/page/n{leaf}",
+   "ia_files": {
+    "bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741_hocr_pageindex.json.gz": {
+     "md5": "dee3043a594e4ccce7c98d8383a86a76",
+     "sha1": "9b484a4902ed1947573d083d05652dbf33001ffb",
+     "size": "2909"
+    },
+    "bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741_hocr_searchtext.txt.gz": {
+     "md5": "bc1693d30a0ca97164ffe4f0f38e2297",
+     "sha1": "1a5bb137957ae963642b19ae3d80b0cb89113b22",
+     "size": "103295"
+    },
+    "bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741_page_numbers.json": {
+     "md5": "7125e4f64ea2bd2fda14846215df23d0",
+     "sha1": "19992cad6f5b56a658d4c918854bce82cb5a92d4",
+     "size": "42186"
+    }
+   },
+   "rights_basis": [
+    "US: published 1741 <= 1930",
+    "EU/UK: edition 1741 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n0) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2501,
+   "file": "bim_eighteenth-century_sacred-hymns-for-the-chi_cennick-john_1741.ia-ocr.jsonl.gz",
+   "file_sha256": "9657bfec3b3afb1a99806261ac0f832890367bd4da0113bed38916dc00312622",
+   "file_bytes": 145116
+  },
+  {
+   "ia_identifier": "bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1",
+   "col_id": "col:2015",
+   "title": "Village Sermons on the following important subjects, ... By John Cennick  1795: Vol 1",
+   "author": "Cennick, John",
+   "pub_year": 1795,
+   "scan_url": "https://archive.org/details/bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1",
+   "title_page_url": "https://archive.org/details/bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1/page/n0",
+   "leaf_url": "https://archive.org/details/bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1/page/n{leaf}",
+   "ia_files": {
+    "bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1_hocr_pageindex.json.gz": {
+     "md5": "4fc8ec8fc0df9c27d3fd928c20f112ce",
+     "sha1": "49448b3a74845b3e5266adadd13a421a4e64f091",
+     "size": "4562"
+    },
+    "bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1_hocr_searchtext.txt.gz": {
+     "md5": "817dd998d12fa332adbb95aa3db26421",
+     "sha1": "80b94d423d6498c33b5da70919095e55256f7571",
+     "size": "234752"
+    },
+    "bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1_page_numbers.json": {
+     "md5": "392f595bdcc19b95cceb5c0505b349d5",
+     "sha1": "4a25ec2ab3ff70b1accd1ab3527a8ba131adb29e",
+     "size": "71763"
+    }
+   },
+   "rights_basis": [
+    "US: published 1795 <= 1930",
+    "EU/UK: edition 1795 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n0) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2086,
+   "file": "bim_eighteenth-century_village-sermons-on-the-f_cennick-john_1795_1.ia-ocr.jsonl.gz",
+   "file_sha256": "04c04cd97318ebd0ca81d321b8e241247f1b4ab2881db2d7578222d90003c723",
+   "file_bytes": 273943
+  },
+  {
+   "ia_identifier": "hethatisspiritua00chaf",
+   "col_id": "col:2022",
+   "title": "He that is spiritual",
+   "author": "Chafer, Lewis Sperry, 1871-1952",
+   "pub_year": 1919,
+   "scan_url": "https://archive.org/details/hethatisspiritua00chaf",
+   "title_page_url": "https://archive.org/details/hethatisspiritua00chaf/page/n7",
+   "leaf_url": "https://archive.org/details/hethatisspiritua00chaf/page/n{leaf}",
+   "ia_files": {
+    "hethatisspiritua00chaf_hocr_pageindex.json.gz": {
+     "md5": "4a7c50400a81c0ed65a2ddc6631cfec1",
+     "sha1": "4943fd58a72e77a481f04b3997b5fb074e30b17e",
+     "size": "2556"
+    },
+    "hethatisspiritua00chaf_hocr_searchtext.txt.gz": {
+     "md5": "9a0875332af4e30505ee1040c7fbe6e4",
+     "sha1": "686314827f4ef479618220ed98527681ba77a183",
+     "size": "109744"
+    },
+    "hethatisspiritua00chaf_page_numbers.json": {
+     "md5": "ebec8bf5de1e1957651639c18675f3e6",
+     "sha1": "79cb30e84b52bf1f572374a69c479224d7faeaf6",
+     "size": "36672"
+    }
+   },
+   "rights_basis": [
+    "US: published 1919 <= 1930",
+    "EU/UK life+70: Chafer, Lewis Sperry, 1871-1952 d. 1952",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 899,
+   "file": "hethatisspiritua00chaf.ia-ocr.jsonl.gz",
+   "file_sha256": "6f0b95c32763c256a2d10800cbba711dbd01edac0f9ffe56fd61417b170a7b91",
+   "file_bytes": 114963
+  },
+  {
+   "ia_identifier": "salvation00chafiala",
+   "col_id": "col:2023",
+   "title": "Salvation",
+   "author": "Chafer, Lewis Sperry, 1871-1952",
+   "pub_year": 1922,
+   "scan_url": "https://archive.org/details/salvation00chafiala",
+   "title_page_url": "https://archive.org/details/salvation00chafiala/page/n8",
+   "leaf_url": "https://archive.org/details/salvation00chafiala/page/n{leaf}",
+   "ia_files": {
+    "salvation00chafiala_hocr_pageindex.json.gz": {
+     "md5": "ac0403ce292cd268e89039b6bf087811",
+     "sha1": "3d134df3e18b215e791ecb11d169f33e5c2bdb2b",
+     "size": "2011"
+    },
+    "salvation00chafiala_hocr_searchtext.txt.gz": {
+     "md5": "0276db714affddbfc2894ca0f2c469e7",
+     "sha1": "c4f7b87ab43cf1609506da966e27a76bdbd4370c",
+     "size": "84960"
+    },
+    "salvation00chafiala_page_numbers.json": {
+     "md5": "b0d1526b9393556273f28a961739cf04",
+     "sha1": "5d0ce1edea711fc30e20d0ce55873fb119e047c1",
+     "size": "28544"
+    }
+   },
+   "rights_basis": [
+    "US: published 1922 <= 1930",
+    "EU/UK life+70: Chafer, Lewis Sperry, 1871-1952 d. 1952",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 583,
+   "file": "salvation00chafiala.ia-ocr.jsonl.gz",
+   "file_sha256": "35fae71eb45b3e13b5c74e6e464862abf80e12b05128835a66f15f187acc1031",
+   "file_bytes": 86683
+  },
+  {
+   "ia_identifier": "journaloflifetra00chaluoft",
+   "col_id": "col:2029",
+   "title": "A journal of the life, travels and Christian experiences of Thomas Chalkley",
+   "author": "Chalkley , Thomas, 1675-1741",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/journaloflifetra00chaluoft",
+   "title_page_url": "https://archive.org/details/journaloflifetra00chaluoft/page/n4",
+   "leaf_url": "https://archive.org/details/journaloflifetra00chaluoft/page/n{leaf}",
+   "ia_files": {
+    "journaloflifetra00chaluoft_hocr_pageindex.json.gz": {
+     "md5": "ca2dfeb33fb5f0f3aaa68d9713f94ae7",
+     "sha1": "e3b67227bb4ba29e9ab61f858734c1acea458e69",
+     "size": "4762"
+    },
+    "journaloflifetra00chaluoft_hocr_searchtext.txt.gz": {
+     "md5": "bdd9008129a3c281ebfec1c3961d47aa",
+     "sha1": "59fd6982535c11dd689eb69eee4690bb84914ae1",
+     "size": "238866"
+    },
+    "journaloflifetra00chaluoft_page_numbers.json": {
+     "md5": "fa797b1f29503fa72df1f85e56c37da9",
+     "sha1": "12e8c1b8b5e1333225bba778fe08d61aa2d128b4",
+     "size": "67357"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "EU/UK: edition 1850 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n4) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 932,
+   "file": "journaloflifetra00chaluoft.ia-ocr.jsonl.gz",
+   "file_sha256": "3dd2e6913470bc66b099f8a43a99eef11d86d3b9d03c04056f8c9704630809a4",
+   "file_bytes": 238923
+  },
+  {
+   "ia_identifier": "onpowerwisdom00chal",
+   "col_id": "col:2041",
+   "title": "On the power, wisdom, and goodness of God, as manifested in the adaptation of external nature, to the moral and intellectual constitution of man",
+   "author": "Chalmers, Thomas, 1780-1847",
+   "pub_year": 1834,
+   "scan_url": "https://archive.org/details/onpowerwisdom00chal",
+   "title_page_url": "https://archive.org/details/onpowerwisdom00chal/page/n11",
+   "leaf_url": "https://archive.org/details/onpowerwisdom00chal/page/n{leaf}",
+   "ia_files": {
+    "onpowerwisdom00chal_hocr_pageindex.json.gz": {
+     "md5": "2961b2f7dd7ab4155613b6dbafc0cd95",
+     "sha1": "f4c8c335ca984d9f36df7a40f8879f98c7321f71",
+     "size": "4376"
+    },
+    "onpowerwisdom00chal_hocr_searchtext.txt.gz": {
+     "md5": "c227ab490adc91ba3269e0f81507af85",
+     "sha1": "b5b20051464f546ef8602b06de0f3310df6bae45",
+     "size": "320726"
+    },
+    "onpowerwisdom00chal_page_numbers.json": {
+     "md5": "725fb4ee3efb6fa09552501cee9705a5",
+     "sha1": "2b8401b07a59a85b4f3f88fd36a2d31b470d38db",
+     "size": "61387"
+    }
+   },
+   "rights_basis": [
+    "US: published 1834 <= 1930",
+    "EU/UK: edition 1834 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n11) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 625,
+   "file": "onpowerwisdom00chal.ia-ocr.jsonl.gz",
+   "file_sha256": "1252e040ebbf43d6adbada9e5e3e63be31f2337c6cf21fb9794fb18188f82e84",
+   "file_bytes": 305971
+  },
+  {
+   "ia_identifier": "posthumouswork01chal",
+   "col_id": "col:2042",
+   "title": "Posthumous works of the Rev. Thomas Chalmers ...",
+   "author": "Chalmers, Thomas, 1780-1847; Hanna, William, 1808-1882",
+   "pub_year": 1848,
+   "scan_url": "https://archive.org/details/posthumouswork01chal",
+   "title_page_url": "https://archive.org/details/posthumouswork01chal/page/n2",
+   "leaf_url": "https://archive.org/details/posthumouswork01chal/page/n{leaf}",
+   "ia_files": {
+    "posthumouswork01chal_hocr_pageindex.json.gz": {
+     "md5": "73d3b719eab7755a9f47a2dd113a1192",
+     "sha1": "b0792c9250e177fb5f1060f92a655442007e3fb5",
+     "size": "5815"
+    },
+    "posthumouswork01chal_hocr_searchtext.txt.gz": {
+     "md5": "8621210e52b802e1c20734127e12b363",
+     "sha1": "109ec972af8c0fbd32265929f7311df138b5adc0",
+     "size": "304581"
+    },
+    "posthumouswork01chal_page_numbers.json": {
+     "md5": "991bce9638aee809b60724c61d8a6e3a",
+     "sha1": "8afa3e8b168ba3eea9cc41dd48ec86583f5665df",
+     "size": "83201"
+    }
+   },
+   "rights_basis": [
+    "US: published 1848 <= 1930",
+    "EU/UK: edition 1848 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n2) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1449,
+   "file": "posthumouswork01chal.ia-ocr.jsonl.gz",
+   "file_sha256": "f5beef0255a74be396e9823deb25f809e35d838f34e0e8fc5798ee9e4b00112b",
+   "file_bytes": 311247
+  },
+  {
+   "ia_identifier": "sermonsillustra00chalgoog",
+   "col_id": "col:2049",
+   "title": "Sermons : illustrative of different stages in his ministry, 1798-1847",
+   "author": "Chalmers, Thomas, 1780-1847",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/sermonsillustra00chalgoog",
+   "title_page_url": "https://archive.org/details/sermonsillustra00chalgoog/page/n9",
+   "leaf_url": "https://archive.org/details/sermonsillustra00chalgoog/page/n{leaf}",
+   "ia_files": {
+    "sermonsillustra00chalgoog_hocr_pageindex.json.gz": {
+     "md5": "be149c4ae351d4a5c3d1af53b6b57f02",
+     "sha1": "3f379bb69beb99bb3342648153dc70c2b1284c62",
+     "size": "6591"
+    },
+    "sermonsillustra00chalgoog_hocr_searchtext.txt.gz": {
+     "md5": "058b2892cbcaa939f5863e49ba6b7ae1",
+     "sha1": "72aa945146b7e856b96947a096c8858569852593",
+     "size": "432369"
+    },
+    "sermonsillustra00chalgoog_page_numbers.json": {
+     "md5": "3399b936c1ccd99a2dca8ed5310346df",
+     "sha1": "7ef6c4d843d98676f1899f87c6ffcc7b1c1b677a",
+     "size": "100112"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "EU/UK: edition 1849 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n9) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1455,
+   "file": "sermonsillustra00chalgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "76edc1a24ae6d1d61c341c2664b2437d1fb303f68b3f4b279a481bbc47b22db6",
+   "file_bytes": 428069
+  },
+  {
+   "ia_identifier": "india.history.resource.18050",
+   "col_id": "col:2050",
+   "title": "Sermons,preached in the Tron Church, Glasgow",
+   "author": "Chalmers, Thomas",
+   "pub_year": 1819,
+   "scan_url": "https://archive.org/details/india.history.resource.18050",
+   "title_page_url": "https://archive.org/details/india.history.resource.18050/page/n4",
+   "leaf_url": "https://archive.org/details/india.history.resource.18050/page/n{leaf}",
+   "ia_files": {
+    "18050_hocr_pageindex.json.gz": {
+     "md5": "43faf4169215efce704962db5ebdf0f9",
+     "sha1": "43a9c72bc44791bb4ac083337528a3f0f2c920d4",
+     "size": "6341"
+    },
+    "18050_hocr_searchtext.txt.gz": {
+     "md5": "0145d3cf52975262569355528a2d6c3d",
+     "sha1": "75016310324ebfbb57b80a79abaef79dd7944860",
+     "size": "221432"
+    },
+    "18050_page_numbers.json": {
+     "md5": "7849f55ca3defc79e8f1d39a427809f3",
+     "sha1": "45e526e16bfe749f8421c402996412702849567e",
+     "size": "90027"
+    }
+   },
+   "rights_basis": [
+    "US: published 1819 <= 1930",
+    "EU/UK: edition 1819 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n4) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1214,
+   "file": "india.history.resource.18050.ia-ocr.jsonl.gz",
+   "file_sha256": "940ba13aa7859c6ac2038c598537339d52e91c3a0786bb92f85c1ae1b1e26e46",
+   "file_bytes": 244541
+  },
+  {
+   "ia_identifier": "ldpd_6406731_000",
+   "col_id": "col:2052",
+   "title": "The Christian and civic economy of large towns",
+   "author": "Chalmers, Thomas, 1780-1847",
+   "pub_year": 1840,
+   "scan_url": "https://archive.org/details/ldpd_6406731_000",
+   "title_page_url": "https://archive.org/details/ldpd_6406731_000/page/n1",
+   "leaf_url": "https://archive.org/details/ldpd_6406731_000/page/n{leaf}",
+   "ia_files": {
+    "ldpd_6406731_000_hocr_pageindex.json.gz": {
+     "md5": "f7d2d5b4e38bf65382cc6aaac1692e07",
+     "sha1": "09f41f208a4a3d87d1da19bb929ad3458cedb9bc",
+     "size": "13878"
+    },
+    "ldpd_6406731_000_hocr_searchtext.txt.gz": {
+     "md5": "94c2a57049548b2d6c14c368484a0308",
+     "sha1": "4837f3aaae305a104fce2e61b13683a5f15950c9",
+     "size": "635444"
+    },
+    "ldpd_6406731_000_page_numbers.json": {
+     "md5": "a1712c9b2bb72882fb70f69deb5a05ba",
+     "sha1": "b39a0d32b810348c185583ecfc3ff35a5abb7bf6",
+     "size": "196175"
+    }
+   },
+   "rights_basis": [
+    "US: published 1840 <= 1930",
+    "EU/UK: edition 1840 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n1) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2527,
+   "file": "ldpd_6406731_000.ia-ocr.jsonl.gz",
+   "file_sha256": "b7fa549830bc8151a19762b182daa2f5080c8edf28159f17261fdcb0bf329192",
+   "file_bytes": 652001
+  },
+  {
+   "ia_identifier": "biblicalpsycholo00cham",
+   "col_id": "col:2053",
+   "title": "Biblical psychology",
+   "author": "Chambers, Oswald, 1874-1917",
+   "pub_year": 1914,
+   "scan_url": "https://archive.org/details/biblicalpsycholo00cham",
+   "title_page_url": "https://archive.org/details/biblicalpsycholo00cham/page/n5",
+   "leaf_url": "https://archive.org/details/biblicalpsycholo00cham/page/n{leaf}",
+   "ia_files": {
+    "biblicalpsycholo00cham_hocr_pageindex.json.gz": {
+     "md5": "9a248460b0be6b5b7620974794378fca",
+     "sha1": "7ccdb92d91fe90b739096558652e916c81a8231e",
+     "size": "3519"
+    },
+    "biblicalpsycholo00cham_hocr_searchtext.txt.gz": {
+     "md5": "1535188691c94daa157f13c7e396b7dc",
+     "sha1": "0741a3dfcbd57a0bf04bd8c4b995eea19fe5fcd5",
+     "size": "155963"
+    },
+    "biblicalpsycholo00cham_page_numbers.json": {
+     "md5": "3e460453e8736f06e03941e3fae8d08f",
+     "sha1": "87cfaac5d71d643eaf0668772b72984ec3565a44",
+     "size": "50359"
+    }
+   },
+   "rights_basis": [
+    "US: published 1914 <= 1930",
+    "EU/UK life+70: Chambers, Oswald, 1874-1917 d. 1917",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 965,
+   "file": "biblicalpsycholo00cham.ia-ocr.jsonl.gz",
+   "file_sha256": "78576494628dabf2212deeba037218a40bef81681abe7042a9ec8439a1b1c399",
+   "file_bytes": 161582
+  },
+  {
+   "ia_identifier": "bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792",
+   "col_id": "col:2059",
+   "title": "Two letters, giving an account of a revival of religion in Wales.  1792",
+   "author": "Charles, Thomas",
+   "pub_year": 1792,
+   "scan_url": "https://archive.org/details/bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792",
+   "title_page_url": "https://archive.org/details/bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792/page/n0",
+   "leaf_url": "https://archive.org/details/bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792/page/n{leaf}",
+   "ia_files": {
+    "bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792_hocr_pageindex.json.gz": {
+     "md5": "f42d70dc62dd50e90636b420ff29c0c1",
+     "sha1": "c71d5b00b24db374dcb24e7e1f9d2949d958d38e",
+     "size": "163"
+    },
+    "bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792_hocr_searchtext.txt.gz": {
+     "md5": "e691d93c96119694646eaeb270436d64",
+     "sha1": "a6b807f379c9731b1a62bb3626f08e51dee23f1e",
+     "size": "7082"
+    },
+    "bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792_page_numbers.json": {
+     "md5": "948eae5038056500ba68fe79d04e746d",
+     "sha1": "b88d821dff4a7ede83533f856423bf6aa0673d5f",
+     "size": "2221"
+    }
+   },
+   "rights_basis": [
+    "US: published 1792 <= 1930",
+    "EU/UK: edition 1792 <= 1870, every contributor born by ~1850, dead by 1955",
+    "front matter through the title page (leaf n0) checked: no later year"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 96,
+   "file": "bim_eighteenth-century_two-letters-giving-an-a_charles-thomas_1792.ia-ocr.jsonl.gz",
+   "file_sha256": "82a45d88ef2a86bf04a54483d2e5eb701895224243dd33d95903e62434a98a13",
+   "file_bytes": 9327
+  },
+  {
+   "ia_identifier": "london00ches",
+   "col_id": "col:2097",
+   "title": "London",
+   "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936",
+   "pub_year": 1914,
+   "scan_url": "https://archive.org/details/london00ches",
+   "title_page_url": "https://archive.org/details/london00ches/page/n3",
+   "leaf_url": "https://archive.org/details/london00ches/page/n{leaf}",
+   "ia_files": {
+    "london00ches_hocr_pageindex.json.gz": {
+     "md5": "016a7124bf28778933d2737d104fe12a",
+     "sha1": "83a20fc15ec37c2eb4f2a797d4444b32a794cade",
+     "size": "222"
+    },
+    "london00ches_hocr_searchtext.txt.gz": {
+     "md5": "f4be0328cb65f897d9e84b4cb80f1621",
+     "sha1": "ce6f1a32d699b232cfa887f324c413608d26928c",
+     "size": "5103"
+    },
+    "london00ches_page_numbers.json": {
+     "md5": "c6c28449eeaca5dad1d26c775b0858f5",
+     "sha1": "2d8acebde53d2a537cca1508d6b48ac4e45aebd8",
+     "size": "2844"
+    }
+   },
+   "rights_basis": [
+    "US: published 1914 <= 1930",
+    "EU/UK life+70: Chesterton, G. K. (Gilbert Keith), 1874-1936 d. 1936",
+    "front matter through the title page (leaf n3) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 12,
+   "file": "london00ches.ia-ocr.jsonl.gz",
+   "file_sha256": "6d4e9b59d0299eff5e9a5161837957563ebf95a9a6184a88c105f64863f8c95d",
+   "file_bytes": 5926
+  }
+ ]
+}
