@@ -14,6 +14,8 @@ This folder holds only our metadata, one `cohortC-partN.pins.json` file per rele
 - **US:** a public-domain template on the page, and a header year of 1930 or earlier.
 - **Life+70 countries:** every named author, translator and editor died by 1955.
 - **Translations:** a translation needs a named translator who died by 1930, because the header year may be the original's. Unnamed translations stay out.
+- **Anthologies and periodicals:** every contributor counts. One passes only from an edition of 1865 or earlier.
+- **Duplicates:** works already published from Project Gutenberg are left out.
 - **Excluded:** stubs pointing at scans, incomplete transcriptions and reference dictionaries.
 
 Producer: `tools/historic-books/wikisource_pd.py` in theology-books (PR #3574).
@@ -22,5 +24,9 @@ Producer: `tools/historic-books/wikisource_pd.py` in theology-books (PR #3574).
 
 | Cohort.part | Tag | Works | Asset | SHA-256 | Bytes |
 |---|---|---|---|---|---|
-| 1.1 | [wikisource-pd-c1p1-r20261204T035328Z](https://github.com/andcross-studio/open-library/releases/tag/wikisource-pd-c1p1-r20261204T035328Z) | 70 | `open-library-wikisource-pd-c1p1-r20261204T035328Z-reference-cc-by-sa.tar.gz` | `11bf2b44f0ee1802bbe498002e1611f6d3f8c383a1c113c16600788b1ddd2882` | 19,288,563 |
-| 1.2 | [wikisource-pd-c1p2-r20261204T035350Z](https://github.com/andcross-studio/open-library/releases/tag/wikisource-pd-c1p2-r20261204T035350Z) | 69 | `open-library-wikisource-pd-c1p2-r20261204T035350Z-reference-cc-by-sa.tar.gz` | `339dcb3af4e50fba55cd61e43c30b4a6128710b203613b6fd8de1184556f74c1` | 5,785,128 |
+| 1.1 | [wikisource-pd-c1p1-r20261204T043407Z](https://github.com/andcross-studio/open-library/releases/tag/wikisource-pd-c1p1-r20261204T043407Z) | 66 | `open-library-wikisource-pd-c1p1-r20261204T043407Z-reference-cc-by-sa.tar.gz` | `6afcb4b765fbd1bb16fadaee78235705c1c15db8a4ae127c10f641bc86182ba3` | 19,860,224 |
+| 1.2 | [wikisource-pd-c1p2-r20261204T043428Z](https://github.com/andcross-studio/open-library/releases/tag/wikisource-pd-c1p2-r20261204T043428Z) | 65 | `open-library-wikisource-pd-c1p2-r20261204T043428Z-reference-cc-by-sa.tar.gz` | `71ab75d770fbbee7f62f4cb2608e57aa4c3867f2d148c144b28a249267a9ff07` | 3,669,956 |
+
+## Recalled 2026-12-04
+
+`wikisource-pd-c1p1-r20261204T035328Z` and `wikisource-pd-c1p2-r20261204T035350Z` were deleted. Part 2 held *The Book of American Negro Poetry* (1922), an anthology with contributors who died after 1955, so it fails life+70. Part 1 held two translations with no named translator and two duplicates of Gutenberg works. All of these are now pending or held, and the releases above supersede both.
