@@ -1,0 +1,57 @@
+{
+ "work": "teresa-interior-castle-dalton-1852",
+ "title": "Teresa of Ávila, The Interior Castle; or, The Mansions",
+ "edition": "tr. John Dalton (London: T. Jones, 1852)",
+ "license_source": "Public Domain",
+ "license_ledger": "CC0-1.0",
+ "scan": {
+  "details": "https://archive.org/details/interiorcastleor00tere_0",
+  "pdf_sha256": "eb158929d8dac7f2382bb7db7a41e30322438412f7c75c9bed517bf6019c0c47",
+  "scan_pages": 316
+ },
+ "ocr": {
+  "format": "IA _djvu.xml (one OBJECT per scan page; LINE/WORD)",
+  "service": "Internet Archive derive",
+  "djvu_xml_sha256": "272a8e16635a2861e91194e2410d6a1f26fd0c20867f7a974570139fe0dc8c09",
+  "djvu_txt_sha256": "70fe8bed1260b32695ccfa1e424e721cd38abe9ddd9a2d2a5bbb4e787fd798a8"
+ },
+ "proof": {
+  "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in three lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+  "tool": "tools/ocr-page-proof (ledger, verify, stats); tools/restore-classics/proof.py (draft, render, lint); marks per tools/restore-classics/PROOFREADER.md",
+  "date": "2026-12-04",
+  "pages_range": [
+   [
+    29,
+    31
+   ],
+   [
+    39,
+    310
+   ]
+  ],
+  "rows_by_kind": {
+   "ocr": 2934,
+   "print": 28
+  },
+  "uncertain": "uncertain.md",
+  "stats": {
+   "pages": 275,
+   "note": "rates measured after the NFC house row",
+   "pages_with_text": 307,
+   "rows_by_kind": {
+    "ocr": 2933,
+    "print": 28
+   },
+   "chars": 539593,
+   "char_edits": 4978,
+   "cer": 0.00923,
+   "cer_ignoring_quote_shapes": 0.00916,
+   "words": 101388,
+   "word_edits": 3053,
+   "wer": 0.03011,
+   "greek_words": 0,
+   "greek_word_edits": 0,
+   "greek_wer": 0.0
+  }
+ }
+}
