@@ -1,0 +1,89 @@
+{
+ "format": "andcross-dore-1866-recipe/1",
+ "encode": {
+  "processed": {
+   "fmt": "png",
+   "mode": "L",
+   "compress_level": 9
+  },
+  "colourized": {
+   "fmt": "png",
+   "mode": "RGB"
+  },
+  "thumbnails": {
+   "fmt": "jpeg",
+   "width": 512,
+   "quality": 80,
+   "progressive": true,
+   "subsampling": "4:4:4 grey, 4:2:0 colour"
+  },
+  "pillow": "10.4.0"
+ },
+ "colour": {
+  "recipe": "ddcolor-modelscope-v1",
+  "version": 2,
+  "date": "2026-12-03",
+  "step": "colour.py run, over each processed plate (rectified, cut inside the border, levelled); the model adds chroma (Lab a/b) only, the lightness is the processed plate's own; every colour plate is checked against the edge-residue bar again",
+  "code": {
+   "repo": "https://github.com/piddnad/DDColor",
+   "commit": "2adb63f2656ac41cbdf7b894cddd94121a3faf13",
+   "licence": "Apache-2.0",
+   "used": "ddcolor.model.DDColor only (upstream ColorizationPipeline not used)"
+  },
+  "weights": {
+   "name": "ddcolor_modelscope",
+   "hf_repo": "piddnad/ddcolor_modelscope",
+   "hf_revision": "060f67494e31883a4b13cb27f889f3154847ada4",
+   "url": "https://huggingface.co/piddnad/ddcolor_modelscope/resolve/060f67494e31883a4b13cb27f889f3154847ada4/pytorch_model.bin",
+   "sha256": "d81711971ec59200da26d5e8a1afae8dd3778d495ea8ad7a7dadc769f403f7e7",
+   "bytes": 911914869,
+   "licence": "Apache-2.0 (model card)"
+  },
+  "model_args": {
+   "encoder_name": "convnext-l",
+   "decoder_name": "MultiScaleColorDecoder",
+   "input_size": [
+    512,
+    512
+   ],
+   "num_output_channels": 2,
+   "last_norm": "Spectral",
+   "do_normalize": false,
+   "num_queries": 100,
+   "num_scales": 3,
+   "dec_layers": 9
+  },
+  "settings": {
+   "input_size": 512,
+   "downscale": "cv2.INTER_AREA",
+   "upscale_ab": "bilinear, align_corners=False",
+   "lightness": "the master's own (OpenCV float Lab L at full size); the model adds a/b only",
+   "seed": 0,
+   "deterministic_algorithms": true,
+   "torch_threads": 4,
+   "cv2_threads": 1
+  },
+  "env": {
+   "device": "cpu",
+   "python": "3.12",
+   "torch": "2.15.0",
+   "numpy": "2.5.5",
+   "opencv": "5.1.0.95",
+   "note": "Recorded on Linux x86-64, CPU (the published colour). Apple MPS with the same versions differs by at most 1/255 per channel; the published colourized archive is the pin, and each plate's pixels_sha256 is in plates.json."
+  }
+ },
+ "acceptance": {
+  "about": "The owner's bars (2026-12-03), measured on every plate; a plate that fails one is never shipped. Edges: measured on the outside-rule render of the same warp, where the border line is visible. Residue: on the plate as cut (crop rule A), the outer 2 px against the band 6-40 px in.",
+  "crop_rule": "A: inside the engraved border (owner, 2026-12-03); pad = -max(3 px, 0.3 % of the scan's short side)",
+  "max_edge_deg": 0.05,
+  "max_gap_change": 1.0,
+  "residue_px": 2,
+  "residue_band": [
+   6,
+   40
+  ],
+  "paper_d": 0.3,
+  "ink_d": 0.35,
+  "chroma_d": 12.0
+ }
+}

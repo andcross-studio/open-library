@@ -173,7 +173,8 @@ def discover_test_dirs(roots: Sequence[Path]) -> List[Path]:
         if not root.exists():
             continue
         for p in root.rglob("test_*.py"):
-            if any(part in SKIP_DIRS for part in p.parts):
+            # repository-relative parts: a checkout that itself lives under a "build" directory still runs its tests
+            if any(part in SKIP_DIRS for part in p.relative_to(REPO_ROOT).parts):
                 continue
             found.add(p.parent)
     return sorted(found)
