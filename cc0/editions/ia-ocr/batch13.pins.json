@@ -1,0 +1,2801 @@
+{
+ "format": "andcross-ia-ocr-pins/1",
+ "text_status": "uncorrected IA OCR",
+ "licence": "Public Domain (US: published <= 1930; life+70: every contributor died <= 1955); processing CC0-1.0",
+ "works": [
+  {
+   "ia_identifier": "cyclopaediaofbib08mccl",
+   "col_id": "col:8014",
+   "title": "Cyclopaedia of Biblical, theological, and ecclesiastical literature",
+   "author": "McClintock, John, 1814-1870; Strong, James, 1822-1894, joint author",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/cyclopaediaofbib08mccl",
+   "title_page_url": "https://archive.org/details/cyclopaediaofbib08mccl/page/n7",
+   "leaf_url": "https://archive.org/details/cyclopaediaofbib08mccl/page/n{leaf}",
+   "ia_files": {
+    "cyclopaediaofbib08mccl_hocr_pageindex.json.gz": {
+     "md5": "ec4d5fd811e06ff80f019fe3bdef0f46",
+     "sha1": "71cad3d3518e494f15eee46fc5b4d4f85c991843",
+     "size": "14709"
+    },
+    "cyclopaediaofbib08mccl_hocr_searchtext.txt.gz": {
+     "md5": "05c809427d4da047c25020e0650ef03f",
+     "sha1": "58d749b756dc36f368eb01799b461fb7b76c755c",
+     "size": "3717859"
+    },
+    "cyclopaediaofbib08mccl_page_numbers.json": {
+     "md5": "f01cf5d3d4196217a98f8fa226bccc80",
+     "sha1": "f999ff2395b83e3ee705380be5231bea2cddc44b",
+     "size": "187292"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: McClintock, John, 1814-1870 d. 1870 (IA creator authority dates); Strong, James, 1822-1894, joint author d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 17227,
+   "file": "cyclopaediaofbib08mccl.ia-ocr.jsonl.gz",
+   "file_sha256": "51a0793df27f07565bea74b36b259556c9cbb45dfbb7f4d633f0e042762b253e",
+   "file_bytes": 3765164
+  },
+  {
+   "ia_identifier": "cyclopaediaofbib09mccl",
+   "col_id": "col:8015",
+   "title": "Cyclopaedia of Biblical, theological, and ecclesiastical literature",
+   "author": "McClintock, John, 1814-1870; Strong, James, 1822-1894, joint author",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/cyclopaediaofbib09mccl",
+   "title_page_url": "https://archive.org/details/cyclopaediaofbib09mccl/page/n1",
+   "leaf_url": "https://archive.org/details/cyclopaediaofbib09mccl/page/n{leaf}",
+   "ia_files": {
+    "cyclopaediaofbib09mccl_hocr_pageindex.json.gz": {
+     "md5": "3b9be099261d8a626922b557e4aefc8a",
+     "sha1": "b3e56cf577e9a64a051908958e4b414034cda9fc",
+     "size": "14645"
+    },
+    "cyclopaediaofbib09mccl_hocr_searchtext.txt.gz": {
+     "md5": "c557764bc580c68fbfa71e727adbc820",
+     "sha1": "374fd821a21d4e56f05c779a6726bac25e771f9f",
+     "size": "3648360"
+    },
+    "cyclopaediaofbib09mccl_page_numbers.json": {
+     "md5": "8ae166cdef80a256d50a058bcc442d14",
+     "sha1": "75a1b4e86fe57138482d58f594e99d80aa4f5ad5",
+     "size": "185720"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: McClintock, John, 1814-1870 d. 1870 (IA creator authority dates); Strong, James, 1822-1894, joint author d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 12596,
+   "file": "cyclopaediaofbib09mccl.ia-ocr.jsonl.gz",
+   "file_sha256": "d6beb4db721969a8b2a10541fb09e2813df631e6301c7c3c2280ff82d7b6d18e",
+   "file_bytes": 3623862
+  },
+  {
+   "ia_identifier": "gatesofhellpreva00stud",
+   "col_id": "col:8028",
+   "title": "The gates of hell prevailing : why? and how to close them",
+   "author": "Studd, C. T. (Charles Thomas), 1860-1931",
+   "pub_year": 1914,
+   "scan_url": "https://archive.org/details/gatesofhellpreva00stud",
+   "title_page_url": "https://archive.org/details/gatesofhellpreva00stud/page/n5",
+   "leaf_url": "https://archive.org/details/gatesofhellpreva00stud/page/n{leaf}",
+   "ia_files": {
+    "gatesofhellpreva00stud_hocr_pageindex.json.gz": {
+     "md5": "e37285ba4ad628f211a2e9211afb04b2",
+     "sha1": "0e9cb7de0095608d7f7d845a16b146bbf3389941",
+     "size": "259"
+    },
+    "gatesofhellpreva00stud_hocr_searchtext.txt.gz": {
+     "md5": "f91123f290549637b5e05dbf41f647a4",
+     "sha1": "1b8bc1177b02508379fd503603900ce5e2314867",
+     "size": "8479"
+    },
+    "gatesofhellpreva00stud_page_numbers.json": {
+     "md5": "daa12cffcf77113b9e4a7a4fec5432d1",
+     "sha1": "e3735713a529f791383e754b832078447137929f",
+     "size": "3488"
+    }
+   },
+   "rights_basis": [
+    "US: published 1914 <= 1930",
+    "basis: author-death; life+70: Studd, C. T. (Charles Thomas), 1860-1931 d. 1931 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 91,
+   "file": "gatesofhellpreva00stud.ia-ocr.jsonl.gz",
+   "file_sha256": "c92e31afcb7a4191d52e93f46de6ed324d2270fcc6c1d1f1ced1fecc5b91fd18",
+   "file_bytes": 10360
+  },
+  {
+   "ia_identifier": "onatonementandi02symigoog",
+   "col_id": "col:8064",
+   "title": "On the Atonement and Intercession of Jesus Christ ...",
+   "author": "William Symington",
+   "pub_year": 1836,
+   "scan_url": "https://archive.org/details/onatonementandi02symigoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "onatonementandi02symigoog_djvu.txt": {
+     "md5": "5a31dd9f7635ac88cdb8f8be676f4dc7",
+     "sha1": "019f77fd38b38f299038b90e0e3cd6274c664bf5",
+     "size": "678566"
+    }
+   },
+   "rights_basis": [
+    "US: published 1836 <= 1930",
+    "basis: author-death; life+70: William Symington d. 1862 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1787,
+   "file": "onatonementandi02symigoog.ia-ocr.jsonl.gz",
+   "file_sha256": "b3b939b5348cae39f076b9634cfdf3cd6beb4eaf198271fe35d3e572efce152a",
+   "file_bytes": 265778
+  },
+  {
+   "ia_identifier": "apologyforafrica00tann",
+   "col_id": "col:8085",
+   "title": "An apology for African Methodism",
+   "author": "Tanner, Benj. T. (Benjamin Tucker), 1835-1923",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/apologyforafrica00tann",
+   "title_page_url": "https://archive.org/details/apologyforafrica00tann/page/n5",
+   "leaf_url": "https://archive.org/details/apologyforafrica00tann/page/n{leaf}",
+   "ia_files": {
+    "apologyforafrica00tann_hocr_pageindex.json.gz": {
+     "md5": "5dea351026a36bc3557014189d316694",
+     "sha1": "983d69f85bc66d54b73626953a89449369590b20",
+     "size": "5844"
+    },
+    "apologyforafrica00tann_hocr_searchtext.txt.gz": {
+     "md5": "3a61768b52e360e5b15a1deae678797f",
+     "sha1": "8ae460f300f7b89e6697f423a6b984aa11373ddf",
+     "size": "276753"
+    },
+    "apologyforafrica00tann_page_numbers.json": {
+     "md5": "22f06c06f781649a62c88cd672822f5b",
+     "sha1": "e15ac2ba06df79b1bf09550ce5a321ccb786ae75",
+     "size": "82255"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "basis: author-death; life+70: Tanner, Benj. T. (Benjamin Tucker), 1835-1923 d. 1923 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2230,
+   "file": "apologyforafrica00tann.ia-ocr.jsonl.gz",
+   "file_sha256": "2ce365aadd1c4076cb9ce2126b5f9903f1829c44d9d76403bdaf38df0c246744",
+   "file_bytes": 296429
+  },
+  {
+   "ia_identifier": "outlineofourhist00tann",
+   "col_id": "col:8086",
+   "title": "An outline of our history and government for African Methodist churchmen, ministerial and lay, in catechetical form",
+   "author": "Tanner, Benj. T. (Benjamin Tucker), 1835-1923",
+   "pub_year": 1884,
+   "scan_url": "https://archive.org/details/outlineofourhist00tann",
+   "title_page_url": "https://archive.org/details/outlineofourhist00tann/page/n9",
+   "leaf_url": "https://archive.org/details/outlineofourhist00tann/page/n{leaf}",
+   "ia_files": {
+    "outlineofourhist00tann_hocr_pageindex.json.gz": {
+     "md5": "06f983c08561bb644dcab7a995ff272f",
+     "sha1": "a40ea24d915fce0bce633ad15b375e13a6a7a215",
+     "size": "2687"
+    },
+    "outlineofourhist00tann_hocr_searchtext.txt.gz": {
+     "md5": "11a547483f454d2e6ac293d8ebe01c15",
+     "sha1": "af7e86db7a3fb3a1c0d37e39a1f8bd4465ef9c43",
+     "size": "136248"
+    },
+    "outlineofourhist00tann_page_numbers.json": {
+     "md5": "cf4beeb540b01387f46d5c3007268715",
+     "sha1": "8bc403df913562e09a18b4a58ea3e76ce8f18bd8",
+     "size": "37764"
+    }
+   },
+   "rights_basis": [
+    "US: published 1884 <= 1930",
+    "basis: author-death; life+70: Tanner, Benj. T. (Benjamin Tucker), 1835-1923 d. 1923 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2263,
+   "file": "outlineofourhist00tann.ia-ocr.jsonl.gz",
+   "file_sha256": "ea8560d2fd7520820ce8db61f5140079406dc40a01ccd7567be411d6045379e2",
+   "file_bytes": 161225
+  },
+  {
+   "ia_identifier": "bordenofyale09th00tayl",
+   "col_id": "col:8098",
+   "title": "Borden of Yale '09 : \"the life that counts\"",
+   "author": "Taylor, Howard, Mrs",
+   "pub_year": 1926,
+   "scan_url": "https://archive.org/details/bordenofyale09th00tayl",
+   "title_page_url": "https://archive.org/details/bordenofyale09th00tayl/page/n5",
+   "leaf_url": "https://archive.org/details/bordenofyale09th00tayl/page/n{leaf}",
+   "ia_files": {
+    "bordenofyale09th00tayl_hocr_pageindex.json.gz": {
+     "md5": "3c6abbfd7245b45c49e29a3d492f07a4",
+     "sha1": "a63240b749c935a67bc7fd594f35a7e50f6400d2",
+     "size": "4228"
+    },
+    "bordenofyale09th00tayl_hocr_searchtext.txt.gz": {
+     "md5": "faad25327f2246f70017f742a83a94ad",
+     "sha1": "2112400a77e08d1227470f8aadf7194bb3c182b1",
+     "size": "205309"
+    },
+    "bordenofyale09th00tayl_page_numbers.json": {
+     "md5": "8b14b9a1b343b006385978a21ffd49aa",
+     "sha1": "0e2287e8c02098465bda6c5a68f0f87f0eca7775",
+     "size": "60218"
+    }
+   },
+   "rights_basis": [
+    "US: published 1926 <= 1930",
+    "basis: author-death; life+70: Taylor, Howard, Mrs d. 1946 (col-triage)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1785,
+   "file": "bordenofyale09th00tayl.ia-ocr.jsonl.gz",
+   "file_sha256": "af588aa16aea1089a17a01f11bce713db34c0af6438045fe361d37d6fa7ce345",
+   "file_bytes": 236707
+  },
+  {
+   "ia_identifier": "cu31924023558889",
+   "col_id": "col:8100",
+   "title": "Hudson Taylor in early years : the growth of a soul",
+   "author": "Taylor, Howard, 1862-1946",
+   "pub_year": 1912,
+   "scan_url": "https://archive.org/details/cu31924023558889",
+   "title_page_url": "https://archive.org/details/cu31924023558889/page/n2",
+   "leaf_url": "https://archive.org/details/cu31924023558889/page/n{leaf}",
+   "ia_files": {
+    "cu31924023558889_hocr_pageindex.json.gz": {
+     "md5": "c5f589a5d2a82cddfb31a201b0554f92",
+     "sha1": "84d86d12d85da49c6a36e9119c9e98f639708861",
+     "size": "7080"
+    },
+    "cu31924023558889_hocr_searchtext.txt.gz": {
+     "md5": "bb55dbbd988b1ac0a4b6c91ad03ab650",
+     "sha1": "becf5f9a6544ad39386afea9201d6382cb62275a",
+     "size": "447058"
+    },
+    "cu31924023558889_page_numbers.json": {
+     "md5": "a895c76475a62a0b9aa3a7ada0dc5475",
+     "sha1": "c7cf2ea754634970a9692f3d5082b33f763791f0",
+     "size": "101786"
+    }
+   },
+   "rights_basis": [
+    "US: published 1912 <= 1930",
+    "basis: author-death; life+70: Taylor, Howard, 1862-1946 d. 1946 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3161,
+   "file": "cu31924023558889.ia-ocr.jsonl.gz",
+   "file_sha256": "38ee292946ce8087c2cfe937886eda930991c04a1d9b168aceb52bf335559aa0",
+   "file_bytes": 480323
+  },
+  {
+   "ia_identifier": "cu31924023085875",
+   "col_id": "col:8102",
+   "title": "Pastor Hsi of North China : one of China's Christians",
+   "author": "Taylor, Howard, Mrs",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/cu31924023085875",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924023085875_djvu.txt": {
+     "md5": "00e6fbc1df0e31c8195db5de46264d21",
+     "sha1": "41475cc6c13d9d72afd9b952dc2526a7f45764ff",
+     "size": "646772"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Taylor, Howard, Mrs d. 1946 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2522,
+   "file": "cu31924023085875.ia-ocr.jsonl.gz",
+   "file_sha256": "d3fe69cee29e0854d5487decc0c0200d27b997aaf85978e63c2beb1123e7c3bc",
+   "file_bytes": 268969
+  },
+  {
+   "ia_identifier": "thesefortyyearss00tayl",
+   "col_id": "col:8104",
+   "title": "These forty years; a short history of the China inland mission",
+   "author": "Taylor, Howard, 1862-1946",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/thesefortyyearss00tayl",
+   "title_page_url": "https://archive.org/details/thesefortyyearss00tayl/page/n11",
+   "leaf_url": "https://archive.org/details/thesefortyyearss00tayl/page/n{leaf}",
+   "ia_files": {
+    "thesefortyyearss00tayl_hocr_pageindex.json.gz": {
+     "md5": "0830f1f5717fd3fc1e57299f59f0ece8",
+     "sha1": "df82f0ca09abdf0e36e528b89034f2c08848e3a6",
+     "size": "5690"
+    },
+    "thesefortyyearss00tayl_hocr_searchtext.txt.gz": {
+     "md5": "c9e787dce038e7cecb341f14e9b1ce8e",
+     "sha1": "15f4f2bd63527e75642e589ef660cb799b197886",
+     "size": "238448"
+    },
+    "thesefortyyearss00tayl_page_numbers.json": {
+     "md5": "58331a6a31035fff96edf04dc38c4b88",
+     "sha1": "dae01151d578f360c22e445361a98eff5369f81c",
+     "size": "83152"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Taylor, Howard, 1862-1946 d. 1946 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1505,
+   "file": "thesefortyyearss00tayl.ia-ocr.jsonl.gz",
+   "file_sha256": "2148392963732a4cea5739d62b1497e45dfd2ff96130c717ab22e2487c04cbb8",
+   "file_bytes": 250199
+  },
+  {
+   "ia_identifier": "withpuhisbrigand00tayliala",
+   "col_id": "col:8105",
+   "title": "With P'u and his brigands :",
+   "author": "Taylor, Howard, Mrs",
+   "pub_year": 1922,
+   "scan_url": "https://archive.org/details/withpuhisbrigand00tayliala",
+   "title_page_url": "https://archive.org/details/withpuhisbrigand00tayliala/page/n6",
+   "leaf_url": "https://archive.org/details/withpuhisbrigand00tayliala/page/n{leaf}",
+   "ia_files": {
+    "withpuhisbrigand00tayliala_hocr_pageindex.json.gz": {
+     "md5": "fc4e645b99f0c999c14366877b6698f4",
+     "sha1": "62361e616319443e96bb1b0c0a306b0087b2f6a5",
+     "size": "1213"
+    },
+    "withpuhisbrigand00tayliala_hocr_searchtext.txt.gz": {
+     "md5": "d536db2beb8ab69b157dcb44cd3d050e",
+     "sha1": "5abee043293052d0199ef606b422c093cc02c50f",
+     "size": "48909"
+    },
+    "withpuhisbrigand00tayliala_page_numbers.json": {
+     "md5": "ed6ae9bad3ef1de8711a7cf9fe122382",
+     "sha1": "d921da5cc335e573e43431925dde527edcfc49ba",
+     "size": "18003"
+    }
+   },
+   "rights_basis": [
+    "US: published 1922 <= 1930",
+    "basis: author-death; life+70: Taylor, Howard, Mrs d. 1946 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 319,
+   "file": "withpuhisbrigand00tayliala.ia-ocr.jsonl.gz",
+   "file_sha256": "6fc20ab926b9738f24d7a37d06e053b9e24026a59099a5b5541572bfffd76940",
+   "file_bytes": 52749
+  },
+  {
+   "ia_identifier": "livesofvirgini00tayl",
+   "col_id": "col:8107",
+   "title": "Lives of Virginia Baptist ministers",
+   "author": "Taylor, James Barnett, 1804-1871",
+   "pub_year": 1838,
+   "scan_url": "https://archive.org/details/livesofvirgini00tayl",
+   "title_page_url": "https://archive.org/details/livesofvirgini00tayl/page/n11",
+   "leaf_url": "https://archive.org/details/livesofvirgini00tayl/page/n{leaf}",
+   "ia_files": {
+    "livesofvirgini00tayl_hocr_pageindex.json.gz": {
+     "md5": "8564064fd365a5dea1996569f548dad0",
+     "sha1": "3a304a5d05529277905726a7594c1ef55c1b7563",
+     "size": "6188"
+    },
+    "livesofvirgini00tayl_hocr_searchtext.txt.gz": {
+     "md5": "b27af54cc99e5c039a1107c88011ea81",
+     "sha1": "8810a01cf016cfd5876d1396faf329869031dbc0",
+     "size": "395501"
+    },
+    "livesofvirgini00tayl_page_numbers.json": {
+     "md5": "400a00bf371b8a1f80aebc3d360ce94a",
+     "sha1": "5ca4fee80700e454dd9104de8bb38410e4e31a2e",
+     "size": "86647"
+    }
+   },
+   "rights_basis": [
+    "US: published 1838 <= 1930",
+    "basis: author-death; life+70: Taylor, James Barnett, 1804-1871 d. 1871 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1434,
+   "file": "livesofvirgini00tayl.ia-ocr.jsonl.gz",
+   "file_sha256": "11e270923187eecd05f84a82721d73c4992d3b302d6bf505c405b125a38046f3",
+   "file_bytes": 395176
+  },
+  {
+   "ia_identifier": "goldengroveacho00taylgoog",
+   "col_id": "col:8114",
+   "title": "The Golden Grove: A Choice Manual, Containing what is to be Believed, Practised, and Desired Or ...",
+   "author": "Jeremy Taylor",
+   "pub_year": 1855,
+   "scan_url": "https://archive.org/details/goldengroveacho00taylgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "goldengroveacho00taylgoog_djvu.txt": {
+     "md5": "ea216bd7f7e690ea433437f91d6f6933",
+     "sha1": "67c41d6848bc7ac4787fa1ff6e3f9b49ea302057",
+     "size": "214628"
+    }
+   },
+   "rights_basis": [
+    "US: published 1855 <= 1930",
+    "basis: author-death; life+70: Jeremy Taylor d. 1667 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1133,
+   "file": "goldengroveacho00taylgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "cc7932c1d44731258f4402224a4e53b396b5278906a688ad4292368a63a58593",
+   "file_bytes": 93139
+  },
+  {
+   "ia_identifier": "wholeworksright01edengoog",
+   "col_id": "col:8122",
+   "title": "The whole works of the Right Rev. Jeremy Taylor ...",
+   "author": "Taylor, Jeremy, 1613-1667",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/wholeworksright01edengoog",
+   "title_page_url": "https://archive.org/details/wholeworksright01edengoog/page/n7",
+   "leaf_url": "https://archive.org/details/wholeworksright01edengoog/page/n{leaf}",
+   "ia_files": {
+    "wholeworksright01edengoog_hocr_pageindex.json.gz": {
+     "md5": "3c2cc68406778bed891f604a689cd7fd",
+     "sha1": "6930c74df0d81fe7a371499b42fa3c5288d2692f",
+     "size": "8749"
+    },
+    "wholeworksright01edengoog_hocr_searchtext.txt.gz": {
+     "md5": "2b40d74d72cc4fe2ffa59f5d666756a0",
+     "sha1": "9ad736e208598736da7adbfe8da672902499629b",
+     "size": "767606"
+    },
+    "wholeworksright01edengoog_page_numbers.json": {
+     "md5": "541f3e4b771cfba0e1cdc45c6b6935be",
+     "sha1": "be75b64a13aebb14f33e022f0460b6f5460d9e8d",
+     "size": "149101"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Taylor, Jeremy, 1613-1667 d. 1667 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3659,
+   "file": "wholeworksright01edengoog.ia-ocr.jsonl.gz",
+   "file_sha256": "0f02ed5ade3e8a08826f40e2a941764e814918bdbd84f49cd45343a8f571bf2b",
+   "file_bytes": 846081
+  },
+  {
+   "ia_identifier": "cu31924029452319",
+   "col_id": "col:8210",
+   "title": "A history of the Baptist Association in Wales : from the year 1650, to the year 1790 ...",
+   "author": "Thomas, Joshua",
+   "pub_year": 1795,
+   "scan_url": "https://archive.org/details/cu31924029452319",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924029452319_djvu.txt": {
+     "md5": "877db9a07165247ff613cde6444c00a7",
+     "sha1": "869c929c3db1f46e77bb3030f703b422e003fdba",
+     "size": "274206"
+    }
+   },
+   "rights_basis": [
+    "US: published 1795 <= 1930",
+    "basis: author-death; life+70: Thomas, Joshua d. 1797 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 786,
+   "file": "cu31924029452319.ia-ocr.jsonl.gz",
+   "file_sha256": "6e74d5a4a11680273e23010528bd9126d31bdc2b531ddadd57e10ae5b2f1df30",
+   "file_bytes": 115062
+  },
+  {
+   "ia_identifier": "holyspiritofgod00thom",
+   "col_id": "col:8212",
+   "title": "The Holy Spirit of God",
+   "author": "Thomas, W. H. Griffith (William Henry Griffith), 1861-1924",
+   "pub_year": 1913,
+   "scan_url": "https://archive.org/details/holyspiritofgod00thom",
+   "title_page_url": "https://archive.org/details/holyspiritofgod00thom/page/n5",
+   "leaf_url": "https://archive.org/details/holyspiritofgod00thom/page/n{leaf}",
+   "ia_files": {
+    "holyspiritofgod00thom_hocr_pageindex.json.gz": {
+     "md5": "3378a10a61893348dd23e71311365c84",
+     "sha1": "247868348080070f3622f49d908f2b4b2453400a",
+     "size": "3963"
+    },
+    "holyspiritofgod00thom_hocr_searchtext.txt.gz": {
+     "md5": "fb0e7c3239851dadc3a251edb2329880",
+     "sha1": "649b710d4f6f158489c9d056ac339337f3f4dea0",
+     "size": "228803"
+    },
+    "holyspiritofgod00thom_page_numbers.json": {
+     "md5": "37abfca5c596d457b55b3c6e603982a5",
+     "sha1": "4142d3340814c9416cc7891386d935e5f29c6b6d",
+     "size": "55920"
+    }
+   },
+   "rights_basis": [
+    "US: published 1913 <= 1930",
+    "basis: author-death; life+70: Thomas, W. H. Griffith (William Henry Griffith), 1861-1924 d. 1924 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2058,
+   "file": "holyspiritofgod00thom.ia-ocr.jsonl.gz",
+   "file_sha256": "ba0024e95f73187ba4842b792abed5851fb57f72dcfd21e29439ebc4d9bb6cff",
+   "file_bytes": 242873
+  },
+  {
+   "ia_identifier": "cu31924029347105",
+   "col_id": "col:8216",
+   "title": "Moravian missions, twelve lectures",
+   "author": "Thompson, A. C. (Augustus Charles), 1812-1901",
+   "pub_year": 1883,
+   "scan_url": "https://archive.org/details/cu31924029347105",
+   "title_page_url": "https://archive.org/details/cu31924029347105/page/n2",
+   "leaf_url": "https://archive.org/details/cu31924029347105/page/n{leaf}",
+   "ia_files": {
+    "cu31924029347105_hocr_pageindex.json.gz": {
+     "md5": "83f14a144d65ed732b9c68b87f574b89",
+     "sha1": "71251d4bb95f824eb48bcea421f95e8d8e859935",
+     "size": "6344"
+    },
+    "cu31924029347105_hocr_searchtext.txt.gz": {
+     "md5": "4d19805f8c4ee809132d4992484493c0",
+     "sha1": "882c5927f91d8b2704074b95f3e892e32a1b0476",
+     "size": "295697"
+    },
+    "cu31924029347105_page_numbers.json": {
+     "md5": "770c0de1b11002ecf63ce6d8bd22e281",
+     "sha1": "8bcf8c7e8c4f58a5d203ae44634776b09f6c8f86",
+     "size": "92800"
+    }
+   },
+   "rights_basis": [
+    "US: published 1883 <= 1930",
+    "basis: author-death; life+70: Thompson, A. C. (Augustus Charles), 1812-1901 d. 1901 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1610,
+   "file": "cu31924029347105.ia-ocr.jsonl.gz",
+   "file_sha256": "21769ce2ebf7f25a1edf09065076fd5cbee89815a065ef4b78ff7538fec833c8",
+   "file_bytes": 300033
+  },
+  {
+   "ia_identifier": "theologicalwork05thorgoog",
+   "col_id": "col:8227",
+   "title": "The Theological Works of Herbert Thorndike",
+   "author": "Herbert Thorndike",
+   "pub_year": 1845,
+   "scan_url": "https://archive.org/details/theologicalwork05thorgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "theologicalwork05thorgoog_djvu.txt": {
+     "md5": "125adcb1a577b5a2e53265dc18352f25",
+     "sha1": "8eea3ea6c1930a6577a0efd76d4b07c8a1f2063b",
+     "size": "1099034"
+    }
+   },
+   "rights_basis": [
+    "US: published 1845 <= 1930",
+    "basis: author-death; life+70: Herbert Thorndike d. 1672 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4572,
+   "file": "theologicalwork05thorgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "84f92be39866e7a5728d46875237872af42d25679b9d2c274f1cf9e2f1580823",
+   "file_bytes": 502727
+  },
+  {
+   "ia_identifier": "theologicalwork08thorgoog",
+   "col_id": "col:8229",
+   "title": "The Theological Works of Herbert Thorndike",
+   "author": "Herbert Thorndike",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/theologicalwork08thorgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "theologicalwork08thorgoog_djvu.txt": {
+     "md5": "ba3c38ef369ed70542667f307be85f91",
+     "sha1": "6db8c5335b454da4f6561f4a0e25a674857d6620",
+     "size": "1073843"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "basis: author-death; life+70: Herbert Thorndike d. 1672 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3829,
+   "file": "theologicalwork08thorgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "c460ec454721f4e158ffe031d732cde3ad14c42bae563869db83c577da1c9bed",
+   "file_bytes": 495606
+  },
+  {
+   "ia_identifier": "theologicalwork06thorgoog",
+   "col_id": "col:8231",
+   "title": "The Theological Works of Herbert Thorndike",
+   "author": "Herbert Thorndike",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/theologicalwork06thorgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "theologicalwork06thorgoog_djvu.txt": {
+     "md5": "91bdeefd4c7ec78978395bcab4ec02c4",
+     "sha1": "d61fdacf41449510024eaf1f67e071c7458fcb76",
+     "size": "1360014"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "basis: author-death; life+70: Herbert Thorndike d. 1672 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5221,
+   "file": "theologicalwork06thorgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "31810ca1ff313be9433f675b83238f95325106479b516170ab2c67feb6f13615",
+   "file_bytes": 740921
+  },
+  {
+   "ia_identifier": "thetheologicalwo05thoruoft",
+   "col_id": "col:8233",
+   "title": "The theological works of Herbert Thorndike",
+   "author": "Thorndike, Herbert, 1598-1672",
+   "pub_year": 1844,
+   "scan_url": "https://archive.org/details/thetheologicalwo05thoruoft",
+   "title_page_url": "https://archive.org/details/thetheologicalwo05thoruoft/page/n4",
+   "leaf_url": "https://archive.org/details/thetheologicalwo05thoruoft/page/n{leaf}",
+   "ia_files": {
+    "thetheologicalwo05thoruoft_hocr_pageindex.json.gz": {
+     "md5": "90c11de9714e0ef65394072f946090a8",
+     "sha1": "9388f2641cfa08b034458dc2b1add24f5ad6e5ba",
+     "size": "8160"
+    },
+    "thetheologicalwo05thoruoft_hocr_searchtext.txt.gz": {
+     "md5": "bea96de85375df7b4535265a0c289fc5",
+     "sha1": "0673e141243f311c8ffdfcc9dbd3c7645ebbc938",
+     "size": "646655"
+    },
+    "thetheologicalwo05thoruoft_page_numbers.json": {
+     "md5": "d2321130655405702b52e3ee97de7c87",
+     "sha1": "fdb96af9eb48097ad8a2135e3e631c7f1845366c",
+     "size": "112069"
+    }
+   },
+   "rights_basis": [
+    "US: published 1844 <= 1930",
+    "basis: author-death; life+70: Thorndike, Herbert, 1598-1672 d. 1672 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6625,
+   "file": "thetheologicalwo05thoruoft.ia-ocr.jsonl.gz",
+   "file_sha256": "004012983313f2a574120a4717cdaa47aa6347dfa20b1037ec863bb95c093607",
+   "file_bytes": 717142
+  },
+  {
+   "ia_identifier": "theologicalwork09thorgoog",
+   "col_id": "col:8234",
+   "title": "The Theological Works of Herbert Thorndike",
+   "author": "Herbert Thorndike",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/theologicalwork09thorgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "theologicalwork09thorgoog_djvu.txt": {
+     "md5": "6184b5a22f1e6c9983aafea20b770bb2",
+     "sha1": "d12295cf0b7963383903eb25bd9ff3cc245f2381",
+     "size": "1480624"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Herbert Thorndike d. 1672 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 7991,
+   "file": "theologicalwork09thorgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "4140b19842ebab64eb44276bce991ae4d4ae9b026af0688a1a88cc8de72259c3",
+   "file_bytes": 901831
+  },
+  {
+   "ia_identifier": "10776890bsb",
+   "col_id": "col:8275",
+   "title": "Historic Proof Of The Doctrinal Calvinism Of The Church of England: Including, among other Particulars, I. A brief Account of some Eminent Persons, famous for their Adoption of that System, both before and since the Reformation; More Especially, Of Our English Reformers, Martyrs, Prelates, and Universitys: With Specimens of their Testimonys. II. An incidental Review of the Rise and Progress of Arminianism in England, Under the Patronage of Archbishop Laud. With a complete Index to the Whole ; In Two Volumes. 1",
+   "author": "Toplady, Augustus",
+   "pub_year": 1774,
+   "scan_url": "https://archive.org/details/10776890bsb",
+   "title_page_url": "https://archive.org/details/10776890bsb/page/n6",
+   "leaf_url": "https://archive.org/details/10776890bsb/page/n{leaf}",
+   "ia_files": {
+    "10776890bsb_hocr_pageindex.json.gz": {
+     "md5": "e0f7f74ce1571a410110e965ef76fe1e",
+     "sha1": "e8604fca5a72175dfb65d546c4e8c2afabf290c5",
+     "size": "4529"
+    },
+    "10776890bsb_hocr_searchtext.txt.gz": {
+     "md5": "bea464e881da882b34566970b918e6bf",
+     "sha1": "ab88dff9ad24a7707d850c567438583f181e4e61",
+     "size": "332039"
+    },
+    "10776890bsb_page_numbers.json": {
+     "md5": "1fd9084c07eed6450282111ac57ececf",
+     "sha1": "3884babd612b9ef44119d3da1e6f07db7975e4e9",
+     "size": "64389"
+    }
+   },
+   "rights_basis": [
+    "US: published 1774 <= 1930",
+    "basis: author-death; life+70: Toplady, Augustus d. 1778 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2965,
+   "file": "10776890bsb.ia-ocr.jsonl.gz",
+   "file_sha256": "04e907d99c2ee206b1fd543a1faa840edfaed98cdef4787434515b2441cec177",
+   "file_bytes": 382573
+  },
+  {
+   "ia_identifier": "worksaugustusmt04toplgoog",
+   "col_id": "col:8277",
+   "title": "The Works of Augustus M. Toplady...",
+   "author": "Augustus Toplady",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksaugustusmt04toplgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "worksaugustusmt04toplgoog_djvu.txt": {
+     "md5": "ee537df836f8631adfa47ca3d3ff3b0b",
+     "sha1": "af0fdde6add4a84025a64cb80af776428aeedad4",
+     "size": "885265"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Augustus Toplady d. 1778 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2678,
+   "file": "worksaugustusmt04toplgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "4bfe0e98a40280eed16c8aa321edbf118c6e4ef40f1e7d37ef40c2a802517e16",
+   "file_bytes": 373146
+  },
+  {
+   "ia_identifier": "worksaugustusmt05toplgoog",
+   "col_id": "col:8278",
+   "title": "The Works of Augustus M. Toplady...",
+   "author": "Augustus Toplady",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksaugustusmt05toplgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "worksaugustusmt05toplgoog_djvu.txt": {
+     "md5": "d6966b9236dffd4af58804f8208000d0",
+     "sha1": "a84b5ad20ed80c140e8188b35fac14437c647ae3",
+     "size": "862714"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Augustus Toplady d. 1778 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2490,
+   "file": "worksaugustusmt05toplgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "0a589d9783be958635183b38a72ef2596b0380bcb26d2518b9c61641515c89eb",
+   "file_bytes": 361751
+  },
+  {
+   "ia_identifier": "worksaugustusmt06toplgoog",
+   "col_id": "col:8279",
+   "title": "The Works of Augustus M. Toplady...",
+   "author": "Augustus Toplady",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksaugustusmt06toplgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "worksaugustusmt06toplgoog_djvu.txt": {
+     "md5": "eccbd561380df3dbe91498c80d4dd2b2",
+     "sha1": "22d4193b62194da22541a842161416e45738c437",
+     "size": "836986"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Augustus Toplady d. 1778 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3478,
+   "file": "worksaugustusmt06toplgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "ce19a46ea1cf6d41fa90ab220043b419d987e0f8ee76ec424d488eb4fcfb0001",
+   "file_bytes": 375436
+  },
+  {
+   "ia_identifier": "worksofaugustusm05topl",
+   "col_id": "col:8280",
+   "title": "The works of Augustus M. Toplady",
+   "author": "Toplady, Augustus, 1740-1778",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksofaugustusm05topl",
+   "title_page_url": "https://archive.org/details/worksofaugustusm05topl/page/n2",
+   "leaf_url": "https://archive.org/details/worksofaugustusm05topl/page/n{leaf}",
+   "ia_files": {
+    "worksofaugustusm05topl_hocr_pageindex.json.gz": {
+     "md5": "bf5201bfc5a78ebb7c1f6805a11f4f32",
+     "sha1": "d63ecba22538bba72939ce1bded0e23b58c0e078",
+     "size": "6375"
+    },
+    "worksofaugustusm05topl_hocr_searchtext.txt.gz": {
+     "md5": "04f93b3b95e13f5f262817de57c64539",
+     "sha1": "ca6ab73aa1c390e508accc1c6dac284991351f9a",
+     "size": "404371"
+    },
+    "worksofaugustusm05topl_page_numbers.json": {
+     "md5": "48a27cdc159d26a9aa5bec3b1a2d8306",
+     "sha1": "605e6f796fc6a1afc6de4cc8491df602d66a6823",
+     "size": "89351"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Toplady, Augustus, 1740-1778 d. 1778 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2104,
+   "file": "worksofaugustusm05topl.ia-ocr.jsonl.gz",
+   "file_sha256": "e9a83870a009e3f0a2f1dc8cc1fb842b66cc5fbb9095c6ee48dad31b24b8afba",
+   "file_bytes": 410061
+  },
+  {
+   "ia_identifier": "worksaugustusmt00unkngoog",
+   "col_id": "col:8281",
+   "title": "The Works of Augustus M. Toplady",
+   "author": "Augustus Toplady",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/worksaugustusmt00unkngoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "worksaugustusmt00unkngoog_djvu.txt": {
+     "md5": "d1c34eba739f07dcfcc6e198034a663a",
+     "sha1": "04da8e204958baaa55906a32763a1a26a64f6e90",
+     "size": "877697"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Augustus Toplady d. 1778 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5571,
+   "file": "worksaugustusmt00unkngoog.ia-ocr.jsonl.gz",
+   "file_sha256": "aad5be58eb2ff6132fc95c68a710e2bd16795622a0a9fe68621dd138475b4d3d",
+   "file_bytes": 412405
+  },
+  {
+   "ia_identifier": "howtostudybiblef00torriala",
+   "col_id": "col:8288",
+   "title": "How to study the Bible for greatest profit : the methods and fundamental conditions of the Bible study that yield the largest results",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/howtostudybiblef00torriala",
+   "title_page_url": "https://archive.org/details/howtostudybiblef00torriala/page/n6",
+   "leaf_url": "https://archive.org/details/howtostudybiblef00torriala/page/n{leaf}",
+   "ia_files": {
+    "howtostudybiblef00torriala_hocr_pageindex.json.gz": {
+     "md5": "853d0823142a4b0e0290c4f388b6258b",
+     "sha1": "8748d526ec0759faca379390aef2522377d06bfc",
+     "size": "1569"
+    },
+    "howtostudybiblef00torriala_hocr_searchtext.txt.gz": {
+     "md5": "30e03da77042a6dd7a4d28df780ee45b",
+     "sha1": "1e18dc7a5a69c9bc8ef3c50a2c843382e23c9778",
+     "size": "52516"
+    },
+    "howtostudybiblef00torriala_page_numbers.json": {
+     "md5": "0f9514c19021d8be1a448aee442e1c4d",
+     "sha1": "25caaa09ac8e0eb9edf4213125857f4d314cd339",
+     "size": "23199"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 600,
+   "file": "howtostudybiblef00torriala.ia-ocr.jsonl.gz",
+   "file_sha256": "d7917d6439cd7dbca58356d6654026b0e4b6bcc38b6c6aebf9d4b3be61663fb5",
+   "file_bytes": 58186
+  },
+  {
+   "ia_identifier": "lessonsfromlifed00torr",
+   "col_id": "col:8290",
+   "title": "Lessons from the life and death of D.L. Moody",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1900,
+   "scan_url": "https://archive.org/details/lessonsfromlifed00torr",
+   "title_page_url": "https://archive.org/details/lessonsfromlifed00torr/page/n7",
+   "leaf_url": "https://archive.org/details/lessonsfromlifed00torr/page/n{leaf}",
+   "ia_files": {
+    "lessonsfromlifed00torr_hocr_pageindex.json.gz": {
+     "md5": "32f256ed24d29b53a8bfd0abfedd122c",
+     "sha1": "d581ce6d3c45a44c0269a65b570f70f1ea1f02c8",
+     "size": "528"
+    },
+    "lessonsfromlifed00torr_hocr_searchtext.txt.gz": {
+     "md5": "7fabe00411e5f8683b04906915798489",
+     "sha1": "40ea35791cf95d7531d538fc91fc6510d19f6b46",
+     "size": "11973"
+    },
+    "lessonsfromlifed00torr_page_numbers.json": {
+     "md5": "fde687823d2df27f21e65bc1c1be20f8",
+     "sha1": "d941b9d1e402245e150f7c85e629c71e63f40f5b",
+     "size": "7559"
+    }
+   },
+   "rights_basis": [
+    "US: published 1900 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 72,
+   "file": "lessonsfromlifed00torr.ia-ocr.jsonl.gz",
+   "file_sha256": "e5190952bc84cd4bbec956efe28991126b714382ada02c019eac4c884bf86a9e",
+   "file_bytes": 13219
+  },
+  {
+   "ia_identifier": "studiesinlifetea00torr",
+   "col_id": "col:8292",
+   "title": "Studies in the life and teachings of our Lord",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1909,
+   "scan_url": "https://archive.org/details/studiesinlifetea00torr",
+   "title_page_url": "https://archive.org/details/studiesinlifetea00torr/page/n5",
+   "leaf_url": "https://archive.org/details/studiesinlifetea00torr/page/n{leaf}",
+   "ia_files": {
+    "studiesinlifetea00torr_hocr_pageindex.json.gz": {
+     "md5": "ccb06d0f68341422f86273a6b604b9c1",
+     "sha1": "c974bd2583165f635cf8c8143a2bc2d03c0c80a7",
+     "size": "4505"
+    },
+    "studiesinlifetea00torr_hocr_searchtext.txt.gz": {
+     "md5": "2e5e8b51c92687a1d5345351c04a79ca",
+     "sha1": "eb29eec9be21c20dc04ff8c68afa3cb72800bff5",
+     "size": "407762"
+    },
+    "studiesinlifetea00torr_page_numbers.json": {
+     "md5": "00b5070339a4fa342ad84b68fb27d104",
+     "sha1": "d3c6c9faabb7ceed52bbeb4d437b9daef87bddc0",
+     "size": "60591"
+    }
+   },
+   "rights_basis": [
+    "US: published 1909 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4263,
+   "file": "studiesinlifetea00torr.ia-ocr.jsonl.gz",
+   "file_sha256": "2ca8768d938d7d687a05f46c75773b7aed221f928b3d39471625500efe5e3694",
+   "file_bytes": 431041
+  },
+  {
+   "ia_identifier": "baptismwithholys00torr",
+   "col_id": "col:8293",
+   "title": "The baptism with the Holy Spirit",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/baptismwithholys00torr",
+   "title_page_url": "https://archive.org/details/baptismwithholys00torr/page/n5",
+   "leaf_url": "https://archive.org/details/baptismwithholys00torr/page/n{leaf}",
+   "ia_files": {
+    "baptismwithholys00torr_hocr_pageindex.json.gz": {
+     "md5": "fcaac325af47f9e3ac57c6457a7f8a61",
+     "sha1": "410e53296c987abdfb93739cf914a9b67a99c13d",
+     "size": "978"
+    },
+    "baptismwithholys00torr_hocr_searchtext.txt.gz": {
+     "md5": "032083cfcb8f25287cd87706bc2025f2",
+     "sha1": "d80e7cbb247d38f65c637f893091e3268dd3eb3e",
+     "size": "35280"
+    },
+    "baptismwithholys00torr_page_numbers.json": {
+     "md5": "57d96c68f48ab37695dc323d976dda5b",
+     "sha1": "c28d3fd71447ddf0c101c3e5b4c9931930472a51",
+     "size": "13661"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 197,
+   "file": "baptismwithholys00torr.ia-ocr.jsonl.gz",
+   "file_sha256": "64cdb4716e9374b9088fbf33a1b8fd082e0f423c3efc8069720a7a6822c6e908",
+   "file_bytes": 35643
+  },
+  {
+   "ia_identifier": "godofbiblegodofb00torr",
+   "col_id": "col:8296",
+   "title": "The God of the Bible; the God of the bible as distinguished from the God of \"Christian science,\" the God of \"new thought,\" the God of spiritualism , the God of \"theosophy,\" the God of Unitarianism, the God of \"the new theology,\" the God of modern philosophy, and the God of modernism in general.",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1923,
+   "scan_url": "https://archive.org/details/godofbiblegodofb00torr",
+   "title_page_url": "https://archive.org/details/godofbiblegodofb00torr/page/n11",
+   "leaf_url": "https://archive.org/details/godofbiblegodofb00torr/page/n{leaf}",
+   "ia_files": {
+    "godofbiblegodofb00torr_hocr_pageindex.json.gz": {
+     "md5": "6a551158a393ff4ef7f87c1f60047758",
+     "sha1": "bf65cf0f080cde4b7910ca39de1f27df879ac8c3",
+     "size": "3104"
+    },
+    "godofbiblegodofb00torr_hocr_searchtext.txt.gz": {
+     "md5": "9fd2dabcfd570525b584d79d05457be5",
+     "sha1": "5ff415a26fcb1ba3c3a754ef02d51fefb32b9560",
+     "size": "122146"
+    },
+    "godofbiblegodofb00torr_page_numbers.json": {
+     "md5": "edf2a4f5046746d41fbec1f3003d8aa0",
+     "sha1": "2065a53bdad8b5de8d258f55fddc1cb7f9787b8a",
+     "size": "44520"
+    }
+   },
+   "rights_basis": [
+    "US: published 1923 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1495,
+   "file": "godofbiblegodofb00torr.ia-ocr.jsonl.gz",
+   "file_sha256": "a2adbf9beea10a1439868a1e5ad3f0c223c37d5650f99c517e96a25328fa14cd",
+   "file_bytes": 141972
+  },
+  {
+   "ia_identifier": "gospelfortodayne00torr",
+   "col_id": "col:8297",
+   "title": "The gospel for to-day : new evangelistic sermons for a new day",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1922,
+   "scan_url": "https://archive.org/details/gospelfortodayne00torr",
+   "title_page_url": "https://archive.org/details/gospelfortodayne00torr/page/n8",
+   "leaf_url": "https://archive.org/details/gospelfortodayne00torr/page/n{leaf}",
+   "ia_files": {
+    "gospelfortodayne00torr_hocr_pageindex.json.gz": {
+     "md5": "6dd54102dda75cd675d6238782cefe66",
+     "sha1": "601394df4b955e45b05f9624a09c7c1085041e96",
+     "size": "2749"
+    },
+    "gospelfortodayne00torr_hocr_searchtext.txt.gz": {
+     "md5": "a6dfdd58f19822438e757d5dac2402fb",
+     "sha1": "988d567e510fb7b86a13afa670c578c6d589df10",
+     "size": "125884"
+    },
+    "gospelfortodayne00torr_page_numbers.json": {
+     "md5": "3f0b64c136924bf2e91b792af66fa4bc",
+     "sha1": "6375c77e9b7fc89741ba7807008b10f143f22106",
+     "size": "39059"
+    }
+   },
+   "rights_basis": [
+    "US: published 1922 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 803,
+   "file": "gospelfortodayne00torr.ia-ocr.jsonl.gz",
+   "file_sha256": "529183813354f3a46cf80780256fa34a2fc310f9e76310c79e03305df051f063",
+   "file_bytes": 129275
+  },
+  {
+   "ia_identifier": "importancevalueo00torr",
+   "col_id": "col:8300",
+   "title": "The importance and value of proper Bible study; how properly to study and interpret the Bible",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1921,
+   "scan_url": "https://archive.org/details/importancevalueo00torr",
+   "title_page_url": "https://archive.org/details/importancevalueo00torr/page/n9",
+   "leaf_url": "https://archive.org/details/importancevalueo00torr/page/n{leaf}",
+   "ia_files": {
+    "importancevalueo00torr_hocr_pageindex.json.gz": {
+     "md5": "ec691736b50b68398c930adcf93b0320",
+     "sha1": "d65b2d5c4f6d946661503d9c1b8ade2f83fe241b",
+     "size": "1461"
+    },
+    "importancevalueo00torr_hocr_searchtext.txt.gz": {
+     "md5": "a7fa6acf47ed83595748de0a9aa63c09",
+     "sha1": "be5485ba514898ea7e694f720c6a329f35c9cf16",
+     "size": "55986"
+    },
+    "importancevalueo00torr_page_numbers.json": {
+     "md5": "c2b9b86a8c2eb1394399f133b4b876db",
+     "sha1": "a9d27a305634e5c00c01e0b2465857d914739138",
+     "size": "21766"
+    }
+   },
+   "rights_basis": [
+    "US: published 1921 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 195,
+   "file": "importancevalueo00torr.ia-ocr.jsonl.gz",
+   "file_sha256": "f423e50bed85a73641a331c77c6541f4d762322ac3c013a4d2618b4799d9475e",
+   "file_bytes": 55136
+  },
+  {
+   "ia_identifier": "powerofprayerpra00torr",
+   "col_id": "col:8302",
+   "title": "The power of prayer and the prayer of power",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1924,
+   "scan_url": "https://archive.org/details/powerofprayerpra00torr",
+   "title_page_url": "https://archive.org/details/powerofprayerpra00torr/page/n2",
+   "leaf_url": "https://archive.org/details/powerofprayerpra00torr/page/n{leaf}",
+   "ia_files": {
+    "powerofprayerpra00torr_hocr_pageindex.json.gz": {
+     "md5": "8c35a67e0e5c71cc4b1b217e17afd17a",
+     "sha1": "3016286376db005b59697017aa02d078b64affd1",
+     "size": "3112"
+    },
+    "powerofprayerpra00torr_hocr_searchtext.txt.gz": {
+     "md5": "8e0303963e95e56026964e0a27d85b2a",
+     "sha1": "fc3b0a30436de29f20c7e1cad1ab88faa8a3978b",
+     "size": "140822"
+    },
+    "powerofprayerpra00torr_page_numbers.json": {
+     "md5": "9581fbd5c72a4c275df5d929d4040bcc",
+     "sha1": "32cb8b97fbe1109149078d692e2c4b9f4f0f54ed",
+     "size": "43298"
+    }
+   },
+   "rights_basis": [
+    "US: published 1924 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 652,
+   "file": "powerofprayerpra00torr.ia-ocr.jsonl.gz",
+   "file_sha256": "012ca9f9eed1178418f5c916088a34d819e9098245a2a5ccdbc3656118796b45",
+   "file_bytes": 152299
+  },
+  {
+   "ia_identifier": "thevoiceofgodint00torruoft",
+   "col_id": "col:8303",
+   "title": "The voice of God in the present hour",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1917,
+   "scan_url": "https://archive.org/details/thevoiceofgodint00torruoft",
+   "title_page_url": "https://archive.org/details/thevoiceofgodint00torruoft/page/n4",
+   "leaf_url": "https://archive.org/details/thevoiceofgodint00torruoft/page/n{leaf}",
+   "ia_files": {
+    "thevoiceofgodint00torruoft_hocr_pageindex.json.gz": {
+     "md5": "dd8d1df4347ee380bd914a86693c3819",
+     "sha1": "d269f0790d8afb2e0cd26d42f1511786e4acba20",
+     "size": "3178"
+    },
+    "thevoiceofgodint00torruoft_hocr_searchtext.txt.gz": {
+     "md5": "d76b14d8ff2ff2db874a0987e65f8d3a",
+     "sha1": "b24315d088f9299f7448ea07ab027759c9661d47",
+     "size": "147381"
+    },
+    "thevoiceofgodint00torruoft_page_numbers.json": {
+     "md5": "066e9dcc17317a037cc4b4cd3ce0c0f3",
+     "sha1": "806053815562e7a32c9848be92f9b41dc66df85b",
+     "size": "44880"
+    }
+   },
+   "rights_basis": [
+    "US: published 1917 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 512,
+   "file": "thevoiceofgodint00torruoft.ia-ocr.jsonl.gz",
+   "file_sha256": "f26c0937ce84de150a828181a290fa7980cfcafd0179045f72d38be49b38694c",
+   "file_bytes": 146966
+  },
+  {
+   "ia_identifier": "whygoduseddlmood00torr_0",
+   "col_id": "col:8306",
+   "title": "Why God used D. L. Moody,",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1923,
+   "scan_url": "https://archive.org/details/whygoduseddlmood00torr_0",
+   "title_page_url": "https://archive.org/details/whygoduseddlmood00torr_0/page/n7",
+   "leaf_url": "https://archive.org/details/whygoduseddlmood00torr_0/page/n{leaf}",
+   "ia_files": {
+    "whygoduseddlmood00torr_0_hocr_pageindex.json.gz": {
+     "md5": "c3c477e70d117629f3afb913876e33e8",
+     "sha1": "209c2ffde79415e71c44536c2948fc737749adc0",
+     "size": "862"
+    },
+    "whygoduseddlmood00torr_0_hocr_searchtext.txt.gz": {
+     "md5": "c32c0930709b476ae457e9e30253f9a2",
+     "sha1": "154b10d340e32f5270048dbc6027bb221ab34c33",
+     "size": "23549"
+    },
+    "whygoduseddlmood00torr_0_page_numbers.json": {
+     "md5": "2584671c6fcf2a32be8815b5921ab1e9",
+     "sha1": "c9628759c0d5d3da119e7db5ddf2aa9efe34ba55",
+     "size": "13270"
+    }
+   },
+   "rights_basis": [
+    "US: published 1923 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 107,
+   "file": "whygoduseddlmood00torr_0.ia-ocr.jsonl.gz",
+   "file_sha256": "21fc3a6e51ea08e46755b136119bf5567dfc65fc06183def89cad14ca65fa83a",
+   "file_bytes": 23779
+  },
+  {
+   "ia_identifier": "willchristcomeag00torrrich",
+   "col_id": "col:8307",
+   "title": "Will Christ come again? : an exposure of the foolishness, fallacies, and falsehoods of Shailer Mathews",
+   "author": "Torrey, R. A. (Reuben Archer), 1856-1928",
+   "pub_year": 1918,
+   "scan_url": "https://archive.org/details/willchristcomeag00torrrich",
+   "title_page_url": "https://archive.org/details/willchristcomeag00torrrich/page/n2",
+   "leaf_url": "https://archive.org/details/willchristcomeag00torrrich/page/n{leaf}",
+   "ia_files": {
+    "willchristcomeag00torrrich_hocr_pageindex.json.gz": {
+     "md5": "3e4cc2124ed558e860ece212bb4dd8d0",
+     "sha1": "3700167717c53236fb9dec2eb24ad6ae2ce3a167",
+     "size": "495"
+    },
+    "willchristcomeag00torrrich_hocr_searchtext.txt.gz": {
+     "md5": "f2cd7d1f07b5831b4971283008160179",
+     "sha1": "716c2b7db8e1d25f1a8fc69a75b850a55439989d",
+     "size": "27466"
+    },
+    "willchristcomeag00torrrich_page_numbers.json": {
+     "md5": "dd70b4520bcb44ec915383b8d1feae68",
+     "sha1": "b5d61263c213df21496c8ccabba4637961a13744",
+     "size": "6825"
+    }
+   },
+   "rights_basis": [
+    "US: published 1918 <= 1930",
+    "basis: author-death; life+70: Torrey, R. A. (Reuben Archer), 1856-1928 d. 1928 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 60,
+   "file": "willchristcomeag00torrrich.ia-ocr.jsonl.gz",
+   "file_sha256": "b60d44cf715dee96404189835082927e3b746a928f50653b04963e07d90d5416",
+   "file_bytes": 27497
+  },
+  {
+   "ia_identifier": "cu31924029254104",
+   "col_id": "col:8317",
+   "title": "The great awakening. A history of the revival of religion in the time of Edwards and Whitefield",
+   "author": "Tracy, Joseph, 1793?-1874; Sparks, Jared, 1789-1866. fm sgn",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/cu31924029254104",
+   "title_page_url": "https://archive.org/details/cu31924029254104/page/n12",
+   "leaf_url": "https://archive.org/details/cu31924029254104/page/n{leaf}",
+   "ia_files": {
+    "cu31924029254104_hocr_pageindex.json.gz": {
+     "md5": "2d14fe5d3adddd9ba093478bc7152a4a",
+     "sha1": "9ba10f5fb209d3af8101051756098b01a7486f36",
+     "size": "5780"
+    },
+    "cu31924029254104_hocr_searchtext.txt.gz": {
+     "md5": "9d051075b131f303b116b2f67816f61e",
+     "sha1": "d347ccaeab08f4a198e40507c07050fd35be0795",
+     "size": "430025"
+    },
+    "cu31924029254104_page_numbers.json": {
+     "md5": "aeaa5aec5662a5286c7295446c7ed501",
+     "sha1": "976a39ea70d3559da446f85908ef0bf6f2585ebc",
+     "size": "81391"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Tracy, Joseph, 1793?-1874 d. 1874 (IA creator authority dates); Sparks, Jared, 1789-1866. fm sgn d. 1866 (IA creator authority dates)",
+    "front matter through the title page (leaf n12) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1612,
+   "file": "cu31924029254104.ia-ocr.jsonl.gz",
+   "file_sha256": "1604ebfc0b0bba4dc069e47134a27236ca476626061409820293903d2da1861f",
+   "file_bytes": 431304
+  },
+  {
+   "ia_identifier": "selectpractical00traigoog",
+   "col_id": "col:8321",
+   "title": "Select Practical Writings of Robert Traill",
+   "author": "Robert Traill",
+   "pub_year": 1845,
+   "scan_url": "https://archive.org/details/selectpractical00traigoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "selectpractical00traigoog_djvu.txt": {
+     "md5": "2b2548bf42f71588b188699cc0a5642d",
+     "sha1": "a8db669dd158dedf468a02c2cc022e4e12085c42",
+     "size": "610312"
+    }
+   },
+   "rights_basis": [
+    "US: published 1845 <= 1930",
+    "basis: author-death; life+70: Robert Traill d. 1716 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1556,
+   "file": "selectpractical00traigoog.ia-ocr.jsonl.gz",
+   "file_sha256": "1fcd2b4517c2a71044cbfeaaf1fdec129f10a758195db7c31e8d3f4350aa110b",
+   "file_bytes": 225649
+  },
+  {
+   "ia_identifier": "notesonmiracleso00tren",
+   "col_id": "col:8335",
+   "title": "Notes on the miracles of Our Lord",
+   "author": "Trench, Richard Chenevix, 1807-1886",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/notesonmiracleso00tren",
+   "title_page_url": "https://archive.org/details/notesonmiracleso00tren/page/n10",
+   "leaf_url": "https://archive.org/details/notesonmiracleso00tren/page/n{leaf}",
+   "ia_files": {
+    "notesonmiracleso00tren_hocr_pageindex.json.gz": {
+     "md5": "22966be099355979b471f704b0868b3b",
+     "sha1": "66d271c90cbf0123269dd2f4279fee9ba9b5be60",
+     "size": "6418"
+    },
+    "notesonmiracleso00tren_hocr_searchtext.txt.gz": {
+     "md5": "e37670bc7384fe1255c67d138db41d65",
+     "sha1": "398a04b33412ff1199921e1267ad40f4094f0ae4",
+     "size": "493241"
+    },
+    "notesonmiracleso00tren_page_numbers.json": {
+     "md5": "ce3bc5314600af020d82d69e83df337a",
+     "sha1": "58934620319462d1ff153ba077e4dfd7d29e3429",
+     "size": "89021"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Trench, Richard Chenevix, 1807-1886 d. 1886 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2022,
+   "file": "notesonmiracleso00tren.ia-ocr.jsonl.gz",
+   "file_sha256": "403e132c99c7b06d27ab78a18667700fda55515cbb4b255986337ed9fa17fa66",
+   "file_bytes": 500918
+  },
+  {
+   "ia_identifier": "a611326201tulluoft",
+   "col_id": "col:8346",
+   "title": "Rational theology and Christian philosophy in England in the seventeenth century",
+   "author": "Tulloch, John, 1823-1886",
+   "pub_year": 1874,
+   "scan_url": "https://archive.org/details/a611326201tulluoft",
+   "title_page_url": "https://archive.org/details/a611326201tulluoft/page/n6",
+   "leaf_url": "https://archive.org/details/a611326201tulluoft/page/n{leaf}",
+   "ia_files": {
+    "a611326201tulluoft_hocr_pageindex.json.gz": {
+     "md5": "ea3d007054b7352944410e94f948dd55",
+     "sha1": "771fe05f83e2bb877352b897b03b22b1d182880c",
+     "size": "5941"
+    },
+    "a611326201tulluoft_hocr_searchtext.txt.gz": {
+     "md5": "ac48a0f014dd4a4fb24ea02b90f8bf65",
+     "sha1": "8567d63baf6fc3e24b029f81162fd55c512ec888",
+     "size": "313672"
+    },
+    "a611326201tulluoft_page_numbers.json": {
+     "md5": "5cbfb7c943b590c12295969b5ee88cbe",
+     "sha1": "f8fe5ead3f4869160c2e09a25d9c5e328f91317c",
+     "size": "84608"
+    }
+   },
+   "rights_basis": [
+    "US: published 1874 <= 1930",
+    "basis: author-death; life+70: Tulloch, John, 1823-1886 d. 1886 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1551,
+   "file": "a611326201tulluoft.ia-ocr.jsonl.gz",
+   "file_sha256": "43b8e89256455749d60df045ee58038fdd33f95f327dc4b6f77707e07b071963",
+   "file_bytes": 320651
+  },
+  {
+   "ia_identifier": "a611326202tulluoft",
+   "col_id": "col:8347",
+   "title": "Rational theology and Christian philosophy in England in the seventeenth century",
+   "author": "Tulloch, John, 1823-1886",
+   "pub_year": 1874,
+   "scan_url": "https://archive.org/details/a611326202tulluoft",
+   "title_page_url": "https://archive.org/details/a611326202tulluoft/page/n6",
+   "leaf_url": "https://archive.org/details/a611326202tulluoft/page/n{leaf}",
+   "ia_files": {
+    "a611326202tulluoft_hocr_pageindex.json.gz": {
+     "md5": "0ed51a2af505b7f91a1e9aca68f88d23",
+     "sha1": "d9b24a2e3e56d685ef94779a29d49d208ca8360e",
+     "size": "6263"
+    },
+    "a611326202tulluoft_hocr_searchtext.txt.gz": {
+     "md5": "a1ad1b86bd133e7e49620092f3fa7552",
+     "sha1": "8b9c56d79b81698bb3123fec4cb1014e4f894eb1",
+     "size": "346896"
+    },
+    "a611326202tulluoft_page_numbers.json": {
+     "md5": "a1dc0d31c329d1c54dc53d41051f8114",
+     "sha1": "1a49eb58304064dc8a32b243a4d8a7b7c8443e14",
+     "size": "88953"
+    }
+   },
+   "rights_basis": [
+    "US: published 1874 <= 1930",
+    "basis: author-death; life+70: Tulloch, John, 1823-1886 d. 1886 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2008,
+   "file": "a611326202tulluoft.ia-ocr.jsonl.gz",
+   "file_sha256": "afd81bfcf3f5a32395aeeb03b5fdf7a25f0334936227e8db1f679f32d53dc316",
+   "file_bytes": 356692
+  },
+  {
+   "ia_identifier": "olympiamoratahe00turngoog",
+   "col_id": "col:8349",
+   "title": "Olympia Morata: Her Life and Times",
+   "author": "Robert Turnbull",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/olympiamoratahe00turngoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "olympiamoratahe00turngoog_djvu.txt": {
+     "md5": "ad61e7b3b4686ae951f7a271833ce8d1",
+     "sha1": "1bcf6bcc1c28061c27fd08f217f35fabb412327d",
+     "size": "297397"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "basis: author-death; life+70: Robert Turnbull d. 1877 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 880,
+   "file": "olympiamoratahe00turngoog.ia-ocr.jsonl.gz",
+   "file_sha256": "831e14131d1034a6a14dfd55518398aead301ee248fd4fb3a3b128f4f4e51c8c",
+   "file_bytes": 121960
+  },
+  {
+   "ia_identifier": "03565678.emory.edu",
+   "col_id": "col:8383",
+   "title": "Doctrinal treatises and introductions to different portions of the Holy Scriptures.",
+   "author": "Tyndale, William, d. 1536; Walter, Henry, 1785-1859",
+   "pub_year": 1848,
+   "scan_url": "https://archive.org/details/03565678.emory.edu",
+   "title_page_url": "https://archive.org/details/03565678.emory.edu/page/n1",
+   "leaf_url": "https://archive.org/details/03565678.emory.edu/page/n{leaf}",
+   "ia_files": {
+    "03565678_hocr_pageindex.json.gz": {
+     "md5": "4ef865b0c3c15ac5cd07287dd0f3a610",
+     "sha1": "c1096957481b97aeb1b564fc1a5be13f32c21f39",
+     "size": "7490"
+    },
+    "03565678_hocr_searchtext.txt.gz": {
+     "md5": "8a231bd75b43ba947716d5a2c9d80428",
+     "sha1": "e6f7127035ceb5897cf59db7a8534398fb8beec1",
+     "size": "578236"
+    },
+    "03565678_page_numbers.json": {
+     "md5": "890312059760f626e67dca6582698bde",
+     "sha1": "f7bae13f45876d5871b8f852b74c9db14bc96461",
+     "size": "103055"
+    }
+   },
+   "rights_basis": [
+    "US: published 1848 <= 1930",
+    "basis: author-death; life+70: Tyndale, William, d. 1536 d. 1536 (IA creator authority dates); Walter, Henry, 1785-1859 d. 1859 (IA creator authority dates)",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6227,
+   "file": "03565678.emory.edu.ia-ocr.jsonl.gz",
+   "file_sha256": "cae329f62b347819cf13d7fc3d089f436a05db6fd2f10685f89a04e0dd1444c8",
+   "file_bytes": 642543
+  },
+  {
+   "ia_identifier": "cu31924031765336",
+   "col_id": "col:8395",
+   "title": "Lectures on the law and the gospel",
+   "author": "Tyng, Stephen H. (Stephen Higginson), 1800-1885",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/cu31924031765336",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924031765336_djvu.txt": {
+     "md5": "041a23d2fc93197ab94c3aafd8394e2a",
+     "sha1": "755728477eece320e421bf142116216e9afd507a",
+     "size": "683614"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Tyng, Stephen H. (Stephen Higginson), 1800-1885 d. 1885 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1292,
+   "file": "cu31924031765336.ia-ocr.jsonl.gz",
+   "file_sha256": "69aa7c91a5e721b03fb4766e5d06d9b09af6a64440c3d603f0e70df1ae4a672b",
+   "file_bytes": 236786
+  },
+  {
+   "ia_identifier": "bookofcommonwor00pres",
+   "col_id": "col:8434",
+   "title": "The book of common worship",
+   "author": "Presbyterian Church in the U.S.A. General Assembly; Van Dyke, Henry, 1852-1933",
+   "pub_year": 1906,
+   "scan_url": "https://archive.org/details/bookofcommonwor00pres",
+   "title_page_url": "https://archive.org/details/bookofcommonwor00pres/page/n2",
+   "leaf_url": "https://archive.org/details/bookofcommonwor00pres/page/n{leaf}",
+   "ia_files": {
+    "bookofcommonwor00pres_hocr_pageindex.json.gz": {
+     "md5": "09d0708c1a8e615c529db1a669361df1",
+     "sha1": "1636bdb0f6193105275456b5846f6619f930f6b7",
+     "size": "3463"
+    },
+    "bookofcommonwor00pres_hocr_searchtext.txt.gz": {
+     "md5": "d445ca8149ce408a8b676364584ee63d",
+     "sha1": "e4d13674c27b14cac0e55e24c7a5006fcf76f8bf",
+     "size": "161487"
+    },
+    "bookofcommonwor00pres_page_numbers.json": {
+     "md5": "00fd41e3ebc0321d13db266fe3226754",
+     "sha1": "fe6a845bf2c172a4fc34a61d07743fdbb590529f",
+     "size": "48743"
+    }
+   },
+   "rights_basis": [
+    "US: published 1906 <= 1930",
+    "basis: author-death; life+70: Van Dyke, Henry, 1852-1933 d. 1933 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3043,
+   "file": "bookofcommonwor00pres.ia-ocr.jsonl.gz",
+   "file_sha256": "abd479a30289641070ecc36dfa362584638b6c8e4a6c6328be89a81f1092bd5c",
+   "file_bytes": 194879
+  },
+  {
+   "ia_identifier": "constitutionofpr1904pres",
+   "col_id": "col:8440",
+   "title": "The constitution of the Presbyterian Church in the United States of America ..",
+   "author": "Presbyterian Church in the U.S.A; Westminster Assembly (1643-1652) Westminster confession; Westminster Assembly (1643-1652) Larger catechism; Westminster Assembly (1643-1652) Shorter catechism",
+   "pub_year": 1904,
+   "scan_url": "https://archive.org/details/constitutionofpr1904pres",
+   "title_page_url": "https://archive.org/details/constitutionofpr1904pres/page/n7",
+   "leaf_url": "https://archive.org/details/constitutionofpr1904pres/page/n{leaf}",
+   "ia_files": {
+    "constitutionofpr1904pres_hocr_pageindex.json.gz": {
+     "md5": "627bc5c4ef94100cf01aa39861ebc66c",
+     "sha1": "bdcb96971a3061dc959362fd5e6f3e4820eecdda",
+     "size": "6742"
+    },
+    "constitutionofpr1904pres_hocr_searchtext.txt.gz": {
+     "md5": "aec6a459c78b72b523cf7f6889450aff",
+     "sha1": "1685aa66abafb433f4443a3d2826fa2a5ade0a4e",
+     "size": "469769"
+    },
+    "constitutionofpr1904pres_page_numbers.json": {
+     "md5": "08bd331051041cb3c5397e9e479889b4",
+     "sha1": "97ffbea05c05ab8372472917bdd41e001d16e746",
+     "size": "92551"
+    }
+   },
+   "rights_basis": [
+    "US: published 1904 <= 1930",
+    "basis: author-death; life+70: Westminster Assembly (1643-1652) Westminster confession d. 1652 (IA creator authority dates); Westminster Assembly (1643-1652) Larger catechism d. 1652 (IA creator authority dates); Westminster Assembly (1643-1652) Shorter catechism d. 1652 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5899,
+   "file": "constitutionofpr1904pres.ia-ocr.jsonl.gz",
+   "file_sha256": "fa1bfcd03503828776b7edd3515d0b212938f34826616f9c3ceb48af53bd5364",
+   "file_bytes": 528813
+  },
+  {
+   "ia_identifier": "constitutionofpr1920pres",
+   "col_id": "col:8441",
+   "title": "Constitution of the Presbyterian Church in the United States of America ..",
+   "author": "Presbyterian Church in the U.S.A; Westminster Assembly (1643-1652) Westminster confession; Westminster Assembly (1643-1652) Larger catechism; Westminster Assembly (1643-1652) Shorter catechism",
+   "pub_year": 1920,
+   "scan_url": "https://archive.org/details/constitutionofpr1920pres",
+   "title_page_url": "https://archive.org/details/constitutionofpr1920pres/page/n5",
+   "leaf_url": "https://archive.org/details/constitutionofpr1920pres/page/n{leaf}",
+   "ia_files": {
+    "constitutionofpr1920pres_hocr_pageindex.json.gz": {
+     "md5": "339b17ce673cb7e0f79776b260ebe2d4",
+     "sha1": "767c5d437e5d60cd654d83ba924671770e9b90d3",
+     "size": "7050"
+    },
+    "constitutionofpr1920pres_hocr_searchtext.txt.gz": {
+     "md5": "26b154213cfea288fc94b9dfe6487468",
+     "sha1": "16837d806180ca22352f66f5194a92e2136b1a62",
+     "size": "480732"
+    },
+    "constitutionofpr1920pres_page_numbers.json": {
+     "md5": "47c06fc6c9b6062f4cabfb2c786bf770",
+     "sha1": "786d55d568bab7c27b7cda0638be48bac51dc8e9",
+     "size": "96703"
+    }
+   },
+   "rights_basis": [
+    "US: published 1920 <= 1930",
+    "basis: author-death; life+70: Westminster Assembly (1643-1652) Westminster confession d. 1652 (IA creator authority dates); Westminster Assembly (1643-1652) Larger catechism d. 1652 (IA creator authority dates); Westminster Assembly (1643-1652) Shorter catechism d. 1652 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6100,
+   "file": "constitutionofpr1920pres.ia-ocr.jsonl.gz",
+   "file_sha256": "e7adfc9ba889bbecf9509ed37de10facbb65e411d16d6e76746352c194ec30b2",
+   "file_bytes": 534186
+  },
+  {
+   "ia_identifier": "presbyteriand00pres",
+   "col_id": "col:8447",
+   "title": "The Presbyterian digest of 1886. A compend of the acts, and deliverances of the General Assembly of the Presbyterian Church in the United States of America",
+   "author": "Presbyterian Church in the U.S.A. General Assembly; Moore, William E. (William Eves), 1823-1899, ed",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/presbyteriand00pres",
+   "title_page_url": "https://archive.org/details/presbyteriand00pres/page/n9",
+   "leaf_url": "https://archive.org/details/presbyteriand00pres/page/n{leaf}",
+   "ia_files": {
+    "presbyteriand00pres_hocr_pageindex.json.gz": {
+     "md5": "e7e0c3ee995bf7864fd58256af405ae8",
+     "sha1": "f9b301c735d3785cb665a53927f6bba619e4fab4",
+     "size": "11191"
+    },
+    "presbyteriand00pres_hocr_searchtext.txt.gz": {
+     "md5": "d7c74e3b4ea3610a6896e269b9bff963",
+     "sha1": "135c9124e1e845efdfba687cc1b169df2e2d6bda",
+     "size": "987146"
+    },
+    "presbyteriand00pres_page_numbers.json": {
+     "md5": "5c6870e1318a3f15f5661622e43b1aa8",
+     "sha1": "078fa390d6f77c44d2ad2bb19f60f1165ab3ae34",
+     "size": "151752"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Moore, William E. (William Eves), 1823-1899, ed d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 10262,
+   "file": "presbyteriand00pres.ia-ocr.jsonl.gz",
+   "file_sha256": "a58c517393f568b946a69594eee480f219ae31a49657d6965b9a7aa9836122a9",
+   "file_bytes": 1074333
+  },
+  {
+   "ia_identifier": "predige00pres",
+   "col_id": "col:8448",
+   "title": "The Presbyterian digest of 1898 : a compend of the acts, decisions, and deliverances of the General Assembly of the Presbyterian Church in the United States of America 1706-1897",
+   "author": "Presbyterian Church in the U.S.A. General Assembly; Moore, William E. (William Eves), 1823-1899",
+   "pub_year": 1898,
+   "scan_url": "https://archive.org/details/predige00pres",
+   "title_page_url": "https://archive.org/details/predige00pres/page/n5",
+   "leaf_url": "https://archive.org/details/predige00pres/page/n{leaf}",
+   "ia_files": {
+    "predige00pres_hocr_pageindex.json.gz": {
+     "md5": "51a5b3dbddc4d21650608bed5f79367a",
+     "sha1": "4c6f1f41fe5706ad0b98d8fe89cd3db4e394c6f5",
+     "size": "12166"
+    },
+    "predige00pres_hocr_searchtext.txt.gz": {
+     "md5": "ff2cc7f2e1d42408e8a46f9908a67668",
+     "sha1": "067a00e76acbaf954c48bf14899cc5c2b2b22c2a",
+     "size": "1011745"
+    },
+    "predige00pres_page_numbers.json": {
+     "md5": "a37a0baf819ada231f61ee53c003950a",
+     "sha1": "a23c79e1157b4009860d990afd6d786e6db2bdfb",
+     "size": "164259"
+    }
+   },
+   "rights_basis": [
+    "US: published 1898 <= 1930",
+    "basis: author-death; life+70: Moore, William E. (William Eves), 1823-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 12030,
+   "file": "predige00pres.ia-ocr.jsonl.gz",
+   "file_sha256": "90b58b7beb1a9d42d5f32d40156f99bc76ca9b327a50ccb627ae6898b0b5cb8e",
+   "file_bytes": 1118602
+  },
+  {
+   "ia_identifier": "christiancharit00taylgoog",
+   "col_id": "col:8453",
+   "title": "Christian Charity in the Ancient Church",
+   "author": "Gerhard Uhlhorn ,  Sophia Taylor",
+   "pub_year": 1883,
+   "scan_url": "https://archive.org/details/christiancharit00taylgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "christiancharit00taylgoog_djvu.txt": {
+     "md5": "6063a7b7d2cf14ba1b87e9e05034c0ff",
+     "sha1": "a79bc87e07e4d4e8e040fb34d106dd2589d2b94b",
+     "size": "796725"
+    }
+   },
+   "rights_basis": [
+    "US: published 1883 <= 1930",
+    "basis: author-death; life+70: Gerhard Uhlhorn ,  Sophia Taylor d. 1901 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1443,
+   "file": "christiancharit00taylgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "b96d6423cc057930f382f412b96a1edcead3d709b5e7837917f3bd95b1afa2c4",
+   "file_bytes": 304960
+  },
+  {
+   "ia_identifier": "modernrepresenta00uhlh",
+   "col_id": "col:8455",
+   "title": "The modern representations of the life of Jesus",
+   "author": "Uhlhorn, Gerhard, 1826-1901; Grinnell, Charles Edward, 1841-1916. tr",
+   "pub_year": 1868,
+   "scan_url": "https://archive.org/details/modernrepresenta00uhlh",
+   "title_page_url": "https://archive.org/details/modernrepresenta00uhlh/page/n7",
+   "leaf_url": "https://archive.org/details/modernrepresenta00uhlh/page/n{leaf}",
+   "ia_files": {
+    "modernrepresenta00uhlh_hocr_pageindex.json.gz": {
+     "md5": "bec88dcd5177cedeab5f9ce054468f65",
+     "sha1": "5c442d23f4188694f87ebf70ecd63c00776cd308",
+     "size": "2233"
+    },
+    "modernrepresenta00uhlh_hocr_searchtext.txt.gz": {
+     "md5": "22b08ec0fc04ed15c4fb974571fb73de",
+     "sha1": "b03c68aa3b243f44614acd268a3a523b2419cb0d",
+     "size": "98602"
+    },
+    "modernrepresenta00uhlh_page_numbers.json": {
+     "md5": "7e6f6be93d980203e9a55f78de9583ba",
+     "sha1": "3c3434837cde85bc8486fdf9557aefd3d3474efa",
+     "size": "31971"
+    }
+   },
+   "rights_basis": [
+    "US: published 1868 <= 1930",
+    "basis: author-death; life+70: Uhlhorn, Gerhard, 1826-1901 d. 1901 (IA creator authority dates); Grinnell, Charles Edward, 1841-1916. tr d. 1916 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 324,
+   "file": "modernrepresenta00uhlh.ia-ocr.jsonl.gz",
+   "file_sha256": "3969a247f82bfbd89c9b7d3e047333b9b7948ea668be19b52ac5c49644c15d49",
+   "file_bytes": 97706
+  },
+  {
+   "ia_identifier": "cu31924029452269",
+   "col_id": "col:8457",
+   "title": "Records of the Churches of Christ, gathered at Fenstanton, Warboys, and Hexham, 1644-1720 :",
+   "author": "Underhill, Edward Bean, 1813-1901",
+   "pub_year": 1854,
+   "scan_url": "https://archive.org/details/cu31924029452269",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924029452269_djvu.txt": {
+     "md5": "a3d25432cb77269e5d8f8cf94294bff4",
+     "sha1": "8ec00041fb31c3f7ef546f2c672b4b638ee7b85d",
+     "size": "867804"
+    }
+   },
+   "rights_basis": [
+    "US: published 1854 <= 1930",
+    "basis: author-death; life+70: Underhill, Edward Bean, 1813-1901 d. 1901 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3188,
+   "file": "cu31924029452269.ia-ocr.jsonl.gz",
+   "file_sha256": "188a40e166e17315feed750fe66946cc1948237f52bc09f212fbd8fe73664474",
+   "file_bytes": 312993
+  },
+  {
+   "ia_identifier": "atreatiseondivi00uphagoog",
+   "col_id": "col:8467",
+   "title": "A Treatise on Divine Union: Designed to Point Out Some of the Intimate Relations Between God and ...",
+   "author": "Thomas Cogswell Upham",
+   "pub_year": 1851,
+   "scan_url": "https://archive.org/details/atreatiseondivi00uphagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "atreatiseondivi00uphagoog_djvu.txt": {
+     "md5": "0b6a3d5ef47a2ca7f8c2688945f1b07f",
+     "sha1": "95e8aa051b02b56f25f98e15a66b706bd45c3998",
+     "size": "781518"
+    }
+   },
+   "rights_basis": [
+    "US: published 1851 <= 1930",
+    "basis: author-death; life+70: Thomas Cogswell Upham d. 1872 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2234,
+   "file": "atreatiseondivi00uphagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "cb1f7b6804e7aeff0c581cb282f096e0b787393775580189eba7af86c1d29d1e",
+   "file_bytes": 302160
+  },
+  {
+   "ia_identifier": "lifeandreligiou00uphagoog",
+   "col_id": "col:8468",
+   "title": "Life and Religious Opinions and Experience of Madame de La Mothe Guyon: Together with Some ...",
+   "author": "Thomas Cogswell Upham",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/lifeandreligiou00uphagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lifeandreligiou00uphagoog_djvu.txt": {
+     "md5": "1e79d60727c98a8e04f6fbb16cf73ddf",
+     "sha1": "26a4516e8076e9dca5674bdfb6953dfd0faba1f4",
+     "size": "845964"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "basis: author-death; life+70: Thomas Cogswell Upham d. 1872 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1929,
+   "file": "lifeandreligiou00uphagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "6466d0983feaf24b09cbfce5e266ee58ce5390c0844e8f963bc663d4be99ea0c",
+   "file_bytes": 357970
+  },
+  {
+   "ia_identifier": "lifereligiousopi02upha_0",
+   "col_id": "col:8469",
+   "title": "Life and religious opinions and experience of Madame de La Mothe Guyon : together with some account of the personal history and religious opinions of Fenelon, Archbishop of Cambray",
+   "author": "Upham, Thomas C. (Thomas Cogswell), 1799-1872",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/lifereligiousopi02upha_0",
+   "title_page_url": "https://archive.org/details/lifereligiousopi02upha_0/page/n9",
+   "leaf_url": "https://archive.org/details/lifereligiousopi02upha_0/page/n{leaf}",
+   "ia_files": {
+    "lifereligiousopi02upha_0_hocr_pageindex.json.gz": {
+     "md5": "b7d9ee82dafb4c91dbd8138c5b4db474",
+     "sha1": "3c4f6932fcaa9fa9bc7eb5c23de4f14cebaefb81",
+     "size": "4817"
+    },
+    "lifereligiousopi02upha_0_hocr_searchtext.txt.gz": {
+     "md5": "854f1819e3f94c54dd24c89353021e1c",
+     "sha1": "52fb68871ef8d0d8cb5d73911a3a6d44878f46c0",
+     "size": "254892"
+    },
+    "lifereligiousopi02upha_0_page_numbers.json": {
+     "md5": "07c7e267f108452a6042ed8a6cdb4c24",
+     "sha1": "f229ad2d122f96320309c05f96d2eb0566811fd9",
+     "size": "67883"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "basis: author-death; life+70: Upham, Thomas C. (Thomas Cogswell), 1799-1872 d. 1872 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1816,
+   "file": "lifereligiousopi02upha_0.ia-ocr.jsonl.gz",
+   "file_sha256": "f9afb14ad4387be928b2d23c947be522a3f5c2c5ef90f62fdc2073e734b23516",
+   "file_bytes": 287524
+  },
+  {
+   "ia_identifier": "lifemadamecatha02uphagoog",
+   "col_id": "col:8470",
+   "title": "Life of Madame Catharine Adorna: Including Some Leading Facts and Traits in ...",
+   "author": "Thomas Cogswell Upham",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/lifemadamecatha02uphagoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lifemadamecatha02uphagoog_djvu.txt": {
+     "md5": "943b907b439bafc2a9baa7df09908dc2",
+     "sha1": "bb2febed4d3f70289f3dfc0a0855829c93ed2642",
+     "size": "330811"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "basis: author-death; life+70: Thomas Cogswell Upham d. 1872 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 933,
+   "file": "lifemadamecatha02uphagoog.ia-ocr.jsonl.gz",
+   "file_sha256": "0807ae9e608199a7fe0b857eca3c0a0971e6c4deb8a49919e4783cdfa7cd2022",
+   "file_bytes": 126566
+  },
+  {
+   "ia_identifier": "PrinciplesOfTheInterior",
+   "col_id": "col:8471",
+   "title": "Principles Of The Interior, Or, Hidden Life : designed particularly for the consideration of those who are seeking assurance of faith and perfect love",
+   "author": "Upham, Thomas C. (Thomas Cogswell), 1799-1872",
+   "pub_year": 1843,
+   "scan_url": "https://archive.org/details/PrinciplesOfTheInterior",
+   "title_page_url": "https://archive.org/details/PrinciplesOfTheInterior/page/n7",
+   "leaf_url": "https://archive.org/details/PrinciplesOfTheInterior/page/n{leaf}",
+   "ia_files": {
+    "PrinciplesOfTheInterior_hocr_pageindex.json.gz": {
+     "md5": "aa7748fa92da772b0b9177480a0cbecd",
+     "sha1": "ac5a9e9e5b34056c9cb00fdc5236e00f67c93e6b",
+     "size": "6313"
+    },
+    "PrinciplesOfTheInterior_hocr_searchtext.txt.gz": {
+     "md5": "ff1bb5937ad1cbc63efb6b2d5538b264",
+     "sha1": "bac4838197de303420f3fa47c8f25f73581fd886",
+     "size": "290194"
+    },
+    "PrinciplesOfTheInterior_page_numbers.json": {
+     "md5": "aae8b3aa5abf18364d5873dfeee5bfe2",
+     "sha1": "23602dd78c07553dfe77c6b25e7b1a6393d7873f",
+     "size": "96855"
+    }
+   },
+   "rights_basis": [
+    "US: published 1843 <= 1930",
+    "basis: author-death; life+70: Upham, Thomas C. (Thomas Cogswell), 1799-1872 d. 1872 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2260,
+   "file": "principlesoftheinterior.ia-ocr.jsonl.gz",
+   "file_sha256": "1800a57241969a64c9af67aeb27e179f3a5cf9e516d66497a5a726098b7f15a3",
+   "file_bytes": 305448
+  },
+  {
+   "ia_identifier": "TheLifeOfFaith1852",
+   "col_id": "col:8472",
+   "title": "The life of faith; in three parts",
+   "author": "Upham, Thomas C. (Thomas Cogswell), 1799-1872",
+   "pub_year": 1852,
+   "scan_url": "https://archive.org/details/TheLifeOfFaith1852",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "TheLifeOfFaith1852_djvu.txt": {
+     "md5": "0cf0b537e46bcf4c2078bd44562752c3",
+     "sha1": "1ab4cf57b87e366f17812324417243b03b9a34e9",
+     "size": "748430"
+    }
+   },
+   "rights_basis": [
+    "US: published 1852 <= 1930",
+    "basis: author-death; life+70: Upham, Thomas C. (Thomas Cogswell), 1799-1872 d. 1872 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2071,
+   "file": "thelifeoffaith1852.ia-ocr.jsonl.gz",
+   "file_sha256": "c8e3cfcded240526cd3d89a769a70a1c91f6bcc09130b9275cf272573570cd0c",
+   "file_bytes": 264675
+  },
+  {
+   "ia_identifier": "christiantheolog01vale",
+   "col_id": "col:8503",
+   "title": "Christian theology",
+   "author": "Valentine, M. (Milton), 1825-1906",
+   "pub_year": 1906,
+   "scan_url": "https://archive.org/details/christiantheolog01vale",
+   "title_page_url": "https://archive.org/details/christiantheolog01vale/page/n7",
+   "leaf_url": "https://archive.org/details/christiantheolog01vale/page/n{leaf}",
+   "ia_files": {
+    "christiantheolog01vale_hocr_pageindex.json.gz": {
+     "md5": "5119764e757a517587370f81f682270d",
+     "sha1": "f7edcbe7c2bb4b0cd32018ef904dd07952e7efb8",
+     "size": "6032"
+    },
+    "christiantheolog01vale_hocr_searchtext.txt.gz": {
+     "md5": "17d1beaafd6e2fa1db9174a583047ac8",
+     "sha1": "40037bf558d772f2f319fa4bcbb86941e37b3927",
+     "size": "320307"
+    },
+    "christiantheolog01vale_page_numbers.json": {
+     "md5": "04e021c0740a94876e9a3dc66e98522f",
+     "sha1": "9761a40ac89fc13f009702da7e9cfd620ba458e1",
+     "size": "85753"
+    }
+   },
+   "rights_basis": [
+    "US: published 1906 <= 1930",
+    "basis: author-death; life+70: Valentine, M. (Milton), 1825-1906 d. 1906 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1144,
+   "file": "christiantheolog01vale.ia-ocr.jsonl.gz",
+   "file_sha256": "804b4291013ceae739a08ba5837fd39f642b6cf028b75cd2bcee7f43716c4057",
+   "file_bytes": 317989
+  },
+  {
+   "ia_identifier": "christiantheolog02vale",
+   "col_id": "col:8504",
+   "title": "Christian theology",
+   "author": "Valentine, M. (Milton), 1825-1906",
+   "pub_year": 1906,
+   "scan_url": "https://archive.org/details/christiantheolog02vale",
+   "title_page_url": "https://archive.org/details/christiantheolog02vale/page/n2",
+   "leaf_url": "https://archive.org/details/christiantheolog02vale/page/n{leaf}",
+   "ia_files": {
+    "christiantheolog02vale_hocr_pageindex.json.gz": {
+     "md5": "5b32e64a61d1f1742a0f7b9cda9184a5",
+     "sha1": "b6608ff32a6ee3c7fb24cdc66dc54d5406c4ea55",
+     "size": "5681"
+    },
+    "christiantheolog02vale_hocr_searchtext.txt.gz": {
+     "md5": "5e735319f213572113e496f974064cb8",
+     "sha1": "1f96929487e82000984ef92d7df3bf0b29d5c75c",
+     "size": "300887"
+    },
+    "christiantheolog02vale_page_numbers.json": {
+     "md5": "483a0cc4c3d74ae970eacc99644f0ac8",
+     "sha1": "1cad63dec94be58847a31748b69df8ba6fc488cf",
+     "size": "79625"
+    }
+   },
+   "rights_basis": [
+    "US: published 1906 <= 1930",
+    "basis: author-death; life+70: Valentine, M. (Milton), 1825-1906 d. 1906 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1776,
+   "file": "christiantheolog02vale.ia-ocr.jsonl.gz",
+   "file_sha256": "6fe0a090ee38857730c160d81a7c2b8145287c0ae92a2bf45edf2eb0a54d23fb",
+   "file_bytes": 328429
+  },
+  {
+   "ia_identifier": "naturaltheology00valegoog",
+   "col_id": "col:8505",
+   "title": "Natural theology; or, Rational theism",
+   "author": "Valentine, Milton, 1825-1906",
+   "pub_year": 1885,
+   "scan_url": "https://archive.org/details/naturaltheology00valegoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "naturaltheology00valegoog_djvu.txt": {
+     "md5": "054d309a89a9896f731a4e667f2e4517",
+     "sha1": "b643eda78df018a0d52e49c5f7c72cb6b5c95669",
+     "size": "509074"
+    }
+   },
+   "rights_basis": [
+    "US: published 1885 <= 1930",
+    "basis: author-death; life+70: Valentine, Milton, 1825-1906 d. 1906 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1257,
+   "file": "naturaltheology00valegoog.ia-ocr.jsonl.gz",
+   "file_sha256": "207ffc5393e92899307bdbecc5f94270c20a064bd7bb3240d478844aa2be4708",
+   "file_bytes": 187991
+  },
+  {
+   "ia_identifier": "completedutyofma00vennrich",
+   "col_id": "col:8711",
+   "title": "The complete duty of man : or, A system of doctrinal and practical Christianity, designed for the use of families",
+   "author": "Venn, Henry, 1725-1796",
+   "pub_year": 1838,
+   "scan_url": "https://archive.org/details/completedutyofma00vennrich",
+   "title_page_url": "https://archive.org/details/completedutyofma00vennrich/page/n8",
+   "leaf_url": "https://archive.org/details/completedutyofma00vennrich/page/n{leaf}",
+   "ia_files": {
+    "completedutyofma00vennrich_hocr_pageindex.json.gz": {
+     "md5": "a8d0381917d8eeb84b2509c6b600a71e",
+     "sha1": "9ae7c552cec05279bf44657dd5a8fb40734ca0cc",
+     "size": "5337"
+    },
+    "completedutyofma00vennrich_hocr_searchtext.txt.gz": {
+     "md5": "08d602fb9fb4139a0283604a3aea3f7e",
+     "sha1": "49825488ba5e14c3b7b3e734fab2ac0405e07d71",
+     "size": "306744"
+    },
+    "completedutyofma00vennrich_page_numbers.json": {
+     "md5": "13ec02d0b23042e6b0a9c00bbf08a558",
+     "sha1": "05f2e8cf12cc599b28846948fbfb4d706b40894a",
+     "size": "76027"
+    }
+   },
+   "rights_basis": [
+    "US: published 1838 <= 1930",
+    "basis: author-death; life+70: Venn, Henry, 1725-1796 d. 1796 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1012,
+   "file": "completedutyofma00vennrich.ia-ocr.jsonl.gz",
+   "file_sha256": "47b7a29caef6c6366eaaccf2049bdf2025a2a921c36e08692c5696511ae2003f",
+   "file_bytes": 304954
+  },
+  {
+   "ia_identifier": "wordstudiesinnew03vinc",
+   "col_id": "col:8740",
+   "title": "Word studies in the New Testament..",
+   "author": "Vincent, Marvin R., 1834-1922",
+   "pub_year": 1900,
+   "scan_url": "https://archive.org/details/wordstudiesinnew03vinc",
+   "title_page_url": "https://archive.org/details/wordstudiesinnew03vinc/page/n5",
+   "leaf_url": "https://archive.org/details/wordstudiesinnew03vinc/page/n{leaf}",
+   "ia_files": {
+    "wordstudiesinnew03vinc_hocr_pageindex.json.gz": {
+     "md5": "b68c1a446ba3fb307f463b969fa45a33",
+     "sha1": "62782b3e73c1c2dc26beca441abcc55b56b5e9a1",
+     "size": "7480"
+    },
+    "wordstudiesinnew03vinc_hocr_searchtext.txt.gz": {
+     "md5": "0cf1c3df5b41328e04ce69bbdbeba55e",
+     "sha1": "71b77ac43820294c53323cf4222f91d7d13d4aa1",
+     "size": "465357"
+    },
+    "wordstudiesinnew03vinc_page_numbers.json": {
+     "md5": "274cfc2d263170fdc502b2ddec8caf4e",
+     "sha1": "7f8aafe1ab4e69a4b69ff054d06f7d99676541c7",
+     "size": "104099"
+    }
+   },
+   "rights_basis": [
+    "US: published 1900 <= 1930",
+    "basis: author-death; life+70: Vincent, Marvin R., 1834-1922 d. 1922 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4417,
+   "file": "wordstudiesinnew03vinc.ia-ocr.jsonl.gz",
+   "file_sha256": "b7522b1a90dbb2995eeefa685b73a30e4166a80ed7b0f6e2b63ccc05fa7dff2c",
+   "file_bytes": 533619
+  },
+  {
+   "ia_identifier": "syllabusoflectur00vosg",
+   "col_id": "col:8788",
+   "title": "Syllabus of lectures on biblical theology",
+   "author": "Vos, Geerhardus, 1862-1949",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/syllabusoflectur00vosg",
+   "title_page_url": "https://archive.org/details/syllabusoflectur00vosg/page/n3",
+   "leaf_url": "https://archive.org/details/syllabusoflectur00vosg/page/n{leaf}",
+   "ia_files": {
+    "syllabusoflectur00vosg_hocr_pageindex.json.gz": {
+     "md5": "41942c6b1c2e5217e4be42de7bc7e31c",
+     "sha1": "b0778a6e7bca3d87a9d9c09026d9c3ac1243c0bb",
+     "size": "1066"
+    },
+    "syllabusoflectur00vosg_hocr_searchtext.txt.gz": {
+     "md5": "8e5ce58c23ce8dd6b0c55fc43a6333e0",
+     "sha1": "bce61ec21e408ef628bbcbfddf4fb0a216d0b47f",
+     "size": "70483"
+    },
+    "syllabusoflectur00vosg_page_numbers.json": {
+     "md5": "f7324b8f657a47d607879839928acd47",
+     "sha1": "198d8a0e6d59aca6dd2cf2c302ed4f42a0adbd46",
+     "size": "15078"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Vos, Geerhardus, 1862-1949 d. 1949 (IA creator authority dates)",
+    "front matter through the title page (leaf n3) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 178,
+   "file": "syllabusoflectur00vosg.ia-ocr.jsonl.gz",
+   "file_sha256": "8212adb65c1903ca5405ee3ebc25f4e1b41d0c884aef77329caaec13932140df",
+   "file_bytes": 73911
+  },
+  {
+   "ia_identifier": "mosaicoriginofpe00vos",
+   "col_id": "col:8789",
+   "title": "The Mosaic origin of the Pentateuchal codes",
+   "author": "Vos, Geerhardus, 1862- [from old catalog]",
+   "pub_year": 1886,
+   "scan_url": "https://archive.org/details/mosaicoriginofpe00vos",
+   "title_page_url": "https://archive.org/details/mosaicoriginofpe00vos/page/n7",
+   "leaf_url": "https://archive.org/details/mosaicoriginofpe00vos/page/n{leaf}",
+   "ia_files": {
+    "mosaicoriginofpe00vos_hocr_pageindex.json.gz": {
+     "md5": "ef477d7fdad3e3252662e59008405a7b",
+     "sha1": "022cf36b6b9802e940399919d8ff95909b670b92",
+     "size": "3370"
+    },
+    "mosaicoriginofpe00vos_hocr_searchtext.txt.gz": {
+     "md5": "3aa0601a4477049abceaf01890935b5b",
+     "sha1": "b6ef616dfecc39865729a34d9a0a87935bbc3434",
+     "size": "156117"
+    },
+    "mosaicoriginofpe00vos_page_numbers.json": {
+     "md5": "ba070eb5e4324c711c3cdf3e0cc0cacc",
+     "sha1": "f52704c2adb2bd15f059fd706c1b37e7ba31dd4c",
+     "size": "48585"
+    }
+   },
+   "rights_basis": [
+    "US: published 1886 <= 1930",
+    "basis: author-death; life+70: Vos, Geerhardus, 1862- [from old catalog] d. 1949 (col-triage)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 797,
+   "file": "mosaicoriginofpe00vos.ia-ocr.jsonl.gz",
+   "file_sha256": "e7f1db60ff5906e3609bbb39237a3c8a1a05491a78b6ba8fdf712d17aae44dbf",
+   "file_bytes": 159649
+  },
+  {
+   "ia_identifier": "completesystemof00wake",
+   "col_id": "col:8800",
+   "title": "A complete system of Christian theology;",
+   "author": "Wakefield, Samuel, 1799-1895. [from old catalog]",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completesystemof00wake",
+   "title_page_url": "https://archive.org/details/completesystemof00wake/page/n5",
+   "leaf_url": "https://archive.org/details/completesystemof00wake/page/n{leaf}",
+   "ia_files": {
+    "completesystemof00wake_hocr_pageindex.json.gz": {
+     "md5": "262db2e1a0be67926bf5ade69f5ef449",
+     "sha1": "f755b6f2167212f1ff00553543b9faf997375138",
+     "size": "8414"
+    },
+    "completesystemof00wake_hocr_searchtext.txt.gz": {
+     "md5": "fe6b687c3a9b3ca402807eae222d84d5",
+     "sha1": "5cbcb6147216cd18cf38610210c1c3ca6feebf41",
+     "size": "690020"
+    },
+    "completesystemof00wake_page_numbers.json": {
+     "md5": "196e01a281d92395c269b0b44f7840d4",
+     "sha1": "80464eab3071d8267f12a8d5f25327ad116de677",
+     "size": "114382"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Wakefield, Samuel, 1799-1895. [from old catalog] d. 1895 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3638,
+   "file": "completesystemof00wake.ia-ocr.jsonl.gz",
+   "file_sha256": "219cd4be5f4b1107a40cf761803d14261518a72096b5a4efd6af10e4404e2a43",
+   "file_bytes": 700305
+  },
+  {
+   "ia_identifier": "christianacours00simegoog",
+   "col_id": "col:8816",
+   "title": "The Christian: A Course of Practical Sermons",
+   "author": "Samuel Walker ,  (Charles Simeon",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/christianacours00simegoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "christianacours00simegoog_djvu.txt": {
+     "md5": "38364b5c0ca2b23a5b3605665259635c",
+     "sha1": "a33b862a99df1805380cb0793a2720541c7fa5d9",
+     "size": "409203"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Samuel Walker ,  (Charles Simeon d. 1761 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 599,
+   "file": "christianacours00simegoog.ia-ocr.jsonl.gz",
+   "file_sha256": "fac885049ae74da66cdb1f5bfe2358527643a4089454b1bb2c07e0238038c1a0",
+   "file_bytes": 153283
+  },
+  {
+   "ia_identifier": "properdistinctio00walt",
+   "col_id": "col:8825",
+   "title": "The proper distinction between law and gospel. Thirty-nine evening lectures",
+   "author": "Walther, C. F. W. (Carl Ferdinand Wilhelm), 1811-1887",
+   "pub_year": 1929,
+   "scan_url": "https://archive.org/details/properdistinctio00walt",
+   "title_page_url": "https://archive.org/details/properdistinctio00walt/page/n9",
+   "leaf_url": "https://archive.org/details/properdistinctio00walt/page/n{leaf}",
+   "ia_files": {
+    "properdistinctio00walt_hocr_pageindex.json.gz": {
+     "md5": "022d48640c33672a22c15fcf6d435706",
+     "sha1": "d1e51a881c9821e5547f493347d1ad1c6fa6e977",
+     "size": "5528"
+    },
+    "properdistinctio00walt_hocr_searchtext.txt.gz": {
+     "md5": "d90dea7fab15d98a2e85dacea1188c69",
+     "sha1": "1819d6259454b41ff3985473a4d394124c17d314",
+     "size": "404239"
+    },
+    "properdistinctio00walt_page_numbers.json": {
+     "md5": "979b3b5b114f4d0bb0cf4ff2073cf8a0",
+     "sha1": "f21e07fd70b895aa85a437fed8ae79b038e7abe9",
+     "size": "75901"
+    }
+   },
+   "rights_basis": [
+    "US: published 1929 <= 1930",
+    "basis: author-death; life+70: Walther, C. F. W. (Carl Ferdinand Wilhelm), 1811-1887 d. 1887 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1886,
+   "file": "properdistinctio00walt.ia-ocr.jsonl.gz",
+   "file_sha256": "f9075af9a664f2fe12879e5f6ab591b3e209ded8bb661dc2041e3ad11477f8de",
+   "file_bytes": 437412
+  },
+  {
+   "ia_identifier": "biblicaldoctrine00warf",
+   "col_id": "col:8832",
+   "title": "Biblical doctrines",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921, author",
+   "pub_year": 1929,
+   "scan_url": "https://archive.org/details/biblicaldoctrine00warf",
+   "title_page_url": "https://archive.org/details/biblicaldoctrine00warf/page/n5",
+   "leaf_url": "https://archive.org/details/biblicaldoctrine00warf/page/n{leaf}",
+   "ia_files": {
+    "biblicaldoctrine00warf_hocr_pageindex.json.gz": {
+     "md5": "2bbfd0b588881353e1c8adccefd3f2f2",
+     "sha1": "7af39660238ad619bfa659ef4c062c456dc56ca3",
+     "size": "8257"
+    },
+    "biblicaldoctrine00warf_hocr_searchtext.txt.gz": {
+     "md5": "36cec2688573ece87ef606c88d48073c",
+     "sha1": "4083ccbcd53a83248c216593bfdcba70456577ca",
+     "size": "533017"
+    },
+    "biblicaldoctrine00warf_page_numbers.json": {
+     "md5": "e3ce8342b65b80794191146c92bb2b60",
+     "sha1": "9f3d09d5f518946f7dab7c1bfb521d72acf6f4db",
+     "size": "113987"
+    }
+   },
+   "rights_basis": [
+    "US: published 1929 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921, author d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1805,
+   "file": "biblicaldoctrine00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "a4241fb750376aac1d1c7c91230a3ab837716285722a8269d7b16e67bdb07d52",
+   "file_bytes": 559979
+  },
+  {
+   "ia_identifier": "faithandlife00warfuoft",
+   "col_id": "col:8835",
+   "title": "Faith and life : 'conferences' in the oratory of Princeton Seminary",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1916,
+   "scan_url": "https://archive.org/details/faithandlife00warfuoft",
+   "title_page_url": "https://archive.org/details/faithandlife00warfuoft/page/n6",
+   "leaf_url": "https://archive.org/details/faithandlife00warfuoft/page/n{leaf}",
+   "ia_files": {
+    "faithandlife00warfuoft_hocr_pageindex.json.gz": {
+     "md5": "be9324dec4f59649bf9dfca3cfc6bc95",
+     "sha1": "02be1d6c3abc74143f63b094f00c96b4535b2f1d",
+     "size": "5705"
+    },
+    "faithandlife00warfuoft_hocr_searchtext.txt.gz": {
+     "md5": "451367a01bd9fe945847653c9da9b884",
+     "sha1": "47ff126c55d40e4e7c194fe40351152187496987",
+     "size": "240520"
+    },
+    "faithandlife00warfuoft_page_numbers.json": {
+     "md5": "2db2c5c45ea0b52534556b84e28c1c54",
+     "sha1": "b59d90848dced961bcc27f1315aad6757104096e",
+     "size": "80968"
+    }
+   },
+   "rights_basis": [
+    "US: published 1916 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 931,
+   "file": "faithandlife00warfuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "5618445f7a3e3bfe5ffb1a14b6d2702643c2c2c02fe11af56c1a96c2a79dfb8c",
+   "file_bytes": 244018
+  },
+  {
+   "ia_identifier": "isjesusgodargum00warf",
+   "col_id": "col:8836",
+   "title": "Is Jesus God : an argument",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1912,
+   "scan_url": "https://archive.org/details/isjesusgodargum00warf",
+   "title_page_url": "https://archive.org/details/isjesusgodargum00warf/page/n9",
+   "leaf_url": "https://archive.org/details/isjesusgodargum00warf/page/n{leaf}",
+   "ia_files": {
+    "isjesusgodargum00warf_hocr_pageindex.json.gz": {
+     "md5": "ac89cabecc16f6553da1eecd4dc20ac6",
+     "sha1": "7185e68274b086b9cae379fafd1fa5f8bf957662",
+     "size": "1957"
+    },
+    "isjesusgodargum00warf_hocr_searchtext.txt.gz": {
+     "md5": "d97d4917391d304fb65ec07fce2146ee",
+     "sha1": "08946a133a78018b10728cb871762786a2905837",
+     "size": "62916"
+    },
+    "isjesusgodargum00warf_page_numbers.json": {
+     "md5": "f222803fd2a6715be0b77130d5aed03d",
+     "sha1": "05f31573b0509de7e3fbd7c11d39a0db6ee66653",
+     "size": "28522"
+    }
+   },
+   "rights_basis": [
+    "US: published 1912 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 325,
+   "file": "isjesusgodargum00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "fb26cd1bc2677d0fff41c2a99c9bdca111ea1b460ed498332d64680cab7b6b56",
+   "file_bytes": 64589
+  },
+  {
+   "ia_identifier": "revelationinspir00warf",
+   "col_id": "col:8837",
+   "title": "Revelation and inspiration",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1927,
+   "scan_url": "https://archive.org/details/revelationinspir00warf",
+   "title_page_url": "https://archive.org/details/revelationinspir00warf/page/n5",
+   "leaf_url": "https://archive.org/details/revelationinspir00warf/page/n{leaf}",
+   "ia_files": {
+    "revelationinspir00warf_hocr_pageindex.json.gz": {
+     "md5": "a92cfdfcf01ac9b87b20a0bd9b74faaa",
+     "sha1": "11c80022934196685bcea6880eae5c6674a67ba3",
+     "size": "5808"
+    },
+    "revelationinspir00warf_hocr_searchtext.txt.gz": {
+     "md5": "cbbe747211507ac65962a3069c89ee5b",
+     "sha1": "dc65e36c1f031996220b8c2eac4d33dbc35fe7fb",
+     "size": "381630"
+    },
+    "revelationinspir00warf_page_numbers.json": {
+     "md5": "3a09c1eaffc5099a469d90982c51d6c1",
+     "sha1": "848057d773a7e8fa9beb79b61cae42af731825bf",
+     "size": "80815"
+    }
+   },
+   "rights_basis": [
+    "US: published 1927 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1406,
+   "file": "revelationinspir00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "ab083039ee11a11990ee763c1a16588604df86a6fbb1f2933701727c81ec14a7",
+   "file_bytes": 402481
+  },
+  {
+   "ia_identifier": "studiesintertull00warf",
+   "col_id": "col:8838",
+   "title": "Studies in Tertullian and Augustine",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921, author",
+   "pub_year": 1930,
+   "scan_url": "https://archive.org/details/studiesintertull00warf",
+   "title_page_url": "https://archive.org/details/studiesintertull00warf/page/n5",
+   "leaf_url": "https://archive.org/details/studiesintertull00warf/page/n{leaf}",
+   "ia_files": {
+    "studiesintertull00warf_hocr_pageindex.json.gz": {
+     "md5": "4d5cfe11bc466b8d3fec9226a70da5b7",
+     "sha1": "aca97e2dfdaa589b1d0d6af316e76a724636e7c0",
+     "size": "5162"
+    },
+    "studiesintertull00warf_hocr_searchtext.txt.gz": {
+     "md5": "9b36c586c3b1a85b89831f516c954df2",
+     "sha1": "7f281f7e66f6431935b725aa2f92f429b6ff72fd",
+     "size": "332570"
+    },
+    "studiesintertull00warf_page_numbers.json": {
+     "md5": "de8f0c9d4e10a007fe104de4e3fb5738",
+     "sha1": "cbdb055163be76844716c81adea41dfe7a495b01",
+     "size": "71744"
+    }
+   },
+   "rights_basis": [
+    "US: published 1930 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921, author d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1287,
+   "file": "studiesintertull00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "8cb294f7c596b6fb2c8842d058e52b9100dc0e56e5e010ab7ea90b586e6366cd",
+   "file_bytes": 352020
+  },
+  {
+   "ia_identifier": "developmentofdo00warf",
+   "col_id": "col:8840",
+   "title": "The development of the doctrine of infant salvation",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/developmentofdo00warf",
+   "title_page_url": "https://archive.org/details/developmentofdo00warf/page/n1",
+   "leaf_url": "https://archive.org/details/developmentofdo00warf/page/n{leaf}",
+   "ia_files": {
+    "developmentofdo00warf_hocr_pageindex.json.gz": {
+     "md5": "d2bc60a593e048abaefb86ffe3d01836",
+     "sha1": "74ef431f6e270d234058ffeab8027977840b96cd",
+     "size": "838"
+    },
+    "developmentofdo00warf_hocr_searchtext.txt.gz": {
+     "md5": "55b07fd5cab78169c8818e64880ed0c6",
+     "sha1": "4decbab1a7f3f2f9836e0b6b6a0aec515ec84ae7",
+     "size": "32156"
+    },
+    "developmentofdo00warf_page_numbers.json": {
+     "md5": "13b36c48a5974fedbf97d6efe1927dd8",
+     "sha1": "9d6e546024ac5b5d3dda4338fd7884d7cd0237b8",
+     "size": "11932"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 152,
+   "file": "developmentofdo00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "94876b3ce9ab26942456110f7463c6462668e70eb81237551de059be3335654c",
+   "file_bytes": 32682
+  },
+  {
+   "ia_identifier": "lordofglorys00warf",
+   "col_id": "col:8841",
+   "title": "The Lord of glory; a study of the designations of Our Lord in the New Testament with especial reference to His deity",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1907,
+   "scan_url": "https://archive.org/details/lordofglorys00warf",
+   "title_page_url": "https://archive.org/details/lordofglorys00warf/page/n7",
+   "leaf_url": "https://archive.org/details/lordofglorys00warf/page/n{leaf}",
+   "ia_files": {
+    "lordofglorys00warf_hocr_pageindex.json.gz": {
+     "md5": "f3e5e7e5e6f5ad54402882ac89c91c1d",
+     "sha1": "c8371e71792fcc5b3d5acaea9fd7863e2c23493d",
+     "size": "4316"
+    },
+    "lordofglorys00warf_hocr_searchtext.txt.gz": {
+     "md5": "17e81a859f182b68a8364812b367ecce",
+     "sha1": "55e04c021ed9873fb1c1007377322289aa0f9b55",
+     "size": "246497"
+    },
+    "lordofglorys00warf_page_numbers.json": {
+     "md5": "4d22ea6b6046c141b166d8bed3b6c132",
+     "sha1": "c91cc91782cf7f211b56354da31b3a747caeaf18",
+     "size": "60549"
+    }
+   },
+   "rights_basis": [
+    "US: published 1907 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1554,
+   "file": "lordofglorys00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "8923153dae58ce9fe84e37f9ff001617e0cb92fc79c81ceb065340c089b63cbe",
+   "file_bytes": 247666
+  },
+  {
+   "ia_identifier": "planofsalvation00warf",
+   "col_id": "col:8842",
+   "title": "The plan of salvation : five lectures delivered at the Princeton Summer School of Theology, June, 1914",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1915,
+   "scan_url": "https://archive.org/details/planofsalvation00warf",
+   "title_page_url": "https://archive.org/details/planofsalvation00warf/page/n5",
+   "leaf_url": "https://archive.org/details/planofsalvation00warf/page/n{leaf}",
+   "ia_files": {
+    "planofsalvation00warf_hocr_pageindex.json.gz": {
+     "md5": "fee94cd99487d635d6fba728d753ec14",
+     "sha1": "27c274d8a38d0a66f600b75d22fc73a541cbfcde",
+     "size": "1756"
+    },
+    "planofsalvation00warf_hocr_searchtext.txt.gz": {
+     "md5": "bf399a79fe19d805d44ec2961bd33a73",
+     "sha1": "962ecf779a41470f7ea07f6a42135ffffed73748",
+     "size": "71629"
+    },
+    "planofsalvation00warf_page_numbers.json": {
+     "md5": "345537a2f66d4a991f5dfe3ebecbd79f",
+     "sha1": "d9915b265b7d5354a4fed3f74a4cffee3a8535f7",
+     "size": "25550"
+    }
+   },
+   "rights_basis": [
+    "US: published 1915 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 434,
+   "file": "planofsalvation00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "19368b6f0bfd8c3df06b998b6d0edf7cea73329812a64030efca80fbbe762736",
+   "file_bytes": 73800
+  },
+  {
+   "ia_identifier": "powergoduntosal00warfgoog",
+   "col_id": "col:8843",
+   "title": "The power of God unto salvation",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/powergoduntosal00warfgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "powergoduntosal00warfgoog_djvu.txt": {
+     "md5": "c5dc6a0cbf514e509e013567b2fbbb33",
+     "sha1": "5508092a2a5d6ea98346b3fe9ffa1bb9ddc95f13",
+     "size": "311421"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 761,
+   "file": "powergoduntosal00warfgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "9da5547045a8891ef15ae989eaab917baebf00d8b433f134bd5c6460004df8c7",
+   "file_bytes": 113256
+  },
+  {
+   "ia_identifier": "rightofsystemat00warf",
+   "col_id": "col:8844",
+   "title": "The right of systematic theology",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1897,
+   "scan_url": "https://archive.org/details/rightofsystemat00warf",
+   "title_page_url": "https://archive.org/details/rightofsystemat00warf/page/n1",
+   "leaf_url": "https://archive.org/details/rightofsystemat00warf/page/n{leaf}",
+   "ia_files": {
+    "rightofsystemat00warf_hocr_pageindex.json.gz": {
+     "md5": "390d9a859ad40db6e9e281cb9b75b15b",
+     "sha1": "62f6525b3fe5df19d2556490481d3ab72f1840d3",
+     "size": "1247"
+    },
+    "rightofsystemat00warf_hocr_searchtext.txt.gz": {
+     "md5": "32957c3483f212299db1aab8ac4730c4",
+     "sha1": "68057c0e3e69256e8a3f601526a387582b2e38e9",
+     "size": "63415"
+    },
+    "rightofsystemat00warf_page_numbers.json": {
+     "md5": "cb3e4f4444a7241a4f6656ed5dccd446",
+     "sha1": "f01fbdf2fd54a633363ae1d28903a90727a8e818",
+     "size": "17442"
+    }
+   },
+   "rights_basis": [
+    "US: published 1897 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 332,
+   "file": "rightofsystemat00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "6d56c65dfff1235df9efe0bceebfaf8db5d6b96fe78c56990ce27b2039585db9",
+   "file_bytes": 65157
+  },
+  {
+   "ia_identifier": "saviourofworldse00warf",
+   "col_id": "col:8845",
+   "title": "The saviour of the world : Sermons preached in the chapel of Princeton Theological Seminary",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1913,
+   "scan_url": "https://archive.org/details/saviourofworldse00warf",
+   "title_page_url": "https://archive.org/details/saviourofworldse00warf/page/n7",
+   "leaf_url": "https://archive.org/details/saviourofworldse00warf/page/n{leaf}",
+   "ia_files": {
+    "saviourofworldse00warf_hocr_pageindex.json.gz": {
+     "md5": "478626de9b61d1056b29fbde16f954de",
+     "sha1": "80761a94b260c8593763bcd0c7355bc29205a6c3",
+     "size": "3414"
+    },
+    "saviourofworldse00warf_hocr_searchtext.txt.gz": {
+     "md5": "533ebadcdbc3b87969d21e8cbcbf8adc",
+     "sha1": "0c1c330d02e2de69997622ac06edbccb9afb58b7",
+     "size": "129869"
+    },
+    "saviourofworldse00warf_page_numbers.json": {
+     "md5": "0bb144729d1aeaa5183b6b7c1947a468",
+     "sha1": "b487bf92b1437f8bce403e9943f0271bbe365d32",
+     "size": "48993"
+    }
+   },
+   "rights_basis": [
+    "US: published 1913 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 356,
+   "file": "saviourofworldse00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "a210ce4cd7c3934a0aedbd7b7d4e6b19af89fc1399a643b2fcf722d91bf96455",
+   "file_bytes": 128261
+  }
+ ]
+}
