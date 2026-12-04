@@ -42,7 +42,22 @@
       "license": "Public Domain",
       "artifact": "bright-canons-four-councils-1892.tar.gz",
       "pdf_pages": 314,
-      "pages_with_detected_lines": 300
+      "pages_with_detected_lines": 300,
+      "source_pdf_sha256": "21718f6c62ee7787e38e7d65da193e01b79aa761e1296c5bb47a5b7d727f057e",
+      "proofread": {
+        "text": "bright-canons-four-councils-1892.proofread.jsonl",
+        "corrections": "bright-canons-four-councils-1892.corrections.jsonl",
+        "corrections_license": "CC0-1.0",
+        "method": "every line of every page compared with 220 dpi page slices by a vision model (claude-opus-5-5); diplomatic text, printed misprints kept and listed",
+        "pages_with_text": 298,
+        "corrections_by_kind": {
+          "ocr": 6965,
+          "print": 29
+        },
+        "raw_ocr_cer": 0.02895,
+        "raw_ocr_wer": 0.0891,
+        "raw_greek_wer": 0.11888
+      }
     }
   ]
 }
