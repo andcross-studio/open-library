@@ -1,0 +1,52 @@
+{
+ "wave": "ccel-pd-r3",
+ "description": "CCEL public-domain theology classics not yet held (tools/ccel-pd): Puritans, Reformers, early Methodists, Fathers beyond ANF/NPNF, catechisms and confessions, devotional classics. ThML pinned by SHA-256.",
+ "policy": "Dual-jurisdiction worldwide PD: print edition <= 1930 and every named author/translator/editor died <= 1955; unnamed translations only in editions <= 1925; anything CCEL marks as copyrighted is excluded.",
+ "sources": [
+  {
+   "id": "ccel-teresa-life",
+   "resource_id": "ccel:teresa-life",
+   "work_id": "ccel-teresa-life",
+   "title": "Life of St. Teresa of Jesus, of The Order of Our Lady of Carmel",
+   "author": "Saint Teresa of Avila",
+   "author_short": "Teresa",
+   "age_id": "reformation",
+   "stream_id": null,
+   "streams": null,
+   "category_lane": "devotional",
+   "date_start": 1582,
+   "date_end": 1904,
+   "century": 16,
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/teresa/life.xml",
+   "local_file": "ccel/teresa__life.xml",
+   "edition": "London: Thomas Baker; New York: Benziger Bros., 1904",
+   "translator": null,
+   "editor": null,
+   "pub_year": 1904,
+   "orig_pub_year": 1588,
+   "death_year": 1582,
+   "author_death_year": 1582,
+   "translator_death_year": null,
+   "editor_death_year": null,
+   "license": "pd-ccel-verified",
+   "rights_basis": "presumed-dead-printed-<=1870",
+   "license_notes": "CCEL DC.Rights: Public Domain. Print edition dated 1904; Saint Teresa of Avila d. 1582. Dual-jurisdiction rule: edition <= 1930, every named author/translator/editor d. <= 1955. Rights basis: presumed-dead-printed-<=1870 (Earliest dated printing of this translation that we hold: 1870 (https://archive.org/details/lifeofsteresaofj00tere; OCR text sha256 53ad1a758dae7b6518c4702d856cb7c49aa32a24f080fe8b8d46291807d3f413, 92% of our sampled passages found in it, year printed on its title page). No contributor identified with a death year after 1955.) Translator named on the title page: David Lewis (death year not needed under this basis). Correction: the CCEL transcriber's bracketed note in footnote ix.xi-p13.1 removed (tools/ccel-pd/corrections.jsonl; original kept).",
+   "ccel_cohort": "r3",
+   "bytes": 1639686,
+   "sha256": "00e8143f2480767ce63c52159be78dab9a717ffc6defd9abd6d116c5ea9e86f0",
+   "rights_review": "tools/ccel-pd/anon_evidence.json#teresa/life",
+   "presumed_dead_printing": {
+    "printing": "https://archive.org/details/lifeofsteresaofj00tere",
+    "year": 1870,
+    "text_sha256": "53ad1a758dae7b6518c4702d856cb7c49aa32a24f080fe8b8d46291807d3f413",
+    "same_text_share": 0.92
+   },
+   "translator_named": "David Lewis"
+  }
+ ],
+ "held_back": []
+}
