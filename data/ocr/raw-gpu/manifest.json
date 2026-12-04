@@ -185,6 +185,44 @@
       ]
     },
     {
+      "tag": "migne-pg-cyril-ocr-r20261204T044929Z",
+      "title": "Cyril of Alexandria, Migne PG 69 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T044929Z",
+      "assets": {
+        "ocr-manifest.json": "0e373b604ff488f2967458fbfa11c19603dddc838314042df5cf642dfed1dd16",
+        "open-library-migne-pg-cyril-ocr-r20261204T044929Z-reference-cc0-pd.tar.gz": "54d596cb87ae56ec7686097431faf12a48b2ff769b1fdc5c56de3a9c3aeb8fef",
+        "release-manifest.json": "c5909c4c771964b9130ac42bdec7133e52af7a1812cca1d19f2d67356ed2044e"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg69",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 69",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 69 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20069.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 84506829,
+            "sha1_ia": "a30b6039d6b1d114151856e16b32f2edaed7fedd"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "7d11dd078989af284e20256e4db15f20284a14bda58298c7578544b26517e98e",
+          "pdf_pages": 694,
+          "pages_with_detected_lines": 692
+        }
+      ]
+    },
+    {
       "tag": "migne-pg-maximus-ocr-r20261204T022154Z",
       "title": "Maximus the Confessor, Migne PG 90 — raw page OCR (UNPROOFREAD)",
       "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-maximus-ocr-r20261204T022154Z",
