@@ -9,8 +9,13 @@
    "edition_year": 1875,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "a w boehm|translator|1868": {
    "name": "A. W. Boehm",
@@ -18,8 +23,13 @@
    "edition_year": 1868,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "a w marston|translator|1853": {
    "name": "A. W. Marston",
@@ -28,7 +38,12 @@
    "ccel": "A. W. Marston",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "a w pink|author|": {
    "name": "A. W. Pink",
@@ -85,7 +100,12 @@
    "ccel": "Albert, the Great, Saint (1193?-1280)",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "alexander c rutherford|author|1854": {
    "name": "Alexander C. Rutherford",
@@ -94,7 +114,12 @@
    "ccel": "rutherford_a",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "alexander whyte|author|1922": {
    "name": "Alexander Whyte",
@@ -166,7 +191,49 @@
      "birth": 1794,
      "death": 1866
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Murray, Andrew, 1812-1878",
+      "uri": "http://id.loc.gov/authorities/names/n86018294",
+      "birth": 1812,
+      "death": 1878
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1872",
+      "uri": "http://id.loc.gov/authorities/names/nb2011001497",
+      "birth": 1813,
+      "death": 1872
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1901",
+      "uri": "http://id.loc.gov/authorities/names/n89613168",
+      "birth": 1813,
+      "death": 1901
+     },
+     {
+      "heading": "Murray, Andrew, 1828-1917",
+      "uri": "http://id.loc.gov/authorities/names/n79103612",
+      "birth": 1828,
+      "death": 1917
+     },
+     {
+      "heading": "Murray, Andrew, 1917-",
+      "uri": "http://id.loc.gov/authorities/names/nb2011001485",
+      "birth": 1917,
+      "death": null
+     },
+     {
+      "heading": "Murray, Andrew, 1937-",
+      "uri": "http://id.loc.gov/authorities/names/nb2012002911",
+      "birth": 1937,
+      "death": null
+     }
+    ]
+   }
   },
   "andrew murray|author|1894": {
    "name": "Andrew Murray",
@@ -190,31 +257,66 @@
      "birth": 1794,
      "death": 1866
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Murray, Andrew, 1812-1878",
+      "uri": "http://id.loc.gov/authorities/names/n86018294",
+      "birth": 1812,
+      "death": 1878
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1872",
+      "uri": "http://id.loc.gov/authorities/names/nb2011001497",
+      "birth": 1813,
+      "death": 1872
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1901",
+      "uri": "http://id.loc.gov/authorities/names/n89613168",
+      "birth": 1813,
+      "death": 1901
+     },
+     {
+      "heading": "Murray, Andrew, 1828-1917",
+      "uri": "http://id.loc.gov/authorities/names/n79103612",
+      "birth": 1828,
+      "death": 1917
+     },
+     {
+      "heading": "Murray, Andrew Buist, 1844-1928",
+      "uri": "http://id.loc.gov/authorities/names/n2013002952",
+      "birth": 1844,
+      "death": 1928
+     },
+     {
+      "heading": "Murray, A. C. (Andrew Charles), 1862-1936",
+      "uri": "http://id.loc.gov/authorities/names/no2006051587",
+      "birth": 1862,
+      "death": 1936
+     }
+    ]
+   }
   },
   "andrew murray|author|1895": {
    "name": "Andrew Murray",
    "role": "author",
    "edition_year": 1895,
    "ccel": "murray",
-   "status": "ambiguous",
-   "checked": "2026-12-03",
-   "candidates": [
-    {
-     "qid": "Q506510",
-     "label": "Andrew Murray",
-     "description": "South African minister (1828-1917)",
-     "birth": 1828,
-     "death": 1917
-    },
-    {
-     "qid": "Q13034245",
-     "label": "Andrew Murray",
-     "description": "Scottish minister",
-     "birth": 1794,
-     "death": 1866
-    }
-   ]
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1917,
+   "birth": 1828,
+   "method": "loc",
+   "label": "Murray, Andrew, 1828-1917",
+   "source": "http://id.loc.gov/authorities/names/n79103612"
   },
   "andrew murray|author|1897": {
    "name": "Andrew Murray",
@@ -238,7 +340,49 @@
      "birth": 1794,
      "death": 1866
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Murray, Andrew, 1812-1878",
+      "uri": "http://id.loc.gov/authorities/names/n86018294",
+      "birth": 1812,
+      "death": 1878
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1872",
+      "uri": "http://id.loc.gov/authorities/names/nb2011001497",
+      "birth": 1813,
+      "death": 1872
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1901",
+      "uri": "http://id.loc.gov/authorities/names/n89613168",
+      "birth": 1813,
+      "death": 1901
+     },
+     {
+      "heading": "Murray, Andrew, 1828-1917",
+      "uri": "http://id.loc.gov/authorities/names/n79103612",
+      "birth": 1828,
+      "death": 1917
+     },
+     {
+      "heading": "Murray, Andrew Buist, 1844-1928",
+      "uri": "http://id.loc.gov/authorities/names/n2013002952",
+      "birth": 1844,
+      "death": 1928
+     },
+     {
+      "heading": "Murray, A. C. (Andrew Charles), 1862-1936",
+      "uri": "http://id.loc.gov/authorities/names/no2006051587",
+      "birth": 1862,
+      "death": 1936
+     }
+    ]
+   }
   },
   "andrew murray|author|1901": {
    "name": "Andrew Murray",
@@ -262,7 +406,49 @@
      "birth": 1794,
      "death": 1866
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Murray, Andrew, 1812-1878",
+      "uri": "http://id.loc.gov/authorities/names/n86018294",
+      "birth": 1812,
+      "death": 1878
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1872",
+      "uri": "http://id.loc.gov/authorities/names/nb2011001497",
+      "birth": 1813,
+      "death": 1872
+     },
+     {
+      "heading": "Murray, Andrew, 1813-1901",
+      "uri": "http://id.loc.gov/authorities/names/n89613168",
+      "birth": 1813,
+      "death": 1901
+     },
+     {
+      "heading": "Murray, Andrew, 1828-1917",
+      "uri": "http://id.loc.gov/authorities/names/n79103612",
+      "birth": 1828,
+      "death": 1917
+     },
+     {
+      "heading": "Murray, Andrew Buist, 1844-1928",
+      "uri": "http://id.loc.gov/authorities/names/n2013002952",
+      "birth": 1844,
+      "death": 1928
+     },
+     {
+      "heading": "Murray, A. C. (Andrew Charles), 1862-1936",
+      "uri": "http://id.loc.gov/authorities/names/no2006051587",
+      "birth": 1862,
+      "death": 1936
+     }
+    ]
+   }
   },
   "anne collins|author|1961": {
    "name": "Anne Collins (fl. c. 1650)",
@@ -271,7 +457,31 @@
    "ccel": "collins",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Collins, Anne, 1943-2009",
+      "uri": "http://id.loc.gov/authorities/names/n83051526",
+      "birth": 1943,
+      "death": 2009
+     },
+     {
+      "heading": "Collins, Anne C. (Anne Cox), 1943-",
+      "uri": "http://id.loc.gov/authorities/names/n89115968",
+      "birth": 1943,
+      "death": null
+     },
+     {
+      "heading": "Collins, Anne M., 1944-",
+      "uri": "http://id.loc.gov/authorities/names/no2004022386",
+      "birth": 1944,
+      "death": null
+     }
+    ]
+   }
   },
   "annie harwood|translator|1870": {
    "name": "ANNIE HARWOOD",
@@ -279,8 +489,13 @@
    "edition_year": 1870,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "armitage robinson|translator|1920": {
    "name": "Armitage Robinson, D.D",
@@ -288,7 +503,7 @@
    "edition_year": 1920,
    "ccel": "robinson_ar",
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1933,
    "birth": 1858,
    "method": "wikidata",
@@ -305,7 +520,31 @@
    "ccel": "parker",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Parker, Arthur C. (Arthur Caswell), 1881-1955",
+      "uri": "http://id.loc.gov/authorities/names/n50050325",
+      "birth": 1881,
+      "death": 1955
+     },
+     {
+      "heading": "Parker, Arthur J. (Arthur James), 1848-",
+      "uri": "http://id.loc.gov/authorities/names/n88001967",
+      "birth": 1848,
+      "death": null
+     },
+     {
+      "heading": "Parker, Arthur Kapewaokeao Waipa, 1893-1965",
+      "uri": "http://id.loc.gov/authorities/names/n00044842",
+      "birth": 1893,
+      "death": 1965
+     }
+    ]
+   }
   },
   "arthur w pink|author|": {
    "name": "Arthur W. Pink",
@@ -378,7 +617,12 @@
    "ccel": "Augustine, Saint, Bishop of Hippo (345-430)",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "augustine|author|": {
    "name": "Saint Augustine",
@@ -403,8 +647,13 @@
    "edition_year": 1859,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "aylmer maude|translator|1904": {
    "name": "Aylmer Maude",
@@ -412,7 +661,7 @@
    "edition_year": 1904,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1938,
    "birth": 1858,
    "method": "wikidata",
@@ -428,7 +677,7 @@
    "edition_year": 1921,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1938,
    "birth": 1858,
    "method": "wikidata",
@@ -445,7 +694,12 @@
    "ccel": "page_bs",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "bailey|translator|1833": {
    "name": "bailey",
@@ -461,9 +715,17 @@
    "role": "author",
    "edition_year": 1893,
    "ccel": "roberts_bh",
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1930,
+   "birth": 1853,
+   "method": "loc",
+   "label": "Roberts, Benson Howard, 1853-1930",
+   "source": "http://id.loc.gov/authorities/names/n85816560"
   },
   "bernard of clairvaux|author|": {
    "name": "St. Bernard of Clairvaux",
@@ -487,7 +749,7 @@
    "edition_year": 1883,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "candidates": []
   },
   "bro andrew thornton osb for anselm college humanities program by anselm abbey|translator|": {
@@ -497,7 +759,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "brother lawrence|author|": {
    "name": "Brother Lawrence",
@@ -522,7 +789,12 @@
    "ccel": "wynschenk",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "c de evans|author|1857": {
    "name": "Evans, C. De. (tr)",
@@ -531,7 +803,12 @@
    "ccel": "pfeiffer",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "c h spurgeon|author|": {
    "name": "C.H. Spurgeon",
@@ -565,13 +842,30 @@
    "description": "Italian author and nurse",
    "source": "https://www.wikidata.org/w/index.php?title=Q240413&oldid=2572442425"
   },
+  "charles a hay|translator|1889": {
+   "name": "CHARLES A. HAY",
+   "role": "translator",
+   "edition_year": 1889,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1893,
+   "birth": 1821,
+   "method": "loc",
+   "label": "Hay, Charles A. (Charles Augustus), 1821-1893",
+   "source": "http://id.loc.gov/authorities/names/no94002931"
+  },
   "charles duke yonge|translator|1894": {
    "name": "Charles Duke Yonge",
    "role": "translator",
    "edition_year": 1894,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1891,
    "birth": 1812,
    "method": "wikidata",
@@ -580,6 +874,20 @@
    "label": "Charles Duke Yonge",
    "description": "English historian, classicist, and cricketer (1812-1891)",
    "source": "https://www.wikidata.org/w/index.php?title=Q4205941&oldid=2558974739"
+  },
+  "charles e blumenthal|translator|1870": {
+   "name": "CHARLES E. BLUMENTHAL",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "charles finney|author|1944": {
    "name": "Charles Finney",
@@ -838,13 +1146,29 @@
    "description": "British preacher, author, pastor and evangelist (1834-1892)",
    "source": "https://www.wikidata.org/w/index.php?title=Q278825&oldid=2574962908"
   },
+  "charles w eliot|translator|1909": {
+   "name": "Charles W. Eliot",
+   "role": "translator",
+   "edition_year": 1909,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "death": 1926,
+   "birth": 1834,
+   "method": "wikidata",
+   "qid": "Q1066447",
+   "lastrevid": 2573322387,
+   "label": "Charles William Eliot",
+   "description": "American educator (1834–1926)",
+   "source": "https://www.wikidata.org/w/index.php?title=Q1066447&oldid=2573322387"
+  },
   "charles william bingham|translator|": {
    "name": "Bingham, Charles William",
    "role": "translator",
    "edition_year": null,
    "ccel": "Bingham, Charles William",
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1881,
    "birth": 1810,
    "method": "wikidata",
@@ -860,7 +1184,7 @@
    "edition_year": 1909,
    "ccel": "Field, Claud",
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1941,
    "birth": 1863,
    "method": "wikidata",
@@ -870,13 +1194,41 @@
    "description": "translator",
    "source": "https://www.wikidata.org/w/index.php?title=Q16775654&oldid=2555800941"
   },
+  "daniel k winder|translator|1898": {
+   "name": "winder, daniel k.",
+   "role": "translator",
+   "edition_year": 1898,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "dav das wis|translator|1904": {
+   "name": "Dav Das Wis",
+   "role": "translator",
+   "edition_year": 1904,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
   "david laing|translator|1846": {
    "name": "DAVID LAING",
    "role": "translator",
    "edition_year": 1846,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1860,
    "birth": 1800,
    "method": "wikidata",
@@ -892,8 +1244,13 @@
    "edition_year": 1904,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "declan of ardmore|author|1914": {
    "name": "St. Declan of Ardmore",
@@ -902,7 +1259,12 @@
    "ccel": "declan",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "dionysius areopagite|author|": {
    "name": "Dionysius the Areopagite",
@@ -936,16 +1298,29 @@
    "ccel": "goulaeff",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "e e kellett|translator|1911": {
    "name": "E. E. KELLETT",
    "role": "translator",
    "edition_year": 1911,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1950,
+   "birth": 1864,
+   "method": "loc",
+   "label": "Kellett, E. E. (Ernest Edward), 1864-1950",
+   "source": "http://id.loc.gov/authorities/names/n79054329"
   },
   "e m bounds|author|": {
    "name": "E.M. Bounds",
@@ -969,7 +1344,7 @@
    "edition_year": 1904,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "candidates": []
   },
   "edgar j goodspeed|translator|": {
@@ -978,7 +1353,7 @@
    "edition_year": null,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1962,
    "birth": 1871,
    "method": "wikidata",
@@ -995,16 +1370,29 @@
    "ccel": "brannan",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "edward m bounds|author|": {
    "name": "Edward M. Bounds",
    "role": "author",
    "edition_year": null,
    "ccel": "Bounds, Edward M. (1835-1913)",
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1913,
+   "birth": 1835,
+   "method": "loc",
+   "label": "Bounds, Edward M. (Edward McKendree), 1835-1913",
+   "source": "http://id.loc.gov/authorities/names/n85093288"
   },
   "edward miller|translator|1894": {
    "name": "Edward Miller",
@@ -1028,7 +1416,49 @@
      "birth": 1825,
      "death": 1901
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Miller, Edward, 1825-1901",
+      "uri": "http://id.loc.gov/authorities/names/no2003037370",
+      "birth": 1825,
+      "death": 1901
+     },
+     {
+      "heading": "Miller, Edward, 1826-1900",
+      "uri": "http://id.loc.gov/authorities/names/no00079439",
+      "birth": 1826,
+      "death": 1900
+     },
+     {
+      "heading": "Miller, Edward Alanson, 1866-1958",
+      "uri": "http://id.loc.gov/authorities/names/no2009044431",
+      "birth": 1866,
+      "death": 1958
+     },
+     {
+      "heading": "Miller, Edward H., 1873-1966",
+      "uri": "http://id.loc.gov/authorities/names/n2005083237",
+      "birth": 1873,
+      "death": 1966
+     },
+     {
+      "heading": "Miller, Edward, 1735-1807",
+      "uri": "http://id.loc.gov/authorities/names/n82224292",
+      "birth": 1735,
+      "death": 1807
+     },
+     {
+      "heading": "Miller, Edward, 1760-1812",
+      "uri": "http://id.loc.gov/authorities/names/n85253487",
+      "birth": 1760,
+      "death": 1812
+     }
+    ]
+   }
   },
   "edward miller|translator|1896": {
    "name": "EDWARD MILLER",
@@ -1052,7 +1482,49 @@
      "birth": 1825,
      "death": 1901
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Miller, Edward, 1825-1901",
+      "uri": "http://id.loc.gov/authorities/names/no2003037370",
+      "birth": 1825,
+      "death": 1901
+     },
+     {
+      "heading": "Miller, Edward, 1826-1900",
+      "uri": "http://id.loc.gov/authorities/names/no00079439",
+      "birth": 1826,
+      "death": 1900
+     },
+     {
+      "heading": "Miller, Edward Alanson, 1866-1958",
+      "uri": "http://id.loc.gov/authorities/names/no2009044431",
+      "birth": 1866,
+      "death": 1958
+     },
+     {
+      "heading": "Miller, Edward H., 1873-1966",
+      "uri": "http://id.loc.gov/authorities/names/n2005083237",
+      "birth": 1873,
+      "death": 1966
+     },
+     {
+      "heading": "Miller, Edward, 1735-1807",
+      "uri": "http://id.loc.gov/authorities/names/n82224292",
+      "birth": 1735,
+      "death": 1807
+     },
+     {
+      "heading": "Miller, Edward, 1760-1812",
+      "uri": "http://id.loc.gov/authorities/names/n85253487",
+      "birth": 1760,
+      "death": 1812
+     }
+    ]
+   }
   },
   "emil h rausch|translator|1918": {
    "name": "Emil H. Rausch",
@@ -1061,7 +1533,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "encyclopaedia britannica|author|1911": {
    "name": "Encyclopaedia Britannica",
@@ -1070,7 +1547,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "enyclopaedia britannica|author|1911": {
    "name": "Enyclopaedia Britannica",
@@ -1079,7 +1561,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "ernest renan|author|1890": {
    "name": "Ernest Renan",
@@ -1113,7 +1600,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "f b meyer|author|": {
    "name": "F. B. Meyer",
@@ -1153,8 +1645,13 @@
    "edition_year": 1921,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "f bente w h t dau|translator|1989": {
    "name": "F. Bente; W. H. T. Dau",
@@ -1163,7 +1660,29 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "f bente|translator|1921": {
+   "name": "F. Bente",
+   "role": "translator",
+   "edition_year": 1921,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1930,
+   "birth": 1858,
+   "method": "loc",
+   "label": "Bente, F. (Friedrich), 1858-1930",
+   "source": "http://id.loc.gov/authorities/names/no2005102521"
   },
   "f meyeringh it is third part of a larger work of|translator|1866": {
    "name": "F. Meyeringh . It is the third part of a larger work of the",
@@ -1171,8 +1690,13 @@
    "edition_year": 1866,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "fairweathera|translator|1954": {
    "name": "fairweathera",
@@ -1189,7 +1713,7 @@
    "edition_year": 1896,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1909,
    "birth": 1827,
    "method": "wikidata",
@@ -1221,8 +1745,13 @@
    "edition_year": 1903,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "g a bienemann|translator|1904": {
    "name": "G. A. BIENEMANN",
@@ -1230,8 +1759,13 @@
    "edition_year": 1904,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "g h venables|translator|1880": {
    "name": "G. H. Venables",
@@ -1239,7 +1773,7 @@
    "edition_year": 1880,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1874,
    "birth": 1824,
    "method": "wikidata",
@@ -1255,8 +1789,20 @@
    "edition_year": 1907,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Craik, Georgiana M. (Georgiana Marion), 1831-1895",
+      "uri": "http://id.loc.gov/authorities/names/n82116310",
+      "birth": 1831,
+      "death": 1895
+     }
+    ]
+   }
   },
   "g r s mead|translator|1915": {
    "name": "G. R. S. MEAD",
@@ -1264,7 +1810,7 @@
    "edition_year": 1915,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1933,
    "birth": 1863,
    "method": "wikidata",
@@ -1281,7 +1827,12 @@
    "ccel": "shann",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "george fox|author|": {
    "name": "George Fox",
@@ -1333,7 +1884,49 @@
      "birth": 1759,
      "death": 1828
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Fox, George, 1624-1691",
+      "uri": "http://id.loc.gov/authorities/names/n79065610",
+      "birth": 1624,
+      "death": 1691
+     },
+     {
+      "heading": "Fox, George, 1806-1882",
+      "uri": "http://id.loc.gov/authorities/names/nr91030105",
+      "birth": 1806,
+      "death": 1882
+     },
+     {
+      "heading": "Fox, George, 1815-1888",
+      "uri": "http://id.loc.gov/authorities/names/n92094190",
+      "birth": 1815,
+      "death": 1888
+     },
+     {
+      "heading": "Fox, George, 1854?-1902",
+      "uri": "http://id.loc.gov/authorities/names/n82201981",
+      "birth": 1854,
+      "death": 1902
+     },
+     {
+      "heading": "Fox, George, 1890-",
+      "uri": "http://id.loc.gov/authorities/names/n2012004566",
+      "birth": 1890,
+      "death": null
+     },
+     {
+      "heading": "Fox, George, 1911-",
+      "uri": "http://id.loc.gov/authorities/names/no2003109906",
+      "birth": 1911,
+      "death": null
+     }
+    ]
+   }
   },
   "guyon|author|": {
    "name": "guyon",
@@ -1349,36 +1942,82 @@
    "role": "translator",
    "edition_year": 1853,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1865,
+   "birth": 1809,
+   "method": "loc",
+   "label": "Conant, H. C. (Hannah Chaplin), 1809-1865",
+   "source": "http://id.loc.gov/authorities/names/n84122197"
   },
   "h c conant|translator|1870": {
    "name": "MRS. H. C. CONANT",
    "role": "translator",
    "edition_year": 1870,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1865,
+   "birth": 1809,
+   "method": "loc",
+   "label": "Conant, H. C. (Hannah Chaplin), 1809-1865",
+   "source": "http://id.loc.gov/authorities/names/n84122197"
   },
   "h m luckock|author|1900": {
    "name": "H M Luckock",
    "role": "author",
    "edition_year": 1900,
    "ccel": "luckock_h",
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1909,
+   "birth": 1833,
+   "method": "loc",
+   "label": "Luckock, Herbert Mortimer, 1833-1909",
+   "source": "http://id.loc.gov/authorities/names/n90632542"
   },
   "h omont|translator|1892": {
    "name": "H. Omont",
    "role": "translator",
    "edition_year": 1892,
    "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1940,
+   "birth": 1857,
+   "method": "loc",
+   "label": "Omont, Henri Auguste, 1857-1940",
+   "source": "http://id.loc.gov/authorities/names/nr89007641"
+  },
+  "hannibal codr et to|translator|1900": {
+   "name": "Father Hannibal Codr et to",
+   "role": "translator",
+   "edition_year": 1900,
+   "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "hannibal codretto|translator|1900": {
    "name": "Father Hannibal Codretto",
@@ -1386,8 +2025,27 @@
    "edition_year": 1900,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "henri de vries|translator|1900": {
+   "name": "REVEREND HENRI DE VRIES",
+   "role": "translator",
+   "edition_year": 1900,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "henry benedict mackey|translator|1884": {
    "name": "Henry Benedict Mackey",
@@ -1395,7 +2053,7 @@
    "edition_year": 1884,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1906,
    "birth": 1846,
    "method": "wikidata",
@@ -1411,7 +2069,7 @@
    "edition_year": null,
    "ccel": "Beveridge, Henry",
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1863,
    "birth": 1799,
    "method": "wikidata",
@@ -1427,7 +2085,7 @@
    "edition_year": 1845,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1863,
    "birth": 1799,
    "method": "wikidata",
@@ -1444,7 +2102,12 @@
    "ccel": "Beverridge, Henry",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "henry burton|author|": {
    "name": "Henry Burton",
@@ -1598,6 +2261,37 @@
    "source": "https://www.wikidata.org/w/index.php?title=Q328513&oldid=2573319045",
    "chosen_by": "religious-description"
   },
+  "henry g boon|translator|1851": {
+   "name": "HenRy G. Boon",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "hyacinth hage|translator|1898": {
+   "name": "hage, hyacinth",
+   "role": "translator",
+   "edition_year": 1898,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1900,
+   "birth": 1851,
+   "method": "loc",
+   "label": "Hage, Hyacinth, 1851-1900",
+   "source": "http://id.loc.gov/authorities/names/no00080640"
+  },
   "international evangelical and colportage mission of algoma and north-west|author|1899": {
    "name": "International Evangelical and Colportage Mission of Algoma and the North-West",
    "role": "author",
@@ -1605,7 +2299,12 @@
    "ccel": "iecm",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "international evangelical and colportage mission of algoma and north-west|translator|1899": {
    "name": "International Evangelical and Colportage Mission of Algoma and the North-West",
@@ -1614,7 +2313,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "j b mcclure chicago|translator|1899": {
    "name": "J. B. McClure. Chicago",
@@ -1623,7 +2327,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "j e hutton|author|": {
    "name": "J. E. Hutton",
@@ -1632,7 +2341,31 @@
    "ccel": "hutton",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Hutton, J. E. (Joseph Edmund), 1868-1937",
+      "uri": "http://id.loc.gov/authorities/names/no2005058210",
+      "birth": 1868,
+      "death": 1937
+     },
+     {
+      "heading": "Hutton, Jane Elizabeth, 1976-",
+      "uri": "http://id.loc.gov/authorities/names/no2017152002",
+      "birth": 1976,
+      "death": null
+     },
+     {
+      "heading": "Hutton, John Edward, 1828-1893",
+      "uri": "http://id.loc.gov/authorities/names/no2010018930",
+      "birth": 1828,
+      "death": 1893
+     }
+    ]
+   }
   },
   "j g terrill|author|1889": {
    "name": "J. G. Terrill",
@@ -1641,16 +2374,43 @@
    "ccel": "terrill_jg",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "j h de vries|translator|1918": {
+   "name": "J.H. de Vries",
+   "role": "translator",
+   "edition_year": 1918,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "j h jowett|author|1911": {
    "name": "J. H. Jowett",
    "role": "author",
    "edition_year": 1911,
    "ccel": "jowett",
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1923,
+   "birth": 1863,
+   "method": "loc",
+   "label": "Jowett, John Henry, 1863-1923",
+   "source": "http://id.loc.gov/authorities/names/n92063472"
   },
   "j m reu|translator|1530": {
    "name": "J. M. Reu",
@@ -1659,7 +2419,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "j p arthur london kegan paul|translator|1905": {
    "name": "J. P. ARTHUR LONDON KEGAN PAUL",
@@ -1667,8 +2432,13 @@
    "edition_year": 1905,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "j r wilkinson|translator|1925": {
    "name": "J. R. WILKINSON",
@@ -1676,8 +2446,43 @@
    "edition_year": 1925,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Wilkinson, J. R. (John Richard), 1865-",
+      "uri": "http://id.loc.gov/authorities/names/no2016137435",
+      "birth": 1865,
+      "death": null
+     },
+     {
+      "heading": "Wilkinson, J. R. (John Richardson), 1837-1908",
+      "uri": "http://id.loc.gov/authorities/names/n2023019235",
+      "birth": 1837,
+      "death": 1908
+     }
+    ]
+   }
+  },
+  "j w mackail|translator|1907": {
+   "name": "J. W. Mackail",
+   "role": "translator",
+   "edition_year": 1907,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1945,
+   "birth": 1859,
+   "method": "loc",
+   "label": "Mackail, J. W. (John William), 1859-1945",
+   "source": "http://id.loc.gov/authorities/names/n80067181"
   },
   "jacob behmen|author|1901": {
    "name": "Jacob Behmen",
@@ -1686,7 +2491,12 @@
    "ccel": "jacob_behmen",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "james anderson|translator|": {
    "name": "Anderson, Rev. James",
@@ -1738,7 +2548,49 @@
      "birth": 1782,
      "death": 1858
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Anderson, James, 1662-1728",
+      "uri": "http://id.loc.gov/authorities/names/n85017762",
+      "birth": 1662,
+      "death": 1728
+     },
+     {
+      "heading": "Anderson, James, 1679-1739",
+      "uri": "http://id.loc.gov/authorities/names/nb2018009841",
+      "birth": 1679,
+      "death": 1739
+     },
+     {
+      "heading": "Anderson, James, 1719-1794",
+      "uri": "http://id.loc.gov/authorities/names/n88007651",
+      "birth": 1719,
+      "death": 1794
+     },
+     {
+      "heading": "Anderson, James, 1738-1809",
+      "uri": "http://id.loc.gov/authorities/names/n85017515",
+      "birth": 1738,
+      "death": 1809
+     },
+     {
+      "heading": "Anderson, James, 1739-1808",
+      "uri": "http://id.loc.gov/authorities/names/n81043532",
+      "birth": 1739,
+      "death": 1808
+     },
+     {
+      "heading": "Anderson, James, 1745-1807",
+      "uri": "http://id.loc.gov/authorities/names/no2020058317",
+      "birth": 1745,
+      "death": 1807
+     }
+    ]
+   }
   },
   "james manning potts|translator|1953": {
    "name": "James Manning Potts",
@@ -1747,7 +2599,19 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Potts, J. Manning (James Manning), 1895-",
+      "uri": "http://id.loc.gov/authorities/names/n81111922",
+      "birth": 1895,
+      "death": null
+     }
+    ]
+   }
   },
   "james manning potts|translator|1954": {
    "name": "James Manning Potts",
@@ -1756,7 +2620,19 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Potts, J. Manning (James Manning), 1895-",
+      "uri": "http://id.loc.gov/authorities/names/n81111922",
+      "birth": 1895,
+      "death": null
+     }
+    ]
+   }
   },
   "john bechard|translator|1871": {
    "name": "John Bechard",
@@ -1765,7 +2641,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "john calvin|author|": {
    "name": "John Calvin",
@@ -1837,8 +2718,15 @@
    "edition_year": 1829,
    "ccel": null,
    "status": "ambiguous",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "candidates": [
+    {
+     "qid": "Q104852767",
+     "label": "John Clarke",
+     "description": "English Baptist minister and missionary (1802–1879)",
+     "birth": 1802,
+     "death": 1879
+    },
     {
      "qid": "Q6226211",
      "label": "John Clarke",
@@ -1852,15 +2740,50 @@
      "description": "English natural philosopher and Dean of Salisbury",
      "birth": 1682,
      "death": 1757
-    },
-    {
-     "qid": "Q104852767",
-     "label": "John Clarke",
-     "description": "English Baptist minister and missionary (1802–1879)",
-     "birth": 1802,
-     "death": 1879
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Clarke, John, 1766-1844",
+      "uri": "http://id.loc.gov/authorities/names/nr2004016325",
+      "birth": 1766,
+      "death": 1844
+     },
+     {
+      "heading": "Clarke, John, 1770-1821",
+      "uri": "http://id.loc.gov/authorities/names/no2014079577",
+      "birth": 1770,
+      "death": 1821
+     },
+     {
+      "heading": "Clarke, John, 1802-1879",
+      "uri": "http://id.loc.gov/authorities/names/no2015078464",
+      "birth": 1802,
+      "death": 1879
+     },
+     {
+      "heading": "Clarke, John Bertridge, 1785?-1824",
+      "uri": "http://id.loc.gov/authorities/names/n82201870",
+      "birth": 1785,
+      "death": 1824
+     },
+     {
+      "heading": "Clarke, John, 1596?-1658",
+      "uri": "http://id.loc.gov/authorities/names/n84212907",
+      "birth": 1596,
+      "death": 1658
+     },
+     {
+      "heading": "Clarke, John, 1609-1676",
+      "uri": "http://id.loc.gov/authorities/names/n79109817",
+      "birth": 1609,
+      "death": 1676
+     }
+    ]
+   }
   },
   "john donne|author|": {
    "name": "John Donne",
@@ -1901,7 +2824,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "john flavel|author|1665": {
    "name": "John Flavel",
@@ -1935,6 +2863,35 @@
    "description": "English Presbyterian clergyman",
    "source": "https://www.wikidata.org/w/index.php?title=Q1765615&oldid=2565613127"
   },
+  "john henry newman|translator|1920": {
+   "name": "John Henry Newman",
+   "role": "translator",
+   "edition_year": 1920,
+   "ccel": null,
+   "status": "ambiguous",
+   "checked": "2026-12-04",
+   "candidates": [
+    {
+     "qid": "Q44490",
+     "label": "John Henry Newman",
+     "description": "English cleric and cardinal (1801–1890)",
+     "birth": 1801,
+     "death": 1890
+    }
+   ],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Newman, J. H. (John Henry), 1858-",
+      "uri": "http://id.loc.gov/authorities/names/no2003046849",
+      "birth": 1858,
+      "death": null
+     }
+    ]
+   }
+  },
   "john king|translator|1996": {
    "name": "King, Rev. John",
    "role": "translator",
@@ -1964,7 +2921,88 @@
      "birth": 1880,
      "death": 1965
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "King, John, 1761-",
+      "uri": "http://id.loc.gov/authorities/names/nr92042677",
+      "birth": 1761,
+      "death": null
+     },
+     {
+      "heading": "King, John, 1786-",
+      "uri": "http://id.loc.gov/authorities/names/nr99014973",
+      "birth": 1786,
+      "death": null
+     },
+     {
+      "heading": "King, John, 1894-",
+      "uri": "http://id.loc.gov/authorities/names/no91026408",
+      "birth": 1894,
+      "death": null
+     },
+     {
+      "heading": "King, John, 1909-1997",
+      "uri": "http://id.loc.gov/authorities/names/n79070250",
+      "birth": 1909,
+      "death": 1997
+     },
+     {
+      "heading": "King, John, 1925-2014",
+      "uri": "http://id.loc.gov/authorities/names/nb2014027366",
+      "birth": 1925,
+      "death": 2014
+     },
+     {
+      "heading": "King, John, 1929-2014",
+      "uri": "http://id.loc.gov/authorities/names/nb2016025028",
+      "birth": 1929,
+      "death": 2014
+     }
+    ]
+   }
+  },
+  "john mcclintock|translator|1870": {
+   "name": "JOHN M’CLINTOCK",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "McClintock, John, 1814-1870",
+      "uri": "http://id.loc.gov/authorities/names/nr89011918",
+      "birth": 1814,
+      "death": 1870
+     },
+     {
+      "heading": "McClintock, J. C. (John Calvin), 1843-1903",
+      "uri": "http://id.loc.gov/authorities/names/no99036616",
+      "birth": 1843,
+      "death": 1903
+     },
+     {
+      "heading": "McClintock, John N. (John Norris), 1846-1914",
+      "uri": "http://id.loc.gov/authorities/names/n87927309",
+      "birth": 1846,
+      "death": 1914
+     },
+     {
+      "heading": "McClintock, John S., 1847-1937",
+      "uri": "http://id.loc.gov/authorities/names/n99259405",
+      "birth": 1847,
+      "death": 1937
+     }
+    ]
+   }
   },
   "john oman|translator|1893": {
    "name": "John Oman",
@@ -1972,7 +3010,7 @@
    "edition_year": 1893,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1939,
    "birth": 1860,
    "method": "wikidata",
@@ -2032,7 +3070,49 @@
      "birth": 1698,
      "death": 1755
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Owen, John, 1560?-1622",
+      "uri": "http://id.loc.gov/authorities/names/n84233917",
+      "birth": 1560,
+      "death": 1622
+     },
+     {
+      "heading": "Owen, John, 1616-1683",
+      "uri": "http://id.loc.gov/authorities/names/n50049921",
+      "birth": 1616,
+      "death": 1683
+     },
+     {
+      "heading": "Owen, John, 1699-1753",
+      "uri": "http://id.loc.gov/authorities/names/nr2002023556",
+      "birth": 1699,
+      "death": 1753
+     },
+     {
+      "heading": "Owen, John, 1712-1783",
+      "uri": "http://id.loc.gov/authorities/names/n94088343",
+      "birth": 1712,
+      "death": 1783
+     },
+     {
+      "heading": "Owen, John, 1757-1829",
+      "uri": "http://id.loc.gov/authorities/names/n88140890",
+      "birth": 1757,
+      "death": 1829
+     },
+     {
+      "heading": "Owen, John, 1766-1822",
+      "uri": "http://id.loc.gov/authorities/names/n86104915",
+      "birth": 1766,
+      "death": 1822
+     }
+    ]
+   }
   },
   "john p lacroix|translator|1873": {
    "name": "JOHN P. LACROIX",
@@ -2040,8 +3120,13 @@
    "edition_year": 1873,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "john pringle|translator|": {
    "name": "Pringle, Rev. John",
@@ -2072,7 +3157,49 @@
      "birth": 1852,
      "death": 1935
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Pringle, John, 1674-1754",
+      "uri": "http://id.loc.gov/authorities/names/nr96005074",
+      "birth": 1674,
+      "death": 1754
+     },
+     {
+      "heading": "Pringle, John, 1741-1811",
+      "uri": "http://id.loc.gov/authorities/names/nr93033007",
+      "birth": 1741,
+      "death": 1811
+     },
+     {
+      "heading": "Pringle, J. (John), 1877-",
+      "uri": "http://id.loc.gov/authorities/names/n87808712",
+      "birth": 1877,
+      "death": null
+     },
+     {
+      "heading": "Pringle, John, 1950-",
+      "uri": "http://id.loc.gov/authorities/names/n90608284",
+      "birth": 1950,
+      "death": null
+     },
+     {
+      "heading": "Pringle, John Adams, 1910-",
+      "uri": "http://id.loc.gov/authorities/names/no2011061826",
+      "birth": 1910,
+      "death": null
+     },
+     {
+      "heading": "Pringle, John Martin Douglas, 1912-",
+      "uri": "http://id.loc.gov/authorities/names/n50022574",
+      "birth": 1912,
+      "death": null
+     }
+    ]
+   }
   },
   "john welch|author|": {
    "name": "John Welch",
@@ -2114,7 +3241,12 @@
    "ccel": "johnson_e",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "karen rae keck|translator|": {
    "name": "Karen Rae Keck, 1966",
@@ -2123,7 +3255,26 @@
    "ccel": "keck",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "kev w urwick|translator|1880": {
+   "name": "Kev. W. Urwick",
+   "role": "translator",
+   "edition_year": 1880,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "later hands|translator|1892": {
    "name": "later hands",
@@ -2132,7 +3283,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "laurentio surio|translator|1910": {
    "name": "Laurentio Surio",
@@ -2140,8 +3296,30 @@
    "edition_year": 1910,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "leonard a wheatley|translator|1901": {
+   "name": "LEONARD A. WHEATLEY πα",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1895,
+   "birth": 1835,
+   "method": "loc",
+   "label": "Wheatley, L. A. (Leonard Abercrombie), 1835-1895",
+   "source": "http://id.loc.gov/authorities/names/no96039856"
   },
   "lewis campbell|translator|1894": {
    "name": "Lewis Campbell",
@@ -2149,7 +3327,7 @@
    "edition_year": 1894,
    "ccel": "campbell_l",
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1908,
    "birth": 1830,
    "method": "wikidata",
@@ -2165,8 +3343,13 @@
    "edition_year": 1898,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "louise maude|translator|1859": {
    "name": "Louise Maude",
@@ -2174,8 +3357,13 @@
    "edition_year": 1859,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "louise maude|translator|1904": {
    "name": "Louise Maude",
@@ -2183,7 +3371,7 @@
    "edition_year": 1904,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1939,
    "birth": 1855,
    "method": "wikidata",
@@ -2200,7 +3388,12 @@
    "ccel": "Lyttelton, Kathleen, d. 1907.",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "m friedländer|translator|1904": {
    "name": "M. FRIEDLÄNDER",
@@ -2208,8 +3401,38 @@
    "edition_year": 1904,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Friedländer, M. H., 1836-",
+      "uri": "http://id.loc.gov/authorities/names/no2003125385",
+      "birth": 1836,
+      "death": null
+     },
+     {
+      "heading": "Friedländer, Max J., 1867-1958",
+      "uri": "http://id.loc.gov/authorities/names/n82143205",
+      "birth": 1867,
+      "death": 1958
+     },
+     {
+      "heading": "Friedländer, M. (Michael), 1833-1910",
+      "uri": "http://id.loc.gov/authorities/names/no93017840",
+      "birth": 1833,
+      "death": 1910
+     },
+     {
+      "heading": "Friedländer, M. (Michael), 1769-1824",
+      "uri": "http://id.loc.gov/authorities/names/n87860731",
+      "birth": 1769,
+      "death": 1824
+     }
+    ]
+   }
   },
   "madame guyon|author|": {
    "name": "Madame Guyon",
@@ -2250,7 +3473,12 @@
    "ccel": "pasko",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "mark pasko|author|2012": {
    "name": "Mark Pasko",
@@ -2259,7 +3487,12 @@
    "ccel": "pasko",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "martin luther|author|1906": {
    "name": "Martin Luther",
@@ -2283,8 +3516,13 @@
    "edition_year": 1890,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "matthew henry|author|": {
    "name": "Matthew Henry",
@@ -2307,9 +3545,17 @@
    "role": "translator",
    "edition_year": 1908,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1942,
+   "birth": 1872,
+   "method": "loc",
+   "label": "Canney, Maurice A. (Maurice Arthur), 1872-1942",
+   "source": "http://id.loc.gov/authorities/names/nr98042719"
   },
   "merelet at our request|translator|1909": {
    "name": "Merelet at our request",
@@ -2317,8 +3563,13 @@
    "edition_year": 1909,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "merx|translator|1895": {
    "name": "Merx",
@@ -2326,7 +3577,7 @@
    "edition_year": 1895,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "candidates": []
   },
   "miguel de molinos|author|1907": {
@@ -2352,7 +3603,40 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "mus postxx|translator|1851": {
+   "name": "Mus. Postxx",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "muss swanwick|translator|1851": {
+   "name": "Muss SWANWICK",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "of lyon irenaeus|author|1920": {
    "name": "St. Irenaeus, Bishop of Lyon",
@@ -2361,7 +3645,26 @@
    "ccel": "irenaeus",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "of s bernard's works|translator|1904": {
+   "name": "of S. Bernard's works",
+   "role": "translator",
+   "edition_year": 1904,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "orloff|translator|1899": {
    "name": "orloff",
@@ -2379,7 +3682,12 @@
    "ccel": "oxford",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "philip allan|author|1931": {
    "name": "Philip Allan",
@@ -2388,7 +3696,25 @@
    "ccel": "philip_allan",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Allan, P. B. M. (Philip Bertram Murray), 1884-1973",
+      "uri": "http://id.loc.gov/authorities/names/n84166413",
+      "birth": 1884,
+      "death": 1973
+     },
+     {
+      "heading": "Allan, Philip F. (Philip Farley), 1909-",
+      "uri": "http://id.loc.gov/authorities/names/no2021006423",
+      "birth": 1909,
+      "death": null
+     }
+    ]
+   }
   },
   "r a torrey|author|1903": {
    "name": "R.A. Torrey",
@@ -2411,9 +3737,34 @@
    "role": "translator",
    "edition_year": 1834,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1858,
+   "birth": 1795,
+   "method": "loc",
+   "label": "Cattermole, Richard, 1795?-1858",
+   "source": "http://id.loc.gov/authorities/names/n85387767"
+  },
+  "r milligan|translator|1870": {
+   "name": "milligan, r. (robert)",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1875,
+   "birth": 1814,
+   "method": "loc",
+   "label": "Milligan, R. (Robert), 1814-1875",
+   "source": "http://id.loc.gov/authorities/names/no93013936"
   },
   "rand ek|translator|1918": {
    "name": "rand_ek",
@@ -2422,7 +3773,12 @@
    "ccel": "rand_ek",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "religious tract society in london|translator|1866": {
    "name": "RELIGIOUS TRACT SOCIETY IN LONDON",
@@ -2430,8 +3786,13 @@
    "edition_year": 1866,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "richard baker|author|1829": {
    "name": "Richard Baker (Translator)",
@@ -2455,7 +3816,31 @@
      "birth": null,
      "death": 1558
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Baker, Richard, 1741-1818",
+      "uri": "http://id.loc.gov/authorities/names/nr90022312",
+      "birth": 1741,
+      "death": 1818
+     },
+     {
+      "heading": "Baker, Richard H. (Richard Henry), 1789-1871",
+      "uri": "http://id.loc.gov/authorities/names/no2019136985",
+      "birth": 1789,
+      "death": 1871
+     },
+     {
+      "heading": "Baker, R. J. (Richard J.), 1812-1896",
+      "uri": "http://id.loc.gov/authorities/names/no2025124126",
+      "birth": 1812,
+      "death": 1896
+     }
+    ]
+   }
   },
   "richard hooker|author|1954": {
    "name": "Richard Hooker",
@@ -2473,6 +3858,22 @@
    "description": "English bishop and Anglican Divine",
    "source": "https://www.wikidata.org/w/index.php?title=Q443783&oldid=2572164239"
   },
+  "robert aston coffin|translator|1848": {
+   "name": "Robert Aston Coffin",
+   "role": "translator",
+   "edition_year": 1848,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "death": 1885,
+   "birth": 1819,
+   "method": "wikidata",
+   "qid": "Q7343011",
+   "lastrevid": 2543652992,
+   "label": "Robert Coffin",
+   "description": "Catholic bishop (1819-1885)",
+   "source": "https://www.wikidata.org/w/index.php?title=Q7343011&oldid=2543652992"
+  },
   "robert e smith|translator|1921": {
    "name": "Robert E. Smith",
    "role": "translator",
@@ -2480,7 +3881,12 @@
    "ccel": "smith_re",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "roger pearse|translator|1893": {
    "name": "Roger Pearse",
@@ -2489,7 +3895,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "roger pearse|translator|1901": {
    "name": "Roger Pearse",
@@ -2498,7 +3909,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "roger pearse|translator|1911": {
    "name": "Roger Pearse",
@@ -2507,7 +3923,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "roger pearse|translator|1931": {
    "name": "Roger Pearse",
@@ -2516,7 +3937,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "s hieron lib de vir illust|translator|1906": {
    "name": "S. Hieron. Lib. de Vir. Illust",
@@ -2524,17 +3950,30 @@
    "edition_year": 1906,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "s l emery|translator|1907": {
    "name": "S.L. EMERY",
    "role": "translator",
    "edition_year": 1907,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1912,
+   "birth": 1846,
+   "method": "loc",
+   "label": "Emery, Susan L., 1846-1912",
+   "source": "http://id.loc.gov/authorities/names/n91003142"
   },
   "samuel davidson|translator|1880": {
    "name": "Samuel Davidson",
@@ -2542,7 +3981,7 @@
    "edition_year": 1880,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1898,
    "birth": 1807,
    "method": "wikidata",
@@ -2559,7 +3998,12 @@
    "ccel": "sellar_am",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "shane rosenthal|translator|1906": {
    "name": "Shane Rosenthal",
@@ -2568,7 +4012,43 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "siz walter scorr|translator|1851": {
+   "name": "Siz WALTER Scorr",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "sophia taylor|translator|1870": {
+   "name": "Sophia Taylor",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1911,
+   "birth": 1817,
+   "method": "loc",
+   "label": "Taylor, Sophia, 1817-1911",
+   "source": "http://id.loc.gov/authorities/names/no2023126509"
   },
   "stephen mackenna|translator|": {
    "name": "Stephen MacKenna",
@@ -2576,7 +4056,7 @@
    "edition_year": null,
    "ccel": "mackenna",
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1934,
    "birth": 1872,
    "method": "wikidata",
@@ -2587,21 +4067,60 @@
    "source": "https://www.wikidata.org/w/index.php?title=Q7609867&oldid=2570709427",
    "chosen_by": "ccel-author-page"
   },
+  "stewart means|translator|1901": {
+   "name": "Rev. Stewart Means",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1940,
+   "birth": 1852,
+   "method": "loc",
+   "label": "Means, Stewart, 1852-1940",
+   "source": "http://id.loc.gov/authorities/names/no2008066909"
+  },
   "susanna winkworth|translator|1910": {
    "name": "Susanna Winkworth",
    "role": "translator",
    "edition_year": 1910,
    "ccel": null,
-   "status": "resolved",
-   "checked": "2026-12-03",
-   "death": 1884,
-   "birth": 1820,
-   "method": "wikidata",
-   "qid": "Q18783983",
-   "lastrevid": 2575295905,
-   "label": "Susanna Winkworth",
-   "description": "British philanthropist and translator of hymns (1820-1884)",
-   "source": "https://www.wikidata.org/w/index.php?title=Q18783983&oldid=2575295905"
+   "status": "ambiguous",
+   "checked": "2026-12-04",
+   "candidates": [
+    {
+     "qid": "Q18783983",
+     "label": "Susanna Winkworth",
+     "description": "British philanthropist and translator of hymns (1820-1884)",
+     "birth": 1820,
+     "death": 1884
+    }
+   ],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Winkworth, Susanna, 1820-1884",
+      "uri": "http://id.loc.gov/authorities/names/n92113121",
+      "birth": 1820,
+      "death": 1884
+     }
+    ]
+   }
+  },
+  "swanwick|translator|1851": {
+   "name": "Miss Swanwick",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": []
   },
   "t lewys|translator|1905": {
    "name": "T. Lewys",
@@ -2609,8 +4128,13 @@
    "edition_year": 1905,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "thomas aquinas|author|1954": {
    "name": "Thomas Aquinas",
@@ -2628,6 +4152,34 @@
    "description": "Italian Dominican friar, philosopher, Catholic priest, and Doctor of the Church (1225–1274)",
    "source": "https://www.wikidata.org/w/index.php?title=Q9438&oldid=2576382139"
   },
+  "thomas bailey saund ers crown vo|translator|1901": {
+   "name": "THOMAS BAILEY SAUND ERS. Crown 8vo",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "thomas bailey saunders crown vo|translator|1901": {
+   "name": "THOMAS BAILEY SAUNDERS. Crown 8vo",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
   "thomas bailey saunders wipf|translator|1901": {
    "name": "THOMAS BAILEY SAUNDERS Wipf",
    "role": "translator",
@@ -2635,7 +4187,12 @@
    "ccel": null,
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "thomas bailey saunders|translator|1908": {
    "name": "Thomas Bailey Saunders",
@@ -2643,7 +4200,7 @@
    "edition_year": 1908,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1928,
    "birth": 1860,
    "method": "wikidata",
@@ -2674,9 +4231,17 @@
    "role": "translator",
    "edition_year": 1865,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1882,
+   "birth": 1822,
+   "method": "loc",
+   "label": "Knox, Thomas Francis, 1822-1882",
+   "source": "http://id.loc.gov/authorities/names/no99049202"
   },
   "thomas m'crie|translator|1851": {
    "name": "Thomas M'Crie",
@@ -2684,23 +4249,28 @@
    "edition_year": 1851,
    "ccel": "M'Crie",
    "status": "ambiguous",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "candidates": [
-    {
-     "qid": "Q7792019",
-     "label": "Thomas M'Crie",
-     "description": "Scottish historian, writer, and preacher; (1772-1835)",
-     "birth": 1772,
-     "death": 1835
-    },
     {
      "qid": "Q7792022",
      "label": "Thomas M'Crie",
      "description": "Scottish Seceder minister and church historian (1797-1875)",
      "birth": 1797,
      "death": 1875
+    },
+    {
+     "qid": "Q7792019",
+     "label": "Thomas M'Crie",
+     "description": "Scottish historian, writer, and preacher; (1772-1835)",
+     "birth": 1772,
+     "death": 1835
     }
-   ]
+   ],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "thomas meyers|translator|": {
    "name": "Meyers, Thomas",
@@ -2709,7 +4279,31 @@
    "ccel": "Meyers, Thomas",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Meyers, Thomas J., 1952-",
+      "uri": "http://id.loc.gov/authorities/names/n85813126",
+      "birth": 1952,
+      "death": null
+     },
+     {
+      "heading": "Meyers, Thomas J., 1984-",
+      "uri": "http://id.loc.gov/authorities/names/no2025078169",
+      "birth": 1984,
+      "death": null
+     },
+     {
+      "heading": "Meyers, T. J. (Thomas Joseph), 1953-2012",
+      "uri": "http://id.loc.gov/authorities/names/no2026056600",
+      "birth": 1953,
+      "death": 2012
+     }
+    ]
+   }
   },
   "thomas watson|author|1653": {
    "name": "Thomas Watson",
@@ -2768,8 +4362,13 @@
    "edition_year": 1902,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "unknown christian|author|": {
    "name": "Unknown Christian",
@@ -2778,7 +4377,12 @@
    "ccel": "unknown",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "venerable bede|author|1907": {
    "name": "The Venerable Bede",
@@ -2787,7 +4391,12 @@
    "ccel": "Bede, St. (\"The Venerable,\" c. 673-735)",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "very|translator|1901": {
    "name": "VERY REV",
@@ -2804,8 +4413,13 @@
    "edition_year": 1920,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "w h daubney|author|1906": {
    "name": "W. H. Daubney",
@@ -2814,16 +4428,45 @@
    "ccel": "daubney",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "w h t dau|translator|1921": {
+   "name": "W. H. T. Dau",
+   "role": "translator",
+   "edition_year": 1921,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "death": 1944,
+   "birth": 1864,
+   "method": "wikidata",
+   "qid": "Q109859969",
+   "lastrevid": 2562100965,
+   "label": "W. H. T. Dau",
+   "description": "American pastor and professor",
+   "source": "https://www.wikidata.org/w/index.php?title=Q109859969&oldid=2562100965"
   },
   "w r nicoll|translator|1906": {
    "name": "W. R. Nicoll",
    "role": "translator",
    "edition_year": 1906,
    "ccel": null,
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1923,
+   "birth": 1851,
+   "method": "loc",
+   "label": "Nicoll, W. Robertson (William Robertson), Sir, 1851-1923",
+   "source": "http://id.loc.gov/authorities/names/n50003363"
   },
   "w robertson nicoll|translator|1888": {
    "name": "W. ROBERTSON NICOLL",
@@ -2831,7 +4474,7 @@
    "edition_year": 1888,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2847,7 +4490,7 @@
    "edition_year": 1890,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2863,7 +4506,7 @@
    "edition_year": 1891,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2879,7 +4522,7 @@
    "edition_year": 1892,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2895,7 +4538,7 @@
    "edition_year": 1893,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2911,7 +4554,7 @@
    "edition_year": 1894,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2927,7 +4570,7 @@
    "edition_year": 1895,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2943,7 +4586,7 @@
    "edition_year": 1898,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2959,7 +4602,7 @@
    "edition_year": 1900,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2975,7 +4618,7 @@
    "edition_year": 1907,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -2991,7 +4634,7 @@
    "edition_year": 1910,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1923,
    "birth": 1851,
    "method": "wikidata",
@@ -3008,16 +4651,36 @@
    "ccel": "cooper",
    "status": "not_found",
    "checked": "2026-12-03",
-   "candidates": []
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Cooper, W. V. (Wilbraham Villiers), 1876-",
+      "uri": "http://id.loc.gov/authorities/names/n82020754",
+      "birth": 1876,
+      "death": null
+     }
+    ]
+   }
   },
   "william l gage|translator|1867": {
    "name": "William L. Gage",
    "role": "translator",
    "edition_year": 1867,
    "ccel": "gage_wl",
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1889,
+   "birth": 1832,
+   "method": "loc",
+   "label": "Gage, William Leonard, 1832-1889",
+   "source": "http://id.loc.gov/authorities/names/n50058406"
   },
   "william law|author|": {
    "name": "William Law",
@@ -3055,7 +4718,49 @@
      "birth": 1715,
      "death": 1806
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Law, William, 1675-1752",
+      "uri": "http://id.loc.gov/authorities/names/n88116995",
+      "birth": 1675,
+      "death": 1752
+     },
+     {
+      "heading": "Law, William, 1686-1761",
+      "uri": "http://id.loc.gov/authorities/names/n80061008",
+      "birth": 1686,
+      "death": 1761
+     },
+     {
+      "heading": "Law, William, 1751?-1824",
+      "uri": "http://id.loc.gov/authorities/names/n88140080",
+      "birth": 1751,
+      "death": 1824
+     },
+     {
+      "heading": "Law, William, 1779-1856",
+      "uri": "http://id.loc.gov/authorities/names/n85176799",
+      "birth": 1779,
+      "death": 1856
+     },
+     {
+      "heading": "Law, William, 1793-1874",
+      "uri": "http://id.loc.gov/authorities/names/no2022007806",
+      "birth": 1793,
+      "death": 1874
+     },
+     {
+      "heading": "Law, William, 1797-1870",
+      "uri": "http://id.loc.gov/authorities/names/n95093427",
+      "birth": 1797,
+      "death": 1870
+     }
+    ]
+   }
   },
   "william law|author|1893": {
    "name": "William Law",
@@ -3093,54 +4798,83 @@
      "birth": 1715,
      "death": 1806
     }
-   ]
+   ],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Law, William, 1675-1752",
+      "uri": "http://id.loc.gov/authorities/names/n88116995",
+      "birth": 1675,
+      "death": 1752
+     },
+     {
+      "heading": "Law, William, 1686-1761",
+      "uri": "http://id.loc.gov/authorities/names/n80061008",
+      "birth": 1686,
+      "death": 1761
+     },
+     {
+      "heading": "Law, William, 1751?-1824",
+      "uri": "http://id.loc.gov/authorities/names/n88140080",
+      "birth": 1751,
+      "death": 1824
+     },
+     {
+      "heading": "Law, William, 1779-1856",
+      "uri": "http://id.loc.gov/authorities/names/n85176799",
+      "birth": 1779,
+      "death": 1856
+     },
+     {
+      "heading": "Law, William, 1793-1874",
+      "uri": "http://id.loc.gov/authorities/names/no2022007806",
+      "birth": 1793,
+      "death": 1874
+     },
+     {
+      "heading": "Law, William, 1797-1870",
+      "uri": "http://id.loc.gov/authorities/names/n95093427",
+      "birth": 1797,
+      "death": 1870
+     }
+    ]
+   }
   },
   "william law|author|1911": {
    "name": "William Law",
    "role": "author",
    "edition_year": 1911,
    "ccel": "law",
-   "status": "ambiguous",
-   "checked": "2026-12-03",
-   "candidates": [
-    {
-     "qid": "Q3177480",
-     "label": "William Law",
-     "description": "English cleric, nonjuror and theological writer",
-     "birth": 1686,
-     "death": 1761
-    },
-    {
-     "qid": "Q8014346",
-     "label": "William Law",
-     "description": "American Latter Day Saint leader (1809–1892)",
-     "birth": 1809,
-     "death": 1892
-    },
-    {
-     "qid": "Q18672899",
-     "label": "William Towry Law",
-     "description": "English cleric",
-     "birth": 1809,
-     "death": 1886
-    },
-    {
-     "qid": "Q142206207",
-     "label": "William Law",
-     "description": "",
-     "birth": 1715,
-     "death": 1806
-    }
-   ]
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1761,
+   "birth": 1686,
+   "method": "loc",
+   "label": "Law, William, 1686-1761",
+   "source": "http://id.loc.gov/authorities/names/n80061008"
   },
   "william m groom|author|1921": {
    "name": "William M. Groom",
    "role": "author",
    "edition_year": 1921,
    "ccel": "groom",
-   "status": "not_found",
-   "checked": "2026-12-03",
-   "candidates": []
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1957,
+   "birth": 1884,
+   "method": "loc",
+   "label": "Groom, William M. (William Marion), 1884-1957",
+   "source": "http://id.loc.gov/authorities/names/no2015105423"
   },
   "william pringle|translator|": {
    "name": "Pringle, Rev. William",
@@ -3148,7 +4882,7 @@
    "edition_year": null,
    "ccel": "Pringle, Rev. William",
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1873,
    "birth": 1796,
    "method": "wikidata",
@@ -3164,7 +4898,7 @@
    "edition_year": 1856,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1885,
    "birth": 1804,
    "method": "wikidata",
@@ -3180,7 +4914,7 @@
    "edition_year": 1737,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1752,
    "birth": 1667,
    "method": "wikidata",
@@ -3196,7 +4930,7 @@
    "edition_year": 1945,
    "ccel": null,
    "status": "resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "death": 1969,
    "birth": 1874,
    "method": "wikidata",

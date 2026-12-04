@@ -1,22 +1,29 @@
 # CCEL public-domain classics
 
-Public-domain Christian classics from the [Christian Classics Ethereal Library](https://ccel.org/) (CCEL), normalized to `andcross-book/1`. The texts are published as release archives. Git holds only the pins and the death-year table.
+Public-domain Christian classics from the [Christian Classics Ethereal Library](https://ccel.org/) (CCEL), normalized to `andcross-book/1`: 296 works. The texts are published as release archives; git holds the pins, the death-year table and the rights evidence.
 
 | Cohort | Works | Release | Archive SHA-256 |
 |---|---:|---|---|
-| 1 | 194 | [ccel-pd-c1-r20261204T042434Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-c1-r20261204T042434Z) | `05ca6cf9194583ae55aca57851f2bb40bebdb1d4ff2f94e1731a4b93c4f04564` |
-| 2 | 74 | [ccel-pd-c2-r20261204T042434Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-c2-r20261204T042434Z) | `53c92d8cb224c2bb9351771fabfc2bfca7c81f94ae73b3088d0bcbe50ef19afa` |
+| 1 | 194 | [ccel-pd-c1-r20261204T063247Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-c1-r20261204T063247Z) | `2516c2410405303a6b5eb2a743fcd200c7988fde3f6cf4c4af857ce26f97f1c1` |
+| 2 | 74 | [ccel-pd-c2-r20261204T063247Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-c2-r20261204T063247Z) | `6d9241f2b365cb8c27853448c37fa72bc1d61cc11230c8649a19f4a60b521b06` |
+| 3 | 16 | [ccel-pd-c3-r20261204T063247Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-c3-r20261204T063247Z) | `f6f2739ac1008763e63ffe507965bb415829c7958cd404628a76b444f08eb1c3` |
+| reinstated (anonymous ruling) | 7 | [ccel-pd-r1-r20261204T092300Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r1-r20261204T092300Z) | `c68734271f5ef3899c51b76341802eadf07e3f529af486aead7b8df87eb092cf` |
+| reinstated (printed ≤ 1870) | 5 | [ccel-pd-r2-r20261204T115004Z](https://github.com/andcross-studio/open-library/releases/tag/ccel-pd-r2-r20261204T115004Z) | `566cc9fb146d8fc86a40ff954d1548cf2be8f2ac7db10b5663cec9cac91f23c3` |
 
-Cohort 1 supersedes the recalled `ccel-pd-c1-r20261204T022819Z`. A rights recheck moved 33 of its works to pending: translations with no proven translator, and unproven editors.
+These releases supersede two earlier sets, both deleted with their tags:
+- `ccel-pd-c1-r20261204T022819Z`, recalled after a rights recheck of translations and editors;
+- the cohort 1–2 releases `r20261204T042434Z`, which recorded series editors as translators.
 
-- [`sources_ccel_pd.c1.json`](sources_ccel_pd.c1.json) and [`sources_ccel_pd.c2.json`](sources_ccel_pd.c2.json) pin every source ThML file by URL, SHA-256 and bytes, with its print edition and rights basis. They also list every held-back work with its reason.
-- [`deaths.json`](deaths.json) (CC0) gives the death years that were not in CCEL's own data. Each comes from Wikidata and is pinned by QID and entity revision. CCEL's author-page dates are used only to choose among Wikidata candidates and are never the source. Homonyms are kept apart by name, role and edition year.
+**Files**
+- The `sources_ccel_pd.*.json` files pin every source ThML file by URL, SHA-256 and bytes. Each entry carries its print edition, its translators and editors, and its `rights_basis`. Each file also lists its held-back works with their reasons.
+- [`deaths.json`](deaths.json) (CC0) gives death years from Wikidata (pinned by QID and entity revision) and Library of Congress name authorities (pinned by URI).
+- [`anon_evidence.json`](anon_evidence.json) (CC0) logs, for each translation that had no named translator, the identity search and the ≤ 1870 printing check, with the reviewed decision.
 
-**Rights rule.** The print edition is dated 1930 or earlier (for a translation, the translation's own edition), and every named author, translator, editor and reviser died in 1955 or earlier. CCEL's own rights field is not evidence. A work stays out if any of these holds:
-- it is a translation with no named translator, or one whose death year is unproven;
-- its title page names an editor or reviser whose death year is unproven;
-- it is an anthology whose contributors are not all proven;
-- its front matter shows a year or a copyright after 1930;
-- its text cites a modern copyrighted Bible version.
+**Rights.** CCEL's own rights field is never evidence. Each work clears on one of three bases:
+- `author-death`: the print edition is dated 1930 or earlier, and every named author, translator, editor and reviser died in 1955 or earlier;
+- `anonymous-70-from-publication`: a translation published anonymously, by 1930 and more than 70 years ago, after a logged identity search;
+- `presumed-dead-printed-<=1870`: the earliest dated printing we hold of that text or translation is 1870 or earlier (the printing is pinned: our own source, or an Internet Archive printing whose text matches ours).
 
-Producer: `tools/ccel-pd` in the andcross books repository. Licence: public domain texts; the andcross normalisation, pins and table are CC0-1.0. Please support CCEL: <https://ccel.org/donate>.
+A contributor identified with a death year after 1955 blocks on any basis. Works stay out if their front matter shows a later year or copyright, if their text cites a modern copyrighted Bible version, or if they are anthologies whose contributors are not all proven.
+
+Producer: `tools/ccel-pd` in the andcross books repository. Licence: public-domain texts; the andcross normalisation, pins, table and evidence are CC0-1.0. Please support CCEL: <https://ccel.org/donate>.
