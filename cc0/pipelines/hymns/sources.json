@@ -37,7 +37,8 @@
    "book_prefix": true,
    "tier": "quote",
    "default_authors": null,
-   "numbering": "by-book"
+   "numbering": "by-book",
+   "pron": true
   },
   {
    "slug": "watts-psalms-1719",

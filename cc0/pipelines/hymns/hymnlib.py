@@ -358,3 +358,65 @@ def osis_from_attr(raw: Optional[str]) -> List[str]:
 
 __all__ = ["BOOK_TO_OSIS", "Scripture", "clean", "first_line_key", "house", "meter", "number_spoken", "osis_from_attr",
            "roman", "slug", "strip_line_end", "to_roman", "words"]
+
+
+# --------------------------------------------------------------------------------------------- pronunciation (§22.3 pron)
+
+_PRON: Optional[Tuple[Dict[str, Tuple[str, str]], Dict[str, str]]] = None
+_WORD = re.compile(r"[’'A-Za-zÀ-ÿ]+(?:[’'][A-Za-z]+)*[’']?|[’'][A-Za-z]+")
+
+
+def load_pron(path: Optional[str] = None) -> Tuple[Dict[str, Tuple[str, str]], Dict[str, str]]:
+    """The house lexicon (tools/hymns/pronunciations.tsv): {form: (ipa, spoken)} and the rules {"*'d": template, …}."""
+    global _PRON
+    if _PRON is None or path:
+        forms: Dict[str, Tuple[str, str]] = {}
+        rules: Dict[str, str] = {}
+        with open(path or os.path.join(HERE, "pronunciations.tsv"), encoding="utf-8") as f:
+            for line in f:
+                if line.startswith("#") or line.startswith("form\t") or not line.strip():
+                    continue
+                form, ipa, spoken, _note = (line.rstrip("\n").split("\t") + ["", "", ""])[:4]
+                if form.startswith("*"):
+                    rules[form] = spoken
+                else:
+                    forms[form] = (ipa, spoken)
+        _PRON = (forms, rules)
+    return _PRON
+
+
+def _u16(s: str) -> int:
+    return len(s.encode("utf-16-le")) // 2
+
+
+def pron_spans(text: str) -> List[Dict[str, object]]:
+    """Hints for the archaic forms in one line: [{at, len, ipa?, spoken?}] in UTF-16 offsets into `text`."""
+    forms, rules = load_pron()
+    out: List[Dict[str, object]] = []
+    for m in _WORD.finditer(text):
+        w = m.group().replace("’", "'")
+        key = w.lower()
+        hit: Optional[Tuple[str, str]] = forms.get(key)
+        start, word = m.start(), w
+        if hit is None and key.startswith("'") and key[1:] in forms:      # an opening quote before a listed form
+            hit, start, word = forms[key[1:]], m.start() + 1, w[1:]
+        if hit is None and key.endswith("'") and key[:-1] in forms and not key[:-1].endswith("'"):
+            hit, word = forms[key[:-1]], w[:-1]
+        if hit is None and "th'" == key[:3] and len(key) > 3:          # th'eternal
+            hit, word = forms["th'"], w[:3]
+        if hit is None and re.fullmatch(r"[a-z]+'d", key) and "*'d" in rules:
+            stem = word[:-2]
+            spoken = rules["*'d"].replace("{stem}", stem[:-1] + "i" if re.search(r"[^aeiou]y$", stem) else stem)
+            hit = ("", spoken)
+        if hit is None and re.fullmatch(r"[a-z]+èd", key) and "*èd" in rules:
+            hit = ("", rules["*èd"].replace("{stem}", word[:-2]))
+        if hit is None:
+            continue
+        ipa, spoken = hit
+        span: Dict[str, object] = {"at": _u16(text[:start]), "len": _u16(word)}
+        if ipa:
+            span["ipa"] = ipa
+        if spoken:
+            span["spoken"] = spoken
+        out.append(span)
+    return out

@@ -141,13 +141,32 @@ class Build(unittest.TestCase):
             ],
         }
         self.out = os.path.join(d, "out")
+        self._corr = hymns.CORRECTIONS
+        hymns.CORRECTIONS = os.path.join(d, "corrections")      # the fixture has none of the real ledgers
+        os.makedirs(hymns.CORRECTIONS)
         self.summary = hymns.build(self.sources, self.src, self.out, None, 1, None)
         with open(os.path.join(self.out, "hymns.points.jsonl"), encoding="utf-8") as f:
             self.points = [json.loads(l) for l in f]
         self.by = {p["id"]: p["payload"] for p in self.points}
 
     def tearDown(self):
+        hymns.CORRECTIONS = self._corr
         self.tmp.cleanup()
+
+    def test_corrections_ledger(self):
+        op = {"hymn": "hymn:olney-1779:I.41", "op": "retitle", "field": "title", "kind": "source", "note": "1779 heading",
+              "before": "Faith's Review and Expectation", "after": "Faith's review and expectation", "aka": ["Amazing Grace"]}
+        write(os.path.join(hymns.CORRECTIONS, "olney-1779.corrections.jsonl"), json.dumps(op) + "\n")
+        hymns.build(self.sources, self.src, self.out, None, 1, None)
+        with open(os.path.join(self.out, "hymns.points.jsonl"), encoding="utf-8") as f:
+            by = {p["id"]: p["payload"] for p in map(json.loads, f)}
+        h = by["hymn:olney-1779:I.41"]
+        self.assertEqual((h["title"], h["aka"]), ("Faith's review and expectation", ["Amazing Grace"]))
+        self.assertEqual(h["changes"][0]["before"], "Faith's Review and Expectation")
+        op["before"] = "Something else"
+        write(os.path.join(hymns.CORRECTIONS, "olney-1779.corrections.jsonl"), json.dumps(op) + "\n")
+        with self.assertRaises(hymns.HymnError):                 # a stale op fails loudly
+            hymns.build(self.sources, self.src, self.out, None, 1, None)
 
     def test_ids_sorted_unique_and_routed(self):
         ids = [p["id"] for p in self.points]
@@ -276,6 +295,25 @@ class Batch2(unittest.TestCase):
         self.assertEqual(a["text_id"], "hymntext:come-thou-fount")   # released id kept though an earlier text now shares the line
         self.assertNotEqual(b["text_id"], a["text_id"])
         self.assertEqual(len({t["id"] for t in texts}), 2)
+
+
+class Pron(unittest.TestCase):
+    def test_pilot_forms(self):
+        from hymnlib import pron_spans
+        line = "That sav\u2019d a wretch like me! \u2019Twas grace, o\u2019er all, so blest; he cry\u2019d"
+        got = {line[s["at"]:s["at"] + s["len"]]: s for s in pron_spans(line)}
+        self.assertEqual(got["sav\u2019d"]["spoken"], "saved")
+        self.assertEqual(got["\u2019Twas"]["ipa"], "twʌz")
+        self.assertEqual(got["o\u2019er"]["spoken"], "ore")
+        self.assertEqual(got["blest"]["ipa"], "blɛst")
+        self.assertEqual(got["cry\u2019d"]["spoken"], "cried")
+        self.assertNotIn("wretch", got)
+
+    def test_utf16_offsets(self):
+        from hymnlib import pron_spans
+        line = "\U0001d11e e\u2019en"            # a symbol outside the BMP counts two UTF-16 units
+        s = pron_spans(line)[0]
+        self.assertEqual((s["at"], s["len"]), (3, 4))
 
 
 class SourcesFile(unittest.TestCase):

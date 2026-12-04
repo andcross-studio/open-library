@@ -43,6 +43,7 @@ spoken forms and tiers.
 |---|---|---|---|
 | [`hymnals-batch1-r20261203T222748Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch1-r20261203T222748Z) | 37 | `open-library-hymnals-batch1-r20261203T222748Z-reference-cc0-pd.tar.gz` | `fea1ae04f8df45a5b1006cf079dd670961997ab62fd439b4a1bf4f427ca47001` |
 | [`hymnals-batch2-r20261204T020454Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch2-r20261204T020454Z) | 14 new, 7 corrected | `open-library-hymnals-batch2-r20261204T020454Z-reference-cc0-pd.tar.gz` | `a684630835aed1fab131df30eb710c570793ba08d7554003de263c231602bd7c` |
+| [`hymnals-olney-fix-r20261204T030735Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-olney-fix-r20261204T030735Z) | Olney 1779 v2 | `open-library-hymnals-olney-fix-r20261204T030735Z-reference-cc0-pd.tar.gz` | `ba0a43462e30ec1bcea2f0c2eebc543a43e8188f14aadcc07511d609b85f4d7e` |
 
 Each archive holds one JSONL file per hymnal, plus `hymntexts:index` and `crossrefs:hymns` (cumulative).
 
@@ -51,3 +52,8 @@ Each archive holds one JSONL file per hymnal, plus `hymntexts:index` and `crossr
 - the Evangelical Lutheran Hymn-Book: Gutenberg's copy carries a 1927 alteration, so its printing year must be confirmed.
 
 Their pins stay in `sources.json`, but their records are not in these releases, nor in the index or the verse lookup.
+
+## Corrections and pronunciation
+
+- **Corrections:** `corrections/<hymnal>.corrections.jsonl` (CC0) holds our corrections, applied with exact matching; the source's original is kept in each record's `changes[]`. Olney's five corrected headings are checked against the 1779 first edition, whose three tables of contents are transcribed in `evidence/olney-1779-tables.tsv`.
+- **Pronunciation:** `pronunciations.tsv` (CC0) is the house lexicon behind `lines[].pron`, the hints for archaic forms (`{at, len, ipa?, spoken?}` in UTF-16 offsets).

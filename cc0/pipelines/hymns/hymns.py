@@ -25,10 +25,11 @@ from typing import Dict, List, Optional, Tuple
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-from hymnlib import Scripture, clean, first_line_key, meter, number_spoken, slug, strip_line_end  # noqa: E402
+from hymnlib import Scripture, clean, first_line_key, meter, number_spoken, pron_spans, slug, strip_line_end  # noqa: E402
 from hymn_parsers import SourceError, ccel_numbers, parse_ccel, parse_pg_html, parse_tcp_psalter  # noqa: E402
 
 SOURCES = os.path.join(HERE, "sources.json")
+CORRECTIONS = os.path.join(HERE, "corrections")
 FORMAT = "andcross-hymns/1"
 USER_AGENT = "andcross-content-producer/1 (public-domain hymnal ingest)"
 RIGHTS_YEAR_LIMIT = 1930
@@ -255,6 +256,14 @@ def build_hymnal(h: Dict, src_path: str, scripture: Scripture, licenses: Dict[st
         })
     if not hymns:
         raise HymnError("%s: no hymns parsed" % slug_)
+    apply_corrections(slug_, hymns)
+    if h.get("pron"):            # the pronunciation pilot (§22.3 lines[].pron), hymnal by hymnal
+        for x in hymns:
+            for st in x["stanzas"]:
+                for line in st["lines"]:
+                    spans = pron_spans(line["text"])
+                    if spans:
+                        line["pron"] = spans
     sections = _section_list([{"number": x["number"], "section": x["section_title"]} for x in hymns])
     for x in hymns:
         title = x.pop("section_title")
@@ -283,6 +292,36 @@ def build_hymnal(h: Dict, src_path: str, scripture: Scripture, licenses: Dict[st
                   "year": h["year"], "shelf": "hymnals"},
     }
     return header, hymns
+
+
+def apply_corrections(slug_: str, hymns: List[Dict], corrections_dir: Optional[str] = None) -> int:
+    """Apply tools/hymns/corrections/<slug>.corrections.jsonl (CC0): each op names a printing and a field, with the
+    exact text it replaces. The corrected value is the record's; the original and the change are kept beside it in
+    `changes[]` (§22.3). A `before` that no longer matches fails the build (zero silent misses)."""
+    path = os.path.join(corrections_dir or CORRECTIONS, slug_ + ".corrections.jsonl")
+    if not os.path.exists(path):
+        return 0
+    by_id = {x["id"]: x for x in hymns}
+    n = 0
+    with open(path, encoding="utf-8") as f:
+        for line_no, line in enumerate(f, 1):
+            if not line.strip():
+                continue
+            op = json.loads(line)
+            x = by_id.get(op["hymn"])
+            if x is None:
+                raise HymnError("%s:%d: no printing %s" % (path, line_no, op["hymn"]))
+            if op["op"] != "retitle" or op["field"] != "title":
+                raise HymnError("%s:%d: unknown op %s/%s" % (path, line_no, op["op"], op["field"]))
+            if x["title"] != op["before"]:
+                raise HymnError("%s:%d: %s title is %r, the op expects %r" % (path, line_no, op["hymn"], x["title"], op["before"]))
+            x["title"] = op["after"]
+            if op.get("aka"):
+                x["aka"] = sorted(set(x.get("aka", [])) | set(op["aka"]))
+            x.setdefault("changes", []).append({"field": "title", "before": op["before"], "after": op["after"],
+                                                "kind": op["kind"], "note": op["note"]})
+            n += 1
+    return n
 
 
 def _seq_of(hymns: List[Dict], number: str) -> int:
