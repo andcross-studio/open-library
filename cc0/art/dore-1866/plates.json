@@ -17677,24 +17677,28 @@
     ],
     "mesh": {
      "top": [
-      8.65921e-07,
-      -0.002190252956,
-      1.080293440021
+      -1.676e-09,
+      7.387942e-06,
+      -0.009782416574,
+      3.419391284102
      ],
      "bottom": [
-      5.72497e-07,
-      -0.000984677609,
-      -0.54135270949
+      1.48e-10,
+      -6.7227e-08,
+      -2.3495879e-05,
+      -0.986496362506
      ],
      "left": [
-      1.130138e-06,
-      -0.00355383801,
-      2.128250412739
+      -9.22e-10,
+      5.177328e-06,
+      -0.008507012814,
+      3.758433442689
      ],
      "right": [
-      -3.57774e-07,
-      0.001234543215,
-      -1.706994345947
+      -1.22e-10,
+      4.57965e-07,
+      8.5394651e-05,
+      -1.529393753227
      ]
     },
     "mesh_grid": 24,
@@ -17743,84 +17747,144 @@
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.002,
-       "gap_end_to_end_px": 0.08,
+       "angle_deg": -0.005,
+       "gap_end_to_end_px": 0.18,
        "gap_spread_px": 1.0,
        "gap_px": 9.0,
-       "measured": 0.67
+       "measured": 0.87
       },
       "bottom": {
-       "angle_deg": -0.01,
-       "gap_end_to_end_px": 0.36,
+       "angle_deg": -0.008,
+       "gap_end_to_end_px": 0.29,
        "gap_spread_px": 2.0,
        "gap_px": 8.0,
-       "measured": 0.9
+       "measured": 0.98
       },
       "left": {
-       "angle_deg": 0.022,
-       "gap_end_to_end_px": 1.02,
-       "gap_spread_px": 2.0,
+       "angle_deg": 0.016,
+       "gap_end_to_end_px": 0.73,
+       "gap_spread_px": 1.0,
        "gap_px": 9.0,
-       "measured": 0.8
+       "measured": 0.77
       },
       "right": {
        "angle_deg": -0.002,
-       "gap_end_to_end_px": 0.11,
+       "gap_end_to_end_px": 0.09,
        "gap_spread_px": 1.0,
        "gap_px": 9.0,
-       "measured": 0.59
+       "measured": 0.66
       }
      },
      "residue": {
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.022,
-        "ink_d": -0.009,
-        "flat_d": 2.0,
+        "paper_d": 0.03,
+        "ink_d": -0.011,
+        "flat_d": 5.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": -0.037,
-        "ink_d": 0.021,
-        "flat_d": 22.0,
+        "paper_d": -0.045,
+        "ink_d": 0.026,
+        "flat_d": 20.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": -0.052,
-        "ink_d": 0.038,
-        "flat_d": 41.0,
+        "paper_d": -0.061,
+        "ink_d": 0.053,
+        "flat_d": 39.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": 0.034,
-        "ink_d": 0.02,
-        "flat_d": 8.0,
+        "paper_d": 0.023,
+        "ink_d": 0.014,
+        "flat_d": 7.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 255,
-     "pass": false,
-     "fail": [
-      "edge-left"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.02,
+        "ink_d": -0.014,
+        "flat_d": 4.0,
+        "flat": false,
+        "chroma_d": -11.0,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.043,
+        "ink_d": 0.029,
+        "flat_d": 20.0,
+        "flat": false,
+        "chroma_d": -15.9,
+        "pass": true
+       },
+       "left": {
+        "paper_d": -0.056,
+        "ink_d": 0.055,
+        "flat_d": 38.0,
+        "flat": false,
+        "chroma_d": -28.0,
+        "pass": true
+       },
+       "right": {
+        "paper_d": 0.027,
+        "ink_d": 0.015,
+        "flat_d": 7.0,
+        "flat": false,
+        "chroma_d": -16.6,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "7ae6e975339169b5802339790057f197bfe70df1eeb4a915446a3a94110a3c36",
+    "processed_sha256": "17ed2a013c5a7045f84b631ab4358fc77a26380a8e9975f7c1d0e980ea982fab"
    },
    "files": {
     "original": {
      "path": "originals/dore-061.jpg",
      "sha256": "a51459e883e2ae4fad3bfc1c985b20980df4df38e605fd85f5ba2981333625ff",
      "bytes": 6942993
+    },
+    "processed": {
+     "path": "processed/dore-061.png",
+     "sha256": "17ed2a013c5a7045f84b631ab4358fc77a26380a8e9975f7c1d0e980ea982fab",
+     "bytes": 5654172
+    },
+    "colourized": {
+     "path": "colourized/dore-061.png",
+     "sha256": "19fac931b4d0e1cb418703e251fba745a94d17268c6b156a8dc78d030cf2fe62",
+     "bytes": 16326564
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-061.jpg",
+     "sha256": "3f1441e8af5bb4767d64ab949e72d2e68dfc54b52027fdac5b426b7a1b3aaacc",
+     "bytes": 96263
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-061-colour.jpg",
+     "sha256": "a36b699f750368ef85096b26d804f358f7bacd26d8ce4583f0b318fec42cec70",
+     "bytes": 104580
     }
    },
    "thumbnail": "thumbnails/dore-061.jpg"
@@ -19692,24 +19756,28 @@
     ],
     "mesh": {
      "top": [
-      -1.831574e-06,
-      0.003462693855,
-      -1.367060390654
+      -3.8e-10,
+      1.130364e-06,
+      -0.002363845787,
+      0.381285808425
      ],
      "bottom": [
-      1.764822e-06,
-      -0.003846649873,
-      0.461809060768
+      -2.25e-10,
+      1.975128e-06,
+      -0.003242553156,
+      -0.03205673805
      ],
      "left": [
-      5.80792e-07,
-      -0.001667868709,
-      0.883820310997
+      -4.568e-09,
+      2.0232149e-05,
+      -0.025104276189,
+      7.610665680542
      ],
      "right": [
-      3.0497e-08,
-      -5.017173e-06,
-      -1.000492669344
+      4.9e-11,
+      -1.96531e-07,
+      0.000217496363,
+      -1.031339554968
      ]
     },
     "mesh_grid": 24,
@@ -19758,29 +19826,29 @@
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.041,
-       "gap_end_to_end_px": 1.49,
-       "gap_spread_px": 3.0,
-       "gap_px": 8.0,
-       "measured": 0.74
-      },
-      "bottom": {
-       "angle_deg": -0.012,
-       "gap_end_to_end_px": 0.43,
+       "angle_deg": 0.002,
+       "gap_end_to_end_px": 0.09,
        "gap_spread_px": 1.0,
        "gap_px": 9.0,
        "measured": 0.66
       },
-      "left": {
-       "angle_deg": 0.001,
-       "gap_end_to_end_px": 0.05,
-       "gap_spread_px": 6.0,
+      "bottom": {
+       "angle_deg": -0.021,
+       "gap_end_to_end_px": 0.75,
+       "gap_spread_px": 1.0,
        "gap_px": 9.0,
-       "measured": 0.95
+       "measured": 0.65
+      },
+      "left": {
+       "angle_deg": -0.01,
+       "gap_end_to_end_px": 0.45,
+       "gap_spread_px": 2.0,
+       "gap_px": 8.0,
+       "measured": 0.81
       },
       "right": {
-       "angle_deg": 0.002,
-       "gap_end_to_end_px": 0.11,
+       "angle_deg": 0.001,
+       "gap_end_to_end_px": 0.05,
        "gap_spread_px": 0.0,
        "gap_px": 9.0,
        "measured": 0.91
@@ -19790,29 +19858,29 @@
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": 0.028,
-        "ink_d": -0.027,
-        "flat_d": 10.0,
+        "paper_d": 0.099,
+        "ink_d": -0.072,
+        "flat_d": 29.5,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": 0.122,
-        "ink_d": -0.068,
+        "paper_d": 0.11,
+        "ink_d": -0.053,
         "flat_d": 68.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": 0.167,
-        "ink_d": -0.005,
-        "flat_d": 74.0,
+        "paper_d": 0.185,
+        "ink_d": 0.019,
+        "flat_d": 71.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": -0.033,
-        "ink_d": 0.006,
+        "paper_d": -0.034,
+        "ink_d": 0.0,
         "flat_d": 8.0,
         "flat": false,
         "pass": true
@@ -19820,22 +19888,82 @@
       }
      },
      "paper": 254,
-     "pass": false,
-     "fail": [
-      "edge-top"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": 0.092,
+        "ink_d": -0.07,
+        "flat_d": 30.0,
+        "flat": false,
+        "chroma_d": -6.9,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": 0.064,
+        "ink_d": -0.05,
+        "flat_d": 67.0,
+        "flat": false,
+        "chroma_d": -2.8,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.172,
+        "ink_d": 0.018,
+        "flat_d": 71.0,
+        "flat": false,
+        "chroma_d": -24.8,
+        "pass": true
+       },
+       "right": {
+        "paper_d": -0.033,
+        "ink_d": 0.005,
+        "flat_d": 8.0,
+        "flat": false,
+        "chroma_d": -14.7,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "710a6d0c830bc77bdbb3da4f23d6d8f45fdc07505c5ed771c261b5539c290552",
+    "processed_sha256": "9d9f82596d551d8db2bdeebf5332745cdaa6da3b044a7719be6a6d5df999a070"
    },
    "files": {
     "original": {
      "path": "originals/dore-068.jpg",
      "sha256": "e9a070e91326dd8fd23d3d5a7663d41d9326e1a3350d4d305ed39d2d4c1716a8",
      "bytes": 6878644
+    },
+    "processed": {
+     "path": "processed/dore-068.png",
+     "sha256": "9d9f82596d551d8db2bdeebf5332745cdaa6da3b044a7719be6a6d5df999a070",
+     "bytes": 5915835
+    },
+    "colourized": {
+     "path": "colourized/dore-068.png",
+     "sha256": "978496592edb22d72e1331c5a309a6f3413ffa78bf0e70b34f2242226e13efda",
+     "bytes": 17357701
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-068.jpg",
+     "sha256": "386885cae144d125c74419d27ae4ebd1178c762a07025024ee986affe450f7c5",
+     "bytes": 105065
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-068-colour.jpg",
+     "sha256": "85826b4d09c96bf0ec2d407c321fc479ab6468148f8117ce9a117c6a01de5b1e",
+     "bytes": 115246
     }
    },
    "thumbnail": "thumbnails/dore-068.jpg"
@@ -36993,29 +37121,48 @@
      3450,
      4676
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       650.77,
+       1176.03
+      ],
+      [
+       3454.86,
+       1128.29
+      ],
+      [
+       3455.74,
+       4688.86
+      ],
+      [
+       656.64,
+       4647.7
+      ]
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      652.823,
-      1248.886
+      650.717,
+      1176.503
      ],
      [
-      3450.71,
-      1491.139
+      3455.738,
+      1127.807
      ],
      [
-      3449.655,
-      4677.634
+      3456.805,
+      4687.084
      ],
      [
-      667.285,
-      4637.791
+      656.999,
+      4647.503
      ]
     ],
     "wh": [
-     2796,
-     3288
+     2803,
+     3515
     ],
     "mesh": null,
     "mesh_grid": 24,
@@ -37025,10 +37172,10 @@
      201
     ],
     "size": [
-     2772,
-     3264
+     2779,
+     3491
     ],
-    "aspect": 0.8493,
+    "aspect": 0.796,
     "checks": {
      "angles_before": {
       "top": 4.949,
@@ -37038,33 +37185,45 @@
      },
      "refine_angles": [
       {
-       "top": null,
-       "bottom": -0.017,
-       "left": -0.129,
-       "right": 0.001
+       "top": -0.019,
+       "bottom": 0.032,
+       "left": 0.007,
+       "right": -0.003
+      },
+      {
+       "top": -0.0,
+       "bottom": -0.002,
+       "left": 0.001,
+       "right": -0.001
       }
      ],
      "edges": {
-      "top": null,
-      "bottom": {
-       "angle_deg": -0.017,
-       "gap_end_to_end_px": 0.74,
-       "gap_spread_px": 5.0,
-       "gap_px": 6.0,
-       "measured": 0.99
-      },
-      "left": {
-       "angle_deg": -0.129,
-       "gap_end_to_end_px": 6.73,
-       "gap_spread_px": 8.0,
-       "gap_px": 10.0,
+      "top": {
+       "angle_deg": -0.0,
+       "gap_end_to_end_px": 0.01,
+       "gap_spread_px": 6.0,
+       "gap_px": 17.0,
        "measured": 1.0
       },
-      "right": {
+      "bottom": {
+       "angle_deg": -0.002,
+       "gap_end_to_end_px": 0.07,
+       "gap_spread_px": 4.0,
+       "gap_px": 16.0,
+       "measured": 0.96
+      },
+      "left": {
        "angle_deg": 0.001,
        "gap_end_to_end_px": 0.04,
-       "gap_spread_px": 9.0,
-       "gap_px": 9.0,
+       "gap_spread_px": 6.0,
+       "gap_px": 17.0,
+       "measured": 0.99
+      },
+      "right": {
+       "angle_deg": -0.001,
+       "gap_end_to_end_px": 0.04,
+       "gap_spread_px": 10.0,
+       "gap_px": 15.0,
        "measured": 1.0
       }
      },
@@ -37072,53 +37231,112 @@
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.016,
-        "ink_d": -0.001,
-        "flat_d": 5.0,
+        "paper_d": -0.024,
+        "ink_d": -0.002,
+        "flat_d": 6.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
         "paper_d": -0.0,
-        "ink_d": -0.151,
-        "flat_d": 9.0,
+        "ink_d": -0.063,
+        "flat_d": 6.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": -0.006,
-        "ink_d": -0.02,
-        "flat_d": 1.0,
+        "paper_d": -0.003,
+        "ink_d": -0.045,
+        "flat_d": 0.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": -0.004,
-        "ink_d": -0.135,
-        "flat_d": 18.0,
+        "paper_d": 0.007,
+        "ink_d": -0.164,
+        "flat_d": 19.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 234,
-     "pass": false,
-     "fail": [
-      "edge-top",
-      "edge-left"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.044,
+        "ink_d": -0.002,
+        "flat_d": 6.0,
+        "flat": false,
+        "chroma_d": -15.2,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.0,
+        "ink_d": -0.056,
+        "flat_d": 5.0,
+        "flat": false,
+        "chroma_d": -15.2,
+        "pass": true
+       },
+       "left": {
+        "paper_d": -0.003,
+        "ink_d": -0.049,
+        "flat_d": 1.0,
+        "flat": false,
+        "chroma_d": -14.2,
+        "pass": true
+       },
+       "right": {
+        "paper_d": 0.005,
+        "ink_d": -0.16,
+        "flat_d": 18.0,
+        "flat": false,
+        "chroma_d": -15.5,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "c11dfcd247ccef46868fc7fe1917d261d76b43f32c6e518ca3144d18b5820cb9",
+    "processed_sha256": "657e21d7914222a6c4063c5da6c35db3f96d8fb9c1af42e784bc268405d89fce"
    },
    "files": {
     "original": {
      "path": "originals/dore-128.jp2",
      "sha256": "9fbd485c50206fc3d74144efeaaf5620e2fcb1ab46c9012e70126fa8aef2a0ce",
      "bytes": 927863
+    },
+    "processed": {
+     "path": "processed/dore-128.png",
+     "sha256": "657e21d7914222a6c4063c5da6c35db3f96d8fb9c1af42e784bc268405d89fce",
+     "bytes": 4729692
+    },
+    "colourized": {
+     "path": "colourized/dore-128.png",
+     "sha256": "ea6fb91875e8dce11a27eba9c620eb0f85f4cdaf56777be218e83fb1c97c26ad",
+     "bytes": 14060839
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-128.jpg",
+     "sha256": "8b48407126bb55f0c3e4abc7eec439c41ed6dbb186072f2eef999e3cb28fd145",
+     "bytes": 86712
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-128-colour.jpg",
+     "sha256": "fd0f3b9a4f3edc4530f374261651d239c84d904ee38464f9730a5d7635aa0e72",
+     "bytes": 97775
     }
    },
    "thumbnail": "thumbnails/dore-128.jpg"
@@ -41590,24 +41808,28 @@
     ],
     "mesh": {
      "top": [
-      3.599851e-06,
-      -0.008067861608,
-      3.052527214073
+      8.62e-10,
+      -3.091106e-06,
+      0.002114501021,
+      0.665904484319
      ],
      "bottom": [
-      3.703705e-06,
-      -0.008789312112,
-      2.628386150023
+      5.11e-10,
+      1.264322e-06,
+      -0.004998829397,
+      1.122273893727
      ],
      "left": [
-      2.475171e-06,
-      -0.007094047481,
-      3.67707850628
+      -3.7e-11,
+      2.354975e-06,
+      -0.006500715506,
+      3.43716387264
      ],
      "right": [
-      -9.786e-09,
-      2.276784e-06,
-      -0.915070456427
+      -0.0,
+      1.983e-09,
+      -1.1902174e-05,
+      -0.972867615761
      ]
     },
     "mesh_grid": 24,
@@ -41656,28 +41878,28 @@
      ],
      "edges": {
       "top": {
-       "angle_deg": 0.029,
-       "gap_end_to_end_px": 1.06,
-       "gap_spread_px": 5.0,
-       "gap_px": 9.0,
-       "measured": 0.9
-      },
-      "bottom": {
-       "angle_deg": -0.005,
-       "gap_end_to_end_px": 0.18,
+       "angle_deg": -0.013,
+       "gap_end_to_end_px": 0.49,
        "gap_spread_px": 1.0,
        "gap_px": 9.0,
-       "measured": 0.81
+       "measured": 0.53
+      },
+      "bottom": {
+       "angle_deg": -0.002,
+       "gap_end_to_end_px": 0.07,
+       "gap_spread_px": 1.0,
+       "gap_px": 9.0,
+       "measured": 0.71
       },
       "left": {
-       "angle_deg": -0.0,
-       "gap_end_to_end_px": 0.0,
+       "angle_deg": 0.002,
+       "gap_end_to_end_px": 0.11,
        "gap_spread_px": 2.0,
        "gap_px": 9.0,
        "measured": 0.77
       },
       "right": {
-       "angle_deg": 0.0,
+       "angle_deg": -0.0,
        "gap_end_to_end_px": 0.01,
        "gap_spread_px": 0.0,
        "gap_px": 9.0,
@@ -41688,52 +41910,112 @@
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.004,
-        "ink_d": 0.009,
-        "flat_d": 1.0,
+        "paper_d": 0.039,
+        "ink_d": 0.011,
+        "flat_d": 15.5,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": 0.079,
-        "ink_d": -0.123,
-        "flat_d": 83.0,
+        "paper_d": 0.086,
+        "ink_d": -0.071,
+        "flat_d": 76.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": 0.006,
-        "ink_d": 0.014,
-        "flat_d": 6.0,
+        "paper_d": 0.009,
+        "ink_d": 0.017,
+        "flat_d": 5.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": -0.049,
-        "ink_d": 0.001,
-        "flat_d": 10.0,
+        "paper_d": -0.051,
+        "ink_d": -0.005,
+        "flat_d": 9.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 255,
-     "pass": false,
-     "fail": [
-      "edge-top"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": 0.037,
+        "ink_d": 0.012,
+        "flat_d": 15.0,
+        "flat": false,
+        "chroma_d": -14.8,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": 0.081,
+        "ink_d": -0.068,
+        "flat_d": 75.0,
+        "flat": false,
+        "chroma_d": -11.1,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.008,
+        "ink_d": 0.018,
+        "flat_d": 5.0,
+        "flat": false,
+        "chroma_d": -9.1,
+        "pass": true
+       },
+       "right": {
+        "paper_d": -0.058,
+        "ink_d": -0.005,
+        "flat_d": 9.0,
+        "flat": false,
+        "chroma_d": -5.9,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "e6b106b1a4ed213efc41dd4de39407ec98ae395654129256630a8d227caf6bc9",
+    "processed_sha256": "1853afa45a0e04ff6146f36db62278fcc4787b55fa25946b88839956f05095dd"
    },
    "files": {
     "original": {
      "path": "originals/dore-144.jpg",
      "sha256": "3a552bf95b109c2cd710e687ab74c92b28acfec44f366e3c1634fe4d97ccb3c2",
      "bytes": 6862637
+    },
+    "processed": {
+     "path": "processed/dore-144.png",
+     "sha256": "1853afa45a0e04ff6146f36db62278fcc4787b55fa25946b88839956f05095dd",
+     "bytes": 4324005
+    },
+    "colourized": {
+     "path": "colourized/dore-144.png",
+     "sha256": "fb0b4c8828bf458a6648df13a10b522a01d2e538d643b1e42c684e1fb258ed74",
+     "bytes": 13054009
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-144.jpg",
+     "sha256": "b89610a772acc943a5fec48bdc0ea5e2aeeafe817c9ae4017b1c76ec9b75e1af",
+     "bytes": 91631
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-144-colour.jpg",
+     "sha256": "b8dc60f3593456bd2fdf85f046e66f330106da3b3cbfea92e224625c34e8b4d6",
+     "bytes": 96792
     }
    },
    "thumbnail": "thumbnails/dore-144.jpg"
@@ -52606,63 +52888,66 @@
      3371,
      4679
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       540.32,
+       1100.02
+      ],
+      [
+       3371.0,
+       1108.93
+      ],
+      [
+       3371.0,
+       4673.68
+      ],
+      [
+       538.1,
+       4677.86
+      ]
+     ],
+     "mesh_sides": [
+      "bottom",
+      "left",
+      "right"
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      543.58,
-      1039.951
+      541.006,
+      1099.891
      ],
      [
-      3372.766,
-      1381.391
+      3370.001,
+      1108.671
      ],
      [
-      3364.141,
-      4670.635
+      3370.004,
+      4673.987
      ],
      [
-      535.86,
-      4682.393
+      536.996,
+      4675.056
      ]
     ],
     "wh": [
-     2839,
-     3466
+     2831,
+     3570
     ],
-    "mesh": {
-     "top": [
-      3.6336516e-05,
-      -0.146626488484,
-      72.040683292268
-     ],
-     "bottom": [
-      2.59785e-06,
-      -0.008781894823,
-      4.919209602778
-     ],
-     "left": [
-      3.052684e-06,
-      -0.010118050814,
-      5.251912779694
-     ],
-     "right": [
-      2.766264e-06,
-      -0.009774082349,
-      5.406361749003
-     ]
-    },
+    "mesh": null,
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
      23,
-     234
+     235
     ],
     "size": [
-     2815,
-     3442
+     2807,
+     3546
     ],
-    "aspect": 0.8178,
+    "aspect": 0.7916,
     "checks": {
      "angles_before": {
       "top": 7.796,
@@ -52672,110 +52957,158 @@
      },
      "refine_angles": [
       {
-       "top": -0.038,
-       "bottom": 0.242,
-       "left": 0.007,
-       "right": 0.115
+       "top": -0.003,
+       "bottom": -0.063,
+       "left": -0.029,
+       "right": -0.0
       },
       {
-       "top": -0.255,
-       "bottom": 0.001,
-       "left": -0.009,
-       "right": 0.002
-      },
-      {
-       "top": -0.24,
-       "bottom": -0.004,
-       "left": 0.007,
-       "right": -0.007
-      },
-      {
-       "top": -0.512,
-       "bottom": 0.002,
-       "left": -0.01,
-       "right": 0.002
+       "top": -0.001,
+       "bottom": -0.002,
+       "left": -0.003,
+       "right": -0.0
       }
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.022,
-       "gap_end_to_end_px": 0.98,
-       "gap_spread_px": 38.0,
-       "gap_px": 10.0,
-       "measured": 0.83
+       "angle_deg": -0.001,
+       "gap_end_to_end_px": 0.04,
+       "gap_spread_px": 9.0,
+       "gap_px": 15.0,
+       "measured": 1.0
       },
       "bottom": {
-       "angle_deg": 0.002,
+       "angle_deg": -0.002,
        "gap_end_to_end_px": 0.11,
-       "gap_spread_px": 2.0,
-       "gap_px": 17.0,
-       "measured": 0.81
+       "gap_spread_px": 9.0,
+       "gap_px": 16.0,
+       "measured": 1.0
       },
       "left": {
-       "angle_deg": 0.003,
-       "gap_end_to_end_px": 0.16,
-       "gap_spread_px": 3.0,
-       "gap_px": 17.0,
-       "measured": 0.88
+       "angle_deg": -0.003,
+       "gap_end_to_end_px": 0.19,
+       "gap_spread_px": 7.0,
+       "gap_px": 16.0,
+       "measured": 0.94
       },
       "right": {
-       "angle_deg": 0.029,
-       "gap_end_to_end_px": 1.58,
-       "gap_spread_px": 2.0,
-       "gap_px": 17.0,
-       "measured": 0.83
+       "angle_deg": -0.0,
+       "gap_end_to_end_px": 0.0,
+       "gap_spread_px": 0.0,
+       "gap_px": 16.0,
+       "measured": 0.8
       }
      },
      "residue": {
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.001,
-        "ink_d": -0.001,
-        "flat_d": 9.0,
+        "paper_d": 0.0,
+        "ink_d": 0.0,
+        "flat_d": 1.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": -0.014,
-        "ink_d": 0.054,
-        "flat_d": 28.0,
+        "paper_d": -0.004,
+        "ink_d": 0.102,
+        "flat_d": 22.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": -0.031,
-        "ink_d": -0.018,
-        "flat_d": 10.0,
+        "paper_d": -0.023,
+        "ink_d": -0.023,
+        "flat_d": 27.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": 0.015,
-        "ink_d": -0.004,
-        "flat_d": 2.0,
+        "paper_d": 0.009,
+        "ink_d": -0.019,
+        "flat_d": 3.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 235,
-     "pass": false,
-     "fail": [
-      "edge-right"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": 0.0,
+        "ink_d": 0.0,
+        "flat_d": 2.0,
+        "flat": false,
+        "chroma_d": -15.8,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.004,
+        "ink_d": 0.103,
+        "flat_d": 21.0,
+        "flat": false,
+        "chroma_d": -6.7,
+        "pass": true
+       },
+       "left": {
+        "paper_d": -0.021,
+        "ink_d": -0.022,
+        "flat_d": 27.0,
+        "flat": false,
+        "chroma_d": -8.9,
+        "pass": true
+       },
+       "right": {
+        "paper_d": 0.007,
+        "ink_d": -0.018,
+        "flat_d": 3.0,
+        "flat": false,
+        "chroma_d": -18.9,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "b1f2594bf74670e98242d103038f6215ef98ff9f84d8e76420305d3d51b071ad",
+    "processed_sha256": "7a680601c59542dbd25a8bef5725a12666130448cbaaea67d378c78dc57ed593"
    },
    "files": {
     "original": {
      "path": "originals/dore-182.jp2",
      "sha256": "0ffcb3c6f34a1c56e9593215df42e53979ca635eb870723d7d02d73042c916ed",
      "bytes": 1449971
+    },
+    "processed": {
+     "path": "processed/dore-182.png",
+     "sha256": "7a680601c59542dbd25a8bef5725a12666130448cbaaea67d378c78dc57ed593",
+     "bytes": 5522477
+    },
+    "colourized": {
+     "path": "colourized/dore-182.png",
+     "sha256": "e52f3e55d430451546c4810eab22827742be0a867a78c7390b840a56beb3edce",
+     "bytes": 15446030
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-182.jpg",
+     "sha256": "238850207305a602e4f4faaa14e9993984e3a0e5c55954691989c4eb896c17ce",
+     "bytes": 90172
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-182-colour.jpg",
+     "sha256": "1aa3759d128ddc6306df5a243303e9859e088a77129bc5dda844ce38aa3b4e3a",
+     "bytes": 96666
     }
    },
    "thumbnail": "thumbnails/dore-182.jpg"
@@ -52877,7 +53210,32 @@
      2806,
      3509
     ],
-    "mesh": null,
+    "mesh": {
+     "top": [
+      -2.642e-09,
+      2.485191e-05,
+      -0.051620993295,
+      22.821134840452
+     ],
+     "bottom": [
+      -2.557e-09,
+      1.8875396e-05,
+      -0.03831211178,
+      19.778341741016
+     ],
+     "left": [
+      9.97e-10,
+      -3.677506e-06,
+      0.002547329513,
+      0.170696889158
+     ],
+     "right": [
+      -8.48e-10,
+      3.184562e-06,
+      -0.001067520723,
+      -3.896423931009
+     ]
+    },
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
@@ -52924,84 +53282,144 @@
      ],
      "edges": {
       "top": {
-       "angle_deg": 0.002,
-       "gap_end_to_end_px": 0.07,
-       "gap_spread_px": 17.0,
-       "gap_px": 15.0,
-       "measured": 0.99
+       "angle_deg": 0.007,
+       "gap_end_to_end_px": 0.33,
+       "gap_spread_px": 3.0,
+       "gap_px": 17.0,
+       "measured": 0.95
       },
       "bottom": {
-       "angle_deg": -0.002,
-       "gap_end_to_end_px": 0.09,
-       "gap_spread_px": 8.0,
-       "gap_px": 15.0,
-       "measured": 0.83
+       "angle_deg": -0.012,
+       "gap_end_to_end_px": 0.54,
+       "gap_spread_px": 3.0,
+       "gap_px": 17.0,
+       "measured": 0.92
       },
       "left": {
-       "angle_deg": -0.034,
-       "gap_end_to_end_px": 1.91,
-       "gap_spread_px": 4.0,
+       "angle_deg": -0.003,
+       "gap_end_to_end_px": 0.17,
+       "gap_spread_px": 2.0,
        "gap_px": 17.0,
-       "measured": 0.81
+       "measured": 0.86
       },
       "right": {
-       "angle_deg": 0.015,
-       "gap_end_to_end_px": 0.86,
-       "gap_spread_px": 9.0,
-       "gap_px": 14.0,
-       "measured": 0.98
+       "angle_deg": -0.015,
+       "gap_end_to_end_px": 0.85,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.67
       }
      },
      "residue": {
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": 0.141,
-        "ink_d": -0.002,
-        "flat_d": 14.0,
+        "paper_d": -0.005,
+        "ink_d": 0.006,
+        "flat_d": 4.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": 0.112,
-        "ink_d": -0.029,
-        "flat_d": 21.0,
+        "paper_d": -0.005,
+        "ink_d": -0.013,
+        "flat_d": 14.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": 0.014,
-        "ink_d": 0.069,
-        "flat_d": 30.0,
+        "paper_d": -0.022,
+        "ink_d": 0.114,
+        "flat_d": 38.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": -0.0,
-        "ink_d": 0.0,
-        "flat_d": 1.0,
+        "paper_d": -0.002,
+        "ink_d": 0.002,
+        "flat_d": 4.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 234,
-     "pass": false,
-     "fail": [
-      "edge-left"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.005,
+        "ink_d": 0.006,
+        "flat_d": 5.0,
+        "flat": false,
+        "chroma_d": -12.1,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.005,
+        "ink_d": -0.013,
+        "flat_d": 15.0,
+        "flat": false,
+        "chroma_d": -9.7,
+        "pass": true
+       },
+       "left": {
+        "paper_d": -0.023,
+        "ink_d": 0.114,
+        "flat_d": 38.0,
+        "flat": false,
+        "chroma_d": -14.7,
+        "pass": true
+       },
+       "right": {
+        "paper_d": -0.002,
+        "ink_d": 0.003,
+        "flat_d": 5.0,
+        "flat": false,
+        "chroma_d": -23.1,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "e5772eff679cb22ed5f3c86184cd3a7a795dbf071c46199e23fc0e8207eccc64",
+    "processed_sha256": "50b3e34317a60ee0a34fc987fdb06f4b962e4c8fd5b7e1896e5c163b43a5c2c8"
    },
    "files": {
     "original": {
      "path": "originals/dore-183.jp2",
      "sha256": "858e83226ff12578f08d66153c28252162b774a36b2cc72d27fe5eb56c7be260",
      "bytes": 1179665
+    },
+    "processed": {
+     "path": "processed/dore-183.png",
+     "sha256": "50b3e34317a60ee0a34fc987fdb06f4b962e4c8fd5b7e1896e5c163b43a5c2c8",
+     "bytes": 5141997
+    },
+    "colourized": {
+     "path": "colourized/dore-183.png",
+     "sha256": "83bfd8ba71a9f28a3fd7be1c0f738ef731974192a9c33a139c6e64f6d4d2ac4d",
+     "bytes": 14848528
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-183.jpg",
+     "sha256": "7efde004aca423ba4c28e14d2ec0ddb6ff164606129297005839f20e0068e8e6",
+     "bytes": 81199
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-183-colour.jpg",
+     "sha256": "de78d09d6c1fac983c776f3748a68ff1ea096ff3421e42aa61ce4ab5fd6179e7",
+     "bytes": 89248
     }
    },
    "thumbnail": "thumbnails/dore-183.jpg"
@@ -56017,42 +56435,82 @@
      3237,
      4750
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       471.23,
+       1282.11
+      ],
+      [
+       3240.24,
+       1289.93
+      ],
+      [
+       3221.02,
+       4751.47
+      ],
+      [
+       445.91,
+       4741.21
+      ]
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      817.369,
-      1284.22
+      468.645,
+      1281.143
      ],
      [
-      3239.617,
-      1301.101
+      3239.559,
+      1289.955
      ],
      [
-      3213.182,
-      4744.977
+      3219.065,
+      4750.971
      ],
      [
-      395.077,
-      4730.071
+      452.839,
+      4739.945
      ]
     ],
     "wh": [
-     2620,
-     3458
+     2769,
+     3460
     ],
-    "mesh": null,
+    "mesh": {
+     "top": [
+      4.477906e-06,
+      -0.012919581875,
+      7.21222593838
+     ],
+     "bottom": [
+      8.95902e-07,
+      -0.002917586776,
+      1.063888439568
+     ],
+     "left": [
+      5.018057e-06,
+      -0.017257605786,
+      10.867023357886
+     ],
+     "right": [
+      2.412453e-06,
+      -0.007142698095,
+      2.867621398474
+     ]
+    },
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
-     14,
-     231
+     15,
+     230
     ],
     "size": [
-     2596,
-     3434
+     2745,
+     3436
     ],
-    "aspect": 0.756,
+    "aspect": 0.7989,
     "checks": {
      "angles_before": {
       "top": 0.399,
@@ -56062,89 +56520,170 @@
      },
      "refine_angles": [
       {
-       "top": -0.147,
-       "bottom": 0.076,
-       "left": null,
-       "right": -0.102
+       "top": 0.029,
+       "bottom": -0.016,
+       "left": 0.162,
+       "right": 0.076
+      },
+      {
+       "top": -0.01,
+       "bottom": -0.001,
+       "left": -0.004,
+       "right": -0.054
+      },
+      {
+       "top": -0.001,
+       "bottom": -0.001,
+       "left": 0.0,
+       "right": 0.054
+      },
+      {
+       "top": 0.002,
+       "bottom": 0.001,
+       "left": -0.001,
+       "right": -0.055
       }
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.147,
-       "gap_end_to_end_px": 6.14,
-       "gap_spread_px": 7.0,
-       "gap_px": 8.0,
+       "angle_deg": -0.006,
+       "gap_end_to_end_px": 0.25,
+       "gap_spread_px": 3.0,
+       "gap_px": 17.0,
        "measured": 0.92
       },
       "bottom": {
-       "angle_deg": 0.076,
-       "gap_end_to_end_px": 3.19,
-       "gap_spread_px": 3.0,
-       "gap_px": 10.0,
-       "measured": 0.78
+       "angle_deg": 0.016,
+       "gap_end_to_end_px": 0.71,
+       "gap_spread_px": 2.0,
+       "gap_px": 17.0,
+       "measured": 0.79
       },
-      "left": null,
+      "left": {
+       "angle_deg": -0.004,
+       "gap_end_to_end_px": 0.24,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.96
+      },
       "right": {
-       "angle_deg": -0.102,
-       "gap_end_to_end_px": 5.6,
-       "gap_spread_px": 6.0,
-       "gap_px": 13.0,
-       "measured": 0.9
+       "angle_deg": -0.0,
+       "gap_end_to_end_px": 0.02,
+       "gap_spread_px": 2.0,
+       "gap_px": 17.0,
+       "measured": 0.92
       }
      },
      "residue": {
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": 0.002,
-        "ink_d": -0.113,
-        "flat_d": 15.0,
+        "paper_d": -0.004,
+        "ink_d": -0.106,
+        "flat_d": 14.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": 0.013,
-        "ink_d": -0.02,
-        "flat_d": 7.0,
+        "paper_d": 0.071,
+        "ink_d": -0.036,
+        "flat_d": 14.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": 0.052,
-        "ink_d": -0.0,
-        "flat_d": 1.0,
+        "paper_d": 0.001,
+        "ink_d": -0.015,
+        "flat_d": 9.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": 0.0,
-        "ink_d": 0.061,
-        "flat_d": 6.0,
+        "paper_d": -0.002,
+        "ink_d": 0.007,
+        "flat_d": 4.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 233,
-     "pass": false,
-     "fail": [
-      "edge-top",
-      "edge-bottom",
-      "edge-left",
-      "edge-right"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.005,
+        "ink_d": -0.101,
+        "flat_d": 13.0,
+        "flat": false,
+        "chroma_d": -7.6,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": 0.071,
+        "ink_d": -0.034,
+        "flat_d": 14.0,
+        "flat": false,
+        "chroma_d": -13.9,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.001,
+        "ink_d": -0.015,
+        "flat_d": 10.0,
+        "flat": false,
+        "chroma_d": -17.5,
+        "pass": true
+       },
+       "right": {
+        "paper_d": -0.004,
+        "ink_d": 0.01,
+        "flat_d": 3.0,
+        "flat": false,
+        "chroma_d": -8.9,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "8996f5824f1a92e56b44139445b33060839a0a7d59ae3d8259515c8959c2720b",
+    "processed_sha256": "34c68d2a5a3565a1092c6f9502ad232560456ffce06446c3f6ea2f2923fc6856"
    },
    "files": {
     "original": {
      "path": "originals/dore-194.jp2",
      "sha256": "6ee5abc9e2f8dbd0f10de7dba3ffe1927cbfd96142c74ed1b8a7709888867dea",
      "bytes": 1408251
+    },
+    "processed": {
+     "path": "processed/dore-194.png",
+     "sha256": "34c68d2a5a3565a1092c6f9502ad232560456ffce06446c3f6ea2f2923fc6856",
+     "bytes": 5269232
+    },
+    "colourized": {
+     "path": "colourized/dore-194.png",
+     "sha256": "0c6335992705101d3928bfa5d37c926f6c8e8aafb11b184b596a019ba8392e82",
+     "bytes": 15248532
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-194.jpg",
+     "sha256": "cd001a9a125cfb537272c14d86561a437954084d0fcb3611caff311b9c5821fe",
+     "bytes": 92509
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-194-colour.jpg",
+     "sha256": "e46b7e62671f89fd871dd93eedcdd631c6ea9c93fe840906193ae18fcbde9052",
+     "bytes": 101183
     }
    },
    "thumbnail": "thumbnails/dore-194.jpg"
@@ -56508,52 +57047,50 @@
      3366,
      4687
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       566.28,
+       1153.33
+      ],
+      [
+       3370.52,
+       1160.53
+      ],
+      [
+       3359.84,
+       4682.01
+      ],
+      [
+       555.42,
+       4685.68
+      ]
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      567.149,
-      1096.996
+      566.28,
+      1153.33
      ],
      [
-      3370.008,
-      1254.735
+      3370.52,
+      1160.53
      ],
      [
-      3359.035,
-      4679.896
+      3359.84,
+      4682.01
      ],
      [
-      554.944,
-      4689.566
+      555.42,
+      4685.68
      ]
     ],
     "wh": [
-     2806,
-     3509
+     2804,
+     3527
     ],
-    "mesh": {
-     "top": [
-      7.532027e-06,
-      -0.074798041361,
-      64.928702540211
-     ],
-     "bottom": [
-      5.787183e-06,
-      -0.018461951147,
-      11.89916543189
-     ],
-     "left": [
-      1.801975e-06,
-      -0.006264994211,
-      3.674224520389
-     ],
-     "right": [
-      3.27618e-07,
-      -0.00123197524,
-      -0.19690486243
-     ]
-    },
+    "mesh": null,
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
@@ -56561,10 +57098,10 @@
      239
     ],
     "size": [
-     2782,
-     3485
+     2780,
+     3503
     ],
-    "aspect": 0.7983,
+    "aspect": 0.7936,
     "checks": {
      "angles_before": {
       "top": 4.522,
@@ -56574,56 +57111,38 @@
      },
      "refine_angles": [
       {
-       "top": -0.001,
-       "bottom": 0.098,
-       "left": -0.048,
-       "right": -0.067
-      },
-      {
-       "top": -0.078,
-       "bottom": 0.101,
-       "left": -0.021,
-       "right": 0.001
-      },
-      {
-       "top": -0.087,
-       "bottom": -0.103,
-       "left": 0.026,
-       "right": -0.001
-      },
-      {
-       "top": -1.203,
-       "bottom": 0.125,
-       "left": -0.024,
-       "right": 0.001
+       "top": 0.017,
+       "bottom": 0.001,
+       "left": -0.016,
+       "right": 0.012
       }
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.025,
-       "gap_end_to_end_px": 1.13,
-       "gap_spread_px": 3.0,
-       "gap_px": 17.0,
-       "measured": 0.93
+       "angle_deg": 0.017,
+       "gap_end_to_end_px": 0.75,
+       "gap_spread_px": 9.0,
+       "gap_px": 16.0,
+       "measured": 0.95
       },
       "bottom": {
-       "angle_deg": -0.027,
-       "gap_end_to_end_px": 1.19,
-       "gap_spread_px": 2.0,
+       "angle_deg": 0.001,
+       "gap_end_to_end_px": 0.04,
+       "gap_spread_px": 6.0,
        "gap_px": 17.0,
-       "measured": 0.53
+       "measured": 0.95
       },
       "left": {
        "angle_deg": -0.016,
-       "gap_end_to_end_px": 0.91,
-       "gap_spread_px": 1.0,
+       "gap_end_to_end_px": 0.88,
+       "gap_spread_px": 4.0,
        "gap_px": 17.0,
-       "measured": 0.73
+       "measured": 1.0
       },
       "right": {
-       "angle_deg": 0.005,
-       "gap_end_to_end_px": 0.28,
-       "gap_spread_px": 7.0,
+       "angle_deg": 0.012,
+       "gap_end_to_end_px": 0.65,
+       "gap_spread_px": 6.0,
        "gap_px": 17.0,
        "measured": 0.99
       }
@@ -56632,53 +57151,112 @@
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.002,
-        "ink_d": -0.007,
+        "paper_d": 0.009,
+        "ink_d": -0.008,
         "flat_d": 4.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": -0.083,
-        "ink_d": 0.046,
-        "flat_d": 23.0,
+        "paper_d": -0.077,
+        "ink_d": 0.107,
+        "flat_d": 32.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": -0.008,
+        "paper_d": 0.005,
         "ink_d": -0.016,
         "flat_d": 2.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": 0.001,
-        "ink_d": -0.049,
-        "flat_d": 9.0,
+        "paper_d": 0.0,
+        "ink_d": -0.056,
+        "flat_d": 8.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 232,
-     "pass": false,
-     "fail": [
-      "edge-top",
-      "edge-bottom"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": 0.009,
+        "ink_d": -0.009,
+        "flat_d": 4.0,
+        "flat": false,
+        "chroma_d": -10.8,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.076,
+        "ink_d": 0.117,
+        "flat_d": 33.0,
+        "flat": false,
+        "chroma_d": -9.9,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.005,
+        "ink_d": -0.017,
+        "flat_d": 3.0,
+        "flat": false,
+        "chroma_d": -10.4,
+        "pass": true
+       },
+       "right": {
+        "paper_d": 0.0,
+        "ink_d": -0.056,
+        "flat_d": 8.0,
+        "flat": false,
+        "chroma_d": -7.4,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "0df16da44ee5bc6ca211a11110e088f170634a7c1b59763e4925c26d10f0d193",
+    "processed_sha256": "9ac8ec47776e9d5f60a66d8b2ddd82c70bfc0c1e67ae9c1455199cf615ee6b0c"
    },
    "files": {
     "original": {
      "path": "originals/dore-196.jp2",
      "sha256": "5b3a70f5e2950248f2b979535c06402d6e4ad1637bc8bd3807adbde7844a5152",
      "bytes": 1145395
+    },
+    "processed": {
+     "path": "processed/dore-196.png",
+     "sha256": "9ac8ec47776e9d5f60a66d8b2ddd82c70bfc0c1e67ae9c1455199cf615ee6b0c",
+     "bytes": 4961641
+    },
+    "colourized": {
+     "path": "colourized/dore-196.png",
+     "sha256": "55b1c2dc4d5d2ac525570143c23a4a97b56d7640a002639eb1b40e73233f0a96",
+     "bytes": 13659967
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-196.jpg",
+     "sha256": "ad2d653af26fcbd28c5c3bc249783ab72681e717047d54fc3fa7e45fe1eb09ef",
+     "bytes": 88330
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-196-colour.jpg",
+     "sha256": "7625c0fe7041be75070fb937214ce66c6de2f46de5bc575220d46e35724a65fb",
+     "bytes": 97063
     }
    },
    "thumbnail": "thumbnails/dore-196.jpg"
@@ -58192,31 +58770,71 @@
      3366,
      4746
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       561.73,
+       1185.54
+      ],
+      [
+       3383.5,
+       1220.09
+      ],
+      [
+       3343.18,
+       4746.71
+      ],
+      [
+       517.39,
+       4734.26
+      ]
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      556.432,
-      1218.963
+      560.528,
+      1182.571
      ],
      [
-      3356.909,
-      1255.056
+      3381.304,
+      1220.575
      ],
      [
-      3335.361,
-      4737.392
+      3342.879,
+      4748.777
      ],
      [
-      526.832,
-      4717.433
+      517.014,
+      4727.856
      ]
     ],
     "wh": [
-     2805,
-     3490
+     2823,
+     3537
     ],
-    "mesh": null,
+    "mesh": {
+     "top": [
+      1.570273e-06,
+      -0.004258496654,
+      1.731004281384
+     ],
+     "bottom": [
+      4.464811e-06,
+      -0.013117686526,
+      6.316332487921
+     ],
+     "left": [
+      3.525125e-06,
+      -0.012629156955,
+      8.148241283584
+     ],
+     "right": [
+      5.11728e-07,
+      -0.001831239331,
+      0.184541361954
+     ]
+    },
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
@@ -58224,10 +58842,10 @@
      244
     ],
     "size": [
-     2781,
-     3466
+     2799,
+     3513
     ],
-    "aspect": 0.8024,
+    "aspect": 0.7968,
     "checks": {
      "angles_before": {
       "top": 0.738,
@@ -58237,89 +58855,170 @@
      },
      "refine_angles": [
       {
-       "top": null,
-       "bottom": 0.113,
-       "left": -0.224,
-       "right": 0.091
+       "top": 0.071,
+       "bottom": -0.098,
+       "left": 0.005,
+       "right": -0.043
+      },
+      {
+       "top": -0.001,
+       "bottom": -0.07,
+       "left": 0.005,
+       "right": 0.019
+      },
+      {
+       "top": -0.001,
+       "bottom": 0.134,
+       "left": 0.002,
+       "right": -0.007
+      },
+      {
+       "top": 0.001,
+       "bottom": -0.137,
+       "left": 0.0,
+       "right": -0.001
       }
      ],
      "edges": {
-      "top": null,
-      "bottom": {
-       "angle_deg": 0.113,
-       "gap_end_to_end_px": 5.05,
-       "gap_spread_px": 5.0,
-       "gap_px": 5.0,
+      "top": {
+       "angle_deg": -0.005,
+       "gap_end_to_end_px": 0.24,
+       "gap_spread_px": 3.0,
+       "gap_px": 17.0,
        "measured": 0.67
       },
+      "bottom": {
+       "angle_deg": 0.013,
+       "gap_end_to_end_px": 0.6,
+       "gap_spread_px": 5.0,
+       "gap_px": 17.0,
+       "measured": 0.92
+      },
       "left": {
-       "angle_deg": -0.224,
-       "gap_end_to_end_px": 12.39,
-       "gap_spread_px": 13.0,
-       "gap_px": 12.0,
-       "measured": 0.98
+       "angle_deg": -0.005,
+       "gap_end_to_end_px": 0.27,
+       "gap_spread_px": 3.0,
+       "gap_px": 17.0,
+       "measured": 0.91
       },
       "right": {
-       "angle_deg": 0.091,
-       "gap_end_to_end_px": 5.03,
-       "gap_spread_px": 7.0,
-       "gap_px": 13.0,
-       "measured": 0.57
+       "angle_deg": 0.001,
+       "gap_end_to_end_px": 0.04,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.87
       }
      },
      "residue": {
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.003,
-        "ink_d": -0.004,
-        "flat_d": 5.0,
+        "paper_d": -0.015,
+        "ink_d": -0.005,
+        "flat_d": 17.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": -0.046,
-        "ink_d": 0.035,
-        "flat_d": 4.0,
+        "paper_d": 0.023,
+        "ink_d": 0.085,
+        "flat_d": 22.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": 0.005,
-        "ink_d": -0.029,
-        "flat_d": 18.0,
+        "paper_d": 0.024,
+        "ink_d": -0.088,
+        "flat_d": 23.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": -0.0,
-        "ink_d": -0.082,
-        "flat_d": 3.0,
+        "paper_d": -0.001,
+        "ink_d": -0.093,
+        "flat_d": 8.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 233,
-     "pass": false,
-     "fail": [
-      "edge-top",
-      "edge-bottom",
-      "edge-left",
-      "edge-right"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.014,
+        "ink_d": -0.006,
+        "flat_d": 17.0,
+        "flat": false,
+        "chroma_d": -18.6,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": 0.022,
+        "ink_d": 0.085,
+        "flat_d": 22.5,
+        "flat": false,
+        "chroma_d": -13.3,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.024,
+        "ink_d": -0.086,
+        "flat_d": 22.0,
+        "flat": false,
+        "chroma_d": -13.1,
+        "pass": true
+       },
+       "right": {
+        "paper_d": -0.001,
+        "ink_d": -0.092,
+        "flat_d": 9.0,
+        "flat": false,
+        "chroma_d": -3.3,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "db23f85a668b2ec873adf1959f7b3265e31eb1dc03944fb2781f215feddf5bc2",
+    "processed_sha256": "432bc3eff4c13ac7fb98d8e0aa4ec47716587f9e8e516da40854ad32732baffa"
    },
    "files": {
     "original": {
      "path": "originals/dore-202.jp2",
      "sha256": "201746e79978c4b7aa50222a559244421c7f8390df18272c0e3731f33b99b960",
      "bytes": 1398611
+    },
+    "processed": {
+     "path": "processed/dore-202.png",
+     "sha256": "432bc3eff4c13ac7fb98d8e0aa4ec47716587f9e8e516da40854ad32732baffa",
+     "bytes": 5450693
+    },
+    "colourized": {
+     "path": "colourized/dore-202.png",
+     "sha256": "105b52f76991f9655633b6e317e932d0edabf0e9c63c5c45c3acf82f5cf11b65",
+     "bytes": 15370912
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-202.jpg",
+     "sha256": "b4891f6d088bc73e19e58498a93fa605a1fe0cca16614367ed0d83ba1238d58e",
+     "bytes": 91366
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-202-colour.jpg",
+     "sha256": "be95ee0b87368740b14b0be62da9e54361f22cf32d210fc7bb55909c66fac7cd",
+     "bytes": 100755
     }
    },
    "thumbnail": "thumbnails/dore-202.jpg"
@@ -58397,42 +59096,61 @@
      3416,
      4700
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       595.15,
+       1122.89
+      ],
+      [
+       3427.7,
+       1165.01
+      ],
+      [
+       3401.85,
+       4707.92
+      ],
+      [
+       553.76,
+       4691.8
+      ]
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      601.996,
-      1128.178
+      594.805,
+      1122.751
      ],
      [
-      3415.314,
-      1174.607
+      3429.374,
+      1164.879
      ],
      [
-      3396.631,
-      4661.923
+      3398.104,
+      4708.109
      ],
      [
-      560.869,
-      4882.777
+      553.157,
+      4688.567
      ]
     ],
     "wh": [
-     2829,
-     3621
+     2840,
+     3555
     ],
     "mesh": null,
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
-     26,
-     244
+     25,
+     243
     ],
     "size": [
-     2805,
-     3597
+     2816,
+     3531
     ],
-    "aspect": 0.7798,
+    "aspect": 0.7975,
     "checks": {
      "angles_before": {
       "top": 0.945,
@@ -58442,89 +59160,164 @@
      },
      "refine_angles": [
       {
-       "top": -0.11,
-       "bottom": null,
-       "left": 0.004,
-       "right": 0.212
+       "top": -0.014,
+       "bottom": -0.059,
+       "left": 0.034,
+       "right": 0.096
+      },
+      {
+       "top": 0.014,
+       "bottom": -0.009,
+       "left": -0.038,
+       "right": -0.009
+      },
+      {
+       "top": -0.005,
+       "bottom": -0.004,
+       "left": 0.001,
+       "right": -0.005
       }
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.11,
-       "gap_end_to_end_px": 4.92,
-       "gap_spread_px": 5.0,
-       "gap_px": 9.0,
-       "measured": 0.78
+       "angle_deg": -0.005,
+       "gap_end_to_end_px": 0.23,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.73
       },
-      "bottom": null,
+      "bottom": {
+       "angle_deg": -0.004,
+       "gap_end_to_end_px": 0.16,
+       "gap_spread_px": 6.0,
+       "gap_px": 16.0,
+       "measured": 0.95
+      },
       "left": {
-       "angle_deg": 0.004,
-       "gap_end_to_end_px": 0.26,
-       "gap_spread_px": 5.0,
-       "gap_px": 9.0,
-       "measured": 0.91
+       "angle_deg": 0.001,
+       "gap_end_to_end_px": 0.03,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.85
       },
       "right": {
-       "angle_deg": 0.212,
-       "gap_end_to_end_px": 12.17,
-       "gap_spread_px": 14.0,
-       "gap_px": 7.0,
-       "measured": 0.97
+       "angle_deg": -0.005,
+       "gap_end_to_end_px": 0.27,
+       "gap_spread_px": 9.0,
+       "gap_px": 16.0,
+       "measured": 0.94
       }
      },
      "residue": {
-      "pass": false,
+      "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.002,
-        "ink_d": -0.008,
+        "paper_d": -0.003,
+        "ink_d": -0.016,
         "flat_d": 3.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": 0.568,
-        "ink_d": 0.005,
-        "flat_d": 141.0,
+        "paper_d": -0.031,
+        "ink_d": 0.05,
+        "flat_d": 22.0,
         "flat": false,
-        "pass": false
+        "pass": true
        },
        "left": {
-        "paper_d": -0.044,
-        "ink_d": 0.035,
-        "flat_d": 14.0,
+        "paper_d": -0.029,
+        "ink_d": -0.008,
+        "flat_d": 3.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": 0.0,
-        "ink_d": 0.054,
-        "flat_d": 0.0,
+        "paper_d": 0.003,
+        "ink_d": -0.01,
+        "flat_d": 8.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 237,
-     "pass": false,
-     "fail": [
-      "edge-top",
-      "edge-bottom",
-      "edge-right",
-      "residue-bottom"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.002,
+        "ink_d": -0.018,
+        "flat_d": 4.0,
+        "flat": false,
+        "chroma_d": -25.6,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.031,
+        "ink_d": 0.05,
+        "flat_d": 22.0,
+        "flat": false,
+        "chroma_d": -13.7,
+        "pass": true
+       },
+       "left": {
+        "paper_d": -0.026,
+        "ink_d": -0.009,
+        "flat_d": 2.0,
+        "flat": false,
+        "chroma_d": -18.2,
+        "pass": true
+       },
+       "right": {
+        "paper_d": 0.003,
+        "ink_d": -0.008,
+        "flat_d": 8.0,
+        "flat": false,
+        "chroma_d": -15.4,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "f9ee1528fcfa12030398f96c551ef3fa77dd012792b2591eb784b9f5d809cc44",
+    "processed_sha256": "57eff0d94937f9af4ee9b0297ee64a0063c3f8a65173d417876fd4764cd5648b"
    },
    "files": {
     "original": {
      "path": "originals/dore-203.jp2",
      "sha256": "d07627782dc302d81f944f5f87fa6044ac62adfa931d3335be0f7a203bb282b8",
      "bytes": 1495355
+    },
+    "processed": {
+     "path": "processed/dore-203.png",
+     "sha256": "57eff0d94937f9af4ee9b0297ee64a0063c3f8a65173d417876fd4764cd5648b",
+     "bytes": 5625700
+    },
+    "colourized": {
+     "path": "colourized/dore-203.png",
+     "sha256": "e5023cb972283a99c5d29877a4be10c099446b0195e307a2c2bd109d54c61785",
+     "bytes": 16064820
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-203.jpg",
+     "sha256": "6c7cae08b77ae0a6bea793bd43a61693992043925d72920d7a4d0e715e53cc8a",
+     "bytes": 92488
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-203-colour.jpg",
+     "sha256": "1bae8b7821b658b0d6a406415c46d154041806834a418f6f1c11112a51e4afdb",
+     "bytes": 101629
     }
    },
    "thumbnail": "thumbnails/dore-203.jpg"
@@ -60678,24 +61471,28 @@
     ],
     "mesh": {
      "top": [
-      3.879743e-06,
-      -0.012365152284,
-      7.959930387136
+      4.6e-11,
+      2.683558e-06,
+      -0.009155102896,
+      6.395539269266
      ],
      "bottom": [
-      4.050607e-06,
-      -0.012159525588,
-      6.199131565927
+      -4.141e-09,
+      2.2387568e-05,
+      -0.035678156664,
+      14.275670561685
      ],
      "left": [
-      2.033733e-06,
-      -0.007471237728,
-      5.170081953516
+      4.37e-10,
+      -5.36875e-07,
+      -0.002949816424,
+      2.925861696332
      ],
      "right": [
-      4.367943e-06,
-      -0.014791944849,
-      8.068643870993
+      1.85e-09,
+      -5.360192e-06,
+      -0.000546853296,
+      2.411545510794
      ]
     },
     "mesh_grid": 24,
@@ -60744,84 +61541,144 @@
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.007,
-       "gap_end_to_end_px": 0.31,
-       "gap_spread_px": 3.0,
-       "gap_px": 17.0,
-       "measured": 0.85
-      },
-      "bottom": {
-       "angle_deg": -0.026,
-       "gap_end_to_end_px": 1.19,
+       "angle_deg": -0.006,
+       "gap_end_to_end_px": 0.27,
        "gap_spread_px": 4.0,
        "gap_px": 17.0,
-       "measured": 0.98
+       "measured": 0.82
+      },
+      "bottom": {
+       "angle_deg": 0.004,
+       "gap_end_to_end_px": 0.18,
+       "gap_spread_px": 2.0,
+       "gap_px": 17.0,
+       "measured": 0.97
       },
       "left": {
-       "angle_deg": 0.014,
-       "gap_end_to_end_px": 0.78,
-       "gap_spread_px": 1.0,
+       "angle_deg": -0.003,
+       "gap_end_to_end_px": 0.18,
+       "gap_spread_px": 2.0,
        "gap_px": 17.0,
-       "measured": 0.7
+       "measured": 0.99
       },
       "right": {
-       "angle_deg": -0.002,
-       "gap_end_to_end_px": 0.14,
-       "gap_spread_px": 6.0,
+       "angle_deg": -0.016,
+       "gap_end_to_end_px": 0.91,
+       "gap_spread_px": 3.0,
        "gap_px": 17.0,
-       "measured": 0.96
+       "measured": 0.79
       }
      },
      "residue": {
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": 0.001,
-        "ink_d": -0.059,
-        "flat_d": 9.0,
+        "paper_d": 0.004,
+        "ink_d": -0.063,
+        "flat_d": 8.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
         "paper_d": -0.007,
-        "ink_d": 0.09,
-        "flat_d": 53.0,
+        "ink_d": 0.064,
+        "flat_d": 47.0,
         "flat": false,
         "pass": true
        },
        "left": {
         "paper_d": -0.034,
-        "ink_d": -0.011,
-        "flat_d": 10.0,
+        "ink_d": -0.012,
+        "flat_d": 11.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": 0.001,
-        "ink_d": -0.04,
-        "flat_d": 4.0,
+        "paper_d": 0.0,
+        "ink_d": -0.114,
+        "flat_d": 6.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 239,
-     "pass": false,
-     "fail": [
-      "edge-bottom"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": 0.004,
+        "ink_d": -0.061,
+        "flat_d": 8.0,
+        "flat": false,
+        "chroma_d": -8.1,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.007,
+        "ink_d": 0.071,
+        "flat_d": 47.0,
+        "flat": false,
+        "chroma_d": -13.4,
+        "pass": true
+       },
+       "left": {
+        "paper_d": -0.033,
+        "ink_d": -0.011,
+        "flat_d": 11.0,
+        "flat": false,
+        "chroma_d": -9.7,
+        "pass": true
+       },
+       "right": {
+        "paper_d": 0.0,
+        "ink_d": -0.106,
+        "flat_d": 4.0,
+        "flat": false,
+        "chroma_d": -9.4,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "dfa50d1fc16478f8bd1d6cfd16f7ce498474ad1da79a18e98ab2f4d488c64691",
+    "processed_sha256": "71cba315b21d70c5f0085238160573db146c341b62e5249a312dd2b8f8cd21db"
    },
    "files": {
     "original": {
      "path": "originals/dore-211.jp2",
      "sha256": "da6c7bfb50070f54f721f5c85ac5d0aa8e8825e278c4c13710b3a9750222214b",
      "bytes": 1027371
+    },
+    "processed": {
+     "path": "processed/dore-211.png",
+     "sha256": "71cba315b21d70c5f0085238160573db146c341b62e5249a312dd2b8f8cd21db",
+     "bytes": 5017797
+    },
+    "colourized": {
+     "path": "colourized/dore-211.png",
+     "sha256": "5d4c87d7f0f007f8bfade6c1d56395d046ddd04b980b5d744210d3d75ed0249a",
+     "bytes": 14351660
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-211.jpg",
+     "sha256": "01bb943b14d267b48145bb263db49d7faa2763f3f1d94649a13b75cec92de492",
+     "bytes": 84505
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-211-colour.jpg",
+     "sha256": "b3a01195c909779a699598fc4537ea82468ec973dfefa02cdeb01c7bc83c2d89",
+     "bytes": 93922
     }
    },
    "thumbnail": "thumbnails/dore-211.jpg"
@@ -61480,42 +62337,82 @@
      4771,
      3220
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       1282.34,
+       446.95
+      ],
+      [
+       4755.39,
+       425.36
+      ],
+      [
+       4774.86,
+       3194.58
+      ],
+      [
+       1301.98,
+       3234.89
+      ]
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      1614.234,
-      434.542
+      1282.74,
+      446.931
      ],
      [
-      4751.192,
-      435.461
+      4754.343,
+      425.162
      ],
      [
-      4773.219,
-      3191.931
+      4774.282,
+      3192.78
      ],
      [
-      1257.22,
-      3224.134
+      1301.765,
+      3234.214
      ]
     ],
     "wh": [
-     3327,
-     2784
+     3472,
+     2778
     ],
-    "mesh": null,
+    "mesh": {
+     "top": [
+      1.980469e-06,
+      -0.005891720206,
+      3.130306065789
+     ],
+     "bottom": [
+      2.593028e-06,
+      -0.011338835345,
+      10.135298645164
+     ],
+     "left": [
+      3.641153e-06,
+      -0.012008708595,
+      8.633080439727
+     ],
+     "right": [
+      4.104002e-06,
+      -0.012155356688,
+      5.994559839535
+     ]
+    },
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
      26,
-     239
+     238
     ],
     "size": [
-     3303,
-     2760
+     3448,
+     2754
     ],
-    "aspect": 1.1967,
+    "aspect": 1.252,
     "checks": {
      "angles_before": {
       "top": 0.017,
@@ -61525,34 +62422,58 @@
      },
      "refine_angles": [
       {
-       "top": -0.311,
-       "bottom": 0.012,
-       "left": null,
-       "right": 0.039
+       "top": -0.009,
+       "bottom": -0.105,
+       "left": -0.007,
+       "right": 0.002
+      },
+      {
+       "top": 0.006,
+       "bottom": 0.124,
+       "left": -0.006,
+       "right": -0.005
+      },
+      {
+       "top": -0.007,
+       "bottom": -0.133,
+       "left": 0.004,
+       "right": 0.007
+      },
+      {
+       "top": 0.007,
+       "bottom": 0.134,
+       "left": -0.004,
+       "right": -0.014
       }
      ],
      "edges": {
       "top": {
-       "angle_deg": -0.311,
-       "gap_end_to_end_px": 16.4,
-       "gap_spread_px": 14.0,
-       "gap_px": 15.0,
-       "measured": 0.98
+       "angle_deg": 0.001,
+       "gap_end_to_end_px": 0.06,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.96
       },
       "bottom": {
-       "angle_deg": 0.012,
-       "gap_end_to_end_px": 0.65,
+       "angle_deg": -0.001,
+       "gap_end_to_end_px": 0.04,
        "gap_spread_px": 7.0,
-       "gap_px": 12.0,
-       "measured": 0.98
+       "gap_px": 18.0,
+       "measured": 0.97
       },
-      "left": null,
+      "left": {
+       "angle_deg": -0.001,
+       "gap_end_to_end_px": 0.05,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.58
+      },
       "right": {
-       "angle_deg": 0.039,
-       "gap_end_to_end_px": 1.71,
-       "gap_spread_px": 5.0,
-       "gap_px": 14.0,
-       "measured": 0.88
+       "angle_deg": 0.003,
+       "gap_end_to_end_px": 0.12,
+       "gap_spread_px": 3.0,
+       "gap_px": 17.0,
+       "measured": 0.91
       }
      },
      "residue": {
@@ -61560,53 +62481,111 @@
       "edges": {
        "top": {
         "paper_d": 0.001,
-        "ink_d": -0.0,
-        "flat_d": 25.0,
+        "ink_d": -0.001,
+        "flat_d": 23.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
-        "paper_d": 0.005,
-        "ink_d": 0.02,
-        "flat_d": 1.0,
+        "paper_d": 0.003,
+        "ink_d": -0.003,
+        "flat_d": 5.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": 0.067,
-        "ink_d": -0.027,
-        "flat_d": 22.0,
+        "paper_d": 0.127,
+        "ink_d": -0.014,
+        "flat_d": 24.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": 0.012,
-        "ink_d": -0.089,
-        "flat_d": 9.0,
+        "paper_d": -0.0,
+        "ink_d": -0.094,
+        "flat_d": 8.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 236,
-     "pass": false,
-     "fail": [
-      "edge-top",
-      "edge-left",
-      "edge-right"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": 0.001,
+        "ink_d": -0.001,
+        "flat_d": 26.0,
+        "flat": false,
+        "chroma_d": -3.9,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": 0.003,
+        "ink_d": -0.002,
+        "flat_d": 4.0,
+        "flat": false,
+        "chroma_d": -7.7,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.124,
+        "ink_d": -0.013,
+        "flat_d": 23.0,
+        "flat": false,
+        "chroma_d": -8.2,
+        "pass": true
+       },
+       "right": {
+        "paper_d": -0.0,
+        "ink_d": -0.097,
+        "flat_d": 8.0,
+        "flat": false,
+        "chroma_d": -17.4,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "06adb22c3249ee9bedcff639006f0828b3500c52a296b19a9c302ec2d75d5168",
+    "processed_sha256": "ff491c72fbda21aebf16312f44d79886b06073cdb5419e5211b576f19fb169eb"
    },
    "files": {
     "original": {
      "path": "originals/dore-214.jp2",
      "sha256": "9d6bc396935607b9e5fbb89d6181e0a062def9987f644bbdb466fccfd3ea2432",
      "bytes": 1240468
+    },
+    "processed": {
+     "path": "processed/dore-214.png",
+     "sha256": "ff491c72fbda21aebf16312f44d79886b06073cdb5419e5211b576f19fb169eb",
+     "bytes": 5041966
+    },
+    "colourized": {
+     "path": "colourized/dore-214.png",
+     "sha256": "2935b49cc40f33942e7f403884c1424dc6e1a04e31d4be53a081ecb7da1e71ed",
+     "bytes": 14736302
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-214.jpg",
+     "sha256": "6370c27a85fc4f6b904f9e1df89a8974afc66bcb6e67630da6c5e2802d3bef8e",
+     "bytes": 55343
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-214-colour.jpg",
+     "sha256": "b10bc2921b2d46ca39ced733aa21a865f035cdae51c67fd6648958889c08b6f9",
+     "bytes": 62629
     }
    },
    "thumbnail": "thumbnails/dore-214.jpg"
@@ -67504,52 +68483,55 @@
      3404,
      4687
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       577.97,
+       1179.48
+      ],
+      [
+       3417.93,
+       1202.81
+      ],
+      [
+       3384.74,
+       4690.85
+      ],
+      [
+       566.86,
+       4694.28
+      ]
+     ],
+     "mesh_sides": [
+      "bottom",
+      "left",
+      "right"
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      576.056,
-      1278.259
+      576.152,
+      1178.699
      ],
      [
-      3415.323,
-      1196.004
+      3415.301,
+      1202.73
      ],
      [
-      3387.424,
-      4691.105
+      3387.458,
+      4691.046
      ],
      [
-      563.939,
-      4694.533
+      564.012,
+      4694.627
      ]
     ],
     "wh": [
-     2832,
-     3456
+     2831,
+     3502
     ],
-    "mesh": {
-     "top": [
-      2.8682221e-05,
-      -0.108061524759,
-      93.985519094779
-     ],
-     "bottom": [
-      1.496581e-06,
-      -0.004478907291,
-      1.560829286594
-     ],
-     "left": [
-      2.983888e-06,
-      -0.010241682958,
-      6.234812679336
-     ],
-     "right": [
-      1.226954e-06,
-      -0.004160010405,
-      1.394823327865
-     ]
-    },
+    "mesh": null,
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
@@ -67557,10 +68539,10 @@
      238
     ],
     "size": [
-     2808,
-     3432
+     2807,
+     3478
     ],
-    "aspect": 0.8182,
+    "aspect": 0.8071,
     "checks": {
      "angles_before": {
       "top": -0.885,
@@ -67570,58 +68552,46 @@
      },
      "refine_angles": [
       {
-       "top": -0.23,
-       "bottom": -0.007,
-       "left": 0.061,
-       "right": 0.009
+       "top": 0.014,
+       "bottom": 0.003,
+       "left": -0.017,
+       "right": -0.088
       },
       {
-       "top": -0.233,
-       "bottom": -0.018,
-       "left": -0.003,
-       "right": -0.007
-      },
-      {
-       "top": -0.121,
-       "bottom": 0.022,
-       "left": -0.002,
-       "right": 0.0
-      },
-      {
-       "top": -0.194,
-       "bottom": -0.003,
-       "left": 0.0,
-       "right": -0.0
+       "top": 0.001,
+       "bottom": -0.004,
+       "left": 0.001,
+       "right": -0.001
       }
      ],
      "edges": {
       "top": {
-       "angle_deg": 0.041,
-       "gap_end_to_end_px": 1.82,
-       "gap_spread_px": 23.0,
-       "gap_px": 14.0,
-       "measured": 0.48
+       "angle_deg": 0.001,
+       "gap_end_to_end_px": 0.05,
+       "gap_spread_px": 11.0,
+       "gap_px": 18.0,
+       "measured": 1.0
       },
       "bottom": {
-       "angle_deg": 0.002,
-       "gap_end_to_end_px": 0.11,
-       "gap_spread_px": 6.0,
+       "angle_deg": -0.004,
+       "gap_end_to_end_px": 0.17,
+       "gap_spread_px": 8.0,
        "gap_px": 16.0,
-       "measured": 0.92
+       "measured": 0.94
       },
       "left": {
        "angle_deg": 0.001,
        "gap_end_to_end_px": 0.05,
-       "gap_spread_px": 9.0,
-       "gap_px": 18.0,
+       "gap_spread_px": 10.0,
+       "gap_px": 17.0,
        "measured": 0.99
       },
       "right": {
-       "angle_deg": 0.0,
-       "gap_end_to_end_px": 0.02,
-       "gap_spread_px": 7.0,
-       "gap_px": 18.0,
-       "measured": 1.0
+       "angle_deg": -0.001,
+       "gap_end_to_end_px": 0.04,
+       "gap_spread_px": 9.0,
+       "gap_px": 17.0,
+       "measured": 0.98
       }
      },
      "residue": {
@@ -67629,51 +68599,111 @@
       "edges": {
        "top": {
         "paper_d": -0.0,
-        "ink_d": -0.014,
-        "flat_d": 3.0,
+        "ink_d": -0.013,
+        "flat_d": 18.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
         "paper_d": 0.003,
-        "ink_d": -0.177,
-        "flat_d": 12.0,
+        "ink_d": -0.175,
+        "flat_d": 16.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": -0.001,
-        "ink_d": -0.011,
+        "paper_d": 0.002,
+        "ink_d": -0.007,
         "flat_d": 13.0,
         "flat": false,
         "pass": true
        },
        "right": {
         "paper_d": -0.001,
-        "ink_d": 0.022,
-        "flat_d": 2.0,
+        "ink_d": 0.015,
+        "flat_d": 1.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 238,
-     "pass": false,
-     "fail": [
-      "edge-top"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.0,
+        "ink_d": -0.012,
+        "flat_d": 18.0,
+        "flat": false,
+        "chroma_d": -9.8,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": 0.004,
+        "ink_d": -0.172,
+        "flat_d": 15.0,
+        "flat": false,
+        "chroma_d": -26.1,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.001,
+        "ink_d": -0.004,
+        "flat_d": 12.0,
+        "flat": false,
+        "chroma_d": -23.4,
+        "pass": true
+       },
+       "right": {
+        "paper_d": -0.001,
+        "ink_d": 0.021,
+        "flat_d": 2.0,
+        "flat": false,
+        "chroma_d": -23.4,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "a382d4ca54340cbd1b99599d0621ff6371c92a8476dc9ad7492ca914adc12a99",
+    "processed_sha256": "63c31ceac98ee14fe56d3a086c7b4b03217af3a4cee24f71d75bb9fc3b85ca79"
    },
    "files": {
     "original": {
      "path": "originals/dore-235.jp2",
      "sha256": "b405861caec552686bf1e733b6585b916948be4e16592fc7b33780a403d621ff",
      "bytes": 1283994
+    },
+    "processed": {
+     "path": "processed/dore-235.png",
+     "sha256": "63c31ceac98ee14fe56d3a086c7b4b03217af3a4cee24f71d75bb9fc3b85ca79",
+     "bytes": 5235423
+    },
+    "colourized": {
+     "path": "colourized/dore-235.png",
+     "sha256": "c2cb188d96f26c0b0849cc53097333d120d302b3673088bfe0f867bb8372c61d",
+     "bytes": 15315225
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-235.jpg",
+     "sha256": "670d76195afaa2f5d81d908e57b88462b10493ef11a60c72ffd0e7e44b48295f",
+     "bytes": 95127
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-235-colour.jpg",
+     "sha256": "017ede9be448477d1a45c9098b8a1ba28a47f8b79d2e10ad6ad84f62695f3885",
+     "bytes": 107683
     }
    },
    "thumbnail": "thumbnails/dore-235.jpg"
@@ -69532,42 +70562,61 @@
      3471,
      4650
     ],
-    "override": {},
-    "method": "quad",
+    "override": {
+     "seed_corners": [
+      [
+       674.84,
+       1136.91
+      ],
+      [
+       3472.11,
+       1164.95
+      ],
+      [
+       3472.79,
+       4640.6
+      ],
+      [
+       675.03,
+       4652.13
+      ]
+     ]
+    },
+    "method": "seed",
     "corners": [
      [
-      683.166,
-      1155.491
+      676.557,
+      1136.86
      ],
      [
-      3463.823,
-      1176.362
+      3468.308,
+      1165.308
      ],
      [
-      3466.975,
-      4630.991
+      3481.139,
+      4639.64
      ],
      [
-      683.696,
-      4642.981
+      672.274,
+      4651.166
      ]
     ],
     "wh": [
-     2782,
-     3471
+     2800,
+     3494
     ],
     "mesh": null,
     "mesh_grid": 24,
     "pad": -12,
     "levels": [
      32,
-     233
+     232
     ],
     "size": [
-     2758,
-     3447
+     2776,
+     3470
     ],
-    "aspect": 0.8001,
+    "aspect": 0.8,
     "checks": {
      "angles_before": {
       "top": 0.43,
@@ -69577,88 +70626,158 @@
      },
      "refine_angles": [
       {
-       "top": null,
-       "bottom": -0.002,
-       "left": -0.075,
-       "right": -0.167
+       "top": 0.01,
+       "bottom": -0.001,
+       "left": -0.073,
+       "right": -0.202
+      },
+      {
+       "top": 0.002,
+       "bottom": -0.0,
+       "left": -0.004,
+       "right": -0.009
       }
      ],
      "edges": {
-      "top": null,
+      "top": {
+       "angle_deg": 0.002,
+       "gap_end_to_end_px": 0.09,
+       "gap_spread_px": 4.0,
+       "gap_px": 17.0,
+       "measured": 0.96
+      },
       "bottom": {
-       "angle_deg": -0.002,
-       "gap_end_to_end_px": 0.08,
-       "gap_spread_px": 3.0,
-       "gap_px": 8.0,
-       "measured": 0.93
+       "angle_deg": -0.0,
+       "gap_end_to_end_px": 0.0,
+       "gap_spread_px": 2.0,
+       "gap_px": 16.0,
+       "measured": 0.96
       },
       "left": {
-       "angle_deg": -0.075,
-       "gap_end_to_end_px": 4.11,
-       "gap_spread_px": 9.0,
-       "gap_px": 9.0,
+       "angle_deg": -0.004,
+       "gap_end_to_end_px": 0.2,
+       "gap_spread_px": 8.0,
+       "gap_px": 18.0,
        "measured": 0.98
       },
       "right": {
-       "angle_deg": -0.167,
-       "gap_end_to_end_px": 9.18,
-       "gap_spread_px": 6.0,
-       "gap_px": 7.0,
-       "measured": 0.71
+       "angle_deg": -0.009,
+       "gap_end_to_end_px": 0.52,
+       "gap_spread_px": 2.0,
+       "gap_px": 16.0,
+       "measured": 0.74
       }
      },
      "residue": {
       "pass": true,
       "edges": {
        "top": {
-        "paper_d": -0.053,
+        "paper_d": -0.061,
         "ink_d": -0.0,
-        "flat_d": 1.0,
+        "flat_d": 4.0,
         "flat": false,
         "pass": true
        },
        "bottom": {
         "paper_d": -0.001,
-        "ink_d": -0.028,
-        "flat_d": 3.0,
+        "ink_d": 0.082,
+        "flat_d": 1.0,
         "flat": false,
         "pass": true
        },
        "left": {
-        "paper_d": -0.0,
-        "ink_d": 0.064,
-        "flat_d": 7.0,
+        "paper_d": 0.002,
+        "ink_d": -0.105,
+        "flat_d": 15.0,
         "flat": false,
         "pass": true
        },
        "right": {
-        "paper_d": -0.0,
-        "ink_d": 0.015,
-        "flat_d": 1.0,
+        "paper_d": 0.013,
+        "ink_d": 0.028,
+        "flat_d": 3.0,
         "flat": false,
         "pass": true
        }
       }
      },
      "paper": 237,
-     "pass": false,
-     "fail": [
-      "edge-top",
-      "edge-left",
-      "edge-right"
-     ]
+     "pass": true,
+     "fail": []
     }
    },
    "colour": {
     "recipe": "ddcolor-modelscope-v1",
     "ok": true,
-    "note": null
+    "note": null,
+    "checks": {
+     "residue": {
+      "pass": true,
+      "edges": {
+       "top": {
+        "paper_d": -0.053,
+        "ink_d": -0.0,
+        "flat_d": 5.0,
+        "flat": false,
+        "chroma_d": -10.8,
+        "pass": true
+       },
+       "bottom": {
+        "paper_d": -0.001,
+        "ink_d": 0.081,
+        "flat_d": 1.0,
+        "flat": false,
+        "chroma_d": -12.6,
+        "pass": true
+       },
+       "left": {
+        "paper_d": 0.001,
+        "ink_d": -0.097,
+        "flat_d": 14.0,
+        "flat": false,
+        "chroma_d": -16.1,
+        "pass": true
+       },
+       "right": {
+        "paper_d": 0.012,
+        "ink_d": 0.05,
+        "flat_d": 4.0,
+        "flat": false,
+        "chroma_d": -18.8,
+        "pass": true
+       }
+      }
+     },
+     "pass": true
+    },
+    "pixels_sha256": "6f9b5a8f0f3a51b542c1b5ead4b75c34767f8de4cd2a381593ebb1eb5453fc8e",
+    "processed_sha256": "b9e6bdf0fdac3b5f01fae1e4023b5c727f848ba314e2b6c5279fd2333c82dd10"
    },
    "files": {
     "original": {
      "path": "originals/dore-242.jp2",
      "sha256": "8f98773eca136b768a5a1476b568bc87f20a8b961c0453bc0a4d7b0534123ba0",
      "bytes": 1017541
+    },
+    "processed": {
+     "path": "processed/dore-242.png",
+     "sha256": "b9e6bdf0fdac3b5f01fae1e4023b5c727f848ba314e2b6c5279fd2333c82dd10",
+     "bytes": 4746841
+    },
+    "colourized": {
+     "path": "colourized/dore-242.png",
+     "sha256": "5d9a7844a4c509720b7253b8e387a35c52672b7e1ecb55b8df37d298d09d305a",
+     "bytes": 15011759
+    },
+    "thumbnail": {
+     "path": "thumbnails/dore-242.jpg",
+     "sha256": "3b222f6ea7c8836b927fd116b2e631c228d2780cff264d375f86a8c61332638e",
+     "bytes": 81920
+    },
+    "thumbnail_colour": {
+     "path": "thumbnails/dore-242-colour.jpg",
+     "sha256": "f802ad94630e8cac01cff1645158f1aaf5bb680d51023692da991b7031ee2d37",
+     "bytes": 94198
     }
    },
    "thumbnail": "thumbnails/dore-242.jpg"

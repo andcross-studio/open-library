@@ -16,7 +16,8 @@ Measuring (NumPy and OpenCV; it never moves a pixel that ships) writes these par
   pad         px added on every side of the rectangle (negative: inside the border, crop rule A), or per side
               [left, top, right, bottom]
   levels      black and white points from the cut plate's own tones
-  override    any of the above set by hand; wins over every measured value
+  override    any of the above set by hand; wins over every measured value. `seed_corners` (tl, tr, br, bl) instead
+              replaces only the detected quad as the starting point: refinement and mesh still run (method "seed")
 
 Applying (`apply`) uses Pillow and plain Python only: one bicubic resample (PERSPECTIVE, or MESH when `mesh` is
 set), then the levels LUT. So the published pixels depend only on Pillow 10.4.0 and these numbers.
@@ -299,7 +300,7 @@ def size_of(corners) -> Tuple[int, int]:
     return (round((math.dist(tl, tr) + math.dist(bl, br)) / 2), round((math.dist(tl, bl) + math.dist(tr, br)) / 2))
 
 
-def edge_metrics(img, pad: int):
+def edge_metrics(img, pad: int, deg: int = 2):
     """On an outside-rule render (border `pad` px in from each edge): per side the fitted angle of the border line
     (deg), the fitted end-to-end change of the gap (px), the p10-p90 spread of the gaps (px), the fit in output
     coordinates (for refinement) and the gap's quadratic along the side (for the mesh)."""
@@ -342,7 +343,7 @@ def edge_metrics(img, pad: int):
             keep = res <= max(1.0, 3.0 * float(np.median(res[keep])))
         k, c = np.polyfit(xs[keep], gs[keep], 1)
         L = float(xs[-1] - xs[0])
-        quads[side] = np.polyfit(xs[keep] - pad, gs[keep] - pad, 2)
+        quads[side] = np.polyfit(xs[keep] - pad, gs[keep] - pad, deg)
         fits[side] = {"top": (k, c), "bottom": (-k, (h - 1) - c), "left": (k, c), "right": (-k, (w - 1) - c)}[side]
         out[side] = {"angle_deg": round(math.degrees(math.atan(k)), 3), "gap_end_to_end_px": round(abs(k) * L, 2),
                      "gap_spread_px": round(float(np.percentile(gs[keep], 90) - np.percentile(gs[keep], 10)), 2),
@@ -423,6 +424,11 @@ def measure(scan, geo: Dict[str, Any], bars: Dict[str, Any]) -> Dict[str, Any]:
     ov = g["override"]
     if "corners" in ov:
         corners = [tuple(c) for c in ov["corners"]]
+    elif "seed_corners" in ov:
+        # hand-checked starting corners for a plate whose border a line fit cannot find (a faint rule under a pale
+        # sky); the refinement and the mesh then run from them as from detected corners
+        corners = [tuple(c) for c in ov["seed_corners"]]
+        g["method"] = "seed"
     wh = size_of(corners)
     hist = []
     met: Dict[str, Any] = {}
@@ -438,6 +444,9 @@ def measure(scan, geo: Dict[str, Any], bars: Dict[str, Any]) -> Dict[str, Any]:
         corners = [_apply_h(Hp, x, y) for x, y in oc]
         wh = size_of(corners)
     mesh = ov.get("mesh")
+    # sides the curved-edge correction may bend (override `mesh_sides`: leave out a side whose faint rule measures
+    # as noise); default all four
+    mesh_sides = set(ov.get("mesh_sides") or ("top", "bottom", "left", "right"))
     if mesh is None and not geometry_ok(met, bars):
         # curved-edge correction: accumulate the per-side quadratics over up to MESH_PASSES passes and keep the best
         # (the plain homography stays when no mesh beats it)
@@ -451,8 +460,24 @@ def measure(scan, geo: Dict[str, Any], bars: Dict[str, Any]) -> Dict[str, Any]:
             if cur is not None and geometry_ok(met_b, bars):
                 break
             for k, q in qs.items():
-                acc[k] = (acc[k] + q) if k in acc else q
+                if k in mesh_sides:
+                    acc[k] = (acc[k] + q) if k in acc else q
         mesh = best[1]
+        if best[0] > 1.0:
+            # still failing: try a cubic per side (a page bowed into an S), from the plain homography again; kept
+            # only when it beats the quadratic. A plate the quadratic already passes never reaches this.
+            acc3: Dict[str, Any] = {}
+            for _ in range(MESH_PASSES):
+                cur = {k: [round(float(x), 12) for x in q] for k, q in acc3.items()} or None
+                met_b, _, qs = edge_metrics(warp(scan, corners, wh, outp, cur), outp, deg=3)
+                if cur is not None and score(met_b, bars) < best[0]:
+                    best = (score(met_b, bars), cur)
+                if cur is not None and geometry_ok(met_b, bars):
+                    break
+                for k, q in qs.items():
+                    if k in mesh_sides:
+                        acc3[k] = (acc3[k] + q) if k in acc3 else q
+            mesh = best[1]
     if mesh:
         met, _, _ = edge_metrics(warp(scan, corners, wh, outp, mesh), outp)  # measure exactly the warp that ships
     g.update({"corners": [[round(x, 3), round(y, 3)] for x, y in corners], "wh": list(wh), "mesh": mesh,

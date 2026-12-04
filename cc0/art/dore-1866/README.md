@@ -116,5 +116,5 @@ python3 -I dore1866.py verify dist/dore-1866-v1
 
 ## Status
 
-The 243 plates are measured and cut with crop A: 229 pass every bar (228 coloured; dore-073 failed the residue bar in colour and ships in black and white). The 14 flagged plates (`geometry.checks.fail`) are left out of the processed, colourized and thumbnail archives until hand corners in `override` fix them; their originals are published.
+The 243 plates are measured and cut with crop A, and all 243 pass every bar. 242 are coloured: dore-073 failed the residue bar in colour and ships in black and white. v1.1 adds the 14 plates v1 held back: seed corners for faint borders (`override.seed_corners`), a cubic mesh fallback for pages bowed into an S, and per-plate `mesh_sides`.
 the archives until they are fixed, by hand corners in `override` or a better fit.
