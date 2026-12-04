@@ -52,10 +52,11 @@
    "replaces": [
     "app-pack:book.brother-lawrence-practice"
    ],
-   "edition": "New York: Fleming H. Revell, 1895 (Project Gutenberg #13871 transcribes it)",
+   "edition": "Fleming H. Revell, New York/Chicago/Toronto, copyright 1895, New Kingship Series issue of c. 1906 (IA cihm_05552, National Library of Canada copy; its back advertisements list Ralph Connor's The Doctor, 1906)",
    "source": {
-    "url": "https://aleph.pglaf.org/cache/epub/13871/pg13871.txt",
-    "sha256": "1f4df307f62f2be596e4be48afce14067cea1a1f54c957639087386b180716e9"
+    "url": "https://archive.org/download/cihm_05552/cihm_05552_djvu.txt",
+    "sha256": "7f103fbb50adfe0631f19592da3ad6f5bf587155c5eac62b1e237ea6ccfd0393",
+    "details_url": "https://archive.org/details/cihm_05552"
    },
    "basis": "anonymous-70-from-publication",
    "ruling": "Content lead 2026-12-04 01:45: anonymous translation clears when published <= 1930, > 70 years ago, with a logged identity search",
@@ -64,7 +65,8 @@
      "where": "title page of the 1895 first Revell printing",
      "printing": "https://archive.org/details/brotherlawrencep00lawr",
      "text_sha256": "f577d383ce2d4a3c093e47e33a5655de62ee04158ea6e5bfd66836dde3e52a67",
-     "found": "'Brother Lawrence. The Practice of the Presence of God the best rule of a Holy Life. Being Conversations and Letters of Nicholas Herman of Lorraine (Brother Lawrence). Translated from the French. New York Chicago Toronto Fleming H. Revell Company ... Copyright, 1895': no translator named"
+     "found": "'Brother Lawrence. The Practice of the Presence of God the best rule of a Holy Life. Being Conversations and Letters of Nicholas Herman of Lorraine (Brother Lawrence). Translated from the French. New York Chicago Toronto Fleming H. Revell Company ... Copyright, 1895': no translator named",
+     "correction": "This copy is not the 1895 first printing: it carries Hannah Whitall Smith's introduction (signed London, 1897) and a Comrade Series list with titles of 1909-1919; it is a later printing of the copyright-1895 text."
     },
     {
      "where": "title page of a later Revell printing",
@@ -89,7 +91,44 @@
      "found": "no translator; transcribes an undated Epworth Press 'Authentic Edition' of the same translation"
     }
    ],
-   "result": "anonymous: no translator identified on the original printing or in any catalogue"
+   "result": "anonymous translation first published 1895 (Revell, copyright 1895); the shipped printing is that edition c. 1906; the one named contributor (Smith, introduction) died 1911",
+   "status": "RE-SOURCED 2026-12-04 (lead, option c): the text is now the IA OCR of the dated Revell printing cihm_05552, uncorrected",
+   "dated_printing": {
+    "url": "https://archive.org/details/cihm_05552",
+    "text_sha256": "7f103fbb50adfe0631f19592da3ad6f5bf587155c5eac62b1e237ea6ccfd0393",
+    "title_page": "Brother Lawrence. The Practice of the Presence of God the best rule of a Holy Life ... Translated from the French. New York Chicago Toronto Fleming H. Revell Company ... Copyright, 1895, by Fleming H. Revell Company (The New Kingship Series; filmed from the National Library of Canada copy)",
+    "note": "the shipped text; it carries the introduction signed by Hannah Whitall Smith, London, 1897"
+   },
+   "pg_text_comparison": {
+    "method": "60 sampled six-word passages of PG #13871 (preface to notes) looked up in each scan OCR",
+    "shares": {
+     "practiceofpresen00lawriala (later Revell)": 0.95,
+     "brotherlawrencep00lawr (Revell, Comrade Series)": 0.9,
+     "cihm_05552 (Revell 1895, New Kingship Series)": 0.78,
+     "ThePracticeOfThePresenceOfGod (Allenson 1906, revised edition)": 0.65,
+     "practiceofpresen00lawr_1 (Judson, revised edition)": 0.62
+    },
+    "readings": "PG \"written by Nicholas\", \"afterwards known\", \"midwinter, of\", \"pilgrim--as a steward\" against every Revell scan's \"written by, Nicholas\", \"afterward known\", \"midwinter of\", \"pilgrim, as a steward\"",
+    "result": "PG is the Revell translation (same words) in a setting no scan reproduces; the Allenson/Judson \"new and revised edition\" is a different text. PG's title page matches the Revell \"cheaper form ... under the title The Practice of the Presence of God\" announced in the 1895 printings (no introduction), which is not on IA."
+   },
+   "contributors": [
+    {
+     "role": "introduction",
+     "name": "Hannah Whitall Smith",
+     "death": 1911,
+     "evidence": "signed \"Hannah Whitall Smith. London, 1897.\" in this printing; Wikidata Q537714 rev 2567388079"
+    },
+    {
+     "role": "translator",
+     "name": null,
+     "evidence": "anonymous: \"Translated from the French\"; identity search below"
+    }
+   ],
+   "retired_source": {
+    "url": "https://aleph.pglaf.org/cache/epub/13871/pg13871.txt",
+    "sha256": "1f4df307f62f2be596e4be48afce14067cea1a1f54c957639087386b180716e9",
+    "why": "Project Gutenberg #13871 is the Revell translation in a setting no dated scan reproduces (see pg_text_comparison); its exact printing is unidentified, so it is not shipped."
+   }
   },
   "teresa-interior-castle": {
    "resources": [

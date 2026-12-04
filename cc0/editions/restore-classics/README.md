@@ -10,7 +10,7 @@ death-year table and the recorded corrections.
 | Luther, *The Ninety-five Theses* | Wace & Buchheim, *First Principles of the Reformation* (London: Murray, 1883); tr. R. S. Grignon (1822–1885) | author-death |
 | Luther, *Concerning Christian Liberty* | the same | author-death |
 | Luther, *On the Babylonish Captivity of the Church* | the same | author-death |
-| Brother Lawrence, *The Practice of the Presence of God* | New York: Revell, 1895, "Translated from the French" (Project Gutenberg #13871) | anonymous-70-from-publication |
+| Brother Lawrence, *The Practice of the Presence of God* | Revell, copyright 1895, "Translated from the French", with Hannah Whitall Smith's introduction (d. 1911); the c. 1906 printing, IA `cihm_05552` | anonymous-70-from-publication |
 | Teresa of Ávila, *The Interior Castle* (with letters) | tr. John Dalton, London: T. Jones, 1852 | presumed-dead-printed-<=1870 |
 | Teresa of Ávila, *The Way of Perfection* and *Conceptions of Divine Love* | tr. John Dalton, London, 1852 | presumed-dead-printed-<=1870 |
 | van Braght, *The Bloody Theatre, or Martyrs' Mirror* | tr. I. Daniel Rupp (d. 1878), Lampeter Square, Pa., 1837 | author-death |
@@ -18,12 +18,14 @@ death-year table and the recorded corrections.
 | Procopius, *Of the Buildings of Justinian* | tr. Aubrey Stewart (d. 1918), Palestine Pilgrims' Text Society, 1888 | author-death |
 | Bernard of Clairvaux, *Sermons on the Song of Songs* | tr. Samuel J. Eales (d. 1896), London: Elliot Stock, 1895 | author-death |
 
-**Release:** [restore-classics-r1-r20261204T143319Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r1-r20261204T143319Z), one `cc0-pd` archive,
-SHA-256 `2d50fc38d66f99365904976fe582f738ac1d4bffd1161b45c93419946c21b81e`.
+**Release:** [restore-classics-r2-r20261204T170723Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r2-r20261204T170723Z), one `cc0-pd` archive,
+SHA-256 `b3dfd3decca8f54c9bce60b90609c204c48aeaabd01b68b0804f7fa0c193180b`. It supersedes [restore-classics-r1-r20261204T143319Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r1-r20261204T143319Z) (kept for the record), whose
+Lawrence text was Project Gutenberg #13871: the Revell translation in a setting no dated scan reproduces, so its
+printing is unidentified.
 
-**Uncorrected OCR.** Five of the texts (Teresa ×2, Martyrs' Mirror, Procopius, Bernard) are the Internet Archive's own
-OCR of a library scan. They are uncorrected, apart from recorded fixes to printed heads, and their archive items carry
-the flags `uncorrected` and `unproofread`. The Luther and Helvetic texts are CCEL ThML; Lawrence is Project Gutenberg.
+**Uncorrected OCR.** Six of the texts (Lawrence, Teresa ×2, Martyrs' Mirror, Procopius, Bernard) are the Internet
+Archive's own OCR of a library scan, uncorrected apart from recorded fixes to printed heads; their archive items carry
+the flags `uncorrected` and `unproofread`. The Luther and Helvetic texts are CCEL ThML.
 
 **Files**
 - [`sources_restore_classics.json`](sources_restore_classics.json) pins every source by URL, SHA-256 and bytes, with
