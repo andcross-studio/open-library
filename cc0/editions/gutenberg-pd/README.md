@@ -32,6 +32,8 @@ Producer: `tools/historic-books/gutenberg_pd.py` in theology-books (PR #3574).
 | 3.2 | [gutenberg-pd-c3p2-r20261204T042605Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p2-r20261204T042605Z) | 71 | `open-library-gutenberg-pd-c3p2-r20261204T042605Z-reference-cc0-pd.tar.gz` | `04643758c9e02273d884bef4a085da69df75ffe005342b181ba90a1a5bdefdeb` | 29,320,739 |
 | 3.3 | [gutenberg-pd-c3p3-r20261204T042626Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p3-r20261204T042626Z) | 71 | `open-library-gutenberg-pd-c3p3-r20261204T042626Z-reference-cc0-pd.tar.gz` | `467730aad6d416c1b842ed626f03dfbc8bb9aa6e6a3fedf4553bb748b4a80da0` | 23,644,137 |
 | 3.4 | [gutenberg-pd-c3p4-r20261204T042643Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p4-r20261204T042643Z) | 70 | `open-library-gutenberg-pd-c3p4-r20261204T042643Z-reference-cc0-pd.tar.gz` | `5fb1ce8f55657ead8fb56468889210e836a690b021770411c441149a10f98eb0` | 16,520,782 |
+| 4.1 | [gutenberg-pd-c4p1-r20261204T050838Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c4p1-r20261204T050838Z) | 97 | `open-library-gutenberg-pd-c4p1-r20261204T050838Z-reference-cc0-pd.tar.gz` | `6ca43041940ddf292bbd4ed4ce67877debb24e09e45949ff619920eda03c6489` | 17,860,856 |
+| 4.2 | [gutenberg-pd-c4p2-r20261204T050848Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c4p2-r20261204T050848Z) | 97 | `open-library-gutenberg-pd-c4p2-r20261204T050848Z-reference-cc0-pd.tar.gz` | `e372649c0141921763db68716f16209af7f132ebfa462d5c4a8a3a9ba691a6f1` | 14,965,173 |
 
 ## Recalled 2026-12-04
 
