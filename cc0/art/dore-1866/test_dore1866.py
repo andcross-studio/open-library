@@ -140,6 +140,19 @@ class ImageChecks(unittest.TestCase):
         framed = base.copy()
         framed[:2, :] = 5
         self.assertFalse(rectify.edge_residue(Image.fromarray(framed, "L"), 245)["pass"])
+        corner = base.copy()
+        corner[-110:, -3:] = 235  # a 3 px sliver along the last tenth of one edge only
+        r = rectify.edge_residue(Image.fromarray(corner, "L"), 245)
+        self.assertFalse(r["pass"])
+        self.assertEqual(r["edges"]["right"]["sliver_segments"], [9])
+        light = base.copy()
+        light[360:480, -200:] = rng.integers(170, 235, (120, 200)).astype(np.uint8)  # light picture at the edge
+        light[360:480:4, -200:] = 120  # its hatching runs to the edge
+        self.assertTrue(rectify.edge_residue(Image.fromarray(light, "L"), 245)["pass"])
+        dark = rng.integers(10, 50, (1200, 900)).astype(np.uint8)  # a dark plate, white strokes reaching the edge
+        strokes = dark.copy()
+        strokes[-120:, -6:][rng.random((120, 6)) < 0.5] = 240
+        self.assertEqual(rectify.edge_residue(Image.fromarray(strokes, "L"), 245)["edges"]["right"]["sliver_segments"], [])
         grey = base.copy()
         grey[:, -14:] = 165  # dore-008's flat grey scan strip, 14 px
         r = rectify.edge_residue(Image.fromarray(grey, "L"), 245)

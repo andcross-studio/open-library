@@ -2,44 +2,44 @@
  "format": "andcross-open-release/1",
  "collection": "dore-1866",
  "repo": "andcross-studio/open-library",
- "tag": "dore-1866-v1.1",
+ "tag": "dore-1866-v1",
  "license": "Public Domain (plates) / CC0-1.0 (andcross edits)",
  "plates": 243,
  "assets": {
   "colourized-1": {
-   "name": "dore-1866-v1.1-colourized-1.tar.gz",
+   "name": "dore-1866-v1-colourized-1.tar.gz",
    "variant": "colourized",
    "part": 1,
    "parts": 2,
-   "sha256": "0d68d1a3eec549f95b04c2c249c5cca91cf653b6d16bddd1b435c27aff7829d0",
-   "bytes": 1891766593,
+   "sha256": "bcfc67d250f1496da6060e4757c2c3d7b8eca6c936ceea3c3574742d0d14557b",
+   "bytes": 1889489275,
    "files": 119
   },
   "colourized-2": {
-   "name": "dore-1866-v1.1-colourized-2.tar.gz",
+   "name": "dore-1866-v1-colourized-2.tar.gz",
    "variant": "colourized",
    "part": 2,
    "parts": 2,
-   "sha256": "55f772e0d76b51620907215ff5f3fe336f4d674b38f7e713e0e50d85fa8b417c",
-   "bytes": 1884101447,
+   "sha256": "62dbf4303fe85769e1da3a6a888bccd9ba7094cf1128c57aab479743611305d4",
+   "bytes": 1879963964,
    "files": 123
   },
   "originals": {
-   "name": "dore-1866-v1.1-originals.tar.gz",
+   "name": "dore-1866-v1-originals.tar.gz",
    "variant": "originals",
    "part": 1,
    "parts": 1,
-   "sha256": "0f60bcbaa5665ea34ed852a754b72eda597bbf1b2aaec889dc0ea7ad6a0c3ad2",
-   "bytes": 1114671885,
+   "sha256": "9f6b243d01a7348324410a9fc52432ee247067a860ec3b91c0223c7e19e3437c",
+   "bytes": 1114675149,
    "files": 243
   },
   "processed": {
-   "name": "dore-1866-v1.1-processed.tar.gz",
+   "name": "dore-1866-v1-processed.tar.gz",
    "variant": "processed",
    "part": 1,
    "parts": 1,
-   "sha256": "74feee5014b8126e4ef9f3b8ae69ca2f0a6ca799ef064c08bcf733daa6f148de",
-   "bytes": 1302635756,
+   "sha256": "7a6ff7590ac3a661250665069a56dcfd5ba163bbd38cd2613da140bba0ad85ae",
+   "bytes": 1299852031,
    "files": 243
   },
   "table": {
@@ -47,17 +47,17 @@
    "variant": "table",
    "part": 1,
    "parts": 1,
-   "sha256": "f872c0012e7800de865437cab0b0deb7761d772046962a429219e39eb9b57365",
-   "bytes": 1618209,
+   "sha256": "f04110663705e715e8f064d789bc35a1d1f49c951f6fa1d3d70502fa6bd038ba",
+   "bytes": 1697231,
    "files": 1
   },
   "thumbnails": {
-   "name": "dore-1866-v1.1-thumbnails.tar.gz",
+   "name": "dore-1866-v1-thumbnails.tar.gz",
    "variant": "thumbnails",
    "part": 1,
    "parts": 1,
-   "sha256": "3be9806e5c589f0836f8cf342f8ebba3a6e948272cb4b136e38e811ac7edf35c",
-   "bytes": 44032764,
+   "sha256": "b353e6e6f15b4e73dadfcfce2c69c59000edaeb97134f299ffafbd481f821381",
+   "bytes": 44083347,
    "files": 485
   }
  }

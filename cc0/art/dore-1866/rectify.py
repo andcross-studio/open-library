@@ -51,6 +51,11 @@ EDGE = 2
 BAND_FRAC = (0.025, 0.05)  # the interior band an edge strip is compared with, clear of any strip a crop left behind
 PAPER_D, INK_D, CHROMA_D = 0.30, 0.35, 12.0
 FLAT_D, FLAT_STD = 20.0, 0.45
+SEGMENTS = 10     # each edge is also judged in this many segments: a sliver near one corner hides in a whole-edge mean
+NEAR = (10, 24)   # px in: the plate just inside, that a segment's strip is compared with
+SLIVER_D = 30.0   # a sliver: lines this much lighter than the plate NEAR in, in one run from the edge
+SLIVER_COVER = 0.75  # ...and continuous: the outer EDGE px that light along at least this share of the segment
+                     # (confirmed slivers 0.77-1.0; dore-025's highlight strokes at its lower edge 0.57 at most)
 MESH_PASSES = 6
 RESIDUE_STEPS = 3
 
@@ -370,7 +375,9 @@ def geometry_ok(met: Dict[str, Any], bars: Dict[str, Any]) -> bool:
 def edge_residue(img, paper: int) -> Dict[str, Any]:
     """No 2 px edge strip may differ from the band 2.5-5 % in: paper share (+0.30), near-black share (+0.35), a flat
     strip (median tone > 20 levels off with under 0.45 of the band's texture), and on colour plates median chroma above
-    the band's 95th percentile (+12). The iOS Doré lane's dore_checks.py at 822d84cd5."""
+    the band's 95th percentile (+12). Each edge is also judged in 10 segments: a run of >= 2 lines from the edge more
+    than 30 levels lighter than the plate 10-24 px in, then one step down, continuous along >= 75 % of the segment, is a
+    sliver. The iOS Doré lane's dore_checks.py at 78f177540."""
     import numpy as np
     L = np.asarray(img.convert("L")).astype(np.float32)
     chroma = None
@@ -400,6 +407,48 @@ def edge_residue(img, paper: int) -> Dict[str, Any]:
             cd = float(np.median(chroma[strips[side]]) - np.percentile(chroma[bands[side]], 95))
             e["chroma_d"] = round(cd, 1)
             bad = bad or cd > CHROMA_D
+        # segment by segment: a light sliver along part of the edge (a residual bow near a corner). Per segment, the
+        # mean of each line from the edge in: a sliver is a run of k >= EDGE light lines, then one step down to the
+        # plate (k lines brighter than the plateau NEAR in by SLIVER_D, and one crossing). Hatching parallel to the edge
+        # alternates light and dark every few px, so it crosses many times and is not a sliver.
+        n = w if side in ("top", "bottom") else h
+        slivers, widest = [], 0
+        for i in range(SEGMENTS):
+            a0, a1 = i * n // SEGMENTS, (i + 1) * n // SEGMENTS
+            if side == "top":
+                prof = L[:NEAR[1], a0:a1].mean(axis=1)
+            elif side == "bottom":
+                prof = L[h - NEAR[1]:, a0:a1].mean(axis=1)[::-1]
+            elif side == "left":
+                prof = L[a0:a1, :NEAR[1]].mean(axis=0)
+            else:
+                prof = L[a0:a1, w - NEAR[1]:].mean(axis=0)[::-1]
+            plateau = float(np.median(prof[NEAR[0]:]))
+            k = 0
+            while k < NEAR[0] and prof[k] > plateau + SLIVER_D:
+                k += 1
+            hi, lo, state, crossings = plateau + 0.6 * SLIVER_D, plateau + 0.3 * SLIVER_D, None, 0
+            for v in prof:
+                now = "hi" if v > hi else "lo" if v < lo else state
+                if state is not None and now != state:
+                    crossings += 1
+                state = now
+            if k >= EDGE and crossings <= 1:
+                # continuous along the edge, not scattered highlight strokes (dore-025's rock)
+                if side == "top":
+                    st, nb = L[:EDGE, a0:a1].mean(axis=0), L[NEAR[0]:NEAR[1], a0:a1]
+                elif side == "bottom":
+                    st, nb = L[h - EDGE:, a0:a1].mean(axis=0), L[h - NEAR[1]:h - NEAR[0], a0:a1]
+                elif side == "left":
+                    st, nb = L[a0:a1, :EDGE].mean(axis=1), L[a0:a1, NEAR[0]:NEAR[1]]
+                else:
+                    st, nb = L[a0:a1, w - EDGE:].mean(axis=1), L[a0:a1, w - NEAR[1]:w - NEAR[0]]
+                if float((st > float(np.median(nb)) + SLIVER_D).mean()) >= SLIVER_COVER:
+                    slivers.append(i)
+                    widest = max(widest, k)
+        e["sliver_segments"] = slivers
+        e["sliver_px"] = widest
+        bad = bad or bool(slivers)
         e["pass"] = not bad
         ok = ok and not bad
         edges[side] = e
@@ -499,7 +548,8 @@ def measure(scan, geo: Dict[str, Any], bars: Dict[str, Any]) -> Dict[str, Any]:
         for _ in range(RESIDUE_STEPS):
             for side, e in residue["edges"].items():
                 if not e["pass"]:
-                    pads[order[side]] += ins
+                    # in by the base inset, or by a sliver's width + 1 px where that is wider
+                    pads[order[side]] -= max(-ins, int(e.get("sliver_px", 0)) + 1)
             levels, shipped, residue = cut_at(pads)
             if residue["pass"]:
                 break

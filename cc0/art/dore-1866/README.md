@@ -76,8 +76,9 @@ the stored numbers, and `dore1866.py render` reproduces them from `plates.json` 
 
 - every edge level or plumb to ≤ 0.05° along its full length;
 - the crop-edge-to-border gap changing by ≤ 1 px end to end;
-- no edge residue in black and white or in colour: the outer 2 px against the band 2.5–5 % in, with tests for paper
-  share, near-black share, a flat strip and colour.
+- no edge residue in black and white or in colour: the outer 2 px against the band 2.5–5 % in (paper share, near-black
+  share, a flat strip, colour), and each edge in 10 segments for a continuous light sliver (a run of ≥ 2 lines more than
+  30 levels lighter than the plate 10–24 px in, along ≥ 75 % of the segment).
 
 The edges are measured on the outside-rule render of the same warp, where the line is visible. `checks` records the
 angles before and after, every refinement pass and the residue numbers. A plate that fails a bar is not published
@@ -116,5 +117,5 @@ python3 -I dore1866.py verify dist/dore-1866-v1
 
 ## Status
 
-The 243 plates are measured and cut with crop A, and all 243 pass every bar. 242 are coloured: dore-073 failed the residue bar in colour and ships in black and white. v1.1 adds the 14 plates v1 held back: seed corners for faint borders (`override.seed_corners`), a cubic mesh fallback for pages bowed into an S, and per-plate `mesh_sides`.
+The 243 plates are measured and cut with crop A, and all 243 pass every bar, including the per-segment sliver check (each edge judged in 10 segments, so a light sliver near one corner cannot hide in a whole-edge mean). 242 are coloured: dore-073 failed the residue bar in colour and ships in black and white. Faint borders use hand-checked seed corners (`override.seed_corners`); pages bowed into an S use a cubic mesh fallback.
 the archives until they are fixed, by hand corners in `override` or a better fit.
