@@ -35,6 +35,13 @@ USER_AGENT = "andcross-content-producer/1 (public-domain hymnal ingest)"
 RIGHTS_YEAR_LIMIT = 1930
 TIER_ORDER = {"paraphrase": 0, "quote": 1, "allusion": 2, "theme": 3}
 USE_OPEN = {"tts_allowed": True, "ai_allowed": True, "display_in_ai_results": True}
+CREDITS = {   # one credit line per source family; a provider without one fails the build
+    "ccel": "Text from the Christian Classics Ethereal Library (public domain).",
+    "eebo-tcp": "Text Creation Partnership transcription, CC0 1.0.",
+    "evans-tcp": "Text Creation Partnership transcription, CC0 1.0.",
+    "gutenberg": "Text from Project Gutenberg (public domain in the USA; printed before 1931).",
+}
+RIGHTS_STATUSES = ("cleared", "pending")
 
 
 class HymnError(Exception):
@@ -285,8 +292,7 @@ def build_hymnal(h: Dict, src_path: str, scripture: Scripture, licenses: Dict[st
         "source": [{"provider": h["provider"], "id": h["id"], "url": h["url"], "sha256": h["sha256"],
                     "rights": info["rights"], "print_year": info.get("print_year")}],
         "license": license_key,
-        "credit": ("Text from the Christian Classics Ethereal Library (public domain)." if h["provider"] == "ccel"
-                   else "Text Creation Partnership transcription, CC0 1.0."),
+        "credit": CREDITS[h["provider"]],
         "cover": {"title": h["short_title"], "subtitle": None,
                   "author": ", ".join(c["name"] for c in (h.get("compilers") or [])[:2]) or None,
                   "year": h["year"], "shelf": "hymnals"},
@@ -456,6 +462,13 @@ def build(sources: Dict, sources_dir: str, out_dir: str, hub: Optional[List[str]
             continue
         if batch is not None and h.get("batch", 1) > batch:
             continue
+        rights = h.get("rights") or {}
+        if rights.get("status") not in RIGHTS_STATUSES:
+            raise HymnError("%s: no rights status (cleared|pending) in sources.json" % h["slug"])
+        if rights["status"] == "pending":     # not released anywhere, nor in the index or the verse lookup
+            continue
+        if h["provider"] not in CREDITS:
+            raise HymnError("%s: no credit line for provider %s" % (h["slug"], h["provider"]))
         path = os.path.join(sources_dir, h["file"])
         if not os.path.exists(path):
             raise HymnError("%s: %s missing (run fetch)" % (h["slug"], path))

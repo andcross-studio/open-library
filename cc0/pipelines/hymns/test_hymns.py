@@ -132,12 +132,12 @@ class Build(unittest.TestCase):
                 {"slug": "olney-1779", "batch": 1, "provider": "ccel", "id": "newton/olneyhymns", "parser": "ccel",
                  "file": "olney.xml", "url": "https://example.org/olney.xml", "sha256": sha(CCEL), "title": "Olney Hymns",
                  "short_title": "Olney Hymns", "abbrev": "Olney", "year": 1779, "language": "en", "book_prefix": True,
-                 "tier": "quote", "numbering": "by-book",
+                 "tier": "quote", "numbering": "by-book", "rights": {"status": "cleared"},
                  "compilers": [{"name": "John Newton", "role": "author", "years": "1725–1807"}]},
                 {"slug": "test-psalter-1650", "batch": 1, "provider": "eebo-tcp", "id": "A00000", "parser": "tcp-psalter",
                  "file": "psalter.xml", "url": "https://example.org/psalter.xml", "sha256": sha(TCP), "title": "Psalms",
                  "short_title": "Psalter", "abbrev": "Ps.", "year": 1650, "language": "en", "kind": "psalm",
-                 "tier": "paraphrase", "numbering": "psalm", "compilers": []},
+                 "tier": "paraphrase", "numbering": "psalm", "compilers": [], "rights": {"status": "cleared"}},
             ],
         }
         self.out = os.path.join(d, "out")
@@ -235,6 +235,24 @@ class Build(unittest.TestCase):
         with self.assertRaises(hymns.HymnError):
             hymns.build(self.sources, self.src, self.out, None, 1, ["olney-1779"])
 
+    def test_pending_hymnal_is_left_out_everywhere(self):
+        self.sources["hymnals"][1]["rights"] = {"status": "pending", "reason": "translator unproven"}
+        hymns.build(self.sources, self.src, self.out, None, 1, None)
+        with open(os.path.join(self.out, "hymns.points.jsonl"), encoding="utf-8") as f:
+            text = f.read()
+        self.assertNotIn("test-psalter-1650", text)       # no hymnal, no index member, no verse ref
+
+    def test_rights_status_required(self):
+        del self.sources["hymnals"][0]["rights"]
+        with self.assertRaises(hymns.HymnError):
+            hymns.build(self.sources, self.src, self.out, None, 1, None)
+
+    def test_credit_per_source_family(self):
+        self.assertEqual(self.by["hymnal:olney-1779"]["credit"], hymns.CREDITS["ccel"])
+        self.assertIn("Text Creation Partnership", self.by["hymnal:test-psalter-1650"]["credit"])
+        self.assertIn("Project Gutenberg", hymns.CREDITS["gutenberg"])
+        self.assertNotIn("Text Creation Partnership", hymns.CREDITS["gutenberg"])
+
     def test_pin_gate(self):
         self.sources["hymnals"][1]["sha256"] = "0" * 64
         with self.assertRaises(hymns.HymnError):
@@ -326,6 +344,13 @@ class SourcesFile(unittest.TestCase):
             self.assertTrue(h["url"].startswith("https://"), h["slug"])
             self.assertNotIn("hymnary.org", h["url"], h["slug"])
             self.assertIn(h["provider"], s["license_keys"], h["slug"])
+            self.assertIn(h["provider"], hymns.CREDITS, h["slug"])
+            r = h.get("rights") or {}
+            self.assertIn(r.get("status"), ("cleared", "pending"), h["slug"])
+            if r["status"] == "pending":
+                self.assertTrue(r.get("reason"), h["slug"])
+            else:
+                self.assertTrue(r.get("basis") or r.get("persons"), h["slug"])   # every clearance says why
 
 
 if __name__ == "__main__":

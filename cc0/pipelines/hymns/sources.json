@@ -38,7 +38,22 @@
    "tier": "quote",
    "default_authors": null,
    "numbering": "by-book",
-   "pron": true
+   "pron": true,
+   "rights": {
+    "status": "cleared",
+    "persons": [
+     {
+      "name": "John Newton",
+      "wikidata": "Q357301",
+      "died": "1807-12-21"
+     },
+     {
+      "name": "William Cowper",
+      "wikidata": "Q315537",
+      "died": "1800-04-25"
+     }
+    ]
+   }
   },
   {
    "slug": "watts-psalms-1719",
@@ -73,7 +88,17 @@
      "role": "author",
      "years": "1674–1748"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "persons": [
+     {
+      "name": "Isaac Watts",
+      "wikidata": "Q537034",
+      "died": "1748-11-25"
+     }
+    ]
+   }
   },
   {
    "slug": "watts-hymns-1707",
@@ -107,7 +132,17 @@
      "role": "author",
      "years": "1674–1748"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "persons": [
+     {
+      "name": "Isaac Watts",
+      "wikidata": "Q537034",
+      "died": "1748-11-25"
+     }
+    ]
+   }
   },
   {
    "slug": "watts-divine-songs-1866",
@@ -137,7 +172,18 @@
      "years": "1674–1748"
     }
    ],
-   "kind": "song"
+   "kind": "song",
+   "rights": {
+    "status": "cleared",
+    "basis": "Watts's own songs; the 1866 printing is a facsimile edition.",
+    "persons": [
+     {
+      "name": "Isaac Watts",
+      "wikidata": "Q537034",
+      "died": "1748-11-25"
+     }
+    ]
+   }
   },
   {
    "slug": "episcopal-hymnal-1916",
@@ -160,7 +206,11 @@
      "years": null
     }
    ],
-   "tune_from_p": true
+   "tune_from_p": true,
+   "rights": {
+    "status": "pending",
+    "reason": "A 1916 anthology of about 310 authors; every contributor's death year must be shown to be 1955 or earlier."
+   }
   },
   {
    "slug": "christian-hymn-book-1861",
@@ -182,7 +232,11 @@
      "role": "compiler",
      "years": "1788–1866"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1861: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1861 - 15) >= 110)."
+   }
   },
   {
    "slug": "longfellow-book-of-hymns",
@@ -209,7 +263,11 @@
      "role": "editor",
      "years": "1822–1882"
     }
-   ]
+   ],
+   "rights": {
+    "status": "pending",
+    "reason": "A 1910 printing of the anthology; every contributor's death year must be shown to be 1955 or earlier."
+   }
   },
   {
    "slug": "montgomery-sacred-poems-1854",
@@ -238,7 +296,11 @@
      "role": "author",
      "years": "1771–1854"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1854: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1854 - 15) >= 110)."
+   }
   },
   {
    "slug": "winkworth-lyra-germanica-1861",
@@ -265,6 +327,17 @@
     "name": "Catherine Winkworth",
     "role": "translator",
     "years": "1827–1878"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Catherine Winkworth of German originals (16th–18th c.); Printed 1861: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1861 - 15) >= 110).",
+    "persons": [
+     {
+      "name": "Catherine Winkworth",
+      "wikidata": "Q444095",
+      "died": "1878-07-01"
+     }
+    ]
    }
   },
   {
@@ -292,6 +365,17 @@
     "name": "Catherine Winkworth",
     "role": "translator",
     "years": "1827–1878"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Catherine Winkworth of German originals (16th–18th c.).",
+    "persons": [
+     {
+      "name": "Catherine Winkworth",
+      "wikidata": "Q444095",
+      "died": "1878-07-01"
+     }
+    ]
    }
   },
   {
@@ -319,6 +403,17 @@
     "name": "Catherine Winkworth",
     "role": "translator",
     "years": "1827–1878"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Catherine Winkworth of German chorales (16th–18th c.).",
+    "persons": [
+     {
+      "name": "Catherine Winkworth",
+      "wikidata": "Q444095",
+      "died": "1878-07-01"
+     }
+    ]
    }
   },
   {
@@ -347,7 +442,18 @@
     "role": "translator",
     "years": "1827–1878"
    },
-   "print_year": 1884
+   "print_year": 1884,
+   "rights": {
+    "status": "cleared",
+    "basis": "Catherine Winkworth's history with her own translations of German hymns (12th–18th c.).",
+    "persons": [
+     {
+      "name": "Catherine Winkworth",
+      "wikidata": "Q444095",
+      "died": "1878-07-01"
+     }
+    ]
+   }
   },
   {
    "slug": "cox-hymns-from-the-german-1864",
@@ -374,6 +480,17 @@
     "name": "Frances Elizabeth Cox",
     "role": "translator",
     "years": "1812–1897"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Frances Elizabeth Cox of German originals (16th–18th c.).",
+    "persons": [
+     {
+      "name": "Frances Elizabeth Cox",
+      "wikidata": "Q63485999",
+      "died": "1897-09-23"
+     }
+    ]
    }
   },
   {
@@ -401,6 +518,17 @@
     "name": "Frances Elizabeth Cox",
     "role": "translator",
     "years": "1812–1897"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Frances Elizabeth Cox; Printed 1841: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1841 - 15) >= 110).",
+    "persons": [
+     {
+      "name": "Frances Elizabeth Cox",
+      "wikidata": "Q63485999",
+      "died": "1897-09-23"
+     }
+    ]
    }
   },
   {
@@ -428,7 +556,23 @@
      "role": "translator",
      "years": "1823–1907"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Jane Borthwick and Sarah Findlater of German originals (16th–19th c.).",
+    "persons": [
+     {
+      "name": "Jane Laurie Borthwick",
+      "wikidata": "Q18085489",
+      "died": "1897-09-07"
+     },
+     {
+      "name": "Sarah Laurie Borthwick Findlater",
+      "wikidata": "Q18576994",
+      "died": "1907"
+     }
+    ]
+   }
   },
   {
    "slug": "gerhardt-spiritual-songs-1867",
@@ -467,6 +611,10 @@
     "name": "John Kelly",
     "role": "translator",
     "years": null
+   },
+   "rights": {
+    "status": "pending",
+    "reason": "Translator John Kelly is not identified in an open authority; printed 1867, after the 1861 bound."
    }
   },
   {
@@ -494,6 +642,17 @@
     "name": "James Waddell Alexander",
     "role": "translator",
     "years": "1804–1859"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by James Waddel Alexander; Printed 1861: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1861 - 15) >= 110).",
+    "persons": [
+     {
+      "name": "James Waddel Alexander",
+      "wikidata": "Q6144958",
+      "died": "1859-07-31"
+     }
+    ]
    }
   },
   {
@@ -516,7 +675,11 @@
      "role": "translator",
      "years": "1827–1909"
     }
-   ]
+   ],
+   "rights": {
+    "status": "pending",
+    "reason": "Initialled contributors (T. S. M., P. G., W. R., T. P., C. P. C.) are unidentified; Frances Bevan (Q18810716) died 1909."
+   }
   },
   {
    "slug": "neale-eastern-church",
@@ -544,7 +707,18 @@
     "role": "translator",
     "years": "1818–1866"
    },
-   "print_year": 1866
+   "print_year": 1866,
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Mason Neale of Greek originals (5th–9th c.).",
+    "persons": [
+     {
+      "name": "John Mason Neale",
+      "wikidata": "Q246018",
+      "died": "1866-08-06"
+     }
+    ]
+   }
   },
   {
    "slug": "chatfield-greek-poets",
@@ -572,7 +746,18 @@
     "role": "translator",
     "years": "1808–1896"
    },
-   "print_year": 1876
+   "print_year": 1876,
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Allen W. Chatfield of Greek originals (2nd–9th c.).",
+    "persons": [
+     {
+      "name": "Allen William Chatfield",
+      "wikidata": "Q76318063",
+      "died": "1896-01-10"
+     }
+    ]
+   }
   },
   {
    "slug": "prudentius-pope-hymns",
@@ -607,7 +792,11 @@
      "years": "348–c. 413"
     }
    ],
-   "print_year": 1905
+   "print_year": 1905,
+   "rights": {
+    "status": "pending",
+    "reason": "Co-translator R. F. Davis has no death year in an open authority (Wikidata, LoC, VIAF checked); R. Martin Pope (Q70203472) died 1944."
+   }
   },
   {
    "slug": "brownlie-latin-hymns-1896",
@@ -634,6 +823,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -661,6 +861,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -688,6 +899,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -715,6 +937,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -742,6 +975,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -769,6 +1013,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -796,6 +1051,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -825,7 +1091,18 @@
      "role": "author",
      "years": "1857–1925"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "basis": "John Brownlie's own hymns.",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
+   }
   },
   {
    "slug": "brownlie-russian-church-1920",
@@ -852,6 +1129,17 @@
     "name": "John Brownlie",
     "role": "translator",
     "years": "1857–1925"
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by John Brownlie of Greek, Latin and Russian liturgical originals (2nd–14th c.).",
+    "persons": [
+     {
+      "name": "John Brownlie",
+      "wikidata": "Q11978929",
+      "died": "1925-11-18"
+     }
+    ]
    }
   },
   {
@@ -879,6 +1167,10 @@
     "name": "Joseph Morris",
     "role": "translator",
     "years": null
+   },
+   "rights": {
+    "status": "cleared",
+    "basis": "Translations by Joseph Morris of Narberth (dates unrecorded); Printed 1854: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1854 - 15) >= 110)."
    }
   },
   {
@@ -901,7 +1193,11 @@
      "role": "editor",
      "years": "1860–1953"
     }
-   ]
+   ],
+   "rights": {
+    "status": "pending",
+    "reason": "The Welsh originals' authors are not yet checked one by one; H. Elvet Lewis (Q5921714) died 1953."
+   }
   },
   {
    "slug": "waring-hymns-and-meditations",
@@ -930,7 +1226,17 @@
      "role": "author",
      "years": "1823–1910"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "persons": [
+     {
+      "name": "Anna Laetitia Waring",
+      "wikidata": "Q4767193",
+      "died": "1910"
+     }
+    ]
+   }
   },
   {
    "slug": "van-dyke-hymns-of-today-1922",
@@ -959,7 +1265,17 @@
      "role": "author",
      "years": "1852–1933"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "persons": [
+     {
+      "name": "Henry van Dyke",
+      "wikidata": "Q950959",
+      "died": "1933-04-10"
+     }
+    ]
+   }
   },
   {
    "slug": "scottish-psalter-1650",
@@ -987,7 +1303,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP A76561 (1650)"
+   "edition": "TCP A76561 (1650)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1650: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1650 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "bay-psalm-book-1640",
@@ -1025,7 +1345,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP N00001 (1640)"
+   "edition": "TCP N00001 (1640)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1640: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1640 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "new-england-psalter-1651",
@@ -1058,7 +1382,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP N00012 (1651)"
+   "edition": "TCP N00012 (1651)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1651: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1651 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "sternhold-hopkins-1562",
@@ -1091,7 +1419,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP A13988 (1562)"
+   "edition": "TCP A13988 (1562)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1562: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1562 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "boyd-psalms-1646",
@@ -1117,7 +1449,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP B01589 (1646)"
+   "edition": "TCP B01589 (1646)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1646: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1646 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "barton-psalms-1698",
@@ -1143,7 +1479,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP A27970 (1698)"
+   "edition": "TCP A27970 (1698)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1698: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1698 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "baxter-psalms-1692",
@@ -1169,7 +1509,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP A27939 (1692)"
+   "edition": "TCP A27939 (1692)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1692: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1692 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "whole-book-of-psalms-1688",
@@ -1200,7 +1544,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP A27921 (1688)"
+   "edition": "TCP A27921 (1688)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1688: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1688 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "sternhold-hopkins-1565",
@@ -1231,7 +1579,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP A14033 (1565)"
+   "edition": "TCP A14033 (1565)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1565: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1565 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "sternhold-hopkins-1578",
@@ -1262,7 +1614,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP A14186 (1578)"
+   "edition": "TCP A14186 (1578)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1578: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1578 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "new-england-psalter-1695",
@@ -1282,7 +1638,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP N00584 (1695)"
+   "edition": "TCP N00584 (1695)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1695: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1695 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "new-england-psalter-1698",
@@ -1302,7 +1662,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP N00673 (1698)"
+   "edition": "TCP N00673 (1698)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1698: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1698 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "barlow-watts-psalms-1785",
@@ -1333,7 +1697,11 @@
    "kind": "psalm",
    "tier": "paraphrase",
    "numbering": "psalm",
-   "edition": "TCP N14926 (1785)"
+   "edition": "TCP N14926 (1785)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1785: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1785 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "barton-six-centuries-1688",
@@ -1359,7 +1727,11 @@
    "kind": "hymn",
    "tier": "theme",
    "numbering": "sequential",
-   "edition": "TCP A26725 (1688)"
+   "edition": "TCP A26725 (1688)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1688: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1688 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "occom-choice-collection-1774",
@@ -1385,7 +1757,11 @@
    "kind": "hymn",
    "tier": "theme",
    "numbering": "sequential",
-   "edition": "TCP N10659 (1774)"
+   "edition": "TCP N10659 (1774)",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1774: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1774 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "herbert-select-hymns-1697",
@@ -1423,7 +1799,11 @@
      "role": "author",
      "years": "1593–1633"
     }
-   ]
+   ],
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1697: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1697 - 15) >= 110). TEI header carries the TCP CC0 dedication."
+   }
   },
   {
    "slug": "otterbein-hymnal-1890",
@@ -1456,7 +1836,11 @@
    "skip_sections": [
     "THE OTTERBEIN HYMNAL"
    ],
-   "chorus_each": true
+   "chorus_each": true,
+   "rights": {
+    "status": "pending",
+    "reason": "An 1890 anthology of about 290 authors; every contributor's death year must be shown to be 1955 or earlier."
+   }
   },
   {
    "slug": "universalist-hymns-1846",
@@ -1490,7 +1874,23 @@
    "edition": "Project Gutenberg eBook #20476",
    "tier": "theme",
    "numbering": "sequential",
-   "layout": "hymn-div"
+   "layout": "hymn-div",
+   "rights": {
+    "status": "cleared",
+    "basis": "Printed 1846: every contributor was writing by then, so dying after 1955 would mean living past 110 (bound: 1956 - (1846 - 15) >= 110).",
+    "persons": [
+     {
+      "name": "John Greenleaf Adams",
+      "wikidata": "Q6236199",
+      "died": "1897"
+     },
+     {
+      "name": "Edwin Hubbell Chapin",
+      "wikidata": "Q5346528",
+      "died": "1880"
+     }
+    ]
+   }
   },
   {
    "slug": "lutheran-hymn-book-1912",
@@ -1520,7 +1920,11 @@
    "tier": "theme",
    "numbering": "sequential",
    "layout": "poetry",
-   "start_after": "HYMNS"
+   "start_after": "HYMNS",
+   "rights": {
+    "status": "pending",
+    "reason": "The Gutenberg copy carries a 1927 alteration (printing year unproven), and it is an anthology needing every contributor checked."
+   }
   }
  ]
 }

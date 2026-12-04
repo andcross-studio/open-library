@@ -39,19 +39,25 @@ spoken forms and tiers.
 
 ## Releases
 
-| Release | Hymnals | Asset (cc0-pd) | SHA-256 |
+| Release | Contents | Asset (cc0-pd) | SHA-256 |
 |---|---|---|---|
-| [`hymnals-batch1-r20261203T222748Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch1-r20261203T222748Z) | 37 | `open-library-hymnals-batch1-r20261203T222748Z-reference-cc0-pd.tar.gz` | `fea1ae04f8df45a5b1006cf079dd670961997ab62fd439b4a1bf4f427ca47001` |
-| [`hymnals-batch2-r20261204T020454Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch2-r20261204T020454Z) | 14 new, 7 corrected | `open-library-hymnals-batch2-r20261204T020454Z-reference-cc0-pd.tar.gz` | `a684630835aed1fab131df30eb710c570793ba08d7554003de263c231602bd7c` |
-| [`hymnals-olney-fix-r20261204T030735Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-olney-fix-r20261204T030735Z) | Olney 1779 v2 | `open-library-hymnals-olney-fix-r20261204T030735Z-reference-cc0-pd.tar.gz` | `ba0a43462e30ec1bcea2f0c2eebc543a43e8188f14aadcc07511d609b85f4d7e` |
+| [`hymnals-batch1-r20261204T043447Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch1-r20261204T043447Z) | 32 hymnals (incl. Olney 1779 v2) | `open-library-hymnals-batch1-r20261204T043447Z-reference-cc0-pd.tar.gz` | `694334d9d8f15e2325b31d3c9cc48bb21c54f455d33a7af1c3c2f4ebc2579869` |
+| [`hymnals-batch2-r20261204T043447Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch2-r20261204T043447Z) | 13 hymnals + cumulative `hymntexts:index` and `crossrefs:hymns` | `open-library-hymnals-batch2-r20261204T043447Z-reference-cc0-pd.tar.gz` | `2720676ce12ddc6621d3ab7bed497eac366e9ea938a821ef3ce3342a99430546` |
 
-Each archive holds one JSONL file per hymnal, plus `hymntexts:index` and `crossrefs:hymns` (cumulative).
+These supersede the recalled `hymnals-batch1-r20261203T222748Z`, `hymnals-batch2-r20261204T020454Z` and `hymnals-olney-fix-r20261204T030735Z`.
 
-**Held out until their rights are cleared for worldwide public domain:**
-- the 1916 Episcopal Hymnal: every author's death year must be confirmed;
-- the Evangelical Lutheran Hymn-Book: Gutenberg's copy carries a 1927 alteration, so its printing year must be confirmed.
+**Rights.** Each hymnal in `sources.json` has a `rights` record, and the build releases only those marked `cleared`.
 
-Their pins stay in `sources.json`, but their records are not in these releases, nor in the index or the verse lookup.
+A cleared hymnal names its people with Wikidata ids and death dates, or it states its basis. There are two bases:
+- **The printing-date bound:** a contributor to a book printed in 1861 or earlier would have to have lived past 110 to die after 1955.
+- **The TCP CC0 dedication.**
+
+`pending` records carry their reason. Eight hymnals are pending:
+- Prudentius tr. Pope and Davis: R. F. Davis is unproven.
+- Gerhardt's *Spiritual Songs*: the translator John Kelly is unidentified.
+- Bevan's *Ter Steegen* II: its initialled contributors are unidentified.
+- Lewis's *Sweet Singers of Wales*: the authors of the Welsh originals are unchecked.
+- Otterbein 1890, Longfellow's *Book of Hymns* (1910 printing), Episcopal 1916, Lutheran 1912: anthologies printed after 1861.
 
 ## Corrections and pronunciation
 
