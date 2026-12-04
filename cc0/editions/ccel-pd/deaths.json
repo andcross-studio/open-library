@@ -875,6 +875,20 @@
    "description": "English historian, classicist, and cricketer (1812-1891)",
    "source": "https://www.wikidata.org/w/index.php?title=Q4205941&oldid=2558974739"
   },
+  "charles e blumenthal|translator|1870": {
+   "name": "CHARLES E. BLUMENTHAL",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
   "charles finney|author|1944": {
    "name": "Charles Finney",
    "role": "author",
@@ -1132,6 +1146,22 @@
    "description": "British preacher, author, pastor and evangelist (1834-1892)",
    "source": "https://www.wikidata.org/w/index.php?title=Q278825&oldid=2574962908"
   },
+  "charles w eliot|translator|1909": {
+   "name": "Charles W. Eliot",
+   "role": "translator",
+   "edition_year": 1909,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "death": 1926,
+   "birth": 1834,
+   "method": "wikidata",
+   "qid": "Q1066447",
+   "lastrevid": 2573322387,
+   "label": "Charles William Eliot",
+   "description": "American educator (1834–1926)",
+   "source": "https://www.wikidata.org/w/index.php?title=Q1066447&oldid=2573322387"
+  },
   "charles william bingham|translator|": {
    "name": "Bingham, Charles William",
    "role": "translator",
@@ -1163,6 +1193,34 @@
    "label": "Claud Field",
    "description": "translator",
    "source": "https://www.wikidata.org/w/index.php?title=Q16775654&oldid=2555800941"
+  },
+  "daniel k winder|translator|1898": {
+   "name": "winder, daniel k.",
+   "role": "translator",
+   "edition_year": 1898,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "dav das wis|translator|1904": {
+   "name": "Dav Das Wis",
+   "role": "translator",
+   "edition_year": 1904,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "david laing|translator|1846": {
    "name": "DAVID LAING",
@@ -1947,6 +2005,20 @@
    "label": "Omont, Henri Auguste, 1857-1940",
    "source": "http://id.loc.gov/authorities/names/nr89007641"
   },
+  "hannibal codr et to|translator|1900": {
+   "name": "Father Hannibal Codr et to",
+   "role": "translator",
+   "edition_year": 1900,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
   "hannibal codretto|translator|1900": {
    "name": "Father Hannibal Codretto",
    "role": "translator",
@@ -2189,6 +2261,37 @@
    "source": "https://www.wikidata.org/w/index.php?title=Q328513&oldid=2573319045",
    "chosen_by": "religious-description"
   },
+  "henry g boon|translator|1851": {
+   "name": "HenRy G. Boon",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "hyacinth hage|translator|1898": {
+   "name": "hage, hyacinth",
+   "role": "translator",
+   "edition_year": 1898,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1900,
+   "birth": 1851,
+   "method": "loc",
+   "label": "Hage, Hyacinth, 1851-1900",
+   "source": "http://id.loc.gov/authorities/names/no00080640"
+  },
   "international evangelical and colportage mission of algoma and north-west|author|1899": {
    "name": "International Evangelical and Colportage Mission of Algoma and the North-West",
    "role": "author",
@@ -2278,6 +2381,20 @@
     "candidates": []
    }
   },
+  "j h de vries|translator|1918": {
+   "name": "J.H. de Vries",
+   "role": "translator",
+   "edition_year": 1918,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
   "j h jowett|author|1911": {
    "name": "J. H. Jowett",
    "role": "author",
@@ -2349,6 +2466,23 @@
      }
     ]
    }
+  },
+  "j w mackail|translator|1907": {
+   "name": "J. W. Mackail",
+   "role": "translator",
+   "edition_year": 1907,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1945,
+   "birth": 1859,
+   "method": "loc",
+   "label": "Mackail, J. W. (John William), 1859-1945",
+   "source": "http://id.loc.gov/authorities/names/n80067181"
   },
   "jacob behmen|author|1901": {
    "name": "Jacob Behmen",
@@ -2729,6 +2863,35 @@
    "description": "English Presbyterian clergyman",
    "source": "https://www.wikidata.org/w/index.php?title=Q1765615&oldid=2565613127"
   },
+  "john henry newman|translator|1920": {
+   "name": "John Henry Newman",
+   "role": "translator",
+   "edition_year": 1920,
+   "ccel": null,
+   "status": "ambiguous",
+   "checked": "2026-12-04",
+   "candidates": [
+    {
+     "qid": "Q44490",
+     "label": "John Henry Newman",
+     "description": "English cleric and cardinal (1801–1890)",
+     "birth": 1801,
+     "death": 1890
+    }
+   ],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "Newman, J. H. (John Henry), 1858-",
+      "uri": "http://id.loc.gov/authorities/names/no2003046849",
+      "birth": 1858,
+      "death": null
+     }
+    ]
+   }
+  },
   "john king|translator|1996": {
    "name": "King, Rev. John",
    "role": "translator",
@@ -2798,6 +2961,45 @@
       "uri": "http://id.loc.gov/authorities/names/nb2016025028",
       "birth": 1929,
       "death": 2014
+     }
+    ]
+   }
+  },
+  "john mcclintock|translator|1870": {
+   "name": "JOHN M’CLINTOCK",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "ambiguous",
+    "checked": "2026-12-04",
+    "candidates": [
+     {
+      "heading": "McClintock, John, 1814-1870",
+      "uri": "http://id.loc.gov/authorities/names/nr89011918",
+      "birth": 1814,
+      "death": 1870
+     },
+     {
+      "heading": "McClintock, J. C. (John Calvin), 1843-1903",
+      "uri": "http://id.loc.gov/authorities/names/no99036616",
+      "birth": 1843,
+      "death": 1903
+     },
+     {
+      "heading": "McClintock, John N. (John Norris), 1846-1914",
+      "uri": "http://id.loc.gov/authorities/names/n87927309",
+      "birth": 1846,
+      "death": 1914
+     },
+     {
+      "heading": "McClintock, John S., 1847-1937",
+      "uri": "http://id.loc.gov/authorities/names/n99259405",
+      "birth": 1847,
+      "death": 1937
      }
     ]
    }
@@ -3094,13 +3296,30 @@
    "edition_year": 1910,
    "ccel": null,
    "status": "not_found",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "candidates": [],
    "loc": {
     "status": "not_found",
     "checked": "2026-12-04",
     "candidates": []
    }
+  },
+  "leonard a wheatley|translator|1901": {
+   "name": "LEONARD A. WHEATLEY πα",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1895,
+   "birth": 1835,
+   "method": "loc",
+   "label": "Wheatley, L. A. (Leonard Abercrombie), 1835-1895",
+   "source": "http://id.loc.gov/authorities/names/no96039856"
   },
   "lewis campbell|translator|1894": {
    "name": "Lewis Campbell",
@@ -3391,6 +3610,34 @@
     "candidates": []
    }
   },
+  "mus postxx|translator|1851": {
+   "name": "Mus. Postxx",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "muss swanwick|translator|1851": {
+   "name": "Muss SWANWICK",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
   "of lyon irenaeus|author|1920": {
    "name": "St. Irenaeus, Bishop of Lyon",
    "role": "author",
@@ -3502,6 +3749,23 @@
    "label": "Cattermole, Richard, 1795?-1858",
    "source": "http://id.loc.gov/authorities/names/n85387767"
   },
+  "r milligan|translator|1870": {
+   "name": "milligan, r. (robert)",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1875,
+   "birth": 1814,
+   "method": "loc",
+   "label": "Milligan, R. (Robert), 1814-1875",
+   "source": "http://id.loc.gov/authorities/names/no93013936"
+  },
   "rand ek|translator|1918": {
    "name": "rand_ek",
    "role": "translator",
@@ -3593,6 +3857,22 @@
    "label": "Richard Hooker",
    "description": "English bishop and Anglican Divine",
    "source": "https://www.wikidata.org/w/index.php?title=Q443783&oldid=2572164239"
+  },
+  "robert aston coffin|translator|1848": {
+   "name": "Robert Aston Coffin",
+   "role": "translator",
+   "edition_year": 1848,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "death": 1885,
+   "birth": 1819,
+   "method": "wikidata",
+   "qid": "Q7343011",
+   "lastrevid": 2543652992,
+   "label": "Robert Coffin",
+   "description": "Catholic bishop (1819-1885)",
+   "source": "https://www.wikidata.org/w/index.php?title=Q7343011&oldid=2543652992"
   },
   "robert e smith|translator|1921": {
    "name": "Robert E. Smith",
@@ -3739,6 +4019,37 @@
     "candidates": []
    }
   },
+  "siz walter scorr|translator|1851": {
+   "name": "Siz WALTER Scorr",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "sophia taylor|translator|1870": {
+   "name": "Sophia Taylor",
+   "role": "translator",
+   "edition_year": 1870,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1911,
+   "birth": 1817,
+   "method": "loc",
+   "label": "Taylor, Sophia, 1817-1911",
+   "source": "http://id.loc.gov/authorities/names/no2023126509"
+  },
   "stephen mackenna|translator|": {
    "name": "Stephen MacKenna",
    "role": "translator",
@@ -3755,6 +4066,23 @@
    "description": "Irish journalist, linguist and writer (1872–1934)",
    "source": "https://www.wikidata.org/w/index.php?title=Q7609867&oldid=2570709427",
    "chosen_by": "ccel-author-page"
+  },
+  "stewart means|translator|1901": {
+   "name": "Rev. Stewart Means",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "resolved",
+   "checked": "2026-12-04",
+   "loc": {
+    "status": "resolved",
+    "checked": "2026-12-04"
+   },
+   "death": 1940,
+   "birth": 1852,
+   "method": "loc",
+   "label": "Means, Stewart, 1852-1940",
+   "source": "http://id.loc.gov/authorities/names/no2008066909"
   },
   "susanna winkworth|translator|1910": {
    "name": "Susanna Winkworth",
@@ -3785,6 +4113,15 @@
     ]
    }
   },
+  "swanwick|translator|1851": {
+   "name": "Miss Swanwick",
+   "role": "translator",
+   "edition_year": 1851,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": []
+  },
   "t lewys|translator|1905": {
    "name": "T. Lewys",
    "role": "translator",
@@ -3814,6 +4151,34 @@
    "label": "Thomas Aquinas",
    "description": "Italian Dominican friar, philosopher, Catholic priest, and Doctor of the Church (1225–1274)",
    "source": "https://www.wikidata.org/w/index.php?title=Q9438&oldid=2576382139"
+  },
+  "thomas bailey saund ers crown vo|translator|1901": {
+   "name": "THOMAS BAILEY SAUND ERS. Crown 8vo",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
+  },
+  "thomas bailey saunders crown vo|translator|1901": {
+   "name": "THOMAS BAILEY SAUNDERS. Crown 8vo",
+   "role": "translator",
+   "edition_year": 1901,
+   "ccel": null,
+   "status": "not_found",
+   "checked": "2026-12-04",
+   "candidates": [],
+   "loc": {
+    "status": "not_found",
+    "checked": "2026-12-04",
+    "candidates": []
+   }
   },
   "thomas bailey saunders wipf|translator|1901": {
    "name": "THOMAS BAILEY SAUNDERS Wipf",
@@ -3902,22 +4267,9 @@
     }
    ],
    "loc": {
-    "status": "ambiguous",
+    "status": "not_found",
     "checked": "2026-12-04",
-    "candidates": [
-     {
-      "heading": "M'Crie, Thomas, 1797-1875",
-      "uri": "http://id.loc.gov/authorities/names/n90719946",
-      "birth": 1797,
-      "death": 1875
-     },
-     {
-      "heading": "M'Crie, Thomas, 1772-1835",
-      "uri": "http://id.loc.gov/authorities/names/n89607204",
-      "birth": 1772,
-      "death": 1835
-     }
-    ]
+    "candidates": []
    }
   },
   "thomas meyers|translator|": {
