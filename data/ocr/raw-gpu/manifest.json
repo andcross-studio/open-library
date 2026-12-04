@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aphrahat-parisot-1907-v2-r20261204T203709Z",
+   "title": "Aphraatis Sapientis Persae Demonstratio XXIII et Indices (Patrologia Syriaca, Pars I, Tomus II) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aphrahat-parisot-1907-v2-r20261204T203709Z",
+   "assets": {
+    "ocr-manifest.json": "529acefae1b4cf8186d5dc236b5365f733c1d16342f804ca51a633d28a934608",
+    "open-library-raw-ocr-aphrahat-parisot-1907-v2-r20261204T203709Z-reference-cc0-pd.tar.gz": "ee9e4a315ad17f5ed3f86cd25de619b93416c54373a4d294a0156ced72c89cc8",
+    "release-manifest.json": "9866e3fcadd7fb190d465ebb4c085929872142cf20bd2c73920617d521a13f2a"
+   },
+   "works": [
+    {
+     "work": "aphrahat-parisot-1907-v2",
+     "title": "Aphraatis Sapientis Persae Demonstratio XXIII et Indices (Patrologia Syriaca, Pars I, Tomus II)",
+     "author": "Aphrahat the Persian Sage",
+     "edition": "Jean Parisot & René Graffin, Patrologia Syriaca I.2 (Paris: Firmin-Didot, 1907)",
+     "language": "syr",
+     "source_url": "https://archive.org/details/patrologiasyriac02graf",
+     "scan": {
+      "url": "https://archive.org/download/patrologiasyriac02graf/patrologiasyriac02graf.pdf",
+      "details_url": "https://archive.org/details/patrologiasyriac02graf",
+      "bytes": 27978673,
+      "sha1_ia": "1d619238a0b1c965bd3eee939723a9e38a340679"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-mosul-syriac",
+      "file": "mosul_east_syriac.safetensors",
+      "license": "Apache-2.0",
+      "doi": "10.5281/zenodo.24615674",
+      "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+     },
+     "jsonl_sha256": "36d8d465b4605e9b64cf749dbc42a968068de5e02c2342a38adf9ae6a4fc54b8",
+     "pdf_pages": 741,
+     "pages_with_detected_lines": 738
+    }
+   ]
   }
  ]
 }
