@@ -12,6 +12,7 @@ These are public-domain Christian and theology works taken from Project Gutenber
 - **Life+70 countries:** every named author, translator, editor and introduction writer died by 1955. An unnamed translation counts only from an edition of 1925 or earlier. A translator or editor named in the text but missing from the catalog holds the work back.
 - **Project Gutenberg's terms:** its licence, trademark and credit lines are removed from the text. The source is credited here, in each work's metadata and in each archive's NOTICE.
 - **Anonymous works:** an anonymous translation or work passes only on `basis: anonymous-70-from-publication`. It must have been published by 1930 and more than 70 years ago, with a logged identity search that names no one: the title page, preface and full text, Gutenberg's catalog, Open Library and the Library of Congress. Every pin records its `basis`, and anonymous works carry their search evidence.
+- **Title-page translation statements:** a work whose title page says it is a translation ("Translated from the French by …", "by an Irish Carmelite", initials, a pseudonym, "authorized translation", "under the superintendence of the author") is treated as one even when the catalog names no translator. Unnamed, initialled, pseudonymous and descriptor translators take the anonymous-works identity search. A named translator without a proven death year is pending.
 - **Anthologies:** every contributor counts as an author. An anthology passes only from an edition of 1865 or earlier.
 - **Our edits** are CC0. They are the typography normalisation, recorded per record as a change with the original kept.
 
@@ -21,19 +22,19 @@ Producer: `tools/historic-books/gutenberg_pd.py` in theology-books (PR #3574).
 
 | Cohort.part | Tag | Works | Asset | SHA-256 | Bytes |
 |---|---|---|---|---|---|
-| 1.1 | [gutenberg-pd-c1p1-r20261204T065355Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p1-r20261204T065355Z) | 74 | `open-library-gutenberg-pd-c1p1-r20261204T065355Z-reference-cc0-pd.tar.gz` | `6ba27bb99620eeba9ef82687c2f5fbc0359c09bb3804656116918d7ca3fb8c36` | 28,967,246 |
-| 1.2 | [gutenberg-pd-c1p2-r20261204T065432Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p2-r20261204T065432Z) | 74 | `open-library-gutenberg-pd-c1p2-r20261204T065432Z-reference-cc0-pd.tar.gz` | `82dfe0b58d2905ed09ba07ced06c0a2a362ae2e3ac0c11a043f44967f1456404` | 41,135,337 |
-| 1.3 | [gutenberg-pd-c1p3-r20261204T065529Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p3-r20261204T065529Z) | 74 | `open-library-gutenberg-pd-c1p3-r20261204T065529Z-reference-cc0-pd.tar.gz` | `dac6bbaf31c3a486a8584a9be4916f10740208a7d74c7fca5baaf055f372954b` | 22,604,429 |
-| 1.4 | [gutenberg-pd-c1p4-r20261204T065557Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p4-r20261204T065557Z) | 73 | `open-library-gutenberg-pd-c1p4-r20261204T065557Z-reference-cc0-pd.tar.gz` | `5e8b74e6c5756cb2cdaef3c6a816c88fdd330ff4aa67b42a42c3e02429bc795d` | 19,564,026 |
-| 2.1 | [gutenberg-pd-c2p1-r20261204T065636Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p1-r20261204T065636Z) | 72 | `open-library-gutenberg-pd-c2p1-r20261204T065636Z-reference-cc0-pd.tar.gz` | `66b2f49191720c5a27eea7dc263506a1036253ff1344ba1f352ccb333fc65ef1` | 19,808,346 |
-| 2.2 | [gutenberg-pd-c2p2-r20261204T065701Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p2-r20261204T065701Z) | 72 | `open-library-gutenberg-pd-c2p2-r20261204T065701Z-reference-cc0-pd.tar.gz` | `074afa5251e51b0628120c49f80d8003c8943b39841b5b3f37c25da0abeb54f9` | 19,278,534 |
-| 2.3 | [gutenberg-pd-c2p3-r20261204T065731Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p3-r20261204T065731Z) | 72 | `open-library-gutenberg-pd-c2p3-r20261204T065731Z-reference-cc0-pd.tar.gz` | `b9feaaf0ae1d2aa6f7f5d7867414570cfec859325350f7dc5240cf7875e30968` | 24,854,956 |
-| 2.4 | [gutenberg-pd-c2p4-r20261204T065753Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p4-r20261204T065753Z) | 69 | `open-library-gutenberg-pd-c2p4-r20261204T065753Z-reference-cc0-pd.tar.gz` | `52ad0c2ffa5294973ae029afebe35dbd7d25cff058bd4b9fb6fecf8725743c6f` | 20,889,076 |
-| 3.1 | [gutenberg-pd-c3p1-r20261204T065805Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p1-r20261204T065805Z) | 67 | `open-library-gutenberg-pd-c3p1-r20261204T065805Z-reference-cc0-pd.tar.gz` | `996c0b7ffed9ece3fec14cd006011ccea8eb99b5a6e19e83ab27f3afe37f7c93` | 34,164,114 |
-| 3.2 | [gutenberg-pd-c3p2-r20261204T065821Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p2-r20261204T065821Z) | 67 | `open-library-gutenberg-pd-c3p2-r20261204T065821Z-reference-cc0-pd.tar.gz` | `b062120c4f6d4a9b5e03908e42a596ce609b4f4fd8715a43b7f9f8c1eecd6003` | 26,913,561 |
-| 3.3 | [gutenberg-pd-c3p3-r20261204T065839Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p3-r20261204T065839Z) | 67 | `open-library-gutenberg-pd-c3p3-r20261204T065839Z-reference-cc0-pd.tar.gz` | `46426b1c12f01e26d260ff52729a8902c07fa0d4d3b0af2bcb6ef574af77bd29` | 23,018,568 |
-| 3.4 | [gutenberg-pd-c3p4-r20261204T065858Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p4-r20261204T065858Z) | 66 | `open-library-gutenberg-pd-c3p4-r20261204T065858Z-reference-cc0-pd.tar.gz` | `061b112acc76314f249a89d15fac523a639add49c13485750b4e57c299ca9897` | 16,016,616 |
-| 4.1 | [gutenberg-pd-c4p1-r20261204T065916Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c4p1-r20261204T065916Z) | 93 | `open-library-gutenberg-pd-c4p1-r20261204T065916Z-reference-cc0-pd.tar.gz` | `c601ffb22a22f8db0e597851e692dcec66c53cf5efe46c2184f947732ecd6408` | 17,701,465 |
+| 1.1 | [gutenberg-pd-c1p1-r20261204T125117Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p1-r20261204T125117Z) | 72 | `open-library-gutenberg-pd-c1p1-r20261204T125117Z-reference-cc0-pd.tar.gz` | `9efd99261a5dbf59abaa386382fefab47e1e9dbab310fb002221d3f66d9d55c7` | 27,911,559 |
+| 1.2 | [gutenberg-pd-c1p2-r20261204T125127Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p2-r20261204T125127Z) | 72 | `open-library-gutenberg-pd-c1p2-r20261204T125127Z-reference-cc0-pd.tar.gz` | `cb75fc1715dd78745d117a5f463720d208f7754525d0ac21bc5c0744295d6b8e` | 40,749,163 |
+| 1.3 | [gutenberg-pd-c1p3-r20261204T125141Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p3-r20261204T125141Z) | 72 | `open-library-gutenberg-pd-c1p3-r20261204T125141Z-reference-cc0-pd.tar.gz` | `50057c74d2c18e64da54f7ce06c95947cab6649ac8f73e445a6523e9bd16a1c8` | 20,113,447 |
+| 1.4 | [gutenberg-pd-c1p4-r20261204T125151Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c1p4-r20261204T125151Z) | 72 | `open-library-gutenberg-pd-c1p4-r20261204T125151Z-reference-cc0-pd.tar.gz` | `922c7af17ecdcedcc7df4116982295622defcb39ae1513e322e5b23e9ee4e658` | 17,387,029 |
+| 2.1 | [gutenberg-pd-c2p1-r20261204T125224Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p1-r20261204T125224Z) | 69 | `open-library-gutenberg-pd-c2p1-r20261204T125224Z-reference-cc0-pd.tar.gz` | `f6c02666a8584554fb49ff954ec7b6c31e67bbd4acc582f878b450b79b96c34c` | 18,225,522 |
+| 2.2 | [gutenberg-pd-c2p2-r20261204T125242Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p2-r20261204T125242Z) | 69 | `open-library-gutenberg-pd-c2p2-r20261204T125242Z-reference-cc0-pd.tar.gz` | `70e098a19a8461bc893e509b6aee968af9309838e9a2ba69fa91a3dc3dda096d` | 18,968,181 |
+| 2.3 | [gutenberg-pd-c2p3-r20261204T125307Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p3-r20261204T125307Z) | 69 | `open-library-gutenberg-pd-c2p3-r20261204T125307Z-reference-cc0-pd.tar.gz` | `7955c19380c27b7570d268c5071904e7dfc590a5a7aabf27731c6a00c3f31a50` | 23,381,403 |
+| 2.4 | [gutenberg-pd-c2p4-r20261204T125325Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c2p4-r20261204T125325Z) | 69 | `open-library-gutenberg-pd-c2p4-r20261204T125325Z-reference-cc0-pd.tar.gz` | `020b2e727a7f4884c8e2a49b29949ad8c071d2643e9d1d1f5df227de33130a27` | 21,106,732 |
+| 3.1 | [gutenberg-pd-c3p1-r20261204T125356Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p1-r20261204T125356Z) | 63 | `open-library-gutenberg-pd-c3p1-r20261204T125356Z-reference-cc0-pd.tar.gz` | `61ad2ebf251d1986f8d7689e45b30772763faabf9d5ac36e58dbfcd34d4e265a` | 28,983,560 |
+| 3.2 | [gutenberg-pd-c3p2-r20261204T125431Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p2-r20261204T125431Z) | 63 | `open-library-gutenberg-pd-c3p2-r20261204T125431Z-reference-cc0-pd.tar.gz` | `978768d39984d94ab34841d6939d461868af3e57dabd3cd0df295892090ab642` | 24,815,728 |
+| 3.3 | [gutenberg-pd-c3p3-r20261204T125500Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p3-r20261204T125500Z) | 63 | `open-library-gutenberg-pd-c3p3-r20261204T125500Z-reference-cc0-pd.tar.gz` | `2c9228463e26b5c120c22c8edc0bc86e093a32eab53397ccf0656f43622ec5cb` | 21,373,004 |
+| 3.4 | [gutenberg-pd-c3p4-r20261204T125542Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c3p4-r20261204T125542Z) | 63 | `open-library-gutenberg-pd-c3p4-r20261204T125542Z-reference-cc0-pd.tar.gz` | `4afad52a3f7ca750d65b023135ec10330bff989deed37f0b6bec6e857373bf68` | 15,169,426 |
+| 4.1 | [gutenberg-pd-c4p1-r20261204T125606Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c4p1-r20261204T125606Z) | 91 | `open-library-gutenberg-pd-c4p1-r20261204T125606Z-reference-cc0-pd.tar.gz` | `c8d33c8dbe060a58370eb622d66b22d3431214784f28eb9fe632c172fd045ad9` | 17,260,112 |
 | 4.2 | [gutenberg-pd-c4p2-r20261204T065938Z](https://github.com/andcross-studio/open-library/releases/tag/gutenberg-pd-c4p2-r20261204T065938Z) | 93 | `open-library-gutenberg-pd-c4p2-r20261204T065938Z-reference-cc0-pd.tar.gz` | `008c78f818269b6900ad23b2c1d40b9700e010a41490ef91a61588df6550a8fd` | 14,252,491 |
 
 ## Recalled 2026-12-04
@@ -82,3 +83,19 @@ A third round followed. Edition years are now read from the imprint. Six works w
 - `gutenberg-pd-c3p4-r20261204T053106Z` (M)
 - `gutenberg-pd-c4p1-r20261204T053123Z` (R)
 - `gutenberg-pd-c4p2-r20261204T053146Z` (R)
+
+A fourth round followed ol-review on this PR. Some title pages state a translation the catalog does not record. 33 works are now pending, among them pg6583, pg9184 and pg6733. Four of the reviewer's cases cleared on a logged identity search: pg63294, pg72720, pg24507 and pg60488. pg18170 (Frings) has no translation statement and only English editions on record, so it stays on `author-death`. These releases were recalled and are superseded by the table above:
+
+- `gutenberg-pd-c1p1-r20261204T065355Z`
+- `gutenberg-pd-c1p2-r20261204T065432Z`
+- `gutenberg-pd-c1p3-r20261204T065529Z`
+- `gutenberg-pd-c1p4-r20261204T065557Z`
+- `gutenberg-pd-c2p1-r20261204T065636Z`
+- `gutenberg-pd-c2p2-r20261204T065701Z`
+- `gutenberg-pd-c2p3-r20261204T065731Z`
+- `gutenberg-pd-c2p4-r20261204T065753Z`
+- `gutenberg-pd-c3p1-r20261204T065805Z`
+- `gutenberg-pd-c3p2-r20261204T065821Z`
+- `gutenberg-pd-c3p3-r20261204T065839Z`
+- `gutenberg-pd-c3p4-r20261204T065858Z`
+- `gutenberg-pd-c4p1-r20261204T065916Z`

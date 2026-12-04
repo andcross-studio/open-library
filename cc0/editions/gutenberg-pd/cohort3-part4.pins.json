@@ -2,31 +2,6 @@
  "format": "andcross-gutenberg-pins/1",
  "works": [
   {
-   "id": "pg72047",
-   "resource_id": "gutenberg:72047",
-   "work_id": "pg72047-revelation-st-john-divine-b-interpretation",
-   "title": "The Revelation of St. John the Divine : $b An interpretation",
-   "author": "Ames, A. H. (Alfred Henno)",
-   "pub_year": 1897,
-   "pub_year_basis": "header-original-publication",
-   "author_death_year": 1910,
-   "translator": null,
-   "translator_death_year": null,
-   "editor": null,
-   "editor_death_year": null,
-   "anonymous_translator": false,
-   "basis": "author-death",
-   "basis_evidence": null,
-   "us_rights": "Public domain in the USA.",
-   "license": "pd-gutenberg",
-   "url": "https://www.gutenberg.org/ebooks/72047",
-   "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/72047/pg72047.txt",
-   "sha256": "72d4c127736a228661cfe6a8c6c794b01e11682a953ab568f44d1c97efcd7c75",
-   "bytes": 328980,
-   "content_sha256": "e3cec9d4e293626f9e18009697a765133a602ea6d513b2eb4ca01a35bff994e9",
-   "meta_sha256": "0747c2a6c2e7640af4020046a761900eeaa73353d42c043830e49a69b271f042"
-  },
-  {
    "id": "pg20560",
    "resource_id": "gutenberg:20560",
    "work_id": "pg20560-letters-his-friends",
@@ -48,7 +23,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/20560/pg20560.txt",
    "sha256": "4a78833d39cf020091101dc26fbf9052c4288337dc874269b9dbf4b0bc3959b0",
    "bytes": 331332,
-   "content_sha256": "7cd9c8d20cd53d24ba5f8cb34d8b74f12f5643814e3ded16473071ed9a87d7b8",
+   "content_sha256": "60f90e4ac93ad80848ee8bb0c8070b5d3444f5bbe93bd1ebc30a4576c0a70200",
    "meta_sha256": "9f508062c708642eb0c16d8b280f84f1fad6cd0cb7f09f7ff2020c21097b2347"
   },
   {
@@ -73,7 +48,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/52973/pg52973.txt",
    "sha256": "4ead5444f155bed94f51acd342bfc1b7876b5135c86ec782612674d4e741035c",
    "bytes": 711778,
-   "content_sha256": "409a96ca38945a44b3dfd3de3b2a1bb592736c5fe45f31f898eae2ca7435570c",
+   "content_sha256": "3f96382a986d3c0f474eb74c1abcf61366d85f98fea3e736fba2269c06436137",
    "meta_sha256": "f02109943cfb17b54e5a2a2f9d81f4291ed7918ff82bf459670148268e2c7c57"
   },
   {
@@ -98,7 +73,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/55575/pg55575.txt",
    "sha256": "96ec96f6319f607d63104aafc8fa38b3158120d65adc6b6db107f16fa49960d1",
    "bytes": 431438,
-   "content_sha256": "4dbb867e137943d2d417b9d75a10c09b61763af76b29899cf4310cfbd75094ed",
+   "content_sha256": "198e3cb174fe3f161674d497a7dbe702f1257ed6298236841c0de1bb5a83f0ce",
    "meta_sha256": "7e31c35e75f95c51d70b80c5171d5512da12e65dc5a1c01332166b1e065da7fa"
   },
   {
@@ -123,7 +98,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/48100/pg48100.txt",
    "sha256": "5e5f9ba208f65183a438ac969cbb34b232d79392b4fe8f6b4e1bfdd9c77eaf4d",
    "bytes": 378467,
-   "content_sha256": "e280c59e3fb80866c584fbeaffc36994c4a10b4bdf42231625755263b005b855",
+   "content_sha256": "5410f241382948dd51e745506100d86f34b2e4a97b5d00af329ce8f641da86a6",
    "meta_sha256": "99e773c457ee844093e61978dedaa246a1b5b65d9c120270567e6ed28483730b"
   },
   {
@@ -148,33 +123,8 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/48872/pg48872.txt",
    "sha256": "4c9a4bceb41ef01a8d0e9637947ad2718e7d17def2f81865bab2e4b2a8e1afa7",
    "bytes": 385664,
-   "content_sha256": "23d05268010474c69750e8c73149f43ae94860176ac1723863aea4fa0ad6d549",
+   "content_sha256": "a5e44e4ff8a9f9279c123c0a16f9e91576ab967a194311ed4261fd5d183b730f",
    "meta_sha256": "49136cf1f0170ab86b22029d3af4ad5abb8b16d950a1170bad74f560fba6e527"
-  },
-  {
-   "id": "pg32157",
-   "resource_id": "gutenberg:32157",
-   "work_id": "pg32157-priests-women-families",
-   "title": "Priests, Women, and Families",
-   "author": "Michelet, Jules",
-   "pub_year": 1874,
-   "pub_year_basis": "front-matter-imprint",
-   "author_death_year": 1874,
-   "translator": null,
-   "translator_death_year": null,
-   "editor": null,
-   "editor_death_year": null,
-   "anonymous_translator": false,
-   "basis": "author-death",
-   "basis_evidence": null,
-   "us_rights": "Public domain in the USA.",
-   "license": "pd-gutenberg",
-   "url": "https://www.gutenberg.org/ebooks/32157",
-   "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/32157/pg32157.txt",
-   "sha256": "4efcb1ec389b9ee89ae2388640861abc64c5e5a892e74af9f7f15cd42014a208",
-   "bytes": 425014,
-   "content_sha256": "082dcf91af738efc51f4e4640d49606144d2bcd4571dba9a17cdad9e3b8b2650",
-   "meta_sha256": "8e270d9c7c14530a988fd433e841ad676290e7957c870c501ae40e229935bb2e"
   },
   {
    "id": "pg9783",
@@ -198,7 +148,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/9783/pg9783.txt",
    "sha256": "c0e762c2fd7a36a3483e2fe2baf0cb0b9973cfb1eca0813fc477056ae0c6a74a",
    "bytes": 717198,
-   "content_sha256": "26035b8de65db15053863e46a09413ce8bd6f1ac50a9f395cf40dea828c76ed6",
+   "content_sha256": "850829efcea729025e56006c45a103bb7f3ec65941d2b3719f3ac4ca0ae8a40b",
    "meta_sha256": "772dd062e1e2d800d7646dff7bacf1b602418ea706d317f1853a0afff6b611c5"
   },
   {
@@ -223,7 +173,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/33194/pg33194.txt",
    "sha256": "036bf614bc6c6c287ec6cf43e8e2b8f19e50c1800964af83f86060059727a5e0",
    "bytes": 301886,
-   "content_sha256": "283b2442ffd6df2a909d73be175eecbb48a8146f4d061fa51d573f4b768b4107",
+   "content_sha256": "d3942619965d92fc39cf42698ee23edf89057968b99e985125714454161f288b",
    "meta_sha256": "c92174ad721f23f9a869aa3ab638adacf16a907b78dd07d63e8e12c31226c8b7"
   },
   {
@@ -248,7 +198,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/55665/pg55665.txt",
    "sha256": "cd2a1e5a6a6ad3a823d5d82f107221ed5dce0088e76f8947d9511e7748bd3fb0",
    "bytes": 165591,
-   "content_sha256": "e34ef6c3157eef6ab68b0b797d53c7ea76166ce841e35c9fb1b2fe6770b169bf",
+   "content_sha256": "dfb3f7421ff312f86be962558b2ec31ac83be5fefbe2a6f9c4c762a76b4936fb",
    "meta_sha256": "b5e7615d579b6322139dde5e504c109dd24945c45a44c0901d3014fb32bdba1b"
   },
   {
@@ -273,7 +223,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/13133/pg13133.txt",
    "sha256": "fc207fdfff6d911e6a6353035c55f681daa6711c24afb7221ae18a3c8b5ae326",
    "bytes": 243422,
-   "content_sha256": "3e66f6dee8605fbd7e97aceab8d80671ecb74a11d0f8c5b4b182acaaa87885f4",
+   "content_sha256": "bb51b934b2b8ada1384c291eb7487a30ddba500a60531490c1c709bc964d41e6",
    "meta_sha256": "b5df6de0f4b9040e6f4bfd75fd5e7e952698c273f5b6662eb1a4c71bdb30b416"
   },
   {
@@ -298,7 +248,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/36857/pg36857.txt",
    "sha256": "a9578c396f5241476c4eb58b94f6068ca34a9dd26be92649f933e3b0d9271ed1",
    "bytes": 714728,
-   "content_sha256": "b5c59619acbac7adaccfac4797245b9e713c262f1f44688887f96aa18d383d47",
+   "content_sha256": "9f552422ce402b52f16742493ae8527e15791f778b40387706e0c0a44a1a5e0b",
    "meta_sha256": "fa427a6af31a65a08ca634ed2620ba258b12bb46710e5235aa6c8db6a9fe91a8"
   },
   {
@@ -323,7 +273,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/39118/pg39118.txt",
    "sha256": "75d94c751fbe4a9d1954308657769fb4dd515e9e9eb1964d7134d10dc722ca25",
    "bytes": 130292,
-   "content_sha256": "4ff54022e17721f0d9a4a039ac4f7a2218b29822b9b788467df6301cec2aabca",
+   "content_sha256": "d5f4d3ecab1f9e0ffc4c108ec49d8e369e04d2b102df066877fd2526e2817b2b",
    "meta_sha256": "9d92afa9548e5f2ee137387ee1eebe4edd5219b96f4bdeb438b9f08a55efa85b"
   },
   {
@@ -348,7 +298,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/41500/pg41500.txt",
    "sha256": "f9fba6efa51bc4adab9e28e518b8123436839eabdced3492f25e7bffe951ddfb",
    "bytes": 126611,
-   "content_sha256": "2c0a05fc4ae4dfbdd9860e3755bdf5ce4633c6c2f367a093a5a872aa348d48db",
+   "content_sha256": "39eb6b95ebe4af8742ebf87a83e5174a52aedcf497ca3d4444e56acf7429ceaf",
    "meta_sha256": "8e205ac323439e385c15659f8d9f52a65c434275f2c01717daea97614c1f8050"
   },
   {
@@ -373,7 +323,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/14629/pg14629.txt",
    "sha256": "9aef13dc1ba7572bc012da49848c7c08b9927c9065f5b98be51d8dd8ccbc2508",
    "bytes": 92808,
-   "content_sha256": "0c8121098f543ce2791599b3701d1d0927199fb0d7eabfe2c4da2fde3f8b37eb",
+   "content_sha256": "89964e703aebd3c9783fdbe1f26680252d2e77233c50a69a618d6f7ce0b228af",
    "meta_sha256": "0e5462e38d8aafb4f0d58aed05a04cd62786e5f3b9029bfa483270cfebbb2556"
   },
   {
@@ -398,7 +348,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/9782/pg9782.txt",
    "sha256": "d8d9e7147c61aeb93b8663d340fff9e228778d5f963fd01373c0435413b1a548",
    "bytes": 713730,
-   "content_sha256": "2a6c5b849574264a94b98b9b6b2ebdb04c78d888fb292263c0fa5ed00e702560",
+   "content_sha256": "98f401d8ff779830ddfd22f5c477179b74d8158382abd7784d8a4cae78ef9de5",
    "meta_sha256": "8134b38ba53a1d0c304de98a4c0c525b0eaf67a0d0530aff246d8f005eb64a2e"
   },
   {
@@ -423,7 +373,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/51655/pg51655.txt",
    "sha256": "ddca7b4d5c17bf579a8a61d99c903398b3fbb7341acb552c576a62a7502b97fb",
    "bytes": 382975,
-   "content_sha256": "4349132a8439955f03271fd87dcabfaf6adace544a1bac32cd4e1d62af55dbe7",
+   "content_sha256": "00790c5e4ab169142f62d8b258e98e5746b3eece09263a0779e67ba0b87c801f",
    "meta_sha256": "47922f8088157ac637dd6ea9bf6bc207dfd87c112d16c4eec844ce190d5f9a69"
   },
   {
@@ -448,7 +398,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/42360/pg42360.txt",
    "sha256": "18aa85082e9278c5f4b9668d4128c98f6285a8637b94277d4e2ed3ee41ef1b3f",
    "bytes": 281655,
-   "content_sha256": "687c21716a49a1f8e2f412cf61e853033e880ac61f1d1de8841291307b7e26fd",
+   "content_sha256": "613881627ea0c508ea8c080aea448721c832242f85de700b41973fbccebc8c6b",
    "meta_sha256": "53b4cf623a10972cac5fcd72483a4b08ca7ec505430795b5824f0d2bedb1a491"
   },
   {
@@ -473,7 +423,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/8068/pg8068.txt",
    "sha256": "df10fe037a2d5b56a2a82f3a290e069a1816a0cfcf04d66f6368672e70ad12e5",
    "bytes": 1514476,
-   "content_sha256": "a18a0a1303841a5a40896d2ce7e164b9e9106a0235bac383d0b7fbf4d54404a1",
+   "content_sha256": "68dec8970a7c987c7a035bb0a6f8c934734b9eb50c23165bd6d087aae41b12a6",
    "meta_sha256": "093f5364114e9ebde1f5e10fb44b24e2c90bb68455cd9666b8570d3237543b9c"
   },
   {
@@ -498,7 +448,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/35408/pg35408.txt",
    "sha256": "7000585d00335cfb0e2c4947953d67e0c4c7fd831f36273727e4f23dfa5f7c4d",
    "bytes": 992209,
-   "content_sha256": "017eed28c43c5a84f18cbf3ad02e66c2c9e341cc1734140b5408a780fec666ba",
+   "content_sha256": "c8795146df106a141e4d3c80c10bf02a4d18253d815454c2aced0514f362901d",
    "meta_sha256": "ee453379d3da9120f8854434107b38e8898cda82524bde1cbb708704629a9e85"
   },
   {
@@ -523,7 +473,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/12744/pg12744.txt",
    "sha256": "d1a41b00652829005334c872a726fb9a88c57027bcd12a6c22a2466aa3b1f5ff",
    "bytes": 438366,
-   "content_sha256": "239efd407f625c6fa57af2d5681f2af455bb7d871444d61e4b43721f993da97a",
+   "content_sha256": "838fa5837c64c3b754d1eb1b8fc1be50beac1de44997185212c0489ca43a7667",
    "meta_sha256": "d1cbbc50a7076db77a1fd8805a416ce0498d0655688ca8c9cf9e1564499cf483"
   },
   {
@@ -548,7 +498,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/43373/pg43373.txt",
    "sha256": "afd24c175521992c19d26779f24a1e7ea761fb8336867ccc39006a72fad61d20",
    "bytes": 32917,
-   "content_sha256": "09a9d0c17f20fb8bdce725049c7fd083592fc4dee6f5b17c4a0044fec68b2dfc",
+   "content_sha256": "48948c68de4759c71877b65b9cba59e5f4db7f3619e20b716a10b6e47d1c7b7e",
    "meta_sha256": "f12b6f32959bd66967b986da9187d154608fd2d54fc7cb370634217bce0ca591"
   },
   {
@@ -573,7 +523,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/10004/pg10004.txt",
    "sha256": "938679c1efb32d8e328452c583029693f9c38f3292fc6d0d163c68cb941b94cf",
    "bytes": 301281,
-   "content_sha256": "5abb2b748d7f542354f79f061fb9baff8a865634bf95a5d1e3a0b800695e50c2",
+   "content_sha256": "c100c96720dc2bbc84a5f108b35538fb1e87a99b408f07056c3bd1ca32fb6dfa",
    "meta_sha256": "78e2fa3baf8a1a0c500fdf90e99f265916621801c41ac3f7f4ca392825508a1a"
   },
   {
@@ -598,7 +548,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/16307/pg16307.txt",
    "sha256": "9b15a6f35f8cf0f72997aa6d7868dcb588bd92299c37918b2cb5835fd9227ea4",
    "bytes": 291095,
-   "content_sha256": "eddc315c042bac3b0a9ff92d4c7cedcb313f5989d9e96a480df7106d17e0dd7f",
+   "content_sha256": "18ce168e5cf58cebb9a5db661fcfbe12ed0e71283cd29db164a3f019b8c2c320",
    "meta_sha256": "295c8c5c6b40090c2278d1c861cf01f723e1476b6ed1d11b9b744253b8779481"
   },
   {
@@ -623,7 +573,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/30882/pg30882.txt",
    "sha256": "af4e7360f809e28b5a4bdfa93598957a010ba012078bb91520a849a08b2a0947",
    "bytes": 191328,
-   "content_sha256": "49c2794a09eb47747c99075fd371d1884a434c2b5903d3835a7dd8bd21e38bf6",
+   "content_sha256": "f33859e31817e8dad26f1e69665e91a42039ba2a6732f0dfd7f397ca0f63ff27",
    "meta_sha256": "fb1fb92854307d10dd955fe230a54d197be5970156d0ee8129d89783f0be5353"
   },
   {
@@ -648,7 +598,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/49091/pg49091.txt",
    "sha256": "0e2ce1966112a77cd7b17711a6a9719a10f32d5983d6bc33770bec46668cbbce",
    "bytes": 204003,
-   "content_sha256": "ba342a6d98f838d2e618a6b5c57b26ca58672ca383f72f94c60b0823d0a6f458",
+   "content_sha256": "dd49e8f9274c4f2ebff36cb1ae782084ada8ebf12e06693abe9b08c432db1d2c",
    "meta_sha256": "975fa8c05f1d714dc83aa15eefff7d8070c67bfac9ce1d5839fcffd4f3426d72"
   },
   {
@@ -673,7 +623,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/11113/pg11113.txt",
    "sha256": "9b25ed95126092c0893c1817e0ce900d911f8e848f21177bfb90397a0b03c2fc",
    "bytes": 274910,
-   "content_sha256": "a7df8930e4991cab20ccc84455972dc23e8a794a6ea7ec1079aa80e3d0e2f430",
+   "content_sha256": "ac2394bc9abc46e45057b2303892ce962f16dc33d6b1ffc192a8bdf719cba582",
    "meta_sha256": "c416d7278d61c0f297ce02d941b790b1dd0febf8146f6ce9d0af2ed5852f5b2e"
   },
   {
@@ -698,7 +648,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/34683/pg34683.txt",
    "sha256": "48bfc500ca390e9d713751c53a6e8f41dac1ac1b2dbc652911f00c8d08ae4a32",
    "bytes": 225726,
-   "content_sha256": "107eb6268d1850f861407a6c56c0edd59d354dfdedf60d19bfd64125f7c638fc",
+   "content_sha256": "a2c8f209f98961980e4490bf7b37b2fa8a71653d54d751f64fd5918757c0e2d2",
    "meta_sha256": "2da034ae4a4d789689df5d19d31812d7a5e8aa17398a197d815d39919f679a69"
   },
   {
@@ -723,7 +673,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/39546/pg39546.txt",
    "sha256": "b5dab72e58ba714df1c1cb8c5f52cd15dbe3e3e75e16e823c4501520993ed780",
    "bytes": 231525,
-   "content_sha256": "6ee7be3b89cb71ec461e8cd00a880ab57f07376c2f97f0ccf549f4de599921e7",
+   "content_sha256": "31403c781d70ab2b04c7a41cf41c227013c14843468a90f3dd30a71c328c0bbf",
    "meta_sha256": "a030da7fbd4cc1998289feefe9c05d20e1f39ce578cdeb7bc4e09ab8a705a2c0"
   },
   {
@@ -748,7 +698,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/8095/pg8095.txt",
    "sha256": "0851207838cb594dea2b1cf2627feb27c9802f097beb3fab9e2c405182b9673d",
    "bytes": 611599,
-   "content_sha256": "cba193f391dfec2adccf9aaf5d4ade70df4e69c49a4c8f56ce69d0f1506ea124",
+   "content_sha256": "84bd31458b5aad3115b228abe8303eb1d87659434b95fecbd4910b9837fe6758",
    "meta_sha256": "c988ed31beaadce963ea847c3f03ff3c0fbd1ff40113ac2daf1e397ffb477a86"
   },
   {
@@ -773,7 +723,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/32016/pg32016.txt",
    "sha256": "007b08d213eac4c2797cb058012d9bd925da48c627b0da17701fb3d5f0ed270b",
    "bytes": 387110,
-   "content_sha256": "7abda8f18f7a68f20bf84499fb5cfc53ac14188c209faf23b42a6937189d0e9f",
+   "content_sha256": "aec527d820842e7bc08f298d3b034b16178538604de187589886ba15aa347566",
    "meta_sha256": "ee38866cd58780dc9b80b5a23360b867e4125dd1a96b61ffec5f62cfc349f0e9"
   },
   {
@@ -798,7 +748,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/55494/pg55494.txt",
    "sha256": "e161c2d73f3745138e310cf7181d1e22c2aa5ffd8dcfb64de5e54c2e6cf2e881",
    "bytes": 314755,
-   "content_sha256": "fc8aeecb0ad95001c4f84ab38b9be63ffba585223e2470aa2a423fbfbb96191d",
+   "content_sha256": "1745420bdf9e64bd5d2b703385ed707ea6144994af170d17638aea34bc88d1b5",
    "meta_sha256": "41299dde8aa67ae818a1c3c1edb7964c719d6f48865bd3eccaaaa1deadf48853"
   },
   {
@@ -823,7 +773,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/10864/pg10864.txt",
    "sha256": "84b2fb3a5df00b030047ca3285b0f92ef05bc981aba3d274d5c095d231bab3a0",
    "bytes": 209677,
-   "content_sha256": "c13b56dba7cda41ba51a06b60b20c77c6e1456c22c61f7f7db899fbc5c019e17",
+   "content_sha256": "6c02b6b7be973abfb53161a11fbcf1e18d7bd3c44502517e3c462d081f12f0f3",
    "meta_sha256": "edc53fa64ccaa9cd65775f7be1480f150142b495d2b27747bea42c4f49eeea72"
   },
   {
@@ -848,7 +798,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/39288/pg39288.txt",
    "sha256": "ede182ab77a0c342513068f93719ec0b980fed071c9145f308cb2a7fffe9850b",
    "bytes": 377251,
-   "content_sha256": "2cf329e31ff45e6e4c8dfd5b69bb2a73f5fc0a2ffc1364488714262decdb8fc2",
+   "content_sha256": "08075422cac52e6720bcbdba230ce67ec0a5880150907a438f8ffa681861ccd3",
    "meta_sha256": "140d4b209bcd062f38d12ea45eaab7059eb53fea7f6f5e36b8133aaa2c3d7338"
   },
   {
@@ -873,7 +823,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/41993/pg41993.txt",
    "sha256": "2ea567fdaec9ff032da33d16d5967c2b37f1a366684f011ea9a17e3023021da7",
    "bytes": 63070,
-   "content_sha256": "9811170c8d4097171d099766857968d9dd9e35bdec080c9617afb38da15dabe2",
+   "content_sha256": "7cae45fb46e5b7e7c5ad1a496012c5c202ca1beaff059dc5f597dcc2a6611c33",
    "meta_sha256": "de7f291f2f8d90d645dc98213d79ae8b65116ecb641897ae425054ed975a5f32"
   },
   {
@@ -898,7 +848,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/18480/pg18480.txt",
    "sha256": "0b5785cc89b380a5b6a7fd837f4e5692101daa27c98e360ff56afeaac80f97d2",
    "bytes": 148404,
-   "content_sha256": "b2dabf8f7f116b22d94b3917e7c4592ff6432b1959daa36adfb9f96729c18a3e",
+   "content_sha256": "d6fe817b3c5ef22fde84b01916b65ec454ca1d0447f9e0a46a8b05987cee2cb8",
    "meta_sha256": "79450d8492055ba2c09df25954ce93e0694bddaf39bea1e17f16771a5d64d71b"
   },
   {
@@ -923,7 +873,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/32844/pg32844.txt",
    "sha256": "5d3739002bd7aa6a7f2073e5a38668ec26f034ed14e3e8729c814326373721ea",
    "bytes": 512921,
-   "content_sha256": "88fd031c682dfce54e7a76f22e8cc809486484154c9caa240ff485ea14ddd6b5",
+   "content_sha256": "a4aee7005ca1ef9ffd8e42d055d952fc2cff5bcee15befdad4d001dd1b9508aa",
    "meta_sha256": "8e5248ab637a1983fe2746f272eb03a386a69b74b33a643ba8f4683064c23e7d"
   },
   {
@@ -948,33 +898,8 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/26204/pg26204.txt",
    "sha256": "e21aaa50a8825310e1c54502ed574f5d1d4045a05ecbd10b4674c763500a6214",
    "bytes": 42480,
-   "content_sha256": "04bcfcae3aa8b92d1d0d5b94699df95a201cab737c888d97e075043f34e6f049",
+   "content_sha256": "7411071095c6b13a2909af4fefe31596d787322c4ee3a95edc7fb5fe43a68870",
    "meta_sha256": "7c73cfe5d28fed52f1bbc3a67b4b46cedcb2fe38bbfbc7ac560a1ec5c9d1989e"
-  },
-  {
-   "id": "pg8495",
-   "resource_id": "gutenberg:8495",
-   "work_id": "pg8495-life-st-frances-rome-others",
-   "title": "The Life of St. Frances of Rome, and Others",
-   "author": "Fullerton, Georgiana",
-   "pub_year": 1889,
-   "pub_year_basis": "latest-contributor-death",
-   "author_death_year": 1885,
-   "translator": null,
-   "translator_death_year": null,
-   "editor": "Capes, J. M. (John Moore)",
-   "editor_death_year": 1889,
-   "anonymous_translator": false,
-   "basis": "author-death",
-   "basis_evidence": null,
-   "us_rights": "Public domain in the USA.",
-   "license": "pd-gutenberg",
-   "url": "https://www.gutenberg.org/ebooks/8495",
-   "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/8495/pg8495.txt",
-   "sha256": "16b83736f7e6187a56f3ac72db3d817b4e2a2498771ec69a46b30a993b3df8f1",
-   "bytes": 511114,
-   "content_sha256": "c152c86a2c027a8d86d9f9c478ca36f95a8c7e461f7ea9eb5dc83ae924152d33",
-   "meta_sha256": "2e9f06c2475fb7e570064cc980c54a50c35ea779fe1613dd20be966ac3f2ba4d"
   },
   {
    "id": "pg15485",
@@ -998,7 +923,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/15485/pg15485.txt",
    "sha256": "5d79cc751cc813accf806f29c8c9ce4db571196eff9d7e6e502c86dd7cd96da0",
    "bytes": 206109,
-   "content_sha256": "490b58932c544109d2f204a2abe52d3a047725bf6e71fa012120a18dde7cad27",
+   "content_sha256": "bf8712e3d911d099749fcbe0b189227d6441610d1fa1a3ff5f7e70cbf929e3a5",
    "meta_sha256": "3cbb5472d997cdc922973d6faf7a038a23649361cb625b7d56aef67df07ba41d"
   },
   {
@@ -1023,7 +948,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/26065/pg26065.txt",
    "sha256": "749bc866bfab326143a4f30be2f78c26aec414ceb27e11961467b9f9165a686a",
    "bytes": 281948,
-   "content_sha256": "63df5e17a5f0fcaab3e24135647e05434eaf143e1920c6c3f165258f8b610273",
+   "content_sha256": "296dc3474540300bead8f522fc4aca48aa922bf8d3c9fd932f890bedd2bf9412",
    "meta_sha256": "7b9ef04d094eb83345d7c3006f377b8259a8b7ab3db4f1bee0cdd38081f63c8c"
   },
   {
@@ -1048,7 +973,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/48182/pg48182.txt",
    "sha256": "994aadf0440e32c4a3765f60fb71387795245a30430456cd945b658423e50d13",
    "bytes": 57080,
-   "content_sha256": "cfe5bbb0b5d265bd575657c9323efe582888625e6b28bbabbda97f483fe37feb",
+   "content_sha256": "560a5deeae0e5e94c1d7967ead3489f53e92bef5ecb44dd8db826d165d992d0b",
    "meta_sha256": "30375504e6958b560dbcdc56b8fd8e7eeaa51d53bc012920fa27f496d6166326"
   },
   {
@@ -1073,7 +998,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/52441/pg52441.txt",
    "sha256": "12abb2c28954ed28c74d240e7346116cbd61b02a39d259f07303b680994e0758",
    "bytes": 166503,
-   "content_sha256": "fea4656ff6e8b7ce13c0f6e309372fed11dd81675e1a65d9af94789ae8f333e4",
+   "content_sha256": "aec8f9c7819cf25cfca2d39cf081a2c57cf249b170720bbf4485784d68c97dce",
    "meta_sha256": "2ce399f92f84c3897fb716aa0dfad058e3e3b52e298865ff53e8ab922a97f15c"
   },
   {
@@ -1098,7 +1023,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/38950/pg38950.txt",
    "sha256": "ac95f33070c76703ba590b6ec2d66669694d530d22ed2ee23471cea3d5418b94",
    "bytes": 334252,
-   "content_sha256": "d785d4d2a5718d922fd5de300d57d07390a25c5fc2d45a18f59a88bae8fa6dc2",
+   "content_sha256": "c7d48c6277f77db50425c83c3012de9f5e9268a1125b42d8665313efbc739f14",
    "meta_sha256": "e44fefcfc84420f12bdb699c5dfc1bfeaac043519912710086d7cb15471910d9"
   },
   {
@@ -1123,7 +1048,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/27707/pg27707.txt",
    "sha256": "b861d0689cbb53c04a243410c5a5dab0174c919a94f6e39988a9cb66959e64c9",
    "bytes": 138398,
-   "content_sha256": "e0c783b9e48fc03dae5aaef9732a0a3500490ee0dad01bce648f355e0ab6d92a",
+   "content_sha256": "800ada8728e083f69e6fe079b2fa6022d9ef4c4fc50b993e1a20f6f605c61adb",
    "meta_sha256": "0bc47e6e744e75dc50a14bd67fbfa9789ba93303a708530d0ab20979f52d9991"
   },
   {
@@ -1148,7 +1073,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/14578/pg14578.txt",
    "sha256": "bbe713b6c4185e44329a4cf509475de484eb704b886b24549c0a9be91083a66e",
    "bytes": 545695,
-   "content_sha256": "63a30a6121ac8b2ece5d54680aa6ec151c0fce758c15d84a3a782f932fd669a5",
+   "content_sha256": "f6098b1d48fbd57c807b0ed732e13b86e7a4f61885d7a0703e76eb1371cc64ec",
    "meta_sha256": "6b5336826ed2c28f5963671926881111e120cb5ccfa76fce904bdd292ed4f687"
   },
   {
@@ -1173,7 +1098,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/16711/pg16711.txt",
    "sha256": "3f68a99c8c7f604b71ff8e1dbd5b5db288e2129dceb02de19dc8bbf22e9fe076",
    "bytes": 1107243,
-   "content_sha256": "0b47d41d15778ed978776108344f5c36a8d182ba50b06421a9ca33cf858f0a67",
+   "content_sha256": "196cce813149fc024297cd099427daa7f07bb4213355e8f937a078d9efab4d32",
    "meta_sha256": "c6d15291b6b3fa09d14d2164e15afe749e82b0e0b0c2a28eb204c398e2384db0"
   },
   {
@@ -1198,7 +1123,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/22112/pg22112.txt",
    "sha256": "a8c80fffb73152fd7b1a882610eddb79f732ff409e411e55c3c40d68a3c199b7",
    "bytes": 355836,
-   "content_sha256": "2fb36f000ecaafa774f975fa2c64e424713c9dd66f4f62f11f6fa96a4131d1ed",
+   "content_sha256": "7b3d407da1902948ae00b10598e7e9b71fca2e0433650d5fb62601856c7141c1",
    "meta_sha256": "1e8db5360cf6868b818bcc9099ee5e14d59f795675594f5b43f792cc7a6982ca"
   },
   {
@@ -1223,7 +1148,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/19003/pg19003.txt",
    "sha256": "f783659926de5492349d59b2eb3602e9acfb5251b0628b4530a83205f7d451d1",
    "bytes": 442613,
-   "content_sha256": "de37f5388730228bd0a5e75e28449f01c92a87dd6a211a5270295ebf2c36544a",
+   "content_sha256": "5cffa84e13ee45e265a48ddd0d41ddbd4af8a3d5e86ec81c4d7d58c85e2960f5",
    "meta_sha256": "b25a50fd42bf1093284e2190bc3fa6efa86864a84f082c66480bd3e3f4135eae"
   },
   {
@@ -1248,7 +1173,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/18956/pg18956.txt",
    "sha256": "38cd6d00ffc27b431f10318c82e6b8d3ecc47c327bbe583678eb9f46d8a486ad",
    "bytes": 567982,
-   "content_sha256": "b25c3b7d877953e52a4aee6041024759595e8397b48d0558a9efc4ce0ad86972",
+   "content_sha256": "a7946dd39e81e681080c495cccd174268949d7e29c297c81a0c653a8d35a8434",
    "meta_sha256": "3060f7041d435c47ab070cb517d4fd5f9546f22965e68e992643fe5b0807dbf1"
   },
   {
@@ -1273,7 +1198,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/33448/pg33448.txt",
    "sha256": "c5e5dc25a2a24d666273a86d0fbfb30e3c0aef139ead90c65b5b5d3b29321e75",
    "bytes": 198274,
-   "content_sha256": "40b78edc282fb1b1578e2f8314b389b4bb22a91ceb805dfb397832b46eba4d4b",
+   "content_sha256": "9b9b230375956b2416b0bf3cb971bab07a8e7ff9cb1dd5937013db5663812c40",
    "meta_sha256": "d988e2016b519293b84b121196c5df2412156fa724696d5e25f2efa907fe679e"
   },
   {
@@ -1298,7 +1223,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/43328/pg43328.txt",
    "sha256": "a1c0c771b3078bd6d490c7480db3b6a46d14e18438eeb1b71243fecd62cc9d91",
    "bytes": 97969,
-   "content_sha256": "c60777f0ba4d190935da0ad415f22917817fef30c8cf760da598444e96773419",
+   "content_sha256": "96b6d877c4be685ebd1504c6cca9fb93c6c503ae82704da7652e7a6607bef3dc",
    "meta_sha256": "287d12ae86faf7b7b148d3e958b54c3bbf8f87d8106bd1600ba81cc4c8d8b439"
   },
   {
@@ -1323,7 +1248,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/34855/pg34855.txt",
    "sha256": "0dac5a7e968b9d0cac9c3117b77fecc8e168b17401bd89f036aaa76b3681c5f4",
    "bytes": 166316,
-   "content_sha256": "80c7aed7ba6e8218d0233effac038c58de794ce42a704d3a1167081e6eabc69c",
+   "content_sha256": "8a68d0715b3915e09b16c442214862a4aa115db1df81e3193d2efbae82476a34",
    "meta_sha256": "32857c94ed2334af99af7ea782a3e526c4d3748722c41a5638c3fe0c876363b3"
   },
   {
@@ -1348,7 +1273,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/20120/pg20120.txt",
    "sha256": "91151301a05f871e8e56ed2b520cc62d9b9b61a96efc854553538d592cdbd397",
    "bytes": 333839,
-   "content_sha256": "5c90fff54a738e531c75bff3f82d74b483ac82424f672ba327e9320930a891e7",
+   "content_sha256": "17aa15f64cae44861be00ca9ca5f1d0d240839f80ec2569c9a7c38b4567ca60f",
    "meta_sha256": "2402631c398abd0f66878b4cfcd020cf5f332c78fd66abd9924467881649b1c6"
   },
   {
@@ -1380,7 +1305,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1388,7 +1314,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/31165/pg31165.txt",
    "sha256": "58d10f29ad5d91d8bc2300e0a7080bf2f519b137f57ab93ea4a34fd2f1e1cd71",
    "bytes": 331736,
-   "content_sha256": "32c80f7eb11612e10734742665993f8eff9f3091ac4ae237be7b7c6bbdd4fc44",
+   "content_sha256": "107283a633213b94d15212ebca133a41d42b548212996d8d5b96c668e569b0dc",
    "meta_sha256": "cd70aeb7530b60040562b269170520332d801bf615be23ce0a0aee9828241527"
   },
   {
@@ -1413,7 +1339,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/36548/pg36548.txt",
    "sha256": "dfce9234f678d981daec877e39288bae1f41a643325ae9909d02bc552b9ae583",
    "bytes": 1234871,
-   "content_sha256": "f9e69aa53083cd1b394bc2fdcdb6d5cba2e39225c7087c818963ff1829603198",
+   "content_sha256": "59c007614b69c8a903fc333d39b34aeea3cfa9eb0db1b923649462e13f52b47d",
    "meta_sha256": "ef03f3c6719da6a008b3ae02b2d484728aeff519e82d2072145df2a028ac0762"
   },
   {
@@ -1445,7 +1371,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1453,7 +1380,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/11083/pg11083.txt",
    "sha256": "3049b120a0d2739da35e61d62549e39d7073683849461b47731ad90e249106dd",
    "bytes": 44639,
-   "content_sha256": "215c4783c59fe3f4952bb74b5557fa4b36283df077b5d5a36e33333deb29a16c",
+   "content_sha256": "45412c3ba3d49d711c78d4fdd57ebba854dd7b8a8baf1742857ef969cf75e0bf",
    "meta_sha256": "8e95507dfe2ba821d26c1de64e8cc47d5d4a81fe05aef0a86ac14ac3fa2f3c9a"
   },
   {
@@ -1485,7 +1412,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1493,7 +1421,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/17163/pg17163.txt",
    "sha256": "c723b2e2503b7bd8c25ac9f87149b18cfdc4c13f9783b38e4ef97637114a19e6",
    "bytes": 102190,
-   "content_sha256": "ba60a70ec327c53d01812204c10a16a2c04c0214be96a963dea5c5462217d105",
+   "content_sha256": "56345343784a20c94964cd9d73f07d73ab835a87b45f4a27dad0a360a66a23d4",
    "meta_sha256": "d2ca0417b3d27b834d213c8ca20c874db4f873bba1716adb0c64b121a2a659fc"
   },
   {
@@ -1525,7 +1453,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1533,7 +1462,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/11241/pg11241.txt",
    "sha256": "fcc6f4a322d2ebc64d4ab519d73ea734a2a36484863e6247d618119ba36f1589",
    "bytes": 57288,
-   "content_sha256": "ea13977be0f1be32de185c781e8d2bdf729593840cafad3319159f6cfffaa29a",
+   "content_sha256": "19863998a2674e07a9891459621743f0e499ad97922c09dad1b761e4d40baba0",
    "meta_sha256": "af2cab9c1f1c80366e7abade025114ab6083c451623406c2cbf49723a6d8093b"
   },
   {
@@ -1565,7 +1494,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1573,7 +1503,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/17162/pg17162.txt",
    "sha256": "152810e24873583e8e5a438cf158065f77ef41331a5989593936d5379e252f24",
    "bytes": 101132,
-   "content_sha256": "54dccceba6a21ab61a14776d3f7d6cfb51a7ce16c740b54945344d3be63d4002",
+   "content_sha256": "6c5d0f0a5092bb24e084b2efcfc8ca56129f29b05b84cf520dcd267a8f0b03f4",
    "meta_sha256": "4912d37bc5b40081df90edc6c2aaacbd94d35059fe07a4b609d5d286e2fa9f63"
   },
   {
@@ -1605,7 +1535,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1613,7 +1544,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/38999/pg38999.txt",
    "sha256": "9488b33baa18d8ea0e2eacdc8ae50f74589ba6b83f9fa8f27b7e1d23180d426a",
    "bytes": 252003,
-   "content_sha256": "68c094ba2da7052dc6a04f0254098f210dd7723d12f88f3585ec716127d6fda9",
+   "content_sha256": "38beb622b95237b62ea692b6c27d20f42d78f7eaecb0c8163f0cf73e03207e2f",
    "meta_sha256": "a108bb0ba674e7b021365c55dd2b6420728e326f22e744337776a64652bdef41"
   },
   {
@@ -1645,7 +1576,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1653,7 +1585,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/40983/pg40983.txt",
    "sha256": "79a4b6733bcce202630bcc0f607defdd3f1e2e760973c7ea67f552bfa03c0b29",
    "bytes": 70728,
-   "content_sha256": "1980d60e037d31b01d51ae8bd0e16a77dcc9bc9d85b8e97d152509bd1768fe65",
+   "content_sha256": "a22e3fc09f95700415c6c78b3cf9e1d4d16dc30c4bcca4e38d5f48574a7f6e1b",
    "meta_sha256": "2ab9b03bb8921f38d73b416e12c26843cbaa252733c594fb84cde37838116623"
   },
   {
@@ -1685,7 +1617,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1693,7 +1626,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/30879/pg30879.txt",
    "sha256": "90e59ea0a856a3ddaa27cc6b97ca04606ba9338b60d0709e864a69447ceadd60",
    "bytes": 121455,
-   "content_sha256": "01e092ca73f848d9119308ee23bb8847816e1d6313ebebf71de8dd0dea1fde6c",
+   "content_sha256": "c119cd0485637066d526a82b89809eedc89ca68484e65f84fa7e809247ebb486",
    "meta_sha256": "5aa55cd8bd471566b7a4bc645569c03cbfe48e31cf99f4f76404cc4dd361402a"
   },
   {
@@ -1725,7 +1658,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1733,7 +1667,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/44531/pg44531.txt",
    "sha256": "dd1b46c7fc4ffd18cbc1d0442651ba377b217464bf6f44e0cc84e3c973c249c7",
    "bytes": 48188,
-   "content_sha256": "e6621ac068117027d989a0f46cec28a2439bf1b43efbe4be85b76243af9b0c61",
+   "content_sha256": "f68eb4bef4a98d2da591f732ab7d9f60e9632587e0881133eecf7d3a356efb97",
    "meta_sha256": "938630eeff3b8b1046e89e3fbb95dd4c0376ad60bfb0cf30cbecee0b837772b4"
   },
   {
@@ -1765,7 +1699,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1773,7 +1708,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/43448/pg43448.txt",
    "sha256": "f87cd349d1a57de508ec56848cf23819504bb3f6c2db3b9fa3d2d69e075a2c63",
    "bytes": 107981,
-   "content_sha256": "cafc0a11c8043e22d63263bccff1a9a5f09b72a0c33fa8eb0ffd90aacfcecf2c",
+   "content_sha256": "b7939fa183211720eda754d6938193b8948466331279b488862a3e583fb79e2d",
    "meta_sha256": "cf9032d38362b55a6c748bc05464a763c457f01a64b865fefbd9e1ebaf045b62"
   },
   {
@@ -1805,7 +1740,8 @@
      "Library of Congress catalog (loc.gov books)"
     ],
     "found": null,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "title_page_statement": null
    },
    "us_rights": "Public domain in the USA.",
    "license": "pd-gutenberg",
@@ -1813,7 +1749,7 @@
    "retrieval_url": "https://gutenberg.pglaf.org/cache/epub/43461/pg43461.txt",
    "sha256": "81243938075709e8358bc767aafc368fe94966fd93eff038f3dc75f6a962fb98",
    "bytes": 139445,
-   "content_sha256": "129c1bec974810a2049ec5b4fff40e6b56b56186d32e9b8cc51c328c17a48e9b",
+   "content_sha256": "427388a7353e32ed5bedfa81effa36f04b804ed8a07a9b883f85f1223f09f0d8",
    "meta_sha256": "32f050d834f3b04d5334597dcf8a6b3139cf5edef6da21bfb2ceee18df652519"
   }
  ]
