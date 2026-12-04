@@ -68,7 +68,7 @@
         "lexicon": {
           "tsv": "../../lexicon/syriac/jennings-1926.tsv",
           "corrections": "../../lexicon/syriac/jennings-1926.corrections.jsonl",
-          "rows_corrected": 2101,
+          "rows_corrected": 2088,
           "rows": 2693
         }
       }
