@@ -222,6 +222,29 @@ class TestExportOpenRelease(unittest.TestCase):
                 self.root,
             )
 
+    def test_flags_reach_manifest_and_notice(self) -> None:
+        items = [
+            {
+                "id": "raw-ocr",
+                "category": "reference",
+                "title": "Raw page OCR (UNPROOFREAD)",
+                "license": "CC0-1.0",
+                "path": str(self.ref_lex),
+                "flags": ["unproofread", "uncorrected", "unproofread"],
+            }
+        ]
+        out_dir = self.root / "flags"
+        exp.build_release("flags-test", items, out_dir)
+        self.assertEqual(exp.verify_release(out_dir), [])
+        arc = next(out_dir.glob("*.tar.gz"))
+        with tarfile.open(arc, "r:gz") as tf:
+            inner = json.loads(tf.extractfile("MANIFEST.json").read().decode("utf-8"))
+            notice = tf.extractfile("NOTICE.txt").read().decode("utf-8")
+        self.assertEqual(inner["items"][0]["flags"], ["uncorrected", "unproofread"])
+        self.assertIn("[flags: uncorrected, unproofread]", notice)
+        with self.assertRaises(exp.ReleaseGuardError):
+            exp.build_release("bad", [dict(items[0], flags=["Not A Slug"])], self.root / "bad")
+
     def test_cli_from_repo_export_and_verify(self) -> None:
         out_dir = self.root / "repo-release"
         rc = exp.main(["export", "--tag", "v0.1.0-test", "--from-repo", "--out", str(out_dir)])
