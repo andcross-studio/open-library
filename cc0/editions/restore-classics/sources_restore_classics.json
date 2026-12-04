@@ -512,9 +512,9 @@
    "century": 6,
    "date_start": 560,
    "date_end": 1888,
-   "format": "ia_ocr",
-   "url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.txt",
-   "local_file": "ia/cu31924028534224_djvu.txt",
+   "format": "ia_proof_pages",
+   "url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.xml",
+   "local_file": "ia/cu31924028534224_djvu.xml",
    "edition": "Of the Buildings of Justinian, by Procopius (circ. 560 A.D.), translated by Aubrey Stewart, annotated by C. W. Wilson and Hayter Lewis (London: Palestine Pilgrims' Text Society, 1888)",
    "translator": "Aubrey Stewart",
    "translator_death_year": 1918,
@@ -539,20 +539,18 @@
     "why": "the preface's 'employed him as his architect' (of Anthemius) is not an editor credit"
    },
    "parser_config": {
-    "start_regex": "^PREFACE\\s*$",
-    "end_regex": "^INDEX\\.?\\s*$",
-    "end_min_delta": 300000,
-    "running_header_patterns": [
-     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
-     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
-     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
-     "procop\\w+\\s+of\\s+c\\S{1,4}\\s?s?\\s?are\\s?a\\W*$",
-     "^(PREFACE|APPENDIX)\\.?\\s*\\d*$",
-     "^OF THE BUILDINGS OF JUSTINIAN\\.?$"
-    ],
-    "heading_regex": "^(BOOK\\s+[IVXL1]+|INTRODUCTION|PREFACE|APPENDIX\\s+[IVX1]+|LIST OF PLATES)\\b",
-    "drop_unmatched_caps": true,
-    "merge_short_below": 160
+    "ledger": "series-data/ocr-proof/procopius-buildings-stewart-1888/corrections.jsonl",
+    "ledger_sha256": "2da40b9e6e49d3a218749dd6f1703d222b6eb3fec03be94d4c1e8cdf29e9d9e8",
+    "pages": [
+     [
+      15,
+      20
+     ],
+     [
+      25,
+      200
+     ]
+    ]
    },
    "work_id": "procopius-buildings-stewart-1888",
    "id": "procopius-buildings-stewart-1888",
@@ -561,23 +559,29 @@
    "anonymous_translator": false,
    "rights_review": "tools/restore-classics/rights_evidence.json#procopius-buildings",
    "ocr_state": {
-    "source": "ia-uncorrected",
+    "source": "andcross-proof",
     "status": "released",
     "ia": {
      "identifier": "cu31924028534224",
      "details_url": "https://archive.org/details/cu31924028534224",
-     "text_url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.txt",
-     "text_sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
+     "text_url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.xml",
+     "text_sha256": "31f330c47e4108423e9737e9184d6f165d60683cfce15e340a3b9d21acc8f142"
     },
     "proofread": {
-     "state": "uncorrected",
+     "state": "proofread",
      "engine": "ia-derive",
      "demand_priority": null,
-     "reocr": null
+     "reocr": null,
+     "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in three lanes (the lead read pp. 15-82), then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+     "date": "2026-12-04",
+     "pages": 182,
+     "corrections": 3981,
+     "print_readings": 25,
+     "ledger": "series-data/ocr-proof/procopius-buildings-stewart-1888/corrections.jsonl"
     }
    },
-   "bytes": 337981,
-   "sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
+   "bytes": 3159085,
+   "sha256": "31f330c47e4108423e9737e9184d6f165d60683cfce15e340a3b9d21acc8f142"
   },
   {
    "resource_id": "book:bernard-song-of-songs-eales-1895",

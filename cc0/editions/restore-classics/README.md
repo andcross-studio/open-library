@@ -18,20 +18,21 @@ death-year table and the recorded corrections.
 | Procopius, *Of the Buildings of Justinian* | tr. Aubrey Stewart (d. 1918), Palestine Pilgrims' Text Society, 1888 | author-death |
 | Bernard of Clairvaux, *Sermons on the Song of Songs* | tr. Samuel J. Eales (d. 1896), London: Elliot Stock, 1895 | author-death |
 
-**Release:** [restore-classics-r2-proofread-teresa-r20261204T155816Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r2-proofread-teresa-r20261204T155816Z), one `cc0-pd` archive,
-SHA-256 `d7ef98e08353c58c28a594a54d77124c0e0bd48441280d38455b86861ec62706`. It replaces
+**Release:** [restore-classics-r3-proofread-procopius-r20261204T170315Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r3-proofread-procopius-r20261204T170315Z), one `cc0-pd` archive,
+SHA-256 `9b582e655d42c73e0c101e182505ca549cb973dc956e1c7e50341658e7542332`. It replaces
 [restore-classics-r1-r20261204T143319Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r1-r20261204T143319Z):
-the two Teresa texts are now proofread; the other eight are unchanged.
+the two Teresa texts and Procopius are now proofread; the other seven are unchanged.
 
-**Proofread: the two Teresa texts.** *The Interior Castle* and *The Way of Perfection* were proofread page by page
-against the 1852 scans (275 and 277 pages), starting from the Internet Archive's OCR. The printed spelling and
+**Proofread: the two Teresa texts and Procopius.** *The Interior Castle* and *The Way of Perfection* were proofread page by page
+against the 1852 scans (275 and 277 pages), and Procopius's *Buildings* against the 1888 scan (182 pages, 3,981
+corrections, 25 printed misprints, its Greek and Latin notes included), starting from the Internet Archive's OCR. The printed spelling and
 punctuation are kept, with typographic quotes; printed misprints stay as printed, each recorded with its reading; the
 heads, chapter summaries and footnotes the OCR dropped or ran into the text are restored. Each work's
 [`proofread/<work>/`](proofread/) holds the CC0 corrections ledger that turns the OCR pages into the pages as printed
 (2,933 and 6,053 corrections; 28 and 23 printed misprints), its `source.json` (pins, method, error rates of the OCR:
 character error rate 1.9 % on the *Way of Perfection*) and the per-page list of uncertain readings.
 
-**Uncorrected OCR.** Three texts (Martyrs' Mirror, Procopius, Bernard) are still the Internet Archive's own OCR of a
+**Uncorrected OCR.** Two texts (Martyrs' Mirror, Bernard) are still the Internet Archive's own OCR of a
 library scan, uncorrected apart from recorded fixes to printed heads; their archive items carry the flags
 `uncorrected` and `unproofread`. The Luther and Helvetic texts are CCEL ThML; Lawrence is Project Gutenberg.
 
