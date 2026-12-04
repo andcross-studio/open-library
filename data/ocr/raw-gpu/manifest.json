@@ -297,6 +297,45 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-irenaeus-adv-haer-harvey-1857-v1-r20261204T171106Z",
+   "title": "Sancti Irenaei Episcopi Lugdunensis Libros quinque adversus Haereses, Tomus I — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-irenaeus-adv-haer-harvey-1857-v1-r20261204T171106Z",
+   "assets": {
+    "ocr-manifest.json": "99d7ebe5aeb6db6d4377ed1333cf34039c362734f0b68e4a13fb2326d228d712",
+    "open-library-raw-ocr-irenaeus-adv-haer-harvey-1857-v1-r20261204T171106Z-reference-cc0-pd.tar.gz": "a8bb94d8a99b5a13ec1aefcb87e5a7adae63ef4af68383b4e623ae51866d660d",
+    "release-manifest.json": "68a63b5452707fc2f6d8faf20fb1183281f75db1b579c023f1f9c2380058ebd4"
+   },
+   "works": [
+    {
+     "work": "irenaeus-adv-haer-harvey-1857-v1",
+     "title": "Sancti Irenaei Episcopi Lugdunensis Libros quinque adversus Haereses, Tomus I",
+     "author": "Irenaeus of Lyons",
+     "edition": "W. Wigan Harvey (Cambridge: Typis Academicis, 1857)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/sanctiirenilibr01irengoog",
+     "scan": {
+      "url": "https://archive.org/download/sanctiirenilibr01irengoog/sanctiirenilibr01irengoog.pdf",
+      "details_url": "https://archive.org/details/sanctiirenilibr01irengoog",
+      "bytes": 22082755,
+      "sha1_ia": "a09805cdb5e5ce769a33e518a4718a1075d53cbb",
+      "sha256": "917f44f246b8afc792baabf6aff0b6a0e2acb2e0859731b280000f585f084a6c"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "6a6ab94eedb5afc5d5ff6fd00cdea2229e21bb8a5d0f4f08a58630696c339e4c",
+     "pdf_pages": 591,
+     "pages_with_detected_lines": 580
+    }
+   ]
   }
  ]
 }
