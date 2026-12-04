@@ -9,6 +9,7 @@ edition and coverage.
 |---|---|---|
 | Matthew Henry, commentary | [matthew-henry/](matthew-henry/) | [Six-volume archive](https://github.com/andcross-studio/open-library/releases/tag/matthew-henry-commentary-v1) |
 | John Wesley, New Testament notes | [john-wesley/](john-wesley/) | [Chapter-tagged archive](https://github.com/andcross-studio/open-library/releases/tag/wesley-new-testament-notes-v1) |
+| John Wesley, Old Testament notes (1765–1766), Genesis to Malachi | [Source pin, rights and coverage](john-wesley/wesley-ot-notes.source.json) | [Chapter-anchored archive (cc0-pd)](https://github.com/andcross-studio/open-library/releases/tag/wesley-notes-ot-r20261204T160215Z) |
 | Amanda Smith, Sarah H. Bradford, Frederick Douglass, Henry Bibb | [docsouth/](docsouth/) | [Four DocSouth editions](https://github.com/andcross-studio/open-library/releases/tag/docsouth-christian-accounts-v1) |
 | Richard Allen, The Life, Experience, and Gospel Labours (1833) | [Normalized text](docsouth/allen-life-and-gospel-labours.content.01.jsonl) and [edition metadata](docsouth/allen-life-and-gospel-labours.meta.json) | [UNC DocSouth source](https://docsouth.unc.edu/neh/allen/allen.xml) |
 | Sojourner Truth, Narrative of Sojourner Truth (1850) | [Normalized text](docsouth/sojourner-truth-narrative-1850.content.01.jsonl) and [edition metadata](docsouth/sojourner-truth-narrative-1850.meta.json) | [UNC DocSouth source](https://docsouth.unc.edu/neh/truth50/truth50.xml) |
