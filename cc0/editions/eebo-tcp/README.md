@@ -14,3 +14,5 @@ source pins and the reason for each selection.
 [Cohort 3a](cohort-3a/) adds 1,973 works, mostly TCP Phase II texts, as two release archives.
 
 [Cohort 3b](cohort-3b/) adds 1,959 works, including the Society of Friends' own writing, with the author table that settles each tradition.
+
+[Cohort 3c](cohort-3c/) adds 1,686 works whose tradition is unclassified or corporate, with the reasons in the author table.
