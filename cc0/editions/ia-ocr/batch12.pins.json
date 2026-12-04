@@ -1,0 +1,2861 @@
+{
+ "format": "andcross-ia-ocr-pins/1",
+ "text_status": "uncorrected IA OCR",
+ "licence": "Public Domain (US: published <= 1930; life+70: every contributor died <= 1955); processing CC0-1.0",
+ "works": [
+  {
+   "ia_identifier": "historicalsketch00scud_0",
+   "col_id": "col:7416",
+   "title": "Historical sketch of the Arcot Mission of the Reformed Church in America",
+   "author": "Scudder, Jared Waterbury, 1830-1910",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/historicalsketch00scud_0",
+   "title_page_url": "https://archive.org/details/historicalsketch00scud_0/page/n5",
+   "leaf_url": "https://archive.org/details/historicalsketch00scud_0/page/n{leaf}",
+   "ia_files": {
+    "historicalsketch00scud_0_hocr_pageindex.json.gz": {
+     "md5": "9c3e1d70bd0846293d5056addd413974",
+     "sha1": "b630fbe031aff961ba65e51fb47bac07037ba0a3",
+     "size": "554"
+    },
+    "historicalsketch00scud_0_hocr_searchtext.txt.gz": {
+     "md5": "c5782bceca4ab3ce61910c6f429304ff",
+     "sha1": "88afc4be497734eead5082c85ca1122a45a60791",
+     "size": "41911"
+    },
+    "historicalsketch00scud_0_page_numbers.json": {
+     "md5": "9e048f6790d99f74d79f2f8e3269c5b3",
+     "sha1": "0f33ab637b924f9c1beab787a8c19da12262b147",
+     "size": "7878"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Scudder, Jared Waterbury, 1830-1910 d. 1910 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 238,
+   "file": "historicalsketch00scud_0.ia-ocr.jsonl.gz",
+   "file_sha256": "bf853e5656c6ef1a89e1a596af3f8c8f534bb3c40e89e89b6231a2c4138baec9",
+   "file_bytes": 46614
+  },
+  {
+   "ia_identifier": "discoursesonsev00seabgoog",
+   "col_id": "col:7418",
+   "title": "Discourses on Several Subjects",
+   "author": "Samuel Seabury",
+   "pub_year": 1815,
+   "scan_url": "https://archive.org/details/discoursesonsev00seabgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "discoursesonsev00seabgoog_djvu.txt": {
+     "md5": "1be0f85510ab788a93df9400f2b76838",
+     "sha1": "417dd5df429d867ae181f63f0cf78d08bfa1bf2a",
+     "size": "602669"
+    }
+   },
+   "rights_basis": [
+    "US: published 1815 <= 1930",
+    "basis: author-death; life+70: Samuel Seabury d. 1796 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1556,
+   "file": "discoursesonsev00seabgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "739d984c4e65d0041f2c6839c619dd30fcaa02b873a31521154fe9ef2ebf4788",
+   "file_bytes": 224857
+  },
+  {
+   "ia_identifier": "gpl_1764180",
+   "col_id": "col:7421",
+   "title": "The life of Luther: with special reference to its earlier periods and the opening scenes of the reformation",
+   "author": "Sears, Barnas",
+   "pub_year": 1850,
+   "scan_url": "https://archive.org/details/gpl_1764180",
+   "title_page_url": "https://archive.org/details/gpl_1764180/page/n19",
+   "leaf_url": "https://archive.org/details/gpl_1764180/page/n{leaf}",
+   "ia_files": {
+    "gpl_1764180_hocr_pageindex.json.gz": {
+     "md5": "0da5f7d991228b93b6242748213fe239",
+     "sha1": "2b9e8bc6a9dfad82dd56295e25af1c2b8207cfd0",
+     "size": "6919"
+    },
+    "gpl_1764180_hocr_searchtext.txt.gz": {
+     "md5": "ded9dd986b2249706add2abb0bf2c102",
+     "sha1": "def19116823582fbf2f3fdc9229c73fdf2b7b18d",
+     "size": "311027"
+    },
+    "gpl_1764180_page_numbers.json": {
+     "md5": "a6ee161ff0719854960f6f60c2ad29a0",
+     "sha1": "8f1c8e4fbebeb070c04cf203e764894c653b1703",
+     "size": "95520"
+    }
+   },
+   "rights_basis": [
+    "US: published 1850 <= 1930",
+    "basis: author-death; life+70: Sears, Barnas d. 1880 (col-triage)",
+    "front matter through the title page (leaf n19) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1072,
+   "file": "gpl_1764180.ia-ocr.jsonl.gz",
+   "file_sha256": "bde4084b6608a5513f28e97dd917cd49bdbc8c6d10c8c81954884987565cb162",
+   "file_bytes": 327191
+  },
+  {
+   "ia_identifier": "lawofcongregatio00bart_0",
+   "col_id": "col:743",
+   "title": "The law of Congregational usage",
+   "author": "Barton, William Eleazar, 1861-1930",
+   "pub_year": 1916,
+   "scan_url": "https://archive.org/details/lawofcongregatio00bart_0",
+   "title_page_url": "https://archive.org/details/lawofcongregatio00bart_0/page/n5",
+   "leaf_url": "https://archive.org/details/lawofcongregatio00bart_0/page/n{leaf}",
+   "ia_files": {
+    "lawofcongregatio00bart_0_hocr_pageindex.json.gz": {
+     "md5": "1bf3be7f9cecf79db995f76aa3fae1d0",
+     "sha1": "6400fd0cedf8c51c178235afc875e3f6255c6b0a",
+     "size": "6473"
+    },
+    "lawofcongregatio00bart_0_hocr_searchtext.txt.gz": {
+     "md5": "6c2b3b4ad767a522d5a0e4adb768a5b1",
+     "sha1": "2cda8f950574d5822e5d2b9f51bd07adbce87f67",
+     "size": "437933"
+    },
+    "lawofcongregatio00bart_0_page_numbers.json": {
+     "md5": "b09703bced44659e5e7f7ebe77017266",
+     "sha1": "1ef12c1dff4d0c25bbfa9a3e3d64e90f18233545",
+     "size": "90335"
+    }
+   },
+   "rights_basis": [
+    "US: published 1916 <= 1930",
+    "basis: author-death; life+70: Barton, William Eleazar, 1861-1930 d. 1930 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3108,
+   "file": "lawofcongregatio00bart_0.ia-ocr.jsonl.gz",
+   "file_sha256": "6b832b45b440b8cb9ab131b82f1a1e58311e7757cd92f93ca30254a7600c158b",
+   "file_bytes": 455552
+  },
+  {
+   "ia_identifier": "historyofchristi01shed_2",
+   "col_id": "col:7464",
+   "title": "A history of Christian doctrine",
+   "author": "Shedd, William G. T. (William Greenough Thayer), 1820-1894",
+   "pub_year": 1909,
+   "scan_url": "https://archive.org/details/historyofchristi01shed_2",
+   "title_page_url": "https://archive.org/details/historyofchristi01shed_2/page/n2",
+   "leaf_url": "https://archive.org/details/historyofchristi01shed_2/page/n{leaf}",
+   "ia_files": {
+    "historyofchristi01shed_2_hocr_pageindex.json.gz": {
+     "md5": "c9c090e55d9ff199bb1a74d18070a350",
+     "sha1": "b39d196364c8ca3479ad07716073d9d4ceafafaf",
+     "size": "5225"
+    },
+    "historyofchristi01shed_2_hocr_searchtext.txt.gz": {
+     "md5": "c6cf4d6bb08ef8717a2d64cf10ca65cb",
+     "sha1": "04b8cbcd4699965968453190cfa4f75edbedfee3",
+     "size": "252272"
+    },
+    "historyofchristi01shed_2_page_numbers.json": {
+     "md5": "53755e4b710327d14df6dc69cf57ba8b",
+     "sha1": "695d98a5ba6023fb1237fce8790d9bca835d5802",
+     "size": "73275"
+    }
+   },
+   "rights_basis": [
+    "US: published 1909 <= 1930",
+    "basis: author-death; life+70: Shedd, William G. T. (William Greenough Thayer), 1820-1894 d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1758,
+   "file": "historyofchristi01shed_2.ia-ocr.jsonl.gz",
+   "file_sha256": "c5a34d24e0e111e4042680f87572958bc19a0a2f80bda601dc771ac2d5e215b7",
+   "file_bytes": 269068
+  },
+  {
+   "ia_identifier": "calvinismpurean00shedgoog",
+   "col_id": "col:7465",
+   "title": "Calvinism: Pure and Mixed ; a Defence of the Westminster Standards",
+   "author": "William Greenough Thayer Shedd",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/calvinismpurean00shedgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "calvinismpurean00shedgoog_djvu.txt": {
+     "md5": "f5a7165eedc335ff669fad2ddea41f34",
+     "sha1": "c30e2f45d027948b79f11b6514ee11e755ba3b5c",
+     "size": "332881"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: William Greenough Thayer Shedd d. 1894 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 662,
+   "file": "calvinismpurean00shedgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "d26065a25599c70968e3bcedf043ed9d79ff339af226aefd6143125273c453a3",
+   "file_bytes": 121524
+  },
+  {
+   "ia_identifier": "cu31924092342538",
+   "col_id": "col:7466",
+   "title": "Dogmatic theology",
+   "author": "Shedd, William Greenough Thayer, 1820-1894",
+   "pub_year": 1888,
+   "scan_url": "https://archive.org/details/cu31924092342538",
+   "title_page_url": "https://archive.org/details/cu31924092342538/page/n12",
+   "leaf_url": "https://archive.org/details/cu31924092342538/page/n{leaf}",
+   "ia_files": {
+    "cu31924092342538_hocr_pageindex.json.gz": {
+     "md5": "92da48f7427604ff6cd64d0cf3082387",
+     "sha1": "3cf615a82410b72573c6fa672159fdf7504a361a",
+     "size": "6932"
+    },
+    "cu31924092342538_hocr_searchtext.txt.gz": {
+     "md5": "81411944443f29980ce144773edfbb11",
+     "sha1": "bf022273bf5033958688616ada3eca2ad5b85641",
+     "size": "417169"
+    },
+    "cu31924092342538_page_numbers.json": {
+     "md5": "d4d93d86811af1d64d02f47ac7a64560",
+     "sha1": "b4f16865f6bcb2a50fcc6fa95e7e0c03bf9c4759",
+     "size": "98188"
+    }
+   },
+   "rights_basis": [
+    "US: published 1888 <= 1930",
+    "basis: author-death; life+70: Shedd, William Greenough Thayer, 1820-1894 d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n12) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1271,
+   "file": "cu31924092342538.ia-ocr.jsonl.gz",
+   "file_sha256": "7e08065ae31dd5ecd654b6c0f8b459733c9eeb1907682d9072b37e7e088b1f7a",
+   "file_bytes": 411141
+  },
+  {
+   "ia_identifier": "homileticsandpa00shedgoog",
+   "col_id": "col:7467",
+   "title": "Homiletics, and Pastoral Theology ...",
+   "author": "William Greenough Thayer Shedd",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/homileticsandpa00shedgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "homileticsandpa00shedgoog_djvu.txt": {
+     "md5": "0b09beb0e85146ce3be73aa20709a3cb",
+     "sha1": "3218d4a6de5cae8e37d1b232fe1c31df896c581c",
+     "size": "655012"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: William Greenough Thayer Shedd d. 1894 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1983,
+   "file": "homileticsandpa00shedgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "092b205fd35c6b957449e2fbecc31f35f1a372787bc68b45deb6865a2dd1da53",
+   "file_bytes": 252251
+  },
+  {
+   "ia_identifier": "sermonstospirit00shedgoog",
+   "col_id": "col:7469",
+   "title": "Sermons to the spiritual man",
+   "author": "Shedd, William Greenough Thayer, 1820-1894",
+   "pub_year": 1884,
+   "scan_url": "https://archive.org/details/sermonstospirit00shedgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "sermonstospirit00shedgoog_djvu.txt": {
+     "md5": "08cab21c255ded4e2fde1bb2c07341d6",
+     "sha1": "192af7dc9860cd2cab571d024cb8e61d6fa478cc",
+     "size": "810950"
+    }
+   },
+   "rights_basis": [
+    "US: published 1884 <= 1930",
+    "basis: author-death; life+70: Shedd, William Greenough Thayer, 1820-1894 d. 1894 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1948,
+   "file": "sermonstospirit00shedgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "9e0afedf9f6aff4b9d00d843ea661db9343ba096ae2949701892cb47694438f0",
+   "file_bytes": 301943
+  },
+  {
+   "ia_identifier": "thoughtsonfami00alex",
+   "col_id": "col:75",
+   "title": "Thoughts on family-worship",
+   "author": "Alexander, James W. (James Waddel), 1804-1859",
+   "pub_year": 1847,
+   "scan_url": "https://archive.org/details/thoughtsonfami00alex",
+   "title_page_url": "https://archive.org/details/thoughtsonfami00alex/page/n2",
+   "leaf_url": "https://archive.org/details/thoughtsonfami00alex/page/n{leaf}",
+   "ia_files": {
+    "thoughtsonfami00alex_hocr_pageindex.json.gz": {
+     "md5": "0f2f0999df617198b4b9a49a185d993a",
+     "sha1": "4128939cec9f474d70eda77d2c98b1c053193bf9",
+     "size": "3281"
+    },
+    "thoughtsonfami00alex_hocr_searchtext.txt.gz": {
+     "md5": "eda1fb57025c9a3b4417afc7b381b071",
+     "sha1": "ee34ef9888e81e5a197fc7626f08669705c398e9",
+     "size": "119419"
+    },
+    "thoughtsonfami00alex_page_numbers.json": {
+     "md5": "22cf7191f5de8ac46694dd91622a88ec",
+     "sha1": "d3fcc5ee00d6d5c96a75d6e4346a0bcbe62bfaf1",
+     "size": "47009"
+    }
+   },
+   "rights_basis": [
+    "US: published 1847 <= 1930",
+    "basis: author-death; life+70: Alexander, James W. (James Waddel), 1804-1859 d. 1859 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 563,
+   "file": "thoughtsonfami00alex.ia-ocr.jsonl.gz",
+   "file_sha256": "520a918e5b8afd36cbb81927f181c02c6d16cf7571c9057041aae35833376837",
+   "file_bytes": 121642
+  },
+  {
+   "ia_identifier": "completeworksofr01sibbuoft",
+   "col_id": "col:7514",
+   "title": "The complete works of Richard Sibbes",
+   "author": "Sibbes, Richard, 1577-1635; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completeworksofr01sibbuoft",
+   "title_page_url": "https://archive.org/details/completeworksofr01sibbuoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksofr01sibbuoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksofr01sibbuoft_hocr_pageindex.json.gz": {
+     "md5": "09257def75b91385c6199c9ae0589cad",
+     "sha1": "32099cead5306b249ce76a900cd4f8db81d12fd0",
+     "size": "7266"
+    },
+    "completeworksofr01sibbuoft_hocr_searchtext.txt.gz": {
+     "md5": "9649f335249559ce4bb4cce0be1ba995",
+     "sha1": "9b1399ae20f2f7b23d1523a4e2df5f318da7d80c",
+     "size": "734343"
+    },
+    "completeworksofr01sibbuoft_page_numbers.json": {
+     "md5": "6eeed1ac9866c1fad7bac9703d4da10a",
+     "sha1": "5b90f956997643763e06565e5f601d8e366edfda",
+     "size": "98736"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Sibbes, Richard, 1577-1635 d. 1635 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4271,
+   "file": "completeworksofr01sibbuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "28afef765c5f8333cf7d6cc265f88213861f65013d109db517745bf69ae21c61",
+   "file_bytes": 775129
+  },
+  {
+   "ia_identifier": "completeworksofr02sibbuoft",
+   "col_id": "col:7515",
+   "title": "The complete works of Richard Sibbes",
+   "author": "Sibbes, Richard, 1577-1635; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completeworksofr02sibbuoft",
+   "title_page_url": "https://archive.org/details/completeworksofr02sibbuoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksofr02sibbuoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksofr02sibbuoft_hocr_pageindex.json.gz": {
+     "md5": "fc6020512c2b63b7de03c3b639aa3198",
+     "sha1": "8cd29c128ac9cbddc51ecbd2b2c8550ba8bb8382",
+     "size": "6889"
+    },
+    "completeworksofr02sibbuoft_hocr_searchtext.txt.gz": {
+     "md5": "f67b6bde94f2189f235a51781052c744",
+     "sha1": "83c1fbd33d15fe4322f07bce9378b8220193df21",
+     "size": "688312"
+    },
+    "completeworksofr02sibbuoft_page_numbers.json": {
+     "md5": "89b85133286a89ca701a1b97f754ee01",
+     "sha1": "23d4ce73481e713f807c18e2353000fb7ed60f02",
+     "size": "92994"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Sibbes, Richard, 1577-1635 d. 1635 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4054,
+   "file": "completeworksofr02sibbuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "3c50199d665921a37056d631ccc6c18b9a48dadfb3ac04c48cd959698d2bd263",
+   "file_bytes": 714673
+  },
+  {
+   "ia_identifier": "completeworksofr03sibbuoft",
+   "col_id": "col:7516",
+   "title": "The complete works of Richard Sibbes",
+   "author": "Sibbes, Richard, 1577-1635; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completeworksofr03sibbuoft",
+   "title_page_url": "https://archive.org/details/completeworksofr03sibbuoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksofr03sibbuoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksofr03sibbuoft_hocr_pageindex.json.gz": {
+     "md5": "d6c1d50d236f915fea8bc2c36bf853e1",
+     "sha1": "76b4f6c86c9c150298a9598a62ef30091d49cb58",
+     "size": "7028"
+    },
+    "completeworksofr03sibbuoft_hocr_searchtext.txt.gz": {
+     "md5": "25408125065c5b19ae8c33cbdad89446",
+     "sha1": "d800d6edb45a971d7e19faaaa31700360e89948c",
+     "size": "699311"
+    },
+    "completeworksofr03sibbuoft_page_numbers.json": {
+     "md5": "fb4721370ee40a574025013891523265",
+     "sha1": "d2dc6310e8f66d46a92236d9ed03ee95ab5f28cf",
+     "size": "94898"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Sibbes, Richard, 1577-1635 d. 1635 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4317,
+   "file": "completeworksofr03sibbuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "f82ddda8a1052503e352c249f930d2fd6d4f939e259b4c8fd14e866f5ad3446c",
+   "file_bytes": 729170
+  },
+  {
+   "ia_identifier": "completeworksofr04sibbuoft",
+   "col_id": "col:7517",
+   "title": "The complete works of Richard Sibbes",
+   "author": "Sibbes, Richard, 1577-1635; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completeworksofr04sibbuoft",
+   "title_page_url": "https://archive.org/details/completeworksofr04sibbuoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksofr04sibbuoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksofr04sibbuoft_hocr_pageindex.json.gz": {
+     "md5": "92c629a75436d132d0203854d61a2cec",
+     "sha1": "5bba9160459c1e4c8d2daffde538c05e846bfbb8",
+     "size": "6879"
+    },
+    "completeworksofr04sibbuoft_hocr_searchtext.txt.gz": {
+     "md5": "4a97734c8efbd0f167b71502157952bd",
+     "sha1": "de45fbd85aeaf4fdf15e955bfa6ba91815c4241a",
+     "size": "656238"
+    },
+    "completeworksofr04sibbuoft_page_numbers.json": {
+     "md5": "c426fd27d1360416dd2aacd451dddf85",
+     "sha1": "7dc8f79dfaf89b8165d1862944e0ed15f11da2cd",
+     "size": "92833"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Sibbes, Richard, 1577-1635 d. 1635 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3550,
+   "file": "completeworksofr04sibbuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "7d9f08e081f3998a246264be52467939cdd6a5a0188a837ff43a2056b7d02d28",
+   "file_bytes": 677593
+  },
+  {
+   "ia_identifier": "completeworksofr05sibbuoft",
+   "col_id": "col:7518",
+   "title": "The complete works of Richard Sibbes",
+   "author": "Sibbes, Richard, 1577-1635; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completeworksofr05sibbuoft",
+   "title_page_url": "https://archive.org/details/completeworksofr05sibbuoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksofr05sibbuoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksofr05sibbuoft_hocr_pageindex.json.gz": {
+     "md5": "14d8bf11c60f78922f3e6d81f683593e",
+     "sha1": "f5ac0f5c32cdb59a854002dab3d839c1e19124c8",
+     "size": "7038"
+    },
+    "completeworksofr05sibbuoft_hocr_searchtext.txt.gz": {
+     "md5": "28e21ef7d3400423085e2a3ff497b4ab",
+     "sha1": "6c453951ffb27257d2e536022fb83f9feac0cfa9",
+     "size": "670369"
+    },
+    "completeworksofr05sibbuoft_page_numbers.json": {
+     "md5": "8011f2262dd8c290816c12b5fc7dabc6",
+     "sha1": "1d716751f3f85dcc3d080620a5d8a9ac6a513aee",
+     "size": "95578"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Sibbes, Richard, 1577-1635 d. 1635 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3834,
+   "file": "completeworksofr05sibbuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "739121a0677e5ff56c07f0765f379fafb1c2522cbec2485ee48401898bf1687d",
+   "file_bytes": 698357
+  },
+  {
+   "ia_identifier": "completeworksofr06sibbuoft",
+   "col_id": "col:7519",
+   "title": "The complete works of Richard Sibbes",
+   "author": "Sibbes, Richard, 1577-1635; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completeworksofr06sibbuoft",
+   "title_page_url": "https://archive.org/details/completeworksofr06sibbuoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksofr06sibbuoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksofr06sibbuoft_hocr_pageindex.json.gz": {
+     "md5": "780b00a39758ca7edf279fe0272e11ef",
+     "sha1": "bbc5c70e57a56cb2ae557e1c3a16e4574bef2244",
+     "size": "7261"
+    },
+    "completeworksofr06sibbuoft_hocr_searchtext.txt.gz": {
+     "md5": "1ea01ef71682b8a120cccb1626e6cc3c",
+     "sha1": "9e0f3ef0fc8dccbf023f54217605ca8cb5c5f428",
+     "size": "668956"
+    },
+    "completeworksofr06sibbuoft_page_numbers.json": {
+     "md5": "376e440d2ed728e205179517a8dbdbd9",
+     "sha1": "6b4cde20a22f86b2fd7b5ea7eeff066d8680e596",
+     "size": "98730"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Sibbes, Richard, 1577-1635 d. 1635 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3411,
+   "file": "completeworksofr06sibbuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "64d01cfc69150daee6da50f0962d8819db2a0ab7d685ca13da476dc99d89fe9d",
+   "file_bytes": 687002
+  },
+  {
+   "ia_identifier": "completeworksofr07sibbuoft",
+   "col_id": "col:7520",
+   "title": "The complete works of Richard Sibbes",
+   "author": "Sibbes, Richard, 1577-1635; Grosart, Alexander Balloch, 1827-1899",
+   "pub_year": 1862,
+   "scan_url": "https://archive.org/details/completeworksofr07sibbuoft",
+   "title_page_url": "https://archive.org/details/completeworksofr07sibbuoft/page/n6",
+   "leaf_url": "https://archive.org/details/completeworksofr07sibbuoft/page/n{leaf}",
+   "ia_files": {
+    "completeworksofr07sibbuoft_hocr_pageindex.json.gz": {
+     "md5": "9f0437c4f95e325e9e9ae976d007d7e2",
+     "sha1": "04b4cb673246d2f5b38e738059f894b2c4928b90",
+     "size": "7835"
+    },
+    "completeworksofr07sibbuoft_hocr_searchtext.txt.gz": {
+     "md5": "05074c7c40ce3f76e6cae8f6a9da123f",
+     "sha1": "296bc5e3bbd56323a94756e7bf57dac8facee4fa",
+     "size": "796143"
+    },
+    "completeworksofr07sibbuoft_page_numbers.json": {
+     "md5": "f4329800112574d73e1babbab877d647",
+     "sha1": "2e689631af1022b48a858f48b9db21e451c49142",
+     "size": "106458"
+    }
+   },
+   "rights_basis": [
+    "US: published 1862 <= 1930",
+    "basis: author-death; life+70: Sibbes, Richard, 1577-1635 d. 1635 (IA creator authority dates); Grosart, Alexander Balloch, 1827-1899 d. 1899 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4785,
+   "file": "completeworksofr07sibbuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "1fb7cf450b2c7acc6c522a0a5a218a475bebb83f36f84fc2c2032a55c176d91f",
+   "file_bytes": 828212
+  },
+  {
+   "ia_identifier": "completeworksofm00menn",
+   "col_id": "col:7557",
+   "title": "The complete works of Menno Simon",
+   "author": "Menno Simons, 1496-1561",
+   "pub_year": 1871,
+   "scan_url": "https://archive.org/details/completeworksofm00menn",
+   "title_page_url": "https://archive.org/details/completeworksofm00menn/page/n2",
+   "leaf_url": "https://archive.org/details/completeworksofm00menn/page/n{leaf}",
+   "ia_files": {
+    "completeworksofm00menn_hocr_pageindex.json.gz": {
+     "md5": "4cb795e472bbc97634ac0fd9a47339b1",
+     "sha1": "74c173e32ad33c20299f72cf08b2ecf3f4067358",
+     "size": "9597"
+    },
+    "completeworksofm00menn_hocr_searchtext.txt.gz": {
+     "md5": "47743061f425d3d9f43d827a9fa078e1",
+     "sha1": "bfec8f5f0729a7106f60d2a8fefa85f651ee117f",
+     "size": "1094582"
+    },
+    "completeworksofm00menn_page_numbers.json": {
+     "md5": "0e798a5197406223ac3ee594ba5e277d",
+     "sha1": "6100a3a3ff2a8c7eb680c941a922c29bb88dbafb",
+     "size": "128531"
+    }
+   },
+   "rights_basis": [
+    "US: published 1871 <= 1930",
+    "basis: author-death; life+70: Menno Simons, 1496-1561 d. 1561 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6661,
+   "file": "completeworksofm00menn.ia-ocr.jsonl.gz",
+   "file_sha256": "104bb8e0d54254b3cdd152674619afd5b9d6577da400fa9d74939e4d28b92d28",
+   "file_bytes": 1115558
+  },
+  {
+   "ia_identifier": "cihm_50167",
+   "col_id": "col:7565",
+   "title": "Larger outlooks on missionary lands [microform] : descriptive sketches of a missionary journey through Egypt, Palestine, India, Burma, Malaysia, China, Japan, and the Sandwich Islands",
+   "author": "Simpson, A. B. (Albert Benjamin), 1844-1919",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/cihm_50167",
+   "title_page_url": "https://archive.org/details/cihm_50167/page/n7",
+   "leaf_url": "https://archive.org/details/cihm_50167/page/n{leaf}",
+   "ia_files": {
+    "cihm_50167_hocr_pageindex.json.gz": {
+     "md5": "a1350c7e58e49dd723009c652a812236",
+     "sha1": "5cc3b6dd59fc2875607733b110ad9b4e10e44c9d",
+     "size": "8892"
+    },
+    "cihm_50167_hocr_searchtext.txt.gz": {
+     "md5": "58f6dc9427e6b110c202b7381bf9d9ca",
+     "sha1": "1aefecc3c17b6cf52423101862238cf639397f12",
+     "size": "327773"
+    },
+    "cihm_50167_page_numbers.json": {
+     "md5": "fac6560fb74103f64b3ba40a4cb903ac",
+     "sha1": "3b490b7f7c8d3bfc0541e0696a0a45a0773c2603",
+     "size": "128077"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: Simpson, A. B. (Albert Benjamin), 1844-1919 d. 1919 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3876,
+   "file": "cihm_50167.ia-ocr.jsonl.gz",
+   "file_sha256": "09fc5dca364f200ebb39de877de4e1b831f690ae162d5a94d28d3d95e45f713e",
+   "file_bytes": 390239
+  },
+  {
+   "ia_identifier": "lecturesonpreac00simpgoog",
+   "col_id": "col:7579",
+   "title": "Lectures on preaching",
+   "author": "Matthew Simpson",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/lecturesonpreac00simpgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lecturesonpreac00simpgoog_djvu.txt": {
+     "md5": "639bb70c9ca8894b84b32bea50877475",
+     "sha1": "126716534b0d2755a3b335c1a74d08043754ad72",
+     "size": "453076"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Matthew Simpson d. 1884 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 753,
+   "file": "lecturesonpreac00simpgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "ad2dbeb7971d719c95d0cab159605ba9112c54745779b6da1cfcd3109a7d13ce",
+   "file_bytes": 177031
+  },
+  {
+   "ia_identifier": "docofatone00smeauoft",
+   "col_id": "col:7584",
+   "title": "The doctrine of the atonement : as taught by Christ himself, or The sayings of Jesus on the atonement, exegetically expounded and classified",
+   "author": "Smeaton, George, 1814-1889",
+   "pub_year": 1868,
+   "scan_url": "https://archive.org/details/docofatone00smeauoft",
+   "title_page_url": "https://archive.org/details/docofatone00smeauoft/page/n6",
+   "leaf_url": "https://archive.org/details/docofatone00smeauoft/page/n{leaf}",
+   "ia_files": {
+    "docofatone00smeauoft_hocr_pageindex.json.gz": {
+     "md5": "82fab8283ea1ad3682fe45fc941b0808",
+     "sha1": "b9fec43c8de2853ebefa833df8b2fb7d25fe0036",
+     "size": "5971"
+    },
+    "docofatone00smeauoft_hocr_searchtext.txt.gz": {
+     "md5": "0cb783b0b585ec3c778c7832cc2eaa8b",
+     "sha1": "003647e13eccb9aba6ac58e3aaf03ed16199475b",
+     "size": "386430"
+    },
+    "docofatone00smeauoft_page_numbers.json": {
+     "md5": "cde13e10618ce6f666314bc6b37bade1",
+     "sha1": "c260a4d5e8bf0844f38a937603cef0536d2c5a75",
+     "size": "83571"
+    }
+   },
+   "rights_basis": [
+    "US: published 1868 <= 1930",
+    "basis: author-death; life+70: Smeaton, George, 1814-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1619,
+   "file": "docofatone00smeauoft.ia-ocr.jsonl.gz",
+   "file_sha256": "6df4a6e1d3fc6c88f25eab8224420f0a33626e45622edc9a75c48870fe51549d",
+   "file_bytes": 394974
+  },
+  {
+   "ia_identifier": "doctrineofatonem00smea",
+   "col_id": "col:7585",
+   "title": "The doctrine of the atonement : as taught by the Apostles ...",
+   "author": "Smeaton, George, 1814-1889",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/doctrineofatonem00smea",
+   "title_page_url": "https://archive.org/details/doctrineofatonem00smea/page/n7",
+   "leaf_url": "https://archive.org/details/doctrineofatonem00smea/page/n{leaf}",
+   "ia_files": {
+    "doctrineofatonem00smea_hocr_pageindex.json.gz": {
+     "md5": "2460c976d775ec72996f2312a0ed165c",
+     "sha1": "7195224e0453e98d41c72297edb6f8a9ef9f036e",
+     "size": "7035"
+    },
+    "doctrineofatonem00smea_hocr_searchtext.txt.gz": {
+     "md5": "46a2c2123d7006c83f8856ce016e37b0",
+     "sha1": "b903f0c9252b0f021cbab717b5fcbf5ca561949d",
+     "size": "442261"
+    },
+    "doctrineofatonem00smea_page_numbers.json": {
+     "md5": "a7ceb8ca46e23eac72ff8add4f351711",
+     "sha1": "569b161410274e56fbb39e9fd359196e3fc07cc9",
+     "size": "97121"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Smeaton, George, 1814-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1694,
+   "file": "doctrineofatonem00smea.ia-ocr.jsonl.gz",
+   "file_sha256": "14f1d7539249f826b4b84f279202427b79f8722fb12d6aa96ea42abd062dcb2c",
+   "file_bytes": 441231
+  },
+  {
+   "ia_identifier": "thedoctrineofthe00smeauoft",
+   "col_id": "col:7586",
+   "title": "The doctrine of the Holy Spirit",
+   "author": "Smeaton, George, 1814-1889",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/thedoctrineofthe00smeauoft",
+   "title_page_url": "https://archive.org/details/thedoctrineofthe00smeauoft/page/n6",
+   "leaf_url": "https://archive.org/details/thedoctrineofthe00smeauoft/page/n{leaf}",
+   "ia_files": {
+    "thedoctrineofthe00smeauoft_hocr_pageindex.json.gz": {
+     "md5": "abd11e3b59a24722392a8acf21d03d1e",
+     "sha1": "f09d60248a62e813cad9c7da262559f1905c9d6e",
+     "size": "4921"
+    },
+    "thedoctrineofthe00smeauoft_hocr_searchtext.txt.gz": {
+     "md5": "95ff5c829a6eb8dbd3efcab9734f1530",
+     "sha1": "80f83857c189c9ef6b5173fb0fd6719c126973da",
+     "size": "297037"
+    },
+    "thedoctrineofthe00smeauoft_page_numbers.json": {
+     "md5": "336856190a6ea51883abe1071c2401a2",
+     "sha1": "8764d6e31814aa498debda9519feb0ef78dbed89",
+     "size": "69435"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Smeaton, George, 1814-1889 d. 1889 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1476,
+   "file": "thedoctrineofthe00smeauoft.ia-ocr.jsonl.gz",
+   "file_sha256": "0cf4e4d6405e8583f36aa7b2dd52e9eaa1a21321ce1436fdb0b3fcc9e62b6015",
+   "file_bytes": 306778
+  },
+  {
+   "ia_identifier": "notesonsecondple00smit",
+   "col_id": "col:7595",
+   "title": "Notes on the Second plenary council of Baltimore",
+   "author": "Smith, S. B. (Sebastian Bach), 1845-1895",
+   "pub_year": 1874,
+   "scan_url": "https://archive.org/details/notesonsecondple00smit",
+   "title_page_url": "https://archive.org/details/notesonsecondple00smit/page/n7",
+   "leaf_url": "https://archive.org/details/notesonsecondple00smit/page/n{leaf}",
+   "ia_files": {
+    "notesonsecondple00smit_hocr_pageindex.json.gz": {
+     "md5": "407843cbd9bfad290308bc8cfae08d51",
+     "sha1": "1a644470090a04e2e8ea1627b1ee729bf6eb1df2",
+     "size": "6084"
+    },
+    "notesonsecondple00smit_hocr_searchtext.txt.gz": {
+     "md5": "068f4b6b5a7c39f05743405741bb6463",
+     "sha1": "1ee3afdc464bdfc1834bfa8f807f7cd74177de76",
+     "size": "210807"
+    },
+    "notesonsecondple00smit_page_numbers.json": {
+     "md5": "e17b739df67194443446f7163e348569",
+     "sha1": "7cf14821620c6fa2327cfd1f9ae3a3f154c01c6f",
+     "size": "86528"
+    }
+   },
+   "rights_basis": [
+    "US: published 1874 <= 1930",
+    "basis: author-death; life+70: Smith, S. B. (Sebastian Bach), 1845-1895 d. 1895 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2940,
+   "file": "notesonsecondple00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "1f7b48e0c6ff2cc25cfd970d96ecfbf0737132fb4e22f978aa8dab520330eafc",
+   "file_bytes": 240486
+  },
+  {
+   "ia_identifier": "mennoniteimmigra00smit",
+   "col_id": "col:7596",
+   "title": "The Mennonite immigration to Pennsylvania in the eighteenth century ..",
+   "author": "Smith, C. Henry, 1875-1948",
+   "pub_year": 1929,
+   "scan_url": "https://archive.org/details/mennoniteimmigra00smit",
+   "title_page_url": "https://archive.org/details/mennoniteimmigra00smit/page/n7",
+   "leaf_url": "https://archive.org/details/mennoniteimmigra00smit/page/n{leaf}",
+   "ia_files": {
+    "mennoniteimmigra00smit_hocr_pageindex.json.gz": {
+     "md5": "1004c3fc28fa7c340b465d199441fa1b",
+     "sha1": "0a126ece1feca3b47fcb30e30fd2f81802c63537",
+     "size": "5326"
+    },
+    "mennoniteimmigra00smit_hocr_searchtext.txt.gz": {
+     "md5": "df0c8685efad17640ebeb73d0955e4df",
+     "sha1": "0506034cf0c16cddfc0927672c48b4b5a9968565",
+     "size": "287873"
+    },
+    "mennoniteimmigra00smit_page_numbers.json": {
+     "md5": "abc964c80562482b204296f21a7960b9",
+     "sha1": "b9d1936dffca0ecff34500f681fd0a0ea80ee5ad",
+     "size": "75589"
+    }
+   },
+   "rights_basis": [
+    "US: published 1929 <= 1930",
+    "basis: author-death; life+70: Smith, C. Henry, 1875-1948 d. 1948 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2150,
+   "file": "mennoniteimmigra00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "306d34e4cc0bc81387d3afb8f7d0521ba6b8f8d7e1649621434354faaebc6c00",
+   "file_bytes": 323962
+  },
+  {
+   "ia_identifier": "cu31924031380029",
+   "col_id": "col:76",
+   "title": "Thoughts on preaching, being contributions to homiletics",
+   "author": "Alexander, James W. (James Waddel), 1804-1859",
+   "pub_year": 1864,
+   "scan_url": "https://archive.org/details/cu31924031380029",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924031380029_djvu.txt": {
+     "md5": "1d0656d05ac155aa861a0459d4e63a41",
+     "sha1": "96b197e8bc77a5a58d15af75f04024df40c8e886",
+     "size": "734310"
+    }
+   },
+   "rights_basis": [
+    "US: published 1864 <= 1930",
+    "basis: author-death; life+70: Alexander, James W. (James Waddel), 1804-1859 d. 1859 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1585,
+   "file": "cu31924031380029.ia-ocr.jsonl.gz",
+   "file_sha256": "83b00c82bda438fac71c62c9664a4ea8f750aa02e63eed88ddc0c4f6fe22efdd",
+   "file_bytes": 295895
+  },
+  {
+   "ia_identifier": "lifecon00smit",
+   "col_id": "col:7602",
+   "title": "Life, conversion, preaching, travels and sufferings of Elias Smith",
+   "author": "Smith, Elias, 1769-1846",
+   "pub_year": 1816,
+   "scan_url": "https://archive.org/details/lifecon00smit",
+   "title_page_url": "https://archive.org/details/lifecon00smit/page/n4",
+   "leaf_url": "https://archive.org/details/lifecon00smit/page/n{leaf}",
+   "ia_files": {
+    "lifecon00smit_hocr_pageindex.json.gz": {
+     "md5": "98258b7d128b48c09c5a0eaf7cf57253",
+     "sha1": "7c76eb0235039c3a922aeecc8f589d867ae3ea5e",
+     "size": "4978"
+    },
+    "lifecon00smit_hocr_searchtext.txt.gz": {
+     "md5": "98389f7980be4ebd36475f5f4d87ae65",
+     "sha1": "af3c3f8aa2bce341f8151f09aeb4eba93ef8da0a",
+     "size": "235880"
+    },
+    "lifecon00smit_page_numbers.json": {
+     "md5": "a6b1dad98594f405bab4764af4e70c14",
+     "sha1": "c33d0259c0eb500bf0c9e32d49ab9e87a46c8656",
+     "size": "70882"
+    }
+   },
+   "rights_basis": [
+    "US: published 1816 <= 1930",
+    "basis: author-death; life+70: Smith, Elias, 1769-1846 d. 1846 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1250,
+   "file": "lifecon00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "6c9d9d06cdf91c87dadd0f808d8130404106fe2a1e450f1896740ea50b6adb93",
+   "file_bytes": 238959
+  },
+  {
+   "ia_identifier": "evolutionofchris01smit",
+   "col_id": "col:7603",
+   "title": "Evolution of Christianity or, Origin, nature, and development of the religion of the Bible",
+   "author": "Smith, F. G. (Frederick George), 1880-1947",
+   "pub_year": 1911,
+   "scan_url": "https://archive.org/details/evolutionofchris01smit",
+   "title_page_url": "https://archive.org/details/evolutionofchris01smit/page/n5",
+   "leaf_url": "https://archive.org/details/evolutionofchris01smit/page/n{leaf}",
+   "ia_files": {
+    "evolutionofchris01smit_hocr_pageindex.json.gz": {
+     "md5": "44e9472176c7ff0b20981a216af41846",
+     "sha1": "97584dc2e5a3e9f39bfcdfa3da850c00022f3fb9",
+     "size": "4336"
+    },
+    "evolutionofchris01smit_hocr_searchtext.txt.gz": {
+     "md5": "053d87a33703a09c4a2f870f20275900",
+     "sha1": "e5a5e73ac5ac6d2a55fbb2d5ffb4ce0ac9bc1784",
+     "size": "172437"
+    },
+    "evolutionofchris01smit_page_numbers.json": {
+     "md5": "a2da6a5326872f3bd4176ac0a00fa522",
+     "sha1": "20ea3cb17f7f94021ddf70b99e0de81d5ea5094f",
+     "size": "62070"
+    }
+   },
+   "rights_basis": [
+    "US: published 1911 <= 1930",
+    "basis: author-death; life+70: Smith, F. G. (Frederick George), 1880-1947 d. 1947 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 830,
+   "file": "evolutionofchris01smit.ia-ocr.jsonl.gz",
+   "file_sha256": "8b77ad521701ed8fe1a486844843582762ef7425369b067bffdf0a17a585f7f7",
+   "file_bytes": 175639
+  },
+  {
+   "ia_identifier": "whatbibleteaches00smit",
+   "col_id": "col:7606",
+   "title": "What the Bible teaches; a systematic presentation of the fundamental principles of truth contained in the Holy Scriptures",
+   "author": "Smith, F. G. (Frederick George), 1880-1947",
+   "pub_year": 1914,
+   "scan_url": "https://archive.org/details/whatbibleteaches00smit",
+   "title_page_url": "https://archive.org/details/whatbibleteaches00smit/page/n7",
+   "leaf_url": "https://archive.org/details/whatbibleteaches00smit/page/n{leaf}",
+   "ia_files": {
+    "whatbibleteaches00smit_hocr_pageindex.json.gz": {
+     "md5": "b2f85e452efe866f947d9ca0777cbf90",
+     "sha1": "cfec16ea383f8ca5ee24e4fa98935c28b0cfa980",
+     "size": "7056"
+    },
+    "whatbibleteaches00smit_hocr_searchtext.txt.gz": {
+     "md5": "223c19b04c5b4616047a98c914164bb7",
+     "sha1": "391248dca1264b63b5ac4f0e9ece396b8f586eae",
+     "size": "323211"
+    },
+    "whatbibleteaches00smit_page_numbers.json": {
+     "md5": "19cfbcf7881ffc1ca39e763ed612a4d2",
+     "sha1": "abead8f637db6a2e20c06f9355c02b88b58a614e",
+     "size": "100405"
+    }
+   },
+   "rights_basis": [
+    "US: published 1914 <= 1930",
+    "basis: author-death; life+70: Smith, F. G. (Frederick George), 1880-1947 d. 1947 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1746,
+   "file": "whatbibleteaches00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "6f8a1d6afe96cc30d015295435b81062765a7127b39b76b0212bfe8f18932cc6",
+   "file_bytes": 322995
+  },
+  {
+   "ia_identifier": "everydayreligion00smit",
+   "col_id": "col:7615",
+   "title": "Every-day religion; or, The common-sense teaching of the Bible",
+   "author": "Smith, Hannah (Whitall), Mrs., 1832-1911. [from old catalog]",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/everydayreligion00smit",
+   "title_page_url": "https://archive.org/details/everydayreligion00smit/page/n9",
+   "leaf_url": "https://archive.org/details/everydayreligion00smit/page/n{leaf}",
+   "ia_files": {
+    "everydayreligion00smit_hocr_pageindex.json.gz": {
+     "md5": "b3fdea39efdb154f51a8997910a49a6b",
+     "sha1": "8c7f3eaf7d5d84ba91c55679ad8e4b21e8b61aee",
+     "size": "3210"
+    },
+    "everydayreligion00smit_hocr_searchtext.txt.gz": {
+     "md5": "d2d53e86f21a461cfb75a75510460ed3",
+     "sha1": "b62a545c41722fa7ffe871a60754ab88e5fd8744",
+     "size": "155996"
+    },
+    "everydayreligion00smit_page_numbers.json": {
+     "md5": "d6eba21bb7eacab8b9f1b9728320a82b",
+     "sha1": "f4509915fc0d953a68f1161f1086d5c43c4926c6",
+     "size": "45297"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: Smith, Hannah (Whitall), Mrs., 1832-1911. [from old catalog] d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1422,
+   "file": "everydayreligion00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "321c46da6da641f04b68b2b3e83296aaf6d6943a75c7ef0b6938654b3d6883b9",
+   "file_bytes": 171229
+  },
+  {
+   "ia_identifier": "johnmwhitallsto00smitgoog",
+   "col_id": "col:7616",
+   "title": "John M. Whitall, the story of his life",
+   "author": "Smith, Hannah Whitall, 1832-1911",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/johnmwhitallsto00smitgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "johnmwhitallsto00smitgoog_djvu.txt": {
+     "md5": "9018e6c9702de6f1f8d93f47446f8985",
+     "sha1": "62a163661942c9364d18efa9e0801c23b441ae31",
+     "size": "650589"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Smith, Hannah Whitall, 1832-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2124,
+   "file": "johnmwhitallsto00smitgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "fa67c54c14efed9de95a83f0ba879d15cec33392c33cde5c5b5995c062066b14",
+   "file_bytes": 281421
+  },
+  {
+   "ia_identifier": "myspiritualautob00smit",
+   "col_id": "col:7617",
+   "title": "My spiritual autobiography : or, How I discovered the unselfishness of God",
+   "author": "Smith, Hannah Whitall, 1832-1911",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/myspiritualautob00smit",
+   "title_page_url": "https://archive.org/details/myspiritualautob00smit/page/n6",
+   "leaf_url": "https://archive.org/details/myspiritualautob00smit/page/n{leaf}",
+   "ia_files": {
+    "myspiritualautob00smit_hocr_pageindex.json.gz": {
+     "md5": "24d481129cf9179aba30fa75d5d06b56",
+     "sha1": "ae19138aba79aabe029189353f087fdaacbde65a",
+     "size": "3833"
+    },
+    "myspiritualautob00smit_hocr_searchtext.txt.gz": {
+     "md5": "cc3270818607dcf45df56708cb0c23e2",
+     "sha1": "be8f660ff07547a15ced3645a9326cbcbba8807b",
+     "size": "167768"
+    },
+    "myspiritualautob00smit_page_numbers.json": {
+     "md5": "03eaac2e320ad7ca9d62fe1406dd5b96",
+     "sha1": "aeb4db0c81dcd705551fa9958848e5aa0346dc7c",
+     "size": "54458"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Smith, Hannah Whitall, 1832-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1013,
+   "file": "myspiritualautob00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "d4c1ef518d818055572c57e3032959168f1abcdd14dacd10a748348f9e8119ad",
+   "file_bytes": 175464
+  },
+  {
+   "ia_identifier": "opensecret00smit",
+   "col_id": "col:7621",
+   "title": "The open secret;",
+   "author": "Smith, Hannah W. [from old catalog]",
+   "pub_year": 1885,
+   "scan_url": "https://archive.org/details/opensecret00smit",
+   "title_page_url": "https://archive.org/details/opensecret00smit/page/n7",
+   "leaf_url": "https://archive.org/details/opensecret00smit/page/n{leaf}",
+   "ia_files": {
+    "opensecret00smit_hocr_pageindex.json.gz": {
+     "md5": "7e9f5dc4f23c16b23c24bf1d5ea262b1",
+     "sha1": "d24ba52857a5709cfae53aa58204eecc109fc05d",
+     "size": "3959"
+    },
+    "opensecret00smit_hocr_searchtext.txt.gz": {
+     "md5": "0594a0907a0d3d160afdc69a14203065",
+     "sha1": "b3f25b949d783e4dc1d8d06ec6f97c2f5becce98",
+     "size": "201746"
+    },
+    "opensecret00smit_page_numbers.json": {
+     "md5": "05cd3ba2aef6e69260576c0d2753bbd3",
+     "sha1": "85255feea339bce4241d6c95a817fd70c20e2758",
+     "size": "56633"
+    }
+   },
+   "rights_basis": [
+    "US: published 1885 <= 1930",
+    "basis: author-death; life+70: Smith, Hannah W. [from old catalog] d. 1911 (col-triage)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2338,
+   "file": "opensecret00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "4096cf1e77211472d9ee4bcbfe1962ac7b41376a7366167b8fcf16087a180768",
+   "file_bytes": 226200
+  },
+  {
+   "ia_identifier": "recordofhappylif00smit",
+   "col_id": "col:7622",
+   "title": "The record of a happy life : being memorials of Franklin Whitall Smith, a student of Princeton college",
+   "author": "Smith, Hannah Whitall, 1832-1911",
+   "pub_year": 1875,
+   "scan_url": "https://archive.org/details/recordofhappylif00smit",
+   "title_page_url": "https://archive.org/details/recordofhappylif00smit/page/n13",
+   "leaf_url": "https://archive.org/details/recordofhappylif00smit/page/n{leaf}",
+   "ia_files": {
+    "recordofhappylif00smit_hocr_pageindex.json.gz": {
+     "md5": "dd4ca3174d28d9749718eb5d60e8671c",
+     "sha1": "52e3fc85cda16263ed8fd3cb4f4bc24c63dac898",
+     "size": "2660"
+    },
+    "recordofhappylif00smit_hocr_searchtext.txt.gz": {
+     "md5": "2295ac4e2449d48d1f5a6501fdfe233e",
+     "sha1": "46107a25cc131afcd5975183aa08d35b14a3f3f0",
+     "size": "117793"
+    },
+    "recordofhappylif00smit_page_numbers.json": {
+     "md5": "bf467408eda81627f78f0bb80421565d",
+     "sha1": "d2af548529f63a2e1bbec49a2837777b0e420ddb",
+     "size": "38024"
+    }
+   },
+   "rights_basis": [
+    "US: published 1875 <= 1930",
+    "basis: author-death; life+70: Smith, Hannah Whitall, 1832-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 832,
+   "file": "recordofhappylif00smit.ia-ocr.jsonl.gz",
+   "file_sha256": "5e42e88df5631642782e25b5ba1135a4dac094d6546d65585332ce861cc8eca1",
+   "file_bytes": 124218
+  },
+  {
+   "ia_identifier": "unselfishnessgo00smitgoog",
+   "col_id": "col:7623",
+   "title": "The unselfishness of God and how I discovered it; a spiritual autobiography",
+   "author": "Smith, Hannah Whitall, 1832-1911",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/unselfishnessgo00smitgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "unselfishnessgo00smitgoog_djvu.txt": {
+     "md5": "505105dc1f3802ddde30dd08c6fd1afe",
+     "sha1": "9d87447dd805fdf696ae7123eb82e07d49a7e59e",
+     "size": "449858"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Smith, Hannah Whitall, 1832-1911 d. 1911 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1178,
+   "file": "unselfishnessgo00smitgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "80c8aa8fa9b8230bbc6f751a0589ccc73cd4744297f422ad23b5287a7e6be526",
+   "file_bytes": 172721
+  },
+  {
+   "ia_identifier": "calvinhisenemie00smyt",
+   "col_id": "col:7647",
+   "title": "Calvin and his enemies. A memoir of the life, character, and principles of Calvin",
+   "author": "Smyth, Thomas, 1808-1873",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/calvinhisenemie00smyt",
+   "title_page_url": "https://archive.org/details/calvinhisenemie00smyt/page/n7",
+   "leaf_url": "https://archive.org/details/calvinhisenemie00smyt/page/n{leaf}",
+   "ia_files": {
+    "calvinhisenemie00smyt_hocr_pageindex.json.gz": {
+     "md5": "59600052f13ddeaee2560b7bc5fc4c80",
+     "sha1": "9e95ec86948b01b5a4220269ba7765d94a77d4ad",
+     "size": "2287"
+    },
+    "calvinhisenemie00smyt_hocr_searchtext.txt.gz": {
+     "md5": "cc378b1e6e959f94fa537fce6f032db8",
+     "sha1": "73c6c6ee98dbf6a3b4d376ca8c8cde778de28a83",
+     "size": "105057"
+    },
+    "calvinhisenemie00smyt_page_numbers.json": {
+     "md5": "6e46377d160094c54d209b934b7a0b3b",
+     "sha1": "d2416ac0bfe03cb9238f3202a1402792b23fb129",
+     "size": "32349"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Smyth, Thomas, 1808-1873 d. 1873 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 505,
+   "file": "calvinhisenemie00smyt.ia-ocr.jsonl.gz",
+   "file_sha256": "b76dfe733f113cffa743ed1829fb888f1b08e6156317649ebb85771de6abee2e",
+   "file_bytes": 107052
+  },
+  {
+   "ia_identifier": "06253332.emory.edu",
+   "col_id": "col:7701",
+   "title": "History of the organization of the Methodist Episcopal Church, South",
+   "author": "Redford, A. H. (Albert Henry), 1818-1884; Methodist Episcopal Church. General Conference (1844 : New York)",
+   "pub_year": 1871,
+   "scan_url": "https://archive.org/details/06253332.emory.edu",
+   "title_page_url": "https://archive.org/details/06253332.emory.edu/page/n5",
+   "leaf_url": "https://archive.org/details/06253332.emory.edu/page/n{leaf}",
+   "ia_files": {
+    "06253332_hocr_pageindex.json.gz": {
+     "md5": "6a699483f53f077cfb1c4e6889b55f14",
+     "sha1": "98e323fb20cf8062d8cd7764a33524298fff0781",
+     "size": "7934"
+    },
+    "06253332_hocr_searchtext.txt.gz": {
+     "md5": "62c7e892ff81c559ad2b9a38f53b5bb6",
+     "sha1": "aa679c950ba4ed84f8e84546587a5d078d5bb37d",
+     "size": "337291"
+    },
+    "06253332_page_numbers.json": {
+     "md5": "188b0203a4e644943e688a4b7fef307b",
+     "sha1": "6d8f0a18db8b86c0e019ae2f41a8f9d46a3e2484",
+     "size": "112787"
+    }
+   },
+   "rights_basis": [
+    "US: published 1871 <= 1930",
+    "basis: author-death; life+70: Redford, A. H. (Albert Henry), 1818-1884 d. 1884 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2187,
+   "file": "06253332.emory.edu.ia-ocr.jsonl.gz",
+   "file_sha256": "b747831549c8df816b4af9183b0b55fc595cd686cf2c3b9df15b848b405c960a",
+   "file_bytes": 348299
+  },
+  {
+   "ia_identifier": "doctrinesdiscipl00byumeth",
+   "col_id": "col:7707",
+   "title": "The doctrines and discipline of the Methodist Episcopal Church, South",
+   "author": "Methodist Episcopal Church, South",
+   "pub_year": 1866,
+   "scan_url": "https://archive.org/details/doctrinesdiscipl00byumeth",
+   "title_page_url": "https://archive.org/details/doctrinesdiscipl00byumeth/page/n3",
+   "leaf_url": "https://archive.org/details/doctrinesdiscipl00byumeth/page/n{leaf}",
+   "ia_files": {
+    "doctrinesdiscipl00byumeth_hocr_pageindex.json.gz": {
+     "md5": "d703ee14c89c473a95790210a67a01a3",
+     "sha1": "c1ecdb5f54ce99ab39bf5fb49acbaa910f7b24d6",
+     "size": "4046"
+    },
+    "doctrinesdiscipl00byumeth_hocr_searchtext.txt.gz": {
+     "md5": "82a01bc06ae78918ce4881a7efd77a9b",
+     "sha1": "f6e3384092839e38ace0310da8222108eb02a31d",
+     "size": "104849"
+    },
+    "doctrinesdiscipl00byumeth_page_numbers.json": {
+     "md5": "510e09f8c17ee9a9f8a18ddf1fdcf0a7",
+     "sha1": "c11824279065e0b7c3563109c30167ef0596a5d3",
+     "size": "57854"
+    }
+   },
+   "rights_basis": [
+    "US: published 1866 <= 1930",
+    "basis: author-death; life+70: Methodist Episcopal Church, South d. 1939 (col-triage)",
+    "front matter through the title page (leaf n3) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1646,
+   "file": "doctrinesdiscipl00byumeth.ia-ocr.jsonl.gz",
+   "file_sha256": "adb40ca5dd57e937bb710d89415537035ca38d6d8770f0a60c15df7e5fc034b2",
+   "file_bytes": 119148
+  },
+  {
+   "ia_identifier": "bookofworship00unit",
+   "col_id": "col:7719",
+   "title": "The Book of worship",
+   "author": "United Synod of the Evangelical Lutheran Church in the South",
+   "pub_year": 1907,
+   "scan_url": "https://archive.org/details/bookofworship00unit",
+   "title_page_url": "https://archive.org/details/bookofworship00unit/page/n2",
+   "leaf_url": "https://archive.org/details/bookofworship00unit/page/n{leaf}",
+   "ia_files": {
+    "bookofworship00unit_hocr_pageindex.json.gz": {
+     "md5": "3d62a8dcacaf30a1c7b77c0d1cc7a5d3",
+     "sha1": "4e8f4c028cb33a5c444fc2e81b99f45dd342c45c",
+     "size": "9960"
+    },
+    "bookofworship00unit_hocr_searchtext.txt.gz": {
+     "md5": "6f8ea4046ade75afe2846392afe7378e",
+     "sha1": "cffd979fd14dd7b198748aaaed1f27731b0ab0ae",
+     "size": "398901"
+    },
+    "bookofworship00unit_page_numbers.json": {
+     "md5": "b3d833405c9c0e61362af221330d3837",
+     "sha1": "303ba79a769bc6c0f068548c9b62f596be335293",
+     "size": "139635"
+    }
+   },
+   "rights_basis": [
+    "US: published 1907 <= 1930",
+    "basis: author-death; life+70: United Synod of the Evangelical Lutheran Church in the South d. 1865 (col-triage)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 9326,
+   "file": "bookofworship00unit.ia-ocr.jsonl.gz",
+   "file_sha256": "49633b2099fd2a5f1bad9f981391dfdded0cf24fa6be5e788b900260913862ac",
+   "file_bytes": 499795
+  },
+  {
+   "ia_identifier": "lifeofwesleyris02sout",
+   "col_id": "col:7722",
+   "title": "Life of Wesley : and rise and progress of Methodism",
+   "author": "Southey, Robert, 1774-1843",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/lifeofwesleyris02sout",
+   "title_page_url": "https://archive.org/details/lifeofwesleyris02sout/page/n3",
+   "leaf_url": "https://archive.org/details/lifeofwesleyris02sout/page/n{leaf}",
+   "ia_files": {
+    "lifeofwesleyris02sout_hocr_pageindex.json.gz": {
+     "md5": "d5e3792d873b9c5573404788d90dc8e2",
+     "sha1": "f44db77fb8ce5a946419ebdf96b7e4fa5ce33df2",
+     "size": "6899"
+    },
+    "lifeofwesleyris02sout_hocr_searchtext.txt.gz": {
+     "md5": "9b00c9a40b4119c889f7ce905f1a009b",
+     "sha1": "1b8d348fca93b4ecc9d132f722a42180aa4966ad",
+     "size": "446829"
+    },
+    "lifeofwesleyris02sout_page_numbers.json": {
+     "md5": "cd8ac4e46de736154565e66d012f1ec0",
+     "sha1": "7181ed64d0fcea54ff5eaa5ee90aa6317bdf4df5",
+     "size": "96380"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "basis: author-death; life+70: Southey, Robert, 1774-1843 d. 1843 (IA creator authority dates)",
+    "front matter through the title page (leaf n3) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1541,
+   "file": "lifeofwesleyris02sout.ia-ocr.jsonl.gz",
+   "file_sha256": "13a58046f729e710fb976a7994a02519ce06deeefa8b72a9d9075bbfa727bd4d",
+   "file_bytes": 442276
+  },
+  {
+   "ia_identifier": "aconcisehistori00spangoog",
+   "col_id": "col:7726",
+   "title": "A Concise Historical Account of the Present Constitution of the Protestant Church of the United ...",
+   "author": "August Gottlieb Spangenberg",
+   "pub_year": 1833,
+   "scan_url": "https://archive.org/details/aconcisehistori00spangoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "aconcisehistori00spangoog_djvu.txt": {
+     "md5": "eaf6b99c2a284208f599ea4d280c345c",
+     "sha1": "2225b40e880b9dece6f444d635d5798f0607d361",
+     "size": "108111"
+    }
+   },
+   "rights_basis": [
+    "US: published 1833 <= 1930",
+    "basis: author-death; life+70: August Gottlieb Spangenberg d. 1792 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 336,
+   "file": "aconcisehistori00spangoog.ia-ocr.jsonl.gz",
+   "file_sha256": "9ac2f3160aeb5c29d1a170a7c803db8e7950a34ed85d709a3b7e2276be833654",
+   "file_bytes": 41392
+  },
+  {
+   "ia_identifier": "acriticalandexe00battgoog",
+   "col_id": "col:774",
+   "title": "A Critical and Exegetical Commentary on the Books of Ezra and Nehemiah",
+   "author": "Loring Woart Batten",
+   "pub_year": 1913,
+   "scan_url": "https://archive.org/details/acriticalandexe00battgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "acriticalandexe00battgoog_djvu.txt": {
+     "md5": "d764d92c39b54ed9dd6142d8053ef8c6",
+     "sha1": "823e6f00787e7316fa112a7121037e9fc2a126d0",
+     "size": "1044745"
+    }
+   },
+   "rights_basis": [
+    "US: published 1913 <= 1930",
+    "basis: author-death; life+70: Loring Woart Batten d. 1946 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1904,
+   "file": "acriticalandexe00battgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "7a93846f98a90f84fbebcdb4c65702a706b5e6be5be2b1f95b7e5722f93abb1a",
+   "file_bytes": 430165
+  },
+  {
+   "ia_identifier": "lecturesonrevi00spra",
+   "col_id": "col:7743",
+   "title": "Lectures on revivals of religion",
+   "author": "Sprague, William Buell, 1795-1876; Woods, Leonard, 1774-1854",
+   "pub_year": 1832,
+   "scan_url": "https://archive.org/details/lecturesonrevi00spra",
+   "title_page_url": "https://archive.org/details/lecturesonrevi00spra/page/n7",
+   "leaf_url": "https://archive.org/details/lecturesonrevi00spra/page/n{leaf}",
+   "ia_files": {
+    "lecturesonrevi00spra_hocr_pageindex.json.gz": {
+     "md5": "c522540f0576209e3f95002eac17c68c",
+     "sha1": "01114ab6eb7dd4a5f4a1ec09c7f23d92c6574ded",
+     "size": "6005"
+    },
+    "lecturesonrevi00spra_hocr_searchtext.txt.gz": {
+     "md5": "cdba3bb869e3cab006c6c6b7ac5819a0",
+     "sha1": "2799682fb6c39de5cc4d0dc2871761d52ac72c4b",
+     "size": "312913"
+    },
+    "lecturesonrevi00spra_page_numbers.json": {
+     "md5": "bb10b5a5b605321615a7b11e24522c55",
+     "sha1": "49ed5ff218f77c604e8187c843374922ea7350bb",
+     "size": "85142"
+    }
+   },
+   "rights_basis": [
+    "US: published 1832 <= 1930",
+    "basis: author-death; life+70: Sprague, William Buell, 1795-1876 d. 1876 (IA creator authority dates); Woods, Leonard, 1774-1854 d. 1854 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1094,
+   "file": "lecturesonrevi00spra.ia-ocr.jsonl.gz",
+   "file_sha256": "635230e7c0d0731ee892ad7d8b20d627e38f2f01c40c462c2453ad2e3f14b1a2",
+   "file_bytes": 309515
+  },
+  {
+   "ia_identifier": "groundworkofsyst00spre",
+   "col_id": "col:7744",
+   "title": "The groundwork of a system of evangelical Lutheran theology",
+   "author": "Sprecher, Samuel, 1810-1906",
+   "pub_year": 1879,
+   "scan_url": "https://archive.org/details/groundworkofsyst00spre",
+   "title_page_url": "https://archive.org/details/groundworkofsyst00spre/page/n9",
+   "leaf_url": "https://archive.org/details/groundworkofsyst00spre/page/n{leaf}",
+   "ia_files": {
+    "groundworkofsyst00spre_hocr_pageindex.json.gz": {
+     "md5": "9183fb81f80a12df4211f4c228854428",
+     "sha1": "6c4175ca06d5dcfb46560ff91325651f6c4f4f3d",
+     "size": "6350"
+    },
+    "groundworkofsyst00spre_hocr_searchtext.txt.gz": {
+     "md5": "de4bee8bd9b25182fb2da5fd6267c799",
+     "sha1": "42a11711389c693698b596f7b1625f59b9cef31e",
+     "size": "419553"
+    },
+    "groundworkofsyst00spre_page_numbers.json": {
+     "md5": "25d94545fd39ff15199bb3d6e81308a2",
+     "sha1": "fa67021a2a455bb1fcc35090b82dd7849cb5a168",
+     "size": "88938"
+    }
+   },
+   "rights_basis": [
+    "US: published 1879 <= 1930",
+    "basis: author-death; life+70: Sprecher, Samuel, 1810-1906 d. 1906 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1534,
+   "file": "groundworkofsyst00spre.ia-ocr.jsonl.gz",
+   "file_sha256": "08e9172a71859132038b7f9571e94164c4ce7e583fbd24ce18b2c2108be0e1e6",
+   "file_bytes": 405780
+  },
+  {
+   "ia_identifier": "powerofpulpit00spri",
+   "col_id": "col:7745",
+   "title": "The power of the pulpit ; or, Thoughts addressed to Christian ministers and those who hear them",
+   "author": "Spring, Gardiner, 1785-1873",
+   "pub_year": 1849,
+   "scan_url": "https://archive.org/details/powerofpulpit00spri",
+   "title_page_url": "https://archive.org/details/powerofpulpit00spri/page/n13",
+   "leaf_url": "https://archive.org/details/powerofpulpit00spri/page/n{leaf}",
+   "ia_files": {
+    "powerofpulpit00spri_hocr_pageindex.json.gz": {
+     "md5": "3601103ff2cabe936ccfba2267d0aa89",
+     "sha1": "f3f0341066df3b81b01b17f9759ba7da140ad52f",
+     "size": "5727"
+    },
+    "powerofpulpit00spri_hocr_searchtext.txt.gz": {
+     "md5": "439152eaa85e6c63197e63ae1bf05aa2",
+     "sha1": "ca0be482ba679cb9dfa716c596f48e8b201f314d",
+     "size": "242733"
+    },
+    "powerofpulpit00spri_page_numbers.json": {
+     "md5": "9c72bf5353d9ab270cf4913ba18b2e20",
+     "sha1": "18d9d6f68098f404c966dcc35b11e894bb0986b5",
+     "size": "81255"
+    }
+   },
+   "rights_basis": [
+    "US: published 1849 <= 1930",
+    "basis: author-death; life+70: Spring, Gardiner, 1785-1873 d. 1873 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 732,
+   "file": "powerofpulpit00spri.ia-ocr.jsonl.gz",
+   "file_sha256": "b1534fc1138acd4873747d1c9d0482f92f69b0cbf1959803dea6cebf49b753fc",
+   "file_bytes": 236740
+  },
+  {
+   "ia_identifier": "christinoldtesta00spur",
+   "col_id": "col:7761",
+   "title": "Christ in the Old Testament : sermons on the foreshadowings of our Lord in Old Testament history, ceremony and prophecy",
+   "author": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+   "pub_year": 1899,
+   "scan_url": "https://archive.org/details/christinoldtesta00spur",
+   "title_page_url": "https://archive.org/details/christinoldtesta00spur/page/n7",
+   "leaf_url": "https://archive.org/details/christinoldtesta00spur/page/n{leaf}",
+   "ia_files": {
+    "christinoldtesta00spur_hocr_pageindex.json.gz": {
+     "md5": "2b31c341a7f4090018f009e1ce7e1467",
+     "sha1": "f994ec19291e049e64562857cc9c010ccf7b53e6",
+     "size": "9142"
+    },
+    "christinoldtesta00spur_hocr_searchtext.txt.gz": {
+     "md5": "9d3c9a0540cadd0d70aee253f2a9115d",
+     "sha1": "94e8871f4fec51897004a6c7b3a3296cfb2e87e7",
+     "size": "894110"
+    },
+    "christinoldtesta00spur_page_numbers.json": {
+     "md5": "217b5b1d9ba54a2a9ca013aa4dc9b085",
+     "sha1": "42100f47bd1ceb5ef253865e479b2397a2bf92ff",
+     "size": "123940"
+    }
+   },
+   "rights_basis": [
+    "US: published 1899 <= 1930",
+    "basis: author-death; life+70: Spurgeon, C. H. (Charles Haddon), 1834-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2823,
+   "file": "christinoldtesta00spur.ia-ocr.jsonl.gz",
+   "file_sha256": "07ae33d034a39e2a7b55df630bfa41bc981125da1d25ab9930c3f121f9b31ef5",
+   "file_bytes": 889001
+  },
+  {
+   "ia_identifier": "farmsermons00spurgoog",
+   "col_id": "col:7766",
+   "title": "Farm sermons",
+   "author": "Charles Haddon Spurgeon",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/farmsermons00spurgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "farmsermons00spurgoog_djvu.txt": {
+     "md5": "2f221897c99dc9395dbde0e25f4156e7",
+     "sha1": "493098d787bd757418465ace57d3e4c790917082",
+     "size": "578552"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Charles Haddon Spurgeon d. 1892 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1484,
+   "file": "farmsermons00spurgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "a9d3b2f748a1b8571d9de1e279027373a15421a45c958eed91612fd650a07356",
+   "file_bytes": 230416
+  },
+  {
+   "ia_identifier": "feathersforarro01spurgoog",
+   "col_id": "col:7767",
+   "title": "Feathers for Arrows: Or, Illustrations from My Note Book",
+   "author": "Charles Haddon Spurgeon",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/feathersforarro01spurgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "feathersforarro01spurgoog_djvu.txt": {
+     "md5": "88a33269398e6825b070f2651a982f50",
+     "sha1": "15a13dd9175afaca78047829aa75d899f6a45a28",
+     "size": "521691"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Charles Haddon Spurgeon d. 1892 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2079,
+   "file": "feathersforarro01spurgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "a0074ea0a275cd33fe802e4753b01cd4d9939f81aaac79c2c98185c32e684b9c",
+   "file_bytes": 239617
+  },
+  {
+   "ia_identifier": "georgefoxanaddr00spurgoog",
+   "col_id": "col:7769",
+   "title": "\"George Fox.\": An Address Delivered to the Society of Friends",
+   "author": "Charles Haddon Spurgeon",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/georgefoxanaddr00spurgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "georgefoxanaddr00spurgoog_djvu.txt": {
+     "md5": "ee4ccd174b474e0e874f211892fb57f0",
+     "sha1": "288236cb53024b7dc5579656ae1a4a731147952e",
+     "size": "96282"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "basis: author-death; life+70: Charles Haddon Spurgeon d. 1892 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 132,
+   "file": "georgefoxanaddr00spurgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "70a438e8b40c76f77e0c14517fffdc6862ef484081b3deefa3db7c365d1fed11",
+   "file_bytes": 39852
+  },
+  {
+   "ia_identifier": "handsfullofhoney00spur",
+   "col_id": "col:7772",
+   "title": "Hands full of honey : and other sermons preached in 1883",
+   "author": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+   "pub_year": 1884,
+   "scan_url": "https://archive.org/details/handsfullofhoney00spur",
+   "title_page_url": "https://archive.org/details/handsfullofhoney00spur/page/n8",
+   "leaf_url": "https://archive.org/details/handsfullofhoney00spur/page/n{leaf}",
+   "ia_files": {
+    "handsfullofhoney00spur_hocr_pageindex.json.gz": {
+     "md5": "c07d7cbe91ac81a5d8b4e4ce3193bc5c",
+     "sha1": "9fbd7983d432ed4b49c9a53bcc6957010d2935e1",
+     "size": "4534"
+    },
+    "handsfullofhoney00spur_hocr_searchtext.txt.gz": {
+     "md5": "dd541a8031e630d537dd0c7a2237c0c1",
+     "sha1": "dca1e3bf24ef20fe365c29971e162c3cdc0c97f5",
+     "size": "253611"
+    },
+    "handsfullofhoney00spur_page_numbers.json": {
+     "md5": "e80e357f0664905304320a530317fcd1",
+     "sha1": "dc2212eb2b2e2b99bdfb0731cf5f06f0e45f6fa8",
+     "size": "63686"
+    }
+   },
+   "rights_basis": [
+    "US: published 1884 <= 1930",
+    "basis: author-death; life+70: Spurgeon, C. H. (Charles Haddon), 1834-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 778,
+   "file": "handsfullofhoney00spur.ia-ocr.jsonl.gz",
+   "file_sha256": "15743c24b63a47b20409aba31e75f0da9b39e97cbbe02164b513b51d1fbb2a28",
+   "file_bytes": 250091
+  },
+  {
+   "ia_identifier": "messagestomultit00spuriala",
+   "col_id": "col:7777",
+   "title": "Messages to the multitude : being ten representative sermons",
+   "author": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+   "pub_year": 1892,
+   "scan_url": "https://archive.org/details/messagestomultit00spuriala",
+   "title_page_url": "https://archive.org/details/messagestomultit00spuriala/page/n10",
+   "leaf_url": "https://archive.org/details/messagestomultit00spuriala/page/n{leaf}",
+   "ia_files": {
+    "messagestomultit00spuriala_hocr_pageindex.json.gz": {
+     "md5": "9edbd62b86955531d943bfa044dcc522",
+     "sha1": "e990a6d3a308e42aa8d54229bed40e39d75a77b9",
+     "size": "3874"
+    },
+    "messagestomultit00spuriala_hocr_searchtext.txt.gz": {
+     "md5": "ce4601f2ecf1bde9ec7934da669a9160",
+     "sha1": "a093647061b325b93441a7f4c661b84493e231ed",
+     "size": "195662"
+    },
+    "messagestomultit00spuriala_page_numbers.json": {
+     "md5": "999eaea871e0da4dc84aca4da68e618b",
+     "sha1": "9037575495fd27c87a02874cb082beae7060ef94",
+     "size": "56468"
+    }
+   },
+   "rights_basis": [
+    "US: published 1892 <= 1930",
+    "basis: author-death; life+70: Spurgeon, C. H. (Charles Haddon), 1834-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 833,
+   "file": "messagestomultit00spuriala.ia-ocr.jsonl.gz",
+   "file_sha256": "04345fafb4a936b2a6f744be33d142178d2caef68121b8a9f215b3c57f9b533a",
+   "file_bytes": 198398
+  },
+  {
+   "ia_identifier": "1877secondseries00spur",
+   "col_id": "col:7788",
+   "title": "Second series of lectures to my students, being addresses delivered to the students of the Pastor's College, Metropolitan Tabernacle",
+   "author": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+   "pub_year": 1877,
+   "scan_url": "https://archive.org/details/1877secondseries00spur",
+   "title_page_url": "https://archive.org/details/1877secondseries00spur/page/n4",
+   "leaf_url": "https://archive.org/details/1877secondseries00spur/page/n{leaf}",
+   "ia_files": {
+    "1877secondseries00spur_hocr_pageindex.json.gz": {
+     "md5": "0de2b0f02de7c11924960ed668874642",
+     "sha1": "a3b571182ccbef93518fcbb853455bc0912b59eb",
+     "size": "2564"
+    },
+    "1877secondseries00spur_hocr_searchtext.txt.gz": {
+     "md5": "9d5d4035fe4965d904a18776a3d403fa",
+     "sha1": "c0b7a605f6f6ed97baad7347f034b4610414447c",
+     "size": "206821"
+    },
+    "1877secondseries00spur_page_numbers.json": {
+     "md5": "689c86cbe6e8d0c7c0161733804f8aab",
+     "sha1": "5cae04eb361e776b2c0069d0dc1c9c21b3fe3d60",
+     "size": "35778"
+    }
+   },
+   "rights_basis": [
+    "US: published 1877 <= 1930",
+    "basis: author-death; life+70: Spurgeon, C. H. (Charles Haddon), 1834-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 659,
+   "file": "1877secondseries00spur.ia-ocr.jsonl.gz",
+   "file_sha256": "9381e54b073252b70f730ab25533e376d2360383fafe6d8250a567bce3c02b57",
+   "file_bytes": 206565
+  },
+  {
+   "ia_identifier": "spurgeonsgemsbei00spur",
+   "col_id": "col:7793",
+   "title": "Spurgeon's gems being brilliant passages from the discourses of the Rev. C. H. Spurgeon",
+   "author": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/spurgeonsgemsbei00spur",
+   "title_page_url": "https://archive.org/details/spurgeonsgemsbei00spur/page/n9",
+   "leaf_url": "https://archive.org/details/spurgeonsgemsbei00spur/page/n{leaf}",
+   "ia_files": {
+    "spurgeonsgemsbei00spur_hocr_pageindex.json.gz": {
+     "md5": "1a2a9ef732d1cf63a3267a7eb671a639",
+     "sha1": "9b135e4967b47038f0c4a84861e27e1d84852c39",
+     "size": "4608"
+    },
+    "spurgeonsgemsbei00spur_hocr_searchtext.txt.gz": {
+     "md5": "42f740562afd3f11a70a3286105a6b39",
+     "sha1": "cf169ca515957b3f0d8542107c39b4a57c04b855",
+     "size": "204245"
+    },
+    "spurgeonsgemsbei00spur_page_numbers.json": {
+     "md5": "938bfc11bcf2bc56c911795c22f99106",
+     "sha1": "27049469793a279b2eafac6caec557305c847aa0",
+     "size": "65331"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "basis: author-death; life+70: Spurgeon, C. H. (Charles Haddon), 1834-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1117,
+   "file": "spurgeonsgemsbei00spur.ia-ocr.jsonl.gz",
+   "file_sha256": "bd6db7980fae885bab7df68d7c3e5a6755ec767233836567635b4b7228a05898",
+   "file_bytes": 210068
+  },
+  {
+   "ia_identifier": "commentaryonthep01alexuoft",
+   "col_id": "col:78",
+   "title": "Commentary on the prophecies of Isaiah",
+   "author": "Alexander, Joseph A. (Joseph Addison), 1809-1860; Eadie, John, 1810-1876",
+   "pub_year": 1865,
+   "scan_url": "https://archive.org/details/commentaryonthep01alexuoft",
+   "title_page_url": "https://archive.org/details/commentaryonthep01alexuoft/page/n6",
+   "leaf_url": "https://archive.org/details/commentaryonthep01alexuoft/page/n{leaf}",
+   "ia_files": {
+    "commentaryonthep01alexuoft_hocr_pageindex.json.gz": {
+     "md5": "e126a10c12dda7d93eafc442d8e4f7ab",
+     "sha1": "ad6bcdb644a46df0dd87ddbe20ea0de854582f42",
+     "size": "6584"
+    },
+    "commentaryonthep01alexuoft_hocr_searchtext.txt.gz": {
+     "md5": "1c93f12d52a3f922d2bab5be09ceb023",
+     "sha1": "0905291f66386100f2bc5a49a9cb9f4849e5659c",
+     "size": "726832"
+    },
+    "commentaryonthep01alexuoft_page_numbers.json": {
+     "md5": "1aa3435052ead624e29c26b3c788d8bb",
+     "sha1": "6cace345557be4f8656c863c55ff25b8f9326e9f",
+     "size": "88645"
+    }
+   },
+   "rights_basis": [
+    "US: published 1865 <= 1930",
+    "basis: author-death; life+70: Alexander, Joseph A. (Joseph Addison), 1809-1860 d. 1860 (IA creator authority dates); Eadie, John, 1810-1876 d. 1876 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1446,
+   "file": "commentaryonthep01alexuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "8df44f9bea05262c0ce0598e0e03d3b7627f3b0199fc014d08d7d6aef9a8cfda",
+   "file_bytes": 712556
+  },
+  {
+   "ia_identifier": "bibleandnewspap00spurgoog",
+   "col_id": "col:7836",
+   "title": "The Bible and the newspaper",
+   "author": "CHARLES HADDON . SPURGEON",
+   "pub_year": 1878,
+   "scan_url": "https://archive.org/details/bibleandnewspap00spurgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "bibleandnewspap00spurgoog_djvu.txt": {
+     "md5": "ddd449b1529d0b0fbec3bf302c964315",
+     "sha1": "9d4b32cd394c256bd36d0666d03f23922f31a814",
+     "size": "166188"
+    }
+   },
+   "rights_basis": [
+    "US: published 1878 <= 1930",
+    "basis: author-death; life+70: CHARLES HADDON . SPURGEON d. 1892 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 655,
+   "file": "bibleandnewspap00spurgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "253e6a55e5d6cf8b59bd209fcc3fe7e2dc05793f7f02184d148bc2709bb90b39",
+   "file_bytes": 80495
+  },
+  {
+   "ia_identifier": "cu31924029340720",
+   "col_id": "col:7837",
+   "title": "The gospel of the kingdom. A popular exposition of the Gospel according to Matthew",
+   "author": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/cu31924029340720",
+   "title_page_url": "https://archive.org/details/cu31924029340720/page/n4",
+   "leaf_url": "https://archive.org/details/cu31924029340720/page/n{leaf}",
+   "ia_files": {
+    "cu31924029340720_hocr_pageindex.json.gz": {
+     "md5": "08118cd8202e3cfa8c9a5cceb5cce72f",
+     "sha1": "1a352f67de28810d1bddf16a77b53db24807bfeb",
+     "size": "6490"
+    },
+    "cu31924029340720_hocr_searchtext.txt.gz": {
+     "md5": "d18ae11f8502c337d5cb3948ff2af2cd",
+     "sha1": "90ff864b02f8b06bf64b196ad6cb8188f6005ec9",
+     "size": "377106"
+    },
+    "cu31924029340720_page_numbers.json": {
+     "md5": "b6b84540a3417137c11d8a11a6c640b4",
+     "sha1": "98b177900b834b8c48c20ed40db2ffc4977bdcfe",
+     "size": "91598"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: Spurgeon, C. H. (Charles Haddon), 1834-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2935,
+   "file": "cu31924029340720.ia-ocr.jsonl.gz",
+   "file_sha256": "de6c7b3b3e87102ff4350db29070956008559c123e00ee6b3f429c8f17c938db",
+   "file_bytes": 405856
+  },
+  {
+   "ia_identifier": "riseandfallofana00baxuoft",
+   "col_id": "col:787",
+   "title": "Rise and fall of the Anabaptists",
+   "author": "Bax, Ernest Belfort, 1854-1926",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/riseandfallofana00baxuoft",
+   "title_page_url": "https://archive.org/details/riseandfallofana00baxuoft/page/n5",
+   "leaf_url": "https://archive.org/details/riseandfallofana00baxuoft/page/n{leaf}",
+   "ia_files": {
+    "riseandfallofana00baxuoft_hocr_pageindex.json.gz": {
+     "md5": "00515dd1d2000cf55210ed18cd1d3d97",
+     "sha1": "eec86536efc20d1b6cb83269ea6e6f158f084f53",
+     "size": "5073"
+    },
+    "riseandfallofana00baxuoft_hocr_searchtext.txt.gz": {
+     "md5": "5263941fffc71f02f80fa38eb11ad9c7",
+     "sha1": "5754b7328233e0ffb9acb24e67d3c84d9757ed41",
+     "size": "190682"
+    },
+    "riseandfallofana00baxuoft_page_numbers.json": {
+     "md5": "c388c46ed39825fada1018e86e03ea28",
+     "sha1": "85aef55a4dda1a5bc2ef595207eebf6db6c4beda",
+     "size": "72357"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Bax, Ernest Belfort, 1854-1926 d. 1926 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 648,
+   "file": "riseandfallofana00baxuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "42dcfc4a3934bbd626deca1463785d339d696ec1c8f6b54ac9e50cc17eda63da",
+   "file_bytes": 189458
+  },
+  {
+   "ia_identifier": "saintandhissavi03spurgoog",
+   "col_id": "col:7884",
+   "title": "The Saint and His Saviour: Or, The Progress of the Soul in the Knowledge of ...",
+   "author": "Charles Haddon Spurgeon",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/saintandhissavi03spurgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "saintandhissavi03spurgoog_djvu.txt": {
+     "md5": "d3477979d152a6440d072808a60d652c",
+     "sha1": "d53084d910f97928e8127691076ac4159f05de58",
+     "size": "590806"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "basis: author-death; life+70: Charles Haddon Spurgeon d. 1892 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1569,
+   "file": "saintandhissavi03spurgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "fcabbf27a7056d4585c9c834a5dee0ff1708639534c36da58f92ff655093e5a3",
+   "file_bytes": 250775
+  },
+  {
+   "ia_identifier": "soulwinnerorhowt00spur",
+   "col_id": "col:7887",
+   "title": "The soul-winner : or How to lead sinners to the Saviour",
+   "author": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/soulwinnerorhowt00spur",
+   "title_page_url": "https://archive.org/details/soulwinnerorhowt00spur/page/n5",
+   "leaf_url": "https://archive.org/details/soulwinnerorhowt00spur/page/n{leaf}",
+   "ia_files": {
+    "soulwinnerorhowt00spur_hocr_pageindex.json.gz": {
+     "md5": "1716c07142f0be7411d0d644dde2b6f8",
+     "sha1": "4f90a159ba09e8794bbeecd54693905ccde94464",
+     "size": "3875"
+    },
+    "soulwinnerorhowt00spur_hocr_searchtext.txt.gz": {
+     "md5": "1db2f90f27f764491d5413fbc0b255ad",
+     "sha1": "f9bf134348a675ac70e6eeb121664cdd00fab1e1",
+     "size": "197303"
+    },
+    "soulwinnerorhowt00spur_page_numbers.json": {
+     "md5": "5e8e32c98d148947f69b4ae637e76c32",
+     "sha1": "2c501cabecc19744cd79fbd5ab338627b637cfb7",
+     "size": "56052"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Spurgeon, C. H. (Charles Haddon), 1834-1892 d. 1892 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 507,
+   "file": "soulwinnerorhowt00spur.ia-ocr.jsonl.gz",
+   "file_sha256": "e0baa0f06aae679c520379f3dba4055e2ebcd535c289d48523b76b2e039165af",
+   "file_bytes": 194132
+  },
+  {
+   "ia_identifier": "actsofapostlese01alex",
+   "col_id": "col:79",
+   "title": "The Acts of the Apostles : explained..",
+   "author": "Alexander, Joseph Addison, 1809-1860",
+   "pub_year": 1857,
+   "scan_url": "https://archive.org/details/actsofapostlese01alex",
+   "title_page_url": "https://archive.org/details/actsofapostlese01alex/page/n5",
+   "leaf_url": "https://archive.org/details/actsofapostlese01alex/page/n{leaf}",
+   "ia_files": {
+    "actsofapostlese01alex_hocr_pageindex.json.gz": {
+     "md5": "59825915fabf9c16557ea214cdca6de6",
+     "sha1": "632eb90e9ec7c7586371e9b70594bef3eae1da35",
+     "size": "6084"
+    },
+    "actsofapostlese01alex_hocr_searchtext.txt.gz": {
+     "md5": "302da065cbc0b577f84dde9b54452cb9",
+     "sha1": "73de973949711e20d3e4bc608cf963d80862b926",
+     "size": "457957"
+    },
+    "actsofapostlese01alex_page_numbers.json": {
+     "md5": "3105bed1d9d520734882dbd5a4082044",
+     "sha1": "6b98d8a1fc11701e634ff9d1aacc1f39bd35ec87",
+     "size": "84570"
+    }
+   },
+   "rights_basis": [
+    "US: published 1857 <= 1930",
+    "basis: author-death; life+70: Alexander, Joseph Addison, 1809-1860 d. 1860 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1151,
+   "file": "actsofapostlese01alex.ia-ocr.jsonl.gz",
+   "file_sha256": "c453876045249846ba0b5e7340d4bcc77005d0f726d5c0df58a74e50caea4a5e",
+   "file_bytes": 445770
+  },
+  {
+   "ia_identifier": "aliturgyororder00unknuoft",
+   "col_id": "col:7912",
+   "title": "A liturgy, or, Order of Christian worship",
+   "author": "Reformed Church in the United States",
+   "pub_year": 1861,
+   "scan_url": "https://archive.org/details/aliturgyororder00unknuoft",
+   "title_page_url": "https://archive.org/details/aliturgyororder00unknuoft/page/n6",
+   "leaf_url": "https://archive.org/details/aliturgyororder00unknuoft/page/n{leaf}",
+   "ia_files": {
+    "aliturgyororder00unknuoft_hocr_pageindex.json.gz": {
+     "md5": "cbe18764fcfc6ccb3a3100391a2188f4",
+     "sha1": "25cb29c875d1386eb4cc6c201873ac4a31c55f6e",
+     "size": "5036"
+    },
+    "aliturgyororder00unknuoft_hocr_searchtext.txt.gz": {
+     "md5": "4ab06f8cace0428aa6decc3ff99de5a6",
+     "sha1": "50461238b01132be7e72212271674bea960ee842",
+     "size": "270249"
+    },
+    "aliturgyororder00unknuoft_page_numbers.json": {
+     "md5": "f39709fd5b1c4626608733712c5ec497",
+     "sha1": "9a9e7495a22e67e3aa32fd03f7738195912377ed",
+     "size": "71726"
+    }
+   },
+   "rights_basis": [
+    "US: published 1861 <= 1930",
+    "basis: author-death; life+70: Reformed Church in the United States d. 1811 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3165,
+   "file": "aliturgyororder00unknuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "dd4de00c07a311a3d8433977cb7919118569d88439e0facc5e10f972d475bd8d",
+   "file_bytes": 300386
+  },
+  {
+   "ia_identifier": "constitutionofre00refo",
+   "col_id": "col:7916",
+   "title": "The constitution of the Reformed church in the United States; approved by the General synod of Allentown, May, 1905. Adopted by the classes. Declared adopted by the General Synod of York, May, 1908",
+   "author": "Reformed Church in the United States",
+   "pub_year": 1908,
+   "scan_url": "https://archive.org/details/constitutionofre00refo",
+   "title_page_url": "https://archive.org/details/constitutionofre00refo/page/n18",
+   "leaf_url": "https://archive.org/details/constitutionofre00refo/page/n{leaf}",
+   "ia_files": {
+    "constitutionofre00refo_hocr_pageindex.json.gz": {
+     "md5": "ea2ef375176858500fcdecd1973ec7d7",
+     "sha1": "0acc289bebfd525e1c1b5d5f92443ddebe4bb7a9",
+     "size": "2187"
+    },
+    "constitutionofre00refo_hocr_searchtext.txt.gz": {
+     "md5": "953f2bbba3623f8a4fc2fb5788637898",
+     "sha1": "e5be1e64f79e2d26444a1edbbf376f201aad8c69",
+     "size": "70699"
+    },
+    "constitutionofre00refo_page_numbers.json": {
+     "md5": "7cb79e03b4307a497e40a0db864e1cef",
+     "sha1": "097de5a2c0c1eed6e42f2f85d2d409619dee366d",
+     "size": "30804"
+    }
+   },
+   "rights_basis": [
+    "US: published 1908 <= 1930",
+    "basis: author-death; life+70: Reformed Church in the United States d. 1811 (col-triage)",
+    "front matter through the title page (leaf n18) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 925,
+   "file": "constitutionofre00refo.ia-ocr.jsonl.gz",
+   "file_sha256": "253495eed759d0ab4c530bbaaca237004b17822ae39e0f116f19718422ae5874",
+   "file_bytes": 75863
+  },
+  {
+   "ia_identifier": "defenseofchristi00stee",
+   "col_id": "col:7924",
+   "title": "A defense of Christian perfection; or, A criticism of Dr. James Mudge's \"Growth in holiness toward perfection,\"",
+   "author": "Steele, Daniel, 1824-1914",
+   "pub_year": 1896,
+   "scan_url": "https://archive.org/details/defenseofchristi00stee",
+   "title_page_url": "https://archive.org/details/defenseofchristi00stee/page/n7",
+   "leaf_url": "https://archive.org/details/defenseofchristi00stee/page/n{leaf}",
+   "ia_files": {
+    "defenseofchristi00stee_hocr_pageindex.json.gz": {
+     "md5": "4ddf2e0cd84e5133fe6d0eee1d1e6bb3",
+     "sha1": "1471031dc1c28bd8cbe51c659d410450693dae54",
+     "size": "1673"
+    },
+    "defenseofchristi00stee_hocr_searchtext.txt.gz": {
+     "md5": "9f8a44816a778b13da31f31480c0a2d7",
+     "sha1": "c436b8925f6241c8a07ee17b11781bdac12125fa",
+     "size": "74000"
+    },
+    "defenseofchristi00stee_page_numbers.json": {
+     "md5": "a25aede22ac2db23eb791e48f8def4ac",
+     "sha1": "8fa7b77c24c6df9954d6d3d397866009a3c07da1",
+     "size": "24289"
+    }
+   },
+   "rights_basis": [
+    "US: published 1896 <= 1930",
+    "basis: author-death; life+70: Steele, Daniel, 1824-1914 d. 1914 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 423,
+   "file": "defenseofchristi00stee.ia-ocr.jsonl.gz",
+   "file_sha256": "3983dcfddf1e9edd38e4ce46b151c7a8b51762c08c48c4b36a7261cab56629e3",
+   "file_bytes": 76859
+  },
+  {
+   "ia_identifier": "halfhourswithstp00stee",
+   "col_id": "col:7927",
+   "title": "Half-hours with St. Paul, and other Bible readings",
+   "author": "Steele, Daniel, 1824-1914",
+   "pub_year": 1895,
+   "scan_url": "https://archive.org/details/halfhourswithstp00stee",
+   "title_page_url": "https://archive.org/details/halfhourswithstp00stee/page/n9",
+   "leaf_url": "https://archive.org/details/halfhourswithstp00stee/page/n{leaf}",
+   "ia_files": {
+    "halfhourswithstp00stee_hocr_pageindex.json.gz": {
+     "md5": "84bd85083646ea26bbfed7fe34aebbdc",
+     "sha1": "a1e16d7df8ad4d103b8c76e7224caf7c22815e88",
+     "size": "4205"
+    },
+    "halfhourswithstp00stee_hocr_searchtext.txt.gz": {
+     "md5": "96f11798ab148973e99143e7763af6b3",
+     "sha1": "f3f9a9860748a7d815afd23653c944b93d1112ac",
+     "size": "207624"
+    },
+    "halfhourswithstp00stee_page_numbers.json": {
+     "md5": "1d84937df9a1ac5291c868d2d42bcce4",
+     "sha1": "eca74f12d94fd98f0af35edd4c1d123e0e42e723",
+     "size": "59908"
+    }
+   },
+   "rights_basis": [
+    "US: published 1895 <= 1930",
+    "basis: author-death; life+70: Steele, Daniel, 1824-1914 d. 1914 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 876,
+   "file": "halfhourswithstp00stee.ia-ocr.jsonl.gz",
+   "file_sha256": "a43d97844e2f3bbb1e4d04365b5b759460de34c8789d71ca407cf78e5dde2b59",
+   "file_bytes": 207766
+  },
+  {
+   "ia_identifier": "gospelofcomforte00stee",
+   "col_id": "col:7930",
+   "title": "The gospel of the Comforter",
+   "author": "Steele, Daniel, 1824-1914",
+   "pub_year": 1897,
+   "scan_url": "https://archive.org/details/gospelofcomforte00stee",
+   "title_page_url": "https://archive.org/details/gospelofcomforte00stee/page/n7",
+   "leaf_url": "https://archive.org/details/gospelofcomforte00stee/page/n{leaf}",
+   "ia_files": {
+    "gospelofcomforte00stee_hocr_pageindex.json.gz": {
+     "md5": "8e8efa4e1f7fcad9a05b75d350179d18",
+     "sha1": "b5d6f7a85fe85599fec13ee01d55c0a2b9e13c2c",
+     "size": "4732"
+    },
+    "gospelofcomforte00stee_hocr_searchtext.txt.gz": {
+     "md5": "b0d3e347c9709b3773c0d9f9359bffd7",
+     "sha1": "7d94fe3be8cc101f5b77d8b36a17e345db6820bd",
+     "size": "244829"
+    },
+    "gospelofcomforte00stee_page_numbers.json": {
+     "md5": "bc8cd7aa8fb0ec10d47282cb4c073b02",
+     "sha1": "e46b24bb965fe8cb2e7f8357db917f2f9e5e000c",
+     "size": "66656"
+    }
+   },
+   "rights_basis": [
+    "US: published 1897 <= 1930",
+    "basis: author-death; life+70: Steele, Daniel, 1824-1914 d. 1914 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1239,
+   "file": "gospelofcomforte00stee.ia-ocr.jsonl.gz",
+   "file_sha256": "318737212895e818a391c1f771d476a0ab47899724f675839239fad3a2ed047c",
+   "file_bytes": 255795
+  },
+  {
+   "ia_identifier": "historyofthemetx01stevuoft",
+   "col_id": "col:7943",
+   "title": "History of the Methodist Episcopal Church in the United States of America",
+   "author": "Stevens, Abel, 1815-1897",
+   "pub_year": 1864,
+   "scan_url": "https://archive.org/details/historyofthemetx01stevuoft",
+   "title_page_url": "https://archive.org/details/historyofthemetx01stevuoft/page/n10",
+   "leaf_url": "https://archive.org/details/historyofthemetx01stevuoft/page/n{leaf}",
+   "ia_files": {
+    "historyofthemetx01stevuoft_hocr_pageindex.json.gz": {
+     "md5": "dc473f8d44d1faa4a2fe6f3205395f7f",
+     "sha1": "f69522f313425043f557ff7c384749ae31716e2b",
+     "size": "5278"
+    },
+    "historyofthemetx01stevuoft_hocr_searchtext.txt.gz": {
+     "md5": "f2040a3dadc2fd65e3a667eddb7c4381",
+     "sha1": "3ded829e4396dbc9c70ce0c4c6c3816ff35e42f5",
+     "size": "311188"
+    },
+    "historyofthemetx01stevuoft_page_numbers.json": {
+     "md5": "3bda568fdf0bea72ccfa6aa97b04a59d",
+     "sha1": "d72026c720a70bb2462c4580e38bb070994a7189",
+     "size": "74834"
+    }
+   },
+   "rights_basis": [
+    "US: published 1864 <= 1930",
+    "basis: author-death; life+70: Stevens, Abel, 1815-1897 d. 1897 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 971,
+   "file": "historyofthemetx01stevuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "a50e0679f460834306b1cdd54f77cc584a16e63c154bc77188424307b092711c",
+   "file_bytes": 313064
+  },
+  {
+   "ia_identifier": "historyofmethodi02instev",
+   "col_id": "col:7944",
+   "title": "History of the Methodist Episcopal Church in the United States of America",
+   "author": "Stevens, Abel, 1815-1897",
+   "pub_year": 1864,
+   "scan_url": "https://archive.org/details/historyofmethodi02instev",
+   "title_page_url": "https://archive.org/details/historyofmethodi02instev/page/n11",
+   "leaf_url": "https://archive.org/details/historyofmethodi02instev/page/n{leaf}",
+   "ia_files": {
+    "historyofmethodi02instev_hocr_pageindex.json.gz": {
+     "md5": "2b328f65efa01ce03ca42d425177c3c5",
+     "sha1": "464ae8f53a0b85e8fb52dae63c80817f9473a4a0",
+     "size": "6397"
+    },
+    "historyofmethodi02instev_hocr_searchtext.txt.gz": {
+     "md5": "74ac2504a4aad2ec1c7ba11bcb0207f7",
+     "sha1": "e374166b395bb866e6cb8fbbdc0215d384e92cc3",
+     "size": "374089"
+    },
+    "historyofmethodi02instev_page_numbers.json": {
+     "md5": "612d37fcc0accac1116b87b830655dc4",
+     "sha1": "38080d067597f502bf4178935cf8b8101910112b",
+     "size": "89758"
+    }
+   },
+   "rights_basis": [
+    "US: published 1864 <= 1930",
+    "basis: author-death; life+70: Stevens, Abel, 1815-1897 d. 1897 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1218,
+   "file": "historyofmethodi02instev.ia-ocr.jsonl.gz",
+   "file_sha256": "be57367afe7672353a52e2494bc9c6ac8e579ff180ed78e08a6f9fa652f06b98",
+   "file_bytes": 369842
+  },
+  {
+   "ia_identifier": "historyofmethodi03instev",
+   "col_id": "col:7945",
+   "title": "History of the Methodist Episcopal Church in the United States of America",
+   "author": "Stevens, Abel, 1815-1897",
+   "pub_year": 1864,
+   "scan_url": "https://archive.org/details/historyofmethodi03instev",
+   "title_page_url": "https://archive.org/details/historyofmethodi03instev/page/n11",
+   "leaf_url": "https://archive.org/details/historyofmethodi03instev/page/n{leaf}",
+   "ia_files": {
+    "historyofmethodi03instev_hocr_pageindex.json.gz": {
+     "md5": "85103019d8d2dbe852c95be25a9524ff",
+     "sha1": "72f3f3d4c7e6e42ed8001b11c83ef9fdbb517665",
+     "size": "6408"
+    },
+    "historyofmethodi03instev_hocr_searchtext.txt.gz": {
+     "md5": "613ed1a0c2e4111dd5b5061a7377a570",
+     "sha1": "0b3a9a7842cdce1957db4c643d820bff838c314f",
+     "size": "374893"
+    },
+    "historyofmethodi03instev_page_numbers.json": {
+     "md5": "f0884be7dc40eb430f29cfd100f2e1a2",
+     "sha1": "9194c89c0141debe9ba4d6271ee77e7ca130c43d",
+     "size": "89733"
+    }
+   },
+   "rights_basis": [
+    "US: published 1864 <= 1930",
+    "basis: author-death; life+70: Stevens, Abel, 1815-1897 d. 1897 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1173,
+   "file": "historyofmethodi03instev.ia-ocr.jsonl.gz",
+   "file_sha256": "02b15e6a7604e86b55914a9dcda41ee9a54d48b03ab6e0e39c4444df1d452adc",
+   "file_bytes": 371057
+  },
+  {
+   "ia_identifier": "historyofmethodi04stev",
+   "col_id": "col:7946",
+   "title": "History of the Methodist Episcopal Church in the United States of America",
+   "author": "Stevens, Abel, 1815-1897",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/historyofmethodi04stev",
+   "title_page_url": "https://archive.org/details/historyofmethodi04stev/page/n15",
+   "leaf_url": "https://archive.org/details/historyofmethodi04stev/page/n{leaf}",
+   "ia_files": {
+    "historyofmethodi04stev_hocr_pageindex.json.gz": {
+     "md5": "49a6bdea6c79fb13095f1877c2c33fed",
+     "sha1": "fa9d865afce6eda7e0513d68954248520c7dff12",
+     "size": "7018"
+    },
+    "historyofmethodi04stev_hocr_searchtext.txt.gz": {
+     "md5": "8f13eb68819bff35ee3d1856dbdf5dea",
+     "sha1": "bfd797334ff45685b018fd6c180e356fe4009f18",
+     "size": "397542"
+    },
+    "historyofmethodi04stev_page_numbers.json": {
+     "md5": "3a452ec37861c3a78bd1bcb5bd8afbd3",
+     "sha1": "26f2825a43920167e04f7ff6dd4bbff26b7ebf10",
+     "size": "96517"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "basis: author-death; life+70: Stevens, Abel, 1815-1897 d. 1897 (IA creator authority dates)",
+    "front matter through the title page (leaf n15) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1735,
+   "file": "historyofmethodi04stev.ia-ocr.jsonl.gz",
+   "file_sha256": "7c52a4dc4dcb3ef8f218c4976f4a542d180185afa9a2da37b0a2973edc66e35d",
+   "file_bytes": 399304
+  },
+  {
+   "ia_identifier": "historyofreligio01stev_0",
+   "col_id": "col:7947",
+   "title": "The history of the religious movement of the eighteenth century, called Methodism, considered in its different denominational forms, and its relations to British and American Protestantism",
+   "author": "Stevens, Abel, 1815-1897",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/historyofreligio01stev_0",
+   "title_page_url": "https://archive.org/details/historyofreligio01stev_0/page/n13",
+   "leaf_url": "https://archive.org/details/historyofreligio01stev_0/page/n{leaf}",
+   "ia_files": {
+    "historyofreligio01stev_0_hocr_pageindex.json.gz": {
+     "md5": "a37d039c623527a9ae34fd2c560411b3",
+     "sha1": "6dc85f9e6599ff9ef7ac67572554b80cd17766ef",
+     "size": "6002"
+    },
+    "historyofreligio01stev_0_hocr_searchtext.txt.gz": {
+     "md5": "1b259a13c8cb54e2400dfd0e75b22b1b",
+     "sha1": "9cfa8b694bd8b0619935a3886d63416505129631",
+     "size": "388593"
+    },
+    "historyofreligio01stev_0_page_numbers.json": {
+     "md5": "9824f13355cf345e8232e40a3ffa5881",
+     "sha1": "e3679f7df75c42736d5b5a8e91290541b1e76d5c",
+     "size": "83453"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "basis: author-death; life+70: Stevens, Abel, 1815-1897 d. 1897 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1558,
+   "file": "historyofreligio01stev_0.ia-ocr.jsonl.gz",
+   "file_sha256": "7be552260a8f78cca0d0a69d76984028ea5a333eae9de449e1615b916556d2ee",
+   "file_bytes": 415356
+  },
+  {
+   "ia_identifier": "memorialsofwesle00instev",
+   "col_id": "col:7950",
+   "title": "Memorials of the Wesley family : including biographical and historical sketches of all the members of the family for two hundred and fifty years; together with a genealogical table of the Wesleys with historical notes, for more than nine hundred years",
+   "author": "Stevenson, George John, 1818-1888",
+   "pub_year": 1876,
+   "scan_url": "https://archive.org/details/memorialsofwesle00instev",
+   "title_page_url": "https://archive.org/details/memorialsofwesle00instev/page/n13",
+   "leaf_url": "https://archive.org/details/memorialsofwesle00instev/page/n{leaf}",
+   "ia_files": {
+    "memorialsofwesle00instev_hocr_pageindex.json.gz": {
+     "md5": "c330c11f279463548aceb3808e4f08ad",
+     "sha1": "c90ab64a412e0ff639f89f1fdc9ff61f4c1bc6d0",
+     "size": "7623"
+    },
+    "memorialsofwesle00instev_hocr_searchtext.txt.gz": {
+     "md5": "9daea51726cabfbf9b509ead755f98c7",
+     "sha1": "2637b0312554f3fa37a1e4a13c34cfc2963b9969",
+     "size": "669516"
+    },
+    "memorialsofwesle00instev_page_numbers.json": {
+     "md5": "23ef64477c14d3daa2dca278dac87a9d",
+     "sha1": "72b476bd2938209d51ac9e636c9a276f9e191fac",
+     "size": "103216"
+    }
+   },
+   "rights_basis": [
+    "US: published 1876 <= 1930",
+    "basis: author-death; life+70: Stevenson, George John, 1818-1888 d. 1888 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3778,
+   "file": "memorialsofwesle00instev.ia-ocr.jsonl.gz",
+   "file_sha256": "c8f060402666503eac7e37064a10d64014e22dd826ba30a352237409f979f0f2",
+   "file_bytes": 693906
+  },
+  {
+   "ia_identifier": "cu31924008321469",
+   "col_id": "col:7954",
+   "title": "A history of the Moravian Church in New York City",
+   "author": "Stocker, Harry Emilius, 1876-1929",
+   "pub_year": 1922,
+   "scan_url": "https://archive.org/details/cu31924008321469",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924008321469_djvu.txt": {
+     "md5": "abb7252ee6a3b992bcc26e856fc65a55",
+     "sha1": "88ad22cff6523fe33b7c783fd706fd1c62dc0429",
+     "size": "620954"
+    }
+   },
+   "rights_basis": [
+    "US: published 1922 <= 1930",
+    "basis: author-death; life+70: Stocker, Harry Emilius, 1876-1929 d. 1929 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1428,
+   "file": "cu31924008321469.ia-ocr.jsonl.gz",
+   "file_sha256": "ad5be8e4b45badae5f8631b3c21498ed5912e2d6bdea5781b2359b2409307eee",
+   "file_bytes": 229648
+  },
+  {
+   "ia_identifier": "memoirlifeandti00publgoog",
+   "col_id": "col:7970",
+   "title": "Memoir of the life and times of Henry Melchior Muhlenberg ..",
+   "author": "Stoever, M. L. (Martin Luther), 1820-1870; Lutheran Board of Publication",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/memoirlifeandti00publgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "memoirlifeandti00publgoog_djvu.txt": {
+     "md5": "103e3ef29db0e0edcc7e358d6efb7634",
+     "sha1": "58e707efce601809156fab21dff4f47322935837",
+     "size": "147491"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Stoever, M. L. (Martin Luther), 1820-1870 d. 1870 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 497,
+   "file": "memoirlifeandti00publgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "d7bc9f824140c9ac0408df962eeb651d2e1d28df8238af6f5f3ad093cd923e32",
+   "file_bytes": 60105
+  },
+  {
+   "ia_identifier": "biographyofeldba01ston",
+   "col_id": "col:7973",
+   "title": "The biography of Eld. Barton Warren Stone",
+   "author": "Stone, Barton W. (Barton Warren), 1772-1844; Rogers, John, 1800-1867, ed",
+   "pub_year": 1847,
+   "scan_url": "https://archive.org/details/biographyofeldba01ston",
+   "title_page_url": "https://archive.org/details/biographyofeldba01ston/page/n9",
+   "leaf_url": "https://archive.org/details/biographyofeldba01ston/page/n{leaf}",
+   "ia_files": {
+    "biographyofeldba01ston_hocr_pageindex.json.gz": {
+     "md5": "4e9381380c2b8a3ba297028e9bd3de5e",
+     "sha1": "813731d73aa86e869d1a2c39ae999c276381f94d",
+     "size": "5215"
+    },
+    "biographyofeldba01ston_hocr_searchtext.txt.gz": {
+     "md5": "7eaaaa6f4a2d349ffb95cdefb578179c",
+     "sha1": "07f3f780d50f55be176c393ebcf66fa95502418a",
+     "size": "311614"
+    },
+    "biographyofeldba01ston_page_numbers.json": {
+     "md5": "0a854ae92df21d7a5b6138c623e67f03",
+     "sha1": "e91b39492632cf59d6a3cf4c2f3439dc03c3b4d1",
+     "size": "72851"
+    }
+   },
+   "rights_basis": [
+    "US: published 1847 <= 1930",
+    "basis: author-death; life+70: Stone, Barton W. (Barton Warren), 1772-1844 d. 1844 (IA creator authority dates); Rogers, John, 1800-1867, ed d. 1867 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1303,
+   "file": "biographyofeldba01ston.ia-ocr.jsonl.gz",
+   "file_sha256": "9cf753ad9006bcb451103c4aa18a6ea8f09a41daa538388c8a469e87c4dcb02a",
+   "file_bytes": 311818
+  },
+  {
+   "ia_identifier": "footprintsofital00stou",
+   "col_id": "col:7988",
+   "title": "Footprints of Italian reformers",
+   "author": "Stoughton, John, 1807-1897",
+   "pub_year": 1881,
+   "scan_url": "https://archive.org/details/footprintsofital00stou",
+   "title_page_url": "https://archive.org/details/footprintsofital00stou/page/n14",
+   "leaf_url": "https://archive.org/details/footprintsofital00stou/page/n{leaf}",
+   "ia_files": {
+    "footprintsofital00stou_hocr_pageindex.json.gz": {
+     "md5": "1828fe5241c513d4d29cb037f684f640",
+     "sha1": "684ca049515e395a04b7bd6769fe00a1a370cc1a",
+     "size": "3752"
+    },
+    "footprintsofital00stou_hocr_searchtext.txt.gz": {
+     "md5": "8b31a69151811f45f420bc6766cad733",
+     "sha1": "02f0459d57b92a2f648a4688d4492181aa1fc9c8",
+     "size": "214140"
+    },
+    "footprintsofital00stou_page_numbers.json": {
+     "md5": "65b783d705625473dd39f6743afc9e99",
+     "sha1": "8056cef32558dcd18fe09c8141ed88aed07311f4",
+     "size": "54985"
+    }
+   },
+   "rights_basis": [
+    "US: published 1881 <= 1930",
+    "basis: author-death; life+70: Stoughton, John, 1807-1897 d. 1897 (IA creator authority dates)",
+    "front matter through the title page (leaf n14) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1021,
+   "file": "footprintsofital00stou.ia-ocr.jsonl.gz",
+   "file_sha256": "9759d668864f9638b0ab84f8908ecec8f56b8373830a8e7cea8ed2e195e62335",
+   "file_bytes": 221333
+  },
+  {
+   "ia_identifier": "cu31924029249351",
+   "col_id": "col:7989",
+   "title": "The Spanish reformers their memories and dwelling-places",
+   "author": "Stoughton, John, 1807-1897",
+   "pub_year": 1883,
+   "scan_url": "https://archive.org/details/cu31924029249351",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924029249351_djvu.txt": {
+     "md5": "973b6d2cbc812fb78a4fe51f4e8b226c",
+     "sha1": "a6d5914d8042cf8259ba010613868637067a2fa6",
+     "size": "554819"
+    }
+   },
+   "rights_basis": [
+    "US: published 1883 <= 1930",
+    "basis: author-death; life+70: Stoughton, John, 1807-1897 d. 1897 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1447,
+   "file": "cu31924029249351.ia-ocr.jsonl.gz",
+   "file_sha256": "7f713dfffce7fbd6101d74620e1d11fd065453d49f530eea9e0417eb514ed7bd",
+   "file_bytes": 232721
+  },
+  {
+   "ia_identifier": "gospelaccor00alex",
+   "col_id": "col:80",
+   "title": "The gospel according to Mark explained",
+   "author": "Alexander, Joseph A. (Joseph Addison), 1809-1860",
+   "pub_year": 1858,
+   "scan_url": "https://archive.org/details/gospelaccor00alex",
+   "title_page_url": "https://archive.org/details/gospelaccor00alex/page/n7",
+   "leaf_url": "https://archive.org/details/gospelaccor00alex/page/n{leaf}",
+   "ia_files": {
+    "gospelaccor00alex_hocr_pageindex.json.gz": {
+     "md5": "b5bfee20729b50278318bead86a0d496",
+     "sha1": "bc4842db3b815a08de9529f9c092a8d401f3cf2f",
+     "size": "5974"
+    },
+    "gospelaccor00alex_hocr_searchtext.txt.gz": {
+     "md5": "1148ac6a1cc8946d7a561895bf89fab2",
+     "sha1": "7206741b0dd43d6a528a8de126c7552529de953c",
+     "size": "573782"
+    },
+    "gospelaccor00alex_page_numbers.json": {
+     "md5": "ef7479d5daa830b1208b8630b50a3e29",
+     "sha1": "5e67d9977072ed51105e75680eceea0fcbf667ae",
+     "size": "82103"
+    }
+   },
+   "rights_basis": [
+    "US: published 1858 <= 1930",
+    "basis: author-death; life+70: Alexander, Joseph A. (Joseph Addison), 1809-1860 d. 1860 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1582,
+   "file": "gospelaccor00alex.ia-ocr.jsonl.gz",
+   "file_sha256": "beafaacffe53aa8712de9f6883ebb1c7d4b2f61f4bbce2adf789a8a84af36ed6",
+   "file_bytes": 565421
+  },
+  {
+   "ia_identifier": "cyclopaediaofbib10mccl",
+   "col_id": "col:8005",
+   "title": "Cyclopaedia of Biblical, theological, and ecclesiastical literature",
+   "author": "McClintock, John, 1814-1870; Strong, James, 1822-1894, joint author",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/cyclopaediaofbib10mccl",
+   "title_page_url": "https://archive.org/details/cyclopaediaofbib10mccl/page/n3",
+   "leaf_url": "https://archive.org/details/cyclopaediaofbib10mccl/page/n{leaf}",
+   "ia_files": {
+    "cyclopaediaofbib10mccl_hocr_pageindex.json.gz": {
+     "md5": "a54e437d76b26d8dbbc3652f8090aeb0",
+     "sha1": "3368f658ab95fd231689e23369ea40a3b9ffd7d9",
+     "size": "15098"
+    },
+    "cyclopaediaofbib10mccl_hocr_searchtext.txt.gz": {
+     "md5": "01c1eb8d177d4f2623fecbd5df8e5c89",
+     "sha1": "87a7e5e827c994d57b716e105b4206c0d4a3fa83",
+     "size": "3775067"
+    },
+    "cyclopaediaofbib10mccl_page_numbers.json": {
+     "md5": "1edd23c1a3465b8324e6564f5bb24644",
+     "sha1": "3650b67abc2f6bf60f87c1e1be21cede1de9d64c",
+     "size": "191764"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: McClintock, John, 1814-1870 d. 1870 (IA creator authority dates); Strong, James, 1822-1894, joint author d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n3) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 14162,
+   "file": "cyclopaediaofbib10mccl.ia-ocr.jsonl.gz",
+   "file_sha256": "5eef1b6465283076402047c21812f0aa4c9fba10ef9243434c519c1c6d00762d",
+   "file_bytes": 3743079
+  },
+  {
+   "ia_identifier": "bub_gb_IjgtAAAAYAAJ",
+   "col_id": "col:8006",
+   "title": "Cyclopaedia of Biblical, theological, and ecclesiastical literature",
+   "author": "McClintock, John, 1814-1870; Strong, James, 1822-1894",
+   "pub_year": 1869,
+   "scan_url": "https://archive.org/details/bub_gb_IjgtAAAAYAAJ",
+   "title_page_url": "https://archive.org/details/bub_gb_IjgtAAAAYAAJ/page/n4",
+   "leaf_url": "https://archive.org/details/bub_gb_IjgtAAAAYAAJ/page/n{leaf}",
+   "ia_files": {
+    "bub_gb_IjgtAAAAYAAJ_hocr_pageindex.json.gz": {
+     "md5": "b84fc7df5f9c90a8928c2510d2f6f02a",
+     "sha1": "3d46cbc0784f70082902691588fd9c745bde1234",
+     "size": "12537"
+    },
+    "bub_gb_IjgtAAAAYAAJ_hocr_searchtext.txt.gz": {
+     "md5": "199bbaaeacb36a76ee427cbf27b3955d",
+     "sha1": "770d5ec03a86b33cee909e73a9fc88bf496e14a3",
+     "size": "3761405"
+    },
+    "bub_gb_IjgtAAAAYAAJ_page_numbers.json": {
+     "md5": "802edb12771c1b2920a5741fd0e17486",
+     "sha1": "ac16c7a8b5f331d6631c05422ef15cff9926f7ad",
+     "size": "161347"
+    }
+   },
+   "rights_basis": [
+    "US: published 1869 <= 1930",
+    "basis: author-death; life+70: McClintock, John, 1814-1870 d. 1870 (IA creator authority dates); Strong, James, 1822-1894 d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 16379,
+   "file": "bub_gb_ijgtaaaayaaj.ia-ocr.jsonl.gz",
+   "file_sha256": "7a7eb2273db550e50b9195a131c60a9ebc04bec166d137ef45b197b5a4e64667",
+   "file_bytes": 3840665
+  },
+  {
+   "ia_identifier": "cyclopaediaofbib05mccl",
+   "col_id": "col:8011",
+   "title": "Cyclopaedia of Biblical, theological, and ecclesiastical literature",
+   "author": "McClintock, John, 1814-1870; Strong, James, 1822-1894, joint author",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/cyclopaediaofbib05mccl",
+   "title_page_url": "https://archive.org/details/cyclopaediaofbib05mccl/page/n9",
+   "leaf_url": "https://archive.org/details/cyclopaediaofbib05mccl/page/n{leaf}",
+   "ia_files": {
+    "cyclopaediaofbib05mccl_hocr_pageindex.json.gz": {
+     "md5": "fe1700022ac0331f7c3af513e27d0a6c",
+     "sha1": "4387ea36e3c1704df2bfc07ad8a201b78982a2d1",
+     "size": "13051"
+    },
+    "cyclopaediaofbib05mccl_hocr_searchtext.txt.gz": {
+     "md5": "572627354ff076de573311fdbba613d9",
+     "sha1": "569924229539d9c6037b54bf33d634435ce53e29",
+     "size": "3357954"
+    },
+    "cyclopaediaofbib05mccl_page_numbers.json": {
+     "md5": "51de9d42e42457f467465456e3d9d5c7",
+     "sha1": "8188b12b229f491bec77d3d9c0858acee2abf1c6",
+     "size": "165151"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: McClintock, John, 1814-1870 d. 1870 (IA creator authority dates); Strong, James, 1822-1894, joint author d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 8858,
+   "file": "cyclopaediaofbib05mccl.ia-ocr.jsonl.gz",
+   "file_sha256": "6f7d41da543c6802b5434ee0a83e1781e0745b013d295a07186b8a1f465e0ad1",
+   "file_bytes": 3268864
+  },
+  {
+   "ia_identifier": "cyclopaediaofbib06mccl",
+   "col_id": "col:8012",
+   "title": "Cyclopaedia of Biblical, theological, and ecclesiastical literature",
+   "author": "McClintock, John, 1814-1870; Strong, James, 1822-1894, joint author",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/cyclopaediaofbib06mccl",
+   "title_page_url": "https://archive.org/details/cyclopaediaofbib06mccl/page/n13",
+   "leaf_url": "https://archive.org/details/cyclopaediaofbib06mccl/page/n{leaf}",
+   "ia_files": {
+    "cyclopaediaofbib06mccl_hocr_pageindex.json.gz": {
+     "md5": "dba6a2adc2e211a8e8d10ca2afbd4acc",
+     "sha1": "72598090cbd981c014fe680c279452e85cd01976",
+     "size": "13607"
+    },
+    "cyclopaediaofbib06mccl_hocr_searchtext.txt.gz": {
+     "md5": "aa674830fcb35c8d8d84f689a4ca99f4",
+     "sha1": "232e9dd4d15412e0d0a8c0b9317072c3ec25980a",
+     "size": "3457668"
+    },
+    "cyclopaediaofbib06mccl_page_numbers.json": {
+     "md5": "727ddd5b54173e5fe3977d942f7e5bf4",
+     "sha1": "b40d9c45f2752458b70cefdfff05117f7e59d8b5",
+     "size": "172935"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: McClintock, John, 1814-1870 d. 1870 (IA creator authority dates); Strong, James, 1822-1894, joint author d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 9383,
+   "file": "cyclopaediaofbib06mccl.ia-ocr.jsonl.gz",
+   "file_sha256": "f942fc7f993f77073eeab0ff771c3d55f5da953b7510479d98fcda153fbd2504",
+   "file_bytes": 3382304
+  },
+  {
+   "ia_identifier": "cyclopaediaofbib07mccl",
+   "col_id": "col:8013",
+   "title": "Cyclopaedia of Biblical, theological, and ecclesiastical literature",
+   "author": "McClintock, John, 1814-1870; Strong, James, 1822-1894, joint author",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/cyclopaediaofbib07mccl",
+   "title_page_url": "https://archive.org/details/cyclopaediaofbib07mccl/page/n13",
+   "leaf_url": "https://archive.org/details/cyclopaediaofbib07mccl/page/n{leaf}",
+   "ia_files": {
+    "cyclopaediaofbib07mccl_hocr_pageindex.json.gz": {
+     "md5": "efe88a46e72c2b641895e0c728e7a1d4",
+     "sha1": "471199b13b95dc48d023a50dc04ceb50aef13c0a",
+     "size": "13676"
+    },
+    "cyclopaediaofbib07mccl_hocr_searchtext.txt.gz": {
+     "md5": "ed5dd755aa96e57cbd4ca518e672c813",
+     "sha1": "d023f2046b73db58f5deb9e39f649aacf161acbb",
+     "size": "3362706"
+    },
+    "cyclopaediaofbib07mccl_page_numbers.json": {
+     "md5": "7a894a4e38eefdad7cf5457fbc93dc2b",
+     "sha1": "9a3c2b488edfa87c711999c8f77f4bd2926c346e",
+     "size": "173254"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: McClintock, John, 1814-1870 d. 1870 (IA creator authority dates); Strong, James, 1822-1894, joint author d. 1894 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 9221,
+   "file": "cyclopaediaofbib07mccl.ia-ocr.jsonl.gz",
+   "file_sha256": "a84f44fab185fa5ca214e6547fd51da06d1a0df0b98b3db13b96b191e0a9d2a1",
+   "file_bytes": 3287386
+  }
+ ]
+}

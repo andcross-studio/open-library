@@ -1,0 +1,2790 @@
+{
+ "format": "andcross-ia-ocr-pins/1",
+ "text_status": "uncorrected IA OCR",
+ "licence": "Public Domain (US: published <= 1930; life+70: every contributor died <= 1955); processing CC0-1.0",
+ "works": [
+  {
+   "ia_identifier": "westmi00warf",
+   "col_id": "col:8846",
+   "title": "The Westminster Assembly and its work",
+   "author": "Warfield, Benjamin Breckinridge, 1851-1921",
+   "pub_year": 1908,
+   "scan_url": "https://archive.org/details/westmi00warf",
+   "title_page_url": "https://archive.org/details/westmi00warf/page/n1",
+   "leaf_url": "https://archive.org/details/westmi00warf/page/n{leaf}",
+   "ia_files": {
+    "westmi00warf_hocr_pageindex.json.gz": {
+     "md5": "88bf3de420117cace51d6a5b588dea0f",
+     "sha1": "8d850b10918e33113bf56ceec60796cdb6887249",
+     "size": "902"
+    },
+    "westmi00warf_hocr_searchtext.txt.gz": {
+     "md5": "29c2182c1b4d7641ff9445963cc945c9",
+     "sha1": "5c4b92b9f705294bfa673cb65125ee69bb27efa5",
+     "size": "63537"
+    },
+    "westmi00warf_page_numbers.json": {
+     "md5": "9f9c648e12fae165c97ff0ba7c7dd460",
+     "sha1": "afa399b052e50a731474b3ff72db97132c382007",
+     "size": "12686"
+    }
+   },
+   "rights_basis": [
+    "US: published 1908 <= 1930",
+    "basis: author-death; life+70: Warfield, Benjamin Breckinridge, 1851-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 299,
+   "file": "westmi00warf.ia-ocr.jsonl.gz",
+   "file_sha256": "d33e4ebb28d2d7c2a0b0d83703cace3cc73d22f8a545597a0664915fb5584811",
+   "file_bytes": 64779
+  },
+  {
+   "ia_identifier": "bibleproofsofsec00warn",
+   "col_id": "col:8849",
+   "title": "Bible proofs of the second work of grace ..",
+   "author": "Warner, D. S. (Daniel Sidney), 1842-1895",
+   "pub_year": 1880,
+   "scan_url": "https://archive.org/details/bibleproofsofsec00warn",
+   "title_page_url": "https://archive.org/details/bibleproofsofsec00warn/page/n12",
+   "leaf_url": "https://archive.org/details/bibleproofsofsec00warn/page/n{leaf}",
+   "ia_files": {
+    "bibleproofsofsec00warn_hocr_pageindex.json.gz": {
+     "md5": "10d5431e5445ba75839d656835ea2230",
+     "sha1": "474fa52d66fa0ca4100cdbac7a795379ea418506",
+     "size": "5987"
+    },
+    "bibleproofsofsec00warn_hocr_searchtext.txt.gz": {
+     "md5": "20ebbda1104a3619d2c01e4399fcf0f5",
+     "sha1": "9f1bc00785daceeec133f7dea1519cecc4314b06",
+     "size": "263347"
+    },
+    "bibleproofsofsec00warn_page_numbers.json": {
+     "md5": "f62e11c9bc4bb2ba153006cff8913476",
+     "sha1": "b908f0cabc180a904071d52f24d38ebfd5d53bba",
+     "size": "86006"
+    }
+   },
+   "rights_basis": [
+    "US: published 1880 <= 1930",
+    "basis: author-death; life+70: Warner, D. S. (Daniel Sidney), 1842-1895 d. 1895 (IA creator authority dates)",
+    "front matter through the title page (leaf n12) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2663,
+   "file": "bibleproofsofsec00warn.ia-ocr.jsonl.gz",
+   "file_sha256": "a695086da541bf751c69cc8d4c358000317c79b4f221a89313a9bb24a9926941",
+   "file_bytes": 288776
+  },
+  {
+   "ia_identifier": "salvationpresent00warn",
+   "col_id": "col:8850",
+   "title": "Salvation present, perfect, now or never",
+   "author": "Warner, D. S. (Daniel Sidney), 1842-1895",
+   "pub_year": 1890,
+   "scan_url": "https://archive.org/details/salvationpresent00warn",
+   "title_page_url": "https://archive.org/details/salvationpresent00warn/page/n9",
+   "leaf_url": "https://archive.org/details/salvationpresent00warn/page/n{leaf}",
+   "ia_files": {
+    "salvationpresent00warn_hocr_pageindex.json.gz": {
+     "md5": "33b95c2b24f2de94c679a53fbb8539c2",
+     "sha1": "920373fed90ea2c6f8ee1d8b8274853f02cf75d0",
+     "size": "1490"
+    },
+    "salvationpresent00warn_hocr_searchtext.txt.gz": {
+     "md5": "ea70514a6fe667d2522288b14f999008",
+     "sha1": "2002f3403e1307de354c37bf254cc5b062ba34d7",
+     "size": "55018"
+    },
+    "salvationpresent00warn_page_numbers.json": {
+     "md5": "e0028c693c5c9a0eb65b42d2d8f051c4",
+     "sha1": "1136f53c1471b60fce4bc3178c8d88e3f7b3660d",
+     "size": "21540"
+    }
+   },
+   "rights_basis": [
+    "US: published 1890 <= 1930",
+    "basis: author-death; life+70: Warner, D. S. (Daniel Sidney), 1842-1895 d. 1895 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 493,
+   "file": "salvationpresent00warn.ia-ocr.jsonl.gz",
+   "file_sha256": "5aa06a144d33a1e86f3ad5c94b2e50fb4c45b2e582623226521ab7f8677ebed2",
+   "file_bytes": 63704
+  },
+  {
+   "ia_identifier": "storynegroriser01washgoog",
+   "col_id": "col:8855",
+   "title": "The Story of the Negro: The Rise of the Race from Slavery",
+   "author": "Booker Taliaferro Washington",
+   "pub_year": 1909,
+   "scan_url": "https://archive.org/details/storynegroriser01washgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "storynegroriser01washgoog_djvu.txt": {
+     "md5": "5d8d6b367879bd97e1aa6280bbd1c6ee",
+     "sha1": "fa9fc4e574052ce0d563ce3a5b28ad8d282c43cd",
+     "size": "669864"
+    }
+   },
+   "rights_basis": [
+    "US: published 1909 <= 1930",
+    "basis: author-death; life+70: Booker Taliaferro Washington d. 1915 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2751,
+   "file": "storynegroriser01washgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "34044bbe0d075474ec3ea0f95a18fcb5650e9459550f7b36ac9fd31d17257729",
+   "file_bytes": 268298
+  },
+  {
+   "ia_identifier": "worksofrevdaniel01wate",
+   "col_id": "col:8856",
+   "title": "The works of the Rev. Daniel Waterland ...",
+   "author": "Waterland, Daniel, 1683-1740; Van Mildert, William, 1765-1836",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/worksofrevdaniel01wate",
+   "title_page_url": "https://archive.org/details/worksofrevdaniel01wate/page/n4",
+   "leaf_url": "https://archive.org/details/worksofrevdaniel01wate/page/n{leaf}",
+   "ia_files": {
+    "worksofrevdaniel01wate_hocr_pageindex.json.gz": {
+     "md5": "b3ee1cc85bd15e74c6c17424ce0b25ac",
+     "sha1": "08f5b13e6e28e050adad8c6285167d748eeef48e",
+     "size": "7514"
+    },
+    "worksofrevdaniel01wate_hocr_searchtext.txt.gz": {
+     "md5": "765d6db6ba459814e0db3f344e1328a3",
+     "sha1": "02938af698029c3e0ea7d8cc3969b883de4ee3bf",
+     "size": "528022"
+    },
+    "worksofrevdaniel01wate_page_numbers.json": {
+     "md5": "cb121bcb4bc58cacf4c389f1c75634fe",
+     "sha1": "1cd9d9b81193f5765cae708b8d8bd713265863bc",
+     "size": "102627"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Waterland, Daniel, 1683-1740 d. 1740 (IA creator authority dates); Van Mildert, William, 1765-1836 d. 1836 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3111,
+   "file": "worksofrevdaniel01wate.ia-ocr.jsonl.gz",
+   "file_sha256": "89db816ccf2269dcaf13c598806351e186767c931424f00f2de76a88b7009541",
+   "file_bytes": 578404
+  },
+  {
+   "ia_identifier": "worksofrevdaniel02wate",
+   "col_id": "col:8857",
+   "title": "The works of the Rev. Daniel Waterland ...",
+   "author": "Waterland, Daniel, 1683-1740; Van Mildert, William, 1765-1836",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/worksofrevdaniel02wate",
+   "title_page_url": "https://archive.org/details/worksofrevdaniel02wate/page/n2",
+   "leaf_url": "https://archive.org/details/worksofrevdaniel02wate/page/n{leaf}",
+   "ia_files": {
+    "worksofrevdaniel02wate_hocr_pageindex.json.gz": {
+     "md5": "92b75251a96dad3c9edcf5ccdf5950fe",
+     "sha1": "0e83347bac94f7bde163cae98884607e94f48880",
+     "size": "9730"
+    },
+    "worksofrevdaniel02wate_hocr_searchtext.txt.gz": {
+     "md5": "4e70e4b14140993b593476f904fdcf3f",
+     "sha1": "1f549cd51fe0b2d9a65610ebcb4a7eda41ba8273",
+     "size": "722673"
+    },
+    "worksofrevdaniel02wate_page_numbers.json": {
+     "md5": "767efefc8ec9a80482a15b9893510b87",
+     "sha1": "5462660b17f1677bff50cc732fe250dfba5aa20e",
+     "size": "131699"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Waterland, Daniel, 1683-1740 d. 1740 (IA creator authority dates); Van Mildert, William, 1765-1836 d. 1836 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4628,
+   "file": "worksofrevdaniel02wate.ia-ocr.jsonl.gz",
+   "file_sha256": "436243ec6084f111c3770defe07c5b3868ff0ffb36500f401c4a5c6f1490fd58",
+   "file_bytes": 798174
+  },
+  {
+   "ia_identifier": "worksofrevdaniel03wate",
+   "col_id": "col:8858",
+   "title": "The works of the Rev. Daniel Waterland ...",
+   "author": "Waterland, Daniel, 1683-1740; Van Mildert, William, 1765-1836",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/worksofrevdaniel03wate",
+   "title_page_url": "https://archive.org/details/worksofrevdaniel03wate/page/n2",
+   "leaf_url": "https://archive.org/details/worksofrevdaniel03wate/page/n{leaf}",
+   "ia_files": {
+    "worksofrevdaniel03wate_hocr_pageindex.json.gz": {
+     "md5": "f865a7f713991b2a1d705fc279d63367",
+     "sha1": "6c33c56a4a73d5aa081e00dc81503a599401a8e7",
+     "size": "8761"
+    },
+    "worksofrevdaniel03wate_hocr_searchtext.txt.gz": {
+     "md5": "c0f2ee569df810bbec2a962cc5219400",
+     "sha1": "0750ee4a6380e60cbabec51f31355dc9ddbc538b",
+     "size": "699649"
+    },
+    "worksofrevdaniel03wate_page_numbers.json": {
+     "md5": "0aa2e08f9d55732e19ec955a8ae07d2b",
+     "sha1": "e6210248d7c107896018181cd9b2cf3a3abcee20",
+     "size": "119879"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Waterland, Daniel, 1683-1740 d. 1740 (IA creator authority dates); Van Mildert, William, 1765-1836 d. 1836 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6272,
+   "file": "worksofrevdaniel03wate.ia-ocr.jsonl.gz",
+   "file_sha256": "21aafbaafa9653c5ce5d085b313be00e2e58f9b50ea986278f1a9b9d58ad5a60",
+   "file_bytes": 760917
+  },
+  {
+   "ia_identifier": "worksofrevdaniel04wate",
+   "col_id": "col:8859",
+   "title": "The works of the Rev. Daniel Waterland ...",
+   "author": "Waterland, Daniel, 1683-1740; Van Mildert, William, 1765-1836",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/worksofrevdaniel04wate",
+   "title_page_url": "https://archive.org/details/worksofrevdaniel04wate/page/n2",
+   "leaf_url": "https://archive.org/details/worksofrevdaniel04wate/page/n{leaf}",
+   "ia_files": {
+    "worksofrevdaniel04wate_hocr_pageindex.json.gz": {
+     "md5": "e6e96b7aad9b518762ac16b5e11ce03a",
+     "sha1": "9f2ac61f00bbab4d7c3e3bbd12c4013e17bd245b",
+     "size": "10242"
+    },
+    "worksofrevdaniel04wate_hocr_searchtext.txt.gz": {
+     "md5": "a1f8d5c5deafefd7c62d453086d9f72e",
+     "sha1": "1ef3773ad1ecca4e68ed1baf6d5f393a51ee0392",
+     "size": "798924"
+    },
+    "worksofrevdaniel04wate_page_numbers.json": {
+     "md5": "2278b0b11dcdf934c1a48de706034dac",
+     "sha1": "b30c42df45c2c53a6af3701761e65f6c83b88be9",
+     "size": "138860"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Waterland, Daniel, 1683-1740 d. 1740 (IA creator authority dates); Van Mildert, William, 1765-1836 d. 1836 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4710,
+   "file": "worksofrevdaniel04wate.ia-ocr.jsonl.gz",
+   "file_sha256": "379054fb7cfd1c346482578820e32d47990c1f29d0eaa6a1ca7de3c74d0917cf",
+   "file_bytes": 878071
+  },
+  {
+   "ia_identifier": "worksofrevdaniel05wate",
+   "col_id": "col:8860",
+   "title": "The works of the Rev. Daniel Waterland ...",
+   "author": "Waterland, Daniel, 1683-1740; Van Mildert, William, 1765-1836",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/worksofrevdaniel05wate",
+   "title_page_url": "https://archive.org/details/worksofrevdaniel05wate/page/n2",
+   "leaf_url": "https://archive.org/details/worksofrevdaniel05wate/page/n{leaf}",
+   "ia_files": {
+    "worksofrevdaniel05wate_hocr_pageindex.json.gz": {
+     "md5": "5c702e580d21663c36127378049559c9",
+     "sha1": "e6f98dd569c37b6ffa3e0647b0d798a6b0ec82b3",
+     "size": "9752"
+    },
+    "worksofrevdaniel05wate_hocr_searchtext.txt.gz": {
+     "md5": "2272b9ffe77e075635b07491acf92562",
+     "sha1": "353e31eccac7d6e5060ff52efd33ac788d85d42f",
+     "size": "694383"
+    },
+    "worksofrevdaniel05wate_page_numbers.json": {
+     "md5": "29301e8e6be64ccbe72be4b4e7453aef",
+     "sha1": "d948922bdb056c0ab242ed5c78e4671055315f2f",
+     "size": "132640"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Waterland, Daniel, 1683-1740 d. 1740 (IA creator authority dates); Van Mildert, William, 1765-1836 d. 1836 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4342,
+   "file": "worksofrevdaniel05wate.ia-ocr.jsonl.gz",
+   "file_sha256": "9e974d2145e948b8865bf2b7696b7cadb62b1317700333f582dbbc850fa6935e",
+   "file_bytes": 766194
+  },
+  {
+   "ia_identifier": "worksofrevdaniel06wate",
+   "col_id": "col:8861",
+   "title": "The works of the Rev. Daniel Waterland ...",
+   "author": "Waterland, Daniel, 1683-1740; Van Mildert, William, 1765-1836",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/worksofrevdaniel06wate",
+   "title_page_url": "https://archive.org/details/worksofrevdaniel06wate/page/n2",
+   "leaf_url": "https://archive.org/details/worksofrevdaniel06wate/page/n{leaf}",
+   "ia_files": {
+    "worksofrevdaniel06wate_hocr_pageindex.json.gz": {
+     "md5": "630618601cec311d3cc14067b1e03896",
+     "sha1": "646376565d4e8d6ed103deb92977927d98010b41",
+     "size": "7774"
+    },
+    "worksofrevdaniel06wate_hocr_searchtext.txt.gz": {
+     "md5": "87cc5da8daeb392ddd1ac0363352096b",
+     "sha1": "cf835edd44df669f216c4b45bf5ffebee532325d",
+     "size": "657926"
+    },
+    "worksofrevdaniel06wate_page_numbers.json": {
+     "md5": "164ff2d14adf55911b4abc7541f3920b",
+     "sha1": "fccbf37117746f864abc707d6e808efca8be7013",
+     "size": "105593"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Waterland, Daniel, 1683-1740 d. 1740 (IA creator authority dates); Van Mildert, William, 1765-1836 d. 1836 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6983,
+   "file": "worksofrevdaniel06wate.ia-ocr.jsonl.gz",
+   "file_sha256": "38c042f361495ed3741f076ec70686d112dbccb96925a2b5e9207b84a65e3e37",
+   "file_bytes": 730780
+  },
+  {
+   "ia_identifier": "loveaboundingoth00wats",
+   "col_id": "col:8862",
+   "title": "Love abounding, and other expositions on the spiritual life",
+   "author": "Watson, George D. (George Douglas), 1845-1924",
+   "pub_year": 1891,
+   "scan_url": "https://archive.org/details/loveaboundingoth00wats",
+   "title_page_url": "https://archive.org/details/loveaboundingoth00wats/page/n11",
+   "leaf_url": "https://archive.org/details/loveaboundingoth00wats/page/n{leaf}",
+   "ia_files": {
+    "loveaboundingoth00wats_hocr_pageindex.json.gz": {
+     "md5": "317d0684054a50a1ca32ec53e636c486",
+     "sha1": "0350250bbb22f0f6292822084e212911053a9198",
+     "size": "5123"
+    },
+    "loveaboundingoth00wats_hocr_searchtext.txt.gz": {
+     "md5": "0b1cac8d5e4ac6d3c1c6788737a5349e",
+     "sha1": "466417d642b6933099f5d54fadf25ca6460abd5d",
+     "size": "208927"
+    },
+    "loveaboundingoth00wats_page_numbers.json": {
+     "md5": "3dd154d545e00be2ded91dab65895430",
+     "sha1": "39eaffaae987d6cb72b752fd3e218ecb191c1050",
+     "size": "72756"
+    }
+   },
+   "rights_basis": [
+    "US: published 1891 <= 1930",
+    "basis: author-death; life+70: Watson, George D. (George Douglas), 1845-1924 d. 1924 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 940,
+   "file": "loveaboundingoth00wats.ia-ocr.jsonl.gz",
+   "file_sha256": "4061ed1b74832e3be96b38c311333f739baf6a1924fcc0d0ac32f658b50841b8",
+   "file_bytes": 210220
+  },
+  {
+   "ia_identifier": "soulfoodbeingcha01wats",
+   "col_id": "col:8863",
+   "title": "Soul food, being chapters on the interior life",
+   "author": "Watson, George D. [from old catalog]",
+   "pub_year": 1896,
+   "scan_url": "https://archive.org/details/soulfoodbeingcha01wats",
+   "title_page_url": "https://archive.org/details/soulfoodbeingcha01wats/page/n5",
+   "leaf_url": "https://archive.org/details/soulfoodbeingcha01wats/page/n{leaf}",
+   "ia_files": {
+    "soulfoodbeingcha01wats_hocr_pageindex.json.gz": {
+     "md5": "3d81c64a55969382faaf6e61984b416f",
+     "sha1": "dc9d08da9260249466fc2fba6be9ca110886a966",
+     "size": "1810"
+    },
+    "soulfoodbeingcha01wats_hocr_searchtext.txt.gz": {
+     "md5": "56f4f5f9de44ce0034c17ea108411fbe",
+     "sha1": "4357c13f2388bcbd2d601fc976f9a6bc71fe5dab",
+     "size": "81675"
+    },
+    "soulfoodbeingcha01wats_page_numbers.json": {
+     "md5": "8d66e36ffeec769e9b3d49f9c38e6f8d",
+     "sha1": "7d078980bd0bf0779d2d3befbba2d325db94b077",
+     "size": "25938"
+    }
+   },
+   "rights_basis": [
+    "US: published 1896 <= 1930",
+    "basis: author-death; life+70: Watson, George D. [from old catalog] d. 1924 (col-triage)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 397,
+   "file": "soulfoodbeingcha01wats.ia-ocr.jsonl.gz",
+   "file_sha256": "e18990869ce85272191ea575ce49f9cf1ef62dc68f0b642c4417251c2cf6d38c",
+   "file_bytes": 83708
+  },
+  {
+   "ia_identifier": "theologicalinst01wats",
+   "col_id": "col:8867",
+   "title": "Theological institutes : or, A view of the evidences, doctrines, morals and institutions of Christianity",
+   "author": "Watson, Richard, 1781-1833",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/theologicalinst01wats",
+   "title_page_url": "https://archive.org/details/theologicalinst01wats/page/n9",
+   "leaf_url": "https://archive.org/details/theologicalinst01wats/page/n{leaf}",
+   "ia_files": {
+    "theologicalinst01wats_hocr_pageindex.json.gz": {
+     "md5": "6860b0d2a54f3c0933c0f8a4650e4741",
+     "sha1": "da790adfd7272738fb0ac0939061981accb7c3b5",
+     "size": "7198"
+    },
+    "theologicalinst01wats_hocr_searchtext.txt.gz": {
+     "md5": "d51009304c707e903b0af3002d4448b3",
+     "sha1": "7e092224ba851bbf9f48aa01cb7ada01cbf48630",
+     "size": "576849"
+    },
+    "theologicalinst01wats_page_numbers.json": {
+     "md5": "e7f8625c1c8a997cdc32e77eedab328a",
+     "sha1": "4200c94a86fd763ce43f78ce9b1e148b8eb4440f",
+     "size": "98926"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Watson, Richard, 1781-1833 d. 1833 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2056,
+   "file": "theologicalinst01wats.ia-ocr.jsonl.gz",
+   "file_sha256": "268ae0bb2e3458aeaacec3059bd0b51b72365abd68b618439bfeba9289c4b099",
+   "file_bytes": 573871
+  },
+  {
+   "ia_identifier": "theologicalinst02wats",
+   "col_id": "col:8868",
+   "title": "Theological institutes : or, A view of the evidences, doctrines, morals and institutions of Christianity",
+   "author": "Watson, Richard, 1781-1833",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/theologicalinst02wats",
+   "title_page_url": "https://archive.org/details/theologicalinst02wats/page/n7",
+   "leaf_url": "https://archive.org/details/theologicalinst02wats/page/n{leaf}",
+   "ia_files": {
+    "theologicalinst02wats_hocr_pageindex.json.gz": {
+     "md5": "0f127209eaea79135cd7a43bf988871e",
+     "sha1": "f1bf6255c43baa5ee7f02b458b3f6adbd55e3bb0",
+     "size": "6126"
+    },
+    "theologicalinst02wats_hocr_searchtext.txt.gz": {
+     "md5": "8e6384ae2b8041fb9558f813a6c1560f",
+     "sha1": "24d968bc506998bfd1eed8c1f9d25ec19a5d58d7",
+     "size": "464512"
+    },
+    "theologicalinst02wats_page_numbers.json": {
+     "md5": "6700a57b9af7209bcbe7f5f63c74e514",
+     "sha1": "1b0414fdff0ec53992e81e668522a3068f84330a",
+     "size": "83942"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Watson, Richard, 1781-1833 d. 1833 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1510,
+   "file": "theologicalinst02wats.ia-ocr.jsonl.gz",
+   "file_sha256": "9541b45a707ddedaaff85d95c49e86a09c9b260bc87042467d5bde5a7ed33286",
+   "file_bytes": 459747
+  },
+  {
+   "ia_identifier": "theologicalinsti03wats",
+   "col_id": "col:8869",
+   "title": "Theological institutes : or, A view of the evidences, doctrines, morals and institutions of Christianity",
+   "author": "Watson, Richard, 1781-1833",
+   "pub_year": 1825,
+   "scan_url": "https://archive.org/details/theologicalinsti03wats",
+   "title_page_url": "https://archive.org/details/theologicalinsti03wats/page/n7",
+   "leaf_url": "https://archive.org/details/theologicalinsti03wats/page/n{leaf}",
+   "ia_files": {
+    "theologicalinsti03wats_hocr_pageindex.json.gz": {
+     "md5": "ce827035f1e9eca6fcb52942574638d1",
+     "sha1": "eeaee1deacaf4e57dabdcc2972b2131ec934119a",
+     "size": "5517"
+    },
+    "theologicalinsti03wats_hocr_searchtext.txt.gz": {
+     "md5": "b6359f249b60298956e474ea1e8c12a1",
+     "sha1": "648aab5f3f43d299ea085724269fff939cf685ac",
+     "size": "430507"
+    },
+    "theologicalinsti03wats_page_numbers.json": {
+     "md5": "6f54dc22db25a44b92131a3ab3e8c50b",
+     "sha1": "3ec4ef2c3be5431add3c61ba2f6ef27941b47116",
+     "size": "76597"
+    }
+   },
+   "rights_basis": [
+    "US: published 1825 <= 1930",
+    "basis: author-death; life+70: Watson, Richard, 1781-1833 d. 1833 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1376,
+   "file": "theologicalinsti03wats.ia-ocr.jsonl.gz",
+   "file_sha256": "4cca24efc2770ef2abc6adc802eb30cc54d255e1c81332480853633736fbda7f",
+   "file_bytes": 424305
+  },
+  {
+   "ia_identifier": "amemoirofthelife01judsuoft",
+   "col_id": "col:8918",
+   "title": "A memoir of the life and labors of the Rev. Adoniram Judson, D.D",
+   "author": "Wayland, Francis, 1796-1865",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/amemoirofthelife01judsuoft",
+   "title_page_url": "https://archive.org/details/amemoirofthelife01judsuoft/page/n10",
+   "leaf_url": "https://archive.org/details/amemoirofthelife01judsuoft/page/n{leaf}",
+   "ia_files": {
+    "amemoirofthelife01judsuoft_hocr_pageindex.json.gz": {
+     "md5": "002bd70b5dccfec76afcfcf9922580f6",
+     "sha1": "3cdaaa83ace0355a511a00cd2aed6f425ecd2302",
+     "size": "6814"
+    },
+    "amemoirofthelife01judsuoft_hocr_searchtext.txt.gz": {
+     "md5": "dcc850c2d5db9ae45115e25e4d7b9d59",
+     "sha1": "44d52220726703f18c61d496d971c34da758805f",
+     "size": "411621"
+    },
+    "amemoirofthelife01judsuoft_page_numbers.json": {
+     "md5": "bab2c8f3eaf404ac2e5db33c963a9a98",
+     "sha1": "88001ab34212711ec301a469689f7b6d57897507",
+     "size": "95182"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "basis: author-death; life+70: Wayland, Francis, 1796-1865 d. 1865 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1969,
+   "file": "amemoirofthelife01judsuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "7440c83922efe2391924e72671ffc64c3d52ee8ce434ef519a12f379ecc70133",
+   "file_bytes": 424013
+  },
+  {
+   "ia_identifier": "amemoirofthelife02judsuoft",
+   "col_id": "col:8919",
+   "title": "A memoir of the life and labors of the Rev. Adoniram Judson, D.D",
+   "author": "Wayland, Francis, 1796-1865",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/amemoirofthelife02judsuoft",
+   "title_page_url": "https://archive.org/details/amemoirofthelife02judsuoft/page/n8",
+   "leaf_url": "https://archive.org/details/amemoirofthelife02judsuoft/page/n{leaf}",
+   "ia_files": {
+    "amemoirofthelife02judsuoft_hocr_pageindex.json.gz": {
+     "md5": "25e42f043198332e600e8056e5048f29",
+     "sha1": "1e55afcabc3359ae551e76f81ad56a1b1fd0fa6e",
+     "size": "6635"
+    },
+    "amemoirofthelife02judsuoft_hocr_searchtext.txt.gz": {
+     "md5": "fe4624653bf54f239611e104b13fffa1",
+     "sha1": "12163400924c9be361dad88b1c6696246a00ca42",
+     "size": "394025"
+    },
+    "amemoirofthelife02judsuoft_page_numbers.json": {
+     "md5": "4ec940154d8bc3959f04c04a36ef2955",
+     "sha1": "0f706c859daa13f05faf4580312a73c4e8815ddd",
+     "size": "93430"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "basis: author-death; life+70: Wayland, Francis, 1796-1865 d. 1865 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2197,
+   "file": "amemoirofthelife02judsuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "34e0f60270935c7b4d8d328ac6058d4b571ddadac481c45e05be790e34636f3e",
+   "file_bytes": 412780
+  },
+  {
+   "ia_identifier": "cyclopaediaofafr00waym",
+   "col_id": "col:8920",
+   "title": "Cyclopaedia of African Methodism",
+   "author": "Wayman, A. W. (Alexander Walker), 1821-1895",
+   "pub_year": 1882,
+   "scan_url": "https://archive.org/details/cyclopaediaofafr00waym",
+   "title_page_url": "https://archive.org/details/cyclopaediaofafr00waym/page/n10",
+   "leaf_url": "https://archive.org/details/cyclopaediaofafr00waym/page/n{leaf}",
+   "ia_files": {
+    "cyclopaediaofafr00waym_hocr_pageindex.json.gz": {
+     "md5": "7bcbbf9b9d9192179fdc043680c5d841",
+     "sha1": "d1bbba5cacf7877ba88fdf05645ddf498e7af464",
+     "size": "2473"
+    },
+    "cyclopaediaofafr00waym_hocr_searchtext.txt.gz": {
+     "md5": "c3c0674b15246840dc00c34441acadb3",
+     "sha1": "1a9865004783013298fcb0340b4f52a2e75ee4d2",
+     "size": "85120"
+    },
+    "cyclopaediaofafr00waym_page_numbers.json": {
+     "md5": "c39f408a694e24405669051ce231d3c8",
+     "sha1": "b7c5fe08c6eb76db771e182b95e6dea399142d0b",
+     "size": "35357"
+    }
+   },
+   "rights_basis": [
+    "US: published 1882 <= 1930",
+    "basis: author-death; life+70: Wayman, A. W. (Alexander Walker), 1821-1895 d. 1895 (IA creator authority dates)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1016,
+   "file": "cyclopaediaofafr00waym.ia-ocr.jsonl.gz",
+   "file_sha256": "0dfe17445992d8e7004f66217bc523abc46ab8a6089ffdf18c50ccbb632f37d9",
+   "file_bytes": 94820
+  },
+  {
+   "ia_identifier": "myrecollectionso00waym",
+   "col_id": "col:8921",
+   "title": "My recollections of African M.E. ministers, or Forty years' experience in the African Methodist Episcopal church",
+   "author": "Wayman, A. W. (Alexander Walker), 1821-1895",
+   "pub_year": 1881,
+   "scan_url": "https://archive.org/details/myrecollectionso00waym",
+   "title_page_url": "https://archive.org/details/myrecollectionso00waym/page/n13",
+   "leaf_url": "https://archive.org/details/myrecollectionso00waym/page/n{leaf}",
+   "ia_files": {
+    "myrecollectionso00waym_hocr_pageindex.json.gz": {
+     "md5": "b74d2ad518c87770fccd8bedd04ff0c2",
+     "sha1": "16b639ebe525c5e53fd0135ed3138017bb3fcda5",
+     "size": "3439"
+    },
+    "myrecollectionso00waym_hocr_searchtext.txt.gz": {
+     "md5": "3052cc15d2aac49810e710797503cc6c",
+     "sha1": "6e776dff2b3ba40c75744ed0b5b05a5c6fe32af8",
+     "size": "136290"
+    },
+    "myrecollectionso00waym_page_numbers.json": {
+     "md5": "43067f3df6e01866b0898b5c43caf1a9",
+     "sha1": "3eac5f6a60984b376c5c9aaed9d94d6b15679655",
+     "size": "48934"
+    }
+   },
+   "rights_basis": [
+    "US: published 1881 <= 1930",
+    "basis: author-death; life+70: Wayman, A. W. (Alexander Walker), 1821-1895 d. 1895 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1579,
+   "file": "myrecollectionso00waym.ia-ocr.jsonl.gz",
+   "file_sha256": "6f7632ebc7677703143bcb74bf667b6092d3df90b00bac2b160c401b70258d0b",
+   "file_bytes": 153145
+  },
+  {
+   "ia_identifier": "lifeofrevjamesal00waym",
+   "col_id": "col:8922",
+   "title": "The life of Rev. James Alexander Shorter, one of the bishops of the African M.E. Church",
+   "author": "Wayman, A. W. (Alexander Walker), 1821-1895; Daniel Murray Collection (Library of Congress)",
+   "pub_year": 1890,
+   "scan_url": "https://archive.org/details/lifeofrevjamesal00waym",
+   "title_page_url": "https://archive.org/details/lifeofrevjamesal00waym/page/n13",
+   "leaf_url": "https://archive.org/details/lifeofrevjamesal00waym/page/n{leaf}",
+   "ia_files": {
+    "lifeofrevjamesal00waym_hocr_pageindex.json.gz": {
+     "md5": "ec712043abba2a104f6b807699e728b8",
+     "sha1": "a0131b6e8d103358df8ed6ca11c50a2382697b54",
+     "size": "751"
+    },
+    "lifeofrevjamesal00waym_hocr_searchtext.txt.gz": {
+     "md5": "eb55d11986289acbf42c5189faeafd98",
+     "sha1": "1e5d346bc594d9039915e6db75aea18491a7e6b2",
+     "size": "14403"
+    },
+    "lifeofrevjamesal00waym_page_numbers.json": {
+     "md5": "6a8598d5a011e56c8d65eda718c9ae4f",
+     "sha1": "2003310db50786e9393d9a775c781b4ec9a6949d",
+     "size": "12532"
+    }
+   },
+   "rights_basis": [
+    "US: published 1890 <= 1930",
+    "basis: author-death; life+70: Wayman, A. W. (Alexander Walker), 1821-1895 d. 1895 (IA creator authority dates)",
+    "front matter through the title page (leaf n13) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 174,
+   "file": "lifeofrevjamesal00waym.ia-ocr.jsonl.gz",
+   "file_sha256": "1fa874af8a1911214d1f43bedc08c046eb2c9549bc6373a940113a5754c83965",
+   "file_bytes": 16875
+  },
+  {
+   "ia_identifier": "christiansalvati00webb",
+   "col_id": "col:8923",
+   "title": "Christian salvation, its doctrine and experience",
+   "author": "Webb, R. A. (Robert Alexander), 1856-1919",
+   "pub_year": 1921,
+   "scan_url": "https://archive.org/details/christiansalvati00webb",
+   "title_page_url": "https://archive.org/details/christiansalvati00webb/page/n7",
+   "leaf_url": "https://archive.org/details/christiansalvati00webb/page/n{leaf}",
+   "ia_files": {
+    "christiansalvati00webb_hocr_pageindex.json.gz": {
+     "md5": "d946a7828b51ed9730039fca71e53af9",
+     "sha1": "2ce4ace5b10a701d7d62df4f936fc2a7ad272cb1",
+     "size": "5441"
+    },
+    "christiansalvati00webb_hocr_searchtext.txt.gz": {
+     "md5": "bed355804794aaeee836d47408837a1f",
+     "sha1": "0c2e9dd564b57656bf218cda0dc410007f0a0fd0",
+     "size": "325356"
+    },
+    "christiansalvati00webb_page_numbers.json": {
+     "md5": "e8d311d3ec64a4a246522976727da413",
+     "sha1": "30ff2703ace9817aa3390dd7ed5803155379a858",
+     "size": "76661"
+    }
+   },
+   "rights_basis": [
+    "US: published 1921 <= 1930",
+    "basis: author-death; life+70: Webb, R. A. (Robert Alexander), 1856-1919 d. 1919 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1644,
+   "file": "christiansalvati00webb.ia-ocr.jsonl.gz",
+   "file_sha256": "1d684934b09698cf766fa8112e9d0ff7b47fdb9c7b7c704f6ada15966056648b",
+   "file_bytes": 330296
+  },
+  {
+   "ia_identifier": "theologyofinfant00webb",
+   "col_id": "col:8924",
+   "title": "The theology of infant salvation",
+   "author": "Webb, R. A. (Robert Alexander), 1856-1919",
+   "pub_year": 1907,
+   "scan_url": "https://archive.org/details/theologyofinfant00webb",
+   "title_page_url": "https://archive.org/details/theologyofinfant00webb/page/n5",
+   "leaf_url": "https://archive.org/details/theologyofinfant00webb/page/n{leaf}",
+   "ia_files": {
+    "theologyofinfant00webb_hocr_pageindex.json.gz": {
+     "md5": "7e5a21363c0def5c6949db0cae38a407",
+     "sha1": "287a8b7a276dffe086a22bb2f6a8f0fddb74a97d",
+     "size": "4237"
+    },
+    "theologyofinfant00webb_hocr_searchtext.txt.gz": {
+     "md5": "54031324807cd745088572a5a983dda1",
+     "sha1": "3adb64dd23dafa179f0f9bddb0f91ce336a806ff",
+     "size": "219780"
+    },
+    "theologyofinfant00webb_page_numbers.json": {
+     "md5": "a6b64e58eee37e4c771ffc12724f9bb3",
+     "sha1": "f3f293704c8797c395918637cb23acb542868ae7",
+     "size": "59093"
+    }
+   },
+   "rights_basis": [
+    "US: published 1907 <= 1930",
+    "basis: author-death; life+70: Webb, R. A. (Robert Alexander), 1856-1919 d. 1919 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1028,
+   "file": "theologyofinfant00webb.ia-ocr.jsonl.gz",
+   "file_sha256": "15fba512a5fddba5e307a4f8f907561d97e9220cfde57d93aaf350640e69bb03",
+   "file_bytes": 236334
+  },
+  {
+   "ia_identifier": "lifeofprivilegep00webb",
+   "col_id": "col:8925",
+   "title": "The life of privilege : possession, peace, and power",
+   "author": "Webb-Peploe, H. W. (Hanmer William), 1837-1923",
+   "pub_year": 1896,
+   "scan_url": "https://archive.org/details/lifeofprivilegep00webb",
+   "title_page_url": "https://archive.org/details/lifeofprivilegep00webb/page/n6",
+   "leaf_url": "https://archive.org/details/lifeofprivilegep00webb/page/n{leaf}",
+   "ia_files": {
+    "lifeofprivilegep00webb_hocr_pageindex.json.gz": {
+     "md5": "d5f1e0dc179cad84cb0fd7c3a7f1b02a",
+     "sha1": "5945a143bf2de570adb2a8b0986c1b6746bb4b87",
+     "size": "2661"
+    },
+    "lifeofprivilegep00webb_hocr_searchtext.txt.gz": {
+     "md5": "24e47d1e09f63641fb05b7a338fc4a11",
+     "sha1": "51cb743f73e065693e19ab7962417babde62ea52",
+     "size": "149794"
+    },
+    "lifeofprivilegep00webb_page_numbers.json": {
+     "md5": "af8825ee6da2d442a061592fd80006f0",
+     "sha1": "d36f102a208bd2f9408481188b41cf6232bf2fbb",
+     "size": "37110"
+    }
+   },
+   "rights_basis": [
+    "US: published 1896 <= 1930",
+    "basis: author-death; life+70: Webb-Peploe, H. W. (Hanmer William), 1837-1923 d. 1923 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 602,
+   "file": "lifeofprivilegep00webb.ia-ocr.jsonl.gz",
+   "file_sha256": "d84e75dfdec3bb845a402ae0fec44cbe1c4b8abd7c9246bc351d2f8087207759",
+   "file_bytes": 151034
+  },
+  {
+   "ia_identifier": "freedomofwillasb00whed",
+   "col_id": "col:9016",
+   "title": "The freedom of the will as a basis of human responsibility and a divine government : elucidated and maintained in its issue with the necessitarian theories of Hobbes, Edwards, the Princeton essayists, and other leading advocates",
+   "author": "Whedon, D. D. (Daniel Denison), 1808-1885",
+   "pub_year": 1864,
+   "scan_url": "https://archive.org/details/freedomofwillasb00whed",
+   "title_page_url": "https://archive.org/details/freedomofwillasb00whed/page/n7",
+   "leaf_url": "https://archive.org/details/freedomofwillasb00whed/page/n{leaf}",
+   "ia_files": {
+    "freedomofwillasb00whed_hocr_pageindex.json.gz": {
+     "md5": "9560c0bd262f48d331d5960cecbbe540",
+     "sha1": "eef2323ce6861058529092743472e868e7d7b264",
+     "size": "5559"
+    },
+    "freedomofwillasb00whed_hocr_searchtext.txt.gz": {
+     "md5": "72efeb65209a078507c9d62d6cd02216",
+     "sha1": "6a65314ca3a1f60b85f384660ab722d7ecb8742f",
+     "size": "308348"
+    },
+    "freedomofwillasb00whed_page_numbers.json": {
+     "md5": "b4d8185188aaee7b6f837fc7d4cf805d",
+     "sha1": "a73a8fa10177c441f412482e0e86a87ca4b1d358",
+     "size": "77715"
+    }
+   },
+   "rights_basis": [
+    "US: published 1864 <= 1930",
+    "basis: author-death; life+70: Whedon, D. D. (Daniel Denison), 1808-1885 d. 1885 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2077,
+   "file": "freedomofwillasb00whed.ia-ocr.jsonl.gz",
+   "file_sha256": "9566c9c35d966e7a0fb6d32d1e5c4a9c23188d1e5bfa487d3c53e0aa54602e78",
+   "file_bytes": 338283
+  },
+  {
+   "ia_identifier": "varickfamily00whee",
+   "col_id": "col:9017",
+   "title": "The Varick family",
+   "author": "Wheeler, B. F. (Benjamin Franklin), 1854-1909",
+   "pub_year": 1907,
+   "scan_url": "https://archive.org/details/varickfamily00whee",
+   "title_page_url": "https://archive.org/details/varickfamily00whee/page/n9",
+   "leaf_url": "https://archive.org/details/varickfamily00whee/page/n{leaf}",
+   "ia_files": {
+    "varickfamily00whee_hocr_pageindex.json.gz": {
+     "md5": "3e093785f29468f8681856edca779ed6",
+     "sha1": "12f6ea99bdf600c259f46d45c6151270b7f6b4dc",
+     "size": "1114"
+    },
+    "varickfamily00whee_hocr_searchtext.txt.gz": {
+     "md5": "a285f47e52be393c8c0b4171d341b5ba",
+     "sha1": "222c64ff1550e9656334e8221e5e18f4d1175b30",
+     "size": "33695"
+    },
+    "varickfamily00whee_page_numbers.json": {
+     "md5": "4a55baaf9dc22a6bebe57885956453ab",
+     "sha1": "84a6ede04ed9ab2162938c1092d59bbb9045f402",
+     "size": "16854"
+    }
+   },
+   "rights_basis": [
+    "US: published 1907 <= 1930",
+    "basis: author-death; life+70: Wheeler, B. F. (Benjamin Franklin), 1854-1909 d. 1909 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 189,
+   "file": "varickfamily00whee.ia-ocr.jsonl.gz",
+   "file_sha256": "f3444751c8086483da01da56963e040f4d1dbec07f8187d933912891390a608b",
+   "file_bytes": 34186
+  },
+  {
+   "ia_identifier": "africanpreachera00whit",
+   "col_id": "col:9022",
+   "title": "The African preacher. An authentic narrative",
+   "author": "White, William S. (William Spotswood), 1800-1873",
+   "pub_year": 1894,
+   "scan_url": "https://archive.org/details/africanpreachera00whit",
+   "title_page_url": "https://archive.org/details/africanpreachera00whit/page/n9",
+   "leaf_url": "https://archive.org/details/africanpreachera00whit/page/n{leaf}",
+   "ia_files": {
+    "africanpreachera00whit_hocr_pageindex.json.gz": {
+     "md5": "5061b08d5870f268f874ee8418120ab5",
+     "sha1": "a252ff9b12d9aa9d17b22a265fdf440b4918e438",
+     "size": "1758"
+    },
+    "africanpreachera00whit_hocr_searchtext.txt.gz": {
+     "md5": "b6576291a71f5b9df66277945a03e3ac",
+     "sha1": "07bd51aa00c599becbcf8e0b52fa545885937b6b",
+     "size": "48963"
+    },
+    "africanpreachera00whit_page_numbers.json": {
+     "md5": "d0e748c613e57255666424515602101c",
+     "sha1": "b4f939cc3b408463246f1051cf87230e24de201f",
+     "size": "26520"
+    }
+   },
+   "rights_basis": [
+    "US: published 1894 <= 1930",
+    "basis: author-death; life+70: White, William S. (William Spotswood), 1800-1873 d. 1873 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 235,
+   "file": "africanpreachera00whit.ia-ocr.jsonl.gz",
+   "file_sha256": "d1cdf2e16d0ae69be44a9546d5b4872487b94c5e7de19d8fafb255a4bf6cfc30",
+   "file_bytes": 50742
+  },
+  {
+   "ia_identifier": "apostlepaul00whyt",
+   "col_id": "col:9094",
+   "title": "The apostle Paul",
+   "author": "Whyte, Alexander, 1836-1921",
+   "pub_year": 1903,
+   "scan_url": "https://archive.org/details/apostlepaul00whyt",
+   "title_page_url": "https://archive.org/details/apostlepaul00whyt/page/n2",
+   "leaf_url": "https://archive.org/details/apostlepaul00whyt/page/n{leaf}",
+   "ia_files": {
+    "apostlepaul00whyt_hocr_pageindex.json.gz": {
+     "md5": "57eec3cd49392d347d770b14ec1060f3",
+     "sha1": "32cd45d36780529a1459073854c971e0534a6d24",
+     "size": "2793"
+    },
+    "apostlepaul00whyt_hocr_searchtext.txt.gz": {
+     "md5": "8d63ebe888b02b2838df387c0233431d",
+     "sha1": "57140f65277dabaeb400d1212f7fbef10b2b003f",
+     "size": "115615"
+    },
+    "apostlepaul00whyt_page_numbers.json": {
+     "md5": "5133dc5269f19202a991f4b533bf8c3a",
+     "sha1": "0d92da3fc8722747da87020b27b2038ec3b471a9",
+     "size": "40271"
+    }
+   },
+   "rights_basis": [
+    "US: published 1903 <= 1930",
+    "basis: author-death; life+70: Whyte, Alexander, 1836-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 578,
+   "file": "apostlepaul00whyt.ia-ocr.jsonl.gz",
+   "file_sha256": "7fded62fba35e9d7e2cf535aaf254239aa1aa30c1765703731c14da20929f091",
+   "file_bytes": 118472
+  },
+  {
+   "ia_identifier": "thirteenapprecia00whytuoft",
+   "col_id": "col:9095",
+   "title": "Thirteen appreciations",
+   "author": "Whyte, Alexander, 1836-1921",
+   "pub_year": 1900,
+   "scan_url": "https://archive.org/details/thirteenapprecia00whytuoft",
+   "title_page_url": "https://archive.org/details/thirteenapprecia00whytuoft/page/n4",
+   "leaf_url": "https://archive.org/details/thirteenapprecia00whytuoft/page/n{leaf}",
+   "ia_files": {
+    "thirteenapprecia00whytuoft_hocr_pageindex.json.gz": {
+     "md5": "b46cbfbbdb13af5a4fa835985261c8a7",
+     "sha1": "b845229281450e1aa45cfa3e2ace296164fbcc10",
+     "size": "4684"
+    },
+    "thirteenapprecia00whytuoft_hocr_searchtext.txt.gz": {
+     "md5": "a8cbb050cf295f07a75337a58c70e378",
+     "sha1": "eae9c0693b1c11b6dcd44d4ce2dd993343d681ad",
+     "size": "256810"
+    },
+    "thirteenapprecia00whytuoft_page_numbers.json": {
+     "md5": "1da4fbbe75c7f51fe27ae45aebaf65cf",
+     "sha1": "2e9b4fff8dde0071a34428daf15ea0245c4ac9f3",
+     "size": "66805"
+    }
+   },
+   "rights_basis": [
+    "US: published 1900 <= 1930",
+    "basis: author-death; life+70: Whyte, Alexander, 1836-1921 d. 1921 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 539,
+   "file": "thirteenapprecia00whytuoft.ia-ocr.jsonl.gz",
+   "file_sha256": "0aa908ec066d5aebbbc2b5022c0dbe69d1eed60ac41d452e4744993248b37f5b",
+   "file_bytes": 253189
+  },
+  {
+   "ia_identifier": "everincreasingfa00wigg_0",
+   "col_id": "col:9100",
+   "title": "Ever-increasing faith,",
+   "author": "Wigglesworth, Smith. [from old catalog]",
+   "pub_year": 1924,
+   "scan_url": "https://archive.org/details/everincreasingfa00wigg_0",
+   "title_page_url": "https://archive.org/details/everincreasingfa00wigg_0/page/n7",
+   "leaf_url": "https://archive.org/details/everincreasingfa00wigg_0/page/n{leaf}",
+   "ia_files": {
+    "everincreasingfa00wigg_0_hocr_pageindex.json.gz": {
+     "md5": "909bfc00d1e8639fefb13caba67b43bc",
+     "sha1": "3691feb40a72acc7edc9df5d0d3a5d24eafdfa0a",
+     "size": "2003"
+    },
+    "everincreasingfa00wigg_0_hocr_searchtext.txt.gz": {
+     "md5": "c38ac7051f1c5e62d4db29396fe8b254",
+     "sha1": "63afb7c4ff710352741951b1a92ab53315d64ea4",
+     "size": "109969"
+    },
+    "everincreasingfa00wigg_0_page_numbers.json": {
+     "md5": "7733ef2c72e5dbe062edf2586fd893d5",
+     "sha1": "9b72673a43626134eb5363ce3a3044cc5bb7ecfa",
+     "size": "28218"
+    }
+   },
+   "rights_basis": [
+    "US: published 1924 <= 1930",
+    "basis: author-death; life+70: Wigglesworth, Smith. [from old catalog] d. 1947 (col-triage)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 698,
+   "file": "everincreasingfa00wigg_0.ia-ocr.jsonl.gz",
+   "file_sha256": "511d48bcc8bcb501e3c4d5cb1230d561dcbd32b4622c010c772127c308661777",
+   "file_bytes": 114879
+  },
+  {
+   "ia_identifier": "correspondence01wilb1840",
+   "col_id": "col:9102",
+   "title": "The correspondence of William Wilberforce",
+   "author": "Wilberforce, William, 1759-1833; Wilberforce, Robert Isaac, 1802-1857, ed; Wilberforce, Samuel, 1805-1873, joint ed",
+   "pub_year": 1840,
+   "scan_url": "https://archive.org/details/correspondence01wilb1840",
+   "title_page_url": "https://archive.org/details/correspondence01wilb1840/page/n11",
+   "leaf_url": "https://archive.org/details/correspondence01wilb1840/page/n{leaf}",
+   "ia_files": {
+    "correspondence01wilb1840_hocr_pageindex.json.gz": {
+     "md5": "0a483af79d7df66ba960301b0b923eae",
+     "sha1": "fee7b8cec4a9bf26edf342cd44f75d34cfd2ba84",
+     "size": "5417"
+    },
+    "correspondence01wilb1840_hocr_searchtext.txt.gz": {
+     "md5": "20957029b2163836d7206dfd6e1a7d01",
+     "sha1": "8853ca7694d6bd124baa164d3660168e4a35ffb7",
+     "size": "250449"
+    },
+    "correspondence01wilb1840_page_numbers.json": {
+     "md5": "a27f32022546d520098e25538e82257c",
+     "sha1": "bd4c5825be49d33c050779a0bb31ffdb4e0ba84a",
+     "size": "76348"
+    }
+   },
+   "rights_basis": [
+    "US: published 1840 <= 1930",
+    "basis: author-death; life+70: Wilberforce, William, 1759-1833 d. 1833 (IA creator authority dates); Wilberforce, Robert Isaac, 1802-1857, ed d. 1857 (IA creator authority dates); Wilberforce, Samuel, 1805-1873, joint ed d. 1873 (IA creator authority dates)",
+    "front matter through the title page (leaf n11) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1436,
+   "file": "correspondence01wilb1840.ia-ocr.jsonl.gz",
+   "file_sha256": "e37a7429aa2746efbf5bcb3663c9f6f232add489483e37fc46153af8d1098166",
+   "file_bytes": 262768
+  },
+  {
+   "ia_identifier": "cu31924052729518",
+   "col_id": "col:9109",
+   "title": "A history of the Disciples of Christ in Ohio ",
+   "author": "Wilcox, Alanson, 1832-1924",
+   "pub_year": 1918,
+   "scan_url": "https://archive.org/details/cu31924052729518",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924052729518_djvu.txt": {
+     "md5": "be63d86560a5a03bc505999f3ad59d85",
+     "sha1": "dca06e40ace96492622a409053788d22e1867555",
+     "size": "463286"
+    }
+   },
+   "rights_basis": [
+    "US: published 1918 <= 1930",
+    "basis: author-death; life+70: Wilcox, Alanson, 1832-1924 d. 1924 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1687,
+   "file": "cu31924052729518.ia-ocr.jsonl.gz",
+   "file_sha256": "bb5e12ea463b9185af998631fa685eb7905307618bd924c11f9ed87abb760ea8",
+   "file_bytes": 194046
+  },
+  {
+   "ia_identifier": "womaninpulpit00will",
+   "col_id": "col:9113",
+   "title": "Woman in the pulpit",
+   "author": "Willard, Frances Elizabeth, 1839-1898; Woman's Temperance Publishing Association",
+   "pub_year": 1889,
+   "scan_url": "https://archive.org/details/womaninpulpit00will",
+   "title_page_url": "https://archive.org/details/womaninpulpit00will/page/n5",
+   "leaf_url": "https://archive.org/details/womaninpulpit00will/page/n{leaf}",
+   "ia_files": {
+    "womaninpulpit00will_hocr_pageindex.json.gz": {
+     "md5": "62197fa3e9c61a5f75ea3948a4478384",
+     "sha1": "65e5494e09716d7054a6a9ca6f6cddb3020d990d",
+     "size": "2250"
+    },
+    "womaninpulpit00will_hocr_searchtext.txt.gz": {
+     "md5": "097857704a4c53d9162541f1d6884b6b",
+     "sha1": "0f72c9ed55414d423f60a5c4f45166818b9fa162",
+     "size": "103770"
+    },
+    "womaninpulpit00will_page_numbers.json": {
+     "md5": "ddf97a44ad8ff56e7dbc1192aa95fe91",
+     "sha1": "2a160c68d8658bb17de499d736caeecf4311d332",
+     "size": "31272"
+    }
+   },
+   "rights_basis": [
+    "US: published 1889 <= 1930",
+    "basis: author-death; life+70: Willard, Frances Elizabeth, 1839-1898 d. 1898 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 601,
+   "file": "womaninpulpit00will.ia-ocr.jsonl.gz",
+   "file_sha256": "ee3a571360e7ee50a9e895de65dfc1d577bcd09201f7f9bf8457a74d858fdd8d",
+   "file_bytes": 106677
+  },
+  {
+   "ia_identifier": "cu31924074466560",
+   "col_id": "col:9134",
+   "title": "Henry of Navarre and the Huguenots in France;",
+   "author": "Willert, Paul Ferdinand, 1844-1912",
+   "pub_year": 1893,
+   "scan_url": "https://archive.org/details/cu31924074466560",
+   "title_page_url": "https://archive.org/details/cu31924074466560/page/n14",
+   "leaf_url": "https://archive.org/details/cu31924074466560/page/n{leaf}",
+   "ia_files": {
+    "cu31924074466560_hocr_pageindex.json.gz": {
+     "md5": "67d59c9310a621982d86c2a8b10e23b9",
+     "sha1": "07e34869bb137a86c30d1e9ee96f06b5395fda86",
+     "size": "6358"
+    },
+    "cu31924074466560_hocr_searchtext.txt.gz": {
+     "md5": "b533525631a7fac26ee79d27a2d4c634",
+     "sha1": "76871f2a90b633f2a93d1d2999610de86fd76ae1",
+     "size": "312760"
+    },
+    "cu31924074466560_page_numbers.json": {
+     "md5": "1352fe8b5a79abb0f4f0e2873821ca5f",
+     "sha1": "913804abe8c999c31bffd5029cc7d1853eca0086",
+     "size": "92641"
+    }
+   },
+   "rights_basis": [
+    "US: published 1893 <= 1930",
+    "basis: author-death; life+70: Willert, Paul Ferdinand, 1844-1912 d. 1912 (IA creator authority dates)",
+    "front matter through the title page (leaf n14) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1410,
+   "file": "cu31924074466560.ia-ocr.jsonl.gz",
+   "file_sha256": "8f8f0237adbc19938defa5e1c005171b322ee9d7b149df1137dffdec62714b08",
+   "file_bytes": 318171
+  },
+  {
+   "ia_identifier": "lifeofelderjohns00will",
+   "col_id": "col:9140",
+   "title": "Life of Elder John Smith : with some account of the rise and progress of the current reformation",
+   "author": "Williams, John Augustus, 1824-1903",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/lifeofelderjohns00will",
+   "title_page_url": "https://archive.org/details/lifeofelderjohns00will/page/n5",
+   "leaf_url": "https://archive.org/details/lifeofelderjohns00will/page/n{leaf}",
+   "ia_files": {
+    "lifeofelderjohns00will_hocr_pageindex.json.gz": {
+     "md5": "285aba115e8a046faaa072f4d738f080",
+     "sha1": "1155c388e66f16b0c965c9fa9cd3acb9e109f156",
+     "size": "7163"
+    },
+    "lifeofelderjohns00will_hocr_searchtext.txt.gz": {
+     "md5": "e6c56942bf64d1766068d415203ca843",
+     "sha1": "62cbaa6ca9d1c2164d22133a7e332e707a82a873",
+     "size": "395335"
+    },
+    "lifeofelderjohns00will_page_numbers.json": {
+     "md5": "41a2d537abcfd698df48e971b5408256",
+     "sha1": "5a539a3b0cd4a115b259e3203d829653e5cb92f6",
+     "size": "100595"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Williams, John Augustus, 1824-1903 d. 1903 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2645,
+   "file": "lifeofelderjohns00will.ia-ocr.jsonl.gz",
+   "file_sha256": "6d44b7db5d322e7046a317519a141855c5329e8ead81d8a16030cbce00ef466b",
+   "file_bytes": 411086
+  },
+  {
+   "ia_identifier": "practicalworksof00will",
+   "col_id": "col:9145",
+   "title": "The practical works of John Willison : with an essay on the life and times of Willison",
+   "author": "Willison, John, 1680-1750; Hetherington, W. M. (William Maxwell), 1803-1865",
+   "pub_year": 1840,
+   "scan_url": "https://archive.org/details/practicalworksof00will",
+   "title_page_url": "https://archive.org/details/practicalworksof00will/page/n9",
+   "leaf_url": "https://archive.org/details/practicalworksof00will/page/n{leaf}",
+   "ia_files": {
+    "practicalworksof00will_hocr_pageindex.json.gz": {
+     "md5": "d2a57d493d5eba9dd7e0a93486f471ee",
+     "sha1": "a26e024efdd50c2a6d4a640ba1a6f3fe051c884c",
+     "size": "13692"
+    },
+    "practicalworksof00will_hocr_searchtext.txt.gz": {
+     "md5": "ae4ec9ca6ebc83d09c582257b39f8691",
+     "sha1": "f010a61cd7edf09844281a32e990225d982dd606",
+     "size": "2033587"
+    },
+    "practicalworksof00will_page_numbers.json": {
+     "md5": "8842379b9136fd27bb126f45fbd696a8",
+     "sha1": "5538119d0aad397ab15e0adbbd2023ca3196aae5",
+     "size": "177396"
+    }
+   },
+   "rights_basis": [
+    "US: published 1840 <= 1930",
+    "basis: author-death; life+70: Willison, John, 1680-1750 d. 1750 (IA creator authority dates); Hetherington, W. M. (William Maxwell), 1803-1865 d. 1865 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 17915,
+   "file": "practicalworksof00will.ia-ocr.jsonl.gz",
+   "file_sha256": "3a8fdcbc5674aea5c9a7dab56254808c3ab06ba1440bb855889d4b05274cd2a6",
+   "file_bytes": 2165372
+  },
+  {
+   "ia_identifier": "30416500-4e1c-4b87-9581-aa29ccd3d5ae",
+   "col_id": "col:9178",
+   "title": "Mutual relation of masters and slaves as taught in the Bible : a discourse preached in the First Presbyterian Church, Augusta, Georgia, on Sabbath morning Jan. 6, 1861 ",
+   "author": "Wilson, Joseph R. (Joseph Ruggles), 1835-1903",
+   "pub_year": 1861,
+   "scan_url": "https://archive.org/details/30416500-4e1c-4b87-9581-aa29ccd3d5ae",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "30416500-4e1c-4b87-9581-aa29ccd3d5ae_djvu.txt": {
+     "md5": "0257b04f52a9406abd7e2da0e84ead6c",
+     "sha1": "89b4a27349c63e43d104b5f3d483d193f20e6cd7",
+     "size": "32593"
+    }
+   },
+   "rights_basis": [
+    "US: published 1861 <= 1930",
+    "basis: author-death; life+70: Wilson, Joseph R. (Joseph Ruggles), 1835-1903 d. 1903 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 59,
+   "file": "30416500-4e1c-4b87-9581-aa29ccd3d5ae.ia-ocr.jsonl.gz",
+   "file_sha256": "10ccd68834d95ee224f0a36cf46092ecc253253501628b223ad9fe1b273ed16e",
+   "file_bytes": 14545
+  },
+  {
+   "ia_identifier": "BrethrenHistoryDoctrines",
+   "col_id": "col:9194",
+   "title": "History and doctrines of the Church of the Brethren",
+   "author": "Winger, Otho, 1877-1946",
+   "pub_year": 1919,
+   "scan_url": "https://archive.org/details/BrethrenHistoryDoctrines",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "BrethrenHistoryDoctrines_djvu.txt": {
+     "md5": "1bb4996e9518cea5f22c837595ba1635",
+     "sha1": "c0148ed19d4ed838ac61f521f5aa1c6416a1eaf0",
+     "size": "501463"
+    }
+   },
+   "rights_basis": [
+    "US: published 1919 <= 1930",
+    "basis: author-death; life+70: Winger, Otho, 1877-1946 d. 1946 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1656,
+   "file": "brethrenhistorydoctrines.ia-ocr.jsonl.gz",
+   "file_sha256": "9a6b1452dcc97d3062937afbc65156586f7cab24a5d9bea07fa9c677afeccf40",
+   "file_bytes": 186249
+  },
+  {
+   "ia_identifier": "BrethrenInIndiana1917",
+   "col_id": "col:9195",
+   "title": "History of the Church of the Brethren in Indiana",
+   "author": "Winger, Otho, 1877-1946",
+   "pub_year": 1917,
+   "scan_url": "https://archive.org/details/BrethrenInIndiana1917",
+   "title_page_url": "https://archive.org/details/BrethrenInIndiana1917/page/n4",
+   "leaf_url": "https://archive.org/details/BrethrenInIndiana1917/page/n{leaf}",
+   "ia_files": {
+    "BrethrenInIndiana1917_hocr_pageindex.json.gz": {
+     "md5": "f041b20a7bdf06df4177f24a891aaf0b",
+     "sha1": "a07b2cfee90cf526e4f7b49399920836ed8fadc4",
+     "size": "5824"
+    },
+    "BrethrenInIndiana1917_hocr_searchtext.txt.gz": {
+     "md5": "00f0037b82c3d1bfb4bf5af6a0b13a3c",
+     "sha1": "add9eec5c405170d1943e749869427a247cfb55f",
+     "size": "306842"
+    },
+    "BrethrenInIndiana1917_page_numbers.json": {
+     "md5": "fe7f476b7b85d7bbdab3c67414595405",
+     "sha1": "327fbd3421e1d9e7459718c2af4e625e4c71a17b",
+     "size": "82799"
+    }
+   },
+   "rights_basis": [
+    "US: published 1917 <= 1930",
+    "basis: author-death; life+70: Winger, Otho, 1877-1946 d. 1946 (IA creator authority dates)",
+    "front matter through the title page (leaf n4) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2598,
+   "file": "brethreninindiana1917.ia-ocr.jsonl.gz",
+   "file_sha256": "1fd2d2408ff7a7290cc3023aec68a0c66bf77583c528108e8e939705bafc680f",
+   "file_bytes": 327921
+  },
+  {
+   "ia_identifier": "christeverwithyo00wins",
+   "col_id": "col:9199",
+   "title": "Christ ever with you",
+   "author": "Winslow, Octavius, 1878",
+   "pub_year": 1863,
+   "scan_url": "https://archive.org/details/christeverwithyo00wins",
+   "title_page_url": "https://archive.org/details/christeverwithyo00wins/page/n10",
+   "leaf_url": "https://archive.org/details/christeverwithyo00wins/page/n{leaf}",
+   "ia_files": {
+    "christeverwithyo00wins_hocr_pageindex.json.gz": {
+     "md5": "530abfc1ebf50dbd1a29de96a063fc5a",
+     "sha1": "a6eeacc51d0de4ae54540e7429469c97082000df",
+     "size": "1788"
+    },
+    "christeverwithyo00wins_hocr_searchtext.txt.gz": {
+     "md5": "ff010cf0145d89635c2f1745e16bf752",
+     "sha1": "96c605e9cd4c1f5de3c5eb2aac1f44007a2b8f22",
+     "size": "48679"
+    },
+    "christeverwithyo00wins_page_numbers.json": {
+     "md5": "2788a1d4442bc368036233d19884ae3b",
+     "sha1": "6e44204432556b1c79a964b912fba9d12a6717cf",
+     "size": "26589"
+    }
+   },
+   "rights_basis": [
+    "US: published 1863 <= 1930",
+    "basis: author-death; life+70: Winslow, Octavius, 1878 d. 1878 (col-triage)",
+    "front matter through the title page (leaf n10) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 311,
+   "file": "christeverwithyo00wins.ia-ocr.jsonl.gz",
+   "file_sha256": "98399b74b80fd72adc194b7f4d9d747dc9057d93f9d8dfdcad4446482625f9b2",
+   "file_bytes": 51489
+  },
+  {
+   "ia_identifier": "experimentaland00winsgoog",
+   "col_id": "col:9200",
+   "title": "Experimental and Practical Views of the Atonement",
+   "author": "Octavius Winslow",
+   "pub_year": 1838,
+   "scan_url": "https://archive.org/details/experimentaland00winsgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "experimentaland00winsgoog_djvu.txt": {
+     "md5": "0bdcf9c30f0b7ce19245916f0189ad1e",
+     "sha1": "863d509bbbdb7a8b6f22b43ecf4bcd9392654940",
+     "size": "296165"
+    }
+   },
+   "rights_basis": [
+    "US: published 1838 <= 1930",
+    "basis: author-death; life+70: Octavius Winslow d. 1878 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 686,
+   "file": "experimentaland00winsgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "38c582c5b7b869f9ce4b574aa338fca5b52db78c66ef6304adb7b4784e63a742",
+   "file_bytes": 118220
+  },
+  {
+   "ia_identifier": "glimpsesoftrutha00wins",
+   "col_id": "col:9201",
+   "title": "Glimpses of the truth as it is in Jesus",
+   "author": "Winslow, Octavius",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/glimpsesoftrutha00wins",
+   "title_page_url": "https://archive.org/details/glimpsesoftrutha00wins/page/n7",
+   "leaf_url": "https://archive.org/details/glimpsesoftrutha00wins/page/n{leaf}",
+   "ia_files": {
+    "glimpsesoftrutha00wins_hocr_pageindex.json.gz": {
+     "md5": "3102742f8e37d55ea25d5d9fae52ece4",
+     "sha1": "d5a6db5033974201dbb0429af422ac0d14cd4caf",
+     "size": "3562"
+    },
+    "glimpsesoftrutha00wins_hocr_searchtext.txt.gz": {
+     "md5": "4cbbc7cab216c2de13734fa3fb65dada",
+     "sha1": "8e7497e40083e1e86355c6691351e9dd95761178",
+     "size": "173753"
+    },
+    "glimpsesoftrutha00wins_page_numbers.json": {
+     "md5": "e51688947b27049b9fe24301ac1cc327",
+     "sha1": "1e4aa150064fdef641d7f24d32890b78873b6689",
+     "size": "50382"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Winslow, Octavius d. 1878 (col-triage)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 646,
+   "file": "glimpsesoftrutha00wins.ia-ocr.jsonl.gz",
+   "file_sha256": "30db135f6998a638304400cd08ab6d33309ec46b6b3c7846603ca62cb2be2a21",
+   "file_bytes": 173159
+  },
+  {
+   "ia_identifier": "midnightharmonie00wins",
+   "col_id": "col:9202",
+   "title": "Midnight harmonies..",
+   "author": "Winslow, Octavius, 1878",
+   "pub_year": 1856,
+   "scan_url": "https://archive.org/details/midnightharmonie00wins",
+   "title_page_url": "https://archive.org/details/midnightharmonie00wins/page/n7",
+   "leaf_url": "https://archive.org/details/midnightharmonie00wins/page/n{leaf}",
+   "ia_files": {
+    "midnightharmonie00wins_hocr_pageindex.json.gz": {
+     "md5": "17f8f3e6845b598d01db89bc4dd37674",
+     "sha1": "dcd8971fe322ea34ec87469547159e126f77753a",
+     "size": "3002"
+    },
+    "midnightharmonie00wins_hocr_searchtext.txt.gz": {
+     "md5": "55dcd966f8182a3a98f5dc4f89255e50",
+     "sha1": "4b4fd320f7b896d619b7c7c7b9545886f65dd111",
+     "size": "97569"
+    },
+    "midnightharmonie00wins_page_numbers.json": {
+     "md5": "46317d67b6d1010ef971459b5938788f",
+     "sha1": "212731ee3b31c3119c16795d15a7abcf32e08fca",
+     "size": "43304"
+    }
+   },
+   "rights_basis": [
+    "US: published 1856 <= 1930",
+    "basis: author-death; life+70: Winslow, Octavius, 1878 d. 1878 (col-triage)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 414,
+   "file": "midnightharmonie00wins.ia-ocr.jsonl.gz",
+   "file_sha256": "80a6d939ab279a27a20007e757f86b42c139c931004d2728cc2eef54c8c84c34",
+   "file_bytes": 98248
+  },
+  {
+   "ia_identifier": "personaldeclensi00wins",
+   "col_id": "col:9203",
+   "title": "Personal declension and revival of religion in the soul",
+   "author": "Winslow, Octavius, d. 1878",
+   "pub_year": 1845,
+   "scan_url": "https://archive.org/details/personaldeclensi00wins",
+   "title_page_url": "https://archive.org/details/personaldeclensi00wins/page/n20",
+   "leaf_url": "https://archive.org/details/personaldeclensi00wins/page/n{leaf}",
+   "ia_files": {
+    "personaldeclensi00wins_hocr_pageindex.json.gz": {
+     "md5": "8d9c09b915afe78c12dc9dfc0bedce12",
+     "sha1": "9457fa55e0b71a42d848fd76c9dcc6e8307436e7",
+     "size": "4570"
+    },
+    "personaldeclensi00wins_hocr_searchtext.txt.gz": {
+     "md5": "9306c8b7d30cbb8948e89fc5c64a433b",
+     "sha1": "a5cfdbc1b959a7396e92d8f7a35450cf87e62ca4",
+     "size": "160838"
+    },
+    "personaldeclensi00wins_page_numbers.json": {
+     "md5": "2c0db9501a6a1552451bd62d3ac34154",
+     "sha1": "8bf890c732aaf14fbd73270935bfe59e7aa5cb62",
+     "size": "65067"
+    }
+   },
+   "rights_basis": [
+    "US: published 1845 <= 1930",
+    "basis: author-death; life+70: Winslow, Octavius, d. 1878 d. 1878 (IA creator authority dates)",
+    "front matter through the title page (leaf n20) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 491,
+   "file": "personaldeclensi00wins.ia-ocr.jsonl.gz",
+   "file_sha256": "ef8e278220d2ee90e74c3b56a183d6664b3aecc5eaf81fc787a5d892b38854a6",
+   "file_bytes": 158419
+  },
+  {
+   "ia_identifier": "gloryofredeemeri00wins",
+   "col_id": "col:9204",
+   "title": "The glory of the Redeemer in his person and work",
+   "author": "Winslow, Octavius, -1878",
+   "pub_year": 1855,
+   "scan_url": "https://archive.org/details/gloryofredeemeri00wins",
+   "title_page_url": "https://archive.org/details/gloryofredeemeri00wins/page/n2",
+   "leaf_url": "https://archive.org/details/gloryofredeemeri00wins/page/n{leaf}",
+   "ia_files": {
+    "gloryofredeemeri00wins_hocr_pageindex.json.gz": {
+     "md5": "5f9daa50a3afb076a2d19ea6808dc2c0",
+     "sha1": "e89484e3d0b98d044e5c10e714d46228cbf5ded2",
+     "size": "5153"
+    },
+    "gloryofredeemeri00wins_hocr_searchtext.txt.gz": {
+     "md5": "9fc6107c4fbd8cce31f294b04fbfd74c",
+     "sha1": "928cd3270516cbeeb0670f629b32d54b51888c77",
+     "size": "244617"
+    },
+    "gloryofredeemeri00wins_page_numbers.json": {
+     "md5": "4833ce0c37676ed1728e0d607df5d994",
+     "sha1": "94ba7ec006a5536aaca0a5e53eaa95a3253ac42e",
+     "size": "72690"
+    }
+   },
+   "rights_basis": [
+    "US: published 1855 <= 1930",
+    "basis: author-death; life+70: Winslow, Octavius, -1878 d. 1878 (col-triage)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 839,
+   "file": "gloryofredeemeri00wins.ia-ocr.jsonl.gz",
+   "file_sha256": "3144b21d91eeefc3a0d0f3be22f1aefcea9f8bc7295a7f16eccc671c78c80449",
+   "file_bytes": 259407
+  },
+  {
+   "ia_identifier": "innerlifeitsnatu00wins",
+   "col_id": "col:9205",
+   "title": "The inner life, its nature, relapse, and recovery",
+   "author": "Winslow, Octavius, -1878",
+   "pub_year": 1853,
+   "scan_url": "https://archive.org/details/innerlifeitsnatu00wins",
+   "title_page_url": "https://archive.org/details/innerlifeitsnatu00wins/page/n7",
+   "leaf_url": "https://archive.org/details/innerlifeitsnatu00wins/page/n{leaf}",
+   "ia_files": {
+    "innerlifeitsnatu00wins_hocr_pageindex.json.gz": {
+     "md5": "b35c5e17dbf98b43609f962a8908d2a3",
+     "sha1": "976c7f9bf34dee7fa1e84991b703c161967d7c25",
+     "size": "3879"
+    },
+    "innerlifeitsnatu00wins_hocr_searchtext.txt.gz": {
+     "md5": "dedf929dd0938cd5a738d5c4883a04d5",
+     "sha1": "b51a9290f4c1b0f091ccd8406a7ec71052d09fd5",
+     "size": "146155"
+    },
+    "innerlifeitsnatu00wins_page_numbers.json": {
+     "md5": "54a5740ed41d92d9bd1a9488f0686618",
+     "sha1": "f08446cb3b4b911dec09c4d250de5007c3dd1a0f",
+     "size": "55374"
+    }
+   },
+   "rights_basis": [
+    "US: published 1853 <= 1930",
+    "basis: author-death; life+70: Winslow, Octavius, -1878 d. 1878 (col-triage)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 693,
+   "file": "innerlifeitsnatu00wins.ia-ocr.jsonl.gz",
+   "file_sha256": "1929259819d2791c9d379cff344d0e5a04dacd837bb6b9e386b1558df3b42aac",
+   "file_bytes": 158072
+  },
+  {
+   "ia_identifier": "inquirerdirected00wins",
+   "col_id": "col:9206",
+   "title": "The inquirer directed to an experimental and practical view of the work of the Holy Spirit",
+   "author": "Winslow, Octavius, -1878",
+   "pub_year": 1846,
+   "scan_url": "https://archive.org/details/inquirerdirected00wins",
+   "title_page_url": "https://archive.org/details/inquirerdirected00wins/page/n6",
+   "leaf_url": "https://archive.org/details/inquirerdirected00wins/page/n{leaf}",
+   "ia_files": {
+    "inquirerdirected00wins_hocr_pageindex.json.gz": {
+     "md5": "18024ebbb6b34620df280c3c0860112e",
+     "sha1": "36f8b8a432d1b39bb4e4181b1bbdd99b7f86e84d",
+     "size": "5335"
+    },
+    "inquirerdirected00wins_hocr_searchtext.txt.gz": {
+     "md5": "7f4a1798812afd36902dcc784ca582ee",
+     "sha1": "4841550379e3fd51ac07b3811c3f5c2cf26df1ce",
+     "size": "188234"
+    },
+    "inquirerdirected00wins_page_numbers.json": {
+     "md5": "928ecc33aae03a021a1c594b413a53fe",
+     "sha1": "4d895905e3f534023aecd01614ed59576766efd6",
+     "size": "75618"
+    }
+   },
+   "rights_basis": [
+    "US: published 1846 <= 1930",
+    "basis: author-death; life+70: Winslow, Octavius, -1878 d. 1878 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 670,
+   "file": "inquirerdirected00wins.ia-ocr.jsonl.gz",
+   "file_sha256": "61f80cffca7e13b850eb756fcdbd004580bdec22850b3a1aec851dc3706342b4",
+   "file_bytes": 199746
+  },
+  {
+   "ia_identifier": "preciousthingsg00winsgoog",
+   "col_id": "col:9207",
+   "title": "The Precious Things of God",
+   "author": "D.D. Octavius Winslow",
+   "pub_year": 1867,
+   "scan_url": "https://archive.org/details/preciousthingsg00winsgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "preciousthingsg00winsgoog_djvu.txt": {
+     "md5": "8ec5381c861d5da8549394e993fc0379",
+     "sha1": "222266a222f8eb97b526335463e986c3a07626ac",
+     "size": "551142"
+    }
+   },
+   "rights_basis": [
+    "US: published 1867 <= 1930",
+    "basis: author-death; life+70: D.D. Octavius Winslow d. 1878 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1300,
+   "file": "preciousthingsg00winsgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "81b5d70b6604fcd03db78a857572ab03fcc98ae2fe2d85406cc19f1c1c7d18ca",
+   "file_bytes": 215272
+  },
+  {
+   "ia_identifier": "LecturesOnThePrincipalDoctrines1855",
+   "col_id": "col:9214",
+   "title": "Lectures on the principal doctrines and practices of the Catholic Church",
+   "author": "Wiseman, Nicholas Patrick, 1802-1865",
+   "pub_year": 1855,
+   "scan_url": "https://archive.org/details/LecturesOnThePrincipalDoctrines1855",
+   "title_page_url": "https://archive.org/details/LecturesOnThePrincipalDoctrines1855/page/n1",
+   "leaf_url": "https://archive.org/details/LecturesOnThePrincipalDoctrines1855/page/n{leaf}",
+   "ia_files": {
+    "LecturesOnThePrincipalDoctrines1855_hocr_pageindex.json.gz": {
+     "md5": "48e729bb7ab1e783de5a4de9e1c8f9d2",
+     "sha1": "2c0713aef443504c95e37e99359abfd4e114832d",
+     "size": "7259"
+    },
+    "LecturesOnThePrincipalDoctrines1855_hocr_searchtext.txt.gz": {
+     "md5": "e1f998b3b300370f6ea1402c50afc5df",
+     "sha1": "f8e7b1b8c446f4e4f64e4c59af8053b8657053ca",
+     "size": "474555"
+    },
+    "LecturesOnThePrincipalDoctrines1855_page_numbers.json": {
+     "md5": "bee2aa1536180f9a2271e8f2645c50e8",
+     "sha1": "4f0bce446b7b228fe404d9a74a9fd0419ef218fd",
+     "size": "116247"
+    }
+   },
+   "rights_basis": [
+    "US: published 1855 <= 1930",
+    "basis: author-death; life+70: Wiseman, Nicholas Patrick, 1802-1865 d. 1865 (IA creator authority dates)",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2913,
+   "file": "lecturesontheprincipaldoctrines1855.ia-ocr.jsonl.gz",
+   "file_sha256": "fc68d8c4666b286f98fa2507d633a13f2e72eed7c8f961291c90f4a8bbdf8042",
+   "file_bytes": 496976
+  },
+  {
+   "ia_identifier": "realpresencebod00wisegoog",
+   "col_id": "col:9215",
+   "title": "The real presence of the body and blood of our lord Jesus Christ in the blessed eucharist ...",
+   "author": "Nicholas Patrick S . Wiseman",
+   "pub_year": 1861,
+   "scan_url": "https://archive.org/details/realpresencebod00wisegoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "realpresencebod00wisegoog_djvu.txt": {
+     "md5": "ade44730e0603afb968128121c96186c",
+     "sha1": "adf08458e2df3c76f40cdc2243c88438a2178432",
+     "size": "400752"
+    }
+   },
+   "rights_basis": [
+    "US: published 1861 <= 1930",
+    "basis: author-death; life+70: Nicholas Patrick S . Wiseman d. 1865 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1405,
+   "file": "realpresencebod00wisegoog.ia-ocr.jsonl.gz",
+   "file_sha256": "86a987231d4d98f4f1df230dc01f24f301861e78afc755035b453427003e832a",
+   "file_bytes": 163665
+  },
+  {
+   "ia_identifier": "b33095176_0001",
+   "col_id": "col:9216",
+   "title": "Twelve lectures on the connexion between science and revealed religion ...",
+   "author": "Wiseman, Nicholas Patrick, 1802-1865",
+   "pub_year": 1836,
+   "scan_url": "https://archive.org/details/b33095176_0001",
+   "title_page_url": "https://archive.org/details/b33095176_0001/page/n9",
+   "leaf_url": "https://archive.org/details/b33095176_0001/page/n{leaf}",
+   "ia_files": {
+    "b33095176_0001_hocr_pageindex.json.gz": {
+     "md5": "4c5ace9ab8ff047e9e1125e575296c3e",
+     "sha1": "2ccf9a57ffe5deab52d89c4ab7856128ddfd4bcd",
+     "size": "4797"
+    },
+    "b33095176_0001_hocr_searchtext.txt.gz": {
+     "md5": "88799c013704c0c3e484d784cfcaa80c",
+     "sha1": "1ca6efe1f5ea17d83a8c699e8419805494d29732",
+     "size": "209944"
+    },
+    "b33095176_0001_page_numbers.json": {
+     "md5": "08b5dc5a83f8b7e6953c83667c00a58e",
+     "sha1": "892798ec39910147df0eb96d2a4c7d97baa36190",
+     "size": "68142"
+    }
+   },
+   "rights_basis": [
+    "US: published 1836 <= 1930",
+    "basis: author-death; life+70: Wiseman, Nicholas Patrick, 1802-1865 d. 1865 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1149,
+   "file": "b33095176_0001.ia-ocr.jsonl.gz",
+   "file_sha256": "e05aee419bc0d7357f7560d25959b841467295973669ce6f6ffc432961afedb6",
+   "file_bytes": 229339
+  },
+  {
+   "ia_identifier": "apostolicchurchw",
+   "col_id": "col:9217",
+   "title": "The apostolic church ; which is it? : An inquiry at the oracles of God as to whether any existing form of church government is of divine right",
+   "author": "Witherow, Thomas, 1824-1890",
+   "pub_year": 1869,
+   "scan_url": "https://archive.org/details/apostolicchurchw",
+   "title_page_url": "https://archive.org/details/apostolicchurchw/page/n7",
+   "leaf_url": "https://archive.org/details/apostolicchurchw/page/n{leaf}",
+   "ia_files": {
+    "apostolicchurchw_hocr_pageindex.json.gz": {
+     "md5": "97977598ac9952936e9df6f5c538f11d",
+     "sha1": "941e425324572517be387a016af1aaf22916b2d5",
+     "size": "1915"
+    },
+    "apostolicchurchw_hocr_searchtext.txt.gz": {
+     "md5": "efc2906e6ec12f4808f3173ec0864b71",
+     "sha1": "29ce623e6d351e1bbde047eb2b8e06ec15fe7a47",
+     "size": "109975"
+    },
+    "apostolicchurchw_page_numbers.json": {
+     "md5": "9f92c3fe5d66225046b66fe01a7baf76",
+     "sha1": "42f2a5b0eb18427657fcedf415e5c18e685583c5",
+     "size": "27217"
+    }
+   },
+   "rights_basis": [
+    "US: published 1869 <= 1930",
+    "basis: author-death; life+70: Witherow, Thomas, 1824-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 530,
+   "file": "apostolicchurchw.ia-ocr.jsonl.gz",
+   "file_sha256": "7b986f20ef393eeb51fa1399ca0af470eeae204a02a583a6b48a86b7308a8149",
+   "file_bytes": 112316
+  },
+  {
+   "ia_identifier": "analecta00wodrgoog",
+   "col_id": "col:9225",
+   "title": "Analecta",
+   "author": "Robert Wodrow",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/analecta00wodrgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "analecta00wodrgoog_djvu.txt": {
+     "md5": "f087b0386d94eff1430145bc938ec747",
+     "sha1": "5947f3e701d31bb4caad7bed8c37a064db387f66",
+     "size": "885030"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Robert Wodrow d. 1734 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1980,
+   "file": "analecta00wodrgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "d1180dd597a17e78ade4bd74366edfbf58c8a1217f2358a180a1c59b2b9af150",
+   "file_bytes": 345739
+  },
+  {
+   "ia_identifier": "analecta00unkngoog",
+   "col_id": "col:9226",
+   "title": "Analecta",
+   "author": "Robert Wodrow",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/analecta00unkngoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "analecta00unkngoog_djvu.txt": {
+     "md5": "6dfe75cb0342dc376fbaa135f77b15f5",
+     "sha1": "979ca3a585ae79cfa34c991b426648e8e3c6f1d0",
+     "size": "877285"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Robert Wodrow d. 1734 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2736,
+   "file": "analecta00unkngoog.ia-ocr.jsonl.gz",
+   "file_sha256": "cc9efd17b0ba4649697f7efa596003da831411b9f244bbe808bf118438b00678",
+   "file_bytes": 351787
+  },
+  {
+   "ia_identifier": "correspondenceof01wodr",
+   "col_id": "col:9229",
+   "title": "The correspondence of the Rev. Robert Wodrow",
+   "author": "Wodrow, Robert, 1679-1734; M'Crie, Thomas, 1772-1835",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/correspondenceof01wodr",
+   "title_page_url": "https://archive.org/details/correspondenceof01wodr/page/n2",
+   "leaf_url": "https://archive.org/details/correspondenceof01wodr/page/n{leaf}",
+   "ia_files": {
+    "correspondenceof01wodr_hocr_pageindex.json.gz": {
+     "md5": "086a54126c71c337d53ebb83bd46e528",
+     "sha1": "3e589cf9f407ef4bc5b37ec5092f328495aff8a0",
+     "size": "8398"
+    },
+    "correspondenceof01wodr_hocr_searchtext.txt.gz": {
+     "md5": "436145cfdbf9aa815d7f03ffa9be1cd4",
+     "sha1": "4da0d5b365c9876c5ba469d28870cfa17f299efb",
+     "size": "552061"
+    },
+    "correspondenceof01wodr_page_numbers.json": {
+     "md5": "1e33c3b08fd60ec87c850d5b8e18fd6a",
+     "sha1": "1360d0155904c2a5f507fe736034c39b4b3d70f7",
+     "size": "116245"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Wodrow, Robert, 1679-1734 d. 1734 (IA creator authority dates); M'Crie, Thomas, 1772-1835 d. 1835 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2577,
+   "file": "correspondenceof01wodr.ia-ocr.jsonl.gz",
+   "file_sha256": "2752ac4b52359b5ddb5f56efe56b8f5b1a405b5ff6f2bdfaf4107fdad608e964",
+   "file_bytes": 558558
+  },
+  {
+   "ia_identifier": "correspondenceof02wodr",
+   "col_id": "col:9230",
+   "title": "The correspondence of the Rev. Robert Wodrow",
+   "author": "Wodrow, Robert, 1679-1734; M'Crie, Thomas, 1772-1835",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/correspondenceof02wodr",
+   "title_page_url": "https://archive.org/details/correspondenceof02wodr/page/n2",
+   "leaf_url": "https://archive.org/details/correspondenceof02wodr/page/n{leaf}",
+   "ia_files": {
+    "correspondenceof02wodr_hocr_pageindex.json.gz": {
+     "md5": "d13d6ff78f5b198775528251706edafd",
+     "sha1": "c0efca092d174f51f056bddf6a00edde01bd2e25",
+     "size": "8898"
+    },
+    "correspondenceof02wodr_hocr_searchtext.txt.gz": {
+     "md5": "8ff0ee0623766db23943addd5851a13f",
+     "sha1": "f7352ac6132f50bc8011e6d24d5b6761f6c60af7",
+     "size": "575334"
+    },
+    "correspondenceof02wodr_page_numbers.json": {
+     "md5": "8f9abafe46039efe1dac38ea4f4b7daf",
+     "sha1": "02205c89686cc075f819dc364e7a00788a8d4ffc",
+     "size": "123249"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Wodrow, Robert, 1679-1734 d. 1734 (IA creator authority dates); M'Crie, Thomas, 1772-1835 d. 1835 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3420,
+   "file": "correspondenceof02wodr.ia-ocr.jsonl.gz",
+   "file_sha256": "fd8443aa44bb6bf7952d5579fdc425a3e5d0ef9906c6dbc78c5814c9625e3227",
+   "file_bytes": 594228
+  },
+  {
+   "ia_identifier": "correspondenceof03wodr",
+   "col_id": "col:9231",
+   "title": "The correspondence of the Rev. Robert Wodrow",
+   "author": "Wodrow, Robert, 1679-1734; M'Crie, Thomas, 1772-1835",
+   "pub_year": 1842,
+   "scan_url": "https://archive.org/details/correspondenceof03wodr",
+   "title_page_url": "https://archive.org/details/correspondenceof03wodr/page/n2",
+   "leaf_url": "https://archive.org/details/correspondenceof03wodr/page/n{leaf}",
+   "ia_files": {
+    "correspondenceof03wodr_hocr_pageindex.json.gz": {
+     "md5": "206b0a257d28e0072c3d985c5f3ad89a",
+     "sha1": "50bad3cba287fcb335e042a09a3288f0194b1a01",
+     "size": "6767"
+    },
+    "correspondenceof03wodr_hocr_searchtext.txt.gz": {
+     "md5": "48644d5d82170fbdff91cfdcce7d70c9",
+     "sha1": "8cb42117e5553a0623cb2473bcbf81277aa80ce0",
+     "size": "424768"
+    },
+    "correspondenceof03wodr_page_numbers.json": {
+     "md5": "55318f8c2c1cea1e1b149fdf8fb39d2f",
+     "sha1": "8c23383cb277206c6863dfbf8e5b0e4304a261a9",
+     "size": "94341"
+    }
+   },
+   "rights_basis": [
+    "US: published 1842 <= 1930",
+    "basis: author-death; life+70: Wodrow, Robert, 1679-1734 d. 1734 (IA creator authority dates); M'Crie, Thomas, 1772-1835 d. 1835 (IA creator authority dates)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2371,
+   "file": "correspondenceof03wodr.ia-ocr.jsonl.gz",
+   "file_sha256": "cd5c88eec997a84f981a5b895a403dc197b34b67db68d1bcf5d96e4eba309132",
+   "file_bytes": 433660
+  },
+  {
+   "ia_identifier": "thehistoryofthes02wodruoft",
+   "col_id": "col:9233",
+   "title": "The history of the sufferings of the Church of Scotland from the Restoration to the Revolution",
+   "author": "Wodrow, Robert",
+   "pub_year": 1832,
+   "scan_url": "https://archive.org/details/thehistoryofthes02wodruoft",
+   "title_page_url": "https://archive.org/details/thehistoryofthes02wodruoft/page/n8",
+   "leaf_url": "https://archive.org/details/thehistoryofthes02wodruoft/page/n{leaf}",
+   "ia_files": {
+    "thehistoryofthes02wodruoft_hocr_pageindex.json.gz": {
+     "md5": "11c6c16c14d12778341d17b59d806b5e",
+     "sha1": "eca78eaa627c84acfe4803299ba594153f5deef0",
+     "size": "6681"
+    },
+    "thehistoryofthes02wodruoft_hocr_searchtext.txt.gz": {
+     "md5": "ada19f1fb5aef48b6c0a8ebaaca1ccfd",
+     "sha1": "1738833d45bb78086ca467d427614b02a73b3d14",
+     "size": "922759"
+    },
+    "thehistoryofthes02wodruoft_page_numbers.json": {
+     "md5": "60bdd63c95e718b5e988329a4666be48",
+     "sha1": "f679ab8413e251107a37280dca54258f6857ccdf",
+     "size": "88030"
+    }
+   },
+   "rights_basis": [
+    "US: published 1832 <= 1930",
+    "basis: author-death; life+70: Wodrow, Robert d. 1734 (col-triage)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 4601,
+   "file": "thehistoryofthes02wodruoft.ia-ocr.jsonl.gz",
+   "file_sha256": "454a8f71d3a27f1f8415da6f56c31e78befd0c154578fd6423aca07a9e57bd4d",
+   "file_bytes": 944322
+  },
+  {
+   "ia_identifier": "sufferingsofchur03wodr",
+   "col_id": "col:9234",
+   "title": "The history of the sufferings of the church of Scotland from the restoration to the revolution",
+   "author": "Wodrow, Robert, 1679-1734; Burns, Robert, 1789-1869",
+   "pub_year": 1828,
+   "scan_url": "https://archive.org/details/sufferingsofchur03wodr",
+   "title_page_url": "https://archive.org/details/sufferingsofchur03wodr/page/n9",
+   "leaf_url": "https://archive.org/details/sufferingsofchur03wodr/page/n{leaf}",
+   "ia_files": {
+    "sufferingsofchur03wodr_hocr_pageindex.json.gz": {
+     "md5": "e4028959cbd57547f54c2dd93738c745",
+     "sha1": "0995d9b1d99bdaf4c1e7a20b7c534411acc9dc23",
+     "size": "6688"
+    },
+    "sufferingsofchur03wodr_hocr_searchtext.txt.gz": {
+     "md5": "4f11aa0dde2b10abff70e0598d281af6",
+     "sha1": "1e109131ad84eb1c962f1f52a3c62bc4b6a0f7f4",
+     "size": "954879"
+    },
+    "sufferingsofchur03wodr_page_numbers.json": {
+     "md5": "b3a5a4b9acdcd3ea7d1c1b6f70e69fa9",
+     "sha1": "fee5d01c38fd3ff9ec214c21e31dcd6de6db95c5",
+     "size": "88397"
+    }
+   },
+   "rights_basis": [
+    "US: published 1828 <= 1930",
+    "basis: author-death; life+70: Wodrow, Robert, 1679-1734 d. 1734 (IA creator authority dates); Burns, Robert, 1789-1869 d. 1869 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3959,
+   "file": "sufferingsofchur03wodr.ia-ocr.jsonl.gz",
+   "file_sha256": "1a925fb46fc761ec2ae16fcbbc008f24adfcd59e6ac44651ac834e938ee3bdf6",
+   "file_bytes": 941230
+  },
+  {
+   "ia_identifier": "thehistoryofthes04wodruoft",
+   "col_id": "col:9235",
+   "title": "The history of the sufferings of the Church of Scotland from the Restoration to the Revolution",
+   "author": "Wodrow, Robert",
+   "pub_year": 1832,
+   "scan_url": "https://archive.org/details/thehistoryofthes04wodruoft",
+   "title_page_url": "https://archive.org/details/thehistoryofthes04wodruoft/page/n6",
+   "leaf_url": "https://archive.org/details/thehistoryofthes04wodruoft/page/n{leaf}",
+   "ia_files": {
+    "thehistoryofthes04wodruoft_hocr_pageindex.json.gz": {
+     "md5": "b1ce61efafb689724e4900c0c43627c0",
+     "sha1": "30f421d813b632292c9f0339dca7d339621f8532",
+     "size": "7502"
+    },
+    "thehistoryofthes04wodruoft_hocr_searchtext.txt.gz": {
+     "md5": "951ae7f54421619f5188f9fd7799c76c",
+     "sha1": "5bb81b6772f398b6603006c80136b8f511a7e096",
+     "size": "1064541"
+    },
+    "thehistoryofthes04wodruoft_page_numbers.json": {
+     "md5": "6365becf244ef3d0437ea2433fb83be4",
+     "sha1": "6f0f19f1d020bfdffc920ff1dae549cab188148c",
+     "size": "98318"
+    }
+   },
+   "rights_basis": [
+    "US: published 1832 <= 1930",
+    "basis: author-death; life+70: Wodrow, Robert d. 1734 (col-triage)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 6558,
+   "file": "thehistoryofthes04wodruoft.ia-ocr.jsonl.gz",
+   "file_sha256": "733794b3db077d3d561e10ac706a72d3eba9da6dbbe11bb406fd02b06aceafd4",
+   "file_bytes": 1106500
+  },
+  {
+   "ia_identifier": "in.ernet.dli.2015.68872",
+   "col_id": "col:9251",
+   "title": "The Evolution Of The Monastic Ideal",
+   "author": "Workman,herbert B.",
+   "pub_year": 1913,
+   "scan_url": "https://archive.org/details/in.ernet.dli.2015.68872",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "2015.68872.The-Evolution-Of-The-Monastic-Ideal_djvu.txt": {
+     "md5": "9afafd3027999bb60f2bace2aec1dcc1",
+     "sha1": "6439005fec2198c852a93085f6a89ef7984032f6",
+     "size": "718510"
+    }
+   },
+   "rights_basis": [
+    "US: published 1913 <= 1930",
+    "basis: author-death; life+70: Workman,herbert B. d. 1951 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2573,
+   "file": "in.ernet.dli.2015.68872.ia-ocr.jsonl.gz",
+   "file_sha256": "6f795f12b109af1f9fb809c913a97efcf53d3a395b823ace16b8de250a21f1b9",
+   "file_bytes": 313504
+  },
+  {
+   "ia_identifier": "daybreakinspaino00wylirich",
+   "col_id": "col:9257",
+   "title": "Daybreak in Spain; or, Sketches of Spain and its new reformation. A tour of two months",
+   "author": "Wylie, J. A. (James Aitken), 1808-1890",
+   "pub_year": 1870,
+   "scan_url": "https://archive.org/details/daybreakinspaino00wylirich",
+   "title_page_url": "https://archive.org/details/daybreakinspaino00wylirich/page/n8",
+   "leaf_url": "https://archive.org/details/daybreakinspaino00wylirich/page/n{leaf}",
+   "ia_files": {
+    "daybreakinspaino00wylirich_hocr_pageindex.json.gz": {
+     "md5": "05d8fb090483b25d17aba95ce6249459",
+     "sha1": "817b3e1fe9396ed48b7e8e968df60f3622237516",
+     "size": "5664"
+    },
+    "daybreakinspaino00wylirich_hocr_searchtext.txt.gz": {
+     "md5": "b09ca84ce8dcd53e15d5270a316a325b",
+     "sha1": "2f0483a7413e73b48fcfd1db86f2adbd4079679b",
+     "size": "240355"
+    },
+    "daybreakinspaino00wylirich_page_numbers.json": {
+     "md5": "14d4225b626553eee32ca962dd31c40e",
+     "sha1": "f7a3a7085bd1918985188c058f1dcf971ff7cb3f",
+     "size": "81704"
+    }
+   },
+   "rights_basis": [
+    "US: published 1870 <= 1930",
+    "basis: author-death; life+70: Wylie, J. A. (James Aitken), 1808-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1348,
+   "file": "daybreakinspaino00wylirich.ia-ocr.jsonl.gz",
+   "file_sha256": "a2ad81c3fd5f44a11c98287a35a25b7e3f0d348dbe978a762ce28b3230794b9f",
+   "file_bytes": 249898
+  },
+  {
+   "ia_identifier": "historyofprotes01wyli",
+   "col_id": "col:9259",
+   "title": "The history of Protestantism",
+   "author": "Wylie, J. A. (James Aitken), 1808-1890",
+   "pub_year": 1902,
+   "scan_url": "https://archive.org/details/historyofprotes01wyli",
+   "title_page_url": "https://archive.org/details/historyofprotes01wyli/page/n7",
+   "leaf_url": "https://archive.org/details/historyofprotes01wyli/page/n{leaf}",
+   "ia_files": {
+    "historyofprotes01wyli_hocr_pageindex.json.gz": {
+     "md5": "da044e60123c7a1de919c7af9e283691",
+     "sha1": "ae35838ff171ff3132d943a880839fbe6976d03c",
+     "size": "7893"
+    },
+    "historyofprotes01wyli_hocr_searchtext.txt.gz": {
+     "md5": "535015f225bcd8125c85dfaf4af81de6",
+     "sha1": "d0a1689f66c4fa1f3d0a4ffc68c50fd0c5e141ea",
+     "size": "1018635"
+    },
+    "historyofprotes01wyli_page_numbers.json": {
+     "md5": "701891ea5afa8cbc3225d127cfdb01a2",
+     "sha1": "6862eb44cefbb6c1710b86fb4ca5a3cdd960dba6",
+     "size": "109131"
+    }
+   },
+   "rights_basis": [
+    "US: published 1902 <= 1930",
+    "basis: author-death; life+70: Wylie, J. A. (James Aitken), 1808-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 8982,
+   "file": "historyofprotes01wyli.ia-ocr.jsonl.gz",
+   "file_sha256": "1d207e796fc66cb6e5e06ccf0be2c409c124815f2d6801c46132b7968419a25d",
+   "file_bytes": 1098476
+  },
+  {
+   "ia_identifier": "lifeofelderwalte01baxt",
+   "col_id": "col:926",
+   "title": "Life of Elder Walter Scott: with sketches of his fellow laborers",
+   "author": "Baxter, William, 1820-1880",
+   "pub_year": 1874,
+   "scan_url": "https://archive.org/details/lifeofelderwalte01baxt",
+   "title_page_url": "https://archive.org/details/lifeofelderwalte01baxt/page/n15",
+   "leaf_url": "https://archive.org/details/lifeofelderwalte01baxt/page/n{leaf}",
+   "ia_files": {
+    "lifeofelderwalte01baxt_hocr_pageindex.json.gz": {
+     "md5": "8a4f97f49dfd8f5f750775e2d55daa26",
+     "sha1": "070bbdce3bba81392affe7a4c9ae7f40a797a4fb",
+     "size": "5693"
+    },
+    "lifeofelderwalte01baxt_hocr_searchtext.txt.gz": {
+     "md5": "b0e84fa0ee6527d8ba7f7471a8691b8a",
+     "sha1": "131ccb23ec1a8b0bc183f769fb8ed2584f4a180f",
+     "size": "304663"
+    },
+    "lifeofelderwalte01baxt_page_numbers.json": {
+     "md5": "03ce2b86cef3a0c8d2c54b4c1579d695",
+     "sha1": "e95032689958d9a0a19c36c6bec50e73d9b8a27d",
+     "size": "81700"
+    }
+   },
+   "rights_basis": [
+    "US: published 1874 <= 1930",
+    "basis: author-death; life+70: Baxter, William, 1820-1880 d. 1880 (IA creator authority dates)",
+    "front matter through the title page (leaf n15) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1273,
+   "file": "lifeofelderwalte01baxt.ia-ocr.jsonl.gz",
+   "file_sha256": "10bc444a64b83eddbbf1539f0cf80615b7fc7998f72dda0ba2e166bf165191a3",
+   "file_bytes": 303024
+  },
+  {
+   "ia_identifier": "historyofprotes02wyli",
+   "col_id": "col:9260",
+   "title": "The history of Protestantism",
+   "author": "Wylie, J. A. (James Aitken), 1808-1890",
+   "pub_year": 1902,
+   "scan_url": "https://archive.org/details/historyofprotes02wyli",
+   "title_page_url": "https://archive.org/details/historyofprotes02wyli/page/n8",
+   "leaf_url": "https://archive.org/details/historyofprotes02wyli/page/n{leaf}",
+   "ia_files": {
+    "historyofprotes02wyli_hocr_pageindex.json.gz": {
+     "md5": "1d11640e5d8885be9a4326167326580c",
+     "sha1": "81c0f236b614ac45ffebb17c785c08ab1ca797fa",
+     "size": "7961"
+    },
+    "historyofprotes02wyli_hocr_searchtext.txt.gz": {
+     "md5": "d8b49b1716ce919e99c9a697e916bc04",
+     "sha1": "37e0ee1753cab9dd6b19e7b8bafadad8af9abb4a",
+     "size": "1113625"
+    },
+    "historyofprotes02wyli_page_numbers.json": {
+     "md5": "2d6fbe92032fa1ef15f1f5ad12b75c4f",
+     "sha1": "bc4ae0c4143012e83888e9b495d998b43d91d4e6",
+     "size": "108220"
+    }
+   },
+   "rights_basis": [
+    "US: published 1902 <= 1930",
+    "basis: author-death; life+70: Wylie, J. A. (James Aitken), 1808-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n8) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5773,
+   "file": "historyofprotes02wyli.ia-ocr.jsonl.gz",
+   "file_sha256": "5b025a39c02b924bff7fd332873d7265439b91f868f45d5854a6fa9fb9febcfe",
+   "file_bytes": 1148325
+  },
+  {
+   "ia_identifier": "historyofprotes03wyli",
+   "col_id": "col:9261",
+   "title": "The history of Protestantism",
+   "author": "Wylie, J. A. (James Aitken), 1808-1890",
+   "pub_year": 1902,
+   "scan_url": "https://archive.org/details/historyofprotes03wyli",
+   "title_page_url": "https://archive.org/details/historyofprotes03wyli/page/n9",
+   "leaf_url": "https://archive.org/details/historyofprotes03wyli/page/n{leaf}",
+   "ia_files": {
+    "historyofprotes03wyli_hocr_pageindex.json.gz": {
+     "md5": "1943fbc4d4edc2079ca20a6ae565b49e",
+     "sha1": "b9e91c7baadc356d600330da40ac5c7fb08900e1",
+     "size": "8267"
+    },
+    "historyofprotes03wyli_hocr_searchtext.txt.gz": {
+     "md5": "1f5bd301129c33fb1ad79d77ced53bb4",
+     "sha1": "a8b48a862db6a08f245ff2222d965e24086c0fbf",
+     "size": "1150400"
+    },
+    "historyofprotes03wyli_page_numbers.json": {
+     "md5": "a5ab2a4a39b5b4cac6596eecac044993",
+     "sha1": "9ab139ecb2d4b78c1f77ae1b0f9cabf885bf186d",
+     "size": "112673"
+    }
+   },
+   "rights_basis": [
+    "US: published 1902 <= 1930",
+    "basis: author-death; life+70: Wylie, J. A. (James Aitken), 1808-1890 d. 1890 (IA creator authority dates)",
+    "front matter through the title page (leaf n9) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 5457,
+   "file": "historyofprotes03wyli.ia-ocr.jsonl.gz",
+   "file_sha256": "118732912004ff58e445309790d5d360b6037c54309b162f886a34e2425b0b78",
+   "file_bytes": 1175631
+  },
+  {
+   "ia_identifier": "thirtyfourconfer00zieg",
+   "col_id": "col:9289",
+   "title": "Thirty four conferences between the Danish missionaries and the Malabarian Bramans (or heathen priests) in the East Indies, concerning the truth of the Christian religion : together with some letters written by the heathens to the said missionaries",
+   "author": "Ziegenbalg, Bartholomaeus, 1683-1719; Pluetscho, Heinrich, 1678-1747; Philipps, J. T. (Jenkin Thomas), d. 1755",
+   "pub_year": 1719,
+   "scan_url": "https://archive.org/details/thirtyfourconfer00zieg",
+   "title_page_url": "https://archive.org/details/thirtyfourconfer00zieg/page/n5",
+   "leaf_url": "https://archive.org/details/thirtyfourconfer00zieg/page/n{leaf}",
+   "ia_files": {
+    "thirtyfourconfer00zieg_hocr_pageindex.json.gz": {
+     "md5": "6380af4527834ffed4faa665652e5f5c",
+     "sha1": "1bea31ba3a4511cbfe9f808de862130413479dd6",
+     "size": "4569"
+    },
+    "thirtyfourconfer00zieg_hocr_searchtext.txt.gz": {
+     "md5": "663084f925643e4a0e8c7ba26121ac98",
+     "sha1": "b745b27cf64c24374e21801fd0bd2ea30db17034",
+     "size": "151880"
+    },
+    "thirtyfourconfer00zieg_page_numbers.json": {
+     "md5": "658f1480797d222e7204661aa60a7c68",
+     "sha1": "1231854cd0c6c27ebb1fa2563326047c5677ba5b",
+     "size": "66884"
+    }
+   },
+   "rights_basis": [
+    "US: published 1719 <= 1930",
+    "basis: author-death; life+70: Ziegenbalg, Bartholomaeus, 1683-1719 d. 1719 (IA creator authority dates); Pluetscho, Heinrich, 1678-1747 d. 1747 (IA creator authority dates); Philipps, J. T. (Jenkin Thomas), d. 1755 d. 1755 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1446,
+   "file": "thirtyfourconfer00zieg.ia-ocr.jsonl.gz",
+   "file_sha256": "ceedf35788bb67004d3f9c842d41ac13c90f634e7197d071eead8335c2315560",
+   "file_bytes": 166570
+  },
+  {
+   "ia_identifier": "bim_eighteenth-century_he-who-is-a-minister-of-_zinzendorf-nicolaus-lud_1754",
+   "col_id": "col:9292",
+   "title": "He who is a minister of the Gospel, and highly esteems the sufferings of the Lamb, his Introduction to the method or way of the Evangelical Church of the Brethren in dealing with souls. To which is prefixed, A short answer to Mr. Rimius's long un-Candid narrative. And a lesson for Mr. Whitfield to read before his congregation.  1754",
+   "author": "Zinzendorf, Nicolaus Ludwig, Graf von",
+   "pub_year": 1754,
+   "scan_url": "https://archive.org/details/bim_eighteenth-century_he-who-is-a-minister-of-_zinzendorf-nicolaus-lud_1754",
+   "title_page_url": "https://archive.org/details/bim_eighteenth-century_he-who-is-a-minister-of-_zinzendorf-nicolaus-lud_1754/page/n2",
+   "leaf_url": "https://archive.org/details/bim_eighteenth-century_he-who-is-a-minister-of-_zinzendorf-nicolaus-lud_1754/page/n{leaf}",
+   "ia_files": {
+    "bim_eighteenth-century_he-who-is-a-minister-of-_zinzendorf-nicolaus-lud_1754_hocr_pageindex.json.gz": {
+     "md5": "5b542b7664459463aa4dc0634b3e19b5",
+     "sha1": "2635b415944ac05d4fc3918610d47ab842eb10b4",
+     "size": "542"
+    },
+    "bim_eighteenth-century_he-who-is-a-minister-of-_zinzendorf-nicolaus-lud_1754_hocr_searchtext.txt.gz": {
+     "md5": "ae480e37347e8206d065c7b60dd94c30",
+     "sha1": "c177bd2bd36a7dfdc23cc37bba818e81baafb788",
+     "size": "15056"
+    },
+    "bim_eighteenth-century_he-who-is-a-minister-of-_zinzendorf-nicolaus-lud_1754_page_numbers.json": {
+     "md5": "ae5881e04de2e535edd3035ae3e74635",
+     "sha1": "0e62d6dcf371f43306b62eaf2c19f1841a28ddf6",
+     "size": "8315"
+    }
+   },
+   "rights_basis": [
+    "US: published 1754 <= 1930",
+    "basis: author-death; life+70: Zinzendorf, Nicolaus Ludwig, Graf von d. 1760 (col-triage)",
+    "front matter through the title page (leaf n2) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 282,
+   "file": "bim_eighteenth-century_he-who-is-a-minister-of-30ec3b71.ia-ocr.jsonl.gz",
+   "file_sha256": "85703b46a156afa8cc509ea782cb671c3f1562107270275e9c6d294ee4656cfb",
+   "file_bytes": 20135
+  },
+  {
+   "ia_identifier": "bim_eighteenth-century_statutes-or-the-genera_zinzendorf-nicolaus-lud_1755",
+   "col_id": "col:9297",
+   "title": "Statutes; or, the general principles of practical Christianity, extracted out of the New Testament: designed for the use of the congregations in England in union with the Unitas Fratrum. In a letter from the Right REV. the Ordinary of the Brethren's churches.  1755",
+   "author": "Zinzendorf, Nicolaus Ludwing, Graf von.",
+   "pub_year": 1755,
+   "scan_url": "https://archive.org/details/bim_eighteenth-century_statutes-or-the-genera_zinzendorf-nicolaus-lud_1755",
+   "title_page_url": "https://archive.org/details/bim_eighteenth-century_statutes-or-the-genera_zinzendorf-nicolaus-lud_1755/page/n0",
+   "leaf_url": "https://archive.org/details/bim_eighteenth-century_statutes-or-the-genera_zinzendorf-nicolaus-lud_1755/page/n{leaf}",
+   "ia_files": {
+    "bim_eighteenth-century_statutes-or-the-genera_zinzendorf-nicolaus-lud_1755_hocr_pageindex.json.gz": {
+     "md5": "f8d435c94e9341d96ca9131113ddfdb2",
+     "sha1": "64b37933dccfaf4db279614273d1853d94885249",
+     "size": "505"
+    },
+    "bim_eighteenth-century_statutes-or-the-genera_zinzendorf-nicolaus-lud_1755_hocr_searchtext.txt.gz": {
+     "md5": "459b260217ad5b2bdc9b15f3d7a33527",
+     "sha1": "5fcdcba5d8333fe03cd7cadcfa6bd968394bfe0c",
+     "size": "19541"
+    },
+    "bim_eighteenth-century_statutes-or-the-genera_zinzendorf-nicolaus-lud_1755_page_numbers.json": {
+     "md5": "25f2df06a4808742cb7ea9514130b4a8",
+     "sha1": "4daeebde23231d6c3f935a80d3a9cc098eaaae74",
+     "size": "7403"
+    }
+   },
+   "rights_basis": [
+    "US: published 1755 <= 1930",
+    "basis: author-death; life+70: Zinzendorf, Nicolaus Ludwing, Graf von. d. 1760 (col-triage)",
+    "front matter through the title page (leaf n0) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 272,
+   "file": "bim_eighteenth-century_statutes-or-the-genera_zi-a9286b43.ia-ocr.jsonl.gz",
+   "file_sha256": "886c8b2d831a5e6c8e1e842b55010f9aa558133f4739a6b65501bd39d75644ce",
+   "file_bytes": 24657
+  },
+  {
+   "ia_identifier": "dli.ministry.15008",
+   "col_id": "col:9303",
+   "title": "Islam : a challenge to faith",
+   "author": "Zwemer, Samuel M.",
+   "pub_year": 1907,
+   "scan_url": "https://archive.org/details/dli.ministry.15008",
+   "title_page_url": "https://archive.org/details/dli.ministry.15008/page/n1",
+   "leaf_url": "https://archive.org/details/dli.ministry.15008/page/n{leaf}",
+   "ia_files": {
+    "E01954_islam_A_Challenge_to_Faith_hocr_pageindex.json.gz": {
+     "md5": "e40be6aafa851961dfde6dbd6ed28f6b",
+     "sha1": "48cfa8c875d919f32973dbe2a4fa1d88dc0da2d0",
+     "size": "4408"
+    },
+    "E01954_islam_A_Challenge_to_Faith_hocr_searchtext.txt.gz": {
+     "md5": "450d09654836bf2b5a34db8eadf8e744",
+     "sha1": "f40abdf6189cfc6595ef474b1af8e24c7ceb2698",
+     "size": "214803"
+    },
+    "E01954_islam_A_Challenge_to_Faith_page_numbers.json": {
+     "md5": "af42b117f7ca6a973695961e939f6aeb",
+     "sha1": "bc5fdf387f0b7e3cdbe072ced78ce978b4875423",
+     "size": "70694"
+    }
+   },
+   "rights_basis": [
+    "US: published 1907 <= 1930",
+    "basis: author-death; life+70: Zwemer, Samuel M. d. 1952 (col-triage)",
+    "front matter through the title page (leaf n1) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1851,
+   "file": "dli.ministry.15008.ia-ocr.jsonl.gz",
+   "file_sha256": "c3c1c1778981ca6111f1535dc11efbdcfea79e688d3fd53f746f6eb8b13d7a5f",
+   "file_bytes": 243887
+  },
+  {
+   "ia_identifier": "raymondlullfirs00zwemgoog",
+   "col_id": "col:9304",
+   "title": "Raymond Lull: First Missionary to the Moslems",
+   "author": "Samuel Marinus Zwemer",
+   "pub_year": 1902,
+   "scan_url": "https://archive.org/details/raymondlullfirs00zwemgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "raymondlullfirs00zwemgoog_djvu.txt": {
+     "md5": "f9b5a81a25b188492167f4e2be1546c8",
+     "sha1": "1f9286688079715eccf5f5f5781dd5bc21d0dac0",
+     "size": "180321"
+    }
+   },
+   "rights_basis": [
+    "US: published 1902 <= 1930",
+    "basis: author-death; life+70: Samuel Marinus Zwemer d. 1952 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 798,
+   "file": "raymondlullfirs00zwemgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "cc0d1c39e829ade15955a738ae0a92a248183ba245241ba8f0d5c343808d3dbf",
+   "file_bytes": 78618
+  },
+  {
+   "ia_identifier": "dli.ernet.237786",
+   "col_id": "col:9305",
+   "title": "The Influence Of Animism On Islam",
+   "author": "Zwemer Samuel M.",
+   "pub_year": 1920,
+   "scan_url": "https://archive.org/details/dli.ernet.237786",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "237786-The Influence Of Animism On Islam_djvu.txt": {
+     "md5": "e67f2d4c807395c9484ce9a5b718e3c8",
+     "sha1": "f7256f5f86d44c0680edc90290d59fab1cf0c66a",
+     "size": "475516"
+    }
+   },
+   "rights_basis": [
+    "US: published 1920 <= 1930",
+    "basis: author-death; life+70: Zwemer Samuel M. d. 1952 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1483,
+   "file": "dli.ernet.237786.ia-ocr.jsonl.gz",
+   "file_sha256": "8b215ad31486df4bdbf59e4785a41e1b044477cf79f27d495e34511c5bc10a59",
+   "file_bytes": 200247
+  },
+  {
+   "ia_identifier": "cu31924023021417",
+   "col_id": "col:9308",
+   "title": "The unoccupied mission fields of Africa and Asia ",
+   "author": "Zwemer, Samuel Marinus, 1867-1952",
+   "pub_year": 1911,
+   "scan_url": "https://archive.org/details/cu31924023021417",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "cu31924023021417_djvu.txt": {
+     "md5": "1b27e06a1d48350d1c868ef89c9e4b18",
+     "sha1": "99779c78d37fd61105e3d6fad7006ef674b79b81",
+     "size": "490360"
+    }
+   },
+   "rights_basis": [
+    "US: published 1911 <= 1930",
+    "basis: author-death; life+70: Zwemer, Samuel Marinus, 1867-1952 d. 1952 (IA creator authority dates)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2008,
+   "file": "cu31924023021417.ia-ocr.jsonl.gz",
+   "file_sha256": "02eebf1b98bc1e19486bc5d626fdabb35c44d634fff39f91a58feedfb8cf7508",
+   "file_bytes": 210298
+  },
+  {
+   "ia_identifier": "presbyterianstan00beat",
+   "col_id": "col:944",
+   "title": "The Presbyterian standards; an exposition of the Westminster confession of faith and catechism",
+   "author": "Beattie, Francis R. [from old catalog]",
+   "pub_year": 1897,
+   "scan_url": "https://archive.org/details/presbyterianstan00beat",
+   "title_page_url": "https://archive.org/details/presbyterianstan00beat/page/n5",
+   "leaf_url": "https://archive.org/details/presbyterianstan00beat/page/n{leaf}",
+   "ia_files": {
+    "presbyterianstan00beat_hocr_pageindex.json.gz": {
+     "md5": "29d2ab02a61c0d60afd5436302f0e793",
+     "sha1": "0faef16ea90d998e0f285648cfbdf690f03d7c39",
+     "size": "5288"
+    },
+    "presbyterianstan00beat_hocr_searchtext.txt.gz": {
+     "md5": "28ce3806d637502ce9dc0bd0646b53fd",
+     "sha1": "1941bd0934bb9c27f9a9f91017121c1048debc31",
+     "size": "280605"
+    },
+    "presbyterianstan00beat_page_numbers.json": {
+     "md5": "c4095b3f6cf8f9e41ae8d1554b9a165a",
+     "sha1": "635f0c6ac5411b3ca93ff2e0d146514855d4fb00",
+     "size": "73915"
+    }
+   },
+   "rights_basis": [
+    "US: published 1897 <= 1930",
+    "basis: author-death; life+70: Beattie, Francis R. [from old catalog] d. 1906 (col-triage)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2148,
+   "file": "presbyterianstan00beat.ia-ocr.jsonl.gz",
+   "file_sha256": "3e88df1148b5d010371de71f1a0915e69fbcea535f06659a4dcfd7b32d666480",
+   "file_bytes": 296381
+  },
+  {
+   "ia_identifier": "11121661bsb",
+   "col_id": "col:945",
+   "title": "The Waldenses or protestant valleys of Piedmont, Dauphiny, and the Ban de la Roche",
+   "author": "Beattie, William",
+   "pub_year": 1838,
+   "scan_url": "https://archive.org/details/11121661bsb",
+   "title_page_url": "https://archive.org/details/11121661bsb/page/n14",
+   "leaf_url": "https://archive.org/details/11121661bsb/page/n{leaf}",
+   "ia_files": {
+    "11121661bsb_hocr_pageindex.json.gz": {
+     "md5": "9eec5fe367048d7d45f2a2dbf26cdffb",
+     "sha1": "b839fbbe456b69747aee2bdd6f5d02049fdf83fa",
+     "size": "5460"
+    },
+    "11121661bsb_hocr_searchtext.txt.gz": {
+     "md5": "11e2218910d8f4931cf8cba7f4de9754",
+     "sha1": "f35c88a495f92930bcdf97761e629f92b68b8ef0",
+     "size": "322492"
+    },
+    "11121661bsb_page_numbers.json": {
+     "md5": "b8cfe9d0e887c26560cd4b95ab75b81f",
+     "sha1": "1dde7b41355f0159182d0b38a796df5cbd8a49bc",
+     "size": "88704"
+    }
+   },
+   "rights_basis": [
+    "US: published 1838 <= 1930",
+    "basis: author-death; life+70: Beattie, William d. 1875 (col-triage)",
+    "front matter through the title page (leaf n14) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1778,
+   "file": "11121661bsb.ia-ocr.jsonl.gz",
+   "file_sha256": "5ab2e3c26a6099d69dc03570caa8e1b2582baddd41467d2a2158cc658e9df8f3",
+   "file_bytes": 354525
+  },
+  {
+   "ia_identifier": "prayersandother00becogoog",
+   "col_id": "col:947",
+   "title": "Prayers and other pieces of Thomas Becon",
+   "author": "Becon, Thomas, 1512-1567",
+   "pub_year": 1844,
+   "scan_url": "https://archive.org/details/prayersandother00becogoog",
+   "title_page_url": "https://archive.org/details/prayersandother00becogoog/page/n6",
+   "leaf_url": "https://archive.org/details/prayersandother00becogoog/page/n{leaf}",
+   "ia_files": {
+    "prayersandother00becogoog_hocr_pageindex.json.gz": {
+     "md5": "24876879f1b307abc4397dbd3ec30cf0",
+     "sha1": "4b116cf59b7ec5534fa0ed6d4202a06e2d426f97",
+     "size": "8344"
+    },
+    "prayersandother00becogoog_hocr_searchtext.txt.gz": {
+     "md5": "250b347dc30aaf8efd253b1449822483",
+     "sha1": "ed14274cfb8a848c7eb355b30b3c734be9fc434b",
+     "size": "966114"
+    },
+    "prayersandother00becogoog_page_numbers.json": {
+     "md5": "b2a0cb454d3005ecbe68f2b4bacc83d1",
+     "sha1": "27ba80d87a9c87f3f3e2fe9338e8c304adfcdb81",
+     "size": "128577"
+    }
+   },
+   "rights_basis": [
+    "US: published 1844 <= 1930",
+    "basis: author-death; life+70: Becon, Thomas, 1512-1567 d. 1567 (IA creator authority dates)",
+    "front matter through the title page (leaf n6) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 9085,
+   "file": "prayersandother00becogoog.ia-ocr.jsonl.gz",
+   "file_sha256": "a12747a5d197900ef4b1e2c24081576ef10cf029b446af7efc985099f38ae33e",
+   "file_bytes": 1114824
+  },
+  {
+   "ia_identifier": "christianreforme00beet",
+   "col_id": "col:969",
+   "title": "The Christian reformed church in North America",
+   "author": "Beets, Henry, 1869-1947",
+   "pub_year": 1923,
+   "scan_url": "https://archive.org/details/christianreforme00beet",
+   "title_page_url": "https://archive.org/details/christianreforme00beet/page/n7",
+   "leaf_url": "https://archive.org/details/christianreforme00beet/page/n{leaf}",
+   "ia_files": {
+    "christianreforme00beet_hocr_pageindex.json.gz": {
+     "md5": "c236e94946e4f32bee92c4b7230c9c8f",
+     "sha1": "691c2fd79a49ffe9c7753d1f764f1b112c487b2a",
+     "size": "3149"
+    },
+    "christianreforme00beet_hocr_searchtext.txt.gz": {
+     "md5": "11013b8b26057e7600f8d5d71186e80d",
+     "sha1": "6db907042c95c88d90b92241a09c56a8e8db0740",
+     "size": "183303"
+    },
+    "christianreforme00beet_page_numbers.json": {
+     "md5": "af77ff25a2319f5df4756dafea340407",
+     "sha1": "dcabc2909b5533f9ec13c32131e79512fe05f8e0",
+     "size": "44336"
+    }
+   },
+   "rights_basis": [
+    "US: published 1923 <= 1930",
+    "basis: author-death; life+70: Beets, Henry, 1869-1947 d. 1947 (IA creator authority dates)",
+    "front matter through the title page (leaf n7) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 1440,
+   "file": "christianreforme00beet.ia-ocr.jsonl.gz",
+   "file_sha256": "4bfdd229f50a7596f02221e877d2b430c7064ccbbb0ec2bf023956a9c96d716e",
+   "file_bytes": 199031
+  },
+  {
+   "ia_identifier": "lifegeneralwill03begbgoog",
+   "col_id": "col:971",
+   "title": "The Life of General William Booth: The Founder of the Salvation Army",
+   "author": "Harold Begbie",
+   "pub_year": 1920,
+   "scan_url": "https://archive.org/details/lifegeneralwill03begbgoog",
+   "title_page_url": null,
+   "leaf_url": null,
+   "ia_files": {
+    "lifegeneralwill03begbgoog_djvu.txt": {
+     "md5": "2584fe99e1a23fe2bc57d349ea0aed91",
+     "sha1": "e7b7e6e504d211f19a2e1447442c7d1b738a8e6f",
+     "size": "1063068"
+    }
+   },
+   "rights_basis": [
+    "US: published 1920 <= 1930",
+    "basis: author-death; life+70: Harold Begbie d. 1929 (col-triage)",
+    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 2782,
+   "file": "lifegeneralwill03begbgoog.ia-ocr.jsonl.gz",
+   "file_sha256": "5740c68df270eb8265bf0c9599336b6daa615a83e36b6493fb793d785e85aa12",
+   "file_bytes": 427019
+  },
+  {
+   "ia_identifier": "generalhistoryof01bene",
+   "col_id": "col:986",
+   "title": "A general history of the Baptist denomination in America, and other parts of the world",
+   "author": "Benedict, David, 1779-1874",
+   "pub_year": 1813,
+   "scan_url": "https://archive.org/details/generalhistoryof01bene",
+   "title_page_url": "https://archive.org/details/generalhistoryof01bene/page/n5",
+   "leaf_url": "https://archive.org/details/generalhistoryof01bene/page/n{leaf}",
+   "ia_files": {
+    "generalhistoryof01bene_hocr_pageindex.json.gz": {
+     "md5": "430a3528af0da126829e9a201627048f",
+     "sha1": "4b06602c5e08071cc9749fd5dc6947dacb9a3088",
+     "size": "7584"
+    },
+    "generalhistoryof01bene_hocr_searchtext.txt.gz": {
+     "md5": "dae79ccbf228174756ed0684ea3439df",
+     "sha1": "300940eb0971af0f6cc1cce585c2d66c8bd25a91",
+     "size": "564414"
+    },
+    "generalhistoryof01bene_page_numbers.json": {
+     "md5": "1be5ee732def385a89a07ce75f7db7ab",
+     "sha1": "5d8c46bc88b6ab8dca09bcbe164b05d459da2a0f",
+     "size": "104653"
+    }
+   },
+   "rights_basis": [
+    "US: published 1813 <= 1930",
+    "basis: author-death; life+70: Benedict, David, 1779-1874 d. 1874 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3143,
+   "file": "generalhistoryof01bene.ia-ocr.jsonl.gz",
+   "file_sha256": "4ddcb900bb5bfe97c72a4a001eee6869f9d9a8733dd48ce381d25a4751da5067",
+   "file_bytes": 575402
+  },
+  {
+   "ia_identifier": "generalhistoryof02bene",
+   "col_id": "col:987",
+   "title": "A general history of the Baptist denomination in America, and other parts of the world",
+   "author": "Benedict, David, 1779-1874",
+   "pub_year": 1813,
+   "scan_url": "https://archive.org/details/generalhistoryof02bene",
+   "title_page_url": "https://archive.org/details/generalhistoryof02bene/page/n5",
+   "leaf_url": "https://archive.org/details/generalhistoryof02bene/page/n{leaf}",
+   "ia_files": {
+    "generalhistoryof02bene_hocr_pageindex.json.gz": {
+     "md5": "82f8943fb8de4a40d6dfa1d635862370",
+     "sha1": "c23b1e0064fc9d55ad9850d15e0db6ebc573eae6",
+     "size": "7296"
+    },
+    "generalhistoryof02bene_hocr_searchtext.txt.gz": {
+     "md5": "9fe714f9b1d15e35d83306e97967ae43",
+     "sha1": "183951d102a09fa67dad56465ca192f3decfafbe",
+     "size": "551329"
+    },
+    "generalhistoryof02bene_page_numbers.json": {
+     "md5": "e07980404bfc768bf02d25c644a6d7f2",
+     "sha1": "2acc8f52a5d6385af50f51d2de3d86ba6295bd3a",
+     "size": "100406"
+    }
+   },
+   "rights_basis": [
+    "US: published 1813 <= 1930",
+    "basis: author-death; life+70: Benedict, David, 1779-1874 d. 1874 (IA creator authority dates)",
+    "front matter through the title page (leaf n5) checked: no later year, no other named contributor"
+   ],
+   "text_status": "uncorrected IA OCR",
+   "passages": 3662,
+   "file": "generalhistoryof02bene.ia-ocr.jsonl.gz",
+   "file_sha256": "df24f8db466e8326acf49872d2aaaf7557dafb0f3aef2bd47eaae3771c39e3c9",
+   "file_bytes": 569731
+  }
+ ]
+}
