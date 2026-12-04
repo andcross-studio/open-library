@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-isidore-etymologiae-lindsay-1911-v1-r20261204T231926Z",
+   "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus I (Books I–X) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isidore-etymologiae-lindsay-1911-v1-r20261204T231926Z",
+   "assets": {
+    "ocr-manifest.json": "cebb9f385e4ce16a634fa1690c309bbdb190605abfba1cc1e2b690380751d7a2",
+    "open-library-raw-ocr-isidore-etymologiae-lindsay-1911-v1-r20261204T231926Z-reference-cc0-pd.tar.gz": "f2f1561e61dc788e70f2c851025c657807676d856b27feef475ac419e03a8999",
+    "release-manifest.json": "83261a8e4fda355d6d3c16ab1e7de43574e3984ec0295d279ea002ab8c24d146"
+   },
+   "works": [
+    {
+     "work": "isidore-etymologiae-lindsay-1911-v1",
+     "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus I (Books I–X)",
+     "author": "Isidore of Seville",
+     "edition": "W. M. Lindsay, Oxford Classical Texts (Oxford: Clarendon Press, 1911)",
+     "language": "la",
+     "source_url": "https://archive.org/details/isidorihispalensisetymololindsay1",
+     "scan": {
+      "url": "https://archive.org/download/isidorihispalensisetymololindsay1/isidorihispalensisetymololindsay1.pdf",
+      "details_url": "https://archive.org/details/isidorihispalensisetymololindsay1",
+      "bytes": 12938595,
+      "sha1_ia": "9df41f5b35a0183b702b5d38b66864be574744ed"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "73aa9e9bf444e3d31cab280cf593542cf127babf4dd30156e278270dcc2cbfa7",
+     "pdf_pages": 454,
+     "pages_with_detected_lines": 452
+    }
+   ]
   }
  ]
 }
