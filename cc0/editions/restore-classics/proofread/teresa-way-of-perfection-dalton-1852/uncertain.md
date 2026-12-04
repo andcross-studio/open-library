@@ -1,0 +1,32 @@
+# Teresa of Ávila, The Way of Perfection, and Conceptions of Divine Love — uncertain readings, per scan page (pNNNN = scan page)
+
+- p0030 (printed 3): "loyalty to You, what" — the "ou" of "You" looks like small-capital/odd sorts (YOU?); chose You, as the book sets "You" in ordinary case elsewhere (p. 13).
+- p0041 (printed 14): ink blot at the right edge over several line ends; supplied "merits of" (only "merit" visible), "be-" after "Father,", "forgotten.", "bowels as", "the more to", "(for You commanded Him to love us)," ("love us)," under the blot), "heretics, who", "everything", "Eternal Father!" (blotted). All from context and partial letters.
+- p0042 (printed 15): footnote † "like their superior." — final point broken/faint; supplied "."; footnote * "Habedla" (la blotted).
+- p0057 (printed 30): "are noble-~ / royal souls" — line-end hyphen kept as a compound (noble-royal; Sp. "almas generosas, almas reales"); could be read "noble, royal" but a hyphen is printed.
+- p0068 (printed 41): footnote "“Alborota” is one who makes" — closing mark prints like a single ’ (broken sort, with a space before it); written ” closed up.
+- p0099 (printed 72): "for one. This I have seen" — point after "one" is blurred (could be a comma); chose "." before capital This.
+- p0109 (printed 82): footnote "D’Au- / dilly" kept as printed (= Arnauld d’Andilly; u for n possibly a misprint, not recorded); "Gentíl" accent printed on the i.
+- p0123 (printed 96): footnote "cortar el hèlo" — the i looks like è (Spanish hilo); kept hèlo as printed, misprint recorded; possibly a damaged i. The faint accent on "considera-" taken as a speck.
+- p0148 (printed 121): "knowing how :. but" — a speck after the colon read as dirt; wrote "how: but".
+- p0151/p0152 (printed 124/125): running-head point looks comma-like at 200 dpi; at 400 dpi it is the same tailed point seen on other heads — read as "PERFECTION.".
+- p0159 (printed 132): "College of Christ" — the r is blotched (could look like t); read Christ.
+- p0175 (printed 148): "what they are only allowed" — the r is a broken sort (looks like "aıe"); read "are" as damaged type, not recorded as a misprint.
+- p0196 (printed 169): chapter XXXIV summary prints "THE REC" / "TION" (no hyphen, EP missing); kept as printed, misprint recorded — the producer may join it as "REC TION".
+- p0203 (printed 176): "no account of Him, / and after" — mark after Him looks like comma with a speck above (could be ;); chose comma.
+- p0234 (printed 207): footnote "* Embebida en juego de Niños.”" has a closing quote but no opening quote in print; kept as printed, not recorded as a misprint.
+- p0236 (printed 209): footnote to "looking at us:*" is printed WITHOUT its * mark (opens “Mas pacado …); written as printed (^ “Mas …), so the producer may read it as a continuation — attach it to the * call on this page. Also ends "&c," (comma) as printed.
+- p0240 (printed 213): folio looks like "218" (worn 3); written 213, the page sequence.
+- p0246 (half-title): "CONCEPTIONS OF DIVINE LOVE." alone on a half-title page before the translator's PREFACE; marked @ (furniture) so the # part head sits once, on p0252 where the title is repeated above CHAPTER I. Swap if the producer wants the half-title as the part head (then p0252 line becomes @).
+- p0258 (printed 231): footnote "podrè" printed with a grave accent (for podré); kept as printed, not recorded.
+- p0261 (printed 234): line 1 "knowing this," — point after "this" smudged, comma or semicolon; chose comma (sentence continues).
+- p0274 (printed 247): the epigraph line “Let him kiss me … (Canticles, chap. i.)” printed in roman under the CHAPTER III. summary; put in the ## head (as in Chapter I where it is part of the summary). Could be ### if the producer prefers.
+- p0277 (printed 250): footnote to "actions,*" again printed WITHOUT its * (“Que hijos de obras heroïcas podràn nacer de alli!”); written as printed — attach to the * call on this page. "heroïcas"/"podràn" accents as printed.
+- p0279 (printed 252): ‘My / God and my glory! ‘your breasts … wine.’” — two opening single quotes, one closing, as printed; kept. Not recorded.
+- p0290 (printed 263): the "Nada te turbe" maxims are printed as a two-column table (English left, Spanish right); written one printed row per line, columns joined by a single space, the whole table as one verse-like paragraph; the 6th row runs over ("He who adheres to God / wants nothing." | "Quien à Dios tiene nada le / falte."), kept as the two printed rows. Producer may want a table/structure here.
+- p0290 (printed 263): "(Camino de Perfecion)" — single c as printed (old Spanish spelling perfeción); not recorded as misprint.
+- p0293 (printed 266): "à su Dìos" — the i of Dios carries a grave accent in print (zoomed); kept as printed, not recorded. "Appendix No. 1." printed with arabic 1 (heading reads No. I.); kept.
+- p0294 (printed 267): Latin "divinæ beneficiæ / munera" — beneficiæ as printed (classical beneficentiæ?); kept, not recorded (could be a misprint for beneficentiae).
+- p0296 (printed 269): question marks in this Relation are printed in a distinctive (italic-shape) ? glyph; written as ?. "in loving?" — ? as printed where ! or . would be expected; kept, not recorded. "estè"/"està" grave accents as printed.
+- p0297 (printed 270): "the heart;" as printed (the Host?); kept. The Lord's speech after "love of God?" slides into reported speech with no closing quote on this page; kept.
+- p0298 (printed 271): "herself in the seat" — "the" blotted by an ink spot; reading supplied from context.
