@@ -18,12 +18,22 @@ death-year table and the recorded corrections.
 | Procopius, *Of the Buildings of Justinian* | tr. Aubrey Stewart (d. 1918), Palestine Pilgrims' Text Society, 1888 | author-death |
 | Bernard of Clairvaux, *Sermons on the Song of Songs* | tr. Samuel J. Eales (d. 1896), London: Elliot Stock, 1895 | author-death |
 
-**Release:** [restore-classics-r1-r20261204T143319Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r1-r20261204T143319Z), one `cc0-pd` archive,
-SHA-256 `2d50fc38d66f99365904976fe582f738ac1d4bffd1161b45c93419946c21b81e`.
+**Release:** [restore-classics-r2-proofread-teresa-r20261204T155816Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r2-proofread-teresa-r20261204T155816Z), one `cc0-pd` archive,
+SHA-256 `d7ef98e08353c58c28a594a54d77124c0e0bd48441280d38455b86861ec62706`. It replaces
+[restore-classics-r1-r20261204T143319Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r1-r20261204T143319Z):
+the two Teresa texts are now proofread; the other eight are unchanged.
 
-**Uncorrected OCR.** Five of the texts (Teresa ×2, Martyrs' Mirror, Procopius, Bernard) are the Internet Archive's own
-OCR of a library scan. They are uncorrected, apart from recorded fixes to printed heads, and their archive items carry
-the flags `uncorrected` and `unproofread`. The Luther and Helvetic texts are CCEL ThML; Lawrence is Project Gutenberg.
+**Proofread: the two Teresa texts.** *The Interior Castle* and *The Way of Perfection* were proofread page by page
+against the 1852 scans (275 and 277 pages), starting from the Internet Archive's OCR. The printed spelling and
+punctuation are kept, with typographic quotes; printed misprints stay as printed, each recorded with its reading; the
+heads, chapter summaries and footnotes the OCR dropped or ran into the text are restored. Each work's
+[`proofread/<work>/`](proofread/) holds the CC0 corrections ledger that turns the OCR pages into the pages as printed
+(2,933 and 6,053 corrections; 28 and 23 printed misprints), its `source.json` (pins, method, error rates of the OCR:
+character error rate 1.9 % on the *Way of Perfection*) and the per-page list of uncertain readings.
+
+**Uncorrected OCR.** Three texts (Martyrs' Mirror, Procopius, Bernard) are still the Internet Archive's own OCR of a
+library scan, uncorrected apart from recorded fixes to printed heads; their archive items carry the flags
+`uncorrected` and `unproofread`. The Luther and Helvetic texts are CCEL ThML; Lawrence is Project Gutenberg.
 
 **Files**
 - [`sources_restore_classics.json`](sources_restore_classics.json) pins every source by URL, SHA-256 and bytes, with
@@ -37,7 +47,10 @@ the flags `uncorrected` and `unproofread`. The Luther and Helvetic texts are CCE
     printing has none).
 - [`deaths.json`](deaths.json) (CC0) lists the death years the producer's gates look up.
 - [`corrections.jsonl`](corrections.jsonl) (CC0) records the OCR fixes to printed heads as exact-match ops. Each
-  record keeps the OCR reading in its `changes`.
+  record keeps the OCR reading in its `changes`. (The Teresa texts' fixes are in their page ledgers.)
+- [`proofread/`](proofread/) (CC0): one folder per proofread work — `corrections.jsonl` (rows apply in order to the
+  OCR text of each page of the item's `_djvu.xml`; kind `ocr` a misreading, kind `print` a printed misprint kept),
+  `source.json`, `uncertain.md`.
 
 **Why they were withdrawn, and what changed.** The Grignon and Eales authority records were read as undated. Grignon's
 Library of Congress record (no2019157047) gives 1822–1885 in a citation note, and Eales's (no95035001) records his

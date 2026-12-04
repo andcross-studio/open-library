@@ -201,8 +201,8 @@
    "title": "The Interior Castle; or, The Mansions (with some of her letters)",
    "date_start": 1577,
    "date_end": 1852,
-   "url": "https://archive.org/download/interiorcastleor00tere_0/interiorcastleor00tere_0_djvu.txt",
-   "local_file": "ia/interiorcastleor00tere_0_djvu.txt",
+   "url": "https://archive.org/download/interiorcastleor00tere_0/interiorcastleor00tere_0_djvu.xml",
+   "local_file": "ia/interiorcastleor00tere_0_djvu.xml",
    "edition": "The Interior Castle; or, The Mansions, written by Saint Teresa (including some of her most interesting letters), translated from the Spanish by the Rev. John Dalton (London: T. Jones, 1852)",
    "presumed_dead_printing": {
     "printing": "https://archive.org/details/interiorcastleor00tere_0",
@@ -214,19 +214,18 @@
    },
    "rights_evidence": "tools/restore-classics/rights_evidence.json#teresa-interior-castle",
    "parser_config": {
-    "start_offset": 37000,
-    "start_regex": "^THE FIRST MANSIONS?",
-    "running_header_patterns": [
-     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
-     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
-     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
-     "^\\S{0,4}\\s*t\\w{1,2}e?[- ]+interior\\s+castle\\s*;?\\s*\\S{0,4}$",
-     "^or,?\\s+mansions\\W*\\S{0,4}$",
-     "^(PREFACE|LETTERS)\\W*\\S{0,6}$"
-    ],
-    "heading_regex": "^(THE\\s+\\S+\\s+MANSIONS?|CHAP\\w*\\b|LETTERS\\.?$|NO\\.|PREFACE)",
-    "drop_unmatched_caps": true,
-    "merge_short_below": 160
+    "ledger": "series-data/ocr-proof/teresa-interior-castle-dalton-1852/corrections.jsonl",
+    "ledger_sha256": "6600fc26539980fce1b07366f919a07009a004b255bc4458778ee934d3ad1f5c",
+    "pages": [
+     [
+      29,
+      31
+     ],
+     [
+      39,
+      310
+     ]
+    ]
    },
    "author": "Teresa of Ávila",
    "author_short": "Teresa",
@@ -236,7 +235,7 @@
     "catholic"
    ],
    "century": 16,
-   "format": "ia_ocr",
+   "format": "ia_proof_pages",
    "translator": "John Dalton",
    "translator_death_year": null,
    "pub_year": 1852,
@@ -254,16 +253,38 @@
    "editor": null,
    "editor_death_year": null,
    "rights_review": "tools/restore-classics/rights_evidence.json#teresa-interior-castle",
-   "bytes": 555594,
-   "sha256": "70fe8bed1260b32695ccfa1e424e721cd38abe9ddd9a2d2a5bbb4e787fd798a8"
+   "ocr_state": {
+    "source": "andcross-proof",
+    "status": "released",
+    "ia": {
+     "identifier": "interiorcastleor00tere_0",
+     "details_url": "https://archive.org/details/interiorcastleor00tere_0",
+     "text_url": "https://archive.org/download/interiorcastleor00tere_0/interiorcastleor00tere_0_djvu.xml",
+     "text_sha256": "272a8e16635a2861e91194e2410d6a1f26fd0c20867f7a974570139fe0dc8c09"
+    },
+    "proofread": {
+     "state": "proofread",
+     "engine": "ia-derive",
+     "demand_priority": null,
+     "reocr": null,
+     "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in three lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+     "date": "2026-12-04",
+     "pages": 275,
+     "corrections": 2933,
+     "print_readings": 28,
+     "ledger": "series-data/ocr-proof/teresa-interior-castle-dalton-1852/corrections.jsonl"
+    }
+   },
+   "bytes": 7885077,
+   "sha256": "272a8e16635a2861e91194e2410d6a1f26fd0c20867f7a974570139fe0dc8c09"
   },
   {
    "resource_id": "book:teresa-way-of-perfection-dalton-1852",
    "title": "The Way of Perfection, and Conceptions of Divine Love",
    "date_start": 1566,
    "date_end": 1852,
-   "url": "https://archive.org/download/wayperfectionan00teregoog/wayperfectionan00teregoog_djvu.txt",
-   "local_file": "ia/wayperfectionan00teregoog_djvu.txt",
+   "url": "https://archive.org/download/wayperfectionan00teregoog/wayperfectionan00teregoog_djvu.xml",
+   "local_file": "ia/wayperfectionan00teregoog_djvu.xml",
    "edition": "The Way of Perfection, and Conceptions of Divine Love, by Saint Teresa, translated from the Spanish by the Rev. John Dalton (London: T. Jones, 1852)",
    "presumed_dead_printing": {
     "printing": "https://archive.org/details/wayperfectionan00teregoog",
@@ -275,18 +296,18 @@
    },
    "rights_evidence": "tools/restore-classics/rights_evidence.json#teresa-way-of-perfection",
    "parser_config": {
-    "start_offset": 25700,
-    "start_regex": "^CHAPTER\\s+I\\.",
-    "running_header_patterns": [
-     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
-     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
-     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
-     "^\\S{0,4}\\s*the\\s+way\\s+of\\s+perfection\\W*\\S{0,4}$",
-     "^\\S{0,4}\\s*conceptions\\s+of\\s+divine\\s+love\\W+\\S+$"
-    ],
-    "heading_regex": "^(CHA\\w{2,5}\\s+[IVXL]|CHAP\\w*\\b|CONCEPTIONS OF DIVINE LOVE\\.?$)",
-    "drop_unmatched_caps": true,
-    "merge_short_below": 160
+    "ledger": "series-data/ocr-proof/teresa-way-of-perfection-dalton-1852/corrections.jsonl",
+    "ledger_sha256": "6442e2197356f22dcbe0c09da2eec0f6a8ff18e1fa19294f9348e069a2922f48",
+    "pages": [
+     [
+      18,
+      20
+     ],
+     [
+      28,
+      301
+     ]
+    ]
    },
    "author": "Teresa of Ávila",
    "author_short": "Teresa",
@@ -296,7 +317,7 @@
     "catholic"
    ],
    "century": 16,
-   "format": "ia_ocr",
+   "format": "ia_proof_pages",
    "translator": "John Dalton",
    "translator_death_year": null,
    "pub_year": 1852,
@@ -314,8 +335,30 @@
    "editor": null,
    "editor_death_year": null,
    "rights_review": "tools/restore-classics/rights_evidence.json#teresa-way-of-perfection",
-   "bytes": 575405,
-   "sha256": "fb3582bd3ce3f0c73cd01c6f2a8fdcfc64cafc8a9509809d80ad354d370cabb7"
+   "ocr_state": {
+    "source": "andcross-proof",
+    "status": "released",
+    "ia": {
+     "identifier": "wayperfectionan00teregoog",
+     "details_url": "https://archive.org/details/wayperfectionan00teregoog",
+     "text_url": "https://archive.org/download/wayperfectionan00teregoog/wayperfectionan00teregoog_djvu.xml",
+     "text_sha256": "b3d3d4dde11c54598ffe9d307ba24d016fe3edfa60427238f45c2637a8ae0e78"
+    },
+    "proofread": {
+     "state": "proofread",
+     "engine": "ia-derive",
+     "demand_priority": null,
+     "reocr": null,
+     "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in three lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+     "date": "2026-12-04",
+     "pages": 277,
+     "corrections": 6053,
+     "print_readings": 23,
+     "ledger": "series-data/ocr-proof/teresa-way-of-perfection-dalton-1852/corrections.jsonl"
+    }
+   },
+   "bytes": 7175916,
+   "sha256": "b3d3d4dde11c54598ffe9d307ba24d016fe3edfa60427238f45c2637a8ae0e78"
   },
   {
    "resource_id": "book:martyrs-mirror-rupp-1837",
@@ -382,6 +425,22 @@
    "editor": null,
    "editor_death_year": null,
    "rights_review": "tools/restore-classics/rights_evidence.json#martyrs-mirror",
+   "ocr_state": {
+    "source": "ia-uncorrected",
+    "status": "released",
+    "ia": {
+     "identifier": "TheBloodyTheater",
+     "details_url": "https://archive.org/details/TheBloodyTheater",
+     "text_url": "https://archive.org/download/TheBloodyTheater/TheBloodyTheater_djvu.txt",
+     "text_sha256": "3596ee564050717284a24f4570a001a0bd2b2ef311743f578646f8ff1fdbd313"
+    },
+    "proofread": {
+     "state": "uncorrected",
+     "engine": "ia-derive",
+     "demand_priority": null,
+     "reocr": null
+    }
+   },
    "bytes": 6979105,
    "sha256": "3596ee564050717284a24f4570a001a0bd2b2ef311743f578646f8ff1fdbd313"
   },
@@ -501,6 +560,22 @@
    "is_original": false,
    "anonymous_translator": false,
    "rights_review": "tools/restore-classics/rights_evidence.json#procopius-buildings",
+   "ocr_state": {
+    "source": "ia-uncorrected",
+    "status": "released",
+    "ia": {
+     "identifier": "cu31924028534224",
+     "details_url": "https://archive.org/details/cu31924028534224",
+     "text_url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.txt",
+     "text_sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
+    },
+    "proofread": {
+     "state": "uncorrected",
+     "engine": "ia-derive",
+     "demand_priority": null,
+     "reocr": null
+    }
+   },
    "bytes": 337981,
    "sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
   },
@@ -566,6 +641,22 @@
    "editor": null,
    "editor_death_year": null,
    "rights_review": "tools/restore-classics/rights_evidence.json#bernard-song-of-songs",
+   "ocr_state": {
+    "source": "ia-uncorrected",
+    "status": "released",
+    "ia": {
+     "identifier": "canticacanticoru0000sain",
+     "details_url": "https://archive.org/details/canticacanticoru0000sain",
+     "text_url": "https://archive.org/download/canticacanticoru0000sain/canticacanticoru0000sain_djvu.txt",
+     "text_sha256": "2680f614132ac56888769e9b28f3bef35485348108807603b3e1e3427cf9bb70"
+    },
+    "proofread": {
+     "state": "uncorrected",
+     "engine": "ia-derive",
+     "demand_priority": null,
+     "reocr": null
+    }
+   },
    "bytes": 1773413,
    "sha256": "2680f614132ac56888769e9b28f3bef35485348108807603b3e1e3427cf9bb70"
   }

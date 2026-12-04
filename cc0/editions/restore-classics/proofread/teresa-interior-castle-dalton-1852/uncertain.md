@@ -1,0 +1,28 @@
+# Teresa of Ávila, The Interior Castle; or, The Mansions — uncertain readings, per scan page (pNNNN = scan page)
+
+- p0030 (printed xxiv): "I have been told by those who. commanded me" — a point-like speck after "who"; read as a speck, chose "who commanded".
+- p0047 (printed 9): "actions. “She said this was represented" — only a faint single tick prints before "She" (broken/light opening quote); chose “ (the quoted speech of "The person" resumes; no closing quote follows on the page).
+- p0058 (printed 20): "always attends her" — the initial "a" is cut/faint at the left edge of the scan; supplied "always".
+- p0061 (printed 23): "for in doing God’s will" — the "n" of "doing" is a damaged sort (looks like "doiag"); read as "doing", not recorded as a misprint.
+- p0074 (printed 36): "The journey I speak of is our advancing" — a pencil bracket sits on the indent; the line looks flush, so read as a continuation (no new paragraph).
+- p0082 (printed 44): "Perhaps we do not know what love is" — a pencil bracket sits on the line start; it looks flush, so read as a continuation (no new paragraph).
+- p0097 (printed 59): first line "But, as I have mentioned elsewhere" — set flush (no indent), so read as continuing the paragraph from p. 58 despite the footnote call there.
+- p0110 (printed 72): "of little consequence." — the point after "consequence" has a speck above it (could read as a colon); chose a full point (sentence and paragraph end).
+- p0111 (printed 73): "union; and we ourselves" — the point after "union" is overlaid by a pencil mark (comma or semicolon); chose ";" (as in "worms do; for", same marking hand).
+- p0111 (printed 73): "with His greatness; and He will" and "(since … all this). As soon" — points partly overlaid by pencil marks; read ";" and "." from the visible type.
+- p0112 (printed 74): "she will see great things. O," — the point is overlaid by a pencil tick; chose "." (a new sentence opens with "O,").
+- p0120 (printed 82): "consists in conforming" — the c of "conforming" is blotted (speck over it); read "conforming". Footnote "what" / "of the" letters damaged; read from context.
+- p0122 (printed 84): "to feel it as if your own, and to discover it." — a pencil mark lies over the point after "own"; the type reads as a comma; chose ",". ("discover" kept as printed; sense may want "not to discover"/"hide", not recorded as a misprint.)
+- p0127 (printed 89): footnote "dañe à muchos" — the e of "dañe" carries a smudge like an accent ("dañê"); chose plain "dañe".
+- p0171 (printed 133): "are good, do not suppress them" — the d is broken in print (looks like "ao"); read "do".
+- p0171 (printed 133): "The object of the denial herein is" — sense (Sp. "el intento del demonio") wants "devil"; kept as printed and recorded in PRINT as a probable misprint.
+- p0215 (printed 177): lines "general they are one…" / "tween them…" / "subtile, that…" are under a dark smudge in the scan; read "general they", "tween them", "subtile," from the visible letters and sense.
+- p0253 (printed [iii]): Italian footnote reads "l’ anima generoso" and "semper limpida" as printed (Italian would be generosa / sempre); kept as printed, not recorded as misprints since it may follow the quoted source.
+- p0256 (printed 218): "Mère de la Maupeou ... The translation did not appear till 1748" follows "In 1753, appeared another translation" (chronology odd); kept as printed, not a clear misprint.
+- p0273 (printed 235): "desires”" — a mark like a grave/circumflex over the second e (desirès); read as a speck or damaged type, wrote "desires".
+- p0276 (printed 238): "and so He immediately settles anything" — capital He though the pronoun is the man of business; kept as printed, not recorded as a misprint (capitalisation not certain to be an error).
+- p0283 (printed 245): left margin cut on four lines; supplied first letters "since.", "and sisters", "I should", "accomplish" (only fragments visible).
+- p0303 (printed 265): "the other: you cannot help follow-" — scan blotted over "other"/"gives you"; read from context and visible letters.
+- p0308 (printed 270): "pór gozar de" — o damaged with a mark above (pór or a broken por); wrote pór as it shows.
+- p0310 (printed 272): "All love we have for creatures." — "have for" is blotted in the scan; read from shapes and sense. Printer's colophon at foot written as @ furniture.
+- p0310 (printed 272): "When all ’s bestowed" printed with a space before ’s; closed up to "all’s".
