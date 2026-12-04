@@ -1,0 +1,581 @@
+{
+ "wave": "restore-classics-r1",
+ "description": "High-value classics withdrawn for unproven translations, brought back in proven public-domain translations (tools/restore-classics).",
+ "policy": "lanes RULES: edition <= 1930 and every named author/translator/editor d. <= 1955; or earliest dated printing <= 1870; or anonymous publication <= 1930 and > 70 years ago with a logged identity search. Evidence per work in rights_evidence.json.",
+ "sources": [
+  {
+   "resource_id": "book:luther-ninety-five-theses-wace-1883",
+   "title": "The Ninety-five Theses",
+   "date_start": 1517,
+   "date_end": 1883,
+   "parser_config": {
+    "div_ids": [
+     "iv.i"
+    ]
+   },
+   "author": "Martin Luther",
+   "author_short": "Luther",
+   "age_id": "reformation",
+   "stream_id": "lutheran",
+   "streams": [
+    "lutheran"
+   ],
+   "century": 16,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/luther/first_prin.xml",
+   "local_file": "ccel/luther__first_prin.xml",
+   "edition": "First Principles of the Reformation, or the Ninety-five Theses and the Three Primary Works of Dr. Martin Luther, translated into English, ed. Henry Wace and C. A. Buchheim (London: John Murray, 1883)",
+   "translator": "R. S. Grignon",
+   "translator_death_year": 1885,
+   "editor": "Henry Wace; C. A. Buchheim",
+   "editor_death_year": 1924,
+   "pub_year": 1883,
+   "orig_pub_year": 1883,
+   "death_year": 1924,
+   "author_death_year": 1546,
+   "license": "pd-ccel-verified",
+   "category_lane": "reformer",
+   "rights_basis": "author-death",
+   "rights": {
+    "basis": "author-death",
+    "evidence": "tr. R. S. (Robert Scarlett) Grignon 1822-1885 (LoC no2019157047); eds Henry Wace d. 1924 (Wikidata Q5729746), C. A. Buchheim d. 1900 (Q16944029); London: John Murray, 1883 (title page)"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#luther-first-principles",
+   "work_id": "luther-ninety-five-theses-wace-1883",
+   "id": "luther-ninety-five-theses-wace-1883",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "rights_review": "tools/restore-classics/rights_evidence.json#luther-first-principles",
+   "bytes": 860380,
+   "sha256": "42c31b26d9532022475bcbc4489b20570aaad9725317fe8d620fc115bc74b1ae"
+  },
+  {
+   "resource_id": "book:luther-christian-liberty-wace-1883",
+   "title": "Concerning Christian Liberty",
+   "date_start": 1520,
+   "date_end": 1883,
+   "parser_config": {
+    "div_ids": [
+     "v.ii"
+    ]
+   },
+   "author": "Martin Luther",
+   "author_short": "Luther",
+   "age_id": "reformation",
+   "stream_id": "lutheran",
+   "streams": [
+    "lutheran"
+   ],
+   "century": 16,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/luther/first_prin.xml",
+   "local_file": "ccel/luther__first_prin.xml",
+   "edition": "First Principles of the Reformation, or the Ninety-five Theses and the Three Primary Works of Dr. Martin Luther, translated into English, ed. Henry Wace and C. A. Buchheim (London: John Murray, 1883)",
+   "translator": "R. S. Grignon",
+   "translator_death_year": 1885,
+   "editor": "Henry Wace; C. A. Buchheim",
+   "editor_death_year": 1924,
+   "pub_year": 1883,
+   "orig_pub_year": 1883,
+   "death_year": 1924,
+   "author_death_year": 1546,
+   "license": "pd-ccel-verified",
+   "category_lane": "reformer",
+   "rights_basis": "author-death",
+   "rights": {
+    "basis": "author-death",
+    "evidence": "tr. R. S. (Robert Scarlett) Grignon 1822-1885 (LoC no2019157047); eds Henry Wace d. 1924 (Wikidata Q5729746), C. A. Buchheim d. 1900 (Q16944029); London: John Murray, 1883 (title page)"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#luther-first-principles",
+   "work_id": "luther-christian-liberty-wace-1883",
+   "id": "luther-christian-liberty-wace-1883",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "rights_review": "tools/restore-classics/rights_evidence.json#luther-first-principles",
+   "bytes": 860380,
+   "sha256": "42c31b26d9532022475bcbc4489b20570aaad9725317fe8d620fc115bc74b1ae"
+  },
+  {
+   "resource_id": "book:luther-babylonish-captivity-wace-1883",
+   "title": "On the Babylonish Captivity of the Church",
+   "date_start": 1520,
+   "date_end": 1883,
+   "parser_config": {
+    "div_ids": [
+     "v.iii"
+    ]
+   },
+   "author": "Martin Luther",
+   "author_short": "Luther",
+   "age_id": "reformation",
+   "stream_id": "lutheran",
+   "streams": [
+    "lutheran"
+   ],
+   "century": 16,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/luther/first_prin.xml",
+   "local_file": "ccel/luther__first_prin.xml",
+   "edition": "First Principles of the Reformation, or the Ninety-five Theses and the Three Primary Works of Dr. Martin Luther, translated into English, ed. Henry Wace and C. A. Buchheim (London: John Murray, 1883)",
+   "translator": "R. S. Grignon",
+   "translator_death_year": 1885,
+   "editor": "Henry Wace; C. A. Buchheim",
+   "editor_death_year": 1924,
+   "pub_year": 1883,
+   "orig_pub_year": 1883,
+   "death_year": 1924,
+   "author_death_year": 1546,
+   "license": "pd-ccel-verified",
+   "category_lane": "reformer",
+   "rights_basis": "author-death",
+   "rights": {
+    "basis": "author-death",
+    "evidence": "tr. R. S. (Robert Scarlett) Grignon 1822-1885 (LoC no2019157047); eds Henry Wace d. 1924 (Wikidata Q5729746), C. A. Buchheim d. 1900 (Q16944029); London: John Murray, 1883 (title page)"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#luther-first-principles",
+   "work_id": "luther-babylonish-captivity-wace-1883",
+   "id": "luther-babylonish-captivity-wace-1883",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "rights_review": "tools/restore-classics/rights_evidence.json#luther-first-principles",
+   "bytes": 860380,
+   "sha256": "42c31b26d9532022475bcbc4489b20570aaad9725317fe8d620fc115bc74b1ae"
+  },
+  {
+   "resource_id": "book:lawrence-practice-revell-1895",
+   "title": "The Practice of the Presence of God, the Best Rule of a Holy Life",
+   "author": "Brother Lawrence (Nicholas Herman)",
+   "author_short": "Brother Lawrence",
+   "age_id": "reformation",
+   "stream_id": "catholic",
+   "streams": [
+    "catholic"
+   ],
+   "century": 17,
+   "date_start": 1692,
+   "date_end": 1895,
+   "format": "gutenberg",
+   "url": "https://aleph.pglaf.org/cache/epub/13871/pg13871.txt",
+   "local_file": "pg/pg13871.txt",
+   "edition": "Brother Lawrence: The Practice of the Presence of God the Best Rule of a Holy Life, being Conversations and Letters of Nicholas Herman of Lorraine, translated from the French (New York: Fleming H. Revell, 1895); Project Gutenberg #13871",
+   "translator": null,
+   "translator_death_year": null,
+   "anonymous_translator": true,
+   "pub_year": 1895,
+   "orig_pub_year": 1895,
+   "death_year": null,
+   "author_death_year": 1691,
+   "license": "pd-gutenberg",
+   "category_lane": "devotional",
+   "parser_config": {
+    "start_regex": "^PREFACE\\.\\s*$"
+   },
+   "front_matter_reviewed": {
+    "years": [
+     2004,
+     2024
+    ],
+    "why": "Project Gutenberg's etext release and update dates in its header, not a printing"
+   },
+   "rights_basis": "anonymous-70-from-publication",
+   "rights": {
+    "basis": "anonymous-70-from-publication",
+    "evidence": "published anonymously ('Translated from the French'), New York: Fleming H. Revell, 1895 (title page, IA brotherlawrencep00lawr); identity search logged in tools/restore-classics/rights_evidence.json"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#lawrence-practice",
+   "work_id": "lawrence-practice-revell-1895",
+   "id": "lawrence-practice-revell-1895",
+   "language": "en",
+   "is_original": false,
+   "editor": null,
+   "editor_death_year": null,
+   "rights_review": "tools/restore-classics/rights_evidence.json#lawrence-practice",
+   "bytes": 80593,
+   "sha256": "1f4df307f62f2be596e4be48afce14067cea1a1f54c957639087386b180716e9"
+  },
+  {
+   "resource_id": "book:teresa-interior-castle-dalton-1852",
+   "title": "The Interior Castle; or, The Mansions (with some of her letters)",
+   "date_start": 1577,
+   "date_end": 1852,
+   "url": "https://archive.org/download/interiorcastleor00tere_0/interiorcastleor00tere_0_djvu.txt",
+   "local_file": "ia/interiorcastleor00tere_0_djvu.txt",
+   "edition": "The Interior Castle; or, The Mansions, written by Saint Teresa (including some of her most interesting letters), translated from the Spanish by the Rev. John Dalton (London: T. Jones, 1852)",
+   "presumed_dead_printing": {
+    "printing": "https://archive.org/details/interiorcastleor00tere_0",
+    "year": 1852
+   },
+   "rights": {
+    "basis": "presumed-dead-printed-<=1870",
+    "evidence": "printing interiorcastleor00tere_0 (IA), London: T. Jones, 1852 (year on its title page); tr. Rev. John Dalton"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#teresa-interior-castle",
+   "parser_config": {
+    "start_offset": 37000,
+    "start_regex": "^THE FIRST MANSIONS?",
+    "running_header_patterns": [
+     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
+     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
+     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
+     "^\\S{0,4}\\s*t\\w{1,2}e?[- ]+interior\\s+castle\\s*;?\\s*\\S{0,4}$",
+     "^or,?\\s+mansions\\W*\\S{0,4}$",
+     "^(PREFACE|LETTERS)\\W*\\S{0,6}$"
+    ],
+    "heading_regex": "^(THE\\s+\\S+\\s+MANSIONS?|CHAP\\w*\\b|LETTERS\\.?$|NO\\.|PREFACE)",
+    "drop_unmatched_caps": true,
+    "merge_short_below": 160
+   },
+   "author": "Teresa of Ávila",
+   "author_short": "Teresa",
+   "age_id": "reformation",
+   "stream_id": "catholic",
+   "streams": [
+    "catholic"
+   ],
+   "century": 16,
+   "format": "ia_ocr",
+   "translator": "John Dalton",
+   "translator_death_year": null,
+   "pub_year": 1852,
+   "orig_pub_year": 1852,
+   "death_year": 1582,
+   "author_death_year": 1582,
+   "license": "pd-archive",
+   "category_lane": "devotional",
+   "rights_basis": "presumed-dead-printed-<=1870",
+   "work_id": "teresa-interior-castle-dalton-1852",
+   "id": "teresa-interior-castle-dalton-1852",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "editor": null,
+   "editor_death_year": null,
+   "rights_review": "tools/restore-classics/rights_evidence.json#teresa-interior-castle",
+   "bytes": 555594,
+   "sha256": "70fe8bed1260b32695ccfa1e424e721cd38abe9ddd9a2d2a5bbb4e787fd798a8"
+  },
+  {
+   "resource_id": "book:teresa-way-of-perfection-dalton-1852",
+   "title": "The Way of Perfection, and Conceptions of Divine Love",
+   "date_start": 1566,
+   "date_end": 1852,
+   "url": "https://archive.org/download/wayperfectionan00teregoog/wayperfectionan00teregoog_djvu.txt",
+   "local_file": "ia/wayperfectionan00teregoog_djvu.txt",
+   "edition": "The Way of Perfection, and Conceptions of Divine Love, by Saint Teresa, translated from the Spanish by the Rev. John Dalton (London: T. Jones, 1852)",
+   "presumed_dead_printing": {
+    "printing": "https://archive.org/details/wayperfectionan00teregoog",
+    "year": 1852
+   },
+   "rights": {
+    "basis": "presumed-dead-printed-<=1870",
+    "evidence": "printing wayperfectionan00teregoog (IA), London, 1852 (year on its title page); tr. Rev. John Dalton"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#teresa-way-of-perfection",
+   "parser_config": {
+    "start_offset": 25700,
+    "start_regex": "^CHAPTER\\s+I\\.",
+    "running_header_patterns": [
+     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
+     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
+     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
+     "^\\S{0,4}\\s*the\\s+way\\s+of\\s+perfection\\W*\\S{0,4}$",
+     "^\\S{0,4}\\s*conceptions\\s+of\\s+divine\\s+love\\W+\\S+$"
+    ],
+    "heading_regex": "^(CHA\\w{2,5}\\s+[IVXL]|CHAP\\w*\\b|CONCEPTIONS OF DIVINE LOVE\\.?$)",
+    "drop_unmatched_caps": true,
+    "merge_short_below": 160
+   },
+   "author": "Teresa of Ávila",
+   "author_short": "Teresa",
+   "age_id": "reformation",
+   "stream_id": "catholic",
+   "streams": [
+    "catholic"
+   ],
+   "century": 16,
+   "format": "ia_ocr",
+   "translator": "John Dalton",
+   "translator_death_year": null,
+   "pub_year": 1852,
+   "orig_pub_year": 1852,
+   "death_year": 1582,
+   "author_death_year": 1582,
+   "license": "pd-archive",
+   "category_lane": "devotional",
+   "rights_basis": "presumed-dead-printed-<=1870",
+   "work_id": "teresa-way-of-perfection-dalton-1852",
+   "id": "teresa-way-of-perfection-dalton-1852",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "editor": null,
+   "editor_death_year": null,
+   "rights_review": "tools/restore-classics/rights_evidence.json#teresa-way-of-perfection",
+   "bytes": 575405,
+   "sha256": "fb3582bd3ce3f0c73cd01c6f2a8fdcfc64cafc8a9509809d80ad354d370cabb7"
+  },
+  {
+   "resource_id": "book:martyrs-mirror-rupp-1837",
+   "title": "The Bloody Theatre, or Martyrs' Mirror of the Defenceless Christians",
+   "author": "Thieleman J. van Braght",
+   "author_short": "van Braght",
+   "age_id": "reformation",
+   "stream_id": "anabaptist",
+   "streams": [
+    "anabaptist"
+   ],
+   "century": 17,
+   "date_start": 1660,
+   "date_end": 1837,
+   "format": "ia_ocr",
+   "url": "https://archive.org/download/TheBloodyTheater/TheBloodyTheater_djvu.txt",
+   "local_file": "ia/TheBloodyTheater_djvu.txt",
+   "edition": "The Bloody Theatre, or Martyrs' Mirror of the Defenceless Christians, translated by I. Daniel Rupp (Lampeter Square, Lancaster County, Pa.: David Miller, 1837)",
+   "translator": "I. Daniel Rupp",
+   "translator_death_year": 1878,
+   "pub_year": 1837,
+   "orig_pub_year": 1837,
+   "death_year": 1878,
+   "author_death_year": 1664,
+   "license": "pd-archive",
+   "category_lane": "history",
+   "rights_basis": "author-death",
+   "rights": {
+    "basis": "author-death",
+    "evidence": "tr. I. Daniel Rupp d. 1878 (Wikidata Q1364544); Lampeter Square, Pa.: David Miller, 1837 (title page, IA TheBloodyTheater)"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#martyrs-mirror",
+   "parser_config": {
+    "start_offset": 3000,
+    "start_regex": "^PREFACE\\.",
+    "end_regex": "^INDEX\\.?\\s*$",
+    "end_min_delta": 5000000,
+    "running_header_patterns": [
+     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
+     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
+     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
+     "^[\\W\\d]{0,12}(t\\w\\w\\s+)?bl\\w{2,3}y\\s+th\\s?e\\s?a\\s?t\\s?\\w{1,3}\\W*\\S{0,4}$",
+     "^[\\W\\d]{0,8}(o[hr]|so)?\\W*\\s*mart\\s?yr\\S{0,3}\\s+mirror\\W*\\S{0,4}$",
+     "^[IVXLC]{0,6}\\s*(PREFACE|INTRODUCTION)\\W*\\S{0,6}$"
+    ],
+    "heading_regex": "^\\W{0,3}(AN ACCOUNT|SUMMARY|PART (FIRST|SECOND)|AUTHOR.S PREFACE|PREFACE|INTRODUCTION|ADDRESS TO|TO THE (YOUNG|READER)|OF THE (NAME|TRUE CHURCH|MARTYRS)|OF HOLY|REASONS WHY|REMARKS UPON|CONCLUSION|NOTICE TO|EXTRACT FROM|DEAR FRIENDS|(DURING|IN) THE \\w+ CENTURY|CENTURY\\.?$|[IVXL]+\\.\\s+(OF|LETTER)\\b)",
+    "drop_unmatched_caps": true,
+    "merge_short_below": 200,
+    "strip_regex": [
+     "\\S*[Dd]\\S?[gq]\\S?ti[sz]\\S*(?:\\s+(?:by|ty|toy|6y|tiy|b)\\b)?",
+     "\\S*G[oO0]{2}[gq^(]\\S*",
+     "\\S*[LC]\\S?[xX)]?[oO0]{1,2}Q\\S*",
+     "\\S*[oO0]{2}[Qq]\\S*(?:\\s+1C\\b)?",
+     "(?i)\\bdigiti\\w*\\W{0,2}\\s*\\??(?:by|6y|tiy|b)\\S{0,9}(?:\\s+(?=\\S*[GQ(^])\\S{1,9})?",
+     "[\\'^]?\\b[DO]i\\S{0,9}\\s*b\\S{0,3}\\s+(?=\\S{0,2}[LCG])",
+     "\\S{0,2}\\b(?:[LC]\\S?[oO0]{2}[qQgG]\\S{0,3}|Goo?gle)\\S{0,2}(?:\\s*[-—–]+)?"
+    ]
+   },
+   "work_id": "martyrs-mirror-rupp-1837",
+   "id": "martyrs-mirror-rupp-1837",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "editor": null,
+   "editor_death_year": null,
+   "rights_review": "tools/restore-classics/rights_evidence.json#martyrs-mirror",
+   "bytes": 6979105,
+   "sha256": "3596ee564050717284a24f4570a001a0bd2b2ef311743f578646f8ff1fdbd313"
+  },
+  {
+   "resource_id": "book:second-helvetic-confession-schaff-1882",
+   "title": "The Second Helvetic Confession (English version)",
+   "author": "Heinrich Bullinger",
+   "author_short": "Bullinger",
+   "age_id": "reformation",
+   "stream_id": "reformed",
+   "streams": [
+    "reformed"
+   ],
+   "century": 16,
+   "date_start": 1566,
+   "date_end": 1882,
+   "format": "thml",
+   "url": "https://ccel.org/ccel/schaff/creeds3.xml",
+   "local_file": "ccel/schaff__creeds3.xml",
+   "edition": "Philip Schaff, The Creeds of Christendom, vol. III, Appendix: English version of the Second Helvetic Confession (3rd ed., New York: Harper & Brothers, 1882; CCEL transcribes a later printing of the same text)",
+   "translator": null,
+   "translator_death_year": null,
+   "editor": "Philip Schaff",
+   "editor_death_year": 1893,
+   "pub_year": 1882,
+   "orig_pub_year": 1882,
+   "death_year": 1893,
+   "author_death_year": 1575,
+   "license": "pd-ccel-verified",
+   "category_lane": "confession",
+   "rights_basis": "author-death",
+   "rights": {
+    "basis": "author-death",
+    "evidence": "English version added by the editor Philip Schaff (d. 1893, Wikidata Q115922) to Creeds of Christendom III, 3rd ed. 1882 (IA bibliothecasymbo03scha); no other contributor named; parts from the anonymous Harmony of Confessions, Cambridge 1586"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#second-helvetic-confession",
+   "front_matter_reviewed": {
+    "years": [
+     1977,
+     1905,
+     1919
+    ],
+    "why": "CCEL transcribes Baker's 1977 photographic reprint (copyright 1905, 1919 by David S. Schaff, d. 1941) of the 4th edition; the shipped appendix is the 1882 text (rights_evidence.json)"
+   },
+   "parser_config": {
+    "div_ids": [
+     "v.ix"
+    ]
+   },
+   "work_id": "second-helvetic-confession-schaff-1882",
+   "id": "second-helvetic-confession-schaff-1882",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "rights_review": "tools/restore-classics/rights_evidence.json#second-helvetic-confession",
+   "bytes": 6107301,
+   "sha256": "756adf1ddd466d237221c76b99d25d55cab7e83d08914f28a289c3b90dccddf3"
+  },
+  {
+   "resource_id": "book:procopius-buildings-stewart-1888",
+   "title": "Of the Buildings of Justinian",
+   "author": "Procopius of Caesarea",
+   "author_short": "Procopius",
+   "age_id": "post-nicaea",
+   "stream_id": "eastern-orthodox",
+   "streams": [
+    "eastern-orthodox"
+   ],
+   "century": 6,
+   "date_start": 560,
+   "date_end": 1888,
+   "format": "ia_ocr",
+   "url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.txt",
+   "local_file": "ia/cu31924028534224_djvu.txt",
+   "edition": "Of the Buildings of Justinian, by Procopius (circ. 560 A.D.), translated by Aubrey Stewart, annotated by C. W. Wilson and Hayter Lewis (London: Palestine Pilgrims' Text Society, 1888)",
+   "translator": "Aubrey Stewart",
+   "translator_death_year": 1918,
+   "editor": "C. W. Wilson; T. Hayter Lewis",
+   "editor_death_year": 1905,
+   "pub_year": 1888,
+   "orig_pub_year": 1888,
+   "death_year": 1918,
+   "author_death_year": 565,
+   "license": "pd-archive",
+   "category_lane": "history",
+   "rights_basis": "author-death",
+   "rights": {
+    "basis": "author-death",
+    "evidence": "tr. Aubrey Stewart d. 1918 (Wikidata Q16943907); annotated by C. W. Wilson d. 1905 (Q612080) and T. Hayter Lewis (Q56678172, d. 1890s); London: PPTS, 1888 (title page, IA cu31924028534224)"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#procopius-buildings",
+   "front_matter_reviewed": {
+    "not_names": [
+     "him as his architect"
+    ],
+    "why": "the preface's 'employed him as his architect' (of Anthemius) is not an editor credit"
+   },
+   "parser_config": {
+    "start_regex": "^PREFACE\\s*$",
+    "end_regex": "^INDEX\\.?\\s*$",
+    "end_min_delta": 300000,
+    "running_header_patterns": [
+     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
+     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
+     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
+     "procop\\w+\\s+of\\s+c\\S{1,4}\\s?s?\\s?are\\s?a\\W*$",
+     "^(PREFACE|APPENDIX)\\.?\\s*\\d*$",
+     "^OF THE BUILDINGS OF JUSTINIAN\\.?$"
+    ],
+    "heading_regex": "^(BOOK\\s+[IVXL1]+|INTRODUCTION|PREFACE|APPENDIX\\s+[IVX1]+|LIST OF PLATES)\\b",
+    "drop_unmatched_caps": true,
+    "merge_short_below": 160
+   },
+   "work_id": "procopius-buildings-stewart-1888",
+   "id": "procopius-buildings-stewart-1888",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "rights_review": "tools/restore-classics/rights_evidence.json#procopius-buildings",
+   "bytes": 337981,
+   "sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
+  },
+  {
+   "resource_id": "book:bernard-song-of-songs-eales-1895",
+   "title": "Cantica Canticorum: Eighty-six Sermons on the Song of Solomon",
+   "author": "Bernard of Clairvaux",
+   "author_short": "Bernard",
+   "age_id": "dark-ages",
+   "stream_id": "catholic",
+   "streams": [
+    "catholic"
+   ],
+   "century": 12,
+   "date_start": 1135,
+   "date_end": 1895,
+   "format": "ia_ocr",
+   "url": "https://archive.org/download/canticacanticoru0000sain/canticacanticoru0000sain_djvu.txt",
+   "local_file": "ia/canticacanticoru0000sain_djvu.txt",
+   "edition": "Cantica Canticorum: Eighty-six Sermons on the Song of Solomon, by St. Bernard, translated and edited with notes by Samuel J. Eales (London: Elliot Stock, 1895)",
+   "translator": "Samuel J. Eales",
+   "translator_death_year": 1896,
+   "pub_year": 1895,
+   "orig_pub_year": 1895,
+   "death_year": 1896,
+   "author_death_year": 1153,
+   "license": "pd-archive",
+   "category_lane": "devotional",
+   "rights_basis": "author-death",
+   "rights": {
+    "basis": "author-death",
+    "evidence": "tr. Samuel J. Eales d. 1896 (LoC no95035001); London: Elliot Stock, 1895 (title page, IA canticacanticoru0000sain)"
+   },
+   "rights_evidence": "tools/restore-classics/rights_evidence.json#bernard-song-of-songs",
+   "front_matter_reviewed": {
+    "not_names": [
+     "some person unknown",
+     "St. Jerome"
+    ],
+    "why": "the introductory essay says the Targum was translated by some person unknown and quotes the Vulgate translated by St. Jerome: neither is a contributor to this edition"
+   },
+   "parser_config": {
+    "start_offset": 70000,
+    "start_regex": "SERMON\\s+I\\.",
+    "end_regex": "^INDEX\\b",
+    "end_min_delta": 1500000,
+    "running_header_patterns": [
+     "^CANTICA\\s+CANTICORUM",
+     "^\\S{0,4}\\s*sermons\\s+on\\s+the\\s+song\\s+of\\s+songs\\W*\\S{0,4}$",
+     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
+     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
+     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$"
+    ],
+    "heading_regex": "^\\W{0,3}SERMON\\s+[IVXLC]",
+    "drop_unmatched_caps": true,
+    "merge_short_below": 120
+   },
+   "work_id": "bernard-song-of-songs-eales-1895",
+   "id": "bernard-song-of-songs-eales-1895",
+   "language": "en",
+   "is_original": false,
+   "anonymous_translator": false,
+   "editor": null,
+   "editor_death_year": null,
+   "rights_review": "tools/restore-classics/rights_evidence.json#bernard-song-of-songs",
+   "bytes": 1773413,
+   "sha256": "2680f614132ac56888769e9b28f3bef35485348108807603b3e1e3427cf9bb70"
+  }
+ ],
+ "held_back": [
+  {
+   "work": "Jordanes, Getica",
+   "reasons": [
+    "no English translation older than Mierow (1915; d. 1961)"
+   ]
+  }
+ ]
+}

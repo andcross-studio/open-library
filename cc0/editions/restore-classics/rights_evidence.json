@@ -1,0 +1,258 @@
+{
+ "format": "andcross-restore-classics-evidence/1",
+ "license": "CC0-1.0",
+ "checked": "2026-12-04",
+ "withdrawn": "app-pack:book.* / app-pack:medieval.* / app-pack:history.procopius packs built from local:* waves, withdrawn 2026-12-04 (pack-sweep classification: UNPROVEN). Each work returns under a new resource id, version 1, change_type add, prev null.",
+ "works": {
+  "luther-first-principles": {
+   "resources": [
+    "book:luther-ninety-five-theses-wace-1883",
+    "book:luther-christian-liberty-wace-1883",
+    "book:luther-babylonish-captivity-wace-1883"
+   ],
+   "replaces": [
+    "app-pack:book.luther-95-theses",
+    "app-pack:book.luther-freedom-of-a-christian",
+    "app-pack:book.luther-babylonian-captivity"
+   ],
+   "edition": "First Principles of the Reformation (London: John Murray, 1883)",
+   "title_page": "FIRST PRINCIPLES OF THE REFORMATION ... TRANSLATED INTO ENGLISH EDITED WITH THEOLOGICAL AND HISTORICAL INTRODUCTIONS BY HENRY WACE D.D. ... AND C. A. BUCHHEIM PH.D. ... LONDON JOHN MURRAY. ALBEMARLE STREET 1883",
+   "translator_statement": "Advertisement: 'The Theses, and the two Treatises, \"On Christian Liberty,\" and \"On the Babylonish Captivity of the Church,\" have been translated from the original Latin Text ... by the Rev. R. S. Grignon' (the Address to the Nobility, by Buchheim, is not part of these resources)",
+   "source": {
+    "url": "https://ccel.org/ccel/luther/first_prin.xml",
+    "sha256": "42c31b26d9532022475bcbc4489b20570aaad9725317fe8d620fc115bc74b1ae"
+   },
+   "contributors": [
+    {
+     "role": "translator",
+     "name": "Robert Scarlett Grignon",
+     "death": 1885,
+     "evidence": "LoC http://id.loc.gov/authorities/names/no2019157047 (citation note: 1822-1885, English clergyman)"
+    },
+    {
+     "role": "editor",
+     "name": "Henry Wace",
+     "death": 1924,
+     "evidence": "Wikidata Q5729746 rev 2573332292"
+    },
+    {
+     "role": "editor",
+     "name": "Carl Adolf Buchheim",
+     "death": 1900,
+     "evidence": "Wikidata Q16944029 rev 2570649814"
+    }
+   ],
+   "basis": "author-death",
+   "why_withdrawn_before": "the classification found LoC's heading undated; its citation note gives 1822-1885"
+  },
+  "lawrence-practice": {
+   "resources": [
+    "book:lawrence-practice-revell-1895"
+   ],
+   "replaces": [
+    "app-pack:book.brother-lawrence-practice"
+   ],
+   "edition": "New York: Fleming H. Revell, 1895 (Project Gutenberg #13871 transcribes it)",
+   "source": {
+    "url": "https://aleph.pglaf.org/cache/epub/13871/pg13871.txt",
+    "sha256": "1f4df307f62f2be596e4be48afce14067cea1a1f54c957639087386b180716e9"
+   },
+   "basis": "anonymous-70-from-publication",
+   "ruling": "Content lead 2026-12-04 01:45: anonymous translation clears when published <= 1930, > 70 years ago, with a logged identity search",
+   "identity_search": [
+    {
+     "where": "title page of the 1895 first Revell printing",
+     "printing": "https://archive.org/details/brotherlawrencep00lawr",
+     "text_sha256": "f577d383ce2d4a3c093e47e33a5655de62ee04158ea6e5bfd66836dde3e52a67",
+     "found": "'Brother Lawrence. The Practice of the Presence of God the best rule of a Holy Life. Being Conversations and Letters of Nicholas Herman of Lorraine (Brother Lawrence). Translated from the French. New York Chicago Toronto Fleming H. Revell Company ... Copyright, 1895': no translator named"
+    },
+    {
+     "where": "title page of a later Revell printing",
+     "printing": "https://archive.org/details/practiceofpresen00lawriala",
+     "text_sha256": "167ae4863fd880911b638b96b6a43052ed63f243493e45832a6382b9546d49bd",
+     "found": "'Introduction by Hannah Whitall Smith ... Copyright, 1895 ... Translated from the French': the introduction's author is named, the translator is not (the introduction is not in our text)"
+    },
+    {
+     "where": "Project Gutenberg #13871 front matter and preface",
+     "found": "'Translated from the French'; the unsigned preface names no translator"
+    },
+    {
+     "where": "Internet Archive catalogue (title/subject 'Brother Lawrence', 'Nicholas Herman', 'Practice of the Presence of God', 1600-1894)",
+     "found": "no dated English printing before 1895 (an IA item dated 1865 is a community upload with no imprint, not evidence)"
+    },
+    {
+     "where": "Library of Congress / catalogue records of the Revell edition (IA metadata: creators 'Lawrence, of the Resurrection, Brother, 1611-1691', 'Beaufort, Joseph de')",
+     "found": "Beaufort is the 17th-c. French compiler; no translator heading"
+    },
+    {
+     "where": "CCEL lawrence/practice ThML head",
+     "found": "no translator; transcribes an undated Epworth Press 'Authentic Edition' of the same translation"
+    }
+   ],
+   "result": "anonymous: no translator identified on the original printing or in any catalogue"
+  },
+  "teresa-interior-castle": {
+   "resources": [
+    "book:teresa-interior-castle-dalton-1852"
+   ],
+   "replaces": [
+    "app-pack:book.teresa-interior-castle"
+   ],
+   "printing": {
+    "url": "https://archive.org/details/interiorcastleor00tere_0",
+    "text_sha256": "70fe8bed1260b32695ccfa1e424e721cd38abe9ddd9a2d2a5bbb4e787fd798a8",
+    "year": 1852,
+    "title_page": "THE INTERIOR CASTLE; OR, THE MANSIONS. Written by Saint Teresa (INCLUDING SOME OF HER MOST INTERESTING LETTERS), AND TRANSLATED FROM THE SPANISH BY THE REV. JOHN DALTON. LONDON: T. JONES, 63, PATERNOSTER ROW. 1852."
+   },
+   "basis": "presumed-dead-printed-<=1870",
+   "contributors": [
+    {
+     "role": "translator",
+     "name": "Rev. John Dalton",
+     "death": null,
+     "evidence": "identified on the title page; no death year needed under this basis and no identification with a death after 1955"
+    }
+   ]
+  },
+  "teresa-way-of-perfection": {
+   "resources": [
+    "book:teresa-way-of-perfection-dalton-1852"
+   ],
+   "replaces": [
+    "app-pack:book.teresa-way-of-perfection"
+   ],
+   "printing": {
+    "url": "https://archive.org/details/wayperfectionan00teregoog",
+    "text_sha256": "fb3582bd3ce3f0c73cd01c6f2a8fdcfc64cafc8a9509809d80ad354d370cabb7",
+    "year": 1852,
+    "title_page": "The Way of Perfection, and Conceptions of Divine Love ... translated from the Spanish by the Rev. John Dalton (IA catalogue date 1852; dedication signed John Dalton)"
+   },
+   "basis": "presumed-dead-printed-<=1870"
+  },
+  "martyrs-mirror": {
+   "resources": [
+    "book:martyrs-mirror-rupp-1837"
+   ],
+   "replaces": [
+    "app-pack:book.martyrs-mirror"
+   ],
+   "printing": {
+    "url": "https://archive.org/details/TheBloodyTheater",
+    "text_sha256": "3596ee564050717284a24f4570a001a0bd2b2ef311743f578646f8ff1fdbd313",
+    "year": 1837,
+    "title_page": "... BY THIELEM J. VON BRAGHT ... carefully revised ... BY I. DANIEL RUPP ... PUBLISHED BY DAVID MILLER, NEAR LAMPETER SQUARE, LANCASTER COUNTY, PA. 1837. Entered, according to an act of Congress, in the year 1836, by David Miller"
+   },
+   "contributors": [
+    {
+     "role": "translator",
+     "name": "Israel Daniel Rupp",
+     "death": 1878,
+     "evidence": "Wikidata Q1364544 rev 2515296861"
+    }
+   ],
+   "basis": "author-death",
+   "also": "printed <= 1870 (1837)"
+  },
+  "second-helvetic-confession": {
+   "resources": [
+    "book:second-helvetic-confession-schaff-1882"
+   ],
+   "replaces": [
+    "app-pack:book.second-helvetic-confession"
+   ],
+   "source": {
+    "url": "https://ccel.org/ccel/schaff/creeds3.xml",
+    "sha256": "756adf1ddd466d237221c76b99d25d55cab7e83d08914f28a289c3b90dccddf3",
+    "note": "CCEL transcribes Baker's 1977 photographic reprint of the 4th edition (copyright 1905, 1919 by David S. Schaff); only the appendix v.ix ships"
+   },
+   "first_printing": {
+    "url": "https://archive.org/details/bibliothecasymbo03scha",
+    "text_sha256": "17c641c95524b4f68706120a6db1eac14988b2c03b513f9bb13e396b263003bc",
+    "year": 1882,
+    "same_text_share": 0.8,
+    "note": "20 sampled seven-word passages of our appendix; 16 found in the 1882 OCR (misses are OCR noise); the 1878 printing (creedsofchristen187803scha) has none, as the editor's note says the version was added in the third edition"
+   },
+   "editor_note": "[In view of the full summary of this important Confession in Vol. I. 396-420, a translation was omitted in the previous editions of Vol. III. But as the volumes are now sold separately, it is herewith added in the third edition. Several chapters are taken, with slight changes, from the old English translation in The Harmony of Reformed Confessions, Cambridge, 1586; 2d ed. London, 1643; and again, ibid. 1842. ...]",
+   "contributors": [
+    {
+     "role": "editor (adds the version)",
+     "name": "Philip Schaff",
+     "death": 1893,
+     "evidence": "Wikidata Q115922 rev 2568987249"
+    },
+    {
+     "role": "reviser of the 1905/1919 editions CCEL reprints",
+     "name": "David S. Schaff",
+     "death": 1941,
+     "evidence": "Wikidata Q5239542 rev 2565879631"
+    },
+    {
+     "role": "1586 translation drawn on",
+     "name": null,
+     "evidence": "anonymous, printed 1586/1643/1842 (<= 1870)"
+    }
+   ],
+   "basis": "author-death",
+   "identity_search": "title page, the editor's note, the prefaces of vol. I (CCEL schaff/creeds1) and vol. III: no contributor other than the Schaffs is named (vol. I's preface thanks S. M. Jackson, d. 1912, for vol. I's revision only)"
+  },
+  "procopius-buildings": {
+   "resources": [
+    "book:procopius-buildings-stewart-1888"
+   ],
+   "replaces": [
+    "app-pack:history.procopius (Dewing, d. 1956: Wars, not Buildings)"
+   ],
+   "printing": {
+    "url": "https://archive.org/details/cu31924028534224",
+    "text_sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9",
+    "year": 1888,
+    "title_page": "Palestine Pilgrims' Text Society. OF THE BUILDINGS OF JUSTINIAN. BY PROCOPIUS (CIRC. 560 A.D.). Translated by AUBREY STEWART, M.A., LATE FELLOW OF TRINITY COLLEGE, CAMBRIDGE, AND ANNOTATED BY COL. SIR C. W. WILSON ... AND PROF. HAYTER LEWIS, F.S.A. LONDON: 1, ADAM STREET, ADELPHI. 1888."
+   },
+   "contributors": [
+    {
+     "role": "translator",
+     "name": "Aubrey Stewart",
+     "death": 1918,
+     "evidence": "Wikidata Q16943907 rev 2566353221"
+    },
+    {
+     "role": "annotator",
+     "name": "Charles William Wilson",
+     "death": 1905,
+     "evidence": "Wikidata Q612080 rev 2572602259"
+    },
+    {
+     "role": "annotator",
+     "name": "Thomas Hayter Lewis",
+     "death": 1894,
+     "evidence": "Wikidata Q56678172 rev 2568531991"
+    }
+   ],
+   "basis": "author-death"
+  },
+  "bernard-song-of-songs": {
+   "resources": [
+    "book:bernard-song-of-songs-eales-1895"
+   ],
+   "replaces": [
+    "app-pack:medieval.bernard-song-of-songs"
+   ],
+   "printing": {
+    "url": "https://archive.org/details/canticacanticoru0000sain",
+    "text_sha256": "2680f614132ac56888769e9b28f3bef35485348108807603b3e1e3427cf9bb70",
+    "year": 1895,
+    "title_page": "CANTICA CANTICORUM: Eighty-six Sermons on the SONG OF SOLOMON. BY ST. BERNARD, ABBOT OF CLAIRVAUX ... TRANSLATED AND EDITED, WITH NOTES, BY [S. J. EALES], M.A., D.C.L., Vicar of Stalisfield, Kent ... LONDON: ELLIOT STOCK, 62, PATERNOSTER ROW, E.C. 1895."
+   },
+   "contributors": [
+    {
+     "role": "translator",
+     "name": "Samuel John Eales",
+     "death": 1896,
+     "evidence": "LoC http://id.loc.gov/authorities/names/no95035001 (deathDate 1896; 'd. Sept. 1896, Faversham')"
+    }
+   ],
+   "basis": "author-death",
+   "why_withdrawn_before": "the classification read LoC's heading as undated; the record's deathDate is 1896"
+  }
+ }
+}
