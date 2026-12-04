@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-isidore-etymologiae-lindsay-1911-v2-r20261204T233402Z",
+   "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus II (Books XI–XX) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isidore-etymologiae-lindsay-1911-v2-r20261204T233402Z",
+   "assets": {
+    "ocr-manifest.json": "822a1ed65d9ce46548d4c33369742d3099f47e2fc3d74c2c41b87d070d55de9b",
+    "open-library-raw-ocr-isidore-etymologiae-lindsay-1911-v2-r20261204T233402Z-reference-cc0-pd.tar.gz": "c0e8c9c4ccbd0b3c743571e63ef2a267e520aed7befbec9274f6cdabf6c8d870",
+    "release-manifest.json": "47004a1cede6351e099a59297a44b338c31e5b28a5708788ef98fa69048c4fcf"
+   },
+   "works": [
+    {
+     "work": "isidore-etymologiae-lindsay-1911-v2",
+     "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus II (Books XI–XX)",
+     "author": "Isidore of Seville",
+     "edition": "W. M. Lindsay, Oxford Classical Texts (Oxford: Clarendon Press, 1911)",
+     "language": "la",
+     "source_url": "https://archive.org/details/isidorihispalensisetymololindsay2",
+     "scan": {
+      "url": "https://archive.org/download/isidorihispalensisetymololindsay2/isidorihispalensisetymololindsay2.pdf",
+      "details_url": "https://archive.org/details/isidorihispalensisetymololindsay2",
+      "bytes": 11277807,
+      "sha1_ia": "08f09b90a39a4a5a626a6e82074d5b05280aaf54"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "4b5f39a73132c186424b2a5aa0efd56315f259f7cfdc8d4f3c989f0a76a14d22",
+     "pdf_pages": 480,
+     "pages_with_detected_lines": 479
+    }
+   ]
   }
  ]
 }
