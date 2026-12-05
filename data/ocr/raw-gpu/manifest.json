@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-photius-pg102-r20261205T012406Z",
+   "title": "Photii Constantinopolitani Opera Omnia, Tomus II (Mystagogia & Epistulae) — Patrologia Graeca, Vol. 102 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-photius-pg102-r20261205T012406Z",
+   "assets": {
+    "ocr-manifest.json": "a9a3416120d9813d0a199bd4a863ab3fd454a3d68f1ba0a817c9f3c724c1abad",
+    "open-library-raw-ocr-photius-pg102-r20261205T012406Z-reference-cc0-pd.tar.gz": "cdccd5385e63ee7dbda91ace5b2b515f3dbef0dec002a0815c34154e010ccfc2",
+    "release-manifest.json": "e621cb988225b3c94f60172bb34ec6a89eac609ab25892297544557234d10cf3"
+   },
+   "works": [
+    {
+     "work": "photius-pg102",
+     "title": "Photii Constantinopolitani Opera Omnia, Tomus II (Mystagogia & Epistulae) — Patrologia Graeca, Vol. 102",
+     "author": "Photius of Constantinople",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 102 (Paris, 1860)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20102.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 73171578,
+      "sha1_ia": "748aac18b0349d9a61c21ea57ee633a8f7fa0804"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "3e82669f8386c2f5b4e396edab3e4997c3735007a4648fd531e25b8356ae628f",
+     "pdf_pages": 542,
+     "pages_with_detected_lines": 541
+    }
+   ]
   }
  ]
 }
