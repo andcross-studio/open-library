@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bernard-pl184-r20261205T071728Z",
+   "title": "S. Bernardi Opera Omnia, Tomus III (Patrologia Latina, Vol. 184) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl184-r20261205T071728Z",
+   "assets": {
+    "ocr-manifest.json": "02e259070611ceb98d0630212f0de71d47ba0496480d91d2beb0971ea33e3155",
+    "open-library-raw-ocr-bernard-pl184-r20261205T071728Z-reference-cc0-pd.tar.gz": "4bc1e4415399fd6744ea802c3585c97c3e47f79901779032a6250234a4ee913c",
+    "release-manifest.json": "90abf2636510933a032e10e7485c8cc3a925e823f8dd3d4ab2553179bf9ca773"
+   },
+   "works": [
+    {
+     "work": "bernard-pl184",
+     "title": "S. Bernardi Opera Omnia, Tomus III (Patrologia Latina, Vol. 184)",
+     "author": "Bernard of Clairvaux",
+     "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 184 (Paris, 1854)",
+     "language": "la",
+     "source_url": "https://archive.org/details/patrologiaecursu184mign",
+     "scan": {
+      "url": "https://archive.org/download/patrologiaecursu184mign/patrologiaecursu184mign.pdf",
+      "details_url": "https://archive.org/details/patrologiaecursu184mign",
+      "bytes": 92365646,
+      "sha1_ia": "289c53995919066de66ab69c061a80776f20d239"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "11384f957f6aa575c514d9d539f7fdd3a0620e945b542b2fb9e2180e097b1e49",
+     "pdf_pages": 680,
+     "pages_with_detected_lines": 674
+    }
+   ]
   }
  ]
 }
