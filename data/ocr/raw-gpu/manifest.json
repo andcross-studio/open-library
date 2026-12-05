@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-scg-marietti-1905-r20261205T123819Z",
+   "title": "Summa Contra Gentiles seu De Veritate Catholicae Fidei (Turin 1905 Manual Edition) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-scg-marietti-1905-r20261205T123819Z",
+   "assets": {
+    "ocr-manifest.json": "7ee173fa7cd34990ed594f0ad447b0edd808ba1f5414f6d4f542559919653a05",
+    "open-library-raw-ocr-aquinas-scg-marietti-1905-r20261205T123819Z-reference-cc0-pd.tar.gz": "bb97cfcbc76bc56c619658c7dd23412d8ab8bb1f3430d3adb7b0111b301c99b3",
+    "release-manifest.json": "2820ab2d61230c25cae602ee347c042ca33cc24035dd432fd8798c44a7d89a43"
+   },
+   "works": [
+    {
+     "work": "aquinas-scg-marietti-1905",
+     "title": "Summa Contra Gentiles seu De Veritate Catholicae Fidei (Turin 1905 Manual Edition)",
+     "author": "Thomas Aquinas",
+     "edition": "J. F. B. M. de Rubeis apparatus (Turin: Marietti, 1905)",
+     "language": "la",
+     "source_url": "https://archive.org/details/summacontragenti0000thom",
+     "scan": {
+      "url": "https://archive.org/download/summacontragenti0000thom/summacontragenti0000thom.pdf",
+      "details_url": "https://archive.org/details/summacontragenti0000thom",
+      "bytes": 50923811,
+      "sha1_ia": "3449c0a570f403b88ced624f89815dff52ba43b9"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "23470998f55ba59f0156e7fa9af6de5efd432f904a78cd9a2f468f48c58a1caa",
+     "pdf_pages": 590,
+     "pages_with_detected_lines": 585
+    }
+   ]
   }
  ]
 }
