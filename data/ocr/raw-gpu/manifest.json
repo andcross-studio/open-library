@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bernard-pl185-p1-r20261205T070230Z",
+   "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 1 (Patrologia Latina, Vol. 185 Pt. 1) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl185-p1-r20261205T070230Z",
+   "assets": {
+    "ocr-manifest.json": "b6be688b14aae9d63d7e700a2a66c257ef72448ed84131f951500ac8d16750f0",
+    "open-library-raw-ocr-bernard-pl185-p1-r20261205T070230Z-reference-cc0-pd.tar.gz": "990e8b0fbc67b57949d7f328133d21eae51cfe4c93748cee5e144012cd363371",
+    "release-manifest.json": "28e9772c21364430907d8341270a605230d87da0d8e75f87aa178b3fd6717ddf"
+   },
+   "works": [
+    {
+     "work": "bernard-pl185-p1",
+     "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 1 (Patrologia Latina, Vol. 185 Pt. 1)",
+     "author": "Bernard of Clairvaux",
+     "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 185.1 (Paris, 1855)",
+     "language": "la",
+     "source_url": "https://archive.org/details/p1patrologiaecur185mign",
+     "scan": {
+      "url": "https://archive.org/download/p1patrologiaecur185mign/p1patrologiaecur185mign.pdf",
+      "details_url": "https://archive.org/details/p1patrologiaecur185mign",
+      "bytes": 50804014,
+      "sha1_ia": "76993b77c9d869d060a493b68b9c530d13f38c7d"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "5da8921195a320abb781772f2d9f485d2024b7b88d83c6302a976f61d9cd956e",
+     "pdf_pages": 512,
+     "pages_with_detected_lines": 503
+    }
+   ]
   }
  ]
 }
