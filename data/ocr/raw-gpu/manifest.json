@@ -297,6 +297,43 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-hus-de-ecclesia-flacius-1715-r20261205T165044Z",
+   "title": "Historia et Monumenta Ioannis Hus atque Hieronymi Pragensis, Tomus I (incl. Tractatus De Ecclesia) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-hus-de-ecclesia-flacius-1715-r20261205T165044Z",
+   "assets": {
+    "ocr-manifest.json": "d7765bddd98cee4dc10acf87e2afb39e914b86593386c9fe5687d5b79a81e980",
+    "open-library-raw-ocr-hus-de-ecclesia-flacius-1715-r20261205T165044Z-reference-cc0-pd.tar.gz": "0ebc186635e401e1dc0afa41522da388309d12a302ec9e93d0cf4ed767821782",
+    "release-manifest.json": "5c8166eb1070d14a5f83e15a8132787fd0e950436591fb745ed5f6d1e13ca357"
+   },
+   "works": [
+    {
+     "work": "hus-de-ecclesia-flacius-1715",
+     "title": "Historia et Monumenta Ioannis Hus atque Hieronymi Pragensis, Tomus I (incl. Tractatus De Ecclesia)",
+     "author": "Jan Hus",
+     "edition": "Matthias Flacius Illyricus (1558 Nuremberg; 1715 Nuremberg/Frankfurt reprint, Bavarian State Library MDZ)",
+     "language": "la",
+     "source_url": "https://www.digitale-sammlungen.de/en/view/bsb10634931",
+     "scan": {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634931/manifest",
+      "details_url": "https://www.digitale-sammlungen.de/en/view/bsb10634931",
+      "sha256": "a61b752a0eec60c065c73309ad146d421f829658fd1f3235263d37c5112f0593"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "c4d4dc7389a57aec5f609f39abb20f75782de984bceb37bb3fc368f9731aeff8",
+     "pdf_pages": 684,
+     "pages_with_detected_lines": 678
+    }
+   ]
   }
  ]
 }
