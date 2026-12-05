@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v06-r20261205T094623Z",
+   "title": "Summa Theologiae, Prima Secundae (qq. 1–70) — Editio Leonina, Tomus VI — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v06-r20261205T094623Z",
+   "assets": {
+    "ocr-manifest.json": "60c543ea615ebac9434fb88059468948d997fa46a0ebb3c4ba59465002ad2ac1",
+    "open-library-raw-ocr-aquinas-st-leonina-v06-r20261205T094623Z-reference-cc0-pd.tar.gz": "2dd15cff72a471b8f29b2ed1808c7c176d9cf01aa43582603270ee7f7757aba7",
+    "release-manifest.json": "f1cb107c28bed94af8aa291ce4cf099158f5668eb5e295064e380e8b3d9be1cd"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v06",
+     "title": "Summa Theologiae, Prima Secundae (qq. 1–70) — Editio Leonina, Tomus VI",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. VI (Rome: Typographia Polyglotta, 1891; ed. T. M. Zigliara)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui06thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui06thom/operaomniaiussui06thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui06thom",
+      "bytes": 44399519,
+      "sha1_ia": "cb43de32cd3088706497085573ae723e0351fc55"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "3b5a27e9a7711aeffbc9ef1a8c4bc99ab758b4703052ecc5ae1b8945c1a8f0a0",
+     "pdf_pages": 488,
+     "pages_with_detected_lines": 480
+    }
+   ]
   }
  ]
 }
