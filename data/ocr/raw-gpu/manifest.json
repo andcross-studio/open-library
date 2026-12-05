@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bonaventure-opera-v05-quaracchi-1891-r20261205T092149Z",
+   "title": "S. Bonaventurae Opera Omnia, Tomus V (Opuscula Varia Theologica: Breviloquium, Itinerarium, Hexaemeron) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bonaventure-opera-v05-quaracchi-1891-r20261205T092149Z",
+   "assets": {
+    "ocr-manifest.json": "01b9e4a2b653176e86c6f56e616a62a8046aef7fa6757a782532bad70e245db4",
+    "open-library-raw-ocr-bonaventure-opera-v05-quaracchi-1891-r20261205T092149Z-reference-cc0-pd.tar.gz": "048edc1720bb55b5bb351053e72e725ceb882012c45521a0d1ff9356be2f5f02",
+    "release-manifest.json": "2a7104a07b8e3e4de9cd5c6b15a348b921f2d050d9547e01f03ad748053f4275"
+   },
+   "works": [
+    {
+     "work": "bonaventure-opera-v05-quaracchi-1891",
+     "title": "S. Bonaventurae Opera Omnia, Tomus V (Opuscula Varia Theologica: Breviloquium, Itinerarium, Hexaemeron)",
+     "author": "Bonaventure",
+     "edition": "PP. Collegii S. Bonaventurae (Quaracchi, 1891; F. a Fanna d. 1881, I. Jeiler d. 1904)",
+     "language": "la",
+     "source_url": "https://archive.org/details/doctorisseraphic05bona",
+     "scan": {
+      "url": "https://archive.org/download/doctorisseraphic05bona/doctorisseraphic05bona.pdf",
+      "details_url": "https://archive.org/details/doctorisseraphic05bona",
+      "bytes": 75347801,
+      "sha1_ia": "be26e89cd2da8c9ea511c3891d172b17800b5c0d"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "b61ace8aa08376b49d360a31d1c2996f7b73412329fbb9e328552e85902a58c8",
+     "pdf_pages": 690,
+     "pages_with_detected_lines": 666
+    }
+   ]
   }
  ]
 }
