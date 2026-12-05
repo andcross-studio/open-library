@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-palamas-pg151-r20261205T155813Z",
+   "title": "Gregorii Palamae Opera (Homilies & Hesychast Synodal Tomes) — Patrologia Graeca, Vol. 151 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-palamas-pg151-r20261205T155813Z",
+   "assets": {
+    "ocr-manifest.json": "39b498989676bb9a6586323bf75d8132da7b62b6fdedbe28cf25e18bdc1b6630",
+    "open-library-raw-ocr-palamas-pg151-r20261205T155813Z-reference-cc0-pd.tar.gz": "c639ad4c94c3c9179bf57f8be211715fa97d113a22f4757a6c698d0dfdff12bc",
+    "release-manifest.json": "e1fb4a5502fb87d5e9a01a3e80e678acdca26802e3294c29c56c659c6484216d"
+   },
+   "works": [
+    {
+     "work": "palamas-pg151",
+     "title": "Gregorii Palamae Opera (Homilies & Hesychast Synodal Tomes) — Patrologia Graeca, Vol. 151",
+     "author": "Gregory Palamas",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 151 (Paris, 1865)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20151.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 87527209,
+      "sha1_ia": "b256238a22b270bc250a9c1e7585c863e4352d97"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "b2d40425a8abfdcc2d05c9f2572d9b68217d64ca6b6d3e4d5145920f24b212eb",
+     "pdf_pages": 694,
+     "pages_with_detected_lines": 694
+    }
+   ]
   }
  ]
 }
