@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v11-r20261205T114624Z",
+   "title": "Summa Theologiae, Tertia Pars (qq. 1–59) — Editio Leonina, Tomus XI — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v11-r20261205T114624Z",
+   "assets": {
+    "ocr-manifest.json": "a65ffb7759bc30966e5cfaf52b3af3c7287e9cf27c5b5343bc19d714e51662bd",
+    "open-library-raw-ocr-aquinas-st-leonina-v11-r20261205T114624Z-reference-cc0-pd.tar.gz": "08e75d178119ed05ad476b62a74b67d1d5feec51cc36456514fa647c5120cdf4",
+    "release-manifest.json": "132372a15a7e6318977913b60ce91798b546de23d763856568793aa77be2fb8b"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v11",
+     "title": "Summa Theologiae, Tertia Pars (qq. 1–59) — Editio Leonina, Tomus XI",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. XI (Rome: Typographia Polyglotta, 1903; Leonine Commission)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui11thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui11thom/operaomniaiussui11thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui11thom",
+      "bytes": 60447368,
+      "sha1_ia": "d383860c47bb5be893918ddb25442a9d8c58d9c5"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "c7d28d0c1d6a14eb35f905f0e63b48d4efd5128980ede38e0bcd60244379bf24",
+     "pdf_pages": 616,
+     "pages_with_detected_lines": 608
+    }
+   ]
   }
  ]
 }
