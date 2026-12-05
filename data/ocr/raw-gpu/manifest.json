@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-theodore-studite-pg99-r20261205T051235Z",
+   "title": "S. Theodori Studitae Opera Omnia — Patrologia Graeca, Vol. 99 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-theodore-studite-pg99-r20261205T051235Z",
+   "assets": {
+    "ocr-manifest.json": "34c001dfae6e23d32313a085bbe444955eae47bbb5dc944b43e3be1d9e35fd8d",
+    "open-library-raw-ocr-theodore-studite-pg99-r20261205T051235Z-reference-cc0-pd.tar.gz": "250de66087ad64f24c2801e8eee86c0c5415e178b6c642e67c11b1e710edc8ea",
+    "release-manifest.json": "377b1be0d842fdb71f7a1f1123abcdc2ab07308f7e73a4ce740201d80473cb0d"
+   },
+   "works": [
+    {
+     "work": "theodore-studite-pg99",
+     "title": "S. Theodori Studitae Opera Omnia — Patrologia Graeca, Vol. 99",
+     "author": "Theodore the Studite",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 99 (Paris, 1860)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20099.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 98674623,
+      "sha1_ia": "ba294150f85235ea9084b086cacced6f1c5932a1"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "074b5fcdbbc853021647c816bc5f8dcdd3b6590ad0305faba0900a3bb3aaf8fa",
+     "pdf_pages": 960,
+     "pages_with_detected_lines": 959
+    }
+   ]
   }
  ]
 }
