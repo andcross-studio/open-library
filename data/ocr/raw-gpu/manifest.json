@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v09-r20261205T113550Z",
+   "title": "Summa Theologiae, Secunda Secundae (qq. 57–122) — Editio Leonina, Tomus IX — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v09-r20261205T113550Z",
+   "assets": {
+    "ocr-manifest.json": "bf012fd57b2da902e598fe95dc47c8edfa5f1ee850f17387a13fd21b8fb82f27",
+    "open-library-raw-ocr-aquinas-st-leonina-v09-r20261205T113550Z-reference-cc0-pd.tar.gz": "bfc6877ffe97f3d52714187d178635cd8e2c7e95611dde2af170f677e5fe07a9",
+    "release-manifest.json": "a3306d7921feba47f511bbce5aba3882c896baa3a662cdef762f093c610303b3"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v09",
+     "title": "Summa Theologiae, Secunda Secundae (qq. 57–122) — Editio Leonina, Tomus IX",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. IX (Rome: Typographia Polyglotta, 1897; Leonine Commission)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui09thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui09thom/operaomniaiussui09thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui09thom",
+      "bytes": 49280694,
+      "sha1_ia": "d8912a502c543893be09d8c303be86dfc869484c"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "173f4b2d927a5478d73aa1f3dcf8f4105371bcd0e2ed48a43ec84289463d1221",
+     "pdf_pages": 532,
+     "pages_with_detected_lines": 524
+    }
+   ]
   }
  ]
 }
