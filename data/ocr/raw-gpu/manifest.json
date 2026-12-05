@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-calvin-institutes-1559-la-r20261205T171514Z",
+   "title": "Institutio Christianae Religionis (1559 Geneva Editio Definitiva, Latin) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-calvin-institutes-1559-la-r20261205T171514Z",
+   "assets": {
+    "ocr-manifest.json": "8dfc4b1310a78f65f05ede665cb91fdf8f2b33d53949945065697df2e66fa523",
+    "open-library-raw-ocr-calvin-institutes-1559-la-r20261205T171514Z-reference-cc0-pd.tar.gz": "6f0b62ae964aa1a7d1e2144737c066e4499d1697e2b7335812a9643a586eecdb",
+    "release-manifest.json": "67753fc6cf2f0a7bc0b9d1f5daf70e7fba654b500016c26de4da5ad7e0e85305"
+   },
+   "works": [
+    {
+     "work": "calvin-institutes-1559-la",
+     "title": "Institutio Christianae Religionis (1559 Geneva Editio Definitiva, Latin)",
+     "author": "John Calvin",
+     "edition": "Jean Calvin (Geneva: Robert Estienne, 1559)",
+     "language": "la",
+     "source_url": "https://archive.org/details/institutiochrist1559calv",
+     "scan": {
+      "url": "https://archive.org/download/institutiochrist1559calv/institutiochrist1559calv.pdf",
+      "details_url": "https://archive.org/details/institutiochrist1559calv",
+      "bytes": 66799134,
+      "sha1_ia": "5f232fbf0cc28d3ffe1197a9e14537134ca5bd4d"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "57ab658a4b7ff5806d7e9ccc1066dc5bbb66408303038b2c1c0ef7737db4b6b2",
+     "pdf_pages": 576,
+     "pages_with_detected_lines": 574
+    }
+   ]
   }
  ]
 }
