@@ -1152,6 +1152,9 @@
     },
     {
       "id": "hus-de-ecclesia-flacius-1715",
+      "sha256": "a61b752a0eec60c065c73309ad146d421f829658fd1f3235263d37c5112f0593",
+      "bytes": 645764,
+      "pin_note": "sha256 and bytes of the MDZ IIIF presentation manifest (684 canvases, fetched 2026-12-05); an IIIF work has no single scan file",
       "queue": "latin",
       "priority": 1,
       "source_provider": "mdz_iiif",
