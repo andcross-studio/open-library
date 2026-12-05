@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-anselm-pl158-r20261205T052125Z",
+   "title": "S. Anselmi Cantuariensis Opera Omnia (Patrologia Latina, Vol. 158) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-anselm-pl158-r20261205T052125Z",
+   "assets": {
+    "ocr-manifest.json": "4a65e878c6977c5be2c3bcb664bde20df57c939bf9f235264ff940321c3280eb",
+    "open-library-raw-ocr-anselm-pl158-r20261205T052125Z-reference-cc0-pd.tar.gz": "f904bc972a2c51cd91304f8282d8b4147687ed631b3f0f27a18bff5bde840898",
+    "release-manifest.json": "aacc57bf114be866462c0ad1431a906735959c91edc78c8bb02f6f9eadc25cac"
+   },
+   "works": [
+    {
+     "work": "anselm-pl158",
+     "title": "S. Anselmi Cantuariensis Opera Omnia (Patrologia Latina, Vol. 158)",
+     "author": "Anselm of Canterbury",
+     "edition": "J.-P. Migne, Patrologia Latina Vol. 158 (Paris, 1853)",
+     "language": "la",
+     "source_url": "https://archive.org/details/patrologiaecur158mign",
+     "scan": {
+      "url": "https://archive.org/download/patrologiaecur158mign/patrologiaecur158mign.pdf",
+      "details_url": "https://archive.org/details/patrologiaecur158mign",
+      "bytes": 75395724,
+      "sha1_ia": "150f90cb395b71cb8da9762b2ace526341a9466d"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "ba8b984f76952c1bbcda7efc25680ff0500a8dcde31f60fc8c2682953fb00901",
+     "pdf_pages": 620,
+     "pages_with_detected_lines": 615
+    }
+   ]
   }
  ]
 }
