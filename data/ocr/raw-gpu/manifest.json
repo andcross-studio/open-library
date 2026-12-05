@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v08-r20261205T110609Z",
+   "title": "Summa Theologiae, Secunda Secundae (qq. 1–56) — Editio Leonina, Tomus VIII — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v08-r20261205T110609Z",
+   "assets": {
+    "ocr-manifest.json": "d7e7d1f38f78d97b3766de6da1f68cb765c9bbbc4bf08e1385629530fe6934ea",
+    "open-library-raw-ocr-aquinas-st-leonina-v08-r20261205T110609Z-reference-cc0-pd.tar.gz": "7cb42a22d2312671184438743d4371d1b17a899b710028ae1c8ab8bf12846791",
+    "release-manifest.json": "d8d5e26c4481617f1726101b1590035c11251fe9d649a4e045d62f1b0fac7c53"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v08",
+     "title": "Summa Theologiae, Secunda Secundae (qq. 1–56) — Editio Leonina, Tomus VIII",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. VIII (Rome: Typographia Polyglotta, 1895; Leonine Commission)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui08thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui08thom/operaomniaiussui08thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui08thom",
+      "bytes": 43199651,
+      "sha1_ia": "458370ead8e81b7c9213a47e0aa39379bff1deae"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "cf4371c7cb70b231511df5675848f95096cceb3109ba08266b308b3247f04be5",
+     "pdf_pages": 468,
+     "pages_with_detected_lines": 457
+    }
+   ]
   }
  ]
 }
