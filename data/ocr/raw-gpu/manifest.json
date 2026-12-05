@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bernard-pl185-p2-r20261205T073936Z",
+   "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 2 (Patrologia Latina, Vol. 185 Pt. 2) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl185-p2-r20261205T073936Z",
+   "assets": {
+    "ocr-manifest.json": "c6103da6050a10e609865287fef201194240c5702f172c718c32686669efd741",
+    "open-library-raw-ocr-bernard-pl185-p2-r20261205T073936Z-reference-cc0-pd.tar.gz": "b86a10bf1af8cd34384a6ed79508c609b646e007b9418753573b4730f7cf3dd1",
+    "release-manifest.json": "a65c964786d88d0240e4ba53a7a1c22c768d1b725c791317b4c36672716723a9"
+   },
+   "works": [
+    {
+     "work": "bernard-pl185-p2",
+     "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 2 (Patrologia Latina, Vol. 185 Pt. 2)",
+     "author": "Bernard of Clairvaux",
+     "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 185.2 (Paris, 1855)",
+     "language": "la",
+     "source_url": "https://archive.org/details/p2patrologiaecur185mign",
+     "scan": {
+      "url": "https://archive.org/download/p2patrologiaecur185mign/p2patrologiaecur185mign.pdf",
+      "details_url": "https://archive.org/details/p2patrologiaecur185mign",
+      "bytes": 56835126,
+      "sha1_ia": "2de93de885eed4909c69a1827b267713b817d762"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "7dae6f3731556feb7b6bd66033e2d0a90274b04ff490bc848beb2ae787c598cf",
+     "pdf_pages": 524,
+     "pages_with_detected_lines": 515
+    }
+   ]
   }
  ]
 }
