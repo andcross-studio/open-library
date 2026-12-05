@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bonaventure-tria-opuscula-quaracchi-1911-r20261205T123310Z",
+   "title": "S. Bonaventurae Tria Opuscula: Breviloquium, Itinerarium Mentis in Deum, De Reductione Artium ad Theologiam — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bonaventure-tria-opuscula-quaracchi-1911-r20261205T123310Z",
+   "assets": {
+    "ocr-manifest.json": "4cf04440648935fd4a5d9d432008d3ee65365597448c9512241a5a26c06aea2c",
+    "open-library-raw-ocr-bonaventure-tria-opuscula-quaracchi-1911-r20261205T123310Z-reference-cc0-pd.tar.gz": "4ad0ae22144e76e1b2d898a96f898647c83413271303b38a5ed483b6a1606dba",
+    "release-manifest.json": "83277f5de2006d8cfcc6b60d7e4a56d55fc1c4f5a4f6e63a9ed33bcb64e66845"
+   },
+   "works": [
+    {
+     "work": "bonaventure-tria-opuscula-quaracchi-1911",
+     "title": "S. Bonaventurae Tria Opuscula: Breviloquium, Itinerarium Mentis in Deum, De Reductione Artium ad Theologiam",
+     "author": "Bonaventure",
+     "edition": "PP. Collegii S. Bonaventurae, 3rd ed. (Quaracchi, 1911; based on Jeiler d. 1904)",
+     "language": "la",
+     "source_url": "https://archive.org/details/triaopusculaseraphici3ed",
+     "scan": {
+      "url": "https://archive.org/download/triaopusculaseraphici3ed/triaopusculaseraphici3ed.pdf",
+      "details_url": "https://archive.org/details/triaopusculaseraphici3ed",
+      "bytes": 11255923,
+      "sha1_ia": "82dc9788600bf84d0e5129940e6db0451c488c3d"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "ba462344ec3f24f2e9d42daed0fbc09903fdd16f484967920490f079111eaacd",
+     "pdf_pages": 412,
+     "pages_with_detected_lines": 409
+    }
+   ]
   }
  ]
 }
