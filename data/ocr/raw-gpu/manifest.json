@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-hus-documenta-palacky-1869-r20261205T163237Z",
+   "title": "Documenta Mag. Joannis Hus: Vitam, Doctrinam, Causam in Constantiensi Concilio Actam Illustrantia — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-hus-documenta-palacky-1869-r20261205T163237Z",
+   "assets": {
+    "ocr-manifest.json": "dde92037e6b6d096efdd6e9a93ab68b936ad17c7b2ff1aa7d768790927730509",
+    "open-library-raw-ocr-hus-documenta-palacky-1869-r20261205T163237Z-reference-cc0-pd.tar.gz": "97de3f588fffe58615b907f947e6d8c401cd5b89184892ff340b386d2f03c762",
+    "release-manifest.json": "b959bb74ab1262c6c24cecd7d03257901fe22f5404c14aa36e881ce2247ba1e5"
+   },
+   "works": [
+    {
+     "work": "hus-documenta-palacky-1869",
+     "title": "Documenta Mag. Joannis Hus: Vitam, Doctrinam, Causam in Constantiensi Concilio Actam Illustrantia",
+     "author": "Jan Hus",
+     "edition": "František Palacký (Prague: F. Tempsky, 1869)",
+     "language": "la",
+     "source_url": "https://archive.org/details/documentamagjoa00palagoog",
+     "scan": {
+      "url": "https://archive.org/download/documentamagjoa00palagoog/documentamagjoa00palagoog.pdf",
+      "details_url": "https://archive.org/details/documentamagjoa00palagoog",
+      "bytes": 27778948,
+      "sha1_ia": "95d8e063c43b736b4979f62053992dc1a8edb4b9"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "9f651bbb7a71c75f427e7e2f4781bd81bf11495fb1e132596bd66c20324ef8d8",
+     "pdf_pages": 800,
+     "pages_with_detected_lines": 788
+    }
+   ]
   }
  ]
 }
