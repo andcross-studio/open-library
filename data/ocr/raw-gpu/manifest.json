@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-photius-pg104-r20261205T132337Z",
+   "title": "Photii Bibliotheca, Pars II (Codices 223–280) & Nomocanon — Patrologia Graeca, Vol. 104 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-photius-pg104-r20261205T132337Z",
+   "assets": {
+    "ocr-manifest.json": "c9703605a230d175790dcd36b7e2d2ef6f8a132671416cf9b86ed65d58697664",
+    "open-library-raw-ocr-photius-pg104-r20261205T132337Z-reference-cc0-pd.tar.gz": "363a80dbd5ca0abdd568e8a8337cc68f4577664c5b196bd88a937a519f44ed97",
+    "release-manifest.json": "39b9ee52a848c57745e7aae9aae5cc7500619879c625d37b4315cd6de5cab1de"
+   },
+   "works": [
+    {
+     "work": "photius-pg104",
+     "title": "Photii Bibliotheca, Pars II (Codices 223–280) & Nomocanon — Patrologia Graeca, Vol. 104",
+     "author": "Photius of Constantinople",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 104 (Paris, 1860)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20104.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 101030454,
+      "sha1_ia": "23d5de08a8fc8bf5ca14f2951150a5533f0d75b5"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "2e0a547c61fee21eb0a3c9c3bdfd15b5d84acd0b1cdfc6b931691ebcebe60122",
+     "pdf_pages": 856,
+     "pages_with_detected_lines": 853
+    }
+   ]
   }
  ]
 }
