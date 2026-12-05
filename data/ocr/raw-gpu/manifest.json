@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-photius-pg103-r20261205T021232Z",
+   "title": "Photii Bibliotheca, Pars I (Codices 1–222) — Patrologia Graeca, Vol. 103 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-photius-pg103-r20261205T021232Z",
+   "assets": {
+    "ocr-manifest.json": "844a6390d0265812d940dfb90b7ca1cb274db906ca052769586643de2fa47528",
+    "open-library-raw-ocr-photius-pg103-r20261205T021232Z-reference-cc0-pd.tar.gz": "c1cfbf993b635ff16e418915e4493bf930963d26929323b2d1f64112554446e4",
+    "release-manifest.json": "75aa9810eaaf47502ae44b99588474573018dd09376e9ae894fd9a64ed34479c"
+   },
+   "works": [
+    {
+     "work": "photius-pg103",
+     "title": "Photii Bibliotheca, Pars I (Codices 1–222) — Patrologia Graeca, Vol. 103",
+     "author": "Photius of Constantinople",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 103 (Paris, 1860)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20103.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 108242476,
+      "sha1_ia": "f62c9f7963d357f720e477fabff8031296826e50"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "58a503896d4d1b6aaa7a97dcec32f8b161fcca74826c89b4182691df47282175",
+     "pdf_pages": 870,
+     "pages_with_detected_lines": 869
+    }
+   ]
   }
  ]
 }
