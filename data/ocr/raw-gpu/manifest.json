@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bernard-pl183-r20261205T061309Z",
+   "title": "S. Bernardi Opera Omnia, Tomus II (Patrologia Latina, Vol. 183 — Sermones in Cantica) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl183-r20261205T061309Z",
+   "assets": {
+    "ocr-manifest.json": "58bdd93138244aa4e7798e40338b129f614de06ba14790f2f219c6fc4d2f9317",
+    "open-library-raw-ocr-bernard-pl183-r20261205T061309Z-reference-cc0-pd.tar.gz": "89221dbc100be552495be8fec724fe32de4947843c29713914d2bce3b56538e5",
+    "release-manifest.json": "7b098a74029cd1f93646e5c8ccd22fab99c206582284d33d1a9b2fdbdc00d9a1"
+   },
+   "works": [
+    {
+     "work": "bernard-pl183",
+     "title": "S. Bernardi Opera Omnia, Tomus II (Patrologia Latina, Vol. 183 — Sermones in Cantica)",
+     "author": "Bernard of Clairvaux",
+     "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 183 (Paris, 1854)",
+     "language": "la",
+     "source_url": "https://archive.org/details/patrologiaecur183mign",
+     "scan": {
+      "url": "https://archive.org/download/patrologiaecur183mign/patrologiaecur183mign.pdf",
+      "details_url": "https://archive.org/details/patrologiaecur183mign",
+      "bytes": 69171311,
+      "sha1_ia": "ad0afa64e2aabcd204eb95ec5727efefe4d30b09"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "678883a44cb9cd064f77a503a6c067dc7ecd1aeedd60cd8c91ba80c0d2b8f634",
+     "pdf_pages": 668,
+     "pages_with_detected_lines": 660
+    }
+   ]
   }
  ]
 }
