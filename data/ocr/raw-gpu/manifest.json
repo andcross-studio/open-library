@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bernard-pl182-r20261205T060944Z",
+   "title": "S. Bernardi Abbatis Clarae-Vallensis Opera Omnia, Tomus I (Patrologia Latina, Vol. 182) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl182-r20261205T060944Z",
+   "assets": {
+    "ocr-manifest.json": "ed9d60c81f9577e753362c1e8d336940829c246a45edc3decd37781ea33baf27",
+    "open-library-raw-ocr-bernard-pl182-r20261205T060944Z-reference-cc0-pd.tar.gz": "e3c8bfd991bf2324113f532eaa3c4af06740dc39a3d5afc7d2d1a3265e4cd03b",
+    "release-manifest.json": "3a1cb3648a2795afe3fc661953402aac5a6eab5c9d69ad6ce9eec576fea4de76"
+   },
+   "works": [
+    {
+     "work": "bernard-pl182",
+     "title": "S. Bernardi Abbatis Clarae-Vallensis Opera Omnia, Tomus I (Patrologia Latina, Vol. 182)",
+     "author": "Bernard of Clairvaux",
+     "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 182 (Paris, 1854)",
+     "language": "la",
+     "source_url": "https://archive.org/details/patrologiaecur182mign",
+     "scan": {
+      "url": "https://archive.org/download/patrologiaecur182mign/patrologiaecur182mign.pdf",
+      "details_url": "https://archive.org/details/patrologiaecur182mign",
+      "bytes": 62248062,
+      "sha1_ia": "145673b44432495897aaa8321a9cbd8fd41d65ce"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "54530211cda97d00631615a32f21a06f3f336184c1c91dd2f2f142a3c69d0f7c",
+     "pdf_pages": 608,
+     "pages_with_detected_lines": 602
+    }
+   ]
   }
  ]
 }
