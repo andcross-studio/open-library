@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v07-r20261205T100426Z",
+   "title": "Summa Theologiae, Prima Secundae (qq. 71–114) — Editio Leonina, Tomus VII — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v07-r20261205T100426Z",
+   "assets": {
+    "ocr-manifest.json": "d55acb4e84274bd648defd40695034bbe84d5e92ac7639b25187630c4cb1cea0",
+    "open-library-raw-ocr-aquinas-st-leonina-v07-r20261205T100426Z-reference-cc0-pd.tar.gz": "6b2058ec2d1f7caa15aa37b1e37d2a0880d97144980fd5307e69ce8b563c5187",
+    "release-manifest.json": "8cc238244686719a0c608d0522b59ca5262a760ff4c459d6536bf124ece9e70f"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v07",
+     "title": "Summa Theologiae, Prima Secundae (qq. 71–114) — Editio Leonina, Tomus VII",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. VII (Rome: Typographia Polyglotta, 1892; ed. T. M. Zigliara)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui07thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui07thom/operaomniaiussui07thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui07thom",
+      "bytes": 34577482,
+      "sha1_ia": "62bd3f3640e86658f5e07e4dbe86a80d76137f3d"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "7c4c1b64b1b0fbd701bef58d5000e681e722c6b7068801d1ee71aa88a7e5fa8f",
+     "pdf_pages": 376,
+     "pages_with_detected_lines": 369
+    }
+   ]
   }
  ]
 }
