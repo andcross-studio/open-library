@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v10-r20261205T111036Z",
+   "title": "Summa Theologiae, Secunda Secundae (qq. 123–189) — Editio Leonina, Tomus X — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v10-r20261205T111036Z",
+   "assets": {
+    "ocr-manifest.json": "1c007037a551147dfedd356bd0deb068e6f1d4903e177e49a05115b09b0ab3f2",
+    "open-library-raw-ocr-aquinas-st-leonina-v10-r20261205T111036Z-reference-cc0-pd.tar.gz": "15d23ad58bdcb6fc524bfb7b4fa42fbc1312eb446ab611b5f8ddbfe8affe1e9c",
+    "release-manifest.json": "4a0ef4234188c2f436e77a482670c05e3f0ecaa794ab250528571e4e3a50ff93"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v10",
+     "title": "Summa Theologiae, Secunda Secundae (qq. 123–189) — Editio Leonina, Tomus X",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. X (Rome: Typographia Polyglotta, 1899; Leonine Commission)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui10thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui10thom/operaomniaiussui10thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui10thom",
+      "bytes": 57367925,
+      "sha1_ia": "94b8c6b07499a6a3b8953576776f97a6730415ba"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "29721a5919dc09f3989680f5e4f03247732b8ab11109ee085b15d6c63fc0952e",
+     "pdf_pages": 610,
+     "pages_with_detected_lines": 604
+    }
+   ]
   }
  ]
 }
