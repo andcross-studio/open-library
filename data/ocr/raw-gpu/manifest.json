@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bede-he-plummer-1896-v1-r20261205T000727Z",
+   "title": "Venerabilis Baedae Opera Historica, Vol. I (Historia Ecclesiastica Gentis Anglorum) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bede-he-plummer-1896-v1-r20261205T000727Z",
+   "assets": {
+    "ocr-manifest.json": "ea5516f9e306345d3337fac5ccb61e2a63e7f63a97ae3e4b775509c08a550c8b",
+    "open-library-raw-ocr-bede-he-plummer-1896-v1-r20261205T000727Z-reference-cc0-pd.tar.gz": "41d090968946f21b9099efee2933b9ac7978669da70d43d005da62d7870be718",
+    "release-manifest.json": "0c8c0301dc611b3943a9d7f93293e85824c2d1b31658a62a91abab6cb7786ae2"
+   },
+   "works": [
+    {
+     "work": "bede-he-plummer-1896-v1",
+     "title": "Venerabilis Baedae Opera Historica, Vol. I (Historia Ecclesiastica Gentis Anglorum)",
+     "author": "Venerable Bede",
+     "edition": "Charles Plummer (Oxford: Clarendon Press, 1896)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operahistorica00bedeuoft",
+     "scan": {
+      "url": "https://archive.org/download/operahistorica00bedeuoft/operahistorica00bedeuoft.pdf",
+      "details_url": "https://archive.org/details/operahistorica00bedeuoft",
+      "bytes": 42030982,
+      "sha1_ia": "592c5739c2c84c451f0b0019f2f2971bccc68b23"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "f5d35fd60b97edbd47fcfe955c22587db5eabbd00ae3e53ddd4c6fa2b9b256d3",
+     "pdf_pages": 654,
+     "pages_with_detected_lines": 643
+    }
+   ]
   }
  ]
 }
