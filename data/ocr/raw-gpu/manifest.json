@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-lombard-sentences-quaracchi-1916-v1-r20261205T074220Z",
+   "title": "Petri Lombardi Libri IV Sententiarum, Tomus I (Books I–II, Quaracchi 2nd ed.) — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-lombard-sentences-quaracchi-1916-v1-r20261205T074220Z",
+   "assets": {
+    "ocr-manifest.json": "5335f8984925ee7d6c09496035d3c8a80bee3b316e261ba7bf0d779086f95e4d",
+    "open-library-raw-ocr-lombard-sentences-quaracchi-1916-v1-r20261205T074220Z-reference-cc0-pd.tar.gz": "8176fe9754643ec84fe0c6fd6ce20032f123279a57573b22e4d56e7a7fe7fbb8",
+    "release-manifest.json": "a1775a1832133f7e48e0c27e5d510a28390bd8bcfc22f11389e7e99a87312344"
+   },
+   "works": [
+    {
+     "work": "lombard-sentences-quaracchi-1916-v1",
+     "title": "Petri Lombardi Libri IV Sententiarum, Tomus I (Books I–II, Quaracchi 2nd ed.)",
+     "author": "Peter Lombard",
+     "edition": "PP. Collegii S. Bonaventurae, 2nd ed. (Ad Claras Aquas / Quaracchi, 1916)",
+     "language": "la",
+     "source_url": "https://archive.org/details/libriivsententia01pete",
+     "scan": {
+      "url": "https://archive.org/download/libriivsententia01pete/libriivsententia01pete.pdf",
+      "details_url": "https://archive.org/details/libriivsententia01pete",
+      "bytes": 56325795,
+      "sha1_ia": "88022100ea208846897cebd9b94ee03edc1413f5"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "9e3fe2a33c1255e7197b3a852c4f08ccec077dbe576e1bfee0f4eb5ea88e47f5",
+     "pdf_pages": 628,
+     "pages_with_detected_lines": 623
+    }
+   ]
   }
  ]
 }
