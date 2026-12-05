@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-scg-vives-1874-r20261205T084543Z",
+   "title": "Summa Contra Gentiles (Complete, Bks I–IV) — Opera Omnia (Vivès), Tomus XII — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-scg-vives-1874-r20261205T084543Z",
+   "assets": {
+    "ocr-manifest.json": "6f199f511c89a203c9f3ef156ea1199e586cfb27ef1ebd5b1d9dc4f116552e1d",
+    "open-library-raw-ocr-aquinas-scg-vives-1874-r20261205T084543Z-reference-cc0-pd.tar.gz": "a888866ff21442ccfe650879cd3c1ef22b8b0b913982e52ca11efcf41303ea9d",
+    "release-manifest.json": "32e5750276e7a9d676bf8e5d8c4be058288dee09b09499ebc3bf26bbe88c39d6"
+   },
+   "works": [
+    {
+     "work": "aquinas-scg-vives-1874",
+     "title": "Summa Contra Gentiles (Complete, Bks I–IV) — Opera Omnia (Vivès), Tomus XII",
+     "author": "Thomas Aquinas",
+     "edition": "S. É. Fretté & P. Maré, Opera Omnia Vol. XII (Paris: Louis Vivès, 1874)",
+     "language": "la",
+     "source_url": "https://archive.org/details/doctorisangelici12thom",
+     "scan": {
+      "url": "https://archive.org/download/doctorisangelici12thom/doctorisangelici12thom.pdf",
+      "details_url": "https://archive.org/details/doctorisangelici12thom",
+      "bytes": 86810694,
+      "sha1_ia": "1dbc48d5691ac9cfe163d295ae462ca4d37f7cbb"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "fad6e2c3fe99d2e0506d6d60364b6ece32de5a433dfa5db4d9dd2c023b747806",
+     "pdf_pages": 660,
+     "pages_with_detected_lines": 654
+    }
+   ]
   }
  ]
 }
