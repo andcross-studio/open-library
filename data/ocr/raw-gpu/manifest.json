@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-aquinas-st-leonina-v12-r20261205T130411Z",
+   "title": "Summa Theologiae, Tertia Pars (qq. 60–90) & Supplementum — Editio Leonina, Tomus XII — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v12-r20261205T130411Z",
+   "assets": {
+    "ocr-manifest.json": "ebf7b1c4569bf3caa73205fb07b6ecab0f7f78444e28d9cdaa6c15b0ed67a704",
+    "open-library-raw-ocr-aquinas-st-leonina-v12-r20261205T130411Z-reference-cc0-pd.tar.gz": "20b32b77529e08fcaa50aa23bbae2a192fcc0df9a3f3df3b96d0131a7a854322",
+    "release-manifest.json": "2b050c9a557bfa6b0be7b6ab87b36b60a56c3cfbb9e3a717efa20005445fb84f"
+   },
+   "works": [
+    {
+     "work": "aquinas-st-leonina-v12",
+     "title": "Summa Theologiae, Tertia Pars (qq. 60–90) & Supplementum — Editio Leonina, Tomus XII",
+     "author": "Thomas Aquinas",
+     "edition": "Editio Leonina, Vol. XII (Rome: Typographia Polyglotta, 1906; Leonine Commission)",
+     "language": "la",
+     "source_url": "https://archive.org/details/operaomniaiussui12thom",
+     "scan": {
+      "url": "https://archive.org/download/operaomniaiussui12thom/operaomniaiussui12thom.pdf",
+      "details_url": "https://archive.org/details/operaomniaiussui12thom",
+      "bytes": 72993955,
+      "sha1_ia": "2ca3d9b24c348b2f470f77658c915ba1262003f1"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+     },
+     "jsonl_sha256": "5bde559e5a1191ec2a3c8bfd9080beec491c493b3d102706a053fb42ecf3b03e",
+     "pdf_pages": 728,
+     "pages_with_detected_lines": 716
+    }
+   ]
   }
  ]
 }
