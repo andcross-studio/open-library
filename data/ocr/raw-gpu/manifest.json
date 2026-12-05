@@ -297,6 +297,44 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-palamas-cabasilas-pg150-r20261205T144755Z",
+   "title": "Gregorii Palamae & Nicolai Cabasilae Opera — Patrologia Graeca, Vol. 150 — raw OCR (UNPROOFREAD)",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-palamas-cabasilas-pg150-r20261205T144755Z",
+   "assets": {
+    "ocr-manifest.json": "146adc951448046ecf1bd3c9154dc837a9bbb1d881b9865c9a32516436b714ba",
+    "open-library-raw-ocr-palamas-cabasilas-pg150-r20261205T144755Z-reference-cc0-pd.tar.gz": "0917528922ea6a2ef1415d88ab1afd978784b192f790212f4fb38906e777e3e1",
+    "release-manifest.json": "f7177345b77db4074a5fa97a14600978e1c1263a15e9e0e75ec0e03ad98bcae0"
+   },
+   "works": [
+    {
+     "work": "palamas-cabasilas-pg150",
+     "title": "Gregorii Palamae & Nicolai Cabasilae Opera — Patrologia Graeca, Vol. 150",
+     "author": "Gregory Palamas & Nicholas Cabasilas",
+     "edition": "J.-P. Migne, Patrologia Graeca Vol. 150 (Paris, 1865)",
+     "language": "grc",
+     "source_url": "https://archive.org/details/PatrologiaGraeca",
+     "scan": {
+      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20150.pdf",
+      "details_url": "https://archive.org/details/PatrologiaGraeca",
+      "bytes": 90744317,
+      "sha1_ia": "bd68683c798e6263c1ac3cc79b6e4a6922974186"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-cllg-greek",
+      "file": "cllg_polytonic_greek_v3.safetensors",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.23999544",
+      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+     },
+     "jsonl_sha256": "e80ec47c991fc705e31c9d6bc8d0f4ed16fab72a100bc32b0e874eeed6dbc51b",
+     "pdf_pages": 725,
+     "pages_with_detected_lines": 723
+    }
+   ]
   }
  ]
 }
