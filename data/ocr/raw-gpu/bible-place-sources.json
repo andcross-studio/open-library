@@ -129,5 +129,37 @@
     "pages": 738,
     "source": "https://archive.org/details/bibleencyclopedi02orruoft",
     "scan_sha256": "e850b273569a95b466f0795e485038955fed599292b353a19e53eda08867ccb3"
+  },
+  {
+    "id": "ocrsvc-4d02178841f2",
+    "archive_id": "bibleencyclopedi05orruoft",
+    "title": "The International standard Bible encyclopaedia",
+    "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+    "author": "James Orr (general editor)",
+    "tags": [
+      "biblical-geography",
+      "bible-dictionary",
+      "encyclopaedia"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 760,
+    "source": "https://archive.org/details/bibleencyclopedi05orruoft",
+    "scan_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603"
+  },
+  {
+    "id": "ocrsvc-8b6b69efe980",
+    "archive_id": "biblicalresearch01robi_0",
+    "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea",
+    "edition": "Biblical Researches in Palestine, first edition, 1841",
+    "author": "Edward Robinson and Eli Smith",
+    "tags": [
+      "biblical-geography",
+      "historical-topography",
+      "travel"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 616,
+    "source": "https://archive.org/details/biblicalresearch01robi_0",
+    "scan_sha256": "8b6b69efe980d17676914895744d573374d629393d91a1ab73055ae671d765ee"
   }
 ]

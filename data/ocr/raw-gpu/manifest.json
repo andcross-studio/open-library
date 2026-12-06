@@ -525,6 +525,72 @@
      "merge_notes": []
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bible-places-20261206-v2",
+   "title": "Bible places and historical geography — second raw OCR batch",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v2",
+   "assets": {
+    "ocr-manifest.json": "537e2441b1b93a170443e495aad26504afcb2f3b1b1eeb1e83e377e0ea137db1",
+    "open-library-raw-ocr-bible-places-20261206-v2-reference-cc0-pd.tar.gz": "b9eb141e8f5b79f666f56e8f5496f590427876ec9f61740ff7d2e7bc2079bdfd",
+    "release-manifest.json": "e996ba89c0e4d15b9091410be14ab2280019372cd704f9f27d56738d86705939"
+   },
+   "works": [
+    {
+     "work": "ocrsvc-4d02178841f2",
+     "title": "The International standard Bible encyclopaedia",
+     "author": "James Orr (general editor)",
+     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+     "language": "eng",
+     "source_url": "https://archive.org/details/bibleencyclopedi05orruoft",
+     "scan": {
+      "url": "https://archive.org/download/bibleencyclopedi05orruoft/bibleencyclopedi05orruoft.pdf",
+      "details_url": "https://archive.org/details/bibleencyclopedi05orruoft",
+      "sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-4d02178841f2",
+     "jsonl_sha256": "de0bb35559733f836ca0013db971a74cf46d8d993087b9273cc95ab4f23b0c92",
+     "pdf_pages": 760,
+     "pages_with_detected_lines": 747,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-8b6b69efe980",
+     "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea",
+     "author": "Edward Robinson and Eli Smith",
+     "edition": "Biblical Researches in Palestine, first edition, 1841",
+     "language": "eng",
+     "source_url": "https://archive.org/details/biblicalresearch01robi_0",
+     "scan": {
+      "url": "https://archive.org/download/biblicalresearch01robi_0/biblicalresearch01robi_0.pdf",
+      "details_url": "https://archive.org/details/biblicalresearch01robi_0",
+      "sha256": "8b6b69efe980d17676914895744d573374d629393d91a1ab73055ae671d765ee"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-8b6b69efe980",
+     "jsonl_sha256": "794e517097572f43bbfdc11cef0f053d8e4219fc55db2bbaa6e67b6d531f9e45",
+     "pdf_pages": 616,
+     "pages_with_detected_lines": 606,
+     "merge_notes": []
+    }
+   ]
   }
  ]
 }
