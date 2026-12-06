@@ -161,5 +161,37 @@
     "pages": 616,
     "source": "https://archive.org/details/biblicalresearch01robi_0",
     "scan_sha256": "8b6b69efe980d17676914895744d573374d629393d91a1ab73055ae671d765ee"
+  },
+  {
+    "id": "ocrsvc-6833a05448b4",
+    "archive_id": "biblicalresearch03robiuoft",
+    "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea : a journal of travels in the year 1838",
+    "edition": "Biblical Researches in Palestine, first edition, 1841",
+    "author": "Edward Robinson and Eli Smith",
+    "tags": [
+      "biblical-geography",
+      "historical-topography",
+      "travel"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 754,
+    "source": "https://archive.org/details/biblicalresearch03robiuoft",
+    "scan_sha256": "6833a05448b4c8db7e6859c34882002423a991510f24c602caeb7835232ed3e3"
+  },
+  {
+    "id": "ocrsvc-893b188982ba",
+    "archive_id": "biblicalresearch02robi_0",
+    "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea",
+    "edition": "Biblical Researches in Palestine, first edition, 1841",
+    "author": "Edward Robinson and Eli Smith",
+    "tags": [
+      "biblical-geography",
+      "historical-topography",
+      "travel"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 708,
+    "source": "https://archive.org/details/biblicalresearch02robi_0",
+    "scan_sha256": "893b188982bacad4f35efb11cd37c8b6358894f521e47eff352334aa5d2e854b"
   }
 ]
