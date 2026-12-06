@@ -1,0 +1,133 @@
+[
+  {
+    "id": "ocrsvc-42642a79a4eb",
+    "archive_id": "bibleencyclopaed01unknuoft",
+    "title": "The International standard Bible encyclopaedia",
+    "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+    "author": "James Orr (general editor)",
+    "tags": [
+      "biblical-geography",
+      "bible-dictionary",
+      "encyclopaedia"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 706,
+    "source": "https://archive.org/details/bibleencyclopaed01unknuoft",
+    "scan_sha256": "42642a79a4ebf089844f0dbac66451d04a4bece3903629c8a4504a10637f2e75"
+  },
+  {
+    "id": "ocrsvc-663c17e6fadb",
+    "archive_id": "bibleencyclopedi04orruoft",
+    "title": "The International standard Bible encyclopaedia",
+    "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+    "author": "James Orr (general editor)",
+    "tags": [
+      "biblical-geography",
+      "bible-dictionary",
+      "encyclopaedia"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 750,
+    "source": "https://archive.org/details/bibleencyclopedi04orruoft",
+    "scan_sha256": "663c17e6fadb46717081b411c46b433438ca7dc202369dac17eca1a5b51d340d"
+  },
+  {
+    "id": "ocrsvc-68f7de5d5cb7",
+    "archive_id": "surveyofwesternp02conduoft",
+    "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+    "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 2",
+    "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+    "tags": [
+      "biblical-geography",
+      "survey",
+      "historical-topography",
+      "archaeology"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 508,
+    "source": "https://archive.org/details/surveyofwesternp02conduoft",
+    "scan_sha256": "68f7de5d5cb7761dbd562092ebd4bee33cbca489838c7d46fde70dcdb4be2de0"
+  },
+  {
+    "id": "ocrsvc-8e1cdb805e71",
+    "archive_id": "surveyofwesternp01conduoft",
+    "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+    "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 1",
+    "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+    "tags": [
+      "biblical-geography",
+      "survey",
+      "historical-topography",
+      "archaeology"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 493,
+    "source": "https://archive.org/details/surveyofwesternp01conduoft",
+    "scan_sha256": "8e1cdb805e718667da748428aed0ebc343f4947d52daf233d49ff33dbad279bb"
+  },
+  {
+    "id": "ocrsvc-97fdb65dbdad",
+    "archive_id": "surveyofwesternp03conduoft",
+    "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+    "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 3",
+    "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+    "tags": [
+      "biblical-geography",
+      "survey",
+      "historical-topography",
+      "archaeology"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 510,
+    "source": "https://archive.org/details/surveyofwesternp03conduoft",
+    "scan_sha256": "97fdb65dbdad36ae2bab02bb3ec6b60c972801865b6f3c705ffe5d5c0273f159"
+  },
+  {
+    "id": "ocrsvc-ad602f3a33fb",
+    "archive_id": "bibleencyclopedi03orruoft",
+    "title": "The International standard Bible encyclopaedia",
+    "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+    "author": "James Orr (general editor)",
+    "tags": [
+      "biblical-geography",
+      "bible-dictionary",
+      "encyclopaedia"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 756,
+    "source": "https://archive.org/details/bibleencyclopedi03orruoft",
+    "scan_sha256": "ad602f3a33fb94b3baea313024077f3ebbfdba47945cfc775eb9bcee1d6d59f4"
+  },
+  {
+    "id": "ocrsvc-b5bb90c4b40f",
+    "archive_id": "39020001828030-thehistoricalge",
+    "title": "The historical geography of the Holy Land, especially in relation to the history of Israel and of the early church,",
+    "edition": "Historical Geography of the Holy Land, 1894",
+    "author": "George Adam Smith",
+    "tags": [
+      "biblical-geography",
+      "historical-topography",
+      "historical-geography"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 756,
+    "source": "https://archive.org/details/39020001828030-thehistoricalge",
+    "scan_sha256": "b5bb90c4b40f781009251fa06cf5be07e543f39a745521935236a93879b4ed98"
+  },
+  {
+    "id": "ocrsvc-e850b273569a",
+    "archive_id": "bibleencyclopedi02orruoft",
+    "title": "The International standard Bible encyclopaedia",
+    "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+    "author": "James Orr (general editor)",
+    "tags": [
+      "biblical-geography",
+      "bible-dictionary",
+      "encyclopaedia"
+    ],
+    "status": "raw-ocr-unproofread",
+    "pages": 738,
+    "source": "https://archive.org/details/bibleencyclopedi02orruoft",
+    "scan_sha256": "e850b273569a95b466f0795e485038955fed599292b353a19e53eda08867ccb3"
+  }
+]

@@ -297,6 +297,234 @@
      "pages_with_detected_lines": 817
     }
    ]
+  },
+  {
+   "tag": "raw-ocr-bible-places-20261206-v1",
+   "title": "Bible places and historical geography — raw OCR",
+   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v1",
+   "assets": {
+    "ocr-manifest.json": "adf9dd4e137dea64b8d6e761da421c6fd6f25ae8adb983771757153ff7fcfd10",
+    "open-library-raw-ocr-bible-places-20261206-v1-reference-cc0-pd.tar.gz": "57544890e79da1cfb3f5e79db31fca615279b5cbc919b89366ab77903dc1d444",
+    "release-manifest.json": "30c24066ca90ff73829b3ac6b9380dc1e39502ef17fa9edbc5ccccf3ce0f0f38"
+   },
+   "works": [
+    {
+     "work": "ocrsvc-42642a79a4eb",
+     "title": "The International standard Bible encyclopaedia",
+     "author": "James Orr (general editor)",
+     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+     "language": "eng",
+     "source_url": "https://archive.org/details/bibleencyclopaed01unknuoft",
+     "scan": {
+      "url": "https://archive.org/download/bibleencyclopaed01unknuoft/bibleencyclopaed01unknuoft.pdf",
+      "details_url": "https://archive.org/details/bibleencyclopaed01unknuoft",
+      "sha256": "42642a79a4ebf089844f0dbac66451d04a4bece3903629c8a4504a10637f2e75"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-42642a79a4eb",
+     "jsonl_sha256": "216aaa1dc7ace384ce9ae1bd2862a332f5b6211d51e86486bca5dc9299e0fcb6",
+     "pdf_pages": 706,
+     "pages_with_detected_lines": 693,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-663c17e6fadb",
+     "title": "The International standard Bible encyclopaedia",
+     "author": "James Orr (general editor)",
+     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+     "language": "eng",
+     "source_url": "https://archive.org/details/bibleencyclopedi04orruoft",
+     "scan": {
+      "url": "https://archive.org/download/bibleencyclopedi04orruoft/bibleencyclopedi04orruoft.pdf",
+      "details_url": "https://archive.org/details/bibleencyclopedi04orruoft",
+      "sha256": "663c17e6fadb46717081b411c46b433438ca7dc202369dac17eca1a5b51d340d"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-663c17e6fadb",
+     "jsonl_sha256": "19e46c61e9eb50ac5ecea388bd00c57df15cc64360404fa7e82084a361d94a89",
+     "pdf_pages": 750,
+     "pages_with_detected_lines": 739,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-68f7de5d5cb7",
+     "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+     "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+     "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 2",
+     "language": "eng",
+     "source_url": "https://archive.org/details/surveyofwesternp02conduoft",
+     "scan": {
+      "url": "https://archive.org/download/surveyofwesternp02conduoft/surveyofwesternp02conduoft.pdf",
+      "details_url": "https://archive.org/details/surveyofwesternp02conduoft",
+      "sha256": "68f7de5d5cb7761dbd562092ebd4bee33cbca489838c7d46fde70dcdb4be2de0"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-68f7de5d5cb7",
+     "jsonl_sha256": "de3944002466d3c3411e15d8c4e2ab7a876c36360d4257d3b0c1fee8cab8d09d",
+     "pdf_pages": 508,
+     "pages_with_detected_lines": 476,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-8e1cdb805e71",
+     "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+     "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+     "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 1",
+     "language": "eng",
+     "source_url": "https://archive.org/details/surveyofwesternp01conduoft",
+     "scan": {
+      "url": "https://archive.org/download/surveyofwesternp01conduoft/surveyofwesternp01conduoft.pdf",
+      "details_url": "https://archive.org/details/surveyofwesternp01conduoft",
+      "sha256": "8e1cdb805e718667da748428aed0ebc343f4947d52daf233d49ff33dbad279bb"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-8e1cdb805e71",
+     "jsonl_sha256": "f44b91806f570f1d531a67baac5ccfc23c25354c3d7da80b52b3229441b59607",
+     "pdf_pages": 493,
+     "pages_with_detected_lines": 457,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-97fdb65dbdad",
+     "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+     "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+     "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 3",
+     "language": "eng",
+     "source_url": "https://archive.org/details/surveyofwesternp03conduoft",
+     "scan": {
+      "url": "https://archive.org/download/surveyofwesternp03conduoft/surveyofwesternp03conduoft.pdf",
+      "details_url": "https://archive.org/details/surveyofwesternp03conduoft",
+      "sha256": "97fdb65dbdad36ae2bab02bb3ec6b60c972801865b6f3c705ffe5d5c0273f159"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-97fdb65dbdad",
+     "jsonl_sha256": "d5fb73da8129788b8a665bd7ef98613f37a6def5450e5036d607415b9ea89038",
+     "pdf_pages": 510,
+     "pages_with_detected_lines": 482,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-ad602f3a33fb",
+     "title": "The International standard Bible encyclopaedia",
+     "author": "James Orr (general editor)",
+     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+     "language": "eng",
+     "source_url": "https://archive.org/details/bibleencyclopedi03orruoft",
+     "scan": {
+      "url": "https://archive.org/download/bibleencyclopedi03orruoft/bibleencyclopedi03orruoft.pdf",
+      "details_url": "https://archive.org/details/bibleencyclopedi03orruoft",
+      "sha256": "ad602f3a33fb94b3baea313024077f3ebbfdba47945cfc775eb9bcee1d6d59f4"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-ad602f3a33fb",
+     "jsonl_sha256": "842ef50bc23d440f4dad49e2944a1acc4e26d98862cf7235ecb5218e09dc4036",
+     "pdf_pages": 756,
+     "pages_with_detected_lines": 747,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-b5bb90c4b40f",
+     "title": "The historical geography of the Holy Land, especially in relation to the history of Israel and of the early church,",
+     "author": "George Adam Smith",
+     "edition": "Historical Geography of the Holy Land, 1894",
+     "language": "eng",
+     "source_url": "https://archive.org/details/39020001828030-thehistoricalge",
+     "scan": {
+      "url": "https://archive.org/download/39020001828030-thehistoricalge/HighRes_39020001828030.pdf",
+      "details_url": "https://archive.org/details/39020001828030-thehistoricalge",
+      "sha256": "b5bb90c4b40f781009251fa06cf5be07e543f39a745521935236a93879b4ed98"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-b5bb90c4b40f",
+     "jsonl_sha256": "5d012c18e0bf964bbf01905f04ee86c465da4ef5d92d481f1ed7f83ba9c0a0d6",
+     "pdf_pages": 756,
+     "pages_with_detected_lines": 724,
+     "merge_notes": []
+    },
+    {
+     "work": "ocrsvc-e850b273569a",
+     "title": "The International standard Bible encyclopaedia",
+     "author": "James Orr (general editor)",
+     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+     "language": "eng",
+     "source_url": "https://archive.org/details/bibleencyclopedi02orruoft",
+     "scan": {
+      "url": "https://archive.org/download/bibleencyclopedi02orruoft/bibleencyclopedi02orruoft.pdf",
+      "details_url": "https://archive.org/details/bibleencyclopedi02orruoft",
+      "sha256": "e850b273569a95b466f0795e485038955fed599292b353a19e53eda08867ccb3"
+     },
+     "license": "Public Domain",
+     "ocr_license": "CC0-1.0",
+     "ocr_model": {
+      "id": "kraken-catmus-latin",
+      "file": "catmus-print-fondue-large.mlmodel",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.10592716",
+      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+     },
+     "artifact_item": "ocrsvc-e850b273569a",
+     "jsonl_sha256": "9c6d6f0d0fd9a441dda54602cc2c4620954fc5595063ec861631310d1d3ef69e",
+     "pdf_pages": 738,
+     "pages_with_detected_lines": 724,
+     "merge_notes": []
+    }
+   ]
   }
  ]
 }
