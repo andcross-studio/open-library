@@ -1,662 +1,2566 @@
 {
- "format": "andcross-ocr-source-pages/1",
- "status": "unproofread OCR",
- "flags": [
-  "unproofread",
-  "uncorrected"
- ],
- "releases": [
-  {
-   "tag": "gibson-didascalia-ocr-r20261204T022154Z",
-   "title": "Didascalia Apostolorum in Syriac, Gibson 1903 — raw page OCR (UNPROOFREAD)",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/gibson-didascalia-ocr-r20261204T022154Z",
-   "assets": {
-    "ocr-manifest.json": "cb7c16561f613534d353f79666a65d45265a9e60fe5481ecce733327a5637f57",
-    "open-library-gibson-didascalia-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f14b37a4aab686d55e251c2d3f8547d0d7415b3545ccedd433990f8b84aa5c9e",
-    "release-manifest.json": "81418c5e09c52ba8359d3cbd45d1f3ba228060404d73ef1c9169c87370fba666"
-   },
-   "works": [
+  "format": "andcross-ocr-source-pages/1",
+  "status": "unproofread OCR",
+  "flags": [
+    "unproofread",
+    "uncorrected"
+  ],
+  "releases": [
     {
-     "work": "didascalia-gibson-1903",
-     "title": "The Didascalia Apostolorum in Syriac (Horae Semiticae I)",
-     "author": "Anonymous (Didascalia Apostolorum)",
-     "edition": "Margaret Dunlop Gibson, Horae Semiticae I (Cambridge University Press, 1903)",
-     "language": "syr",
-     "source_url": "https://archive.org/details/didascaliaaposto0000marg",
-     "scan": {
-      "url": "https://archive.org/download/didascaliaaposto0000marg/didascaliaaposto0000marg.pdf",
-      "details_url": "https://archive.org/details/didascaliaaposto0000marg",
-      "bytes": 18792981,
-      "sha1_ia": "d432af50d67965919cfbbf2b94d06b2aafede4ca"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-mosul-syriac",
-      "file": "mosul_east_syriac.safetensors",
-      "license": "Apache-2.0",
-      "doi": "10.5281/zenodo.24615674",
-      "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
-     },
-     "jsonl_sha256": "75a3445529cebcd358d5af119b38d67e1bb0634109be31ccb9e4d7b9eb6f636a",
-     "pdf_pages": 254,
-     "pages_with_detected_lines": 251
-    }
-   ]
-  },
-  {
-   "tag": "migne-pg-cyril-ocr-r20261204T022154Z",
-   "title": "Cyril of Alexandria, Migne PG 68 and 71 — raw page OCR (UNPROOFREAD)",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T022154Z",
-   "assets": {
-    "ocr-manifest.json": "3bee1ed4c71537344bba88df7839854405b49674034f059287507b05c01ce07a",
-    "open-library-migne-pg-cyril-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f8da85a7c1ef80511cf735249b7b624871d89bf73e78d94eafa75f17abb1c25c",
-    "release-manifest.json": "89f5401f7c604943d314c9758da902f28ea0ea2531181a50b04921a7ec2954b7"
-   },
-   "works": [
-    {
-     "work": "cyril-alexandria-pg68",
-     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 68",
-     "author": "Cyril of Alexandria",
-     "edition": "J.-P. Migne, Patrologia Graeca Vol. 68 (Paris, 1859–1864)",
-     "language": "grc",
-     "source_url": "https://archive.org/details/PatrologiaGraeca",
-     "scan": {
-      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20068.pdf",
-      "details_url": "https://archive.org/details/PatrologiaGraeca",
-      "bytes": 80545444,
-      "sha1_ia": "5a05aebb1612296b716b3db148611fd5c933ffe2"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-cllg-greek",
-      "file": "cllg_polytonic_greek_v3.safetensors",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.23999544",
-      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-     },
-     "jsonl_sha256": "70e0d8a72f93ef4b29a726eed7c0d568450ddc626e56d8217263237df3ca758a",
-     "pdf_pages": 622,
-     "pages_with_detected_lines": 620
+      "tag": "gibson-didascalia-ocr-r20261204T022154Z",
+      "title": "Didascalia Apostolorum in Syriac, Gibson 1903 — raw page OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/gibson-didascalia-ocr-r20261204T022154Z",
+      "assets": {
+        "ocr-manifest.json": "cb7c16561f613534d353f79666a65d45265a9e60fe5481ecce733327a5637f57",
+        "open-library-gibson-didascalia-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f14b37a4aab686d55e251c2d3f8547d0d7415b3545ccedd433990f8b84aa5c9e",
+        "release-manifest.json": "81418c5e09c52ba8359d3cbd45d1f3ba228060404d73ef1c9169c87370fba666"
+      },
+      "works": [
+        {
+          "work": "didascalia-gibson-1903",
+          "title": "The Didascalia Apostolorum in Syriac (Horae Semiticae I)",
+          "author": "Anonymous (Didascalia Apostolorum)",
+          "edition": "Margaret Dunlop Gibson, Horae Semiticae I (Cambridge University Press, 1903)",
+          "language": "syr",
+          "source_url": "https://archive.org/details/didascaliaaposto0000marg",
+          "scan": {
+            "url": "https://archive.org/download/didascaliaaposto0000marg/didascaliaaposto0000marg.pdf",
+            "details_url": "https://archive.org/details/didascaliaaposto0000marg",
+            "bytes": 18792981,
+            "sha1_ia": "d432af50d67965919cfbbf2b94d06b2aafede4ca"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-mosul-syriac",
+            "file": "mosul_east_syriac.safetensors",
+            "license": "Apache-2.0",
+            "doi": "10.5281/zenodo.24615674",
+            "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+          },
+          "jsonl_sha256": "75a3445529cebcd358d5af119b38d67e1bb0634109be31ccb9e4d7b9eb6f636a",
+          "pdf_pages": 254,
+          "pages_with_detected_lines": 251
+        }
+      ]
     },
     {
-     "work": "cyril-alexandria-pg71",
-     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 71",
-     "author": "Cyril of Alexandria",
-     "edition": "J.-P. Migne, Patrologia Graeca Vol. 71 (Paris, 1859–1864)",
-     "language": "grc",
-     "source_url": "https://archive.org/details/PatrologiaGraeca",
-     "scan": {
-      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20071.pdf",
-      "details_url": "https://archive.org/details/PatrologiaGraeca",
-      "bytes": 71459227,
-      "sha1_ia": "12b410b018487470842092f9b066b6d69704ff28"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-cllg-greek",
-      "file": "cllg_polytonic_greek_v3.safetensors",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.23999544",
-      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-     },
-     "jsonl_sha256": "146c6ae9dfbeba7b5a442611c617a7938cfe21f0272f0fd7dca24e540d0d0978",
-     "pdf_pages": 598,
-     "pages_with_detected_lines": 597
-    }
-   ]
-  },
-  {
-   "tag": "migne-pg-cyril-ocr-r20261204T030101Z",
-   "title": "Cyril of Alexandria, Migne PG 72 — raw OCR (UNPROOFREAD)",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T030101Z",
-   "assets": {
-    "ocr-manifest.json": "cf2910cb74a93a147e61f05e2785281d79d889cd25488c10caa745575559d027",
-    "open-library-migne-pg-cyril-ocr-r20261204T030101Z-reference-cc0-pd.tar.gz": "f524e6e2fc7dae294826efb606f078e363c0979a692af39e4b83f54c0832bbee",
-    "release-manifest.json": "1983628556aa7639316006d66cbe276c5e55dc6223d6da2bd860035c06d178b5"
-   },
-   "works": [
-    {
-     "work": "cyril-alexandria-pg72",
-     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 72",
-     "author": "Cyril of Alexandria",
-     "edition": "J.-P. Migne, Patrologia Graeca Vol. 72 (Paris, 1859–1864)",
-     "language": "grc",
-     "source_url": "https://archive.org/details/PatrologiaGraeca",
-     "scan": {
-      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20072.pdf",
-      "details_url": "https://archive.org/details/PatrologiaGraeca",
-      "bytes": 67028618,
-      "sha1_ia": "aba62607d394299844942af751cba3ba622717b4"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-cllg-greek",
-      "file": "cllg_polytonic_greek_v3.safetensors",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.23999544",
-      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-     },
-     "jsonl_sha256": "48794cdefd4e051f6eb9acfe1035e27aeffe6bd62e62d621631b90c98e9bab96",
-     "pdf_pages": 534,
-     "pages_with_detected_lines": 531
-    }
-   ]
-  },
-  {
-   "tag": "migne-pg-cyril-ocr-r20261204T035015Z",
-   "title": "Cyril of Alexandria, Migne PG 73 — raw OCR (UNPROOFREAD)",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T035015Z",
-   "assets": {
-    "ocr-manifest.json": "50dc7fd9c03661fc0f6f4ea9529cd5da31b4f525d18050d81bb92450a806f234",
-    "open-library-migne-pg-cyril-ocr-r20261204T035015Z-reference-cc0-pd.tar.gz": "add6a22a5909c22c8571e6ed6e8f08875c7a59e2cc8f7a75d6081a74067db4ca",
-    "release-manifest.json": "0cc289d752938b36a8375817b64b7b87b1eb1f22efa8d7b5d331fa3d8c7f3bb0"
-   },
-   "works": [
-    {
-     "work": "cyril-alexandria-pg73",
-     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 73",
-     "author": "Cyril of Alexandria",
-     "edition": "J.-P. Migne, Patrologia Graeca Vol. 73 (Paris, 1859–1864)",
-     "language": "grc",
-     "source_url": "https://archive.org/details/PatrologiaGraeca",
-     "scan": {
-      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20073.pdf",
-      "details_url": "https://archive.org/details/PatrologiaGraeca",
-      "bytes": 72666966,
-      "sha1_ia": "5b50c094dd9c7e2c39a70c4888a1e3cde1a3beba"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-cllg-greek",
-      "file": "cllg_polytonic_greek_v3.safetensors",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.23999544",
-      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-     },
-     "jsonl_sha256": "b3123e1f0531780ba3b5dc1da58a4ad3630fa5da5ad56dcc6ddc9552ea552456",
-     "pdf_pages": 576,
-     "pages_with_detected_lines": 574
-    }
-   ]
-  },
-  {
-   "tag": "migne-pg-cyril-ocr-r20261204T044929Z",
-   "title": "Cyril of Alexandria, Migne PG 69 — raw OCR (UNPROOFREAD)",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T044929Z",
-   "assets": {
-    "ocr-manifest.json": "0e373b604ff488f2967458fbfa11c19603dddc838314042df5cf642dfed1dd16",
-    "open-library-migne-pg-cyril-ocr-r20261204T044929Z-reference-cc0-pd.tar.gz": "54d596cb87ae56ec7686097431faf12a48b2ff769b1fdc5c56de3a9c3aeb8fef",
-    "release-manifest.json": "c5909c4c771964b9130ac42bdec7133e52af7a1812cca1d19f2d67356ed2044e"
-   },
-   "works": [
-    {
-     "work": "cyril-alexandria-pg69",
-     "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 69",
-     "author": "Cyril of Alexandria",
-     "edition": "J.-P. Migne, Patrologia Graeca Vol. 69 (Paris, 1859–1864)",
-     "language": "grc",
-     "source_url": "https://archive.org/details/PatrologiaGraeca",
-     "scan": {
-      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20069.pdf",
-      "details_url": "https://archive.org/details/PatrologiaGraeca",
-      "bytes": 84506829,
-      "sha1_ia": "a30b6039d6b1d114151856e16b32f2edaed7fedd"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-cllg-greek",
-      "file": "cllg_polytonic_greek_v3.safetensors",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.23999544",
-      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-     },
-     "jsonl_sha256": "7d11dd078989af284e20256e4db15f20284a14bda58298c7578544b26517e98e",
-     "pdf_pages": 694,
-     "pages_with_detected_lines": 692
-    }
-   ]
-  },
-  {
-   "tag": "migne-pg-maximus-ocr-r20261204T022154Z",
-   "title": "Maximus the Confessor, Migne PG 90 — raw page OCR (UNPROOFREAD)",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-maximus-ocr-r20261204T022154Z",
-   "assets": {
-    "ocr-manifest.json": "54ab1a4ed86f02c138c634464f804c1c9107911c8a45d14cca799a02ea5cf35b",
-    "open-library-migne-pg-maximus-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "33dd5bd600e9f959e08e013c206f052e90be831f209f7984f0209942b20bc805",
-    "release-manifest.json": "63d4fe8fa1b31bde4ea4563a8668f791114aa86ffb2f594484da349beb12a269"
-   },
-   "works": [
-    {
-     "work": "maximus-confessor-pg90",
-     "title": "S. Maximi Confessoris Opera Omnia, Tomus I — Patrologia Graeca, Vol. 90",
-     "author": "Maximus the Confessor",
-     "edition": "J.-P. Migne, Patrologia Graeca Vol. 90 (Paris, 1860)",
-     "language": "grc",
-     "source_url": "https://archive.org/details/PatrologiaGraeca",
-     "scan": {
-      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20090.pdf",
-      "details_url": "https://archive.org/details/PatrologiaGraeca",
-      "bytes": 101172974,
-      "sha1_ia": "0132cdafb154b86cc7df9ab36a5d124aa9cf2038"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-cllg-greek",
-      "file": "cllg_polytonic_greek_v3.safetensors",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.23999544",
-      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-     },
-     "jsonl_sha256": "f8a7b8b5de862b9b695061b4d5bd54442ba1b3c2241e19eb055b3085e65fe1c6",
-     "pdf_pages": 757,
-     "pages_with_detected_lines": 755
-    }
-   ]
-  },
-  {
-   "tag": "raw-ocr-maximus-confessor-pg91-r20261204T160857Z",
-   "title": "S. Maximi Confessoris Opera Omnia, Tomus II — Patrologia Graeca, Vol. 91 — raw OCR (UNPROOFREAD)",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-maximus-confessor-pg91-r20261204T160857Z",
-   "assets": {
-    "ocr-manifest.json": "33c479b39a6230f8f561f2fda305bfb944e006812695c503bf0b68dbc285718f",
-    "open-library-raw-ocr-maximus-confessor-pg91-r20261204T160857Z-reference-cc0-pd.tar.gz": "7de1a72a9276b95e4bf2ab9b5f4ebbeb46e4d7c556aac11f23a92477604baa24",
-    "release-manifest.json": "4ffff2fb777b87caffeeb3eb670e09b1fef26914e8744dfceff19ebc58e8832a"
-   },
-   "works": [
-    {
-     "work": "maximus-confessor-pg91",
-     "title": "S. Maximi Confessoris Opera Omnia, Tomus II — Patrologia Graeca, Vol. 91",
-     "author": "Maximus the Confessor",
-     "edition": "J.-P. Migne, Patrologia Graeca Vol. 91 (Paris, 1860)",
-     "language": "grc",
-     "source_url": "https://archive.org/details/PatrologiaGraeca",
-     "scan": {
-      "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20091.pdf",
-      "details_url": "https://archive.org/details/PatrologiaGraeca",
-      "bytes": 98245599,
-      "sha1_ia": "1a093e8e631719ac8358896c45666e82d3aa5e77"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-cllg-greek",
-      "file": "cllg_polytonic_greek_v3.safetensors",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.23999544",
-      "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
-     },
-     "jsonl_sha256": "6cb42aecb2611a991f73305597578562063f0476384367648dedaec3f9d5c2a6",
-     "pdf_pages": 818,
-     "pages_with_detected_lines": 817
-    }
-   ]
-  },
-  {
-   "tag": "raw-ocr-bible-places-20261206-v1",
-   "title": "Bible places and historical geography — raw OCR",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v1",
-   "assets": {
-    "ocr-manifest.json": "adf9dd4e137dea64b8d6e761da421c6fd6f25ae8adb983771757153ff7fcfd10",
-    "open-library-raw-ocr-bible-places-20261206-v1-reference-cc0-pd.tar.gz": "57544890e79da1cfb3f5e79db31fca615279b5cbc919b89366ab77903dc1d444",
-    "release-manifest.json": "30c24066ca90ff73829b3ac6b9380dc1e39502ef17fa9edbc5ccccf3ce0f0f38"
-   },
-   "works": [
-    {
-     "work": "ocrsvc-42642a79a4eb",
-     "title": "The International standard Bible encyclopaedia",
-     "author": "James Orr (general editor)",
-     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
-     "language": "eng",
-     "source_url": "https://archive.org/details/bibleencyclopaed01unknuoft",
-     "scan": {
-      "url": "https://archive.org/download/bibleencyclopaed01unknuoft/bibleencyclopaed01unknuoft.pdf",
-      "details_url": "https://archive.org/details/bibleencyclopaed01unknuoft",
-      "sha256": "42642a79a4ebf089844f0dbac66451d04a4bece3903629c8a4504a10637f2e75"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-42642a79a4eb",
-     "jsonl_sha256": "216aaa1dc7ace384ce9ae1bd2862a332f5b6211d51e86486bca5dc9299e0fcb6",
-     "pdf_pages": 706,
-     "pages_with_detected_lines": 693,
-     "merge_notes": []
+      "tag": "migne-pg-cyril-ocr-r20261204T022154Z",
+      "title": "Cyril of Alexandria, Migne PG 68 and 71 — raw page OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T022154Z",
+      "assets": {
+        "ocr-manifest.json": "3bee1ed4c71537344bba88df7839854405b49674034f059287507b05c01ce07a",
+        "open-library-migne-pg-cyril-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "f8da85a7c1ef80511cf735249b7b624871d89bf73e78d94eafa75f17abb1c25c",
+        "release-manifest.json": "89f5401f7c604943d314c9758da902f28ea0ea2531181a50b04921a7ec2954b7"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg68",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 68",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 68 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20068.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 80545444,
+            "sha1_ia": "5a05aebb1612296b716b3db148611fd5c933ffe2"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "70e0d8a72f93ef4b29a726eed7c0d568450ddc626e56d8217263237df3ca758a",
+          "pdf_pages": 622,
+          "pages_with_detected_lines": 620
+        },
+        {
+          "work": "cyril-alexandria-pg71",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 71",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 71 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20071.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 71459227,
+            "sha1_ia": "12b410b018487470842092f9b066b6d69704ff28"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "146c6ae9dfbeba7b5a442611c617a7938cfe21f0272f0fd7dca24e540d0d0978",
+          "pdf_pages": 598,
+          "pages_with_detected_lines": 597
+        }
+      ]
     },
     {
-     "work": "ocrsvc-663c17e6fadb",
-     "title": "The International standard Bible encyclopaedia",
-     "author": "James Orr (general editor)",
-     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
-     "language": "eng",
-     "source_url": "https://archive.org/details/bibleencyclopedi04orruoft",
-     "scan": {
-      "url": "https://archive.org/download/bibleencyclopedi04orruoft/bibleencyclopedi04orruoft.pdf",
-      "details_url": "https://archive.org/details/bibleencyclopedi04orruoft",
-      "sha256": "663c17e6fadb46717081b411c46b433438ca7dc202369dac17eca1a5b51d340d"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-663c17e6fadb",
-     "jsonl_sha256": "19e46c61e9eb50ac5ecea388bd00c57df15cc64360404fa7e82084a361d94a89",
-     "pdf_pages": 750,
-     "pages_with_detected_lines": 739,
-     "merge_notes": []
+      "tag": "migne-pg-cyril-ocr-r20261204T030101Z",
+      "title": "Cyril of Alexandria, Migne PG 72 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T030101Z",
+      "assets": {
+        "ocr-manifest.json": "cf2910cb74a93a147e61f05e2785281d79d889cd25488c10caa745575559d027",
+        "open-library-migne-pg-cyril-ocr-r20261204T030101Z-reference-cc0-pd.tar.gz": "f524e6e2fc7dae294826efb606f078e363c0979a692af39e4b83f54c0832bbee",
+        "release-manifest.json": "1983628556aa7639316006d66cbe276c5e55dc6223d6da2bd860035c06d178b5"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg72",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 72",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 72 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20072.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 67028618,
+            "sha1_ia": "aba62607d394299844942af751cba3ba622717b4"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "48794cdefd4e051f6eb9acfe1035e27aeffe6bd62e62d621631b90c98e9bab96",
+          "pdf_pages": 534,
+          "pages_with_detected_lines": 531
+        }
+      ]
     },
     {
-     "work": "ocrsvc-68f7de5d5cb7",
-     "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
-     "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
-     "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 2",
-     "language": "eng",
-     "source_url": "https://archive.org/details/surveyofwesternp02conduoft",
-     "scan": {
-      "url": "https://archive.org/download/surveyofwesternp02conduoft/surveyofwesternp02conduoft.pdf",
-      "details_url": "https://archive.org/details/surveyofwesternp02conduoft",
-      "sha256": "68f7de5d5cb7761dbd562092ebd4bee33cbca489838c7d46fde70dcdb4be2de0"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-68f7de5d5cb7",
-     "jsonl_sha256": "de3944002466d3c3411e15d8c4e2ab7a876c36360d4257d3b0c1fee8cab8d09d",
-     "pdf_pages": 508,
-     "pages_with_detected_lines": 476,
-     "merge_notes": []
+      "tag": "migne-pg-cyril-ocr-r20261204T035015Z",
+      "title": "Cyril of Alexandria, Migne PG 73 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T035015Z",
+      "assets": {
+        "ocr-manifest.json": "50dc7fd9c03661fc0f6f4ea9529cd5da31b4f525d18050d81bb92450a806f234",
+        "open-library-migne-pg-cyril-ocr-r20261204T035015Z-reference-cc0-pd.tar.gz": "add6a22a5909c22c8571e6ed6e8f08875c7a59e2cc8f7a75d6081a74067db4ca",
+        "release-manifest.json": "0cc289d752938b36a8375817b64b7b87b1eb1f22efa8d7b5d331fa3d8c7f3bb0"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg73",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 73",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 73 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20073.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 72666966,
+            "sha1_ia": "5b50c094dd9c7e2c39a70c4888a1e3cde1a3beba"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "b3123e1f0531780ba3b5dc1da58a4ad3630fa5da5ad56dcc6ddc9552ea552456",
+          "pdf_pages": 576,
+          "pages_with_detected_lines": 574
+        }
+      ]
     },
     {
-     "work": "ocrsvc-8e1cdb805e71",
-     "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
-     "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
-     "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 1",
-     "language": "eng",
-     "source_url": "https://archive.org/details/surveyofwesternp01conduoft",
-     "scan": {
-      "url": "https://archive.org/download/surveyofwesternp01conduoft/surveyofwesternp01conduoft.pdf",
-      "details_url": "https://archive.org/details/surveyofwesternp01conduoft",
-      "sha256": "8e1cdb805e718667da748428aed0ebc343f4947d52daf233d49ff33dbad279bb"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-8e1cdb805e71",
-     "jsonl_sha256": "f44b91806f570f1d531a67baac5ccfc23c25354c3d7da80b52b3229441b59607",
-     "pdf_pages": 493,
-     "pages_with_detected_lines": 457,
-     "merge_notes": []
+      "tag": "migne-pg-cyril-ocr-r20261204T044929Z",
+      "title": "Cyril of Alexandria, Migne PG 69 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-cyril-ocr-r20261204T044929Z",
+      "assets": {
+        "ocr-manifest.json": "0e373b604ff488f2967458fbfa11c19603dddc838314042df5cf642dfed1dd16",
+        "open-library-migne-pg-cyril-ocr-r20261204T044929Z-reference-cc0-pd.tar.gz": "54d596cb87ae56ec7686097431faf12a48b2ff769b1fdc5c56de3a9c3aeb8fef",
+        "release-manifest.json": "c5909c4c771964b9130ac42bdec7133e52af7a1812cca1d19f2d67356ed2044e"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg69",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 69",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 69 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20069.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 84506829,
+            "sha1_ia": "a30b6039d6b1d114151856e16b32f2edaed7fedd"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "7d11dd078989af284e20256e4db15f20284a14bda58298c7578544b26517e98e",
+          "pdf_pages": 694,
+          "pages_with_detected_lines": 692
+        }
+      ]
     },
     {
-     "work": "ocrsvc-97fdb65dbdad",
-     "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
-     "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
-     "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 3",
-     "language": "eng",
-     "source_url": "https://archive.org/details/surveyofwesternp03conduoft",
-     "scan": {
-      "url": "https://archive.org/download/surveyofwesternp03conduoft/surveyofwesternp03conduoft.pdf",
-      "details_url": "https://archive.org/details/surveyofwesternp03conduoft",
-      "sha256": "97fdb65dbdad36ae2bab02bb3ec6b60c972801865b6f3c705ffe5d5c0273f159"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-97fdb65dbdad",
-     "jsonl_sha256": "d5fb73da8129788b8a665bd7ef98613f37a6def5450e5036d607415b9ea89038",
-     "pdf_pages": 510,
-     "pages_with_detected_lines": 482,
-     "merge_notes": []
+      "tag": "migne-pg-maximus-ocr-r20261204T022154Z",
+      "title": "Maximus the Confessor, Migne PG 90 — raw page OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/migne-pg-maximus-ocr-r20261204T022154Z",
+      "assets": {
+        "ocr-manifest.json": "54ab1a4ed86f02c138c634464f804c1c9107911c8a45d14cca799a02ea5cf35b",
+        "open-library-migne-pg-maximus-ocr-r20261204T022154Z-reference-cc0-pd.tar.gz": "33dd5bd600e9f959e08e013c206f052e90be831f209f7984f0209942b20bc805",
+        "release-manifest.json": "63d4fe8fa1b31bde4ea4563a8668f791114aa86ffb2f594484da349beb12a269"
+      },
+      "works": [
+        {
+          "work": "maximus-confessor-pg90",
+          "title": "S. Maximi Confessoris Opera Omnia, Tomus I — Patrologia Graeca, Vol. 90",
+          "author": "Maximus the Confessor",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 90 (Paris, 1860)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20090.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 101172974,
+            "sha1_ia": "0132cdafb154b86cc7df9ab36a5d124aa9cf2038"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "f8a7b8b5de862b9b695061b4d5bd54442ba1b3c2241e19eb055b3085e65fe1c6",
+          "pdf_pages": 757,
+          "pages_with_detected_lines": 755
+        }
+      ]
     },
     {
-     "work": "ocrsvc-ad602f3a33fb",
-     "title": "The International standard Bible encyclopaedia",
-     "author": "James Orr (general editor)",
-     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
-     "language": "eng",
-     "source_url": "https://archive.org/details/bibleencyclopedi03orruoft",
-     "scan": {
-      "url": "https://archive.org/download/bibleencyclopedi03orruoft/bibleencyclopedi03orruoft.pdf",
-      "details_url": "https://archive.org/details/bibleencyclopedi03orruoft",
-      "sha256": "ad602f3a33fb94b3baea313024077f3ebbfdba47945cfc775eb9bcee1d6d59f4"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-ad602f3a33fb",
-     "jsonl_sha256": "842ef50bc23d440f4dad49e2944a1acc4e26d98862cf7235ecb5218e09dc4036",
-     "pdf_pages": 756,
-     "pages_with_detected_lines": 747,
-     "merge_notes": []
+      "tag": "raw-ocr-adomnan-columba-huyshe-1905-r20261204T132008Z",
+      "title": "The Life of Saint Columba (Columb-Kille) A.D. 521-597, Founder of the Monastery of Iona — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-adomnan-columba-huyshe-1905-r20261204T132008Z",
+      "assets": {
+        "ocr-manifest.json": "fc35580df878825745eeecd6909015f3a45118f5122270f67aee319d9bcea021",
+        "open-library-raw-ocr-adomnan-columba-huyshe-1905-r20261204T132008Z-reference-cc0-pd.tar.gz": "255ead5f4f58143c4be21f1f8cd68046000d953a810389f64e58236a0ef36d99",
+        "release-manifest.json": "8ca8502531f9e415b56658845c461fe60c27095aa5529bedf2ba35a383b8b5fb"
+      },
+      "works": [
+        {
+          "work": "adomnan-columba-huyshe-1905",
+          "title": "The Life of Saint Columba (Columb-Kille) A.D. 521-597, Founder of the Monastery of Iona",
+          "author": "Adomnan of Iona",
+          "edition": "Wentworth Huyshe, trans. (London: Routledge, 1905)",
+          "language": "en",
+          "source_url": "https://archive.org/details/lifeofsaintcolum00adam",
+          "scan": {
+            "url": "https://archive.org/download/lifeofsaintcolum00adam/lifeofsaintcolum00adam.pdf",
+            "details_url": "https://archive.org/details/lifeofsaintcolum00adam",
+            "bytes": 12445397,
+            "sha1_ia": "6a2fff9c0d67d882c9fd3d82f650deb678f25041",
+            "sha256": "81e660038b2410bf501ead57f61472737fe1419692206bc37f65dbfed071a6b5"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "8a8448fc389c7a69c5c95961189d05916cf0121dcf34260b158f61a1bc744cc1",
+          "pdf_pages": 328,
+          "pages_with_detected_lines": 320
+        }
+      ]
     },
     {
-     "work": "ocrsvc-b5bb90c4b40f",
-     "title": "The historical geography of the Holy Land, especially in relation to the history of Israel and of the early church,",
-     "author": "George Adam Smith",
-     "edition": "Historical Geography of the Holy Land, 1894",
-     "language": "eng",
-     "source_url": "https://archive.org/details/39020001828030-thehistoricalge",
-     "scan": {
-      "url": "https://archive.org/download/39020001828030-thehistoricalge/HighRes_39020001828030.pdf",
-      "details_url": "https://archive.org/details/39020001828030-thehistoricalge",
-      "sha256": "b5bb90c4b40f781009251fa06cf5be07e543f39a745521935236a93879b4ed98"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-b5bb90c4b40f",
-     "jsonl_sha256": "5d012c18e0bf964bbf01905f04ee86c465da4ef5d92d481f1ed7f83ba9c0a0d6",
-     "pdf_pages": 756,
-     "pages_with_detected_lines": 724,
-     "merge_notes": []
+      "tag": "raw-ocr-anselm-pl158-r20261205T052125Z",
+      "title": "S. Anselmi Cantuariensis Opera Omnia (Patrologia Latina, Vol. 158) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-anselm-pl158-r20261205T052125Z",
+      "assets": {
+        "ocr-manifest.json": "4a65e878c6977c5be2c3bcb664bde20df57c939bf9f235264ff940321c3280eb",
+        "open-library-raw-ocr-anselm-pl158-r20261205T052125Z-reference-cc0-pd.tar.gz": "f904bc972a2c51cd91304f8282d8b4147687ed631b3f0f27a18bff5bde840898",
+        "release-manifest.json": "aacc57bf114be866462c0ad1431a906735959c91edc78c8bb02f6f9eadc25cac"
+      },
+      "works": [
+        {
+          "work": "anselm-pl158",
+          "title": "S. Anselmi Cantuariensis Opera Omnia (Patrologia Latina, Vol. 158)",
+          "author": "Anselm of Canterbury",
+          "edition": "J.-P. Migne, Patrologia Latina Vol. 158 (Paris, 1853)",
+          "language": "la",
+          "source_url": "https://archive.org/details/patrologiaecur158mign",
+          "scan": {
+            "url": "https://archive.org/download/patrologiaecur158mign/patrologiaecur158mign.pdf",
+            "details_url": "https://archive.org/details/patrologiaecur158mign",
+            "bytes": 75395724,
+            "sha1_ia": "150f90cb395b71cb8da9762b2ace526341a9466d"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "ba8b984f76952c1bbcda7efc25680ff0500a8dcde31f60fc8c2682953fb00901",
+          "pdf_pages": 620,
+          "pages_with_detected_lines": 615
+        }
+      ]
     },
     {
-     "work": "ocrsvc-e850b273569a",
-     "title": "The International standard Bible encyclopaedia",
-     "author": "James Orr (general editor)",
-     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
-     "language": "eng",
-     "source_url": "https://archive.org/details/bibleencyclopedi02orruoft",
-     "scan": {
-      "url": "https://archive.org/download/bibleencyclopedi02orruoft/bibleencyclopedi02orruoft.pdf",
-      "details_url": "https://archive.org/details/bibleencyclopedi02orruoft",
-      "sha256": "e850b273569a95b466f0795e485038955fed599292b353a19e53eda08867ccb3"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-e850b273569a",
-     "jsonl_sha256": "9c6d6f0d0fd9a441dda54602cc2c4620954fc5595063ec861631310d1d3ef69e",
-     "pdf_pages": 738,
-     "pages_with_detected_lines": 724,
-     "merge_notes": []
+      "tag": "raw-ocr-aphrahat-parisot-1894-v1-r20261204T193624Z",
+      "title": "Aphraatis Sapientis Persae Demonstrationes I–XXII (Patrologia Syriaca, Pars I, Tomus I) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aphrahat-parisot-1894-v1-r20261204T193624Z",
+      "assets": {
+        "ocr-manifest.json": "0fd94fec54ae54a4c1dc6a9a178e4623881e22e6491ac50f4ce99651f547fd27",
+        "open-library-raw-ocr-aphrahat-parisot-1894-v1-r20261204T193624Z-reference-cc0-pd.tar.gz": "b54426bb526ac534e78917190295c7836325e85add632e69451e06cfa5d1e8a9",
+        "release-manifest.json": "7b96e2f88cf76a81cc201a0218649c3277df39cd6d60d0e563715841693f7adc"
+      },
+      "works": [
+        {
+          "work": "aphrahat-parisot-1894-v1",
+          "title": "Aphraatis Sapientis Persae Demonstrationes I–XXII (Patrologia Syriaca, Pars I, Tomus I)",
+          "author": "Aphrahat the Persian Sage",
+          "edition": "Jean Parisot & René Graffin, Patrologia Syriaca I.1 (Paris: Firmin-Didot, 1894)",
+          "language": "syr",
+          "source_url": "https://archive.org/details/patrologiasyriac01graf",
+          "scan": {
+            "url": "https://archive.org/download/patrologiasyriac01graf/patrologiasyriac01graf.pdf",
+            "details_url": "https://archive.org/details/patrologiasyriac01graf",
+            "bytes": 40935387,
+            "sha1_ia": "2475886c265db091183a10305a803228a9afe885"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-mosul-syriac",
+            "file": "mosul_east_syriac.safetensors",
+            "license": "Apache-2.0",
+            "doi": "10.5281/zenodo.24615674",
+            "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+          },
+          "jsonl_sha256": "4dff2a1fd1f9411948b59633253152eca1184617942509d170be32c693618c4b",
+          "pdf_pages": 634,
+          "pages_with_detected_lines": 617
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aphrahat-parisot-1907-v2-r20261204T203709Z",
+      "title": "Aphraatis Sapientis Persae Demonstratio XXIII et Indices (Patrologia Syriaca, Pars I, Tomus II) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aphrahat-parisot-1907-v2-r20261204T203709Z",
+      "assets": {
+        "ocr-manifest.json": "529acefae1b4cf8186d5dc236b5365f733c1d16342f804ca51a633d28a934608",
+        "open-library-raw-ocr-aphrahat-parisot-1907-v2-r20261204T203709Z-reference-cc0-pd.tar.gz": "ee9e4a315ad17f5ed3f86cd25de619b93416c54373a4d294a0156ced72c89cc8",
+        "release-manifest.json": "9866e3fcadd7fb190d465ebb4c085929872142cf20bd2c73920617d521a13f2a"
+      },
+      "works": [
+        {
+          "work": "aphrahat-parisot-1907-v2",
+          "title": "Aphraatis Sapientis Persae Demonstratio XXIII et Indices (Patrologia Syriaca, Pars I, Tomus II)",
+          "author": "Aphrahat the Persian Sage",
+          "edition": "Jean Parisot & René Graffin, Patrologia Syriaca I.2 (Paris: Firmin-Didot, 1907)",
+          "language": "syr",
+          "source_url": "https://archive.org/details/patrologiasyriac02graf",
+          "scan": {
+            "url": "https://archive.org/download/patrologiasyriac02graf/patrologiasyriac02graf.pdf",
+            "details_url": "https://archive.org/details/patrologiasyriac02graf",
+            "bytes": 27978673,
+            "sha1_ia": "1d619238a0b1c965bd3eee939723a9e38a340679"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-mosul-syriac",
+            "file": "mosul_east_syriac.safetensors",
+            "license": "Apache-2.0",
+            "doi": "10.5281/zenodo.24615674",
+            "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+          },
+          "jsonl_sha256": "36d8d465b4605e9b64cf749dbc42a968068de5e02c2342a38adf9ae6a4fc54b8",
+          "pdf_pages": 741,
+          "pages_with_detected_lines": 738
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-scg-marietti-1905-r20261205T123819Z",
+      "title": "Summa Contra Gentiles seu De Veritate Catholicae Fidei (Turin 1905 Manual Edition) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-scg-marietti-1905-r20261205T123819Z",
+      "assets": {
+        "ocr-manifest.json": "7ee173fa7cd34990ed594f0ad447b0edd808ba1f5414f6d4f542559919653a05",
+        "open-library-raw-ocr-aquinas-scg-marietti-1905-r20261205T123819Z-reference-cc0-pd.tar.gz": "bb97cfcbc76bc56c619658c7dd23412d8ab8bb1f3430d3adb7b0111b301c99b3",
+        "release-manifest.json": "2820ab2d61230c25cae602ee347c042ca33cc24035dd432fd8798c44a7d89a43"
+      },
+      "works": [
+        {
+          "work": "aquinas-scg-marietti-1905",
+          "title": "Summa Contra Gentiles seu De Veritate Catholicae Fidei (Turin 1905 Manual Edition)",
+          "author": "Thomas Aquinas",
+          "edition": "J. F. B. M. de Rubeis apparatus (Turin: Marietti, 1905)",
+          "language": "la",
+          "source_url": "https://archive.org/details/summacontragenti0000thom",
+          "scan": {
+            "url": "https://archive.org/download/summacontragenti0000thom/summacontragenti0000thom.pdf",
+            "details_url": "https://archive.org/details/summacontragenti0000thom",
+            "bytes": 50923811,
+            "sha1_ia": "3449c0a570f403b88ced624f89815dff52ba43b9"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "23470998f55ba59f0156e7fa9af6de5efd432f904a78cd9a2f468f48c58a1caa",
+          "pdf_pages": 590,
+          "pages_with_detected_lines": 585
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-scg-vives-1874-r20261205T084543Z",
+      "title": "Summa Contra Gentiles (Complete, Bks I–IV) — Opera Omnia (Vivès), Tomus XII — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-scg-vives-1874-r20261205T084543Z",
+      "assets": {
+        "ocr-manifest.json": "6f199f511c89a203c9f3ef156ea1199e586cfb27ef1ebd5b1d9dc4f116552e1d",
+        "open-library-raw-ocr-aquinas-scg-vives-1874-r20261205T084543Z-reference-cc0-pd.tar.gz": "a888866ff21442ccfe650879cd3c1ef22b8b0b913982e52ca11efcf41303ea9d",
+        "release-manifest.json": "32e5750276e7a9d676bf8e5d8c4be058288dee09b09499ebc3bf26bbe88c39d6"
+      },
+      "works": [
+        {
+          "work": "aquinas-scg-vives-1874",
+          "title": "Summa Contra Gentiles (Complete, Bks I–IV) — Opera Omnia (Vivès), Tomus XII",
+          "author": "Thomas Aquinas",
+          "edition": "S. É. Fretté & P. Maré, Opera Omnia Vol. XII (Paris: Louis Vivès, 1874)",
+          "language": "la",
+          "source_url": "https://archive.org/details/doctorisangelici12thom",
+          "scan": {
+            "url": "https://archive.org/download/doctorisangelici12thom/doctorisangelici12thom.pdf",
+            "details_url": "https://archive.org/details/doctorisangelici12thom",
+            "bytes": 86810694,
+            "sha1_ia": "1dbc48d5691ac9cfe163d295ae462ca4d37f7cbb"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "fad6e2c3fe99d2e0506d6d60364b6ece32de5a433dfa5db4d9dd2c023b747806",
+          "pdf_pages": 660,
+          "pages_with_detected_lines": 654
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v04-r20261204T182050Z",
+      "title": "Summa Theologiae, Pars Prima (qq. 1–49) — Editio Leonina, Tomus IV — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v04-r20261204T182050Z",
+      "assets": {
+        "ocr-manifest.json": "f9b6477f71b4a9975a88d9604666b68814dc2cf2c4cf6d4cda88b7150bc997c1",
+        "open-library-raw-ocr-aquinas-st-leonina-v04-r20261204T182050Z-reference-cc0-pd.tar.gz": "96a65b420991ca2fe7a53e5894eee399e625828b88ca26037ac700f6e89ae4b3",
+        "release-manifest.json": "884d346d94a6e4f021b69fd3459a6be31de81c8a80329398057bd79401a21483"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v04",
+          "title": "Summa Theologiae, Pars Prima (qq. 1–49) — Editio Leonina, Tomus IV",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. IV (Rome: Typographia Polyglotta S. C. de Propaganda Fide, 1888; ed. T. M. Zigliara)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui04thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui04thom",
+            "bytes": 50128370,
+            "sha1_ia": "77934e420e403be6b7064f8477a450d33e3697f6"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "875ce375f7290ec6d5b200467f09052eab3d9dd958fe4c5e184ea1d79f4e1860",
+          "pdf_pages": 532,
+          "pages_with_detected_lines": 524
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v05-r20261204T184731Z",
+      "title": "Summa Theologiae, Pars Prima (qq. 50–119) — Editio Leonina, Tomus V — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v05-r20261204T184731Z",
+      "assets": {
+        "ocr-manifest.json": "7c967d92989c5c73a99c38e3ac87bfbf2bcf5aa46e0c7dce325e856dd515bbe8",
+        "open-library-raw-ocr-aquinas-st-leonina-v05-r20261204T184731Z-reference-cc0-pd.tar.gz": "c3bf0041770f63b8daca17816956a40ac4c0a0ae87f4a355bc909022952b2c92",
+        "release-manifest.json": "254277fd5ff411db081b6183e57874f5aa581e495d59e278d0b6691be3fadc19"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v05",
+          "title": "Summa Theologiae, Pars Prima (qq. 50–119) — Editio Leonina, Tomus V",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. V (Rome: Typographia Polyglotta, 1889; ed. T. M. Zigliara)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui5thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui5thom/operaomniaiussui5thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui5thom",
+            "bytes": 418902093,
+            "sha1_ia": "2d0df5e84df66626a428abcc7a543f2ee2e0d29f"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "a6378c7fc81d7c99dd2669b5af23f55baf935a113e98d40ef976fa9ec3a771a0",
+          "pdf_pages": 585,
+          "pages_with_detected_lines": 585
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v06-r20261205T094623Z",
+      "title": "Summa Theologiae, Prima Secundae (qq. 1–70) — Editio Leonina, Tomus VI — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v06-r20261205T094623Z",
+      "assets": {
+        "ocr-manifest.json": "60c543ea615ebac9434fb88059468948d997fa46a0ebb3c4ba59465002ad2ac1",
+        "open-library-raw-ocr-aquinas-st-leonina-v06-r20261205T094623Z-reference-cc0-pd.tar.gz": "2dd15cff72a471b8f29b2ed1808c7c176d9cf01aa43582603270ee7f7757aba7",
+        "release-manifest.json": "f1cb107c28bed94af8aa291ce4cf099158f5668eb5e295064e380e8b3d9be1cd"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v06",
+          "title": "Summa Theologiae, Prima Secundae (qq. 1–70) — Editio Leonina, Tomus VI",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. VI (Rome: Typographia Polyglotta, 1891; ed. T. M. Zigliara)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui06thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui06thom/operaomniaiussui06thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui06thom",
+            "bytes": 44399519,
+            "sha1_ia": "cb43de32cd3088706497085573ae723e0351fc55"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "3b5a27e9a7711aeffbc9ef1a8c4bc99ab758b4703052ecc5ae1b8945c1a8f0a0",
+          "pdf_pages": 488,
+          "pages_with_detected_lines": 480
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v07-r20261205T100426Z",
+      "title": "Summa Theologiae, Prima Secundae (qq. 71–114) — Editio Leonina, Tomus VII — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v07-r20261205T100426Z",
+      "assets": {
+        "ocr-manifest.json": "d55acb4e84274bd648defd40695034bbe84d5e92ac7639b25187630c4cb1cea0",
+        "open-library-raw-ocr-aquinas-st-leonina-v07-r20261205T100426Z-reference-cc0-pd.tar.gz": "6b2058ec2d1f7caa15aa37b1e37d2a0880d97144980fd5307e69ce8b563c5187",
+        "release-manifest.json": "8cc238244686719a0c608d0522b59ca5262a760ff4c459d6536bf124ece9e70f"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v07",
+          "title": "Summa Theologiae, Prima Secundae (qq. 71–114) — Editio Leonina, Tomus VII",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. VII (Rome: Typographia Polyglotta, 1892; ed. T. M. Zigliara)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui07thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui07thom/operaomniaiussui07thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui07thom",
+            "bytes": 34577482,
+            "sha1_ia": "62bd3f3640e86658f5e07e4dbe86a80d76137f3d"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "7c4c1b64b1b0fbd701bef58d5000e681e722c6b7068801d1ee71aa88a7e5fa8f",
+          "pdf_pages": 376,
+          "pages_with_detected_lines": 369
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v08-r20261205T110609Z",
+      "title": "Summa Theologiae, Secunda Secundae (qq. 1–56) — Editio Leonina, Tomus VIII — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v08-r20261205T110609Z",
+      "assets": {
+        "ocr-manifest.json": "d7e7d1f38f78d97b3766de6da1f68cb765c9bbbc4bf08e1385629530fe6934ea",
+        "open-library-raw-ocr-aquinas-st-leonina-v08-r20261205T110609Z-reference-cc0-pd.tar.gz": "7cb42a22d2312671184438743d4371d1b17a899b710028ae1c8ab8bf12846791",
+        "release-manifest.json": "d8d5e26c4481617f1726101b1590035c11251fe9d649a4e045d62f1b0fac7c53"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v08",
+          "title": "Summa Theologiae, Secunda Secundae (qq. 1–56) — Editio Leonina, Tomus VIII",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. VIII (Rome: Typographia Polyglotta, 1895; Leonine Commission)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui08thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui08thom/operaomniaiussui08thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui08thom",
+            "bytes": 43199651,
+            "sha1_ia": "458370ead8e81b7c9213a47e0aa39379bff1deae"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "cf4371c7cb70b231511df5675848f95096cceb3109ba08266b308b3247f04be5",
+          "pdf_pages": 468,
+          "pages_with_detected_lines": 457
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v09-r20261205T113550Z",
+      "title": "Summa Theologiae, Secunda Secundae (qq. 57–122) — Editio Leonina, Tomus IX — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v09-r20261205T113550Z",
+      "assets": {
+        "ocr-manifest.json": "bf012fd57b2da902e598fe95dc47c8edfa5f1ee850f17387a13fd21b8fb82f27",
+        "open-library-raw-ocr-aquinas-st-leonina-v09-r20261205T113550Z-reference-cc0-pd.tar.gz": "bfc6877ffe97f3d52714187d178635cd8e2c7e95611dde2af170f677e5fe07a9",
+        "release-manifest.json": "a3306d7921feba47f511bbce5aba3882c896baa3a662cdef762f093c610303b3"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v09",
+          "title": "Summa Theologiae, Secunda Secundae (qq. 57–122) — Editio Leonina, Tomus IX",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. IX (Rome: Typographia Polyglotta, 1897; Leonine Commission)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui09thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui09thom/operaomniaiussui09thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui09thom",
+            "bytes": 49280694,
+            "sha1_ia": "d8912a502c543893be09d8c303be86dfc869484c"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "173f4b2d927a5478d73aa1f3dcf8f4105371bcd0e2ed48a43ec84289463d1221",
+          "pdf_pages": 532,
+          "pages_with_detected_lines": 524
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v10-r20261205T111036Z",
+      "title": "Summa Theologiae, Secunda Secundae (qq. 123–189) — Editio Leonina, Tomus X — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v10-r20261205T111036Z",
+      "assets": {
+        "ocr-manifest.json": "1c007037a551147dfedd356bd0deb068e6f1d4903e177e49a05115b09b0ab3f2",
+        "open-library-raw-ocr-aquinas-st-leonina-v10-r20261205T111036Z-reference-cc0-pd.tar.gz": "15d23ad58bdcb6fc524bfb7b4fa42fbc1312eb446ab611b5f8ddbfe8affe1e9c",
+        "release-manifest.json": "4a0ef4234188c2f436e77a482670c05e3f0ecaa794ab250528571e4e3a50ff93"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v10",
+          "title": "Summa Theologiae, Secunda Secundae (qq. 123–189) — Editio Leonina, Tomus X",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. X (Rome: Typographia Polyglotta, 1899; Leonine Commission)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui10thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui10thom/operaomniaiussui10thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui10thom",
+            "bytes": 57367925,
+            "sha1_ia": "94b8c6b07499a6a3b8953576776f97a6730415ba"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "29721a5919dc09f3989680f5e4f03247732b8ab11109ee085b15d6c63fc0952e",
+          "pdf_pages": 610,
+          "pages_with_detected_lines": 604
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v11-r20261205T114624Z",
+      "title": "Summa Theologiae, Tertia Pars (qq. 1–59) — Editio Leonina, Tomus XI — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v11-r20261205T114624Z",
+      "assets": {
+        "ocr-manifest.json": "a65ffb7759bc30966e5cfaf52b3af3c7287e9cf27c5b5343bc19d714e51662bd",
+        "open-library-raw-ocr-aquinas-st-leonina-v11-r20261205T114624Z-reference-cc0-pd.tar.gz": "08e75d178119ed05ad476b62a74b67d1d5feec51cc36456514fa647c5120cdf4",
+        "release-manifest.json": "132372a15a7e6318977913b60ce91798b546de23d763856568793aa77be2fb8b"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v11",
+          "title": "Summa Theologiae, Tertia Pars (qq. 1–59) — Editio Leonina, Tomus XI",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. XI (Rome: Typographia Polyglotta, 1903; Leonine Commission)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui11thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui11thom/operaomniaiussui11thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui11thom",
+            "bytes": 60447368,
+            "sha1_ia": "d383860c47bb5be893918ddb25442a9d8c58d9c5"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "c7d28d0c1d6a14eb35f905f0e63b48d4efd5128980ede38e0bcd60244379bf24",
+          "pdf_pages": 616,
+          "pages_with_detected_lines": 608
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-aquinas-st-leonina-v12-r20261205T130411Z",
+      "title": "Summa Theologiae, Tertia Pars (qq. 60–90) & Supplementum — Editio Leonina, Tomus XII — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-aquinas-st-leonina-v12-r20261205T130411Z",
+      "assets": {
+        "ocr-manifest.json": "ebf7b1c4569bf3caa73205fb07b6ecab0f7f78444e28d9cdaa6c15b0ed67a704",
+        "open-library-raw-ocr-aquinas-st-leonina-v12-r20261205T130411Z-reference-cc0-pd.tar.gz": "20b32b77529e08fcaa50aa23bbae2a192fcc0df9a3f3df3b96d0131a7a854322",
+        "release-manifest.json": "2b050c9a557bfa6b0be7b6ab87b36b60a56c3cfbb9e3a717efa20005445fb84f"
+      },
+      "works": [
+        {
+          "work": "aquinas-st-leonina-v12",
+          "title": "Summa Theologiae, Tertia Pars (qq. 60–90) & Supplementum — Editio Leonina, Tomus XII",
+          "author": "Thomas Aquinas",
+          "edition": "Editio Leonina, Vol. XII (Rome: Typographia Polyglotta, 1906; Leonine Commission)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operaomniaiussui12thom",
+          "scan": {
+            "url": "https://archive.org/download/operaomniaiussui12thom/operaomniaiussui12thom.pdf",
+            "details_url": "https://archive.org/details/operaomniaiussui12thom",
+            "bytes": 72993955,
+            "sha1_ia": "2ca3d9b24c348b2f470f77658c915ba1262003f1"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "5bde559e5a1191ec2a3c8bfd9080beec491c493b3d102706a053fb42ecf3b03e",
+          "pdf_pages": 728,
+          "pages_with_detected_lines": 716
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bede-he-plummer-1896-v1-r20261205T000727Z",
+      "title": "Venerabilis Baedae Opera Historica, Vol. I (Historia Ecclesiastica Gentis Anglorum) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bede-he-plummer-1896-v1-r20261205T000727Z",
+      "assets": {
+        "ocr-manifest.json": "ea5516f9e306345d3337fac5ccb61e2a63e7f63a97ae3e4b775509c08a550c8b",
+        "open-library-raw-ocr-bede-he-plummer-1896-v1-r20261205T000727Z-reference-cc0-pd.tar.gz": "41d090968946f21b9099efee2933b9ac7978669da70d43d005da62d7870be718",
+        "release-manifest.json": "0c8c0301dc611b3943a9d7f93293e85824c2d1b31658a62a91abab6cb7786ae2"
+      },
+      "works": [
+        {
+          "work": "bede-he-plummer-1896-v1",
+          "title": "Venerabilis Baedae Opera Historica, Vol. I (Historia Ecclesiastica Gentis Anglorum)",
+          "author": "Venerable Bede",
+          "edition": "Charles Plummer (Oxford: Clarendon Press, 1896)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operahistorica00bedeuoft",
+          "scan": {
+            "url": "https://archive.org/download/operahistorica00bedeuoft/operahistorica00bedeuoft.pdf",
+            "details_url": "https://archive.org/details/operahistorica00bedeuoft",
+            "bytes": 42030982,
+            "sha1_ia": "592c5739c2c84c451f0b0019f2f2971bccc68b23"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "f5d35fd60b97edbd47fcfe955c22587db5eabbd00ae3e53ddd4c6fa2b9b256d3",
+          "pdf_pages": 654,
+          "pages_with_detected_lines": 643
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bede-he-plummer-1896-v2-r20261204T235713Z",
+      "title": "Venerabilis Baedae Opera Historica, Vol. II (Commentary & Indices) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bede-he-plummer-1896-v2-r20261204T235713Z",
+      "assets": {
+        "ocr-manifest.json": "c11ee964712b33ad4e9cdc00de158b7268d3557da1384e2549945c8fc6089321",
+        "open-library-raw-ocr-bede-he-plummer-1896-v2-r20261204T235713Z-reference-cc0-pd.tar.gz": "ab115a826b2bfdbee6dafb51be46bc1e848a0be351f75f7c1540d2221a1b1cbc",
+        "release-manifest.json": "279f738556255ce28f79fe5245d0ac2f19cf2667cb4be1ddf080f80d7ffd0040"
+      },
+      "works": [
+        {
+          "work": "bede-he-plummer-1896-v2",
+          "title": "Venerabilis Baedae Opera Historica, Vol. II (Commentary & Indices)",
+          "author": "Venerable Bede",
+          "edition": "Charles Plummer (Oxford: Clarendon Press, 1896)",
+          "language": "la",
+          "source_url": "https://archive.org/details/operahistorica02bedeuoft",
+          "scan": {
+            "url": "https://archive.org/download/operahistorica02bedeuoft/operahistorica02bedeuoft.pdf",
+            "details_url": "https://archive.org/details/operahistorica02bedeuoft",
+            "bytes": 48964595,
+            "sha1_ia": "318705490a4c5e7283da785108bf3b194ceee84b"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "d4e0de88bb70454892a74e374312332277ff9a442d52b7c97a9348e21248236d",
+          "pdf_pages": 596,
+          "pages_with_detected_lines": 591
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-benedict-rule-hunter-blair-1906-r20261204T153020Z",
+      "title": "The Rule of St. Benedict (Latin text with English translation on facing pages) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-benedict-rule-hunter-blair-1906-r20261204T153020Z",
+      "assets": {
+        "ocr-manifest.json": "381d21f47040de79a2c7186d4a7d85692570f3de4952a6ba66be3620fbf83eb8",
+        "open-library-raw-ocr-benedict-rule-hunter-blair-1906-r20261204T153020Z-reference-cc0-pd.tar.gz": "2318e25ac50cfb3e5445ae8af92f5b8bf18d325c45fe94abfbf98df6f5dddcf7",
+        "release-manifest.json": "9761abbb4d891d2b0c27174bc25f31071add72ba379a95d39081442dd13ee295"
+      },
+      "works": [
+        {
+          "work": "benedict-rule-hunter-blair-1906",
+          "title": "The Rule of St. Benedict (Latin text with English translation on facing pages)",
+          "author": "Benedict of Nursia",
+          "edition": "D. Oswald Hunter-Blair, ed. and trans. (Fort Augustus: Abbey Press, 1906)",
+          "language": "la",
+          "source_url": "https://archive.org/details/ruleofstbenedict00bene_1",
+          "scan": {
+            "url": "https://archive.org/download/ruleofstbenedict00bene_1/ruleofstbenedict00bene_1.pdf",
+            "details_url": "https://archive.org/details/ruleofstbenedict00bene_1",
+            "bytes": 11878689,
+            "sha1_ia": "b0458259bbfaec6a25f5f7c617465cbb879f8fa7",
+            "sha256": "46d530d3681ac02e752e2e33e889c206612136ed8007f35a1a05b7b401adff98"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "8fdc67c183f58bf61fcbba32c7a1c9a87cc94d7525124013b6629d15ca9acef7",
+          "pdf_pages": 248,
+          "pages_with_detected_lines": 237
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bernard-pl182-r20261205T060944Z",
+      "title": "S. Bernardi Abbatis Clarae-Vallensis Opera Omnia, Tomus I (Patrologia Latina, Vol. 182) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl182-r20261205T060944Z",
+      "assets": {
+        "ocr-manifest.json": "ed9d60c81f9577e753362c1e8d336940829c246a45edc3decd37781ea33baf27",
+        "open-library-raw-ocr-bernard-pl182-r20261205T060944Z-reference-cc0-pd.tar.gz": "e3c8bfd991bf2324113f532eaa3c4af06740dc39a3d5afc7d2d1a3265e4cd03b",
+        "release-manifest.json": "3a1cb3648a2795afe3fc661953402aac5a6eab5c9d69ad6ce9eec576fea4de76"
+      },
+      "works": [
+        {
+          "work": "bernard-pl182",
+          "title": "S. Bernardi Abbatis Clarae-Vallensis Opera Omnia, Tomus I (Patrologia Latina, Vol. 182)",
+          "author": "Bernard of Clairvaux",
+          "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 182 (Paris, 1854)",
+          "language": "la",
+          "source_url": "https://archive.org/details/patrologiaecur182mign",
+          "scan": {
+            "url": "https://archive.org/download/patrologiaecur182mign/patrologiaecur182mign.pdf",
+            "details_url": "https://archive.org/details/patrologiaecur182mign",
+            "bytes": 62248062,
+            "sha1_ia": "145673b44432495897aaa8321a9cbd8fd41d65ce"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "54530211cda97d00631615a32f21a06f3f336184c1c91dd2f2f142a3c69d0f7c",
+          "pdf_pages": 608,
+          "pages_with_detected_lines": 602
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bernard-pl183-r20261205T061309Z",
+      "title": "S. Bernardi Opera Omnia, Tomus II (Patrologia Latina, Vol. 183 — Sermones in Cantica) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl183-r20261205T061309Z",
+      "assets": {
+        "ocr-manifest.json": "58bdd93138244aa4e7798e40338b129f614de06ba14790f2f219c6fc4d2f9317",
+        "open-library-raw-ocr-bernard-pl183-r20261205T061309Z-reference-cc0-pd.tar.gz": "89221dbc100be552495be8fec724fe32de4947843c29713914d2bce3b56538e5",
+        "release-manifest.json": "7b098a74029cd1f93646e5c8ccd22fab99c206582284d33d1a9b2fdbdc00d9a1"
+      },
+      "works": [
+        {
+          "work": "bernard-pl183",
+          "title": "S. Bernardi Opera Omnia, Tomus II (Patrologia Latina, Vol. 183 — Sermones in Cantica)",
+          "author": "Bernard of Clairvaux",
+          "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 183 (Paris, 1854)",
+          "language": "la",
+          "source_url": "https://archive.org/details/patrologiaecur183mign",
+          "scan": {
+            "url": "https://archive.org/download/patrologiaecur183mign/patrologiaecur183mign.pdf",
+            "details_url": "https://archive.org/details/patrologiaecur183mign",
+            "bytes": 69171311,
+            "sha1_ia": "ad0afa64e2aabcd204eb95ec5727efefe4d30b09"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "678883a44cb9cd064f77a503a6c067dc7ecd1aeedd60cd8c91ba80c0d2b8f634",
+          "pdf_pages": 668,
+          "pages_with_detected_lines": 660
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bernard-pl184-r20261205T071728Z",
+      "title": "S. Bernardi Opera Omnia, Tomus III (Patrologia Latina, Vol. 184) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl184-r20261205T071728Z",
+      "assets": {
+        "ocr-manifest.json": "02e259070611ceb98d0630212f0de71d47ba0496480d91d2beb0971ea33e3155",
+        "open-library-raw-ocr-bernard-pl184-r20261205T071728Z-reference-cc0-pd.tar.gz": "4bc1e4415399fd6744ea802c3585c97c3e47f79901779032a6250234a4ee913c",
+        "release-manifest.json": "90abf2636510933a032e10e7485c8cc3a925e823f8dd3d4ab2553179bf9ca773"
+      },
+      "works": [
+        {
+          "work": "bernard-pl184",
+          "title": "S. Bernardi Opera Omnia, Tomus III (Patrologia Latina, Vol. 184)",
+          "author": "Bernard of Clairvaux",
+          "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 184 (Paris, 1854)",
+          "language": "la",
+          "source_url": "https://archive.org/details/patrologiaecursu184mign",
+          "scan": {
+            "url": "https://archive.org/download/patrologiaecursu184mign/patrologiaecursu184mign.pdf",
+            "details_url": "https://archive.org/details/patrologiaecursu184mign",
+            "bytes": 92365646,
+            "sha1_ia": "289c53995919066de66ab69c061a80776f20d239"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "11384f957f6aa575c514d9d539f7fdd3a0620e945b542b2fb9e2180e097b1e49",
+          "pdf_pages": 680,
+          "pages_with_detected_lines": 674
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bernard-pl185-p1-r20261205T070230Z",
+      "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 1 (Patrologia Latina, Vol. 185 Pt. 1) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl185-p1-r20261205T070230Z",
+      "assets": {
+        "ocr-manifest.json": "b6be688b14aae9d63d7e700a2a66c257ef72448ed84131f951500ac8d16750f0",
+        "open-library-raw-ocr-bernard-pl185-p1-r20261205T070230Z-reference-cc0-pd.tar.gz": "990e8b0fbc67b57949d7f328133d21eae51cfe4c93748cee5e144012cd363371",
+        "release-manifest.json": "28e9772c21364430907d8341270a605230d87da0d8e75f87aa178b3fd6717ddf"
+      },
+      "works": [
+        {
+          "work": "bernard-pl185-p1",
+          "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 1 (Patrologia Latina, Vol. 185 Pt. 1)",
+          "author": "Bernard of Clairvaux",
+          "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 185.1 (Paris, 1855)",
+          "language": "la",
+          "source_url": "https://archive.org/details/p1patrologiaecur185mign",
+          "scan": {
+            "url": "https://archive.org/download/p1patrologiaecur185mign/p1patrologiaecur185mign.pdf",
+            "details_url": "https://archive.org/details/p1patrologiaecur185mign",
+            "bytes": 50804014,
+            "sha1_ia": "76993b77c9d869d060a493b68b9c530d13f38c7d"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "5da8921195a320abb781772f2d9f485d2024b7b88d83c6302a976f61d9cd956e",
+          "pdf_pages": 512,
+          "pages_with_detected_lines": 503
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bernard-pl185-p2-r20261205T073936Z",
+      "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 2 (Patrologia Latina, Vol. 185 Pt. 2) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bernard-pl185-p2-r20261205T073936Z",
+      "assets": {
+        "ocr-manifest.json": "c6103da6050a10e609865287fef201194240c5702f172c718c32686669efd741",
+        "open-library-raw-ocr-bernard-pl185-p2-r20261205T073936Z-reference-cc0-pd.tar.gz": "b86a10bf1af8cd34384a6ed79508c609b646e007b9418753573b4730f7cf3dd1",
+        "release-manifest.json": "a65c964786d88d0240e4ba53a7a1c22c768d1b725c791317b4c36672716723a9"
+      },
+      "works": [
+        {
+          "work": "bernard-pl185-p2",
+          "title": "S. Bernardi Opera Omnia, Tomus IV, Pars 2 (Patrologia Latina, Vol. 185 Pt. 2)",
+          "author": "Bernard of Clairvaux",
+          "edition": "J.-P. Migne after J. Mabillon, Patrologia Latina Vol. 185.2 (Paris, 1855)",
+          "language": "la",
+          "source_url": "https://archive.org/details/p2patrologiaecur185mign",
+          "scan": {
+            "url": "https://archive.org/download/p2patrologiaecur185mign/p2patrologiaecur185mign.pdf",
+            "details_url": "https://archive.org/details/p2patrologiaecur185mign",
+            "bytes": 56835126,
+            "sha1_ia": "2de93de885eed4909c69a1827b267713b817d762"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "7dae6f3731556feb7b6bd66033e2d0a90274b04ff490bc848beb2ae787c598cf",
+          "pdf_pages": 524,
+          "pages_with_detected_lines": 515
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bible-places-20261206-v1",
+      "title": "Bible places and historical geography — raw OCR",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v1",
+      "assets": {
+        "ocr-manifest.json": "adf9dd4e137dea64b8d6e761da421c6fd6f25ae8adb983771757153ff7fcfd10",
+        "open-library-raw-ocr-bible-places-20261206-v1-reference-cc0-pd.tar.gz": "57544890e79da1cfb3f5e79db31fca615279b5cbc919b89366ab77903dc1d444",
+        "release-manifest.json": "30c24066ca90ff73829b3ac6b9380dc1e39502ef17fa9edbc5ccccf3ce0f0f38"
+      },
+      "works": [
+        {
+          "work": "ocrsvc-42642a79a4eb",
+          "title": "The International standard Bible encyclopaedia",
+          "author": "James Orr (general editor)",
+          "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+          "language": "eng",
+          "source_url": "https://archive.org/details/bibleencyclopaed01unknuoft",
+          "scan": {
+            "url": "https://archive.org/download/bibleencyclopaed01unknuoft/bibleencyclopaed01unknuoft.pdf",
+            "details_url": "https://archive.org/details/bibleencyclopaed01unknuoft",
+            "sha256": "42642a79a4ebf089844f0dbac66451d04a4bece3903629c8a4504a10637f2e75"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-42642a79a4eb",
+          "jsonl_sha256": "216aaa1dc7ace384ce9ae1bd2862a332f5b6211d51e86486bca5dc9299e0fcb6",
+          "pdf_pages": 706,
+          "pages_with_detected_lines": 693,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-663c17e6fadb",
+          "title": "The International standard Bible encyclopaedia",
+          "author": "James Orr (general editor)",
+          "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+          "language": "eng",
+          "source_url": "https://archive.org/details/bibleencyclopedi04orruoft",
+          "scan": {
+            "url": "https://archive.org/download/bibleencyclopedi04orruoft/bibleencyclopedi04orruoft.pdf",
+            "details_url": "https://archive.org/details/bibleencyclopedi04orruoft",
+            "sha256": "663c17e6fadb46717081b411c46b433438ca7dc202369dac17eca1a5b51d340d"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-663c17e6fadb",
+          "jsonl_sha256": "19e46c61e9eb50ac5ecea388bd00c57df15cc64360404fa7e82084a361d94a89",
+          "pdf_pages": 750,
+          "pages_with_detected_lines": 739,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-68f7de5d5cb7",
+          "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+          "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+          "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 2",
+          "language": "eng",
+          "source_url": "https://archive.org/details/surveyofwesternp02conduoft",
+          "scan": {
+            "url": "https://archive.org/download/surveyofwesternp02conduoft/surveyofwesternp02conduoft.pdf",
+            "details_url": "https://archive.org/details/surveyofwesternp02conduoft",
+            "sha256": "68f7de5d5cb7761dbd562092ebd4bee33cbca489838c7d46fde70dcdb4be2de0"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-68f7de5d5cb7",
+          "jsonl_sha256": "de3944002466d3c3411e15d8c4e2ab7a876c36360d4257d3b0c1fee8cab8d09d",
+          "pdf_pages": 508,
+          "pages_with_detected_lines": 476,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-8e1cdb805e71",
+          "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+          "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+          "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 1",
+          "language": "eng",
+          "source_url": "https://archive.org/details/surveyofwesternp01conduoft",
+          "scan": {
+            "url": "https://archive.org/download/surveyofwesternp01conduoft/surveyofwesternp01conduoft.pdf",
+            "details_url": "https://archive.org/details/surveyofwesternp01conduoft",
+            "sha256": "8e1cdb805e718667da748428aed0ebc343f4947d52daf233d49ff33dbad279bb"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-8e1cdb805e71",
+          "jsonl_sha256": "f44b91806f570f1d531a67baac5ccfc23c25354c3d7da80b52b3229441b59607",
+          "pdf_pages": 493,
+          "pages_with_detected_lines": 457,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-97fdb65dbdad",
+          "title": "The survey of western Palestine : memoirs of the topography, orography, hydrography, and archaeology",
+          "author": "Claude Reignier Conder and Horatio Herbert Kitchener",
+          "edition": "Palestine Exploration Fund, 1881–1883, memoirs volume 3",
+          "language": "eng",
+          "source_url": "https://archive.org/details/surveyofwesternp03conduoft",
+          "scan": {
+            "url": "https://archive.org/download/surveyofwesternp03conduoft/surveyofwesternp03conduoft.pdf",
+            "details_url": "https://archive.org/details/surveyofwesternp03conduoft",
+            "sha256": "97fdb65dbdad36ae2bab02bb3ec6b60c972801865b6f3c705ffe5d5c0273f159"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-97fdb65dbdad",
+          "jsonl_sha256": "d5fb73da8129788b8a665bd7ef98613f37a6def5450e5036d607415b9ea89038",
+          "pdf_pages": 510,
+          "pages_with_detected_lines": 482,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-ad602f3a33fb",
+          "title": "The International standard Bible encyclopaedia",
+          "author": "James Orr (general editor)",
+          "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+          "language": "eng",
+          "source_url": "https://archive.org/details/bibleencyclopedi03orruoft",
+          "scan": {
+            "url": "https://archive.org/download/bibleencyclopedi03orruoft/bibleencyclopedi03orruoft.pdf",
+            "details_url": "https://archive.org/details/bibleencyclopedi03orruoft",
+            "sha256": "ad602f3a33fb94b3baea313024077f3ebbfdba47945cfc775eb9bcee1d6d59f4"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-ad602f3a33fb",
+          "jsonl_sha256": "842ef50bc23d440f4dad49e2944a1acc4e26d98862cf7235ecb5218e09dc4036",
+          "pdf_pages": 756,
+          "pages_with_detected_lines": 747,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-b5bb90c4b40f",
+          "title": "The historical geography of the Holy Land, especially in relation to the history of Israel and of the early church,",
+          "author": "George Adam Smith",
+          "edition": "Historical Geography of the Holy Land, 1894",
+          "language": "eng",
+          "source_url": "https://archive.org/details/39020001828030-thehistoricalge",
+          "scan": {
+            "url": "https://archive.org/download/39020001828030-thehistoricalge/HighRes_39020001828030.pdf",
+            "details_url": "https://archive.org/details/39020001828030-thehistoricalge",
+            "sha256": "b5bb90c4b40f781009251fa06cf5be07e543f39a745521935236a93879b4ed98"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-b5bb90c4b40f",
+          "jsonl_sha256": "5d012c18e0bf964bbf01905f04ee86c465da4ef5d92d481f1ed7f83ba9c0a0d6",
+          "pdf_pages": 756,
+          "pages_with_detected_lines": 724,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-e850b273569a",
+          "title": "The International standard Bible encyclopaedia",
+          "author": "James Orr (general editor)",
+          "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+          "language": "eng",
+          "source_url": "https://archive.org/details/bibleencyclopedi02orruoft",
+          "scan": {
+            "url": "https://archive.org/download/bibleencyclopedi02orruoft/bibleencyclopedi02orruoft.pdf",
+            "details_url": "https://archive.org/details/bibleencyclopedi02orruoft",
+            "sha256": "e850b273569a95b466f0795e485038955fed599292b353a19e53eda08867ccb3"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-e850b273569a",
+          "jsonl_sha256": "9c6d6f0d0fd9a441dda54602cc2c4620954fc5595063ec861631310d1d3ef69e",
+          "pdf_pages": 738,
+          "pages_with_detected_lines": 724,
+          "merge_notes": []
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bible-places-20261206-v2",
+      "title": "Bible places and historical geography — second raw OCR batch",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v2",
+      "assets": {
+        "ocr-manifest.json": "537e2441b1b93a170443e495aad26504afcb2f3b1b1eeb1e83e377e0ea137db1",
+        "open-library-raw-ocr-bible-places-20261206-v2-reference-cc0-pd.tar.gz": "b9eb141e8f5b79f666f56e8f5496f590427876ec9f61740ff7d2e7bc2079bdfd",
+        "release-manifest.json": "e996ba89c0e4d15b9091410be14ab2280019372cd704f9f27d56738d86705939"
+      },
+      "works": [
+        {
+          "work": "ocrsvc-4d02178841f2",
+          "title": "The International standard Bible encyclopaedia",
+          "author": "James Orr (general editor)",
+          "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
+          "language": "eng",
+          "source_url": "https://archive.org/details/bibleencyclopedi05orruoft",
+          "scan": {
+            "url": "https://archive.org/download/bibleencyclopedi05orruoft/bibleencyclopedi05orruoft.pdf",
+            "details_url": "https://archive.org/details/bibleencyclopedi05orruoft",
+            "sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-4d02178841f2",
+          "jsonl_sha256": "de0bb35559733f836ca0013db971a74cf46d8d993087b9273cc95ab4f23b0c92",
+          "pdf_pages": 760,
+          "pages_with_detected_lines": 747,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-8b6b69efe980",
+          "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea",
+          "author": "Edward Robinson and Eli Smith",
+          "edition": "Biblical Researches in Palestine, first edition, 1841",
+          "language": "eng",
+          "source_url": "https://archive.org/details/biblicalresearch01robi_0",
+          "scan": {
+            "url": "https://archive.org/download/biblicalresearch01robi_0/biblicalresearch01robi_0.pdf",
+            "details_url": "https://archive.org/details/biblicalresearch01robi_0",
+            "sha256": "8b6b69efe980d17676914895744d573374d629393d91a1ab73055ae671d765ee"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-8b6b69efe980",
+          "jsonl_sha256": "794e517097572f43bbfdc11cef0f053d8e4219fc55db2bbaa6e67b6d531f9e45",
+          "pdf_pages": 616,
+          "pages_with_detected_lines": 606,
+          "merge_notes": []
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bible-places-20261206-v3",
+      "title": "Bible places and historical geography — third raw OCR batch",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v3",
+      "assets": {
+        "ocr-manifest.json": "945553defa42c644ca9e94374af0600df0a28b8916cb20f2701f30acd97be7da",
+        "open-library-raw-ocr-bible-places-20261206-v3-reference-cc0-pd.tar.gz": "155b26f6f756988c5e0b8c6037d803fe201de966011be4ad4b228109bb2e3d23",
+        "release-manifest.json": "43703478611ab0ad3ae437ecb4a67e048a3545492f3c72695aca35ba71e30b99"
+      },
+      "works": [
+        {
+          "work": "ocrsvc-6833a05448b4",
+          "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea : a journal of travels in the year 1838",
+          "author": "Edward Robinson and Eli Smith",
+          "edition": "Biblical Researches in Palestine, first edition, 1841",
+          "language": "eng",
+          "source_url": "https://archive.org/details/biblicalresearch03robiuoft",
+          "scan": {
+            "url": "https://archive.org/download/biblicalresearch03robiuoft/biblicalresearch03robiuoft.pdf",
+            "details_url": "https://archive.org/details/biblicalresearch03robiuoft",
+            "sha256": "6833a05448b4c8db7e6859c34882002423a991510f24c602caeb7835232ed3e3"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-6833a05448b4",
+          "jsonl_sha256": "a27971328f014b3e893fd829ef04b3d2269f7a563cbf6cbe3414772e3853e4d0",
+          "pdf_pages": 754,
+          "pages_with_detected_lines": 736,
+          "merge_notes": []
+        },
+        {
+          "work": "ocrsvc-893b188982ba",
+          "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea",
+          "author": "Edward Robinson and Eli Smith",
+          "edition": "Biblical Researches in Palestine, first edition, 1841",
+          "language": "eng",
+          "source_url": "https://archive.org/details/biblicalresearch02robi_0",
+          "scan": {
+            "url": "https://archive.org/download/biblicalresearch02robi_0/biblicalresearch02robi_0.pdf",
+            "details_url": "https://archive.org/details/biblicalresearch02robi_0",
+            "sha256": "893b188982bacad4f35efb11cd37c8b6358894f521e47eff352334aa5d2e854b"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "artifact_item": "ocrsvc-893b188982ba",
+          "jsonl_sha256": "2168474356f7897080ba5991c48ae1574724de7a025eb651c691cffb394d9e66",
+          "pdf_pages": 708,
+          "pages_with_detected_lines": 699,
+          "merge_notes": []
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bonaventure-opera-v05-quaracchi-1891-r20261205T092149Z",
+      "title": "S. Bonaventurae Opera Omnia, Tomus V (Opuscula Varia Theologica: Breviloquium, Itinerarium, Hexaemeron) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bonaventure-opera-v05-quaracchi-1891-r20261205T092149Z",
+      "assets": {
+        "ocr-manifest.json": "01b9e4a2b653176e86c6f56e616a62a8046aef7fa6757a782532bad70e245db4",
+        "open-library-raw-ocr-bonaventure-opera-v05-quaracchi-1891-r20261205T092149Z-reference-cc0-pd.tar.gz": "048edc1720bb55b5bb351053e72e725ceb882012c45521a0d1ff9356be2f5f02",
+        "release-manifest.json": "2a7104a07b8e3e4de9cd5c6b15a348b921f2d050d9547e01f03ad748053f4275"
+      },
+      "works": [
+        {
+          "work": "bonaventure-opera-v05-quaracchi-1891",
+          "title": "S. Bonaventurae Opera Omnia, Tomus V (Opuscula Varia Theologica: Breviloquium, Itinerarium, Hexaemeron)",
+          "author": "Bonaventure",
+          "edition": "PP. Collegii S. Bonaventurae (Quaracchi, 1891; F. a Fanna d. 1881, I. Jeiler d. 1904)",
+          "language": "la",
+          "source_url": "https://archive.org/details/doctorisseraphic05bona",
+          "scan": {
+            "url": "https://archive.org/download/doctorisseraphic05bona/doctorisseraphic05bona.pdf",
+            "details_url": "https://archive.org/details/doctorisseraphic05bona",
+            "bytes": 75347801,
+            "sha1_ia": "be26e89cd2da8c9ea511c3891d172b17800b5c0d"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "b61ace8aa08376b49d360a31d1c2996f7b73412329fbb9e328552e85902a58c8",
+          "pdf_pages": 690,
+          "pages_with_detected_lines": 666
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-bonaventure-tria-opuscula-quaracchi-1911-r20261205T123310Z",
+      "title": "S. Bonaventurae Tria Opuscula: Breviloquium, Itinerarium Mentis in Deum, De Reductione Artium ad Theologiam — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bonaventure-tria-opuscula-quaracchi-1911-r20261205T123310Z",
+      "assets": {
+        "ocr-manifest.json": "4cf04440648935fd4a5d9d432008d3ee65365597448c9512241a5a26c06aea2c",
+        "open-library-raw-ocr-bonaventure-tria-opuscula-quaracchi-1911-r20261205T123310Z-reference-cc0-pd.tar.gz": "4ad0ae22144e76e1b2d898a96f898647c83413271303b38a5ed483b6a1606dba",
+        "release-manifest.json": "83277f5de2006d8cfcc6b60d7e4a56d55fc1c4f5a4f6e63a9ed33bcb64e66845"
+      },
+      "works": [
+        {
+          "work": "bonaventure-tria-opuscula-quaracchi-1911",
+          "title": "S. Bonaventurae Tria Opuscula: Breviloquium, Itinerarium Mentis in Deum, De Reductione Artium ad Theologiam",
+          "author": "Bonaventure",
+          "edition": "PP. Collegii S. Bonaventurae, 3rd ed. (Quaracchi, 1911; based on Jeiler d. 1904)",
+          "language": "la",
+          "source_url": "https://archive.org/details/triaopusculaseraphici3ed",
+          "scan": {
+            "url": "https://archive.org/download/triaopusculaseraphici3ed/triaopusculaseraphici3ed.pdf",
+            "details_url": "https://archive.org/details/triaopusculaseraphici3ed",
+            "bytes": 11255923,
+            "sha1_ia": "82dc9788600bf84d0e5129940e6db0451c488c3d"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "ba462344ec3f24f2e9d42daed0fbc09903fdd16f484967920490f079111eaacd",
+          "pdf_pages": 412,
+          "pages_with_detected_lines": 409
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-calvin-institutes-1559-la-r20261205T171514Z",
+      "title": "Institutio Christianae Religionis (1559 Geneva Editio Definitiva, Latin) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-calvin-institutes-1559-la-r20261205T171514Z",
+      "assets": {
+        "ocr-manifest.json": "8dfc4b1310a78f65f05ede665cb91fdf8f2b33d53949945065697df2e66fa523",
+        "open-library-raw-ocr-calvin-institutes-1559-la-r20261205T171514Z-reference-cc0-pd.tar.gz": "6f0b62ae964aa1a7d1e2144737c066e4499d1697e2b7335812a9643a586eecdb",
+        "release-manifest.json": "67753fc6cf2f0a7bc0b9d1f5daf70e7fba654b500016c26de4da5ad7e0e85305"
+      },
+      "works": [
+        {
+          "work": "calvin-institutes-1559-la",
+          "title": "Institutio Christianae Religionis (1559 Geneva Editio Definitiva, Latin)",
+          "author": "John Calvin",
+          "edition": "Jean Calvin (Geneva: Robert Estienne, 1559)",
+          "language": "la",
+          "source_url": "https://archive.org/details/institutiochrist1559calv",
+          "scan": {
+            "url": "https://archive.org/download/institutiochrist1559calv/institutiochrist1559calv.pdf",
+            "details_url": "https://archive.org/details/institutiochrist1559calv",
+            "bytes": 66799134,
+            "sha1_ia": "5f232fbf0cc28d3ffe1197a9e14537134ca5bd4d"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "57ab658a4b7ff5806d7e9ccc1066dc5bbb66408303038b2c1c0ef7737db4b6b2",
+          "pdf_pages": 576,
+          "pages_with_detected_lines": 574
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-cyril-alexandria-pg70-r20261204T055353Z",
+      "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 70 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-cyril-alexandria-pg70-r20261204T055353Z",
+      "assets": {
+        "ocr-manifest.json": "af7a184b4e2823aeb2666d55713e1e320a97a8edabfa9a7407fb8ed562216135",
+        "open-library-raw-ocr-cyril-alexandria-pg70-r20261204T055353Z-reference-cc0-pd.tar.gz": "c50d8cef67d41be4c7b80a410c3277cdd7c30a472879fb92b90791bb215fcc40",
+        "release-manifest.json": "95b40898661d28c878fa98013df86682258a4cf744fea6a8545ee65d9caa1119"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg70",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 70",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 70 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20070.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 102033949,
+            "sha1_ia": "556e14db1ad1e73410f2021947a4b15fcbed9285"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "5f6841623eff1cf9781a418a26e0f6f72bce035a26c86eade574fa5304fb5266",
+          "pdf_pages": 780,
+          "pages_with_detected_lines": 775
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-cyril-alexandria-pg74-r20261204T060855Z",
+      "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 74 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-cyril-alexandria-pg74-r20261204T060855Z",
+      "assets": {
+        "ocr-manifest.json": "92ee181f011c601db11fc8fe41fb0e04c001a33e7a0bac92f5ab7b76f36881ac",
+        "open-library-raw-ocr-cyril-alexandria-pg74-r20261204T060855Z-reference-cc0-pd.tar.gz": "ef03e5c87ac1404c43318ea77eb658daabaf64aa5b07a9918b5325864059d1bd",
+        "release-manifest.json": "da4c7aa77bbdc052dde1a0884cd33d3bb6dd996d77c25ddc39b3fc56f1634bfb"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg74",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 74",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 74 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20074.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 71088881,
+            "sha1_ia": "58785e5af6f1f5092160216fcfb9bb5d521fc339"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "40f7dc8d28f8ea1514d1a725d0202d82d043e8871ffcca57b022d87fa8a3c4c9",
+          "pdf_pages": 558,
+          "pages_with_detected_lines": 556
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-cyril-alexandria-pg75-r20261204T084825Z",
+      "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 75 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-cyril-alexandria-pg75-r20261204T084825Z",
+      "assets": {
+        "ocr-manifest.json": "0f9a35c6f9f82fa0e8831d860c66408d8decaca82348c76bbd028b489f1ea8fe",
+        "open-library-raw-ocr-cyril-alexandria-pg75-r20261204T084825Z-reference-cc0-pd.tar.gz": "8cc4ee110da7b929614a38bb16fa5e99e64d9811bec4524df28371a3c59bf9f4",
+        "release-manifest.json": "f0915057bce2faedecd9f0e5093da7a537e73ff687a6cd2d9d073428e13aa8ed"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg75",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 75",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 75 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20075.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 97252389,
+            "sha1_ia": "8fc07202a4abee32f3382b3f18f60c2e9e66d3bf"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "42e9fe4f4875c508b29bce1cb3f0ae8a8bb319b61b984c9eef918096bc133334",
+          "pdf_pages": 816,
+          "pages_with_detected_lines": 814
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-cyril-alexandria-pg76-r20261204T105040Z",
+      "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 76 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-cyril-alexandria-pg76-r20261204T105040Z",
+      "assets": {
+        "ocr-manifest.json": "3fdcc2746f8d013cd6b7ce76bfce7409c7f50fd79c8dd42b555e9a8257b49583",
+        "open-library-raw-ocr-cyril-alexandria-pg76-r20261204T105040Z-reference-cc0-pd.tar.gz": "3077241286febb8af6cf378f77da6464e06f40b10dae9606c536dc0b2c19d5a0",
+        "release-manifest.json": "ea8fc9c0165496762541add260527f8709587f42e2600c87bb7f994b430ed0a4"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg76",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 76",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 76 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20076.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 91782015,
+            "sha1_ia": "d989cb5f0b5b6bd99abbd8f673e373bbd8730ffa"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "a936f0c8c7c8247afe9da15823b3da5964a8147732201f6a09ae9c84c8416672",
+          "pdf_pages": 795,
+          "pages_with_detected_lines": 795
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-cyril-alexandria-pg77-r20261204T121941Z",
+      "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 77 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-cyril-alexandria-pg77-r20261204T121941Z",
+      "assets": {
+        "ocr-manifest.json": "715655934922fbd684779dc25989c93b9a0275bf5912800a8bfa264910b18197",
+        "open-library-raw-ocr-cyril-alexandria-pg77-r20261204T121941Z-reference-cc0-pd.tar.gz": "c6a3022f4db8f029831bbea1a94f788a21aed2aa31fb4fe37cdb938d082290bc",
+        "release-manifest.json": "1032a5fa10d83cd1178baec9756ce1e0864ec6f814ed81fe32543c6c921afe8c"
+      },
+      "works": [
+        {
+          "work": "cyril-alexandria-pg77",
+          "title": "S. Cyrilli Alexandrini Opera Omnia — Patrologia Graeca, Vol. 77",
+          "author": "Cyril of Alexandria",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 77 (Paris, 1859–1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20077.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 101133684,
+            "sha1_ia": "b0cc6cd98185caa5936b6f857f1fd71ef6045293"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "144f7a075413111ba217ef4e4d0f1f97d1561a90a3dac8191f54c687d68585fc",
+          "pdf_pages": 822,
+          "pages_with_detected_lines": 820
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-hus-de-ecclesia-flacius-1715-r20261205T165044Z",
+      "title": "Historia et Monumenta Ioannis Hus atque Hieronymi Pragensis, Tomus I (incl. Tractatus De Ecclesia) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-hus-de-ecclesia-flacius-1715-r20261205T165044Z",
+      "assets": {
+        "ocr-manifest.json": "d7765bddd98cee4dc10acf87e2afb39e914b86593386c9fe5687d5b79a81e980",
+        "open-library-raw-ocr-hus-de-ecclesia-flacius-1715-r20261205T165044Z-reference-cc0-pd.tar.gz": "0ebc186635e401e1dc0afa41522da388309d12a302ec9e93d0cf4ed767821782",
+        "release-manifest.json": "5c8166eb1070d14a5f83e15a8132787fd0e950436591fb745ed5f6d1e13ca357"
+      },
+      "works": [
+        {
+          "work": "hus-de-ecclesia-flacius-1715",
+          "title": "Historia et Monumenta Ioannis Hus atque Hieronymi Pragensis, Tomus I (incl. Tractatus De Ecclesia)",
+          "author": "Jan Hus",
+          "edition": "Matthias Flacius Illyricus (1558 Nuremberg; 1715 Nuremberg/Frankfurt reprint, Bavarian State Library MDZ)",
+          "language": "la",
+          "source_url": "https://www.digitale-sammlungen.de/en/view/bsb10634931",
+          "scan": {
+            "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634931/manifest",
+            "details_url": "https://www.digitale-sammlungen.de/en/view/bsb10634931",
+            "sha256": "a61b752a0eec60c065c73309ad146d421f829658fd1f3235263d37c5112f0593"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "c4d4dc7389a57aec5f609f39abb20f75782de984bceb37bb3fc368f9731aeff8",
+          "pdf_pages": 684,
+          "pages_with_detected_lines": 678
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-hus-documenta-palacky-1869-r20261205T163237Z",
+      "title": "Documenta Mag. Joannis Hus: Vitam, Doctrinam, Causam in Constantiensi Concilio Actam Illustrantia — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-hus-documenta-palacky-1869-r20261205T163237Z",
+      "assets": {
+        "ocr-manifest.json": "dde92037e6b6d096efdd6e9a93ab68b936ad17c7b2ff1aa7d768790927730509",
+        "open-library-raw-ocr-hus-documenta-palacky-1869-r20261205T163237Z-reference-cc0-pd.tar.gz": "97de3f588fffe58615b907f947e6d8c401cd5b89184892ff340b386d2f03c762",
+        "release-manifest.json": "b959bb74ab1262c6c24cecd7d03257901fe22f5404c14aa36e881ce2247ba1e5"
+      },
+      "works": [
+        {
+          "work": "hus-documenta-palacky-1869",
+          "title": "Documenta Mag. Joannis Hus: Vitam, Doctrinam, Causam in Constantiensi Concilio Actam Illustrantia",
+          "author": "Jan Hus",
+          "edition": "František Palacký (Prague: F. Tempsky, 1869)",
+          "language": "la",
+          "source_url": "https://archive.org/details/documentamagjoa00palagoog",
+          "scan": {
+            "url": "https://archive.org/download/documentamagjoa00palagoog/documentamagjoa00palagoog.pdf",
+            "details_url": "https://archive.org/details/documentamagjoa00palagoog",
+            "bytes": 27778948,
+            "sha1_ia": "95d8e063c43b736b4979f62053992dc1a8edb4b9"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "9f651bbb7a71c75f427e7e2f4781bd81bf11495fb1e132596bd66c20324ef8d8",
+          "pdf_pages": 800,
+          "pages_with_detected_lines": 788
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-irenaeus-adv-haer-harvey-1857-v1-r20261204T171106Z",
+      "title": "Sancti Irenaei Episcopi Lugdunensis Libros quinque adversus Haereses, Tomus I — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-irenaeus-adv-haer-harvey-1857-v1-r20261204T171106Z",
+      "assets": {
+        "ocr-manifest.json": "99d7ebe5aeb6db6d4377ed1333cf34039c362734f0b68e4a13fb2326d228d712",
+        "open-library-raw-ocr-irenaeus-adv-haer-harvey-1857-v1-r20261204T171106Z-reference-cc0-pd.tar.gz": "a8bb94d8a99b5a13ec1aefcb87e5a7adae63ef4af68383b4e623ae51866d660d",
+        "release-manifest.json": "68a63b5452707fc2f6d8faf20fb1183281f75db1b579c023f1f9c2380058ebd4"
+      },
+      "works": [
+        {
+          "work": "irenaeus-adv-haer-harvey-1857-v1",
+          "title": "Sancti Irenaei Episcopi Lugdunensis Libros quinque adversus Haereses, Tomus I",
+          "author": "Irenaeus of Lyons",
+          "edition": "W. Wigan Harvey (Cambridge: Typis Academicis, 1857)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/sanctiirenilibr01irengoog",
+          "scan": {
+            "url": "https://archive.org/download/sanctiirenilibr01irengoog/sanctiirenilibr01irengoog.pdf",
+            "details_url": "https://archive.org/details/sanctiirenilibr01irengoog",
+            "bytes": 22082755,
+            "sha1_ia": "a09805cdb5e5ce769a33e518a4718a1075d53cbb",
+            "sha256": "917f44f246b8afc792baabf6aff0b6a0e2acb2e0859731b280000f585f084a6c"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "6a6ab94eedb5afc5d5ff6fd00cdea2229e21bb8a5d0f4f08a58630696c339e4c",
+          "pdf_pages": 591,
+          "pages_with_detected_lines": 580
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-isaac-nineveh-bedjan-1909-r20261204T190900Z",
+      "title": "Mar Isaacus Ninivita: De Perfectione Religiosa (Ascetical Homilies, Syriac) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isaac-nineveh-bedjan-1909-r20261204T190900Z",
+      "assets": {
+        "ocr-manifest.json": "aa1e688eedf9af9ce515d894959272b68600b32fe31df7adcac79b251cec7d16",
+        "open-library-raw-ocr-isaac-nineveh-bedjan-1909-r20261204T190900Z-reference-cc0-pd.tar.gz": "fe475847a03c44f35b61b114a74b9776a2d544c24711748ddb2d86e36436d9f9",
+        "release-manifest.json": "4ed4153d6e834577b736330e0f41cfb786276b8d5d594e3a60ba2a83db12edaa"
+      },
+      "works": [
+        {
+          "work": "isaac-nineveh-bedjan-1909",
+          "title": "Mar Isaacus Ninivita: De Perfectione Religiosa (Ascetical Homilies, Syriac)",
+          "author": "Isaac of Nineveh",
+          "edition": "Paul Bedjan (Paris / Leipzig: Otto Harrassowitz, 1909)",
+          "language": "syr",
+          "source_url": "https://archive.org/details/deperfectionerel0000isaa",
+          "scan": {
+            "url": "https://archive.org/download/deperfectionerel0000isaa/deperfectionerel0000isaa.pdf",
+            "details_url": "https://archive.org/details/deperfectionerel0000isaa",
+            "bytes": 27844706,
+            "sha1_ia": "d6d9d2c3f7737bc9475ec145bc7f6e310ddb388e"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-mosul-syriac",
+            "file": "mosul_east_syriac.safetensors",
+            "license": "Apache-2.0",
+            "doi": "10.5281/zenodo.24615674",
+            "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+          },
+          "jsonl_sha256": "28ee60045d8c7175083ce7d6c2745a94e3086310656e29a321d6a84792426e2a",
+          "pdf_pages": 672,
+          "pages_with_detected_lines": 667
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-isaac-nineveh-wensinck-1923-r20261204T165842Z",
+      "title": "Mystic Treatises by Isaac of Nineveh, Translated from Bedjan's Syriac Text — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isaac-nineveh-wensinck-1923-r20261204T165842Z",
+      "assets": {
+        "ocr-manifest.json": "30abf4d2accde774c1fd9d79d4259a1a5167ed48118372a70d4d07c194b9dc62",
+        "open-library-raw-ocr-isaac-nineveh-wensinck-1923-r20261204T165842Z-reference-cc0-pd.tar.gz": "e2fa70d594b4b7d8c32d5c656345aa09eaa3496309fe2725386883219f2b0149",
+        "release-manifest.json": "1f7880e0078ddd905487cc952c5e64a6676f9be581dc626fb9869253ce2d95ce"
+      },
+      "works": [
+        {
+          "work": "isaac-nineveh-wensinck-1923",
+          "title": "Mystic Treatises by Isaac of Nineveh, Translated from Bedjan's Syriac Text",
+          "author": "Isaac of Nineveh",
+          "edition": "A. J. Wensinck, trans. (Amsterdam: Koninklijke Akademie van Wetenschappen, 1923)",
+          "language": "en",
+          "source_url": "https://archive.org/details/IsaacOfNinevehMysticTreatises",
+          "scan": {
+            "url": "https://archive.org/download/IsaacOfNinevehMysticTreatises/isaac_of_nineveh_mystical_treatises.pdf",
+            "details_url": "https://archive.org/details/IsaacOfNinevehMysticTreatises",
+            "bytes": 16554875,
+            "sha1_ia": "7e080498b0e94927fd2af256c01378a425e99612",
+            "sha256": "f44b21638b4cef905a87c2da10a59ab73ce52c798bacf2c7d83fa43630eeb957"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "9fba3234fd152038b40e9825313c33c19d5356a794bc86e3e9c5cf87bb35263f",
+          "pdf_pages": 402,
+          "pages_with_detected_lines": 400
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-isidore-etymologiae-lindsay-1911-v1-r20261204T231926Z",
+      "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus I (Books I–X) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isidore-etymologiae-lindsay-1911-v1-r20261204T231926Z",
+      "assets": {
+        "ocr-manifest.json": "cebb9f385e4ce16a634fa1690c309bbdb190605abfba1cc1e2b690380751d7a2",
+        "open-library-raw-ocr-isidore-etymologiae-lindsay-1911-v1-r20261204T231926Z-reference-cc0-pd.tar.gz": "f2f1561e61dc788e70f2c851025c657807676d856b27feef475ac419e03a8999",
+        "release-manifest.json": "83261a8e4fda355d6d3c16ab1e7de43574e3984ec0295d279ea002ab8c24d146"
+      },
+      "works": [
+        {
+          "work": "isidore-etymologiae-lindsay-1911-v1",
+          "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus I (Books I–X)",
+          "author": "Isidore of Seville",
+          "edition": "W. M. Lindsay, Oxford Classical Texts (Oxford: Clarendon Press, 1911)",
+          "language": "la",
+          "source_url": "https://archive.org/details/isidorihispalensisetymololindsay1",
+          "scan": {
+            "url": "https://archive.org/download/isidorihispalensisetymololindsay1/isidorihispalensisetymololindsay1.pdf",
+            "details_url": "https://archive.org/details/isidorihispalensisetymololindsay1",
+            "bytes": 12938595,
+            "sha1_ia": "9df41f5b35a0183b702b5d38b66864be574744ed"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "73aa9e9bf444e3d31cab280cf593542cf127babf4dd30156e278270dcc2cbfa7",
+          "pdf_pages": 454,
+          "pages_with_detected_lines": 452
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-isidore-etymologiae-lindsay-1911-v2-r20261204T233402Z",
+      "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus II (Books XI–XX) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-isidore-etymologiae-lindsay-1911-v2-r20261204T233402Z",
+      "assets": {
+        "ocr-manifest.json": "822a1ed65d9ce46548d4c33369742d3099f47e2fc3d74c2c41b87d070d55de9b",
+        "open-library-raw-ocr-isidore-etymologiae-lindsay-1911-v2-r20261204T233402Z-reference-cc0-pd.tar.gz": "c0e8c9c4ccbd0b3c743571e63ef2a267e520aed7befbec9274f6cdabf6c8d870",
+        "release-manifest.json": "47004a1cede6351e099a59297a44b338c31e5b28a5708788ef98fa69048c4fcf"
+      },
+      "works": [
+        {
+          "work": "isidore-etymologiae-lindsay-1911-v2",
+          "title": "Isidori Hispalensis Episcopi Etymologiarum sive Originum Libri XX, Tomus II (Books XI–XX)",
+          "author": "Isidore of Seville",
+          "edition": "W. M. Lindsay, Oxford Classical Texts (Oxford: Clarendon Press, 1911)",
+          "language": "la",
+          "source_url": "https://archive.org/details/isidorihispalensisetymololindsay2",
+          "scan": {
+            "url": "https://archive.org/download/isidorihispalensisetymololindsay2/isidorihispalensisetymololindsay2.pdf",
+            "details_url": "https://archive.org/details/isidorihispalensisetymololindsay2",
+            "bytes": 11277807,
+            "sha1_ia": "08f09b90a39a4a5a626a6e82074d5b05280aaf54"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "4b5f39a73132c186424b2a5aa0efd56315f259f7cfdc8d4f3c989f0a76a14d22",
+          "pdf_pages": 480,
+          "pages_with_detected_lines": 479
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-john-climacus-pg88-r20261204T231643Z",
+      "title": "S. Joannis Climaci Opera Omnia (Scala Paradisi) — Patrologia Graeca, Vol. 88 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-john-climacus-pg88-r20261204T231643Z",
+      "assets": {
+        "ocr-manifest.json": "c4a5c733a77a4bbc81e225d66c3cb80ac94e67acbcc07a3da9d082a8fb144217",
+        "open-library-raw-ocr-john-climacus-pg88-r20261204T231643Z-reference-cc0-pd.tar.gz": "a4f08a1821e3394d9d1ab9cb70f2e5a29b990506f42bd65288575235e9ff73c5",
+        "release-manifest.json": "450cfef6502eb0f4618e170098c58722041012a90671f98d801d1a40924f9397"
+      },
+      "works": [
+        {
+          "work": "john-climacus-pg88",
+          "title": "S. Joannis Climaci Opera Omnia (Scala Paradisi) — Patrologia Graeca, Vol. 88",
+          "author": "John Climacus",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 88 (Paris, 1864)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20088.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 143211416,
+            "sha1_ia": "7f467724c215b192ed650b6816770c424213f7c8"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "fe290a19e959df206d9eb2803b10e4495acf25a11adf1b230920bf400c847786",
+          "pdf_pages": 1093,
+          "pages_with_detected_lines": 1092
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-lombard-sentences-quaracchi-1916-v1-r20261205T074220Z",
+      "title": "Petri Lombardi Libri IV Sententiarum, Tomus I (Books I–II, Quaracchi 2nd ed.) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-lombard-sentences-quaracchi-1916-v1-r20261205T074220Z",
+      "assets": {
+        "ocr-manifest.json": "5335f8984925ee7d6c09496035d3c8a80bee3b316e261ba7bf0d779086f95e4d",
+        "open-library-raw-ocr-lombard-sentences-quaracchi-1916-v1-r20261205T074220Z-reference-cc0-pd.tar.gz": "8176fe9754643ec84fe0c6fd6ce20032f123279a57573b22e4d56e7a7fe7fbb8",
+        "release-manifest.json": "a1775a1832133f7e48e0c27e5d510a28390bd8bcfc22f11389e7e99a87312344"
+      },
+      "works": [
+        {
+          "work": "lombard-sentences-quaracchi-1916-v1",
+          "title": "Petri Lombardi Libri IV Sententiarum, Tomus I (Books I–II, Quaracchi 2nd ed.)",
+          "author": "Peter Lombard",
+          "edition": "PP. Collegii S. Bonaventurae, 2nd ed. (Ad Claras Aquas / Quaracchi, 1916)",
+          "language": "la",
+          "source_url": "https://archive.org/details/libriivsententia01pete",
+          "scan": {
+            "url": "https://archive.org/download/libriivsententia01pete/libriivsententia01pete.pdf",
+            "details_url": "https://archive.org/details/libriivsententia01pete",
+            "bytes": 56325795,
+            "sha1_ia": "88022100ea208846897cebd9b94ee03edc1413f5"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "9e3fe2a33c1255e7197b3a852c4f08ccec077dbe576e1bfee0f4eb5ea88e47f5",
+          "pdf_pages": 628,
+          "pages_with_detected_lines": 623
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-lombard-sentences-quaracchi-1916-v2-r20261205T082229Z",
+      "title": "Petri Lombardi Libri IV Sententiarum, Tomus II (Books III–IV, Quaracchi 2nd ed.) — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-lombard-sentences-quaracchi-1916-v2-r20261205T082229Z",
+      "assets": {
+        "ocr-manifest.json": "c46140c8f0c61d83e0fbc0c4cef97843ac8064af2a42036db77b43e01494126f",
+        "open-library-raw-ocr-lombard-sentences-quaracchi-1916-v2-r20261205T082229Z-reference-cc0-pd.tar.gz": "c86a99114f3e14fdfdef9ea786b9421626779d39e54201dc80b8d134a7bc35da",
+        "release-manifest.json": "5777beff29029bf114f0215176a7f644a1fc59f02b8364e301921d5d8ef205fd"
+      },
+      "works": [
+        {
+          "work": "lombard-sentences-quaracchi-1916-v2",
+          "title": "Petri Lombardi Libri IV Sententiarum, Tomus II (Books III–IV, Quaracchi 2nd ed.)",
+          "author": "Peter Lombard",
+          "edition": "PP. Collegii S. Bonaventurae, 2nd ed. (Ad Claras Aquas / Quaracchi, 1916)",
+          "language": "la",
+          "source_url": "https://archive.org/details/libriivsententia02pete",
+          "scan": {
+            "url": "https://archive.org/download/libriivsententia02pete/libriivsententia02pete.pdf",
+            "details_url": "https://archive.org/details/libriivsententia02pete",
+            "bytes": 44918242,
+            "sha1_ia": "5634083d33887ad3a84ad69e1f5f52a8f20ffd4f"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "bd66ab7419990ee67250455b765ee642545868939a4aa815aa1c8538e731caf2",
+          "pdf_pages": 528,
+          "pages_with_detected_lines": 521
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-maximus-confessor-pg91-r20261204T160857Z",
+      "title": "S. Maximi Confessoris Opera Omnia, Tomus II — Patrologia Graeca, Vol. 91 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-maximus-confessor-pg91-r20261204T160857Z",
+      "assets": {
+        "ocr-manifest.json": "33c479b39a6230f8f561f2fda305bfb944e006812695c503bf0b68dbc285718f",
+        "open-library-raw-ocr-maximus-confessor-pg91-r20261204T160857Z-reference-cc0-pd.tar.gz": "7de1a72a9276b95e4bf2ab9b5f4ebbeb46e4d7c556aac11f23a92477604baa24",
+        "release-manifest.json": "4ffff2fb777b87caffeeb3eb670e09b1fef26914e8744dfceff19ebc58e8832a"
+      },
+      "works": [
+        {
+          "work": "maximus-confessor-pg91",
+          "title": "S. Maximi Confessoris Opera Omnia, Tomus II — Patrologia Graeca, Vol. 91",
+          "author": "Maximus the Confessor",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 91 (Paris, 1860)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20091.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 98245599,
+            "sha1_ia": "1a093e8e631719ac8358896c45666e82d3aa5e77"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "6cb42aecb2611a991f73305597578562063f0476384367648dedaec3f9d5c2a6",
+          "pdf_pages": 818,
+          "pages_with_detected_lines": 817
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-narsai-mingana-1905-v1-r20261204T213702Z",
+      "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen I — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-narsai-mingana-1905-v1-r20261204T213702Z",
+      "assets": {
+        "ocr-manifest.json": "0c2b28c102df628770d70e3cd6e79f4e233cf0791f1f4a740553ea8d88af38a1",
+        "open-library-raw-ocr-narsai-mingana-1905-v1-r20261204T213702Z-reference-cc0-pd.tar.gz": "20e678ce33ed71a9eb2074d75c1d3bcf1d1fbb802e9a88b064ee036af5ccb3b6",
+        "release-manifest.json": "ec5e288602bc33beb83870df54ddcff9b4388542ce0d8876b0f3ecb501fe80c7"
+      },
+      "works": [
+        {
+          "work": "narsai-mingana-1905-v1",
+          "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen I",
+          "author": "Narsai of Nisibis",
+          "edition": "Alphonse Mingana (Mosul: Typis Fratrum Praedicatorum, 1905)",
+          "language": "syr",
+          "source_url": "https://archive.org/details/narsaidoctorissy0000nars",
+          "scan": {
+            "url": "https://archive.org/download/narsaidoctorissy0000nars/narsaidoctorissy0000nars.pdf",
+            "details_url": "https://archive.org/details/narsaidoctorissy0000nars",
+            "bytes": 78868824,
+            "sha1_ia": "17c09ac2faf9390800445894ead6808bf4496ae6"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-mosul-syriac",
+            "file": "mosul_east_syriac.safetensors",
+            "license": "Apache-2.0",
+            "doi": "10.5281/zenodo.24615674",
+            "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+          },
+          "jsonl_sha256": "02b10e3ecb6caa45d12cf7aa0e8c9852b7df04f62581ab71dcd1506d2e619ac6",
+          "pdf_pages": 857,
+          "pages_with_detected_lines": 843
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-narsai-mingana-1905-v2-r20261204T220532Z",
+      "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen II — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-narsai-mingana-1905-v2-r20261204T220532Z",
+      "assets": {
+        "ocr-manifest.json": "d5c970196218fcd877c3f6cd5f978038fc3ea68f0d5cfca51533cbc970dae6ec",
+        "open-library-raw-ocr-narsai-mingana-1905-v2-r20261204T220532Z-reference-cc0-pd.tar.gz": "cdc57dcf2f36e9b986ac33626c040a15ae7182ceb18766f5ea7d31cf3212c647",
+        "release-manifest.json": "2e7a4ca3726a4f1791742a65f7f5fec6b8541930f7d7850365b0eda90f6c4622"
+      },
+      "works": [
+        {
+          "work": "narsai-mingana-1905-v2",
+          "title": "Narsai Doctoris Syri Homiliae et Carmina, Volumen II",
+          "author": "Narsai of Nisibis",
+          "edition": "Alphonse Mingana (Mosul: Typis Fratrum Praedicatorum, 1905)",
+          "language": "syr",
+          "source_url": "https://archive.org/details/MinganaNarsaiVol2",
+          "scan": {
+            "url": "https://archive.org/download/MinganaNarsaiVol2/MinganaNarsai_vol2.pdf",
+            "details_url": "https://archive.org/details/MinganaNarsaiVol2",
+            "bytes": 1789162388,
+            "sha1_ia": "995a03ae8453b81978cee0f96d4d29c48a969154"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-mosul-syriac",
+            "file": "mosul_east_syriac.safetensors",
+            "license": "Apache-2.0",
+            "doi": "10.5281/zenodo.24615674",
+            "url": "https://zenodo.org/api/records/24615674/files/mosul_east_syriac.safetensors/content"
+          },
+          "jsonl_sha256": "8ad10e346add790ff6ec09061d1b5bb5f9207bb59955d79b7267f502dcd52c8e",
+          "pdf_pages": 430,
+          "pages_with_detected_lines": 422
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-palamas-cabasilas-pg150-r20261205T144755Z",
+      "title": "Gregorii Palamae & Nicolai Cabasilae Opera — Patrologia Graeca, Vol. 150 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-palamas-cabasilas-pg150-r20261205T144755Z",
+      "assets": {
+        "ocr-manifest.json": "146adc951448046ecf1bd3c9154dc837a9bbb1d881b9865c9a32516436b714ba",
+        "open-library-raw-ocr-palamas-cabasilas-pg150-r20261205T144755Z-reference-cc0-pd.tar.gz": "0917528922ea6a2ef1415d88ab1afd978784b192f790212f4fb38906e777e3e1",
+        "release-manifest.json": "f7177345b77db4074a5fa97a14600978e1c1263a15e9e0e75ec0e03ad98bcae0"
+      },
+      "works": [
+        {
+          "work": "palamas-cabasilas-pg150",
+          "title": "Gregorii Palamae & Nicolai Cabasilae Opera — Patrologia Graeca, Vol. 150",
+          "author": "Gregory Palamas & Nicholas Cabasilas",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 150 (Paris, 1865)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20150.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 90744317,
+            "sha1_ia": "bd68683c798e6263c1ac3cc79b6e4a6922974186"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "e80ec47c991fc705e31c9d6bc8d0f4ed16fab72a100bc32b0e874eeed6dbc51b",
+          "pdf_pages": 725,
+          "pages_with_detected_lines": 723
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-palamas-pg151-r20261205T155813Z",
+      "title": "Gregorii Palamae Opera (Homilies & Hesychast Synodal Tomes) — Patrologia Graeca, Vol. 151 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-palamas-pg151-r20261205T155813Z",
+      "assets": {
+        "ocr-manifest.json": "39b498989676bb9a6586323bf75d8132da7b62b6fdedbe28cf25e18bdc1b6630",
+        "open-library-raw-ocr-palamas-pg151-r20261205T155813Z-reference-cc0-pd.tar.gz": "c639ad4c94c3c9179bf57f8be211715fa97d113a22f4757a6c698d0dfdff12bc",
+        "release-manifest.json": "e1fb4a5502fb87d5e9a01a3e80e678acdca26802e3294c29c56c659c6484216d"
+      },
+      "works": [
+        {
+          "work": "palamas-pg151",
+          "title": "Gregorii Palamae Opera (Homilies & Hesychast Synodal Tomes) — Patrologia Graeca, Vol. 151",
+          "author": "Gregory Palamas",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 151 (Paris, 1865)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20151.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 87527209,
+            "sha1_ia": "b256238a22b270bc250a9c1e7585c863e4352d97"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "b2d40425a8abfdcc2d05c9f2572d9b68217d64ca6b6d3e4d5145920f24b212eb",
+          "pdf_pages": 694,
+          "pages_with_detected_lines": 694
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-photius-pg102-r20261205T012406Z",
+      "title": "Photii Constantinopolitani Opera Omnia, Tomus II (Mystagogia & Epistulae) — Patrologia Graeca, Vol. 102 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-photius-pg102-r20261205T012406Z",
+      "assets": {
+        "ocr-manifest.json": "a9a3416120d9813d0a199bd4a863ab3fd454a3d68f1ba0a817c9f3c724c1abad",
+        "open-library-raw-ocr-photius-pg102-r20261205T012406Z-reference-cc0-pd.tar.gz": "cdccd5385e63ee7dbda91ace5b2b515f3dbef0dec002a0815c34154e010ccfc2",
+        "release-manifest.json": "e621cb988225b3c94f60172bb34ec6a89eac609ab25892297544557234d10cf3"
+      },
+      "works": [
+        {
+          "work": "photius-pg102",
+          "title": "Photii Constantinopolitani Opera Omnia, Tomus II (Mystagogia & Epistulae) — Patrologia Graeca, Vol. 102",
+          "author": "Photius of Constantinople",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 102 (Paris, 1860)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20102.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 73171578,
+            "sha1_ia": "748aac18b0349d9a61c21ea57ee633a8f7fa0804"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "3e82669f8386c2f5b4e396edab3e4997c3735007a4648fd531e25b8356ae628f",
+          "pdf_pages": 542,
+          "pages_with_detected_lines": 541
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-photius-pg103-r20261205T021232Z",
+      "title": "Photii Bibliotheca, Pars I (Codices 1–222) — Patrologia Graeca, Vol. 103 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-photius-pg103-r20261205T021232Z",
+      "assets": {
+        "ocr-manifest.json": "844a6390d0265812d940dfb90b7ca1cb274db906ca052769586643de2fa47528",
+        "open-library-raw-ocr-photius-pg103-r20261205T021232Z-reference-cc0-pd.tar.gz": "c1cfbf993b635ff16e418915e4493bf930963d26929323b2d1f64112554446e4",
+        "release-manifest.json": "75aa9810eaaf47502ae44b99588474573018dd09376e9ae894fd9a64ed34479c"
+      },
+      "works": [
+        {
+          "work": "photius-pg103",
+          "title": "Photii Bibliotheca, Pars I (Codices 1–222) — Patrologia Graeca, Vol. 103",
+          "author": "Photius of Constantinople",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 103 (Paris, 1860)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20103.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 108242476,
+            "sha1_ia": "f62c9f7963d357f720e477fabff8031296826e50"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "58a503896d4d1b6aaa7a97dcec32f8b161fcca74826c89b4182691df47282175",
+          "pdf_pages": 870,
+          "pages_with_detected_lines": 869
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-photius-pg104-r20261205T132337Z",
+      "title": "Photii Bibliotheca, Pars II (Codices 223–280) & Nomocanon — Patrologia Graeca, Vol. 104 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-photius-pg104-r20261205T132337Z",
+      "assets": {
+        "ocr-manifest.json": "c9703605a230d175790dcd36b7e2d2ef6f8a132671416cf9b86ed65d58697664",
+        "open-library-raw-ocr-photius-pg104-r20261205T132337Z-reference-cc0-pd.tar.gz": "363a80dbd5ca0abdd568e8a8337cc68f4577664c5b196bd88a937a519f44ed97",
+        "release-manifest.json": "39b9ee52a848c57745e7aae9aae5cc7500619879c625d37b4315cd6de5cab1de"
+      },
+      "works": [
+        {
+          "work": "photius-pg104",
+          "title": "Photii Bibliotheca, Pars II (Codices 223–280) & Nomocanon — Patrologia Graeca, Vol. 104",
+          "author": "Photius of Constantinople",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 104 (Paris, 1860)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20104.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 101030454,
+            "sha1_ia": "23d5de08a8fc8bf5ca14f2951150a5533f0d75b5"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "2e0a547c61fee21eb0a3c9c3bdfd15b5d84acd0b1cdfc6b931691ebcebe60122",
+          "pdf_pages": 856,
+          "pages_with_detected_lines": 853
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-pseudo-macarius-mason-1921-r20261204T174439Z",
+      "title": "Fifty Spiritual Homilies of St. Macarius the Egyptian — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-pseudo-macarius-mason-1921-r20261204T174439Z",
+      "assets": {
+        "ocr-manifest.json": "59a70158c7fd6f898fd96cd3fa1cd5cbedb85d16b2393a5824f0f2ef0e560b0d",
+        "open-library-raw-ocr-pseudo-macarius-mason-1921-r20261204T174439Z-reference-cc0-pd.tar.gz": "3cd325000a3ff191bef6a4d21801c144641c5a92aafccfdd9a5a0c06c89f830c",
+        "release-manifest.json": "5dd7b5b5741bb6414d80a47514b090ccdbf7aebc9faea878217fbaba2db0811c"
+      },
+      "works": [
+        {
+          "work": "pseudo-macarius-mason-1921",
+          "title": "Fifty Spiritual Homilies of St. Macarius the Egyptian",
+          "author": "Pseudo-Macarius",
+          "edition": "A. J. Mason, trans. (London: SPCK; New York: Macmillan, 1921)",
+          "language": "en",
+          "source_url": "https://archive.org/details/fiftyspiritualho00pseuuoft",
+          "scan": {
+            "url": "https://archive.org/download/fiftyspiritualho00pseuuoft/fiftyspiritualho00pseuuoft.pdf",
+            "details_url": "https://archive.org/details/fiftyspiritualho00pseuuoft",
+            "bytes": 24965537,
+            "sha1_ia": "08cc98652445cdefdfb69b3e11a5fad2a9020d93",
+            "sha256": "d7cccba28ecdafcf0a9edc8c233816fdbe98c1ae8d79d4d866606da5e7d5a236"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content"
+          },
+          "jsonl_sha256": "d1ab1080eba4f036fb5743ffb6c64a3259111e1b66d76ca17ad0826cc141742f",
+          "pdf_pages": 392,
+          "pages_with_detected_lines": 392
+        }
+      ]
+    },
+    {
+      "tag": "raw-ocr-theodore-studite-pg99-r20261205T051235Z",
+      "title": "S. Theodori Studitae Opera Omnia — Patrologia Graeca, Vol. 99 — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-theodore-studite-pg99-r20261205T051235Z",
+      "assets": {
+        "ocr-manifest.json": "34c001dfae6e23d32313a085bbe444955eae47bbb5dc944b43e3be1d9e35fd8d",
+        "open-library-raw-ocr-theodore-studite-pg99-r20261205T051235Z-reference-cc0-pd.tar.gz": "250de66087ad64f24c2801e8eee86c0c5415e178b6c642e67c11b1e710edc8ea",
+        "release-manifest.json": "377b1be0d842fdb71f7a1f1123abcdc2ab07308f7e73a4ce740201d80473cb0d"
+      },
+      "works": [
+        {
+          "work": "theodore-studite-pg99",
+          "title": "S. Theodori Studitae Opera Omnia — Patrologia Graeca, Vol. 99",
+          "author": "Theodore the Studite",
+          "edition": "J.-P. Migne, Patrologia Graeca Vol. 99 (Paris, 1860)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/PatrologiaGraeca",
+          "scan": {
+            "url": "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20099.pdf",
+            "details_url": "https://archive.org/details/PatrologiaGraeca",
+            "bytes": 98674623,
+            "sha1_ia": "ba294150f85235ea9084b086cacced6f1c5932a1"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "074b5fcdbbc853021647c816bc5f8dcdd3b6590ad0305faba0900a3bb3aaf8fa",
+          "pdf_pages": 960,
+          "pages_with_detected_lines": 959
+        }
+      ]
     }
-   ]
-  },
-  {
-   "tag": "raw-ocr-bible-places-20261206-v2",
-   "title": "Bible places and historical geography — second raw OCR batch",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v2",
-   "assets": {
-    "ocr-manifest.json": "537e2441b1b93a170443e495aad26504afcb2f3b1b1eeb1e83e377e0ea137db1",
-    "open-library-raw-ocr-bible-places-20261206-v2-reference-cc0-pd.tar.gz": "b9eb141e8f5b79f666f56e8f5496f590427876ec9f61740ff7d2e7bc2079bdfd",
-    "release-manifest.json": "e996ba89c0e4d15b9091410be14ab2280019372cd704f9f27d56738d86705939"
-   },
-   "works": [
-    {
-     "work": "ocrsvc-4d02178841f2",
-     "title": "The International standard Bible encyclopaedia",
-     "author": "James Orr (general editor)",
-     "edition": "The International Standard Bible Encyclopaedia, first edition, 1915",
-     "language": "eng",
-     "source_url": "https://archive.org/details/bibleencyclopedi05orruoft",
-     "scan": {
-      "url": "https://archive.org/download/bibleencyclopedi05orruoft/bibleencyclopedi05orruoft.pdf",
-      "details_url": "https://archive.org/details/bibleencyclopedi05orruoft",
-      "sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-4d02178841f2",
-     "jsonl_sha256": "de0bb35559733f836ca0013db971a74cf46d8d993087b9273cc95ab4f23b0c92",
-     "pdf_pages": 760,
-     "pages_with_detected_lines": 747,
-     "merge_notes": []
-    },
-    {
-     "work": "ocrsvc-8b6b69efe980",
-     "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea",
-     "author": "Edward Robinson and Eli Smith",
-     "edition": "Biblical Researches in Palestine, first edition, 1841",
-     "language": "eng",
-     "source_url": "https://archive.org/details/biblicalresearch01robi_0",
-     "scan": {
-      "url": "https://archive.org/download/biblicalresearch01robi_0/biblicalresearch01robi_0.pdf",
-      "details_url": "https://archive.org/details/biblicalresearch01robi_0",
-      "sha256": "8b6b69efe980d17676914895744d573374d629393d91a1ab73055ae671d765ee"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-8b6b69efe980",
-     "jsonl_sha256": "794e517097572f43bbfdc11cef0f053d8e4219fc55db2bbaa6e67b6d531f9e45",
-     "pdf_pages": 616,
-     "pages_with_detected_lines": 606,
-     "merge_notes": []
-    }
-   ]
-  },
-  {
-   "tag": "raw-ocr-bible-places-20261206-v3",
-   "title": "Bible places and historical geography — third raw OCR batch",
-   "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-bible-places-20261206-v3",
-   "assets": {
-    "ocr-manifest.json": "945553defa42c644ca9e94374af0600df0a28b8916cb20f2701f30acd97be7da",
-    "open-library-raw-ocr-bible-places-20261206-v3-reference-cc0-pd.tar.gz": "155b26f6f756988c5e0b8c6037d803fe201de966011be4ad4b228109bb2e3d23",
-    "release-manifest.json": "43703478611ab0ad3ae437ecb4a67e048a3545492f3c72695aca35ba71e30b99"
-   },
-   "works": [
-    {
-     "work": "ocrsvc-6833a05448b4",
-     "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea : a journal of travels in the year 1838",
-     "author": "Edward Robinson and Eli Smith",
-     "edition": "Biblical Researches in Palestine, first edition, 1841",
-     "language": "eng",
-     "source_url": "https://archive.org/details/biblicalresearch03robiuoft",
-     "scan": {
-      "url": "https://archive.org/download/biblicalresearch03robiuoft/biblicalresearch03robiuoft.pdf",
-      "details_url": "https://archive.org/details/biblicalresearch03robiuoft",
-      "sha256": "6833a05448b4c8db7e6859c34882002423a991510f24c602caeb7835232ed3e3"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-6833a05448b4",
-     "jsonl_sha256": "a27971328f014b3e893fd829ef04b3d2269f7a563cbf6cbe3414772e3853e4d0",
-     "pdf_pages": 754,
-     "pages_with_detected_lines": 736,
-     "merge_notes": []
-    },
-    {
-     "work": "ocrsvc-893b188982ba",
-     "title": "Biblical researches in Palestine, Mount Sinai and Arabia Petraea",
-     "author": "Edward Robinson and Eli Smith",
-     "edition": "Biblical Researches in Palestine, first edition, 1841",
-     "language": "eng",
-     "source_url": "https://archive.org/details/biblicalresearch02robi_0",
-     "scan": {
-      "url": "https://archive.org/download/biblicalresearch02robi_0/biblicalresearch02robi_0.pdf",
-      "details_url": "https://archive.org/details/biblicalresearch02robi_0",
-      "sha256": "893b188982bacad4f35efb11cd37c8b6358894f521e47eff352334aa5d2e854b"
-     },
-     "license": "Public Domain",
-     "ocr_license": "CC0-1.0",
-     "ocr_model": {
-      "id": "kraken-catmus-latin",
-      "file": "catmus-print-fondue-large.mlmodel",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.10592716",
-      "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
-     },
-     "artifact_item": "ocrsvc-893b188982ba",
-     "jsonl_sha256": "2168474356f7897080ba5991c48ae1574724de7a025eb651c691cffb394d9e66",
-     "pdf_pages": 708,
-     "pages_with_detected_lines": 699,
-     "merge_notes": []
-    }
-   ]
-  }
- ]
+  ]
 }
