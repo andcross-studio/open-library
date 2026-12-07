@@ -1,0 +1,728 @@
+# lawrence-practice-revell-1895 corrections ledger (CC0-1.0). Rows apply in order to the raw OCR page text (ordered_text); kind ocr = misread, kind print = printed misprint kept.
+# source: https://archive.org/details/cihm_05552; decided by: vision proofread against the scan (claude-opus-5-5)
+{"op": "normalize", "id": "*", "form": "NFC", "kind": "ocr", "house": "unicode-nfc", "note": "Unicode normalised to NFC (precomposed Greek; tonos for oxia) before the rows below."}
+{"op": "text", "id": "p0006", "wrong": "ill", "right": "iii", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "iii", "right": "@ iii", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "an’", "right": "and", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "there.”", "right": "there.”\n", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "“ If", "right": "“If", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "‘Brother", "right": "“Brother", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "THE", "right": "The", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "3.\nThe", "right": "3.\n\nThe", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "Christ.” —2", "right": "Christ.”—2", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "‘* But", "right": "\n“But", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0006", "wrong": "_\nINTRODUCTION", "right": "# INTRODUCTION", "kind": "ocr", "page": 6}
+{"op": "text", "id": "p0007", "wrong": "I a en I I\n;\n", "right": "", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "Lonnon,", "right": "LONDON,", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "LONDON,", "right": "\nLONDON,", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "HANNAH", "right": "\nHANNAH", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "¢s", "right": "is", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "zs", "right": "is", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "“ practise", "right": "“practise", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "“ practice”", "right": "“practice”", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "poverty-", "right": "poverty-~", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "work. |", "right": "work.\n", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "“ prac-", "right": "“prac-", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "This", "right": "\nThis", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "“ does", "right": "“does", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0007", "wrong": "iv INTRODUCTION", "right": "@ iv INTRODUCTION", "kind": "ocr", "page": 7}
+{"op": "text", "id": "p0008", "wrong": "5,", "right": "5", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "5", "right": "@ 5", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "“ ointment", "right": "“ointment", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "xnd", "right": "and", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "vbout", "right": "about", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "‘ence.””", "right": "‘ence.”\n", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "‘ence.”", "right": "rence.”", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "“ Brother", "right": "“Brother", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "666,", "right": "1666,", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "wrother", "right": "Brother", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "hav-\nng", "right": "hav-\ning", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "“,orraine,", "right": "Lorraine,", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "wad", "right": "had", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "Tus", "right": "This", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "This", "right": "\nThis", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0008", "wrong": "PREFACE", "right": "# PREFACE", "kind": "ocr", "page": 8}
+{"op": "text", "id": "p0009", "wrong": "e..\n", "right": "", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "May", "right": "\nMay", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "Lorp", "right": "LORD", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "souls,", "right": "souls.", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "published.", "right": "published.\n", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "“ Letters”", "right": "“Letters”", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "PREFACE", "right": "PREFACE\n", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "EAE GTS SETTLE ELI EE OT Eee\n6", "right": "6", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0009", "wrong": "~", "right": "@", "kind": "ocr", "page": 9}
+{"op": "text", "id": "p0010", "wrong": "|", "right": "@ 7", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "everything.", "right": "everything.\n", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "since.", "right": "since.\n", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "for Gop", "right": "for GOD", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "eighteen.", "right": "eighteen.\n", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "THE", "right": "The", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "The", "right": "\nThe", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "FIRST", "right": "\n## FIRST", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0010", "wrong": "A\nCONVERSATIONS", "right": "# CONVERSATIONS", "kind": "ocr", "page": 10}
+{"op": "text", "id": "p0011", "wrong": "advancement.", "right": "advancement.\n", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "‘hen", "right": "then", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "which Gop", "right": "which GOD", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "perfection.\nThat", "right": "perfection.\n\nThat", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "guicken—i.e.,", "right": "quicken—i.e.,", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "Him.\nThat", "right": "Him.\n\nThat", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "fooleries.\nThat", "right": "fooleries.\n\nThat", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "Him..", "right": "Him.", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "Gop’s", "right": "GOD’s", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "state.\nThat", "right": "state.\n\nThat", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "that Gop", "right": "that GOD", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0011", "wrong": "8", "right": "@ 8", "kind": "ocr", "page": 11}
+{"op": "text", "id": "p0012", "wrong": "Gov. J", "right": "Gov. I", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "Gov.", "right": "GOD.", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "[", "right": "I", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "Him,", "right": "Him;", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "Gov,", "right": "GOD,", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "J", "right": "I", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "trary ;", "right": "trary;", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "gifts.", "right": "gifts.\n", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "of Gop", "right": "of GOD", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "SECOND CONVERSATION", "right": "SECOND CONVERSATION\n", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "SECOND", "right": "\n## SECOND", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "that Gop would", "right": "that GOD would", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "as Gop", "right": "as GOD", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "trouble.\nThat", "right": "trouble.\n\nThat", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0012", "wrong": "CONVERSATIONS", "right": "@ CONVERSATIONS", "kind": "ocr", "page": 12}
+{"op": "text", "id": "p0013", "wrong": "i seat men anc tet\n", "right": "", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "experienced.", "right": "experienced.\n", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "That Gop", "right": "That GOD", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "with Gop in", "right": "with GOD in", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "it.\nThat we", "right": "it.\n\nThat we", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "himself nc", "right": "himself no", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "hin.", "right": "hin-", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "other.", "right": "other-", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "J", "right": "I", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "to Gop, I", "right": "to GOD, I", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "con.", "right": "con-", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "sufficient.\nThat", "right": "sufficient.\n\nThat", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "/", "right": "I", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "Lorn,", "right": "LORD,", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "to Gop,", "right": "to GOD,", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "bear it.", "right": "bear it.\n", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "himself, Gop", "right": "himself, GOD", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "days Gop", "right": "days GOD", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "difficulty.\nThat", "right": "difficulty.\n\nThat", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "with Gop", "right": "with GOD", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "abundance.", "right": "abundance.\n", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "that Gop", "right": "that GOD", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0013", "wrong": "10", "right": "@ 10", "kind": "ocr", "page": 13}
+{"op": "text", "id": "p0014", "wrong": "to Gop,", "right": "to GOD,", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "mucha", "right": "much a", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "in.all", "right": "in all", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "love Gop", "right": "love GOD", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "Gop.", "right": "Gop.\n", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "Gon.", "right": "Gon.\n", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "Gon.", "right": "GOD.", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "there.", "right": "there.\n", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "So,", "right": "\nSo,", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "/t", "right": "It", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "Gon,", "right": "GOD,", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "eT I Rh ct\nCONVERSATIONS", "right": "CONVERSATIONS", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0014", "wrong": "A CONVERSATIONS", "right": "@ CONVERSATIONS", "kind": "ocr", "page": 14}
+{"op": "text", "id": "p0015", "wrong": "en- :", "right": "en-", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "CuRisT,", "right": "CuRIST,", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "CuRIST,", "right": "CHRIST,", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "Jesus", "right": "JESUS", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "pardon :", "right": "pardon", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "sin. '", "right": "sin.", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "in Gop.", "right": "in Gop.\n", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "in Gop.", "right": "in GOD.", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "and ‘", "right": "and", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "the i", "right": "the", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "will; \\", "right": "will;", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "sake.\nThat", "right": "sake.\n\nThat", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "with Gop by", "right": "with GOD by", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "uniov 4\n|\nA\n12 CONVERSATIONS i\n{\n¢", "right": "union", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "of, H", "right": "of.\n", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "no ( ?", "right": "no", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "bue |", "right": "but", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "Gop.", "right": "Gop.\n", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "mischief {", "right": "mischief", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "it.\nThat", "right": "it.\n\nThat", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "no- }", "right": "no-", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0015", "wrong": "‘", "right": "@ 12 CONVERSATIONS\n", "kind": "ocr", "page": 15}
+{"op": "text", "id": "p0016", "wrong": "that Gop", "right": "that GOD", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "graces.\nThat", "right": "graces.\n\nThat", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "in Gop", "right": "in GOD", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "Him.\nThat the", "right": "Him.\n\nThat the", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "to\nGop,", "right": "to\nGOD,", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "of\nGop", "right": "of\nGOD", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "¢hat", "right": "that", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "of Gop in", "right": "of GOD in", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "THIRD CONVERSATION", "right": "THIRD CONVERSATION\n", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "THIRD", "right": "\n## THIRD", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "give Gop", "right": "give GOD", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "7am", "right": "I am", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "fai?", "right": "fail", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "offend Him.", "right": "offend Him.\n", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "mercy.", "right": "mercy.\n", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "Seige ome oe\napnea act Se ea i mriies cree emer Scams\nCONVERSATIONS", "right": "CONVERSATIONS", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0016", "wrong": "-\nae", "right": "@", "kind": "ocr", "page": 16}
+{"op": "text", "id": "p0017", "wrong": "ourselves ;", "right": "ourselves;", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "conduct.", "right": "conduct.\n", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "to Gop was", "right": "to GOD was", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "of Gop, he", "right": "of GOD, he", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "of Gop assured", "right": "of GOD assured", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "of Gop which", "right": "of GOD which", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "retirement.", "right": "retirement.\n", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "to Gop", "right": "to GOD", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "himself.\nThat", "right": "himself.\n\nThat", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "from\nGop", "right": "from\nGOD", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "When", "right": "\nWhen", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "CONVERSATIONS", "right": "CONVERSATIONS\n", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0017", "wrong": "—l\n14", "right": "@ 14", "kind": "ocr", "page": 17}
+{"op": "text", "id": "p0018", "wrong": "done.\nThat", "right": "done.\n\nThat", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "recognize Gop", "right": "recognize GOD", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "2”", "right": "in", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "already.\nHe", "right": "already.\n\nHe", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "to Gop, whereof", "right": "to GOD, whereof", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "FOURTH CONVERSATION", "right": "FOURTH CONVERSATION\n", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "|\nFOURTH", "right": "FOURTH", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "only.", "right": "only.\n\n##", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "As", "right": "His", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "to Gop,", "right": "to GOD,", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "virtue.\nThat", "right": "virtue.\n\nThat", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "particulcr", "right": "particular", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "easy.", "right": "easy.\n", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "CuRIsrT,", "right": "CuRIST,", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "CuRIST,", "right": "CHRIST,", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "Jesus", "right": "JESUS", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0018", "wrong": "CONVERSATIONS", "right": "@ CONVERSATIONS", "kind": "ocr", "page": 18}
+{"op": "text", "id": "p0019", "wrong": "his\n*", "right": "his\n^ *", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "with Gop,", "right": "with GOD,", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "prayer.\nThat", "right": "prayer.\n\nThat", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "to Gop by", "right": "to GOD by", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Gop.", "right": "Gop.\n", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "to Gop", "right": "to GOD", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "most.", "right": "most", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "regards.\nThat", "right": "regards.\n\nThat", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "‘That", "right": "That", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "for Gop’s", "right": "for GOD’s", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Him.", "right": "Him.\n", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "That Gop always", "right": "That GOD always", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "assistance.\nThat", "right": "assistance.\n\nThat", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Gop’s", "right": "GOD’s", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Curist.", "right": "CHRIST.", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Jesus", "right": "JESUS", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "Lorp", "right": "LORD", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "CONVERSATIONS", "right": "CONVERSATIONS\n", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0019", "wrong": "16", "right": "@ 16", "kind": "ocr", "page": 19}
+{"op": "text", "id": "p0020", "wrong": "eternity.", "right": "eternity.\n", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "of\nGop", "right": "of\nGOD", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "virtues.", "right": "virtues.\n", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "Joves,", "right": "loves,", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "ofes,", "right": "ofes;", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "ofes;", "right": "opes;", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "opes;", "right": "hopes;", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "Jde/ieves,", "right": "Jde/ieves;", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "Jde/ieves;", "right": "Jdelieves;", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "Jdelieves;", "right": "believes;", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "charity.\nThat", "right": "charity.\n\nThat", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "Gon;", "right": "GOD;", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "delight.\nThat", "right": "delight.\n\nThat", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "us.\nThat", "right": "us.\n\nThat", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "‘Lhat", "right": "\nThat", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0020", "wrong": "CONVERSATIONS", "right": "@ CONVERSATIONS", "kind": "ocr", "page": 20}
+{"op": "text", "id": "p0021", "wrong": "counts", "right": "^ counts", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "the\n*", "right": "the\n^ *", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "more.", "right": "more.\n", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "of Gop, resolving", "right": "of GOD, resolving", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "rather.", "right": "rather", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "Gon,", "right": "GOD,", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "terminate.\nThat", "right": "terminate.\n\nThat", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "considered Gop", "right": "considered GOD", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "grace.", "right": "grace.\n", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "us.", "right": "us.\n", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "as Gop", "right": "as GOD", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "dispositions ;", "right": "dispositions;", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0021", "wrong": "aint.\n18", "right": "@ 18", "kind": "ocr", "page": 21}
+{"op": "text", "id": "p0022", "wrong": "heavenly-", "right": "heavenly-~", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "it.”", "right": "it.”\n", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "think of Gop as", "right": "think of GOD as", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "“ by", "right": "“by", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "of Gop", "right": "of GOD", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "we//,", "right": "well,", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "duty ;", "right": "duty;", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "When", "right": "\nWhen", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "affections.\nAs", "right": "affections.\n\nAs", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "Gon,", "right": "GOD,", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "That", "right": "\nThat", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0022", "wrong": "CONVERSATIONS", "right": "@ CONVERSATIONS", "kind": "ocr", "page": 22}
+{"op": "text", "id": "p0023", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 23}
+{"op": "text", "id": "p0023", "wrong": "20", "right": "@ 20", "kind": "ocr", "page": 23}
+{"op": "text", "id": "p0024", "wrong": "2I", "right": "21", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "21", "right": "@ 21", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "judge ;", "right": "judge;", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "world,", "right": "world.", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Lin", "right": "I in", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "J", "right": "I", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "to Gop, that", "right": "to GOD, that", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Gop’s.", "right": "GOD’s.", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Ithought", "right": "I thought", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "m«thods", "right": "methods", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Having", "right": "\nHaving", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "rhat", "right": "that", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "{£", "right": "If", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "LorD,", "right": "LORD,", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Gov’s", "right": "GOD’s", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "SINCE", "right": "Since", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "Since", "right": "\nSince", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "FIRST", "right": "\n## FIRST", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0024", "wrong": "LETTERS", "right": "# LETTERS", "kind": "ocr", "page": 24}
+{"op": "text", "id": "p0025", "wrong": "Lorp,", "right": "LORD,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Amen.\nI", "right": "Amen.\n\nI", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| May", "right": "May", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": ". ,", "right": ".", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "am, .", "right": "am.", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| favors", "right": "favors", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "many a", "right": "many", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "toward q", "right": "toward", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| if", "right": "if", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "thanks, 4", "right": "thanks,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "zatura/", "right": "zatural", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "zatural", "right": "natural", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| rendered", "right": "rendered", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Gop q", "right": "GOD", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Aaditual,", "right": "Aabitual,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Aabitual,", "right": "habitual,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "these q", "right": "these", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "1 ig) we", "right": "we", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "al Gop,", "right": "al GOD,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| al GOD,", "right": "GOD,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| holy", "right": "holy", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "a 1", "right": "a", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| | please", "right": "please", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "dis- 4", "right": "dis-", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "ia our", "right": "our", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "hinders :", "right": "hinders", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "4\nim and", "right": "4\nand", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "presence, 4", "right": "presence,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| i we", "right": "we", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "when 4", "right": "when", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "J", "right": "I", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Hl | ing", "right": "ing", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "noth- 4", "right": "noth-", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "! 1 mercy", "right": "mercy", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "imi These,", "right": "These,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| | i imperfectly,", "right": "imperfectly,", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "i entered", "right": "entered", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Hoyt Such", "right": "\nSuch", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "thought\n| of", "right": "thought\nof", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "evrything", "right": "everything", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "HI for", "right": "for", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| all", "right": "all", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| withstanding", "right": "withstanding", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "a small", "right": "small", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "| often", "right": "often", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "] ing", "right": "ing", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0025", "wrong": "H 22", "right": "@ 22", "kind": "ocr", "page": 25}
+{"op": "text", "id": "p0026", "wrong": "ume", "right": "un-", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "of\nGop", "right": "of\nGOD", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "GOD", "right": "^ GOD", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "point.*\n*", "right": "point.*\n^ *", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "for Gop", "right": "for GOD", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "7m me.", "right": "7m me.\n", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "7m", "right": "in", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "GoD,", "right": "GOD,", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "besides.", "right": "besides.\n", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "summation.\nI", "right": "summation.\n\nI", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "it.", "right": "it.\n", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "——", "right": "——\n", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "SECOND LETTER", "right": "SECOND LETTER\n", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "SECOND", "right": "\n## SECOND", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0026", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 26}
+{"op": "text", "id": "p0027", "wrong": "conceived", "right": "^ conceived", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "incomprehensible,", "right": "^ incomprehensible,", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "apprehend Gop", "right": "apprehend GOD", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "satisfied\nbut", "right": "satisfied\n^ but", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "worthy", "right": "^ worthy", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "Ihave", "right": "I have", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "As", "right": "\nAs", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "‘aith,", "right": "faith,", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "before Gop", "right": "before GOD", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "Ever", "right": "\nEver", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "When", "right": "\nWhen", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "forme.", "right": "for me.", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "/aith", "right": "faith", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "and Gop", "right": "and GOD", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "which Gop", "right": "which GOD", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "LETTERS", "right": "LETTERS\n", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0027", "wrong": "24", "right": "@ 24", "kind": "ocr", "page": 27}
+{"op": "text", "id": "p0028", "wrong": "‘Touched", "right": "Touched", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "my King.", "right": "my King.\n", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "before Gop,", "right": "before GOD,", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "aider", "right": "sider", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "with Gop above", "right": "with GOD above", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "In", "right": "\nIn", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "inwardiy,", "right": "inwardly,", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "with Gop,", "right": "with GOD,", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "to Gop,", "right": "to GOD,", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "yeneral", "right": "general", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "Him.", "right": "Him.\n", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0028", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 28}
+{"op": "text", "id": "p0029", "wrong": "such ~", "right": "such", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "rest. .", "right": "rest.\n", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "in Gop,", "right": "in GOD,", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "Himself.", "right": "Himself.\n", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "before Gop,", "right": "before GOD,", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "am.", "right": "am.\n", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "- does", "right": "does", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "which Gop", "right": "which GOD", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "there.", "right": "there.\n", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "breast ;", "right": "breast;", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "My", "right": "\nMy", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0029", "wrong": "26", "right": "@ 26", "kind": "ocr", "page": 29}
+{"op": "text", "id": "p0030", "wrong": "474m", "right": "Him", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "which Gop", "right": "which GOD", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": ":\nGop", "right": ":\nGOD", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": ":", "right": "——.", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "all.\nI", "right": "all.\n\nI", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "a Gop", "right": "a GOD", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "We", "right": "\nWe", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "THIRD", "right": "\n## THIRD", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "Lorp,", "right": "Lorp,\n", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "Lorp,", "right": "LORD,", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "seading", "right": "sending", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "devoied", "right": "devoted", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "to Gop", "right": "to GOD", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "Yet", "right": "\nYet", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0030", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 30}
+{"op": "text", "id": "p0031", "wrong": "occa»", "right": "occa-", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "nowso", "right": "now so", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "more.\nHe", "right": "more.\n\nHe", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "with Gop,", "right": "with GOD,", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "them.", "right": "them.\n", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "FOURTH LETTER", "right": "FOURTH LETTER\n", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "FOURTH", "right": "\n## FOURTH", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "Yours,", "right": "\nYours,", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "[", "right": "I", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "that Gop", "right": "that GOD", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "he think of Gop the most", "right": "he think of GOD the most", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "of Gop the", "right": "of GOD the", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "it.\nLet", "right": "it.\n\nLet", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0031", "wrong": "28", "right": "@ 28", "kind": "ocr", "page": 31}
+{"op": "text", "id": "p0032", "wrong": "plentifully,;", "right": "plentifully;", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "hinder Gov", "right": "hinder GOD", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "little. Gop,", "right": "little. GOD,", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "it.\nHe", "right": "it.\n\nHe", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "whatever.", "right": "whatever.\n", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "that Gop", "right": "that GOD", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "this Gop", "right": "this GOD", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "heart,", "right": "heart.", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "orp,", "right": "LORD,", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "Jy", "right": "My", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "Gov", "right": "GOD", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "If", "right": "\nIf", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0032", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 32}
+{"op": "text", "id": "p0033", "wrong": ": Yours,", "right": "\nYours,", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Lorn,", "right": "LORD,", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "you ;", "right": "you;", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Jofh", "right": "Joth", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Joth", "right": "both", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "sea.", "right": "sea.\n", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Lorp,", "right": "LORD,", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Spirit", "right": "SPIRIT", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "Hoty", "right": "HOLY", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "stake,", "right": "stake.", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "irretrievable.", "right": "irretrievable.\n", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "‘Here", "right": "there", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "abundance.", "right": "abundance.\n", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "impetuosily", "right": "impetuosity", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0033", "wrong": "30", "right": "@ 30", "kind": "ocr", "page": 33}
+{"op": "text", "id": "p0034", "wrong": "Ah!", "right": "\nAh!", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "us.", "right": "us.\n", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "because Gop would", "right": "because GOD would", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "_ principle", "right": "principle", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "_ and", "right": "and", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "There", "right": "\nThere", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "a/one;", "right": "alone;", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "because Gop", "right": "because GOD", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "spiritual.", "right": "spiritual.\n", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "life ;", "right": "life;", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "Gov,", "right": "GOD,", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "_ of", "right": "of", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "_ reckons", "right": "reckons", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "| society,", "right": "society,", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "- and", "right": "and", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "Sister ,", "right": "Sister ——,", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "FIFTH LETTER", "right": "FIFTH LETTER\n", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "FIFTH", "right": "\n## FIFTH", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0034", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 34}
+{"op": "text", "id": "p0035", "wrong": "for\nGop", "right": "for\nGOD", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "insupportable.", "right": "insupportable.\n", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "Him.in", "right": "Him in", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "never.", "right": "never.\n", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "‘ the", "right": "the", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "Mrs.", "right": "Mrs. ——", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "Same)", "right": "Same)\n", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "(Zo", "right": "(To", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "(To", "right": "## (To", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "SIXTH", "right": "\n## SIXTH", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "Yours,", "right": "\nYours,", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": ". it.", "right": "it.", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "Set", "right": "\nSet", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "»f", "right": "of", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "ee Re Se ee:\n32", "right": "32", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0035", "wrong": "Oe", "right": "@", "kind": "ocr", "page": 35}
+{"op": "text", "id": "p0036", "wrong": "to ,", "right": "to ——,", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "SEVENTH LETTER", "right": "SEVENTH LETTER\n", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "SEVENTH", "right": "\n## SEVENTH", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "Lorn,", "right": "Lorn,\n", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "Lorn,", "right": "LORD,", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "particular,", "right": "particular.", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "invent.", "right": "invent.\n", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "desire ;", "right": "desire;", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "of Gop", "right": "of GOD", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "Him.\nIt", "right": "Him.\n\nIt", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "to Gop", "right": "to GOD", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "freedom ;", "right": "freedom;", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "reasonable.\nI", "right": "reasonable.\n\nI", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0036", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 36}
+{"op": "text", "id": "p0037", "wrong": "in Gop,", "right": "in GOD,", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "Amen.", "right": "Amen.\n", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "Him ;", "right": "Him;", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "with Gop.", "right": "with GOD.", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "with Gop", "right": "with GOD", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "It", "right": "\nIt", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "company ;", "right": "company;", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0037", "wrong": "34", "right": "@ 34", "kind": "ocr", "page": 37}
+{"op": "text", "id": "p0038", "wrong": "vou.", "right": "vou.\n", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "vou.", "right": "you.", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "manner, Gop", "right": "manner, GOD", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "Lorp.", "right": "LORD.", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "before Gop like", "right": "before GOD like", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "earth.\nI", "right": "earth.\n\nI", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "end.", "right": "end.\n", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "Prayer)", "right": "Prayer)\n", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "(Concerning", "right": "## (Concerning", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "EIGHTH", "right": "\n## EIGHTH", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "Lorp,", "right": "LORD,", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "Yours", "right": "\nYours", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0038", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 38}
+{"op": "text", "id": "p0039", "wrong": "which Gop", "right": "which GOD", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "u:", "right": "us", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "serving Gop,", "right": "serving GOD,", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "religior", "right": "religion", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "obedient.\nLet", "right": "obedient.\n\nLet", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "from ;", "right": "from ——;", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "NINTH LETTER", "right": "NINTH LETTER\n", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "NINTH", "right": "\n## NINTH", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "Yours,", "right": "\nYours,", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "wanderings.\nI", "right": "wanderings.\n\nI", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0039", "wrong": "36", "right": "@ 36", "kind": "ocr", "page": 39}
+{"op": "text", "id": "p0040", "wrong": "Mr, ,", "right": "Mr, ——,", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "Mr,", "right": "Mr.", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "TENTH LETTER", "right": "TENTH LETTER\n", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "TENTH", "right": "\n## TENTH", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "am,", "right": "am,\n", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "consideration.\nI", "right": "consideration.\n\nI", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "4ove", "right": "love", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "shink", "right": "think", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "Jove.", "right": "love.", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "must ow", "right": "must know", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "Howcan", "right": "How can", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "sin.\nWe", "right": "sin.\n\nWe", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "infiniteiy", "right": "infinitely", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "37", "right": "37\n", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0040", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 40}
+{"op": "text", "id": "p0041", "wrong": "pray Gop", "right": "pray GOD", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "ELEVENTH LETTER", "right": "ELEVENTH LETTER\n", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "ELEVENTH", "right": "\n## ELEVENTH", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "Lorp,", "right": "Lorp,\n", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "Lorp,", "right": "LORD,", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "neglected ?", "right": "neglected?", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "must Gop", "right": "must GOD", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "on Gop,", "right": "on GOD,", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "principal.", "right": "principal.\n", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "to Gop,", "right": "to GOD,", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "was", "right": "—— was", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "If Mr.", "right": "If Mr. ——", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "If", "right": "\nIf", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "direc.", "right": "direc-", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "Madam", "right": "Madam ——", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0041", "wrong": "$8", "right": "@ 38", "kind": "ocr", "page": 41}
+{"op": "text", "id": "p0042", "wrong": "which Gop", "right": "which GOD", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "Be", "right": "\nBe", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "from Gop,", "right": "from GOD,", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "Gop.", "right": "Gop.\n", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "physician ;", "right": "physician;", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "that Gop", "right": "that GOD", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "solation.\nI", "right": "solation.\n\nI", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "toi", "right": "tom", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0042", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 42}
+{"op": "text", "id": "p0043", "wrong": "prayers.\nGop", "right": "prayers.\nGOD", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "GOD", "right": "\nGOD", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "Gon,", "right": "GOD,", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "incessantly ;", "right": "incessantly;", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "Take", "right": "\nTake", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "thereby. Gop", "right": "thereby. GOD", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "al- -", "right": "al-", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "he |", "right": "he", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "of he", "right": "of the", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "TWELFTH LETTER", "right": "TWELFTH LETTER\n", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "TWELFTH", "right": "\n## TWELFTH", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "Yours,", "right": "\nYours,", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "Continue,", "right": "\nContinue,", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "prac- |", "right": "prac-", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "what |", "right": "what", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "delicve", "right": "delieve", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "delieve", "right": "believe", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "J", "right": "I", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "/aith,;", "right": "/aith;", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "/aith;", "right": "faith;", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "sake.\nI", "right": "sake.\n\nI", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0043", "wrong": "40", "right": "@ 40", "kind": "ocr", "page": 43}
+{"op": "text", "id": "p0044", "wrong": "Gop.", "right": "GOD.", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "yourself |", "right": "yourself", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "you .", "right": "you", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "e.sily.", "right": "easily.", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "toward .", "right": "toward", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "Gop’s", "right": "GOD’s", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "Same)", "right": "Same)\n", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "(Zo", "right": "(To", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "(To", "right": "## (To", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "THIRTEENTH", "right": "\n## THIRTEENTH", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "am,", "right": "am,\n", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "you.\nI", "right": "you.\n\nI", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "as |", "right": "as", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "be |", "right": "be", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "of Gop", "right": "of GOD", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "them.\nI", "right": "them.\n\nI", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "Gon.", "right": "Gon.\n", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "Gon.", "right": "GOD.", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "us ;", "right": "us;", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0044", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 44}
+{"op": "text", "id": "p0045", "wrong": "Gop!", "right": "GOD!", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "our Lorp", "right": "our LORD", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "Same)", "right": "Same)\n", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "(Zo", "right": "(To", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "(To", "right": "## (To", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "FOURTEENTH", "right": "\n## FOURTEENTH", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "Lorp,", "right": "Lorp,\n", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "Lorp,", "right": "LORD,", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "consolaticn", "right": "consolation", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "FaTHER", "right": "FATHER", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "loves Gop,", "right": "loves GOD,", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "to Gop,", "right": "to GOD,", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "Such", "right": "\nSuch", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "from Him.", "right": "from Him.\n", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "Gop", "right": "GOD", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0045", "wrong": "42", "right": "@ 42", "kind": "ocr", "page": 45}
+{"op": "text", "id": "p0046", "wrong": "Same)\nGop", "right": "Same)\nGOD", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "GOD", "right": "\nGOD", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "(Zo", "right": "(To", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "(To", "right": "## (To", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "FIFTEENTH", "right": "\n## FIFTEENTH", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "am,", "right": "am,\n", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "quickly.\nI", "right": "quickly.\n\nI", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "‘many", "right": "many", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "of Gop,", "right": "of GOD,", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "ccnsolation.", "right": "ccnsolation.\n", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "ccnsolation.", "right": "consolation.", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "Gop,", "right": "GOD,", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0046", "wrong": "LETTERS", "right": "@ LETTERS", "kind": "ocr", "page": 46}
+{"op": "text", "id": "p0047", "wrong": "etc.\n*", "right": "etc.\n^ *", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "Lorn,", "right": "Lorn,\n", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "Lorn,", "right": "LORD,", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "another.\nI", "right": "another.\n\nI", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "dear.", "right": "dear.\n", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "¢vifies", "right": "¢vifles", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "¢vifles", "right": "trifles", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "de.", "right": "de-", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "dc", "right": "do", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "neve", "right": "never", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "loving Gop", "right": "loving GOD", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "sures.\nLet", "right": "sures.\n\nLet", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "of Gop", "right": "of GOD", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "Jove,", "right": "Jove;", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "Jove;", "right": "love;", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "ove,", "right": "love,", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "Gop;", "right": "GOD;", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "£now", "right": "know", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "consolation.\nLet", "right": "consolation.\n\nLet", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "Gon,", "right": "GOD,", "kind": "ocr", "page": 47}
+{"op": "text", "id": "p0047", "wrong": "a4", "right": "@ 44", "kind": "ocr", "page": 47}

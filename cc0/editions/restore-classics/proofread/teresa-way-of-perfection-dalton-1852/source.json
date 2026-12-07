@@ -1,0 +1,57 @@
+{
+ "work": "teresa-way-of-perfection-dalton-1852",
+ "title": "Teresa of Ávila, The Way of Perfection, and Conceptions of Divine Love",
+ "edition": "tr. John Dalton (London: T. Jones, 1852)",
+ "license_source": "Public Domain",
+ "license_ledger": "CC0-1.0",
+ "scan": {
+  "details": "https://archive.org/details/wayperfectionan00teregoog",
+  "pdf_sha256": "f83b90e3bb562d6ce4ce322161ec4e239cfa81c871225613c5f51b5203bf4bb4",
+  "scan_pages": 305
+ },
+ "ocr": {
+  "format": "IA _djvu.xml (one OBJECT per scan page; LINE/WORD)",
+  "service": "Internet Archive derive",
+  "djvu_xml_sha256": "b3d3d4dde11c54598ffe9d307ba24d016fe3edfa60427238f45c2637a8ae0e78",
+  "djvu_txt_sha256": "fb3582bd3ce3f0c73cd01c6f2a8fdcfc64cafc8a9509809d80ad354d370cabb7"
+ },
+ "proof": {
+  "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in three lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+  "tool": "tools/ocr-page-proof (ledger, verify, stats); tools/restore-classics/proof.py (draft, render, lint); marks per tools/restore-classics/PROOFREADER.md",
+  "date": "2026-12-04",
+  "pages_range": [
+   [
+    18,
+    20
+   ],
+   [
+    28,
+    301
+   ]
+  ],
+  "rows_by_kind": {
+   "ocr": 6054,
+   "print": 23
+  },
+  "uncertain": "uncertain.md",
+  "stats": {
+   "pages": 277,
+   "note": "rates measured after the NFC house row",
+   "pages_with_text": 292,
+   "rows_by_kind": {
+    "ocr": 6053,
+    "print": 23
+   },
+   "chars": 481308,
+   "char_edits": 8933,
+   "cer": 0.01856,
+   "cer_ignoring_quote_shapes": 0.01773,
+   "words": 90329,
+   "word_edits": 7349,
+   "wer": 0.08136,
+   "greek_words": 0,
+   "greek_word_edits": 0,
+   "greek_wer": 0.0
+  }
+ }
+}

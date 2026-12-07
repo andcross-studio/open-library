@@ -1,0 +1,57 @@
+{
+ "work": "procopius-buildings-stewart-1888",
+ "title": "Procopius, Of the Buildings of Justinian",
+ "edition": "tr. Aubrey Stewart, annotated by C. W. Wilson and Hayter Lewis (London: Palestine Pilgrims' Text Society, 1888)",
+ "license_source": "Public Domain",
+ "license_ledger": "CC0-1.0",
+ "scan": {
+  "details": "https://archive.org/details/cu31924028534224",
+  "pdf_sha256": "c94390b1714ee84a37575be62721a3f5bf956259aced2ab32bd2c94f9ddce304",
+  "scan_pages": 212
+ },
+ "ocr": {
+  "format": "IA _djvu.xml (one OBJECT per scan page; LINE/WORD)",
+  "service": "Internet Archive derive",
+  "djvu_xml_sha256": "31f330c47e4108423e9737e9184d6f165d60683cfce15e340a3b9d21acc8f142",
+  "djvu_txt_sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
+ },
+ "proof": {
+  "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in three lanes (the lead read pp. 15-82), then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+  "tool": "tools/ocr-page-proof (ledger, verify, stats); tools/restore-classics/proof.py (draft, render, lint); marks per tools/restore-classics/PROOFREADER.md",
+  "date": "2026-12-04",
+  "pages_range": [
+   [
+    15,
+    20
+   ],
+   [
+    25,
+    200
+   ]
+  ],
+  "rows_by_kind": {
+   "ocr": 3982,
+   "print": 25
+  },
+  "uncertain": "uncertain.md",
+  "stats": {
+   "pages": 182,
+   "note": "rates measured after the NFC house row",
+   "pages_with_text": 194,
+   "rows_by_kind": {
+    "ocr": 3981,
+    "print": 25
+   },
+   "chars": 328588,
+   "char_edits": 9560,
+   "cer": 0.02909,
+   "cer_ignoring_quote_shapes": 0.02747,
+   "words": 57609,
+   "word_edits": 4547,
+   "wer": 0.07893,
+   "greek_words": 57,
+   "greek_word_edits": 57,
+   "greek_wer": 1.0
+  }
+ }
+}

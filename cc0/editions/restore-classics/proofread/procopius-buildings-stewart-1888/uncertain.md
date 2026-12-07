@@ -1,0 +1,75 @@
+# Procopius, Of the Buildings of Justinian — uncertain readings, per scan page (pNNNN = scan page)
+
+- p0015 (printed iii): (ἱστορίαι) — the breathing on iota is small in the scan; read rough (ἱ).
+- p0025 (printed 1): 'rulers, to express' — the point after rulers is a comma or semicolon (broken sort); read comma.
+- p0027 (printed 3): footnote Greek 'παιδιά and παιδεία' — very small type; accents read as acute on final α of παιδιά and on ε of παιδεία.
+- p0029 (printed 5): 'every land. Anthemius' — the point after land is blotted (comma or full point); read full point.
+- p0029 (printed 5): 'plans sections,' — no comma after plans is printed; kept.
+- p0030 (printed 6): note 'is given by Salzenburg' — the b is broken in the scan (looks like 'oy'); read by.
+- p0032: plate (folding plan), no letterpress; empty. p0033 (printed 7): figure caption 'St.' printed with superscript t (Sᵗ).
+- p0035-p0036: plates (St Sophia half section; half plans), no letterpress; empty. p0037 (printed 9): note 'quick-~ / lime' kept hyphenated (Gibbon's quick-lime).
+- p0040 (printed 12): note Greek — 'Λώρους' accent read acute; 'Ἁψίς' printed with a turned-comma mark before the capital, read as rough breathing; 'ἄψις' smooth; kept as printed though inconsistent.
+- p0042 (printed 14): note '‘St. Irene templum … sacras ædes.' — the point after ædes is printed (Ducange's text runs on); kept. 'Byzantinæ Historiæ Scriptoribus' as printed.
+- p0043 (printed 15): 'Sampson;' — the mark is a semicolon or a broken colon, before 'This'; recorded as a print reading (full point).
+- p0044 (printed 16): note 'Blachernarum. Ædem' — the opening Latin is italic; 'de Ædifs.' as printed.
+- p0045 (printed 17): note 'Αρχαγγέλων' printed with no breathing on the capital; kept. 'id' — the d is damaged.
+- p0046 (printed 18): note 'Anthemius' — the t is broken (reads Anlhemius); read Anthemius. 'Hormisdæ SS.' — the æ is blotted.
+- p0047 (printed 19): plan caption and engraver's line 'From Salzenberg. G. A.' (printed sideways at the plate's edge, partly illegible) kept as furniture.
+- p0048 (printed 20): note 'νάρθηξ' — accent on α read acute; the smooth breathing is not visible.
+- p0053 (printed 25): note 'Συκαί' — final accent unclear (looks like a smooth mark + acute); read acute.
+- p0057 (printed 29): 'Pröochthus' — diaeresis on the second o as printed. Note marker printed as a raised ornament (°) for *, written *.
+- p0058 (printed 30): note Greek 'ἐν τῷ ’Ανάπλῳ καὶ Σωσθενίῳ' — 'Αναπλῳ' printed with an apostrophe-like smooth breathing before the capital and no visible accent; kept without an accent as printed — UNCERTAIN; 'Baptistæ in' read through damage.
+- p0059 (printed 31): note 'Persas profecturus' — the word is damaged in the scan ('profectui us'); read profecturus. 'paulò' with grave as printed.
+- p0060 (printed 32): 'Panteleëmon' — diaeresis on the second e as printed.
+- p0067 (printed 39): running head printed 'CONSTANTINOPLE' without its point; kept.
+- p0068 (printed 40): the NOTE line (small type, 'NOTE.' in small capitals) kept as its own paragraph.
+- p0069 (printed 41): note 'e.g.' printed italic (é.g. in the scan: a broken e); read e.g.
+- p0070 (printed 42): plate caption printed sideways; the second caption line in tiny italic read 'From Texier & Pullan’s Byzantine Architecture.'
+- p0071 (printed 43): note 'p 53.' — no point after p; recorded as a print reading. A.D. in small capitals.
+- p0075 (printed 47): running head printed 'MESOPOTAMIA.' with a broken T (MESOPO1AMIA); read MESOPOTAMIA.
+- p0079 (printed 51): note 'Mejafarkîn' circumflex on i as printed; '97·6 by 68·3' with raised decimal points.
+- p0086 (printed 58): note 'mænium' (italic): æ or œ (Latin moenium); the italic ligature reads as æ; chose æ.
+- p0086 (printed 58): note 'péribole' printed with a broken r ('pé ibole'); supplied r.
+- p0086 (printed 58): note 'extérieure' printed with a broken t ('ex:érieure'); read extérieure.
+- p0086 (printed 58): note 'd’un pyramidion' — apostrophe printed straight-ish (d'un); written ’ as elsewhere.
+- p0088 (printed 60): figure engraver line in script 'From Texier & Pullan’s Byzantine Architecture' (no final point visible); read from the script hand.
+- p0089 (printed 61): the first two note paragraphs ('A stranger is struck…', 'In Smith’s…') carry no mark; they continue the Edessa note (*) of p. 60 and are written as unmarked continuation lines.
+- p0089 (printed 61): note '(S.)' at the end printed with a blotted point ('S̈)'); read (S.).
+- p0094 (printed 66): note '(W., MS. notes, 1881.)' — the comma after W. is broken (reads like ‘W.;’); chose comma.
+- p0096 (printed 68): note 'by J. R. Chesney' — p. 62 prints 'F. R. Chesney'; the letter here reads J (could be a broken F); kept J as printed.
+- p0097 (printed 69): last line 'storage of rain-water' — the f of 'of' is broken in print; supplied.
+- p0105 (printed 77): note 'Miafarékyn' — final n broken (reads ‘kyr’); dash before Smith’s prints short with a space after, written ’—Smith’s.
+- p0107 (printed 79): 'inhabitants of this region' — the f of 'of' is broken in print; supplied. Running head ARMENIA printed with damaged letters.
+- p0109 (printed 81): last note '(W.)' and the signature '6' are faint and broken in the scan; the point after W is not visible, supplied.
+- p0110 (printed 82): 'Melitene became' — a small risen spacer mark prints between the words (looks like a point, no word space); read as a blemish and left out.
+- p0114 (printed 86): 'Burgum Noes, a day’s' — a small raised dot after the comma (looks like a quote mark in OCR); read as a blemish and left out.
+- p0115 (printed 87): the fifth note mark is printed as a double rule (||); written ‖ in text and note.
+- p0119 (printed 91): note 'the name of Justiniana' — a small dot after 'of' (OCR 'of.') read as a blemish and left out.
+- p0122 (printed 94): last line 'washes and breaks upon' — a tiny comma-like speck after 'breaks' with no space; read as a blemish and left out.
+- p0123 (printed 95): note 'were erected for' — a speck after 'erected' (OCR 'erected-') read as a blemish. 'every practical entrance' as printed (Gibbon: practicable); not recorded as a misprint.
+- p0125 (printed 97): 'he removed the walls of Echinæum…and securely fortified them' — printed 'removed' (sense suggests 'renewed'); kept, not recorded as a clear misprint.
+- p0130 (printed 102): list 'Calarnus' printed so (rn, not m; cf. OCR 'Calamus'); kept. Lists read column by column; the left-column list 'These places were rebuilt' ends in 'Onalus,' and the right column 'Colophonia,' both with a comma as printed.
+- p0146 (printed 118): 'the works-of the Emperor' — a raised mark like a hyphen between works and of; read as a stray space/blemish, wrote 'works of'.
+- p0148 (printed 120): 'Quite lately the enemy' — a faint low mark after 'lately' (blemish or broken comma); wrote no point.
+- p0149 (printed 121): 'fort at Thescus' — printed Thescus (Greek Θεσκός?), kept as printed, not recorded as misprint.
+- p0155 (printed 127): 'works in Asia.` I think' — a stray raised mark after 'Asia.' (blemish or a broken quote with no opening); left out.
+- p0160 (printed 132): full-page figure (section and plan of the cistern). Kept the labels 'SECTION', the caption, and the engraver's line at the plate foot; that line is tiny, script-like and blurred: read 'Redd. from Texier’s Asia Minor. G. A.' (first word could be 'Red.'/'Reduced'); the scale figures (5 0 10 20 30 Feet) left out.
+- p0167 (printed 139): plan caption '(Dome of the Rock)' — the opening bracket prints as a dot-like broken mark; wrote '('. Plan's internal labels and scale figures left out; engraver line 'From the O.S. Plan of Jerusalem 1864-5.' kept (point after 5 doubtful).
+- p0168 (printed 140): full-page plan of El Aksa, caption printed sideways ('PLAN / OF / EL AKSA.'); kept as furniture; 'Scale of Feet' and figures left out.
+- p0172 (printed 144): plan of the church on Gerizim; sideways caption in script, 'Mt.' and 'Capt.' with superscript t (written as plain t.), engraver's line partly blurred: 'From a plan by Capt. Wilson R.E. / Quarterly Statement April 1883.' Plan labels (Paved Terrace, Remains of Chambers, Reservoir, etc.) left out.
+- p0177 (printed 149): Latin of Eutychius — 'estam' (for istam), 'prefectus' (for profectus), 'quaré' kept as printed; not recorded as misprints (may follow the 1658 Latin). 'eaudem', 'quiequam', 'ipsumplecti', 'tessellate', 'ullatinus' recorded in PRINT.
+- p0177 (printed 149): '† Tŭbariya' — the mark over u looks like a breve; written ŭ (could be a circumflex û).
+- p0177 (printed 149): '(Tiberias). ‘There' — note runs on into an unclosed quotation that continues on p150.
+- p0178 (printed 150): Renan quotation 'qu’il y eut' — the u of eut is worn and looks like n; wrote 'eut'. 'évangeliaires' (no accent on the second e) kept as printed.
+- p0179 (printed 151): 'Theopolia' in the † note (body has Theopolis) kept as printed; 'Kŭlat' mark over u read as breve. 'St. Romanus' printed with a thin space.
+- p0181 (printed 153): note 'by Capt. R. M. Smith, R.E., and' — printed 'Capt;' (a broken point read as a semicolon) and 'R.E ,' (the second point barely visible); wrote 'Capt.' and 'R.E.,'. 'Hesperis,' — comma prints distorted.
+- p0186 (printed 158): note last lines worn ('which had been deprived of their'); read from context.
+- p0188 (printed 160): note 'of Africa.—Shaw’s' — the closing quote of the Shaw quotation is not printed; kept as printed.
+- p0190 (printed 162): 'ΒΑΓΑ' printed in Greek small capitals; written as Greek capitals.
+- p0191 (printed 163): heavy show-through from p162 over the right half of the text; readings checked by zoom ('a city, and one, too,', 'by the sea-side,').
+- p0192 (printed 164): note opens 'Ca-poudia' with no opening quote though it closes one; kept as printed.
+- p0194 (printed 166): heavy show-through (mirror text from p165) over the left half of the upper lines; every word checked by zoom ('masses of broken water', 'crops and fruit-trees', 'Roman Empire.', 'Sardinia, which').
+- p0196 (printed 168, no folio printed): 'instauravat' kept as printed, recorded in PRINT as for instauraverat (could be the source's own form). Opening 'PROCOPIUS’S' in small capitals written 'Procopius’s'.
+- p0197 (printed 169): Greek 'της χωρας' printed without accents or breathings; kept as printed. Plan scale ('Scale', 10 5 0 … 60 Feet) left out.
+- p0198 (printed 170): 'The monastery to which' — a small hyphen-like mark between 'to' and 'which' read as a blemish. French 'grand chancelier des Autels' (for Autels?) and 'auteurs Byzantines' kept as printed.
+- p0199 (printed 171, no folio printed): opening 'CHURCH' in small capitals written 'Church'; the line 'Church of the Virgin, Jerusalem:' set flush and kept as its own paragraph. 'Caleph' kept as printed.

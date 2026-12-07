@@ -1,0 +1,52 @@
+{
+ "work": "lawrence-practice-revell-1895",
+ "title": "Brother Lawrence, The Practice of the Presence of God",
+ "edition": "Fleming H. Revell, copyright 1895 (New Kingship Series issue), with Hannah Whitall Smith's introduction",
+ "license_source": "Public Domain",
+ "license_ledger": "CC0-1.0",
+ "scan": {
+  "details": "https://archive.org/details/cihm_05552",
+  "pdf_sha256": "abc546ebae064afcb95414efd9d8418ea3aff781a6d4655973e16cba5f3b2bcf",
+  "scan_pages": 50
+ },
+ "ocr": {
+  "format": "IA _djvu.xml (one OBJECT per scan page; LINE/WORD)",
+  "service": "Internet Archive derive",
+  "djvu_xml_sha256": "4c2296bcead770b4c21f560df75bc7aa97e3f0e2c3d7cf4e2435a59c35ed74d5",
+  "djvu_txt_sha256": "7f103fbb50adfe0631f19592da3ad6f5bf587155c5eac62b1e237ea6ccfd0393"
+ },
+ "proof": {
+  "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in two lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+  "tool": "tools/ocr-page-proof (ledger, verify, stats); tools/restore-classics/proof.py (draft, render, lint); marks per tools/restore-classics/PROOFREADER.md",
+  "date": "2026-12-04",
+  "pages_range": [
+   [
+    6,
+    47
+   ]
+  ],
+  "rows_by_kind": {
+   "ocr": 726,
+   "print": 0
+  },
+  "uncertain": "uncertain.md",
+  "stats": {
+   "pages": 42,
+   "note": "rates measured after the NFC house row",
+   "pages_with_text": 50,
+   "rows_by_kind": {
+    "ocr": 725
+   },
+   "chars": 68288,
+   "char_edits": 1440,
+   "cer": 0.02109,
+   "cer_ignoring_quote_shapes": 0.02109,
+   "words": 12916,
+   "word_edits": 640,
+   "wer": 0.04955,
+   "greek_words": 0,
+   "greek_word_edits": 0,
+   "greek_wer": 0.0
+  }
+ }
+}

@@ -157,9 +157,9 @@
    "century": 17,
    "date_start": 1692,
    "date_end": 1895,
-   "format": "ia_ocr",
-   "url": "https://archive.org/download/cihm_05552/cihm_05552_djvu.txt",
-   "local_file": "ia/cihm_05552_djvu.txt",
+   "format": "ia_proof_pages",
+   "url": "https://archive.org/download/cihm_05552/cihm_05552_djvu.xml",
+   "local_file": "ia/cihm_05552_djvu.xml",
    "edition": "Brother Lawrence: The Practice of the Presence of God the Best Rule of a Holy Life, being Conversations and Letters of Nicholas Herman of Lorraine, translated from the French, with an introduction by Hannah Whitall Smith (New York, Chicago, Toronto: Fleming H. Revell, copyright 1895; the New Kingship Series issue of c. 1906)",
    "translator": null,
    "translator_death_year": null,
@@ -179,20 +179,14 @@
    },
    "rights_evidence": "tools/restore-classics/rights_evidence.json#lawrence-practice",
    "parser_config": {
-    "start_regex": "^INTRODUCTION\\s*$",
-    "end_regex": "^A Million and a Half Sold",
-    "end_min_delta": 50000,
-    "running_header_patterns": [
-     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
-     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
-     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
-     "^(CONVERSATIONS|LETTERS|INTRODUCTION|PREFACE)\\W+\\S{1,4}$",
-     "^\\S{1,4}\\s+(CONVERSATIONS|LETTERS|INTRODUCTION|PREFACE)$"
-    ],
-    "heading_regex": "^(INTRODUCTION|PREFACE|CONVERSATIONS|LETTERS|\\w+ CONVERSATION|\\w+ LETTER)\\s*$",
-    "drop_unmatched_caps": true,
-    "merge_short_below": 120,
-    "promote_regex": "^[A-Z]{4,12} (LETTER|CONVERSATION)$"
+    "ledger": "series-data/ocr-proof/lawrence-practice-revell-1895/corrections.jsonl",
+    "ledger_sha256": "812b9bb2ea9d40df3fe5572ba1389b840d462b09c718f8ce0c6bfed47ac534d0",
+    "pages": [
+     [
+      6,
+      47
+     ]
+    ]
    },
    "work_id": "lawrence-practice-revell-1895",
    "id": "lawrence-practice-revell-1895",
@@ -200,23 +194,29 @@
    "is_original": false,
    "rights_review": "tools/restore-classics/rights_evidence.json#lawrence-practice",
    "ocr_state": {
-    "source": "ia-uncorrected",
+    "source": "andcross-proof",
     "status": "released",
     "ia": {
      "identifier": "cihm_05552",
      "details_url": "https://archive.org/details/cihm_05552",
-     "text_url": "https://archive.org/download/cihm_05552/cihm_05552_djvu.txt",
-     "text_sha256": "7f103fbb50adfe0631f19592da3ad6f5bf587155c5eac62b1e237ea6ccfd0393"
+     "text_url": "https://archive.org/download/cihm_05552/cihm_05552_djvu.xml",
+     "text_sha256": "4c2296bcead770b4c21f560df75bc7aa97e3f0e2c3d7cf4e2435a59c35ed74d5"
     },
     "proofread": {
-     "state": "uncorrected",
+     "state": "proofread",
      "engine": "ia-derive",
      "demand_priority": null,
-     "reocr": null
+     "reocr": null,
+     "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in two lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+     "date": "2026-12-04",
+     "pages": 42,
+     "corrections": 725,
+     "print_readings": 0,
+     "ledger": "series-data/ocr-proof/lawrence-practice-revell-1895/corrections.jsonl"
     }
    },
-   "bytes": 70705,
-   "sha256": "7f103fbb50adfe0631f19592da3ad6f5bf587155c5eac62b1e237ea6ccfd0393"
+   "bytes": 1023628,
+   "sha256": "4c2296bcead770b4c21f560df75bc7aa97e3f0e2c3d7cf4e2435a59c35ed74d5"
   },
   {
    "resource_id": "book:teresa-interior-castle-dalton-1852",
@@ -534,9 +534,9 @@
    "century": 6,
    "date_start": 560,
    "date_end": 1888,
-   "format": "ia_ocr",
-   "url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.txt",
-   "local_file": "ia/cu31924028534224_djvu.txt",
+   "format": "ia_proof_pages",
+   "url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.xml",
+   "local_file": "ia/cu31924028534224_djvu.xml",
    "edition": "Of the Buildings of Justinian, by Procopius (circ. 560 A.D.), translated by Aubrey Stewart, annotated by C. W. Wilson and Hayter Lewis (London: Palestine Pilgrims' Text Society, 1888)",
    "translator": "Aubrey Stewart",
    "translator_death_year": 1918,
@@ -561,20 +561,18 @@
     "why": "the preface's 'employed him as his architect' (of Anthemius) is not an editor credit"
    },
    "parser_config": {
-    "start_regex": "^PREFACE\\s*$",
-    "end_regex": "^INDEX\\.?\\s*$",
-    "end_min_delta": 300000,
-    "running_header_patterns": [
-     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
-     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
-     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$",
-     "procop\\w+\\s+of\\s+c\\S{1,4}\\s?s?\\s?are\\s?a\\W*$",
-     "^(PREFACE|APPENDIX)\\.?\\s*\\d*$",
-     "^OF THE BUILDINGS OF JUSTINIAN\\.?$"
-    ],
-    "heading_regex": "^(BOOK\\s+[IVXL1]+|INTRODUCTION|PREFACE|APPENDIX\\s+[IVX1]+|LIST OF PLATES)\\b",
-    "drop_unmatched_caps": true,
-    "merge_short_below": 160
+    "ledger": "series-data/ocr-proof/procopius-buildings-stewart-1888/corrections.jsonl",
+    "ledger_sha256": "2da40b9e6e49d3a218749dd6f1703d222b6eb3fec03be94d4c1e8cdf29e9d9e8",
+    "pages": [
+     [
+      15,
+      20
+     ],
+     [
+      25,
+      200
+     ]
+    ]
    },
    "work_id": "procopius-buildings-stewart-1888",
    "id": "procopius-buildings-stewart-1888",
@@ -583,23 +581,29 @@
    "anonymous_translator": false,
    "rights_review": "tools/restore-classics/rights_evidence.json#procopius-buildings",
    "ocr_state": {
-    "source": "ia-uncorrected",
+    "source": "andcross-proof",
     "status": "released",
     "ia": {
      "identifier": "cu31924028534224",
      "details_url": "https://archive.org/details/cu31924028534224",
-     "text_url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.txt",
-     "text_sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
+     "text_url": "https://archive.org/download/cu31924028534224/cu31924028534224_djvu.xml",
+     "text_sha256": "31f330c47e4108423e9737e9184d6f165d60683cfce15e340a3b9d21acc8f142"
     },
     "proofread": {
-     "state": "uncorrected",
+     "state": "proofread",
      "engine": "ia-derive",
      "demand_priority": null,
-     "reocr": null
+     "reocr": null,
+     "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in three lanes (the lead read pp. 15-82), then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+     "date": "2026-12-04",
+     "pages": 182,
+     "corrections": 3981,
+     "print_readings": 25,
+     "ledger": "series-data/ocr-proof/procopius-buildings-stewart-1888/corrections.jsonl"
     }
    },
-   "bytes": 337981,
-   "sha256": "ddfbe7df2415b4ebfde2739a7c5cb3effbe92336703b13da89b2f2123cdb26f9"
+   "bytes": 3159085,
+   "sha256": "31f330c47e4108423e9737e9184d6f165d60683cfce15e340a3b9d21acc8f142"
   },
   {
    "resource_id": "book:bernard-song-of-songs-eales-1895",
@@ -614,9 +618,9 @@
    "century": 12,
    "date_start": 1135,
    "date_end": 1895,
-   "format": "ia_ocr",
-   "url": "https://archive.org/download/canticacanticoru0000sain/canticacanticoru0000sain_djvu.txt",
-   "local_file": "ia/canticacanticoru0000sain_djvu.txt",
+   "format": "ia_proof_pages",
+   "url": "https://archive.org/download/canticacanticoru0000sain/canticacanticoru0000sain_djvu.xml",
+   "local_file": "ia/canticacanticoru0000sain_djvu.xml",
    "edition": "Cantica Canticorum: Eighty-six Sermons on the Song of Solomon, by St. Bernard, translated and edited with notes by Samuel J. Eales (London: Elliot Stock, 1895)",
    "translator": "Samuel J. Eales",
    "translator_death_year": 1896,
@@ -640,20 +644,18 @@
     "why": "the introductory essay says the Targum was translated by some person unknown and quotes the Vulgate translated by St. Jerome: neither is a contributor to this edition"
    },
    "parser_config": {
-    "start_offset": 70000,
-    "start_regex": "SERMON\\s+I\\.",
-    "end_regex": "^INDEX\\b",
-    "end_min_delta": 1500000,
-    "running_header_patterns": [
-     "^CANTICA\\s+CANTICORUM",
-     "^\\S{0,4}\\s*sermons\\s+on\\s+the\\s+song\\s+of\\s+songs\\W*\\S{0,4}$",
-     "(?-i:^(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART|SECTION|APPENDIX|MANSION)\\b)[^a-z]{4,70}?[ .,|]+[0-9lIS]{1,4}[.,]?$)",
-     "(?-i:^[0-9lIS]{1,4}[ .,|]+(?!(?:CHAPTER|CHAP|BOOK|SERMON|LETTER|NO|PART)\\b)[^a-z]{4,70}$)",
-     "^\\W{0,3}digiti[sz]ed\\s+b\\S{0,2}\\s*\\S{0,3}\\s*\\S{0,14}\\W{0,3}$"
-    ],
-    "heading_regex": "^\\W{0,3}SERMON\\s+[IVXLC]",
-    "drop_unmatched_caps": true,
-    "merge_short_below": 120
+    "ledger": "series-data/ocr-proof/bernard-song-of-songs-eales-1895/corrections.jsonl",
+    "ledger_sha256": "70ed8bcee885b2aebae1b1d958642c543e7998d848b55bca08b454aee8972c4a",
+    "pages": [
+     [
+      13,
+      28
+     ],
+     [
+      37,
+      564
+     ]
+    ]
    },
    "work_id": "bernard-song-of-songs-eales-1895",
    "id": "bernard-song-of-songs-eales-1895",
@@ -664,23 +666,29 @@
    "editor_death_year": null,
    "rights_review": "tools/restore-classics/rights_evidence.json#bernard-song-of-songs",
    "ocr_state": {
-    "source": "ia-uncorrected",
+    "source": "andcross-proof",
     "status": "released",
     "ia": {
      "identifier": "canticacanticoru0000sain",
      "details_url": "https://archive.org/details/canticacanticoru0000sain",
-     "text_url": "https://archive.org/download/canticacanticoru0000sain/canticacanticoru0000sain_djvu.txt",
-     "text_sha256": "2680f614132ac56888769e9b28f3bef35485348108807603b3e1e3427cf9bb70"
+     "text_url": "https://archive.org/download/canticacanticoru0000sain/canticacanticoru0000sain_djvu.xml",
+     "text_sha256": "d2134d50cd08610417ec1a76add3f37a8eb8a60a6ae3e1cbf8ddb97c6179cada"
     },
     "proofread": {
-     "state": "uncorrected",
+     "state": "proofread",
      "engine": "ia-derive",
      "demand_priority": null,
-     "reocr": null
+     "reocr": null,
+     "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in six lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+     "date": "2026-12-04",
+     "pages": 544,
+     "corrections": 10397,
+     "print_readings": 53,
+     "ledger": "series-data/ocr-proof/bernard-song-of-songs-eales-1895/corrections.jsonl"
     }
    },
-   "bytes": 1773413,
-   "sha256": "2680f614132ac56888769e9b28f3bef35485348108807603b3e1e3427cf9bb70"
+   "bytes": 24648259,
+   "sha256": "d2134d50cd08610417ec1a76add3f37a8eb8a60a6ae3e1cbf8ddb97c6179cada"
   }
  ],
  "held_back": [

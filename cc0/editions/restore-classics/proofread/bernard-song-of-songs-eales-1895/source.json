@@ -1,0 +1,57 @@
+{
+ "work": "bernard-song-of-songs-eales-1895",
+ "title": "Bernard of Clairvaux, Cantica Canticorum: Eighty-six Sermons on the Song of Solomon",
+ "edition": "tr. Samuel J. Eales (London: Elliot Stock, 1895)",
+ "license_source": "Public Domain",
+ "license_ledger": "CC0-1.0",
+ "scan": {
+  "details": "https://archive.org/details/canticacanticoru0000sain",
+  "pdf_sha256": "9413af1444aa0d5cc43da27fdb62c660cb188da127affdbb12dbf2333dcd59f3",
+  "scan_pages": 576
+ },
+ "ocr": {
+  "format": "IA _djvu.xml (one OBJECT per scan page; LINE/WORD)",
+  "service": "Internet Archive derive",
+  "djvu_xml_sha256": "d2134d50cd08610417ec1a76add3f37a8eb8a60a6ae3e1cbf8ddb97c6179cada",
+  "djvu_txt_sha256": "2680f614132ac56888769e9b28f3bef35485348108807603b3e1e3427cf9bb70"
+ },
+ "proof": {
+  "method": "every page of the proofread range read line by line against 200-dpi renders of the scan, two overlapping halves per page, 400-dpi crops for doubtful letters and points, by vision proofreaders (claude-opus-5-5) in six lanes, then a lead pass (lint, structure, misprint audit, random-page spot check); printed spelling and punctuation kept, typographic quotes; printed misprints kept in the text with their reading as kind-print rows; page furniture (running heads, folios, signatures) kept marked @",
+  "tool": "tools/ocr-page-proof (ledger, verify, stats); tools/restore-classics/proof.py (draft, render, lint); marks per tools/restore-classics/PROOFREADER.md",
+  "date": "2026-12-04",
+  "pages_range": [
+   [
+    13,
+    28
+   ],
+   [
+    37,
+    564
+   ]
+  ],
+  "rows_by_kind": {
+   "ocr": 10398,
+   "print": 53
+  },
+  "uncertain": "uncertain.md",
+  "stats": {
+   "pages": 544,
+   "note": "rates measured after the NFC house row",
+   "pages_with_text": 567,
+   "rows_by_kind": {
+    "ocr": 10397,
+    "print": 53
+   },
+   "chars": 1737318,
+   "char_edits": 19674,
+   "cer": 0.01132,
+   "cer_ignoring_quote_shapes": 0.01132,
+   "words": 326533,
+   "word_edits": 13200,
+   "wer": 0.04042,
+   "greek_words": 51,
+   "greek_word_edits": 51,
+   "greek_wer": 1.0
+  }
+ }
+}

@@ -1,0 +1,95 @@
+# Bernard of Clairvaux, Cantica Canticorum: Eighty-six Sermons on the Song of Solomon — uncertain readings, per scan page (pNNNN = scan page)
+
+- p0015 (printed xi): the four names "R. SOLOMON BEN ISAAC (RASHI), A.D. 1040—1105," … "MOSES MAIMONIDES, d. A.D. 1204," are each printed on an indented line of their own (a list, the sentence running on to p. xii "were the chief commentators"); written as one-line paragraphs as printed. Structural doubt: could be joined as one paragraph.
+- p0016 (printed xii): "EUSEBIUS of CAESAREA" — small-caps AE vs Æ ligature hard to tell; chose CAESAREA.
+- p0017 (printed xiii): "a garden inelosed" — the scan (zoomed) shows e with a bar, likely a damaged c; kept "inelosed" and recorded as misprint (read "inclosed"). Could be scan blur.
+- p0023 (printed xix): footnote 2 spans several printed paragraphs (indented "These details…", "In 1517…"); written as continuous ^ lines without paragraph marks since footnote lines cannot carry blank-line paragraphs. The Gothic (blackletter) line "Pars Prima Bible Beati Bernardi Abbatis Clareballis." is centred in the note; written as a ^ line.
+- p0023 (printed xix): "Chamber of St. Bernard" — OCR "Bernurd"; zoomed italic reads a (possibly worn); chose Bernard.
+- p0027 (printed xxiii): verse quotation 'To warn the sinner…' is set off with blank lines (as the brief's verse rule), but the prose after it ('is the intention…') continues the same paragraph unindented; the blank line after the verse will read as a paragraph break. Same on p0026 ('Onward, Christian soldiers', where the next line is indented, so no issue there).
+- p0038 (printed 2): "From which words" — the r is broken in the scan (looks like "Fiom"); read as From, a worn sort rather than a misprint.
+- p0045 (printed 9): footnote Hebrew "שְׁלֹמֹה" (pointed, read from scan: shin+shewa, lamed+holam, mem+holam, he) and "Shĕlômôh" — vowel points/diacritics hard to verify at scan resolution; also "=" printed closed up, written closed up as printed.
+- p0047 (printed 11): "even a thankfulness" — the v prints with a descender (looks like "eyen"); taken as a damaged v, not recorded as a misprint.
+- STRUCTURE p0048 (printed 12): the italic Scripture epigraph under the sermon title ("‘Let Him kiss me with the kisses of His mouth.’—Cant. i. 1.") is written as a "###" line between blank lines; no convention in the brief. Same treatment for later sermon epigraphs in my range.
+- p0052 (printed 16): footnote Greek "τὰς προφητείας" — accent on the penult hard to read in the scan (may print grave/acute); chose standard τὰς προφητείας.
+- p0056 (printed 20): "(Ps. xxvi. 8)" — print shows "xxvi" followed by a broken mark (dot and comma, perhaps a damaged second i: "xxvii."); chose "xxvi. 8" as most legible.
+- p0058 (printed 22): "in a manner, / so to speak" — the point after "manner" looks like a period in the scan (probably a comma with the tail worn); kept the comma.
+- p0061 (printed 25): footnote Greek printed "ἀπὸ" looks like "ἀπ̀ὸ"/"ἀπὸ" with smudged breathing; wrote standard ἀπὸ κτίσεως κόσμου.
+- p0063 (printed 27): "the same material" — a speck over the e (OCR "matérial") is scan dirt; wrote material.
+- p0063 (printed 27): footnote 2 "(Bk. v., / cv. 12)" printed so; possibly a misprint for "c. v." or "c. 12" — kept as printed, not recorded as misprint (unclear intended reading).
+- p0066 (printed 30): "the Prince of this world" — the italic P has a broken bowl and looks like F ("Frince"); read as a damaged P, not recorded as misprint.
+- p0068 (printed 32): the two footnotes "1 Lit. mind, mens." and "2 See Sermon IV." are printed side by side on one line; written as two ^ lines.
+- p0076 (printed 40): "(i. 20)" — printed figure looks like "1." with no dot visible (old-style 1 or dotless i); chose "i." to match "(i. 19)" just above.
+- p0087 (printed 51): "because" — the a is broken in print (OCR "beciuse"); read as a damaged a, not recorded as a misprint.
+- p0090 (printed 54): "the light which shall comfort it with regard to" — the last word ("to") is faint/cut at the right margin; supplied "to".
+- p0092 (printed 56): footnote "Prov. xviii. 17." — the point after 17 may be a comma; chose period. Greek "Δίκαιος ἑαυτοῦ κατήγορος ἐν πρωτολογίᾳ" read from zoom (accent on Δίκαιος and iota subscript as printed, best effort).
+- p0095 (printed 59): "He could have done so" — the e of "done" is damaged (OCR "dong"); read as done.
+- p0099 (printed 63): "you, too, will have from all of us" — the v is damaged (OCR "hate"); read as have.
+- p0103 (printed 67): "in Him are hid all the treasures" — the italic d prints without its ascender ("hia"); taken as a broken d, not recorded as misprint. "united to / Thee", "when, with / face", "Thou hast," — stray marks at the right edge of the lines look like show-through/specks; "Thou hast," kept with comma (seems printed).
+- p0108 (printed 72): "ends in confusion, as it is" — the point after confusion looks like a period in the scan; read as comma (sentence continues).
+- p0109 (printed 73): "unconnected" — the n is damaged ("ufi" in OCR); read as unconnected. "say to me: What you say" — a speck before "What" could be an opening quote; no closing quote follows, so none written.
+- p0112 (printed 76): "without the doors" — point at line end faint; read as comma (sentence continues "rather than").
+- p0117 (printed 81): "unto the testimony of Israel, to give" — point after Israel looks like a full point in the scan; read as comma (clause continues).
+- p0120 (printed 84): footnote verse (8 Latin lines) and the following note paragraph written as continuous ^ lines; the verse is indented/centred in print. "if not / the Saint" line break as printed (the OCR line breaks were off).
+- p0121 (printed 85): "(let us now consider) a sure remedy" — closing mark prints oddly (like a turned bracket/brace); read as ')'.
+- p0125 (printed 89): "With what assurance, I ask" — a comma with a stray mark above (OCR ';'); chose ','.
+- p0130 (printed 94): "we have spoken , for in each" — a comma printed with a space before it (perhaps a broken semicolon; OCR ';'); chose ','.
+- p0133 (printed 97): "and these do not speak truthfully" — prints like "co" (the d's ascender broken or missing); chose "do" as damaged type, not recorded as a misprint.
+- p0133 (printed 97): note 2 "‘præcesserit," — the italic ligature could be æ or œ; chose æ (the Latin word).
+- p0133 (printed 97): "heavens?2" — printed "heavens ?2"; the space before ? closed up.
+- p0136 (printed 100): "Thy Name is as oil poured forth," (second instance, l. after 'forth.’1') — the e of 'poured' is damaged (looks 'pourєd'); chose 'poured' as broken type.
+- p0148 (printed 112): note 1 "I. q. seductilis." — a mark (macron or breve?) over the second i of seductilis, perhaps damage; written plain 'seductilis'.
+- p0163 (printed 127): the two footnotes are printed side by side on one line; written as two ^ lines (1 then 2).
+- p0172 (printed 136): note 1, the centred Juvenal line 'E caelo descendit γνῶθι σεαυτὸν.' and the following 'See also Cicero…' line are set apart (centred / flush) but written as continuation ^ lines of note 1.
+- p0173 (printed 137): note 3 'St. Jerome' — the o prints broken (like 'Jercme'); chose Jerome.
+- p0179 (printed 143) and p0191 (printed 155): the footnote call 1 is printed after the sermon number ("SERMON XXIV.¹", "SERMON XXVI.¹"); written at the end of the head's title instead, so the head parses into label and summary (the head's printed form is kept in the ledger's OCR side). Placement change, not a reading.
+- p0191 (printed 155): note 2 Hebrew 'קֵדָר' — pointing read from a small scan (qamets under ד, tsere under ק); the Hebrew may differ in its vowel points.
+- p0204 (printed 168): note 1 Hebrew 'שְׁלֹמֹה' — pointing read from a small scan; vowel points may differ.
+- p0205 (printed 169): note 2 'Jumièges' — accent looks grave (OCR é); chose è.
+- p0209 (printed 173): "and make our abode with him" — a small mark between 'our' and 'abode' looks like a hyphen or a speck (OCR 'our-abode'); chose a space as a stray mark.
+- p0211 (printed 175): "like a pious invader, ôccupy it" — a mark (speck or broken sort) over the o of occupy; read "occupy" as plain.
+- p0216 (printed 180): "and I was not rebellious, / neither turned away back" — the point after rebellious looks like a full stop (comma tail lost?) before lower-case "neither"; wrote a comma.
+- p0220 (printed 184): "crowned with glory and honour—inspiring fear" — the dash is barely inked (a gap with a faint stroke); supplied —.
+- p0220 (printed 184): "tent-~ / curtains" — hyphen at line end kept as a compound (tent-curtains).
+- p0243 (printed 207): "And, perhaps / it is for that very reason" — point after And is faint (comma or full stop); wrote a comma.
+- p0244 (printed 208): "feel himself in- / wardly embraced" — the line-end hyphen is barely visible (a dot); wrote "in-" (inwardly).
+- p0266 (printed 230): "for God said: ‘My Spirit shall not remain in man" — opening quote has no printed closing quote; kept as printed.
+- p0270 (printed 234): "(Dan. xii 3)" — no point printed after xii (a gap only, perhaps a dropped sort); kept as printed and recorded in PRINT.
+- p0274 (printed 238): "so recently as yes / terday" — no hyphen printed at the line end; kept as printed, recorded in PRINT.
+- p0283 (printed 247): "which have not yet been / granted" — at the right margin the last letter of "been" prints like r ("beer"); read as a broken n, wrote "been".
+- p0283 (printed 247): "SERMON XXXIX." — a stray mark (speck or quote) after the head; dropped as not print.
+- p0287 (printed 251): "(Æthiopissæ)" — the ligature is printed as Œ-like italic capital; read as Æ (Latin Aethiopissae).
+- p0288 (printed 252): "God blessed for / ever" — the f is broken and prints like "ior"; read "for".
+- p0288 (printed 252): "limbs and organs, nor shadowed" — the point after organs is small (comma tail faint, may print as a full stop); wrote a comma.
+- p0288 (printed 252): "as the turtle dove’s (Cant. i. 9, 10," — printed without hyphen here, unlike "turtle-dove’s" below; kept as printed.
+- p0292 (printed 256): "none of this pure lustre" — the p did not print (a gap with a speck); supplied "pure".
+- p0303 (printed 267): 'she is about to endure' — the o of 'about' is a damaged sort (looks like 'abdut'); read 'about'.
+- p0305 (printed 269): footnote '3⅘ inches high' — the small fraction reads 4 over 5 (could be 4/8); chose ⅘.
+- p0307 (printed 271): note 1 Hebrew word read as כֹּפֶר (kopher, pointed); vowel under pe small in scan (segol assumed).
+- p0307 (printed 271): epigraph ‘My beloved … Engedi.’— / Cant. i. 14. under the sermon head written as its own plain paragraph (no head mark).
+- p0326 (printed 290): note 2 Hebrew transliteration read 'shûshân' (circumflexes small in scan; second vowel mark unclear).
+- p0328 (printed 292): 'you have need of! The world' — a small raised mark before 'The' (stray quote?); no closing quote follows, so omitted. Epigraph 'my lòve' has a stray mark over o; read 'love'.
+- p0329 (printed 293): note 2 Hebrew read as תַּפּוּחַ (tappuach), pointing small in scan.
+- p0337 (printed 301): 'charity in me. Wherefore' — the full point after 'me' is very faint/possibly dropped; written as a point.
+- p0340 (printed 304): '(Rom. i. 31). But' — the point after the parenthesis is a damaged mark (OCR ':'); read as full point.
+- p0342 (printed 306): 'merits your love, except it is' — point after love looks like a period or a comma with broken tail; chose comma (sentence continues).
+- p0349 (printed 313): the foot carries a note to note 1 (call 'verse;1' inside note 1), printed below a second rule after note 2: written as '^ 1 ‘Hunc versiculum …’ at the end; the producer may attach it to the wrong note.
+- p0359 (printed 323): line ends cut/unprinted at right margin: 'that if He' (only H shows) and 'in respect of' (only c shows); supplied He / of.
+- p0364 (printed 328): note Greek 'δράκων οὗτος ὃν ἔπλασας ἐμπαίζειν αὐτῷ' — breathings/accents on οὗτος ὃν small in scan; standard LXX forms written.
+- p0387 (printed 351): 'upon it (that is' — opening parenthesis damaged (OCR '{'), read as '('.
+- p0405 (printed 369): "the other in mortal pallor." — the point is blotted (OCR saw none); supplied the full stop the sentence needs.
+- p0424 (printed 388): structure — the centred small-caps "NOTICE." (Mabillon’s editorial note before the letter) written as "## NOTICE."; the letter title and its "RESPECTING THE HERETICS OF HIS TIME." sub-line as one "##" head; the italic address "To the Reverend lord ... of Christ." kept as its own paragraph.
+- p0439 (printed 403): "lest it should too" — the last letter of "too" prints like a broken "c" ("toc"); read as a damaged "o" and written "too" (not recorded as a misprint).
+- p0439 (printed 403): footnote "See the Letter of Eberwin, p. 3." printed so (the letter is at p. 388–393 here; page reference kept as printed, not recorded as misprint since it may refer to the Latin edition).
+- p0445 (printed 409): "farther in the sequel." — the point is faint (OCR gave a comma); read as a full stop, which ends the paragraph.
+- p0450 (printed 414): "justi- / fied, and thus delivered" — the point after "fied" looks like a full stop in the scan; read as a comma (the sentence runs on); not recorded as misprint.
+- p0470 (printed 434): two-line Ovid quotation (". . . ‘Super omnia vultus / Accessere boni.’ . . .1") set as verse, written as its own paragraph; the following "Nor is it only…" line is printed flush (not indented) and so continues the sentence/paragraph in print, but has to follow a blank line here; the producer will treat it as a new paragraph.
+- p0479 (printed 443): "abundance of wisdom: / For they who are less" — the point after "wisdom" is faint, could be ";" or ":"; chose ":" (OCR reading, introduces the quotation).
+- p0484 (printed 448): "mystery of the Divine goodness, which has been" — the point after goodness looks like a full stop (comma tail faint/broken); chose comma, as the sentence requires.
+- p0484 (printed 448): epigraph "‘Return, my Beloved, … tains of Bether.’—Cant. iii. 17." written as a plain paragraph after the sermon head (no mark for an epigraph in the brief).
+- p0501 (printed 465): "Him returned anointed themselves. How could" — the point is damaged (a full stop with a speck, or a broken colon); chose full stop.
+- p0507 (printed 471): "a secret so sacred, into a sanctuary" — the r of sacred is damaged (looks like f with a speck); read sacred.
+- p0512 (printed 476): right edge of the lower text block is cut off in the scan; supplied line-end letters/points: "And to", "to the other,", "except from thee.", "in no", "their consummation;", "of their desires.", "thee: The", "found them, but", "because that", "preach unless". The points after "consummation" (; or :) and "the other" (, ) are guesses from sense.
+- p0519 (printed 483): "O Love, violent, vehement" — opening "O LOVE" in drop cap + capitals; wrote "O Love" (capital L kept as the personified address; "O love" would be the strict ordinary-case reading).
+- p0526 (printed 490): "because they have re- / tained" — the line-end hyphen after "re" is not visible in the scan (dropped or too faint); written as a broken word "re-".
+- p0547 (printed 511): "So, then. if you approve" — the point after "then" looks like a full stop in the scan; recorded as a misprint (could be a comma with a broken tail). Kept as printed in the page.
+- p0558 (printed 522): "for ‘into a malicious / soul wisdom shall not enter (Wisd. i. 4)." — opening quote with no closing quote printed; kept as printed.
