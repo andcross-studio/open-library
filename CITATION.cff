@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and credit any CC BY or CC BY-SA source you use with the attribution in ATTRIBUTION.md."
+type: dataset
+title: "andcross open library: public-domain and openly licensed Christian texts, Bibles and lexicons"
+abstract: >-
+  Open data for public-domain and openly licensed Bibles, Church Fathers, classic Christian books,
+  Greek, Hebrew, Latin and Syriac lexicons, versification and cross-reference tables, with corrections
+  ledgers that keep every original reading. andcross's own work is dedicated to the public domain under
+  CC0 1.0; texts and data from others keep their own licences (public domain, CC BY, CC BY-SA), kept in
+  separate folders and release archives.
+authors:
+  - name: andcross
+    website: "https://andcross.studio/"
+license: CC0-1.0
+repository: "https://github.com/andcross-studio/open-library"
+url: "https://andcross.studio/"
+keywords:
+  - Bible
+  - Church Fathers
+  - patristics
+  - theology
+  - public domain
+  - lexicon
+  - Syriac
+  - digital humanities
+  - open data

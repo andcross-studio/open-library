@@ -1,8 +1,70 @@
-# Open Library (`andcross-studio/open-library`)
+# andcross open library
+
+**Public-domain and openly licensed Bibles, Church Fathers, Christian books and lexicons, as open data with every source and licence beside it.**
+
+[![andcross's own work: CC0-1.0](https://img.shields.io/badge/andcross's_own_work-CC0_1.0-lightgrey.svg)](LICENSE)
+[![Sources: PD, CC BY, CC BY-SA](https://img.shields.io/badge/sources-PD_%C2%B7_CC_BY_%C2%B7_CC_BY--SA-lightgrey.svg)](LICENSING.md)
+[![Site: andcross.studio](https://img.shields.io/badge/site-andcross.studio-black.svg)](https://andcross.studio/)
+[![REST API: no key](https://img.shields.io/badge/REST_API-no_key-black.svg)](https://andcross.studio/developers/)
+[![MCP server: no auth](https://img.shields.io/badge/MCP_server-no_auth-black.svg)](https://andcross.studio/developers/#mcp)
+
+This is andcross's bulk download: [andcross.studio](https://andcross.studio/), its API and its MCP
+server all point here for the whole library at once. What andcross made (code, ledgers, clean-room transcriptions and tables) is dedicated to the public
+domain under [CC0 1.0](LICENSE). Texts and data from others keep their own licences: public domain,
+CC BY or CC BY-SA, kept apart in their own folders and release archives, with the credit in
+[ATTRIBUTION.md](ATTRIBUTION.md) and in the `NOTICE.txt` of each CC BY or CC BY-SA archive. Nothing here is non-commercial or
+no-derivatives. The rules are in [LICENSING.md](LICENSING.md).
+
+## Quick start
+
+**Download.** Clone the repository, or take the [zip of `master`](https://github.com/andcross-studio/open-library/archive/refs/heads/master.zip).
+The large editions, alignment databases and OCR outputs are on the
+[releases page](https://github.com/andcross-studio/open-library/releases), with checksums.
+
+```sh
+git clone --depth 1 https://github.com/andcross-studio/open-library.git
+```
+
+**The API, in one call.** The same library is served live at `https://andcross.studio/api/v1`: free,
+read-only, no key, JSON with a citation and licence on every passage
+([docs](https://andcross.studio/developers/), [OpenAPI](https://andcross.studio/api/v1/openapi.json)).
+
+```sh
+curl https://andcross.studio/api/v1/passages/bible:kjv/John.3.16
+```
+
+**The MCP server, in one command.** AI agents can resolve, read, search and cite the same texts
+through `https://andcross.studio/mcp` (Streamable HTTP, no auth, read-only). In Claude Code:
+
+```sh
+claude mcp add --transport http andcross https://andcross.studio/mcp
+```
+
+Setup for Claude, Cursor, VS Code and ChatGPT is on the
+[developers page](https://andcross.studio/developers/#mcp). The API and the MCP server serve only
+openly licensed texts, and the MCP server leaves out anything whose catalog entry bars AI use.
+
+## Cite this dataset
+
+If you use this data in research, please cite it. GitHub's "Cite this repository" button reads
+[CITATION.cff](CITATION.cff). In BibTeX:
+
+```bibtex
+@misc{andcross_open_library,
+  author       = {{andcross}},
+  title        = {andcross open library: public-domain and openly licensed Christian texts, Bibles and lexicons},
+  url          = {https://github.com/andcross-studio/open-library},
+  note         = {Dataset. andcross's own work CC0 1.0; sources under their own licences},
+  year         = {2026}
+}
+```
+
+When you use a CC BY or CC BY-SA source from here, credit it as well, with the attribution text in
+[ATTRIBUTION.md](ATTRIBUTION.md) (or the archive's `NOTICE.txt`).
+
+## About this repository
 
 **A Public Domain (`CC0-1.0`) open-source toolkit and clean-room dataset repository for classical Christian literature, Public Domain & open-licensed Bibles, transparent "Classic Car Restoration" ledgers, historical lexicons, interlinear word alignments, and reproducible multi-script OCR.**
-
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 ---
 
