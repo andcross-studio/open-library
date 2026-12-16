@@ -2561,6 +2561,45 @@
           "pages_with_detected_lines": 959
         }
       ]
+    },
+    {
+      "tag": "raw-ocr-foote-brand-plucked-1879-r20261215T192620Z",
+      "title": "A Brand Plucked from the Fire: An Autobiographical Sketch — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-foote-brand-plucked-1879-r20261215T192620Z",
+      "assets": {
+        "ocr-manifest.json": "c6682b88855655216bb123ff84d912e800db669eae2e0353ef478b611f548ed9",
+        "open-library-raw-ocr-foote-brand-plucked-1879-r20261215T192620Z-reference-cc0-pd.tar.gz": "162d210262695b470312a049da713621976f18703ff0a6b6ce4ec8ec1300a726",
+        "release-manifest.json": "c14843bc9a7187958160599e8875334d61561775fd169b447fb1c9474786c367"
+      },
+      "works": [
+        {
+          "work": "foote-brand-plucked-1879",
+          "title": "A Brand Plucked from the Fire: An Autobiographical Sketch",
+          "author": "Julia A. J. Foote",
+          "edition": "Cleveland, Ohio: Printed for the Author by W. F. Schneider, 1879",
+          "language": "en",
+          "source_url": "https://archive.org/details/brandpluckedfrom00foot",
+          "scan": {
+            "url": "https://archive.org/download/brandpluckedfrom00foot/brandpluckedfrom00foot.pdf",
+            "details_url": "https://archive.org/details/brandpluckedfrom00foot",
+            "bytes": 6366515,
+            "sha1_ia": "2219f63e85ab866d6e498b274aa6e75fd5d002e4",
+            "sha256": "3dc3105949cefbf0d0f8c8172bf7c957a01f20c59e393bbe165cc32a865ac220"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "jsonl_sha256": "ce5e542d07702e0ce942ff53c7c34efe013f05cf9d94ad759baa9f6ca3cdc794",
+          "pdf_pages": 136,
+          "pages_with_detected_lines": 135
+        }
+      ]
     }
   ]
 }
