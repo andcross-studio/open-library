@@ -2600,6 +2600,45 @@
           "pages_with_detected_lines": 135
         }
       ]
+    },
+    {
+      "tag": "raw-ocr-elaw-memoirs-1846-r20261215T194755Z",
+      "title": "Memoirs of the Life, Religious Experience, Ministerial Travels and Labours of Mrs. Zilpha Elaw, an American Female of Colour — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-elaw-memoirs-1846-r20261215T194755Z",
+      "assets": {
+        "ocr-manifest.json": "1440b19cfeb034e9a10b983ed260363bc8791c606fc7e6bceb95d2b4d5acbf5f",
+        "open-library-raw-ocr-elaw-memoirs-1846-r20261215T194755Z-reference-cc0-pd.tar.gz": "392eb73212ef41a37c73e1308442aa838ee94843db047d94ca9a500e8c75251a",
+        "release-manifest.json": "0058c39a0856ed1d499227e86affeaec567bc0d4f84540c38454b708bb15c27f"
+      },
+      "works": [
+        {
+          "work": "elaw-memoirs-1846",
+          "title": "Memoirs of the Life, Religious Experience, Ministerial Travels and Labours of Mrs. Zilpha Elaw, an American Female of Colour",
+          "author": "Zilpha Elaw",
+          "edition": "London: Published by the Authoress, and sold by T. Dudley, 1846",
+          "language": "en",
+          "source_url": "https://archive.org/details/MinisterialTravelsAndLaboursOfMrs.ZilphaElaw",
+          "scan": {
+            "url": "https://archive.org/download/MinisterialTravelsAndLaboursOfMrs.ZilphaElaw/Ministerial%20Travels%20And%20Labours%20Of%20Mrs.%20Zilpha%20Elaw.pdf",
+            "details_url": "https://archive.org/details/MinisterialTravelsAndLaboursOfMrs.ZilphaElaw",
+            "bytes": 155275825,
+            "sha1_ia": "c2d5b012f8d54bed2d1dcdd4dc0584d4bc92a1d4",
+            "sha256": "c8291c46766a1441506ff4795fa5cb8be3d1678fceeda4cc4af93d8c75576e22"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-catmus-latin",
+            "file": "catmus-print-fondue-large.mlmodel",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.10592716",
+            "url": "https://api.andcross.studio/v1/blobs/1ed39e732b26ccdd0f14b9abd3edc66c4b04a02e3d827d7f9e96a7fe7b585b64"
+          },
+          "jsonl_sha256": "b6ff559de6a895a64f8d08c9fde7c4f4e4979338cfc320f4050d3fb2ec4b6e19",
+          "pdf_pages": 177,
+          "pages_with_detected_lines": 177
+        }
+      ]
     }
   ]
 }
