@@ -2639,6 +2639,44 @@
           "pages_with_detected_lines": 177
         }
       ]
+    },
+    {
+      "tag": "raw-ocr-middle-liddell-1889-r20261215T210506Z",
+      "title": "An Intermediate Greek-English Lexicon, founded upon the seventh edition of Liddell and Scott's Greek-English Lexicon — raw OCR (UNPROOFREAD)",
+      "url": "https://github.com/andcross-studio/open-library/releases/tag/raw-ocr-middle-liddell-1889-r20261215T210506Z",
+      "assets": {
+        "ocr-manifest.json": "501edf91632d88fb3811a52987a9a53c64e80fd9525100b02b331e9b18046332",
+        "open-library-raw-ocr-middle-liddell-1889-r20261215T210506Z-reference-cc0-pd.tar.gz": "ce863aa8c08ca0fa74c1b280b28c0b197c19c1b18aa00179a1bd0902bb4f752c",
+        "release-manifest.json": "afdf83a66a3e063efca8ef9f5ee1ab6f6fe1a13fc7262facc7f9f7051f2c955f"
+      },
+      "works": [
+        {
+          "work": "middle-liddell-1889",
+          "title": "An Intermediate Greek-English Lexicon, founded upon the seventh edition of Liddell and Scott's Greek-English Lexicon",
+          "author": "H. G. Liddell and R. Scott",
+          "edition": "New York: Harper & Brothers, 1889 (Oxford: Clarendon Press, 1889)",
+          "language": "grc",
+          "source_url": "https://archive.org/details/intermediategree00lidd",
+          "scan": {
+            "url": "https://archive.org/download/intermediategree00lidd/intermediategree00lidd.pdf",
+            "details_url": "https://archive.org/details/intermediategree00lidd",
+            "bytes": 166559595,
+            "sha1_ia": "4efb510253abbb19ff5f79c19b23b9784a2067fa"
+          },
+          "license": "Public Domain",
+          "ocr_license": "CC0-1.0",
+          "ocr_model": {
+            "id": "kraken-cllg-greek",
+            "file": "cllg_polytonic_greek_v3.safetensors",
+            "license": "CC-BY-4.0",
+            "doi": "10.5281/zenodo.23999544",
+            "url": "https://zenodo.org/api/records/23999544/files/CLLG%20-%203.safetensors/content"
+          },
+          "jsonl_sha256": "264db24178961547108216adfe2000d22e78d3d2a3f35b65ebecb9a9778ba564",
+          "pdf_pages": 920,
+          "pages_with_detected_lines": 913
+        }
+      ]
     }
   ]
 }
