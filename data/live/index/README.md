@@ -2,7 +2,8 @@
 
 Every resource the andcross app serves under an open licence is published here as GitHub release archives, in batches,
 by theology-books `tools/open-library/ol_publish.py` (daily). One JSON line per resource, at its latest published
-version:
+version, in `<kind>.jsonl`, or for a kind with more than 2,000 resources in `<kind>/<h>.jsonl`, where `<h>` is the first
+hex digit of the sha256 of the resource id:
 
 - `id`: the andcross resource id (`book:…`, `bible:…`, `fathers:…`, …)
 - `version`, `content_hash`: the live version and its content hash when published
