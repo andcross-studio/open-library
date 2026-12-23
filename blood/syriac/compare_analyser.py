@@ -9,7 +9,6 @@ nothing of a rule no word needed, so three more things must hold: the grammar in
 analyser makes went both ways, and every pattern the English is cleaned by was found."""
 import collections
 import os
-import dis
 import random
 import re
 import shutil
@@ -19,8 +18,9 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 ROOT = Path(os.path.abspath(__file__)).parents[2]
-sys.path.insert(0, str(ROOT / "pipelines/syriac-peshitta"))
+sys.path[:0] = [str(ROOT / "pipelines/syriac-peshitta"), str(ROOT / "blood")]
 import syriac_morph as sm  # noqa: E402
+from both_ways import WENT, one_way, watch  # noqa: E402
 
 LEXICON = ROOT / "data/lexicon/syriac"
 NT = ROOT / "data/scripture/peshitta-nt-mosul1891.tsv"
@@ -117,72 +117,20 @@ HOMOGRAPHS = ["ܘܠܐ", "ܕܠܐ", "ܠܐ", "ܚܘܒܐ", "ܗܘ", "ܗܝ", "ܡܢ", "�
 
 WATCHED = [sm._content_words, sm.is_alphabet_letter_entry, sm._looks_like_ocr_garble_token, sm.clean_short_gloss, sm.SyriacLexicon.__init__, sm._medial_mater_skeleton] + [
     getattr(sm.SyriacMorphAnalyzer, n) for n in ("_entry_quality_bonus", "_vocalization_bonus", "_score_candidate", "_generate_weak_roots", "_collect_stem_candidates", "_fuzzy_fallback", "analyze_word")]
-WENT = set()
 PARTS = 4
-SOURCE = Path(sm.__file__).read_text(encoding="utf-8").split("\n")
 
-
-def codes(c):
-    yield c
-    for k in c.co_consts:
-        if hasattr(k, "co_code"):
-            yield from codes(k)
-
-
-def watch():
-    """Notes which way each choice in the Python went, by where it stands."""
-    m = sys.monitoring
-    if m.get_tool(1):
-        return
-    m.use_tool_id(1, "both ways")
-    kinds = [m.events.BRANCH_LEFT, m.events.BRANCH_RIGHT] if hasattr(m.events, "BRANCH_LEFT") else [m.events.BRANCH]
-
-    def went(c, at, to):
-        WENT.add((c.co_qualname, c.co_firstlineno, at, to))
-        return m.DISABLE if len(kinds) == 2 else None
-    for k in kinds:
-        m.register_callback(1, k, went)
-    for f in WATCHED:
-        for c in codes(f.__code__):
-            m.set_local_events(1, c, sum(kinds))
-
-
-# Choices that can't go the other way, by the line they stand in and why.
+# Choices that can't go the other way, by the line they stand in: how many, and why.
 NEVER = {
-    "total_len += len(cl_clean) + (2 if kept else 0)": "a phrase was kept the line before",
-    "if cand and len(cand) >= 3:": "a phrase of two letters is refused as a number or a stub already",
-    "self.raw_by_id: Dict[str, LexiconEntry] = dict(raw_by_id or {e.id: e for e in self.entries})": "load_dir always gives them",
-    "self.override_keys: Set[str] = set(override_keys or set())": "every lexicon here has some made by hand",
-    "ck=full_ck or stem,": "analyze_word always gives it",
-    "if suf and stem.endswith(suf) and len(stem) - len(suf) >= 2:": "no noun's ending in the table is empty",
-    "if not vpref and not vsuf and len(core) == len(stem):": "with nothing taken off, nothing is shorter",
-    "if len(root_k) < 2:": "a root is made of two letters at least",
-    "if parallel_words is not None:": "only another program calls it with them",
+    "total_len += len(cl_clean) + (2 if kept else 0)": (1, "a phrase was kept the line before"),
+    "if cand and len(cand) >= 3:": (1, "a phrase of two letters is refused as a number or a stub already"),
+    "self.raw_by_id: Dict[str, LexiconEntry] = dict(raw_by_id or {e.id: e for e in self.entries})": (1, "load_dir always gives them"),
+    "self.override_keys: Set[str] = set(override_keys or set())": (1, "every lexicon here has some made by hand"),
+    "ck=full_ck or stem,": (1, "analyze_word always gives it"),
+    "if suf and stem.endswith(suf) and len(stem) - len(suf) >= 2:": (1, "no noun's ending in the table is empty"),
+    "if not vpref and not vsuf and len(core) == len(stem):": (1, "with nothing taken off, nothing is shorter"),
+    "if len(root_k) < 2:": (1, "a root is made of two letters at least"),
+    "if parallel_words is not None:": (1, "only another program calls it with them"),
 }
-
-
-def hidden(before):
-    """Whether a jump is Python's own test that `any` is still the built-in one, and not a choice in the source."""
-    return len(before) > 1 and before[-1].opname == "IS_OP" and before[-2].opname == "LOAD_COMMON_CONSTANT"
-
-
-def one_way(went):
-    """The lines with a choice that never went both ways."""
-    out = []
-    ways = collections.defaultdict(set)
-    for name, line, at, to in went:
-        ways[name, line, at].add(to)
-    for f in WATCHED:
-        for c in codes(f.__code__):
-            if c.co_name == "__annotate__":
-                continue
-            all_ = [i for i in dis.get_instructions(c) if i.opname != "CACHE"]
-            for k, i in enumerate(all_):
-                if "POP_JUMP" in i.opname and len(ways[c.co_qualname, c.co_firstlineno, i.offset]) < 2 and not hidden(all_[:k]):
-                    line = SOURCE[i.positions.lineno - 1].strip()
-                    if line not in NEVER:
-                        out.append(f"{i.positions.lineno}: {line}")
-    return sorted(set(out))
 
 
 def grammar():
@@ -232,7 +180,7 @@ def python(lexicon, hand, verses, near):
 
 def made(job):
     program, scratch, i, n = job
-    watch()
+    watch(WATCHED)
     d = Path(scratch, f"made-{i}")
     r = random.Random(i)
     real = [w for _, t in sm.load_peshitta_tsv(NT) for w in t.split()]
@@ -281,7 +229,7 @@ def main():
             for x in bad[:4]:
                 print("  " + x)
             failed |= bool(bad)
-    wrong += [f"went one way only, {x}" for x in one_way(went)]
+    wrong += [f"went one way only, {x}" for x in one_way(went, WATCHED, NEVER)]
     for x in wrong:
         print(x)
     return failed or bool(wrong)

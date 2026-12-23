@@ -1,0 +1,229 @@
+/// The entries of Lewis & Short (1879) and Lewis's Elementary Dictionary (1890): a headword, its other spellings, and its grammar as far as it
+/// is printed. As pipelines/latin-vulgate/lexicon/dictionary.py, choice for choice.
+namespace latin.entry
+
+pub struct Entry {
+    pub id: str, pub source: str, pub key: str, pub headword: str, pub homograph: Option<i64>
+    pub pos: str, pub class: str   // "" when it isn't printed
+    pub genders: u32   // 1 masculine, 2 feminine, 4 neuter
+    pub alts: Vec<str>, pub deponent: bool
+    pub of: str   // the verb a participle is of
+    pub see: str   // where an entry only points to another
+    pub kind: str, pub gloss: str
+    pub bare: bool   // no grammar printed at all
+    pub corrected: Vec<str>
+    pub norm: str
+    pub proper: bool   // a name, by its capital
+}
+
+const PATTERNS: [(str, str); 30] = [
+    ("numeral", r"^num\.? adj|^adj\. num|^num\b"), ("participial", r"^p\. ?a\b"), ("adjective", r"^adj|^adi"), ("adverb", r"^adv"), ("verb", r"^v\b|^verb|^v\."), ("noun", r"^subst|^n\b")
+    ("preposition", r"^prep|^praep"), ("conjunction", r"^conj|^coni"), ("interjection", r"^interj|^interi"), ("pronoun", r"^pron"), ("particle", r"^part\b")
+    ("common", r"\bcomm?\b"), ("long e", r"(\w*)(ēre|ērī|ēri)\b"), ("us", r"ūs"), ("in brackets", r"^\(([^()]+)\)$"), ("or, in elem", r"\s*(?:,\s*or\b|\bor\b|\band\b|,)\s*(?![^()]*\))")
+    ("or, in ls", r"\s+or\s+"), ("roman", r"^[IVXLCDM]+\.?$"), ("hyphen", r"\s*-\s*"), ("then brackets", r"^([^()]+?)\s*\(([^()]*)\)\s*$"), ("between", r"\s*(?:,|\bor\b|\band\b)\s*")
+    ("labels, few", r"^(?:[A-Za-z]{1,6}\.\s*){1,3}$"), ("labels", r"^(?:[A-Za-z]{1,6}\.\s*)+$")
+    ("part of", r"\b(?:Part|P|part)\.(?:\s*a\.)?,?\s*(?:perf\.\s*|pres\.\s*|fut\.\s*)?(?:of|from)\s+([^\s,.;:()]+)"), ("a part", r"\bPart\.|\bP\. of\b"), ("part", r"\bpart\b"), ("adv", r"\badv\b")
+    ("see", r"(?:^|[\s,(])(?:=\s*|v\.\s+|see\s+)(\d\.\s*)?([A-Za-z\x{100}-\x{17F}\x{300}-\x{36F}^_]+)"), ("dep", r"\bdep\b"), ("word", r"^\w*$")
+]
+
+pub fn patterns() -> textkit.Patterns fails { regex.Refused } { textkit.Patterns.from([(n.clone(), p.clone()) for (n, p) in PATTERNS])? }
+
+/// The parts of speech by the pattern that finds them, the first that does.
+const PARTS: [(str, str); 11] = [
+    ("numeral", "numeral"), ("participial", "adjective"), ("adjective", "adjective"), ("adverb", "adverb"), ("verb", "verb"), ("noun", "noun"), ("preposition", "preposition")
+    ("conjunction", "conjunction"), ("interjection", "interjection"), ("pronoun", "pronoun"), ("particle", "particle")
+]
+
+/// In small letters, without marks.
+fn small(s: str) -> str { std.text.lower(latin.form.strip_marks(s)) }
+
+fn trim(s: str) -> str { textkit.strip(s, "") }
+
+fn part_of_speech(p: textkit.Patterns, words: str) -> str {
+    let t = trim(small(words))
+    for (name, pos) in PARTS { if p.has(name, t) { return pos.clone() } }
+    ""
+}
+
+/// Whether one letter stands by itself.
+fn alone(s: str, letter: u8) -> bool {
+    for i in 0..s.len() {
+        if s.byte(i) == letter && (i == 0 || !std.text.is_ascii_lower(s.byte(i - 1))) && (i + 1 == s.len() || !std.text.is_ascii_lower(s.byte(i + 1))) { return true }
+    }
+    false
+}
+
+fn genders(p: textkit.Patterns, texts: Vec<str>) -> u32 {
+    let g: u32 = 0
+    for x in texts {
+        let t = small(x)
+        if p.has("common", t) { g = g | 3 }
+        if alone(t, 'm') { g = g | 1 }
+        if alone(t, 'f') { g = g | 2 }
+        if alone(t, 'n') { g = g | 4 }
+    }
+    g
+}
+
+fn one_of(s: str, list: [str]) -> bool { for x in list { if x == s { return true } }; false }
+fn ends(s: str, list: [str]) -> bool { for x in list { if s.ends_with(x) { return true } }; false }
+fn or(a: str, b: str) -> str { if a.is_empty() { b.clone() } else { a.clone() } }
+
+struct Class { pos: str, class: str, deponent: bool }
+
+fn read_as(pos: str, class: str) -> Class { Class { pos: pos.clone(), class: class.clone(), deponent: false } }
+
+/// What the endings printed after a headword say: "ae", "a, um", "āvi, ātum, 1".
+fn classified(p: textkit.Patterns, endings: str, g: u32, pos: str, head: str) -> Class {
+    let raw = trim(textkit.strip_end(trim(endings), ",.;"))
+    let plain = small(raw).replace("j", "i").replace("v", "u")
+    let t: Vec<str> = [w.clone() for w in textkit.squash(plain.replace(",", " ")).split(" ") if !w.is_empty()]
+    if t.is_empty() { return read_as(pos, "") }
+    if plain.starts_with("indecl") { return read_as(pos, "inv") }
+    // pronouns print their feminine and neuter: is, ea, id; ille, a, ud
+    if t.len() == 2 && one_of(t[1], ["id", "ud", "od", "quod", "hoc", "oc", "quid", "ipsum", "idem"]) { return read_as(or(pos, "pronoun"), "") }
+    for x in t { if ends(x, ["esse", "ferre", "uelle", "nolle", "malle", "fieri"]) || (one_of(x, ["ire", "iri"]) && head.ends_with("eo")) { return read_as("verb", "virr") } }
+    // a verb: the number of its conjugation, or an infinitive
+    let number = ""
+    for x in t { if one_of(x, ["1", "2", "3", "4"]) { number = x.clone() } }
+    let infinitive = ""
+    if t.len() > 1 { for x in t { if ends(x, ["are", "ari", "ere", "eri", "ire", "iri"]) && p.has("word", x) { infinitive = x.clone(); break } } }
+    if (!number.is_empty() || pos == "verb" || ends(head, ["o", "or"])) && !(number.is_empty() && infinitive.is_empty()) {
+        let deponent = head.ends_with("or")
+        for x in t { if ends(x, ["ari", "eri", "iri"]) { deponent = true } }
+        // ēre is of the second and ĕre of the third: only the printed length tells them apart
+        let class = if !number.is_empty() { "v$number" } else if ends(infinitive, ["are", "ari"]) { "v1" } else if ends(infinitive, ["ire", "iri"]) { "v4" } else if p.has("long e", raw) { "v2" } else { "v3" }
+        return Class { pos: "verb", class, deponent }
+    }
+    let first = t[0]
+    if t.len() > 1 && first.ends_with("a") && t[1].ends_with("um") && p.has("word", first) && p.has("word", t[1]) { return read_as(or(pos, "adjective"), "a12") }
+    if g == 0 && (first == "e" || (first.ends_with("is") && p.has("word", first))) {
+        let adjective = one_of(pos, ["adjective", "participle"]) || first == "e" || (t.len() > 1 && first == "is" && t[1] == "e") || (ends(first, ["antis", "entis"]) && ends(head, ["ans", "ens"]))
+        return if adjective { read_as(or(pos, "adjective"), "a3") } else { read_as(pos, "x3") }   // x3: a noun or an adjective
+    }
+    if g == 0 && pos.is_empty() && t.len() == 1 {
+        let class = match first { "ae" => "n1", "i" | "ii" => "n2", "ei" => "n5", _ => "" }
+        if !class.is_empty() { return read_as("noun", class) }
+        if first == "us" && p.has("us", raw) { return read_as("noun", "n4") }
+    }
+    if g != 0 || pos == "noun" || pos == "proper_noun" {
+        let noun = or(pos, "noun")
+        if first == "ae" || first == "arum" || (first == "es" && ends(head, ["e", "es", "as"])) { return read_as(noun, "n1") }
+        if one_of(first, ["i", "ii", "orum"]) || (first.ends_with("ri") && head.ends_with("er")) { return read_as(noun, "n2") }
+        if first == "us" && p.has("us", raw) { return read_as(noun, "n4") }
+        if first == "ei" { return read_as(noun, "n5") }
+        if textkit.length(first) > 1 { return read_as(noun, "n3") }
+    }
+    read_as(pos, "")
+}
+
+fn first(v: Vec<str>) -> str { if v.is_empty() { "" } else { v[0].clone() } }
+
+fn capital(s: str) -> bool { let h = trim(latin.form.strip_marks(s)); if h.is_empty() { return false }; let c = textkit.first(h, 1); std.text.lower(c) != c }
+
+fn group(p: textkit.Patterns, name: str, s: str, i: u64) -> Option<str> {
+    match p.find(name, s, 0) { .Some(g) => match g[i] { .Some(x) => .Some(s[x.lo..x.hi].clone()), .None => .Some("") }, .None => .None }
+}
+
+fn tagged(t: latin.tree.Tree, from: Vec<u64>, tag: latin.tree.Tag) -> Vec<str> { [t.words(i) for i in from if t.nodes[i].tag == tag] }
+
+/// The first meaning in English: the 1890 book's first translation, or the first italic in a sense that isn't grammar.
+fn gloss(p: textkit.Patterns, t: latin.tree.Tree) -> str {
+    let edge = " ,;:"
+    for i in 1..t.nodes.len() { if t.nodes[i].tag is .Tr { let x = textkit.strip(t.squashed(i), edge); if !x.is_empty() { return textkit.first(x, 80) } } }
+    let inside: u64 = 0   // where the sense we are in ends
+    for i in 1..t.nodes.len() {
+        let n = t.nodes[i]
+        if n.tag is .Sense { inside = std.num.max(inside, n.end) }
+        if i >= inside || !(n.tag is .Hi) || !n.italic { continue }
+        let x = textkit.strip(t.squashed(i), edge)
+        if !x.is_empty() && !p.has("labels", x) { return textkit.first(x, 80) }
+    }
+    ""
+}
+
+/// The italic word a first sense opens with, or "".
+fn opening(t: latin.tree.Tree) -> str {
+    for i in 1..t.nodes.len() {
+        if !(t.nodes[i].tag is .Sense) { continue }
+        if trim(t.nodes[i].text).is_empty() && t.nodes[i].end > i + 1 && t.nodes[i + 1].tag is .Hi { return t.squashed(i + 1) }
+        return ""
+    }
+    ""
+}
+
+/// The headword as printed, and the other spellings printed with it: "approbātiō (adp-)", "carnifex or carnufex".
+fn spelled(p: textkit.Patterns, printed: str, elem: bool) -> (str, Vec<str>) {
+    let head = group(p, "in brackets", trim(printed), 1) ?? printed.clone()
+    let others: Vec<str> = []
+    if elem || head.contains(" or ") {
+        let parts: Vec<str> = [x.clone() for x in p.split(if elem { "or, in elem" } else { "or, in ls" }, head) if !trim(x).is_empty()]
+        if parts.len() > 1 {
+            head = parts[0].clone()
+            for x in parts.slice(1, parts.len()) { if !p.has("roman", trim(x)) { others.push(x.clone()) } }
+        }
+        head = p.replace("hyphen", head, "-")
+        if head.split("(").len() != head.split(")").len() { head = textkit.strip(head, "() ") }
+    }
+    head = textkit.strip_end(trim(head), ",;:")
+    if p.find("then brackets", head, 0) is .Some(_) {
+        let more: Vec<str> = [x.clone() for x in p.split("between", group(p, "then brackets", head, 2) ?? "") if !x.is_empty()]
+        more.append_move(others)
+        return (group(p, "then brackets", head, 1) ?? "", more)
+    }
+    (head, others)
+}
+
+pub fn of(p: textkit.Patterns, t: latin.tree.Tree, elem: bool, id: str) -> Entry {
+    let (base, number) = latin.form.homograph(t.key)
+    let homograph = number
+    if !t.n.is_empty() { let n: Option<i64> = try { .Some(std.text.parse_i64(t.n)?) } catch { std.Malformed {} => .None, std.Overflow {} => .None }; if n.is_some() { homograph = n } }
+    let (head, head_text) = t.head()
+    let early = t.early()
+    let printed = tagged(t, head, .Orth)
+    if printed.is_empty() { for i in 1..t.nodes.len() { if t.nodes[i].tag is .Orth { printed.push(t.words(i)); break } } }
+    let (headword, others) = if printed.is_empty() { spelled(p, base, elem) } else { spelled(p, textkit.squash(printed[0]), elem) }
+    if latin.form.norm(headword).is_empty() { headword = base.clone() }
+    let norm = latin.form.norm(headword)
+    let alts: Vec<str> = []
+    for i in 1..printed.len() { others.push(textkit.squash(printed[i])) }
+    for o in others { let a = latin.form.whole(headword, o); if !a.is_empty() && a != norm && !alts.contains(a) { alts.push(a) } }
+    let key = latin.form.norm(base)   // sometimes a spelling the headword lost
+    if !key.is_empty() && key != norm && !alts.contains(key) { alts.push(key) }
+    // the first sense often opens inside the head's brackets, so what the head lacks is looked for a little further on
+    let endings = or(first(tagged(t, head, .Itype)), first(tagged(t, early, .Itype)))
+    let g = genders(p, tagged(t, head, .Gen))
+    if g == 0 { g = genders(p, tagged(t, early, .Gen)) }
+    let named = tagged(t, head, .Pos)
+    if named.is_empty() { named = tagged(t, early, .Pos) }
+    let pos = ""
+    for x in named { if pos.is_empty() { pos = part_of_speech(p, x) } }
+    if pos.is_empty() { let lead = opening(t); if p.has("labels, few", lead) { pos = part_of_speech(p, lead) } }
+    let mood = std.text.join(tagged(t, head, .Mood), " ")
+    let all = t.squashed(0)
+    let verb = group(p, "part of", head_text, 1) ?? (group(p, "part of", textkit.first(all, 200), 1) ?? "")
+    if !verb.is_empty() && pos.is_empty() && p.has("a part", "$mood $head_text ${textkit.first(all, 120)}") { pos = "participle" }
+    if pos.is_empty() && p.has("part", small(mood)) { pos = "participle" }
+    let proper = capital(headword)
+    let named_so = proper && norm.len() > 2
+    if pos.is_empty() && g != 0 && named_so { pos = "proper_noun" }
+    let c = classified(p, endings, g, pos, norm)
+    pos = or(c.pos, pos)
+    if pos == "noun" && named_so { pos = "proper_noun" }
+    if pos.is_empty() && g != 0 { pos = "noun" }
+    if pos.is_empty() && ends(norm, ["ter", "e"]) && endings.is_empty() && p.has("adv", small(textkit.first(all, 120))) { pos = "adverb" }
+    let see = ""
+    if textkit.length(all) < 160 {
+        let said = false
+        for i in 1..t.nodes.len() { if t.nodes[i].tag is .Sense && textkit.length(t.squashed(i)) > 40 { said = true } }
+        let from = textkit.first(all, textkit.length(headword)).len()
+        if !said { see = latin.form.norm(group(p, "see", all[from..], 2) ?? "") }
+    }
+    let of = latin.form.norm(verb)
+    Entry {
+        id: id.clone(), source: if elem { "elem" } else { "ls" }, key: t.key.clone(), homograph, pos, class: c.class.clone(), genders: g, alts
+        deponent: c.deponent || p.has("dep", std.text.lower(std.text.join(named, " "))), of: if of == norm { "" } else { of }, see: if see == norm { "" } else { see }
+        kind: or(t.kind, "main"), gloss: gloss(p, t), bare: endings.is_empty() && g == 0 && named.is_empty(), corrected: []
+        proper: proper && textkit.length(trim(latin.form.strip_marks(headword))) > 2, headword, norm
+    }
+}

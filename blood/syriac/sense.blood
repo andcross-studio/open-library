@@ -73,16 +73,16 @@ const NOT_MEANINGS: [str; 46] = [
 const CAPITALS: [str; 16] = ["GOD", "LORD", "NT", "OT", "LXX", "KJV", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 const EDGE: str = " ,;:.!?\"'`“”‘’/-"
 
-pub fn patterns() -> syriac.patterns.Patterns fails { regex.Refused } {
+pub fn patterns() -> textkit.Patterns fails { regex.Refused } {
     let all: Vec<(str, str)> = [(name.clone(), p.clone()) for (name, p) in PATTERNS]
     for (p, _) in FIXES { all.push((p.clone(), p.clone())) }
-    syriac.patterns.Patterns.from(all)?
+    textkit.Patterns.from(all)?
 }
 
 fn among(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
 
 /// Whether the entry is of a letter's name and not of a word.
-pub fn letter_name(p: syriac.patterns.Patterns, gloss: str, text: str) -> bool { p.has("alphabet", "$gloss ${syriac.gloss.first(text, 120)}") }
+pub fn letter_name(p: textkit.Patterns, gloss: str, text: str) -> bool { p.has("alphabet", "$gloss ${textkit.first(text, 120)}") }
 
 /// The words two glosses can be compared by, each once.
 pub fn words(text: str) -> Vec<str> {
@@ -98,14 +98,14 @@ pub fn words(text: str) -> Vec<str> {
 }
 
 /// Whether a word is what the English reader made of Syriac letters.
-fn garbled(p: syriac.patterns.Patterns, word: str) -> bool {
-    let t = syriac.gloss.strip(word, ".,;:!?()[]'\"`“”‘’")
+fn garbled(p: textkit.Patterns, word: str) -> bool {
+    let t = textkit.strip(word, ".,;:!?()[]'\"`“”‘’")
     if t.is_empty() { return false }
     for x in ["$$", "\\", "|", "~", "^", "=", "@", "£", "§", "<", ">", "/", "_"] { if t.contains(x) { return true } }
     if p.has("digit", t) && p.has("letter", t) { return true }
     let great = p.has("great", t)
     let small = p.has("small", t)
-    let n = syriac.gloss.characters(t)
+    let n = textkit.length(t)
     if n >= 3 && great && !small && !among(CAPITALS, t) { return true }
     if n >= 2 && small && p.has("great", t[std.text.scalar_len(t.byte(0))..]) { return true }
     let low = std.text.lower(t)
@@ -114,17 +114,17 @@ fn garbled(p: syriac.patterns.Patterns, word: str) -> bool {
 }
 
 /// One or two short phrases from `raw`, or "".
-fn phrases(p: syriac.patterns.Patterns, raw: str, part: str) -> str {
-    let s = syriac.gloss.strip(raw, "")
+fn phrases(p: textkit.Patterns, raw: str, part: str) -> str {
+    let s = textkit.strip(raw, "")
     if s.is_empty() { return "" }
     for (wrong, right) in FIXES { s = p.replace(wrong, s, right) }
     for name in ["lead", "label", "of place", "preamble", "stub", "comma stub"] { s = p.replace(name, s, "") }
     s = p.replace("bracket", s, " ")
-    s = syriac.gloss.strip(p.replace("gap", s, " "), EDGE)
+    s = textkit.strip(p.replace("gap", s, " "), EDGE)
     let kept: Vec<str> = []
     let total: u64 = 0
     for c in s.replace(";", ",").split(",") {
-        let phrase = syriac.gloss.strip(c, EDGE)
+        let phrase = textkit.strip(c, EDGE)
         if part == "" || part == "noun" || part == "noun:m" || part == "noun:f" { phrase = p.replace("article", phrase, "") }
         if part == "verb" && phrase.split_whitespace().len() <= 3 { phrase = p.replace("to", phrase, "") }
         let ws = phrase.split_whitespace()
@@ -134,7 +134,7 @@ fn phrases(p: syriac.patterns.Patterns, raw: str, part: str) -> str {
         let low = std.text.lower(phrase)
         for x in ["see ", "pl ", "fem ", "f of ", "formed from ", "compound of ", "used at ", "much used ", "the same"] { if low.starts_with(x) { bad = true } }
         if bad || among(NOT_MEANINGS, low) || p.has("number", low) || !p.has("two small", phrase) { continue }
-        let n = syriac.gloss.characters(phrase)
+        let n = textkit.length(phrase)
         if !kept.is_empty() && total + n + 2 > 32 { break }
         kept.push(phrase)
         total += n + 2
@@ -144,12 +144,12 @@ fn phrases(p: syriac.patterns.Patterns, raw: str, part: str) -> str {
 }
 
 /// The meaning from the entry's short gloss, or from the first phrase of its text that has one, or "".
-pub fn short(p: syriac.patterns.Patterns, gloss: str, text: str, part: str) -> str {
+pub fn short(p: textkit.Patterns, gloss: str, text: str, part: str) -> str {
     let got = phrases(p, gloss, part)
     if !got.is_empty() { return got }
-    for piece in syriac.gloss.first(text, 240).replace(";", ".").replace(":", ".").split(".") {
+    for piece in textkit.first(text, 240).replace(";", ".").replace(":", ".").split(".") {
         let one = phrases(p, piece, part)
-        if syriac.gloss.characters(one) >= 3 { return one }
+        if textkit.length(one) >= 3 { return one }
     }
     ""
 }

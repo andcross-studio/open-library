@@ -1,0 +1,105 @@
+/// The links as files: a table of all, a table of those for review, and how many there are of each kind. As pipelines/latin-vulgate/lexicon/build.py.
+namespace latin.report
+
+/// A line of a table: a field with a quote or a break in it stands in quotes.
+fn row(cells: Vec<str>) -> str {
+    let out: Vec<str> = [if c.contains("\"") || c.contains("\t") || c.contains("\n") || c.contains("\r") { "\"${c.replace("\"", "\"\"")}\"" } else { c.clone() } for c in cells]
+    "${std.text.join(out, "\t")}\n"
+}
+
+fn letters(genders: u32) -> str { "${if genders & 2 != 0 { "f" } else { "" }}${if genders & 1 != 0 { "m" } else { "" }}${if genders & 4 != 0 { "n" } else { "" }}" }
+
+fn number(n: Option<i64>) -> str { match n { .Some(x) => if x == 0 { "" } else { std.text.show(x) }, .None => "" } }
+
+/// By id.
+fn order(entries: Vec<latin.entry.Entry>) -> Vec<u64> { let keyed: Vec<(str, u64)> = [(entries[i].id.clone(), i) for i in 0..entries.len()]; keyed.sort(); [i for (_, i) in keyed] }
+
+pub fn links(b: latin.bank.Bank, entries: Vec<latin.entry.Entry>, ls: Vec<latin.links.Link>) -> str {
+    let out = row(["entry", "source", "headword", "homograph", "pos", "lila", "lila_label", "stage", "score", "why"])
+    for i in order(entries) {
+        let e = entries[i]
+        let l = ls[i]
+        let why = l.why.clone()
+        for c in e.corrected { why.push("+corrected $c") }
+        let (id, label, score) = match l.item { .Some(k) => (b.items[k].id.clone(), b.items[k].label.clone(), std.text.fmt_f64_fixed_ties_even(l.score, 3)), .None => ("", "", "") }
+        out.push(row([e.id.clone(), e.source.clone(), e.headword.clone(), number(e.homograph), e.pos.clone(), id, label, l.stage.clone(), score, why]))
+    }
+    out
+}
+
+/// Two decimals at most, one at least.
+fn short(x: f64) -> str { let s = std.text.fmt_f64_fixed_ties_even(x, 2); if s.ends_with("0") { s[..s.len() - 1].clone() } else { s } }
+
+pub fn review(b: latin.bank.Bank, entries: Vec<latin.entry.Entry>, ls: Vec<latin.links.Link>) -> str {
+    let out = row(["entry", "headword", "pos", "cls", "gender", "gloss", "reason", "c1", "c2", "c3", "c4", "c5"])
+    for i in order(entries) {
+        let e = entries[i]
+        let l = ls[i]
+        if l.stage != "review" { continue }
+        let cells: Vec<str> = [e.id.clone(), e.headword.clone(), e.pos.clone(), e.class.clone(), letters(e.genders), e.gloss.clone(), l.reason.clone()]
+        for k in 0..5u64 { cells.push(if k < l.candidates.len() { let c = l.candidates[k]; let w = b.items[c.item]; "${w.id}|${w.label}|${w.pos}|${short(c.score)}" } else { "" }) }
+        out.push(row(cells))
+    }
+    out
+}
+
+const STAGES: [str; 6] = ["exact", "variant", "fuzzy", "override", "review", "none"]
+
+fn put(mut o: std.json.ObjectBuilder, name: str, v: std.json.Value) { o.push(name, v.clone()) }
+fn object() -> std.json.ObjectBuilder { std.json.ObjectBuilder { keys: Vec.new<str>().items, values: Vec.new<std.json.Value>().items } }
+fn whole(n: i64) -> std.json.Value { std.json.Value.from_i64(n) }
+
+fn share(n: i64, of: i64) -> std.json.Value {
+    let x = 100.0 * n.to_f64() / std.num.max(1, of).to_f64()
+    std.json.Value.from_f64((try { std.num.parse_f64(std.text.fmt_f64_fixed_ties_even(x, 2))? } catch { std.Malformed {} => x }))
+}
+
+pub fn stats(entries: Vec<latin.entry.Entry>, ls: Vec<latin.links.Link>) -> std.json.Value {
+    let out = object()
+    for source in ["elem", "ls"] {
+        let n: i64 = 0
+        let real: i64 = 0
+        let real_linked: i64 = 0
+        let linked: i64 = 0
+        let by: Map<str, i64> = Map.new()
+        let reasons: Map<str, i64> = Map.new()
+        let words: Map<u64, bool> = Map.new()
+        for i in 0..ls.len() {
+            if entries[i].source != source { continue }
+            let l = ls[i]
+            n += 1
+            by.insert(l.stage.clone(), (by.lookup(l.stage) ?? 0) + 1)
+            if l.stage == "review" { reasons.insert(l.reason.clone(), (reasons.lookup(l.reason) ?? 0) + 1) }
+            if entries[i].kind != "spur" { real += 1; if l.item.is_some() { real_linked += 1 } }
+            if l.item is .Some(k) { linked += 1; words.insert(k, true) }
+        }
+        let stages = object()
+        for s in STAGES { let o = object(); let c = by.lookup(s) ?? 0; put(mut o, "count", whole(c)); put(mut o, "pct", share(c, n)); put(mut stages, s, std.json.ObjectBuilder.finish(move o)) }
+        let run = object()
+        let sum: i64 = 0
+        for s in ["override", "exact", "variant", "fuzzy"] { sum += by.lookup(s) ?? 0; let o = object(); put(mut o, "linked", whole(sum)); put(mut o, "pct", share(sum, n)); put(mut run, s, std.json.ObjectBuilder.finish(move o)) }
+        let why = object()
+        let names = reasons.keys()
+        names.sort()
+        for r in names { put(mut why, r, whole(reasons.lookup(r) ?? 0)) }
+        let o = object()
+        put(mut o, "entries", whole(n))
+        put(mut o, "stages", std.json.ObjectBuilder.finish(move stages))
+        put(mut o, "cumulative", std.json.ObjectBuilder.finish(move run))
+        put(mut o, "linked", whole(linked))
+        put(mut o, "linkedPct", share(linked, n))
+        put(mut o, "linkedPctExcludingSpurious", share(real_linked, real))
+        put(mut o, "review", std.json.ObjectBuilder.finish(move why))
+        put(mut o, "distinctLila", whole(words.len().to_i64()))
+        put(mut out, source, std.json.ObjectBuilder.finish(move o))
+    }
+    std.json.ObjectBuilder.finish(move out)
+}
+
+/// An entry with all that was read of it.
+pub fn entry(e: latin.entry.Entry) -> str {
+    row([
+        e.id.clone(), e.key.clone(), e.headword.clone(), if e.homograph is .Some(n) { std.text.show(n) } else { "" }, e.pos.clone(), e.class.clone(), letters(e.genders), std.text.join(e.alts, " ")
+        if e.deponent { "deponent" } else { "" }, e.of.clone(), e.see.clone(), e.kind.clone(), e.gloss.clone(), if e.bare { "bare" } else { "" }, std.text.join(e.corrected, " "), e.norm.clone(), if e.proper { "name" } else { "" }
+    ])
+}

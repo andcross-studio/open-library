@@ -1,0 +1,91 @@
+/// Corrections to what the books and the bank say, each with what stood there. As pipelines/latin-vulgate/lexicon/corrections.py: one whose
+/// old words aren't found stops the build.
+namespace latin.fixes
+
+pub struct Fix { pub id: str, pub source: str, pub record: str, pub field: str, pub old: str, pub new: str }
+
+pub struct Bad { pub why: str }
+
+/// The table's rows by the names in its first, without the lines that begin with #. A field in quotes may hold a tab, or a quote written twice.
+pub fn table(text: str, wanted: Vec<str>) -> Vec<Vec<str>> fails { Bad } {
+    let rows: Vec<Vec<str>> = []
+    for line in text.split("\n") {
+        if line.starts_with("#") || line.is_empty() { continue }
+        let row: Vec<str> = []
+        let at: u64 = 0
+        loop {
+            let field = ""
+            if at < line.len() && line.byte(at) == '"' {
+                at += 1
+                loop {
+                    let from = at
+                    while at < line.len() && line.byte(at) != '"' { at += 1 }
+                    field.push(line[from..at])
+                    if at == line.len() { fail Bad { why: "a quote that doesn't close: $line" } }
+                    at += 1
+                    if at < line.len() && line.byte(at) == '"' { field.push("\""); at += 1 } else { break }
+                }
+            }
+            let from = at
+            while at < line.len() && line.byte(at) != '\t' { at += 1 }
+            field.push(line[from..at])
+            row.push(field)
+            if at == line.len() { break }
+            at += 1
+        }
+        rows.push(row)
+    }
+    if rows.is_empty() { fail Bad { why: "a table with no heading" } }
+    let places: Vec<u64> = []
+    for w in wanted { match rows[0].find_index({ x => x == w }) { .Some(i) => { places.push(i) }, .None => { fail Bad { why: "a table without the column $w" } } } }
+    let out: Vec<Vec<str>> = []
+    for i in 1..rows.len() { let r = rows[i]; out.push([if k < r.len() { r[k].clone() } else { "" } for k in places]) }
+    out
+}
+
+pub fn read(text: str) -> Vec<Fix> fails { Bad } {
+    let out: Vec<Fix> = []
+    for r in table(text, ["id", "source", "record", "field", "old", "new", "evidence", "decided_by"])? {
+        let f = Fix { id: r[0].clone(), source: r[1].clone(), record: r[2].clone(), field: r[3].clone(), old: r[4].clone(), new: r[5].clone() }
+        let fields: Vec<str> = if f.source == "lila" { ["label", "form", "pos", "infl"] } else { ["orth", "text"] }
+        if (f.source != "ls" && f.source != "elem" && f.source != "lila") || !fields.contains(f.field) { fail Bad { why: "correction ${f.id}: unknown source or field (${f.source}, ${f.field})" } }
+        if f.id.is_empty() || f.record.is_empty() || f.old.is_empty() || r[6].is_empty() || r[7].is_empty() || f.old == f.new {
+            fail Bad { why: "correction ${f.id}: id, record, old, evidence and decided_by are required, and new must differ" }
+        }
+        for o in out { if o.id == f.id { fail Bad { why: "correction ${f.id}: duplicate id" } } }
+        out.push(f)
+    }
+    out
+}
+
+fn times(s: str, what: str) -> u64 { s.split(what).len() - 1 }
+
+pub fn mend(mut t: latin.tree.Tree, f: Fix) fails { Bad } {
+    if f.field == "orth" {
+        for i in 1..t.nodes.len() {
+            if !(t.nodes[i].tag is .Orth) { continue }
+            if t.squashed(i) != f.old { break }
+            t.rewrite(i, f.new)
+            return
+        }
+        fail Bad { why: "correction ${f.id}: ${f.record} has no headword ${f.old}" }
+    }
+    let n: u64 = 0
+    for i in 0..t.nodes.len() { n += times(t.nodes[i].text, f.old); if i > 0 { n += times(t.nodes[i].tail, f.old) } }
+    if n != 1 { fail Bad { why: "correction ${f.id}: ${f.old} occurs $n times in ${f.record}, not once" } }
+    for i in 0..t.nodes.len() {
+        t.nodes[i].text = t.nodes[i].text.replace(f.old, f.new)
+        if i > 0 { t.nodes[i].tail = t.nodes[i].tail.replace(f.old, f.new) }
+    }
+}
+
+pub fn mend_item(mut i: latin.bank.Item, f: Fix) fails { Bad } {
+    let found = match f.field { "label" => i.label == f.old, "form" => i.forms.contains(f.old), "pos" => i.pos == f.old, _ => i.infl == f.old }
+    if !found { fail Bad { why: "correction ${f.id}: ${f.record} has no ${f.field} ${f.old}" } }
+    match f.field {
+        "label" => { i.label = f.new.clone(); i.key = latin.form.norm(f.new) }
+        "form" => { for k in 0..i.forms.len() { if i.forms[k] == f.old { i.forms[k] = f.new.clone() } } }
+        "pos" => { i.pos = f.new.clone() }
+        _ => { i.infl = f.new.clone(); i.class = latin.bank.class(f.new) }
+    }
+}

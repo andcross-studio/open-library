@@ -80,7 +80,7 @@ test "a ledger's corrections" {
 }
 
 test "a lexicon's English" {
-    let p = syriac.patterns.Patterns.new()?
+    let p = syriac.patterns.all()?
     assert syriac.gloss.clean(p, "hus- band ,\t £ x f, y") == "husband, f. x f. y"
     for (text, part, gloss) in [
         ("m. a loss; ruin", "noun", "a loss"), ("fut. xx. to perish, Mt. x 4", "verb", "to perish"), ("adj. from abc def. holy. x", "adj", "holy")

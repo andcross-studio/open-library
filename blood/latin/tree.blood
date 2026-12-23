@@ -1,0 +1,182 @@
+/// One entry of a dictionary as Perseus encodes it: its elements in the order they open, each with its text and the text after it.
+namespace latin.tree
+
+/// The elements that say something here.
+@derive(Eq)
+pub enum Tag { Sense, Orth, Hi, Tr, Itype, Gen, Pos, Mood, Other }
+
+pub struct Node { pub tag: Tag, pub text: str, pub tail: str, pub end: u64, pub italic: bool }   // `end`: the first element after it and all in it
+
+pub struct Tree { pub nodes: Vec<Node>, pub key: str, pub id: str, pub n: str, pub kind: str }
+
+pub struct Bad { pub why: str }
+
+fn tag(name: str) -> Tag {
+    match name { "sense" => .Sense, "orth" => .Orth, "hi" => .Hi, "tr" => .Tr, "itype" => .Itype, "gen" => .Gen, "pos" => .Pos, "mood" => .Mood, _ => .Other }
+}
+
+/// The signs these two books write by name.
+const NAMED: [(str, str); 40] = [
+    ("amp", "&"), ("lt", "<"), ("gt", ">"), ("quot", "\""), ("apos", "'"), ("AElig", "Æ"), ("Amacr", "Ā"), ("Emacr", "Ē"), ("Imacr", "Ī"), ("Omacr", "Ō"), ("Umacr", "Ū")
+    ("aacute", "á"), ("acutemacr", ""), ("aelig", "æ"), ("amacr", "ā"), ("ast", "*"), ("auml", "ä"), ("breve", "˘"), ("ccedil", "ç"), ("cj", ""), ("eacute", "é")
+    ("emacr", "ē"), ("euml", "ë"), ("iacute", "í"), ("imacr", "ī"), ("itilde", "ĩ"), ("iuml", "ï"), ("ldquo", "“"), ("lsquo", "‘"), ("macr", "¯"), ("mdash", "—")
+    ("oelig", "œ"), ("omacr", "ō"), ("ouml", "ö"), ("pound", "£"), ("rdquo", "”"), ("rsquo", "’"), ("umacr", "ū"), ("uuml", "ü"), ("ymacr", "ȳ")
+]
+
+/// The text with each sign that is written by name as itself. A name not in the table stops it.
+fn plain(raw: str) -> str fails { Bad } {
+    if !raw.contains("&") { return raw.clone() }
+    let out = ""
+    let at: u64 = 0
+    while at < raw.len() {
+        if raw.byte(at) != '&' { let from = at; while at < raw.len() && raw.byte(at) != '&' { at += 1 }; out.push(raw[from..at]); continue }
+        let end = at + 1
+        while end < raw.len() && raw.byte(end) != ';' && end < at + 40 { end += 1 }
+        let name = if end < raw.len() { raw[at + 1..std.num.min(end, raw.len())].clone() } else { "" }
+        let known = false
+        for (n, sign) in NAMED { if n == name { out.push(sign); known = true; break } }
+        if !known { fail Bad { why: "the sign &$name; has no meaning here" } }
+        at = end + 1
+    }
+    out
+}
+
+fn string(b: [u8]) -> str { std.text.from_utf8_lossy(b) }
+
+/// The document without its type declaration, which the scanner needn't know.
+fn body(doc: str) -> str {
+    let from = try { doc.find("<!DOCTYPE")? } catch { std.NotFound {} => { return doc.clone() } }
+    let at = from
+    let inside = false
+    while at < doc.len() {
+        let c = doc.byte(at)
+        at += 1
+        if c == '[' { inside = true }
+        if c == ']' { inside = false }
+        if c == '>' && !inside { break }
+    }
+    doc[at..].clone()
+}
+
+/// Every element `name` of the document as a tree. None may stand inside another.
+pub fn read(doc: str, name: str) -> Vec<Tree> fails { Bad, xml.Error } {
+    let out: Vec<Tree> = []
+    let s = xml.Scanner.new()
+    let bytes = std.bytes.of_str(body(doc))
+    s.push(bytes)
+    s.finish()
+    let nodes: Vec<Node> = []
+    let open: Vec<u64> = []   // the elements we are inside of, in the entry
+    let last: Option<u64> = .None   // the element whose tail is being read
+    let head = Tree { nodes: [], key: "", id: "", n: "", kind: "" }
+    loop {
+        let t = match s.next()? { .Token { token } => token, _ => { break } }
+        let b = s.buffer()
+        match t.kind {
+            .StartTag | .EmptyTag => {
+                if open.is_empty() {
+                    if !t.named(b, name) { continue }
+                    head = Tree { nodes: [], key: attribute(t, b, "key")?, id: attribute(t, b, "id")?, n: attribute(t, b, "n")?, kind: attribute(t, b, "type")? }
+                } else if t.named(b, name) { fail Bad { why: "an entry inside ${head.key}" } }
+                nodes.push(Node { tag: tag(string(t.qualified(b))), text: "", tail: "", end: 0, italic: attribute(t, b, "rend")? == "ital" })
+                open.push(nodes.len() - 1)
+                last = .None
+                if t.kind is .StartTag { continue }
+            }
+            .Text => {
+                if open.is_empty() { continue }
+                let words = plain(string(t.content(b)))?
+                match last { .Some(i) => { nodes[i].tail.push(words) }, .None => { nodes[open[open.len() - 1]].text.push(words) } }
+                continue
+            }
+            .Cdata => { fail Bad { why: "an unparsed part, which neither book has" } }
+            .EndTag => { if open.is_empty() { continue } }
+            _ => { continue }
+        }
+        // an element closes
+        let i = open.pop() ?? 0
+        nodes[i].end = nodes.len()
+        last = .Some(i)
+        if open.is_empty() {
+            head.nodes = move nodes
+            nodes = []
+            out.push(head.clone())
+            last = .None
+        }
+    }
+    out
+}
+
+fn attribute(t: xml.Token, b: [u8], name: str) -> str fails { Bad } {
+    match t.attr(b, name) { .Some(a) => plain(string(a.raw_value(b)).replace("\n", " ").replace("\t", " "))?, .None => "" }
+}
+
+/// All the text in an element, without the text after it.
+pub fn Tree.words(t: Tree, i: u64) -> str { let out = ""; t.gather(i, mut out); out }
+
+fn Tree.gather(t: Tree, i: u64, mut out: str) {
+    out.push(t.nodes[i].text)
+    let k = i + 1
+    while k < t.nodes[i].end { t.gather(k, mut out); out.push(t.nodes[k].tail); k = t.nodes[k].end }
+}
+
+pub fn Tree.squashed(t: Tree, i: u64) -> str { textkit.squash(t.words(i)) }
+
+/// The elements before the first sense, and the text before it.
+pub fn Tree.head(t: Tree) -> (Vec<u64>, str) {
+    let out: Vec<u64> = []
+    for i in 1..t.nodes.len() { if t.nodes[i].tag is .Sense { break }; out.push(i) }
+    let text = ""
+    t.before(0, mut text)
+    (out, text)
+}
+
+/// Gathers text up to the first sense; whether it came to one.
+fn Tree.before(t: Tree, i: u64, mut out: str) -> bool {
+    out.push(t.nodes[i].text)
+    let k = i + 1
+    while k < t.nodes[i].end {
+        if t.nodes[k].tag is .Sense || t.before(k, mut out) { return true }
+        out.push(t.nodes[k].tail)
+        k = t.nodes[k].end
+    }
+    false
+}
+
+/// The elements before the second sense, or before 500 characters have gone by.
+pub fn Tree.early(t: Tree) -> Vec<u64> {
+    let out: Vec<u64> = []
+    let count: u64 = 0
+    let senses: u64 = 0
+    t.walk(0, mut out, mut count, mut senses)
+    out
+}
+
+fn Tree.walk(t: Tree, i: u64, mut out: Vec<u64>, mut count: u64, mut senses: u64) -> bool {
+    let k = i + 1
+    while k < t.nodes[i].end {
+        if t.nodes[k].tag is .Sense { senses += 1; if senses > 1 { return true } }
+        out.push(k)
+        count += textkit.length(t.nodes[k].text)
+        if count > 500 || t.walk(k, mut out, mut count, mut senses) { return true }
+        count += textkit.length(t.nodes[k].tail)
+        if count > 500 { return true }
+        k = t.nodes[k].end
+    }
+    false
+}
+
+/// Puts `new` for all that is in an element.
+pub fn Tree.rewrite(mut t: Tree, i: u64, new: str) {
+    let end = t.nodes[i].end
+    let gone = end - i - 1
+    let kept: Vec<Node> = []
+    for k in 0..t.nodes.len() {
+        if k > i && k < end { continue }
+        let n = t.nodes[k].clone()
+        if n.end >= end { n.end -= gone }
+        kept.push(n)
+    }
+    kept[i].text = new.clone()
+    t.nodes = move kept
+}

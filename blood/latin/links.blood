@@ -1,0 +1,400 @@
+/// Links each dictionary entry to a word of the LiLa bank, in stages: the headword's own form, then a variant, then a near spelling, and
+/// otherwise a list for review. As pipelines/latin-vulgate/lexicon/match.py, choice for choice.
+namespace latin.links
+
+/// A word an entry may be, how well its grammar fits, and how it was found.
+pub struct Candidate { pub item: u64, pub score: f64, pub why: str, pub route: str }
+
+pub struct Link { pub stage: str, pub item: Option<u64>, pub score: f64, pub why: str, pub reason: str, pub candidates: Vec<Candidate> }
+
+/// How far ahead the best must be to be taken without review.
+const MARGIN: f64 = 0.15
+/// What a near spelling's score must be.
+const NEAR: f64 = 0.85
+
+/// What an entry's part of speech may be in the bank, and how well that fits.
+const FITS: [(str, str, f64); 34] = [
+    ("noun", "noun", 1.0), ("noun", "proper_noun", 0.6), ("noun", "adjective", 0.3), ("proper_noun", "proper_noun", 1.0), ("proper_noun", "noun", 0.6), ("proper_noun", "adjective", 0.5)
+    ("adjective", "adjective", 1.0), ("adjective", "numeral", 0.6), ("adjective", "pronoun", 0.5), ("adjective", "noun", 0.3), ("adjective", "proper_noun", 0.4)
+    ("participle", "adjective", 1.0), ("participle", "verb", 0.4), ("verb", "verb", 1.0)
+    ("adverb", "adverb", 1.0), ("adverb", "conjunction", 0.6), ("adverb", "preposition", 0.5), ("adverb", "particle", 0.5), ("adverb", "other", 0.4)
+    ("numeral", "numeral", 1.0), ("numeral", "adjective", 0.8), ("numeral", "adverb", 0.5), ("pronoun", "pronoun", 1.0), ("pronoun", "adjective", 0.5)
+    ("preposition", "preposition", 1.0), ("preposition", "adverb", 0.6), ("conjunction", "conjunction", 1.0), ("conjunction", "adverb", 0.6), ("conjunction", "particle", 0.5)
+    ("interjection", "interjection", 1.0), ("interjection", "other", 0.5), ("particle", "particle", 1.0), ("particle", "adverb", 0.6), ("particle", "conjunction", 0.5)
+]
+
+/// How well an item fits an entry's grammar, and why. Below 0 it can't be the word.
+pub fn fit(e: latin.entry.Entry, i: latin.bank.Item) -> (f64, str) {
+    let why: Vec<str> = []
+    let s: f64 = 0.5
+    if !e.pos.is_empty() {
+        let w: f64 = -1.0
+        for (a, b, x) in FITS { if a == e.pos && b == i.pos { w = x } }
+        if w < 0.0 { return (-1.0, "pos ${e.pos}≠${i.pos}") }
+        s = w
+        why.push(if w == 1.0 { "pos" } else { "pos~${i.pos}" })
+    }
+    if !e.class.is_empty() && !i.class.is_empty() {
+        let name = e.proper && i.pos == "adjective"   // names of families and peoples are adjectives in the bank
+        if e.class == i.class || (e.class == "x3" && (i.class == "n3" || i.class == "a3")) { s += 0.3; why.push("cls") }
+        else if name && ((i.class == "a12" && (e.class == "n1" || e.class == "n2")) || (e.class == "n3" && i.class == "a3")) { why.push("cls~name") }
+        else if e.class == "inv" || i.class == "inv" { s -= 0.1 }
+        else { s -= 0.4; why.push("cls ${e.class}≠${i.class}") }
+    }
+    if e.genders != 0 && i.genders != 0 {
+        if e.genders & i.genders != 0 { s += if e.genders == i.genders { 0.15 } else { 0.1 }; why.push("gender") } else { s -= 0.3; why.push("gender≠") }
+    }
+    if e.pos == "verb" && i.pos == "verb" && !i.infl.is_empty() { if i.infl.ends_with("d") == e.deponent { s += 0.05 } else { s -= 0.1 } }
+    // an entry with no grammar printed is more likely the word that has none
+    if e.bare && (i.pos == "noun" || i.pos == "verb" || i.pos == "adjective" || i.pos == "proper_noun") && !i.class.is_empty() && i.class != "inv" { s -= 0.2; why.push("bare") }
+    if i.pos == "proper_noun" { if e.proper { s += 0.2 } else if e.pos != "proper_noun" { s -= 0.3 } }
+    else if e.proper && i.pos == "noun" && (e.pos == "proper_noun" || e.pos.is_empty()) { s -= 0.1 }
+    (std.f64.round_ties_even(s * 1.0e6) / 1.0e6, if why.is_empty() { "form" } else { std.text.join(why, "+") })
+}
+
+/// A near spelling: its name, where it applies, what stands there then, and whether only in a noun.
+const RESPELL: [(str, str, str, bool); 29] = [
+    ("plural-ae", r"ae$", "a", true), ("plural-i", r"i$", "us", true), ("plural-i", r"i$", "um", true), ("plural-a", r"ia$", "ium", true), ("plural-a", r"a$", "um", true), ("plural-es", r"es$", "is", true)
+    ("greek-os", r"os$", "us", false), ("greek-on", r"on$", "um", false), ("greek-e", r"e$", "a", true), ("greek-es", r"es$", "a", true), ("greek-as", r"as$", "a", true)
+    ("greek-us", r"us$", "os", false), ("greek-um", r"um$", "on", false), ("greek-a", r"a$", "e", true), ("e-i", r"(?<=[a-z])e(?=[a-z]{2})", "i", false), ("uo-uu", r"uo", "uu", false)
+    ("uu-uo", r"uu", "uo", false), ("cumque", r"cumque$", "cunque", false), ("cunque", r"cunque$", "cumque", false), ("quu-cu", r"quu", "cu", false), ("cu-quu", r"(?<!q)cu", "quu", false)
+    ("ii-i", r"ii", "i", false), ("i-ii", r"(?<=[aeou])i(?=[aeiou])", "ii", false), ("b-u", r"(?<=[aeiou])b(?=[aeiou])", "u", false), ("ci-ti", r"ci(?=[aeiou])", "ti", false)
+    ("ti-ci", r"ti(?=[aeiou])", "ci", false), ("mn-m", r"mpn|mn", "m", false), ("x-cs", r"x", "cs", false), ("p-ph", r"p(?!h)", "ph", false)
+]
+
+pub fn patterns() -> textkit.Patterns fails { regex.Refused } { textkit.Patterns.from([(p.clone(), p.clone()) for (_, p, _, _) in RESPELL])? }
+
+pub struct Matcher {
+    pub bank: latin.bank.Bank
+    p: textkit.Patterns
+    decided: Map<str, str>   // data/overrides.tsv
+    held: Map<str, bool>   // what the council left open
+    by_skeleton: Map<str, Vec<u64>>, by_less: Map<str, Vec<u64>>
+}
+
+/// The word, and each it is with one letter gone.
+fn less(s: str) -> Vec<str> { let out: Vec<str> = [s.clone()]; for k in 0..s.len() { out.push("${s[..k]}${s[k + 1..]}") }; out }
+
+pub fn Matcher.new(move bank: latin.bank.Bank, move p: textkit.Patterns, move decided: Map<str, str>, move held: Map<str, bool>, entries: Vec<latin.entry.Entry>) -> Matcher {
+    let by_skeleton: Map<str, Vec<u64>> = Map.new()
+    let by_less: Map<str, Vec<u64>> = Map.new()
+    let want: Map<str, bool> = Map.new()   // only what these headwords can ask for
+    for e in entries { if e.norm.len() >= 7 { for x in less(e.norm) { want.insert(x.clone(), true) } } }
+    for i in 0..bank.items.len() {
+        for k in bank.keys[i] {
+            by_skeleton.push_entry(latin.form.skeleton(k), i)
+            if k.len() >= 6 { for x in less(k) { if want.contains(x) { by_less.push_entry(x.clone(), i) } } }
+        }
+    }
+    Matcher { bank, p, decided, held, by_skeleton, by_less }
+}
+
+/// The better first; of equals, by the bank's order.
+fn Matcher.order(m: Matcher, mut cs: Vec<Candidate>) {
+    for i in 1..cs.len() {
+        let at = i
+        while at > 0 {
+            let a = cs[at - 1]
+            let b = cs[at]
+            if a.score > b.score || (a.score == b.score && m.bank.items[a.item].order <= m.bank.items[b.item].order) { break }
+            cs.swap(at - 1, at)
+            at -= 1
+        }
+    }
+}
+
+fn Matcher.scored(m: Matcher, e: latin.entry.Entry, items: Vec<u64>, route: str) -> Vec<Candidate> {
+    let out: Vec<Candidate> = []
+    for i in items { let (score, why) = fit(e, m.bank.items[i]); out.push(Candidate { item: i, score, why, route: route.clone() }) }
+    m.order(mut out)
+    out
+}
+
+fn Matcher.lemmas(m: Matcher, key: str) -> Vec<u64> { [i for i in m.bank.find(key) if m.bank.items[i].lemma] }
+
+fn Matcher.exact(m: Matcher, e: latin.entry.Entry) -> Vec<Candidate> {
+    let out = m.scored(e, m.lemmas(e.norm), "form")
+    for k in 0..out.len() { if m.bank.items[out[k].item].key == e.norm { out[k].score += 0.1 } }   // the form it is cited by
+    m.order(mut out)
+    out
+}
+
+fn Matcher.variant(m: Matcher, e: latin.entry.Entry) -> Vec<Candidate> {
+    let all: Vec<Candidate> = []
+    let here = m.bank.find(e.norm)
+    for c in m.scored(e, [i for i in here if !m.bank.items[i].lemma], "hypolemma") {
+        let one = c.clone()
+        if !e.of.is_empty() && m.bank.items[m.bank.lemma_of(c.item)].key == e.of { one.score += 0.3; one.why.push("+of") }
+        all.push(one)
+    }
+    for alt in e.alts { for c in m.scored(e, m.bank.find(alt), "alt") { let one = c.clone(); one.score -= 0.05; one.why.push("+alt $alt"); all.push(one) } }
+    for i in here {
+        for v in m.bank.variants(i) {
+            if v == i { continue }
+            let (score, why) = fit(e, m.bank.items[v])
+            all.push(Candidate { item: v, score: score - 0.1, why: "$why+variant of ${m.bank.items[i].id}", route: "variant" })
+        }
+    }
+    // an entry that only points to another spelling
+    if !e.see.is_empty() && similar(e.norm, e.see) {
+        for c in m.scored(e, m.lemmas(e.see), "see") { let one = c.clone(); one.score -= 0.15; one.why.push("+see ${e.see}"); all.push(one) }
+    }
+    m.best(all)
+}
+
+/// Each item once, as it scored best.
+fn Matcher.best(m: Matcher, cs: Vec<Candidate>) -> Vec<Candidate> {
+    let out: Vec<Candidate> = []
+    for c in cs {
+        match out.find_index({ o => o.item == c.item }) { .Some(k) => { if c.score > out[k].score { out[k] = c.clone() } }, .None => { out.push(c.clone()) } }
+    }
+    m.order(mut out)
+    out
+}
+
+fn distance(a: str, b: str) -> u64 {
+    let row: Vec<u64> = [j for j in 0..b.len() + 1]
+    for i in 0..a.len() {
+        let corner = row[0]
+        row[0] = i + 1
+        for j in 0..b.len() {
+            let next = std.num.min(std.num.min(row[j + 1], row[j]) + 1, corner + if a.byte(i) == b.byte(j) { 0 } else { 1 })
+            corner = row[j + 1]
+            row[j + 1] = next
+        }
+    }
+    row[b.len()]
+}
+
+/// Whether two spellings are near enough to be of one word.
+fn similar(a: str, b: str) -> bool {
+    if latin.form.skeleton(a) == latin.form.skeleton(b) { return true }
+    let n = std.num.min(a.len(), b.len())
+    n >= 4 && distance(a, b) <= if n < 6 { 1 } else { 2 }
+}
+
+fn vowel(b: u8) -> bool { b == 'a' || b == 'e' || b == 'i' || b == 'o' || b == 'u' }
+
+/// Letters one spelling of Latin writes for the other.
+fn soft(a: u8, b: u8) -> bool {
+    for p in ["ae", "ai", "ao", "au", "ei", "eo", "eu", "io", "iu", "ou", "ct", "bp", "dt", "cg", "mn", "sx", "bu", "fp", "cq"] {
+        if (p.byte(0) == a && p.byte(1) == b) || (p.byte(0) == b && p.byte(1) == a) { return true }
+    }
+    false
+}
+
+/// Whether one letter differs, as spellings do: never the first, and one more only if it is h, or a vowel beside a vowel.
+fn one_edit(x: str, y: str) -> bool {
+    let (a, b) = if x.len() > y.len() { (y.clone(), x.clone()) } else { (x.clone(), y.clone()) }
+    if a == b || b.len() - a.len() > 1 { return false }
+    let i: u64 = 0
+    while i < a.len() && a.byte(i) == b.byte(i) { i += 1 }
+    if i == 0 { return false }
+    if a.len() == b.len() { return a[i + 1..] == b[i + 1..] && soft(a.byte(i), b.byte(i)) }
+    if a[i..] != b[i + 1..] { return false }
+    let c = b.byte(i)
+    c == 'h' || (vowel(c) && (vowel(b.byte(i - 1)) || (i + 1 < b.len() && vowel(b.byte(i + 1)))))
+}
+
+/// The word respelled by each rule at each place, a rule at a time, in the order of the alphabet.
+fn Matcher.respelled(m: Matcher, e: latin.entry.Entry) -> Vec<(str, str)> {
+    let out: Vec<(str, str)> = []
+    let n = e.norm
+    let seen: Vec<str> = []
+    for (name, pattern, new, noun) in RESPELL {
+        if noun && !e.pos.is_empty() && e.pos != "noun" && e.pos != "proper_noun" { continue }
+        let at: u64 = 0
+        while m.p.find(pattern, n, at) is .Some(g) {
+            let .Some(x) = g[0] else { break }
+            at = x.hi
+            let t = "${n[..x.lo]}$new${n[x.hi..]}"
+            if t == n || t.len() < 3 || seen.find_index({ o => o == t }).is_some() { continue }
+            seen.push(t.clone())
+            out.push((t, name.clone()))
+        }
+    }
+    out.sort()
+    out
+}
+
+fn Matcher.fuzzy(m: Matcher, e: latin.entry.Entry) -> Vec<Candidate> {
+    let n = e.norm
+    if n.len() < 4 { return [] }   // so short a skeleton is like anything
+    let found: Map<u64, str> = Map.new()
+    let forms = m.respelled(e)
+    for (form, rule) in forms { for i in m.bank.find(form) { if !found.contains(i) { found.insert(i, "rule $rule") } } }
+    for i in m.by_skeleton.lookup(latin.form.skeleton(n)) ?? [] { if !found.contains(i) { found.insert(i, "skeleton") } }
+    for (form, rule) in forms {
+        if !rule.starts_with("plural") && !rule.starts_with("greek") { continue }
+        for i in m.by_skeleton.lookup(latin.form.skeleton(form)) ?? [] { if !found.contains(i) { found.insert(i, "skeleton+$rule") } }
+    }
+    if n.len() >= 7 {
+        for x in less(n) {
+            for i in m.by_less.lookup(x) ?? [] {
+                if found.contains(i) { continue }
+                for f in m.bank.keys[i] { if one_edit(n, f) { found.insert(i, "edit1"); break } }
+            }
+        }
+    }
+    let out: Vec<Candidate> = []
+    for i in found.keys() {
+        let route = found.lookup(i) ?? ""
+        let item = m.bank.items[i]
+        let (score, why) = fit(e, item)
+        let bonus: f64 = if route.starts_with("rule") { 0.3 } else if route.starts_with("skeleton") { 0.25 } else { 0.0 }
+        // the grammar must agree; and a name respelled is still a name
+        if why.contains("≠") || (!e.pos.is_empty() && why.starts_with("pos~") && !e.proper) || (e.proper && item.pos != "proper_noun" && item.pos != "adjective") { bonus -= 1.0 }
+        out.push(Candidate { item: i, score: score + bonus, why: "$why+$route", route })
+    }
+    m.order(mut out)
+    out
+}
+
+/// Two records of the bank for one word.
+fn same(a: latin.bank.Item, b: latin.bank.Item) -> bool { a.key == b.key && a.pos == b.pos && a.class == b.class && a.lemma == b.lemma }
+
+/// The clear winner, if there is one. Records of the same word are no rivals.
+fn Matcher.winner(m: Matcher, cs: Vec<Candidate>) -> Option<Candidate> {
+    if cs.is_empty() { return .None }
+    let lead = cs[0].clone()
+    let twins: Vec<str> = []
+    for k in 1..cs.len() {
+        if !(lead.score - cs[k].score < MARGIN) { continue }
+        if !same(m.bank.items[lead.item], m.bank.items[cs[k].item]) { return .None }
+        twins.push(m.bank.items[cs[k].item].id.clone())
+    }
+    if !twins.is_empty() { lead.score -= 0.05; lead.why.push("+lila-dup ${std.text.join(twins, ",")}") }
+    .Some(lead)
+}
+
+fn sure(score: f64, base: f64, span: f64) -> f64 { base + span * std.num.max(0.0, std.num.min(1.0, score / 1.6)) }
+
+fn possible(cs: Vec<Candidate>) -> Vec<Candidate> { [c.clone() for c in cs if c.score >= 0.0] }
+
+fn few(cs: Vec<Candidate>) -> Vec<Candidate> { cs.slice(0, std.num.min(5, cs.len())) }
+
+fn review(reason: str, cs: Vec<Candidate>) -> Link { Link { stage: "review", item: .None, score: 0.0, why: "", reason: reason.clone(), candidates: few(cs) } }
+
+fn linked(stage: str, c: Candidate, score: f64, why: str) -> Link { Link { stage: stage.clone(), item: .Some(c.item), score, why: why.clone(), reason: "", candidates: [] } }
+
+pub struct Bad { pub why: str }
+
+fn Matcher.link(m: Matcher, e: latin.entry.Entry) -> Link fails { Bad } {
+    if m.decided.lookup(e.id) is .Some(id) {
+        if id == "-" { return Link { stage: "none", item: .None, score: 0.0, why: "override: no LiLa lemma", reason: "", candidates: [] } }
+        let .Some(i) = m.bank.at(id) else { fail Bad { why: "${e.id} is decided as $id, which the bank hasn't" } }
+        return Link { stage: "override", item: .Some(i), score: 1.0, why: "override", reason: "", candidates: [] }
+    }
+    if m.held.contains(e.id) {
+        let all = m.exact(e)
+        all.append_move(m.variant(e))
+        all.append_move(few(m.fuzzy(e)))
+        return review("council unresolved", m.best(all))
+    }
+    let exact = possible(m.exact(e))
+    if m.winner(exact) is .Some(c) { return m.settled(e, c) }
+    let all = possible(m.variant(e))
+    if exact.is_empty() { if m.winner(all) is .Some(c) { return linked("variant", c, sure(c.score, 0.7, 0.25), "${c.route}:${c.why}") } }
+    let spur = e.kind == "spur"
+    if !exact.is_empty() || !all.is_empty() { let both = exact.clone(); both.append_move(all); return review(if spur { "spurious" } else { "ambiguous" }, both) }
+    // the bank has the very form with other grammar: a near spelling isn't the answer then
+    let here = m.bank.find(e.norm)
+    if !here.is_empty() { return review(if spur { "spurious" } else { "low score" }, m.scored(e, here, "form")) }
+    let near = possible(m.fuzzy(e))
+    // one letter different is shown and never linked: too many words differ by one
+    if m.winner(near) is .Some(c) { if c.score >= NEAR && c.route != "edit1" { return linked("fuzzy", c, sure(c.score - 0.3, 0.5, 0.35), c.why) } }
+    review(if spur { "spurious" } else if near.is_empty() { "no candidate" } else { "low score" }, near)
+}
+
+/// The exact link, unless a variant fits clearly better: effusus the participle, not effusus "a pouring out".
+fn Matcher.settled(m: Matcher, e: latin.entry.Entry, c: Candidate) -> Link {
+    let better: Vec<Candidate> = [v.clone() for v in m.variant(e) if v.score >= 0.0 && v.score >= c.score + MARGIN]
+    if m.winner(better) is .Some(v) { return linked("variant", v, sure(v.score, 0.7, 0.25), "${v.route}:${v.why}+over ${m.bank.items[c.item].id}") }
+    linked("exact", c, sure(c.score, 0.8, 0.2), c.why)
+}
+
+/// Every entry's link. Homographs the dictionary numbers (malus 1, 2, 3) are decided together, so that each gets its own word.
+pub fn Matcher.every(m: Matcher, entries: Vec<latin.entry.Entry>) -> Vec<Link> fails { Bad } {
+    let groups: Map<str, Vec<u64>> = Map.new()
+    for k in 0..entries.len() {
+        let e = entries[k]
+        if e.homograph.is_some() && !m.decided.contains(e.id) && !m.held.contains(e.id) { groups.push_entry("${e.source} ${e.norm}", k) }
+    }
+    let out: Vec<Option<Link>> = [.None for _ in 0..entries.len()]
+    for g in groups.values() {
+        if g.len() == 1 || g.len() > 7 { continue }
+        let links = m.together([entries[k].clone() for k in g])?
+        for j in 0..g.len() { out[g[j]] = .Some(links[j].clone()) }
+    }
+    let done: Vec<Link> = []
+    for k in 0..entries.len() { if out[k] is .Some(l) { done.push(l.clone()) } else { done.push(m.link(entries[k])?) } }
+    done
+}
+
+/// Shares lemmas among homographs, or leaves some without: every way in turn, the first of the best kept.
+struct Shares { table: Vec<Vec<Candidate>>, slots: Vec<Option<u64>>, used: Vec<bool>, now: Vec<Option<u64>>, best: Vec<Option<u64>>, most: f64 }
+
+fn Shares.go(mut s: Shares, total: f64) {
+    let k = s.now.len()
+    if k == s.table.len() { if total > s.most + 1.0e-9 { s.most = total; s.best = s.now.clone() }; return }
+    for i in 0..s.slots.len() {
+        if s.used[i] { continue }
+        let more: f64 = 0.0
+        if s.slots[i] is .Some(item) { match s.table[k].find_index({ c => c.item == item }) { .Some(j) => { more = s.table[k][j].score + 1.0 }, .None => { continue } } }
+        s.used[i] = true
+        s.now.push(s.slots[i])
+        s.go(if s.slots[i].is_some() { total + more } else { total })
+        s.now.truncate(k)
+        s.used[i] = false
+    }
+}
+
+fn score_of(cs: Vec<Candidate>, item: u64) -> Option<f64> { match cs.find_index({ c => c.item == item }) { .Some(j) => .Some(cs[j].score), .None => .None } }
+
+fn Matcher.together(m: Matcher, group: Vec<latin.entry.Entry>) -> Vec<Link> fails { Bad } {
+    let all: Vec<Vec<Candidate>> = [possible(m.exact(e)) for e in group]
+    // no homograph is pushed onto a poor fit because another took the good one
+    let table: Vec<Vec<Candidate>> = []
+    let ids: Vec<u64> = []
+    for cs in all {
+        let near: Vec<Candidate> = [c.clone() for c in cs if c.score >= cs[0].score - 0.3]
+        for c in near { if !ids.contains(c.item) { ids.push(c.item) } }
+        table.push(near)
+    }
+    let ways: u64 = 1
+    for k in 0..group.len() { ways *= ids.len() + group.len() - k }
+    if ids.is_empty() || ways > 50_000 { let out: Vec<Link> = []; for e in group { out.push(m.link(e)?) }; return out }
+    let slots: Vec<Option<u64>> = [.Some(i) for i in latin.bank.sorted(m.bank.items, ids)]
+    for _ in group { slots.push(.None) }
+    let s = Shares { used: [false for _ in slots], table: table.clone(), slots, now: [], best: [], most: -1.0e300 }
+    s.go(0.0)
+    let best = s.best.clone()
+    let out: Vec<Link> = []
+    for k in 0..group.len() {
+        let .Some(item) = best[k] else {
+            // every fitting lemma went to another: for review, never the leavings
+            out.push(if table[k].is_empty() { m.link(group[k])? } else { review("ambiguous", all[k]) })
+            continue
+        }
+        let own = score_of(table[k], item) ?? 0.0
+        let open = false
+        // another wants this lemma as much and fits its own no better: the choice would be chance
+        for j in 0..group.len() {
+            if j == k { continue }
+            let .Some(theirs) = score_of(table[j], item) else { continue }
+            let has: f64 = match best[j] { .Some(b) => score_of(table[j], b) ?? 0.0, .None => -1.0e300 }
+            if theirs >= own - MARGIN && has < theirs + MARGIN { open = true }
+        }
+        // and its own grammar must still prefer this one clearly
+        for c in all[k] {
+            if c.item == item || !(c.score > own - MARGIN) || best.contains(.Some(c.item)) { continue }
+            if !same(m.bank.items[item], m.bank.items[c.item]) { open = true }
+        }
+        if open { out.push(review("ambiguous", all[k])); continue }
+        let j = table[k].find_index({ c => c.item == item }) ?? 0
+        let l = m.settled(group[k], table[k][j])
+        if l.stage == "exact" { l.why.push("+homograph") }
+        out.push(l)
+    }
+    out
+}

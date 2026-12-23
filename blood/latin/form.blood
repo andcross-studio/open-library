@@ -1,0 +1,128 @@
+/// Latin words in the forms they are compared by. As pipelines/latin-vulgate/lexicon/normalize.py.
+namespace latin.form
+
+fn mark(c: u32) -> bool { c == '^' || c == '_' || c == '`' || c == 0xAF || c == 0x2D8 || c == 0x2C9 || c == 0xB4 || c == 0x2B9 }
+
+fn plain(s: str) -> bool { for i in 0..s.len() { let b = s.byte(i); if b >= 0x80 || mark(b.to_u32()) { return false } }; true }
+
+/// A letter Perseus writes with another alphabet's sign.
+fn latin(c: u32) -> u32 { match c { 0x443 | 0x423 => 'y', 0x17F => 's', 0x131 | 0x269 => 'i', _ => c } }
+
+fn unmarked(cs: Vec<u32>) -> Vec<u32> {
+    let seen: Vec<u32> = [c for c in cs if !mark(c)]
+    let bare: Vec<u32> = [c for c in nfc.decompose(seen) if nfc.class(c) == 0]
+    [latin(c) for c in nfc.compose(bare)]
+}
+
+/// Without marks of length and accents, the rest as it is.
+pub fn strip_marks(s: str) -> str { if plain(s) { s.clone() } else { nfc.text(unmarked(nfc.scalars(s))) } }
+
+/// The small letters a to z a character is read as.
+fn letters(c: u32) -> str {
+    match c {
+        0xE6 | 0xC6 => "ae", 0x153 | 0x152 => "oe", 0x133 | 0x132 => "ii", 0xA751 | 0xA750 => "per", 0xDF | 0x1E9E => "ss", 0x149 => "n", 0x1E9A => "a"
+        0xFB00 => "ff", 0xFB01 => "fi", 0xFB02 => "fl", 0xFB03 => "ffi", 0xFB04 => "ffl", 0xFB05 | 0xFB06 => "st", _ => ""
+    }
+}
+
+/// An e that is a vowel by itself after a or o (aër), while a word is folded.
+const APART: u32 = 0
+
+fn fold(cs: Vec<u32>) -> str {
+    let out = ""
+    for c in cs {
+        if c >= 0x80 { out.push(letters(c)); continue }
+        let b = std.text.ascii_lower(c.to_u8())
+        if std.text.is_ascii_lower(b) || c == APART { std.text.push_scalar(mut out, if b == 'j' { 'i' } else if b == 'v' { 'u' } else { b.to_u32() }) }
+    }
+    out
+}
+
+/// The key two spellings of one word share: a to z alone, small, with u for v and i for j.
+pub fn norm(s: str) -> str { fold(if plain(s) { nfc.scalars(s) } else { unmarked(nfc.scalars(s)) }) }
+
+const ASSIMILATED: [(str, str); 30] = [
+    ("conb", "comb"), ("conl", "coll"), ("conm", "comm"), ("conp", "comp"), ("conr", "corr"), ("subc", "succ"), ("subf", "suff"), ("subg", "sugg"), ("subm", "summ")
+    ("subp", "supp"), ("subr", "surr"), ("adc", "acc"), ("adf", "aff"), ("adg", "agg"), ("adl", "all"), ("adn", "ann"), ("adp", "app"), ("adq", "acq"), ("adr", "arr")
+    ("ads", "ass"), ("adt", "att"), ("inb", "imb"), ("inl", "ill"), ("inm", "imm"), ("inp", "imp"), ("inr", "irr"), ("obc", "occ"), ("obf", "off"), ("obp", "opp"), ("exf", "eff")
+]
+const GREEK: [(str, str); 8] = [("ph", "f"), ("th", "t"), ("ch", "c"), ("rh", "r"), ("y", "i"), ("k", "c"), ("ae", "e"), ("oe", "e")]
+
+/// The looser key that spellings of one word mostly share: prefixes assimilated, Greek letters as Latin, no h, no letter double.
+pub fn skeleton(word: str) -> str {
+    let s = if plain(word) { norm(word) } else { fold(unmarked(parted(nfc.decompose(nfc.scalars(word))))) }
+    for (raw, done) in ASSIMILATED { if s.starts_with(raw) { s = "$done${s[raw.len()..]}"; break } }
+    for (a, b) in GREEK { s = s.replace(a, b) }
+    let out = ""
+    let last: u8 = 1
+    for i in 0..s.len() {
+        let b = s.byte(i)
+        if b == 'h' { continue }
+        if b == 0 { b = 'e' }
+        if b != last { std.text.push_scalar(mut out, b.to_u32()) }
+        last = b
+    }
+    out
+}
+
+/// Marks each e with a sign on it after a or o as a vowel by itself.
+fn parted(cs: Vec<u32>) -> Vec<u32> {
+    let out: Vec<u32> = []
+    let i: u64 = 0
+    let after = false   // a or o, and marks on it, stand right before
+    while i < cs.len() {
+        let c = cs[i]
+        let j = i + 1
+        while j < cs.len() && cs[j] >= 0x300 && cs[j] <= 0x36F { j += 1 }
+        if after && (c == 'e' || c == 'E') && j > i + 1 { out.push(APART); after = false; i = j; continue }
+        for k in i..j { out.push(cs[k]) }
+        after = c == 'a' || c == 'o' || c == 'A' || c == 'O'
+        i = j
+    }
+    out
+}
+
+/// "abactus2" is abactus, the second.
+pub fn homograph(key: str) -> (str, Option<i64>) {
+    let k = textkit.strip(key, "")
+    let at = k.len()
+    while at > 0 && std.text.is_ascii_digit(k.byte(at - 1)) { at -= 1 }
+    if at == 0 || at == k.len() { return (k, .None) }
+    let n: Option<i64> = try { .Some(std.text.parse_i64(k[at..])?) } catch { std.Malformed {} => .None, std.Overflow {} => .None }
+    (k[..at].clone(), n)
+}
+
+fn same_end(a: str, b: str) -> u64 { let n: u64 = 0; while n < a.len() && n < b.len() && a.byte(a.len() - 1 - n) == b.byte(b.len() - 1 - n) { n += 1 }; n }
+fn apart(a: u64, b: u64) -> u64 { if a > b { a - b } else { b - a } }
+
+/// Another spelling, of which the dictionary prints only the part that differs, made whole: "-tĭus" after quaestoricius, "inr-" before
+/// irrigatio. "" when it can't be placed.
+pub fn whole(head: str, other: str) -> str {
+    let h = norm(head)
+    let a = textkit.strip(other, "")
+    if h.is_empty() { return "" }
+    let part = norm(a)
+    let n = part.len()
+    if a.starts_with("-") && !a.ends_with("-") {
+        if n == 0 || n >= h.len() + 2 { return "" }
+        let best: Option<u64> = .None
+        let most: u64 = 0
+        for cut in (if h.len() > n + 3 { h.len() - n - 2 } else { 1 })..h.len() {
+            let score = same_end(h[cut..], part)
+            let nearer = if best is .Some(b) { score == most && apart(h.len() - cut, n) < apart(h.len() - b, n) } else { true }
+            if score > most || nearer { best = .Some(cut); most = score }
+        }
+        return if best is .Some(b) { if most >= std.num.min(2, n) { "${h[..b]}$part" } else { "" } } else { "" }
+    }
+    if a.ends_with("-") && !a.starts_with("-") {
+        if n == 0 || n >= h.len() { return "" }
+        let best: Option<u64> = .None   // where the part's last letter stands in the headword, nearest its own place, the later of two
+        for i in 0..h.len() - 1 {
+            if h.byte(i) != part.byte(n - 1) { continue }
+            if best is .Some(b) { if apart(i, n - 1) > apart(b, n - 1) { continue } }
+            best = .Some(i)
+        }
+        return if best is .Some(b) { "$part${h[b + 1..]}" } else { "$part${h[n..]}" }
+    }
+    part
+}

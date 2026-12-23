@@ -1,0 +1,95 @@
+/// What the readers of printed English share: patterns by name, and a text without what stands around it. White space is Python's.
+namespace textkit
+
+/// What Python's strip and isspace take for white space.
+pub fn space(c: u32) -> bool {
+    (c >= 9 && c <= 13) || (c >= 0x1C && c <= 0x20) || c == 0x85 || c == 0xA0 || c == 0x1680 || (c >= 0x2000 && c <= 0x200A)
+        || c == 0x2028 || c == 0x2029 || c == 0x202F || c == 0x205F || c == 0x3000
+}
+
+/// How many characters.
+pub fn length(s: str) -> u64 { let n: u64 = 0; for _ in s.chars() { n += 1 }; n }
+
+/// The first `most` characters.
+pub fn first(s: str, most: u64) -> str {
+    let at: u64 = 0
+    let n: u64 = 0
+    while at < s.len() && n < most { at += std.text.scalar_len(s.byte(at)); n += 1 }
+    s[..at].clone()
+}
+
+/// Without white space at either end, and without any of `more` either.
+pub fn strip(s: str, more: str) -> str { let cs = nfc.scalars(s); nfc.text(edges(cs, nfc.scalars(more), true)) }
+
+/// Without any of `more` at the end.
+pub fn strip_end(s: str, more: str) -> str { let cs = nfc.scalars(s); nfc.text(edges(cs, nfc.scalars(more), false)) }
+
+fn off(c: u32, more: Vec<u32>) -> bool { if more.is_empty() { space(c) } else { more.contains(c) } }
+
+fn edges(cs: Vec<u32>, more: Vec<u32>, both: bool) -> Vec<u32> {
+    let from: u64 = 0
+    let to = cs.len()
+    while both && from < to && off(cs[from], more) { from += 1 }
+    while to > from && off(cs[to - 1], more) { to -= 1 }
+    cs.slice(from, to)
+}
+
+/// The words with one space between them.
+pub fn squash(s: str) -> str {
+    let out: Vec<u32> = []
+    let gap = false
+    for c in nfc.scalars(s) {
+        if space(c) { gap = true; continue }
+        if gap && !out.is_empty() { out.push(' ') }
+        gap = false
+        out.push(c)
+    }
+    nfc.text(out)
+}
+
+/// The patterns, each compiled once.
+pub struct Patterns { by_name: Map<str, regex.PcreMatcher> }
+
+
+pub fn Patterns.from(list: Vec<(str, str)>) -> Patterns fails { regex.Refused } {
+    let all: Map<str, regex.PcreMatcher> = Map.new()
+    for (name, p) in list { all.insert(name.clone(), regex.compile_pcre(p)?) }
+    Patterns { by_name: all }
+}
+
+/// Where the pattern first stands at or after `from`: the whole, then its groups, in bytes.
+pub fn Patterns.find(p: Patterns, name: str, s: str, from: u64) -> Option<Vec<Option<regex.Span>>> {
+    match p.by_name.get_view(name) { .Some(m) => m.captures_at(s, from), .None => .None }
+}
+
+pub fn Patterns.has(p: Patterns, name: str, s: str) -> bool { p.find(name, s, 0).is_some() }
+
+/// Every place the pattern stands, replaced by `with` and then its groups.
+pub fn Patterns.replace(p: Patterns, name: str, s: str, with: str) -> str {
+    let out = ""
+    let at: u64 = 0
+    while p.find(name, s, at) is .Some(g) {
+        let .Some(all) = g[0] else { break }
+        if all.hi == all.lo { break }
+        out.push(s[at..all.lo])
+        out.push(with)
+        for i in 1..g.len() { if g[i] is .Some(x) { out.push(s[x.lo..x.hi]) } }
+        at = all.hi
+    }
+    out.push(s[at..])
+    out
+}
+
+/// The text between the places the pattern stands.
+pub fn Patterns.split(p: Patterns, name: str, s: str) -> Vec<str> {
+    let out: Vec<str> = []
+    let at: u64 = 0
+    while p.find(name, s, at) is .Some(g) {
+        let .Some(x) = g[0] else { break }
+        if x.hi == x.lo { break }
+        out.push(s[at..x.lo].clone())
+        at = x.hi
+    }
+    out.push(s[at..].clone())
+    out
+}

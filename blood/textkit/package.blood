@@ -1,0 +1,1 @@
+Package { name: "textkit", caps: [], deps: [Dep { name: "nfc", source: .Path { path: "../nfc" } }, Dep { name: "regex", source: .Blood }] }
