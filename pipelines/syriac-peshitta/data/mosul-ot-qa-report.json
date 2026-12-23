@@ -7,17 +7,17 @@
   "total_verses": 27308,
   "corrections_ledger": "cc0/scripture/syriac-peshitta/peshitta-ot-mosul.corrections.jsonl",
   "vol1_corrections": {
-    "text_ops_applied": 4,
+    "text_ops_applied": 23,
     "listed_restorations_applied": 34,
     "documented_omissions": 3,
-    "skipped_other_volume": 46,
+    "skipped_other_volume": 61,
     "unmatched_ops": []
   },
   "vol2_corrections": {
-    "text_ops_applied": 5,
+    "text_ops_applied": 20,
     "listed_restorations_applied": 41,
     "documented_omissions": 0,
-    "skipped_other_volume": 41,
+    "skipped_other_volume": 60,
     "unmatched_ops": []
   },
   "vol1_event_counts": {
@@ -84,9 +84,9 @@
       "PrAzar_Sus_Bel_in_Dan": 172,
       "EpJer_in_Bar_6": 71
     },
-    "total_syriac_chars": 2444842,
-    "total_non_syriac_alnum": 25,
-    "overall_syriac_density": 0.99999,
+    "total_syriac_chars": 2444847,
+    "total_non_syriac_alnum": 0,
+    "overall_syriac_density": 1.0,
     "short_verses": [],
     "long_verses": [
       {
@@ -145,9 +145,9 @@
         "lxx_verses": 1529,
         "vul_verses": 1530,
         "delta_vs_ref": -4,
-        "syriac_chars": 125420,
-        "non_syriac_alnum": 2,
-        "syriac_density": 0.999984
+        "syriac_chars": 125426,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Exod",
@@ -162,9 +162,9 @@
         "lxx_verses": 1161,
         "vul_verses": 1211,
         "delta_vs_ref": 0,
-        "syriac_chars": 107755,
-        "non_syriac_alnum": 4,
-        "syriac_density": 0.999963
+        "syriac_chars": 107761,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Lev",
@@ -179,7 +179,7 @@
         "lxx_verses": 854,
         "vul_verses": 858,
         "delta_vs_ref": -2,
-        "syriac_chars": 76499,
+        "syriac_chars": 76502,
         "non_syriac_alnum": 0,
         "syriac_density": 1.0
       },
@@ -196,9 +196,9 @@
         "lxx_verses": 1283,
         "vul_verses": 1288,
         "delta_vs_ref": -4,
-        "syriac_chars": 108652,
-        "non_syriac_alnum": 1,
-        "syriac_density": 0.999991
+        "syriac_chars": 108650,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Deut",
@@ -213,9 +213,9 @@
         "lxx_verses": 955,
         "vul_verses": 959,
         "delta_vs_ref": 0,
-        "syriac_chars": 92357,
-        "non_syriac_alnum": 4,
-        "syriac_density": 0.999957
+        "syriac_chars": 92307,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Josh",
@@ -298,9 +298,9 @@
         "lxx_verses": 695,
         "vul_verses": 695,
         "delta_vs_ref": -4,
-        "syriac_chars": 69539,
-        "non_syriac_alnum": 1,
-        "syriac_density": 0.999986
+        "syriac_chars": 69542,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "1Kgs",
@@ -468,9 +468,9 @@
         "lxx_verses": 1068,
         "vul_verses": 1070,
         "delta_vs_ref": -11,
-        "syriac_chars": 58237,
-        "non_syriac_alnum": 2,
-        "syriac_density": 0.999966
+        "syriac_chars": 58239,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Ps",
@@ -485,9 +485,9 @@
         "lxx_verses": 2509,
         "vul_verses": 2527,
         "delta_vs_ref": -132,
-        "syriac_chars": 136181,
-        "non_syriac_alnum": 6,
-        "syriac_density": 0.999956
+        "syriac_chars": 136184,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Prov",
@@ -587,9 +587,9 @@
         "lxx_verses": 1290,
         "vul_verses": 1292,
         "delta_vs_ref": -7,
-        "syriac_chars": 119991,
-        "non_syriac_alnum": 1,
-        "syriac_density": 0.999992
+        "syriac_chars": 119992,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Jer",
@@ -604,9 +604,9 @@
         "lxx_verses": 1295,
         "vul_verses": 1363,
         "delta_vs_ref": -3,
-        "syriac_chars": 145826,
-        "non_syriac_alnum": 2,
-        "syriac_density": 0.999986
+        "syriac_chars": 145828,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Lam",
@@ -655,7 +655,7 @@
         "lxx_verses": 1262,
         "vul_verses": 1272,
         "delta_vs_ref": 0,
-        "syriac_chars": 125940,
+        "syriac_chars": 125941,
         "non_syriac_alnum": 0,
         "syriac_density": 1.0
       },
@@ -791,9 +791,9 @@
         "lxx_verses": 47,
         "vul_verses": 47,
         "delta_vs_ref": 0,
-        "syriac_chars": 4106,
-        "non_syriac_alnum": 1,
-        "syriac_density": 0.999757
+        "syriac_chars": 4135,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "Hab",
@@ -893,9 +893,9 @@
         "lxx_verses": 921,
         "vul_verses": 929,
         "delta_vs_ref": -4,
-        "syriac_chars": 89689,
-        "non_syriac_alnum": 1,
-        "syriac_density": 0.999989
+        "syriac_chars": 89690,
+        "non_syriac_alnum": 0,
+        "syriac_density": 1.0
       },
       {
         "book": "2Macc",
