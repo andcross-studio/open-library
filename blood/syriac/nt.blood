@@ -1,0 +1,395 @@
+/// The verses of the Mosul New Testament of 1891, from the page files its OCR wrote. A verse begins at its number; the number read is
+/// checked against the one that must come next and the ones that follow. As pipelines/syriac-peshitta/parse_mosul_nt.py, choice for choice.
+namespace syriac.nt
+
+/// The books as printed, with their pages in the scan. The leaves between that hold only a title are left out.
+pub const BOOKS: [(str, i64, i64, i64); 27] = [
+    ("Matt", 13, 63, 28), ("Mark", 65, 97, 16), ("Luke", 99, 154, 24), ("John", 156, 198, 21), ("Acts", 200, 255, 28), ("Rom", 257, 278, 16)
+    ("1Cor", 279, 300, 16), ("2Cor", 301, 315, 13), ("Gal", 316, 323, 6), ("Eph", 324, 331, 6), ("Phil", 332, 337, 4), ("Col", 338, 343, 4)
+    ("1Thess", 344, 348, 5), ("2Thess", 349, 351, 3), ("1Tim", 352, 358, 6), ("2Tim", 359, 363, 4), ("Titus", 364, 366, 3), ("Phlm", 367, 368, 1)
+    ("Heb", 369, 385, 13), ("Jas", 387, 392, 5), ("1Pet", 393, 399, 5), ("2Pet", 400, 403, 3), ("1John", 404, 409, 5), ("2John", 410, 410, 1)
+    ("3John", 411, 411, 1), ("Jude", 412, 413, 1), ("Rev", 414, 438, 22)
+]
+pub const FIRST: i64 = 13
+pub const LAST: i64 = 438
+
+pub struct Verse { pub osis: str, pub text: str, pub page: i64 }
+
+/// A line of a page, with what the parse asks of it worked out once.
+pub struct Line {
+    page: i64
+    y: i64
+    col: str
+    text: Vec<u32>     // in order
+    plain: Vec<u32>    // without its marks
+    chapter: bool      // short, and headed as a chapter
+    ahead: Option<i64> // the verse number it opens with, as one looking ahead takes it
+}
+
+fn field(v: std.json.Value, key: str, other: i64) -> i64 { match v.get_view(key) { .Some(x) => (x.as_f64() ?? other.to_f64()).to_i64(), .None => other } }
+fn words(v: std.json.Value, key: str) -> str { match v.get_view(key) { .Some(x) => x.as_str() ?? "", .None => "" } }
+fn part(of: i64, share: f64) -> i64 { (share * of.to_f64()).to_i64() }
+
+fn verse_like(v: Option<i64>) -> bool { let n = v ?? 0; n >= 1 && n <= 176 }
+
+fn opening(text: [u32]) -> Option<i64> {
+    if syriac.marks.by_colon(text) is .Some(s) {
+        let v = syriac.norm.number(s.token)
+        if verse_like(v) && (!syriac.marks.vowelled(s.token) || syriac.norm.bare(s.token).len() <= 2) { return v }
+    }
+    if syriac.marks.by_stop(text) is .Some(s) {
+        let v = syriac.norm.number(s.token)
+        if verse_like(v) && !syriac.marks.vowelled(s.token) { return v }
+    }
+    .None
+}
+
+pub fn Line.new(page: i64, y: i64, col: str, raw: str) -> Line {
+    let text = syriac.norm.ordered(nfc.scalars(raw))
+    let plain = syriac.norm.trimmed(syriac.norm.bare(text))
+    let chapter = plain.len() <= 34 && syriac.marks.heading(plain)
+    let ahead = opening(text)
+    Line { page, y, col: col.clone(), text, plain, chapter, ahead }
+}
+
+/// A running title, a page's number or an ornament, given the height of the page.
+fn noise(l: Line, y: i64, height: i64) -> bool {
+    if l.text.is_empty() || (height > 0 && y < part(height, 0.075)) || syriac.norm.count(l.text) == 0 || syriac.marks.running_title(l.plain) { return true }
+    if l.plain.len() > 3 { return false }
+    for c in l.plain { if c == ':' || c == 0x703 || c == 0x704 || c == '.' { return false } }
+    syriac.norm.number(l.plain).is_some() && height > 0 && (y < part(height, 0.10) || y > part(height, 0.89))
+}
+
+/// The lines of one page that belong to its book. `opens`: the book begins on this page.
+pub fn page_lines(v: std.json.Value, page: i64, opens: bool, mut out: Vec<Line>) {
+    let height: i64 = match v.get_view("image_size") { .Some(s) => match s.at_view(1) { .Some(h) => (h.as_f64() ?? 0.0).to_i64(), .None => 0 }, .None => 0 }
+    let top: i64 = match v.get_view("column_rule") { .Some(r) => field(r, "y_top", 0), .None => 0 }
+    let .Some(lines) = v.get_view("lines") else { return }
+    for i in 0..lines.len() {
+        let .Some(o) = lines.at_view(i) else { continue }
+        let y = field(o, "y", 0)
+        let col = words(o, "col")
+        let l = Line.new(page, field(o, "y", -1), col, words(o, "text"))
+        if noise(l, y, height) { continue }
+        // where a book begins, pieces of its ornamental title stand over the left column
+        if opens && col == "left" && height > 0 {
+            if (top > part(height, 0.30) && y < top - 180) || (y < part(height, 0.36) && field(o, "h", 0) >= 165) { continue }
+        }
+        out.push(move l)
+    }
+}
+
+/// A verse's words as printed: single spaces, none before a stop, no stop before the first word, nothing that isn't Syriac. The strays go to `strays`.
+pub fn clean(raw: [u32], mut strays: Vec<str>) -> Vec<u32> {
+    let cs = syriac.norm.ordered(raw)
+    let kept: Vec<u32> = []
+    let i: u64 = 0
+    while i < cs.len() {
+        if !syriac.marks.stray(cs[i]) { kept.push(cs[i]); i += 1; continue }
+        let from = i
+        while i < cs.len() && syriac.marks.stray(cs[i]) { i += 1 }
+        strays.push(nfc.text(cs.view_of()[from..i]))
+        kept.push(' ')
+    }
+    let stops = nfc.scalars(".,:;?!܀܁܂܃܄")
+    let out: Vec<u32> = []
+    for c in kept {
+        if stops.contains(c) { while !out.is_empty() && syriac.norm.space(out[out.len() - 1]) { out.truncate(out.len() - 1) } }
+        if (c == ' ' || c == '\t') && !out.is_empty() && out[out.len() - 1] == ' ' { continue }
+        out.push(if c == '\t' { ' ' } else { c })
+    }
+    let one = syriac.norm.trimmed(out)
+    let leading = nfc.scalars(":܃܄.,;")
+    let at: u64 = 0
+    while at < one.len() && leading.contains(one[at]) { at += 1 }
+    syriac.norm.trimmed(one.view_of()[at..])
+}
+
+/// A book as far as it's read.
+struct State { book: str, most: i64, chapter: i64, verse: Option<i64>, page: i64, words: Vec<u32>, verses: Vec<Verse>, events: Vec<std.json.Value> }
+
+fn State.place(s: State, verse: i64) -> str { "${s.book}.${s.chapter}.$verse" }
+
+/// Ends the verse being read.
+fn State.end(mut s: State) {
+    if s.verse is .Some(v) && !s.words.is_empty() {
+        let osis = s.place(v)
+        let strays: Vec<str> = []
+        let text = clean(s.words, mut strays)
+        if !strays.is_empty() {
+            let n = syriac.report.Note.kind("non_syriac_stripped")
+            n.text("osis", osis)
+            n.number("pdf_page", s.page)
+            n.list("tokens", [std.json.Value.Str { value: x.clone() } for x in strays])
+            s.events.push(syriac.report.Note.done(move n))
+        }
+        if !text.is_empty() {
+            let had = s.verses.find_index({ x => x.osis == osis })
+            if had is .Some(i) {
+                let n = syriac.report.Note.kind("duplicate_osis_merged")
+                n.text("osis", osis)
+                n.number("pdf_page", s.page)
+                n.scalars("extra_text", text, 80)
+                s.events.push(syriac.report.Note.done(move n))
+                s.verses[i].text = "${s.verses[i].text} ${nfc.text(text)}"
+            } else { s.verses.push(Verse { osis, text: nfc.text(text), page: s.page }) }
+        }
+    }
+    s.verse = .None
+    s.words = []
+}
+
+fn State.add(mut s: State, cs: [u32]) { if cs.len == 0 { return }; if !s.words.is_empty() { s.words.push(' ') }; for c in cs { s.words.push(c) } }
+
+fn State.begin(mut s: State, verse: i64, page: i64, rest: [u32]) { s.end(); s.verse = .Some(verse); s.page = page; s.add(rest) }
+
+fn State.note(mut s: State, move n: syriac.report.Note) { s.events.push(syriac.report.Note.done(move n)) }
+
+/// The verse numbers that open the next lines, as far as the next chapter.
+fn ahead(lines: Vec<Line>, from: u64, most: u64) -> Vec<i64> {
+    let out: Vec<i64> = []
+    for i in from..std.num.min(lines.len(), from + most) { if lines[i].chapter { break }; if lines[i].ahead is .Some(v) { out.push(v) } }
+    out
+}
+
+/// Whether one of the first `most` is `a` or `b`.
+fn soon(next: Vec<i64>, most: u64, a: i64, b: i64) -> bool { for i in 0..std.num.min(next.len(), most) { if next[i] == a || next[i] == b { return true } }; false }
+
+/// The chapter a heading opens, and whether its number had to be put right.
+fn heading(s: State, l: Line) -> Option<(i64, bool)> {
+    if l.plain.len() > 24 || !l.chapter { return .None }
+    let gaps: u64 = 1
+    for i in 1..l.plain.len() { if syriac.norm.space(l.plain[i]) && !syriac.norm.space(l.plain[i - 1]) { gaps += 1 } }
+    if gaps > 3 { return .None }
+    let next = s.chapter + 1
+    if syriac.marks.heading_number(l.plain) is .Some(letters) {
+        if syriac.norm.number(letters) is .Some(n) {
+            if n >= 1 && n <= s.most {
+                if n == s.chapter && s.verse.is_none() { return .Some((n, false)) }
+                // chapters only ever follow one another
+                return if n == next { .Some((n, false)) } else if next <= s.most { .Some((next, true)) } else { .Some((n, false)) }
+            }
+        }
+        if next <= s.most { return .Some((next, true)) }
+    }
+    if s.chapter == 1 && s.verse.is_none() { return .Some((1, false)) }
+    if next <= s.most { .Some((next, true)) } else { .None }
+}
+
+fn read_heading(mut s: State, l: Line) -> bool {
+    let .Some((n, repaired)) = heading(s, l) else { return false }
+    s.end()
+    if repaired {
+        let e = syriac.report.Note.kind("chapter_heading_repaired")
+        e.text("book", s.book)
+        e.number("pdf_page", l.page)
+        e.scalars("raw", l.text, std.u64.MAX)
+        e.number("assigned_chapter", n)
+        s.note(move e)
+    } else if n != s.chapter + 1 && !(s.chapter == 1 && n == 1) {
+        let e = syriac.report.Note.kind("chapter_jump")
+        e.text("book", s.book)
+        e.number("pdf_page", l.page)
+        e.number("from_ch", s.chapter)
+        e.number("to_ch", n)
+        e.scalars("raw", l.text, std.u64.MAX)
+        s.note(move e)
+    }
+    s.chapter = n
+    true
+}
+
+/// A wide gap and then verse 1 or 2: a chapter whose heading wasn't read. Whether the line is used up.
+fn read_gap(mut s: State, lines: Vec<Line>, i: u64) -> bool {
+    let l = lines[i]
+    let next = ahead(lines, i, 12)
+    if !((soon(next, 2, 1, 1) && soon(next, 4, 2, 2)) || (soon(next, 2, 2, 2) && soon(next, 4, 3, 3))) { return false }
+    s.end()
+    s.chapter += 1
+    let e = syriac.report.Note.kind("gap_chapter_advance")
+    e.text("book", s.book)
+    e.number("pdf_page", l.page)
+    e.number("new_chapter", s.chapter)
+    e.list("ahead", [std.json.Value.from_i64(next[k]) for k in 0..std.num.min(next.len(), 4)])
+    e.scalars("first_line", l.text, 60)
+    s.note(move e)
+    let opens: Option<i64> = if syriac.marks.by_colon(l.text) is .Some(x) { syriac.norm.number(x.token) } else if syriac.marks.by_stop(l.text) is .Some(x) { syriac.norm.number(x.token) } else { .None }
+    if l.plain.len() <= 22 && next[0] == 1 && opens != .Some(1) { return true }   // the heading itself, garbled
+    if opens != .Some(1) && syriac.marks.bare_colon(l.text).is_none() && next[0] == 2 { s.verse = .Some(1); s.page = l.page; s.add(l.text); return true }
+    false
+}
+
+fn new_chapter(mut s: State, kind: str, verse: i64, l: Line, rest: [u32]) {
+    s.end()
+    s.chapter += 1
+    let e = syriac.report.Note.kind(kind)
+    e.text("book", s.book)
+    e.number("pdf_page", l.page)
+    e.number("new_chapter", s.chapter)
+    e.scalars("raw", l.text, 60)
+    s.note(move e)
+    s.begin(verse, l.page, rest)
+}
+
+fn skipped(mut s: State, want: i64, got: i64, next: Option<i64>, l: Line, rest: [u32]) {
+    s.begin(got, l.page, rest)
+    let e = syriac.report.Note.kind("verse_skip")
+    e.text("book", s.book)
+    e.number("chapter", s.chapter)
+    e.number("pdf_page", l.page)
+    e.number("expected", want)
+    e.number("got", got)
+    e.maybe("lookahead", next)
+    s.note(move e)
+}
+
+fn repaired(mut s: State, kind: str, want: i64, l: Line, token: Option<Vec<u32>>, rest: [u32]) -> syriac.report.Note {
+    s.begin(want, l.page, rest)
+    let e = syriac.report.Note.kind(kind)
+    e.text("osis", s.place(want))
+    e.number("pdf_page", l.page)
+    if token is .Some(t) { e.scalars("raw_num", t, std.u64.MAX) }
+    e
+}
+
+/// A line that opens with something and a colon.
+fn read_colon(mut s: State, lines: Vec<Line>, i: u64, m: syriac.marks.Start) {
+    let l = lines[i]
+    let want = (s.verse ?? 0) + 1
+    let got = syriac.norm.number(m.token)
+    let next = ahead(lines, i + 1, 16)
+    let first: Option<i64> = if next.is_empty() { .None } else { .Some(next[0]) }
+    let read = s.verse ?? 0
+    if got == .Some(want) { s.begin(want, l.page, m.rest); return }
+    if got == .Some(1) && read >= 4 && s.chapter < s.most && soon(next, 2, 2, 3) { new_chapter(mut s, "implicit_chapter_advance", 1, l, m.rest); return }
+    if got == .Some(2) && read >= 5 && s.chapter < s.most && soon(next, 2, 3, 3) && (soon(next, 3, 4, 4) || next.len() == 1) { new_chapter(mut s, "implicit_chapter_advance_v2", 2, l, m.rest); return }
+    // a verse left out, before a misreading is thought of: 11 with 12 after it is 11
+    if got is .Some(v) { if v > want && v <= want + 15 && soon(next, 2, v + 1, v + 2) { skipped(mut s, want, v, first, l, m.rest); return } }
+    if syriac.marks.misread(m.token, want) && (soon(next, 2, want + 1, want + 2) || ((first.is_none() || first == .Some(1)) && s.verse.is_some())) {
+        let e = repaired(mut s, "verse_num_repaired", want, l, .Some(m.token.clone()), m.rest)
+        e.maybe("parsed", got)
+        e.maybe("lookahead", first)
+        s.note(move e)
+        return
+    }
+    if got is .Some(v) { if v > want && v <= want + 4 && first.is_none() { skipped(mut s, want, v, .None, l, m.rest); return } }
+    if s.verse.is_some() { s.add(l.text) }   // a word that ends in a colon
+}
+
+/// Reads a book's lines into its verses.
+pub fn read(book: str, chapters: i64, lines: Vec<Line>, mut events: Vec<std.json.Value>) -> Vec<Verse> {
+    let s = State { book: book.clone(), most: chapters, chapter: 1, verse: .None, page: if lines.is_empty() { 0 } else { lines[0].page }, words: [], verses: [], events: [] }
+    for i in 0..lines.len() {
+        let l = lines[i]
+        let gap = i > 0 && l.y >= 0 && lines[i - 1].y >= 0 && l.page == lines[i - 1].page && l.col == lines[i - 1].col && l.y - lines[i - 1].y >= 250
+        if l.text.is_empty() { continue }
+        if syriac.marks.colophon(l.plain) && l.plain.len() <= 60 && i + 4 >= lines.len() {
+            let e = syriac.report.Note.kind("colophon_stripped")
+            e.text("book", book)
+            e.number("pdf_page", l.page)
+            e.scalars("text", l.text, std.u64.MAX)
+            s.note(move e)
+            continue
+        }
+        if read_heading(mut s, l) { continue }
+        if gap && (s.verse ?? 0) >= 4 && s.chapter < chapters { if read_gap(mut s, lines, i) { continue } }
+        let want = (s.verse ?? 0) + 1
+        if syriac.marks.by_colon(l.text) is .Some(m) { read_colon(mut s, lines, i, m); continue }
+        let next = ahead(lines, i + 1, 16)
+        let first: Option<i64> = if next.is_empty() { .None } else { .Some(next[0]) }
+        let follows = soon(next, 2, want + 1, want + 2)
+        let fits = first.is_none() || first == .Some(1) || follows
+        if syriac.marks.bare_colon(l.text) is .Some(rest) {
+            if fits {
+                let e = repaired(mut s, "bare_colon_verse_repaired", want, l, .None, rest)
+                e.maybe("lookahead", first)
+                s.note(move e)
+                continue
+            }
+        }
+        if syriac.marks.by_stop(l.text) is .Some(m) {
+            if fits && !syriac.marks.vowelled(m.token) && (syriac.norm.number(m.token) == .Some(want) || syriac.marks.misread(m.token, want)) {
+                let e = repaired(mut s, "dot_separator_verse_repaired", want, l, .Some(m.token.clone()), m.rest)
+                s.note(move e)
+                continue
+            }
+        }
+        if syriac.marks.by_space(l.text) is .Some(m) {
+            if want >= 10 && follows && syriac.norm.number(m.token) == .Some(want) {
+                let e = repaired(mut s, "space_separator_verse_repaired", want, l, .Some(m.token.clone()), m.rest)
+                s.note(move e)
+                continue
+            }
+        }
+        if s.verse.is_some() { s.add(l.text); continue }
+        let e = syriac.report.Note.kind("orphan_line_before_v1")
+        e.text("book", book)
+        e.number("chapter", s.chapter)
+        e.number("pdf_page", l.page)
+        e.scalars("text", l.text, 80)
+        s.note(move e)
+    }
+    s.end()
+    for e in s.events { events.push(e.clone()) }
+    s.verses.clone()
+}
+
+pub struct BadFix { pub why: str }
+
+/// Puts right what a person read against the scan. How many fixes took hold. A verse is its name: two rows of one name say the same.
+pub fn fix(mut verses: Vec<Verse>, doc: std.json.Value) -> i64 fails { BadFix } {
+    let .Some(ops) = doc.get_view("ops") else { return 0 }
+    let order: Vec<str> = [v.osis.clone() for v in verses]
+    let known: Map<str, Verse> = Map.new()
+    for v in verses { known.insert(v.osis.clone(), v.clone()) }
+    let done: i64 = 0
+    let none: Vec<str> = []
+    for i in 0..ops.len() {
+        let .Some(op) = ops.at_view(i) else { continue }
+        let kind = words(op, "op")
+        let osis = words(op, "osis")
+        if kind == "replace" || kind == "insert_after" {
+            let had: Option<i64> = match known.get_view(osis) { .Some(v) => .Some(v.page), .None => .None }
+            if had.is_none() {
+                let at = order.len()
+                if kind == "insert_after" {
+                    let after = words(op, "after")
+                    let .Some(k) = order.find_index({ x => x == after }) else { fail BadFix { why: "fix $i puts $osis after $after, which isn't there" } }
+                    at = k + 1
+                }
+                let rest = order.slice(at, order.len())
+                order.truncate(at)
+                order.push(osis.clone())
+                order.append_move(rest)
+            }
+            known.insert(osis.clone(), Verse { osis: osis.clone(), text: nfc.text(clean(nfc.scalars(words(op, "text")), mut none)), page: field(op, "pdf_page", had ?? 0) })
+            done += 1
+        } else if kind == "delete" {
+            if !known.contains(osis) { continue }
+            known.remove(osis)
+            done += 1
+        } else if kind == "rename" {
+            let from = words(op, "from")
+            let to = words(op, "to")
+            let .Some(v) = known.get_view(from) else { continue }
+            let moved = Verse { osis: to.clone(), text: v.text.clone(), page: v.page }
+            known.remove(from)
+            if order.find_index({ x => x == from }) is .Some(k) { order[k] = to.clone() }
+            known.insert(to, moved)
+            done += 1
+        } else { fail BadFix { why: "fix $i has the unknown op '$kind'" } }
+    }
+    verses.truncate(0)
+    for o in order { if known.get_view(o) is .Some(v) { verses.push(v.to_owned()) } }
+    done
+}
+
+const HEAD: str = """
+# Syriac Peshitta New Testament (Mosul 1891, Dominican Press; Pure Public Domain)
+# Source: Internet Archive bibliasacrajuxta03unse.pdf (Princeton Theological Seminary Library, sha256 74a1cd620497df771d410fbb7da1484339b5d084f2c1e1861de0cd01708f58c6)
+# OCR: Kraken 7.2 + Apache-2.0 mosul_east_syriac.safetensors (Zenodo 10.5281/zenodo.24615674); zero SEDRA/ETCBC/CAL data.
+# Columns: osis<TAB>text<TAB>pdf_page
+
+"""
+
+pub fn table(verses: Vec<Verse>) -> str { let out = HEAD.clone(); for v in verses { out.push("${v.osis}\t${v.text}\t${v.page}\n") }; out }

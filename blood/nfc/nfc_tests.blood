@@ -1,0 +1,9 @@
+namespace nfc
+
+test "letters and marks join, and marks change places" {
+    for (from, to) in [
+        ("e\u{301}", "é"), ("α\u{301}", "ά"), ("\u{1F71}", "\u{3AC}"), ("\u{1100}\u{1161}\u{11A8}", "각"), ("a\u{323}\u{302}", "ậ"), ("a\u{302}\u{323}", "ậ")
+        ("ש\u{5BC}\u{5C1}", "ש\u{5BC}\u{5C1}"), ("\u{FB2A}", "ש\u{5C1}"), ("ܒ\u{308}\u{742}", "ܒ\u{742}\u{308}"), ("\u{212B}", "Å"), ("abc", "abc"), ("", "")
+    ] { assert normal(from) == to }
+    assert class('a') == 0 && class(0x301) == 230 && class(0x5C1) == 24
+}

@@ -6,6 +6,8 @@
 | `openlib/` | the `./openlib` command: files, downloads (through `curl`) and messages |
 | `gate/` | what must hold before a merge: licences, secrets, sizes, JSON, each correction ledger's shape, and every Python test |
 | `release/` | packs data into release archives, one kind of licence in each, and checks a packed release |
+| `nfc/` | Unicode's composed form (NFC), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
+| `syriac/` | the Syriac Peshitta: text in one form, and its verses from the OCR's page files |
 | `licences/` | the open licences data may carry here, and what may go into what |
 | `tool` | builds one of these when its sources change, then runs it |
 | `toolchain.tsv`, `blood` | the pinned compiler and its checksums; `blood` fetches it once, checks it and runs it |
@@ -13,7 +15,7 @@
 ```sh
 cd blood
 ./blood test      # the tests
-./blood check && ./blood lint openlib library gate release
+./blood check && ./blood lint openlib library gate release syriac nfc
 ```
 
 The gate, from the top of the repository:
@@ -39,6 +41,15 @@ blood/tool release raw-ocr …              # page files from the OCR workers, a
 
 It takes the specs `scripts/export_open_release.py` takes, which stays beside it until 30 December 2026 in the same way. The archives hold the same
 bytes once unpacked. Compressed they come out slightly smaller, so their own checksums differ from what the Python would have given.
+
+The Syriac New Testament, from the page files of its OCR:
+
+```sh
+blood/tool syriac nt --pages DIR --fixes pipelines/syriac-peshitta/data/mosul-nt-fixes.json --out FILE --report FILE
+```
+
+It makes `data/scripture/peshitta-nt-mosul1891.tsv` to the byte, as `parse_mosul_nt.py` does; that one also takes other page ranges and can compare
+the verses with a Greek New Testament. `syriac/compare_norm.py` and `syriac/compare_nt.py` hold the two against each other, on damaged pages too.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

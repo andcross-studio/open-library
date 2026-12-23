@@ -1,0 +1,79 @@
+/// The Syriac Peshitta's texts, from the page files its OCR wrote.
+///   syriac nt --pages DIR --fixes FILE --out FILE [--report FILE]     the New Testament of Mosul 1891, a verse a line
+///   syriac forms FILE     each line's forms, apart by tabs: in order, without marks, key, three transliterations, number, words
+namespace syriac
+
+struct Stop { why: str }
+
+fn forms(line: str) -> str {
+    let n = syriac.norm.number(nfc.scalars(line))
+    std.text.join([
+        syriac.norm.normal(line), syriac.norm.letters(line), syriac.norm.key(line), syriac.norm.latin(line, .Ascii), syriac.norm.latin(line, .Academic)
+        syriac.norm.latin(line, .Spirants), if n is .Some(x) { std.text.show(x) } else { "" }, std.text.join(syriac.norm.words(line), " ")
+    ], "\t")
+}
+
+fn json(path: str) -> std.json.Value needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    try { std.json.Value.parse_bytes(std.sys.Fs.read(path)?)? } catch { std.json.Bad { at, .. } => { fail Stop { why: "$path isn't JSON at byte $at" } }, _ => ? }
+}
+
+fn option(args: Vec<str>, name: str) -> str { for i in 1..args.len() { if args[i - 1] == name { return args[i].clone() } }; "" }
+
+fn page_file(p: i64) -> str { let n = std.text.show(p + 10000); "p${n[1..]}.json" }
+
+fn nt(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, Stop, syriac.nt.BadFix } {
+    let pages = option(args, "--pages")
+    let fixes = option(args, "--fixes")
+    let out = option(args, "--out")
+    let report = option(args, "--report")
+    if pages.is_empty() || fixes.is_empty() || out.is_empty() { fail Stop { why: "usage: syriac nt --pages DIR --fixes FILE --out FILE [--report FILE]" } }
+    let doc = json(fixes)?
+    let missing: Vec<str> = []
+    for p in syriac.nt.FIRST..syriac.nt.LAST + 1 { let name = page_file(p); if !std.sys.Fs.exists("$pages/$name")? { missing.push(name) } }
+    if !missing.is_empty() { fail Stop { why: "${missing.len()} page files are missing from $pages: ${std.text.join(missing.slice(0, std.num.min(missing.len(), 20)), ", ")}" } }
+    let verses: Vec<syriac.nt.Verse> = []
+    let events: Vec<std.json.Value> = []
+    let ranges: Vec<std.json.Value> = []
+    for (book, from, to, chapters) in syriac.nt.BOOKS {
+        let lines: Vec<syriac.nt.Line> = []
+        for p in from..to + 1 { syriac.nt.page_lines(json("$pages/${page_file(p)}")?, p, p == from, mut lines) }
+        verses.append_move(syriac.nt.read(book, chapters, lines, mut events))
+        let r = syriac.report.Note.new()
+        r.text("book", book)
+        r.number("start_page", from)
+        r.number("end_page", to)
+        ranges.push(syriac.report.Note.done(move r))
+    }
+    let fixed = syriac.nt.fix(mut verses, doc)?
+    std.sys.write_text(out, syriac.nt.table(verses))?
+    let kinds = syriac.report.kinds(events)
+    if !report.is_empty() {
+        let r = syriac.report.Note.new()
+        r.number("pages_parsed", syriac.nt.LAST - syriac.nt.FIRST + 1)
+        r.number("books_parsed", ranges.len().to_i64())
+        r.list("book_ranges", ranges)
+        r.number("total_verses", verses.len().to_i64())
+        r.number("fixes_applied", fixed)
+        r.value("event_counts", kinds)
+        r.list("events", events)
+        std.sys.write_text(report, "${std.json.encode_pretty(syriac.report.Note.done(move r))}\n")?
+    }
+    std.sys.Stdio.write_out("${verses.len()} verses in $out, $fixed fixed by hand. The parse's own decisions: ${kinds.encode()}\n")?
+}
+
+fn run(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, Stop, syriac.nt.BadFix } {
+    if !args.is_empty() && args[0] == "nt" { return nt(args)? }
+    if args.len() != 2 || args[0] != "forms" { fail Stop { why: "usage: syriac nt … | syriac forms FILE" } }
+    let input = std.text.from_utf8_lossy(std.sys.Fs.read(args[1])?)
+    let out = ""
+    for line in input.split("\n") { out.push(forms(line)); out.push("\n") }
+    std.sys.Stdio.write_out(out)?
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Stdio } {
+    try { run(std.os.args())?; 0 } catch {
+        Stop { why } => { std.sys.Stdio.eprintln("syriac: $why"); 1 }
+        syriac.nt.BadFix { why } => { std.sys.Stdio.eprintln("syriac: $why"); 1 }
+        std.sys.IoError { path, .. } => { std.sys.Stdio.eprintln("syriac: couldn't read or write $path"); 1 }
+    }
+}

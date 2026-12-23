@@ -1,0 +1,103 @@
+/// Unicode's composed form, NFC: the same letters and marks, each stored one way. It works on scalars, as Unicode's annex 15 says.
+namespace nfc
+
+const SYLLABLE: u32 = 0xAC00
+const LEAD: u32 = 0x1100
+const VOWEL: u32 = 0x1161
+const TRAIL: u32 = 0x11A7
+const VOWELS: u32 = 21
+const TRAILS: u32 = 28
+
+/// The text's scalars.
+pub fn scalars(s: str) -> Vec<u32> {
+    let out: Vec<u32> = Vec.with_capacity(s.len())
+    let at: u64 = 0
+    while at < s.len() { out.push(std.text.scalar_at(s, at)); at += std.text.scalar_len(s.byte(at)) }
+    out
+}
+
+pub fn text(cs: [u32]) -> str { let out = ""; for c in cs { std.text.push_scalar(mut out, c) }; out }
+
+/// The first row of a table of threes whose key isn't below `want`.
+fn row(table: [u32], a: u32, b: Option<u32>) -> u64 {
+    let lo: u64 = 0
+    let hi = table.len / 3
+    while lo < hi {
+        let mid = (lo + hi) / 2
+        let below = if b is .Some(y) { table[mid * 3] < a || (table[mid * 3] == a && table[mid * 3 + 1] < y) } else { table[mid * 3] < a }
+        if below { lo = mid + 1 } else { hi = mid }
+    }
+    lo * 3
+}
+
+/// A mark's combining class, or 0 for a character that stands by itself.
+pub fn class(c: u32) -> u32 {
+    if c < 0x300 { return 0 }
+    let lo: u64 = 0
+    let hi = nfc.table.CLASSES.len / 3
+    while lo < hi {
+        let mid = (lo + hi) / 2
+        if nfc.table.CLASSES[mid * 3 + 1] < c { lo = mid + 1 } else { hi = mid }
+    }
+    if lo * 3 < nfc.table.CLASSES.len && nfc.table.CLASSES[lo * 3] <= c { nfc.table.CLASSES[lo * 3 + 2] } else { 0 }
+}
+
+fn apart(c: u32, mut out: Vec<u32>) {
+    if c >= SYLLABLE && c < SYLLABLE + 11172 {
+        let i = c - SYLLABLE
+        out.push(LEAD + i / (VOWELS * TRAILS))
+        out.push(VOWEL + i % (VOWELS * TRAILS) / TRAILS)
+        if i % TRAILS > 0 { out.push(TRAIL + i % TRAILS) }
+        return
+    }
+    if c < 0xC0 { out.push(c); return }
+    let at = row(nfc.table.APART, c, .None)
+    if at == nfc.table.APART.len || nfc.table.APART[at] != c { out.push(c); return }
+    apart(nfc.table.APART[at + 1], mut out)
+    if nfc.table.APART[at + 2] != 0 { apart(nfc.table.APART[at + 2], mut out) }
+}
+
+fn joined(a: u32, b: u32) -> Option<u32> {
+    if a >= LEAD && a < LEAD + 19 && b >= VOWEL && b < VOWEL + VOWELS { return .Some(SYLLABLE + ((a - LEAD) * VOWELS + (b - VOWEL)) * TRAILS) }
+    if a >= SYLLABLE && a < SYLLABLE + 11172 && (a - SYLLABLE) % TRAILS == 0 && b > TRAIL && b < TRAIL + TRAILS { return .Some(a + (b - TRAIL)) }
+    let at = row(nfc.table.JOINED, a, .Some(b))
+    if at < nfc.table.JOINED.len && nfc.table.JOINED[at] == a && nfc.table.JOINED[at + 1] == b { .Some(nfc.table.JOINED[at + 2]) } else { .None }
+}
+
+/// The scalars in NFC.
+pub fn compose(cs: [u32]) -> Vec<u32> {
+    let all: Vec<u32> = Vec.with_capacity(cs.len)
+    let plain = true
+    for c in cs { if c >= 0x300 { plain = false; break } }
+    if plain { return cs.to_vec() }
+    for c in cs { apart(c, mut all) }
+    // marks in order of their class, those of one class as they came
+    let classes = [class(c) for c in all]
+    for i in 1..all.len() {
+        let k = classes[i]
+        if k == 0 { continue }
+        let c = all[i]
+        let at = i
+        while at > 0 && classes[at - 1] > k { all[at] = all[at - 1]; classes[at] = classes[at - 1]; at -= 1 }
+        all[at] = c
+        classes[at] = k
+    }
+    let out: Vec<u32> = Vec.with_capacity(all.len())
+    let base: Option<u64> = .None   // where in `out` the letter is that a mark could join
+    let last: u32 = 0
+    for i in 0..all.len() {
+        let c = all[i]
+        let k = classes[i]
+        if base is .Some(at) {
+            // a mark is kept from its letter by one of its own class or higher before it; a letter by anything between
+            let near = at + 1 == out.len()
+            if near || (last < k && last != 0) { if joined(out[at], c) is .Some(j) { out[at] = j; continue } }
+        }
+        if k == 0 { base = .Some(out.len()) }
+        last = k
+        out.push(c)
+    }
+    out
+}
+
+pub fn normal(s: str) -> str { text(compose(scalars(s))) }
