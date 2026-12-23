@@ -7,7 +7,7 @@
 | `gate/` | what must hold before a merge: licences, secrets, sizes, JSON, each correction ledger's shape, and every Python test |
 | `release/` | packs data into release archives, one kind of licence in each, and checks a packed release |
 | `nfc/` | Unicode's composed form (NFC), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
-| `syriac/` | the Syriac Peshitta: text in one form, and its verses from the OCR's page files |
+| `syriac/` | the Syriac Peshitta: text in one form, its verses from the OCR's page files, and the entries of two Syriac lexicons |
 | `licences/` | the open licences data may carry here, and what may go into what |
 | `tool` | builds one of these when its sources change, then runs it |
 | `toolchain.tsv`, `blood` | the pinned compiler and its checksums; `blood` fetches it once, checks it and runs it |
@@ -54,6 +54,17 @@ blood/tool syriac ot --vol1 DIR --vol2 DIR --corrections $P/peshitta-ot-mosul.co
 They make the three published tables to the byte, as `parse_mosul_nt.py` and `parse_mosul_ot.py` do. Those two also compare the verses with Hebrew,
 Greek and Latin Bibles from a database, take other page ranges, and write the volumes into one file. `syriac/compare_norm.py`, `compare_nt.py` and
 `compare_ot.py` hold the two against each other, on damaged pages too.
+
+The two Syriac lexicons, from the page files of their OCR:
+
+```sh
+blood/tool syriac lexicon --book jennings --pages DIR --out DIR --ledger data/lexicon/syriac/jennings-1926.corrections.jsonl
+blood/tool syriac lexicon --book payne-smith --pages DIR --out DIR
+```
+
+Jennings comes out as published, to the byte. Payne Smith's published ids are fixed ([the rule](../data/lexicon/README.md)), so what this makes of it
+is only for comparing. Neither is ever written into a folder that holds published tables. `syriac/compare_lexicon.py` holds this against
+`parse_lexicon.py`, on damaged pages too.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

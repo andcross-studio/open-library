@@ -1,0 +1,79 @@
+/// The patterns the lexicon's English is read by. Each is parse_lexicon.py's own, by a name.
+namespace syriac.patterns
+
+const ALL: [(str, str); 42] = [
+    ("hyphen", r"([A-Za-z])-\s+([a-z])"),
+    ("at", r"(?:^|(?<=\s))@\s+(?=[a-z])"),
+    ("pound", r"(?:^|(?<=\s))£\s+"),
+    ("f", r"(?:^|(?<=\s))f,\s+"),
+    ("m", r"(?:^|(?<=\s))m,\s+"),
+    ("stop", r"\s+([,;:.!?])"),
+    ("wide", r"\s{2,}"),
+    ("stems", r"\b(?:denom\.?\s*verb|peal|pael|aphel|ethpe|ethpeel|ethpa|ethpaal|ettaph|shaphel|eshtaph|palpel)\b"),
+    ("forms", r"^(?:\([^)]+\)\s*)?(?:fut\.|imp\.|imper\.|inf\.|infin\.|act\.\s*part\.|pass\.\s*part\.|pres\.\s*part\.|p\.\s*part\.|part\.)"),
+    ("as subst", r"\b(?:as\s+subst|m\.|f\.)\b"),
+    ("to verb", r"\bto\s+[a-z]{2,}\b"),
+    ("adj", r"\badj\."),
+    ("adv", r"(?:^|\s)(?:adv\.|adverb\b)"),
+    ("prep", r"(?:^|\s)(?:prep\.|preposition\b)"),
+    ("conj", r"(?:^|\s)(?:conj\.|conjunction\b)"),
+    ("pron", r"(?:^|\s)(?:pron\.|pronoun\b)"),
+    ("interj", r"(?:^|\s)(?:interj\.|interjection\b)"),
+    ("oh", r"^(?:oh!|ah!|woe!|lo!|behold!|alas!)"),
+    ("num", r"\b(?:as\s+a\s+numeral|numeral|cardinal|ordinal)\b"),
+    ("adjective", r"(?:^|\s)(?:adj\.|verbal\s+adj\.|adjective\b)"),
+    ("gender", r"(?:^|\s)(?:m\.|f\.|c\.|com\.\s*gen\.|subst\.|fem\.|masc\.|coll\.)"),
+    ("pl gender", r"^(?:pl\.\s+\S+\s+)?(?:m\.|f\.|c\.)"),
+    ("did", r"^(?:to\s+[a-z]{2,}|did\s+[a-z]{2,}|was\s+[a-z]{2,}|has\s+[a-z]{2,})\b"),
+    ("name", r"^([A-Z][a-z]{2,})(?:,\s|\s+(?:the|a|an|son|daughter|father|mother|wife|king|city|town|village|river|region|province|tribe|mountain|island|ancestor|patronymic|disciple|apostle|prophet|bishop|emperor|brother|sister|in|of|at)\b)"),
+    ("past", r"^[a-z]{3,}(?:ed|ew|ame|ent|oke|ook|ought|aid|old|ung|ank|ore|orn)\b"),
+    ("article", r"^(?:a|an|the)\s+[a-z]{2,}"),
+    ("figure", r"\d+[a-z]?"),
+    ("camel", r"[a-z][A-Z]"),
+    ("caps", r"[A-Z]{2,}[a-z]"),
+    ("verb forms", r"(?i)\b(?:fut\.|act\.\s*part|pass\.\s*part|pres\.\s*part|aphel|pael|ethpe|ethpa|shaphel|eshtaph|peal)\b"),
+    ("infinitive", r"(?:\ba\)\s+|\b1\.\s+|[\.;:,]\s+|\s)(to\s+[a-z]{2,}\b.+)"),
+    ("sense", r"(?:^|[\s\.;:])(?:a\)|1\.)\s+([A-Za-z].+)"),
+    ("part of speech", r"(?i)(?:^|\s)(?:com\.\s*gen\.|verbal\s+adj\.|adj\.|adv\.|prep\.|conj\.|pron\.|interj\.|subst\.|m\.|f\.|c\.)\s*(?:(?:from|fr\.|rt\.|of)\s+\S+(?:\s+\S+)?[.,;:]?\s*)?"),
+    ("two letters", r"[a-z]{2,}"),
+    ("root", r"(?i)^(?:rt\.?|from|fr\.?|pl\.?|emph\.?|abs\.?|constr\.?\s*st\.?|dim\.?\s*of|fem\.?\s*of|f\.?\s*of|m\.?\s*of|pass\.?\s*part\.?|act\.?\s*part\.?|pres\.?\s*part\.?|p\.?\s*part\.?|fut\.?|inf\.?|infin\.?|imp\.?|imper\.?|same\s+as)\s+\S+(?:\s+\S+)?[.,;:]*\s*"),
+    ("gram", r"(?i)^(?:(?:pl|sg|sing|abs|absol|emph|constr|st|rt|fr|from|denom|verb|part|act|pass|pres|past|p|inf|infin|imp|imper|fut|dim|dimin|coll|collect|comp|compos|contr|abbrev|irreg|anom|intr|intrans|trans|impers|indef|interrog|refl|rel|dem|pers|usu|usually|rarely|properly|lit|metaph|esp|eccl|eccles|gram|prob|perh|gen|com|c|m|f|fem|masc|adj|adv|prep|conj|pron|interj|subst|num|peal|pael|aphel|ethpe|ethpeel|ethpa|ethpaal|ettaph|ethtaph|shaphel|shaph|eshtaph|esht|palpel|pa|aph|pe|e-syr|w-syr|syr|heb|ar|arab|gr|gk|lat|pers|chald|aram|2nd\s+form|1st\s+form|as\s+subst|used\s+as|with\s+suff|w\.\s*suff|pronounced\s+[A-Za-z'’-]+|see\s+under|see\s+s\.?\s*v\.?)(?:\.[\.,:;]*\s*|(?=\s|$)[,:;]*\s+)|\([^)]{1,55}\)\s*|[a-d1-4]\)\s*|[IVX]+\.\s*)"),
+    ("ref", r"(?:(?:^|[\s,;:(])(?:[123I]|II|III|t|r|x)\s+)?\b(?:Mt|Matt|Mat|Mk|Mark|Lk|Luke|Jn|John|Ac|Acts|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Tit|Philem|Phm|Heb|Jas|Pet|Jude|Rev|Apoc|Gen|Ex|Exod|Lev|Num|Deut|Josh|Judg|Sam|Kgs|Chron|Ezra|Neh|Esth|Job|Ps|Psa|Prov|Eccl|Cant|Isa|Is|Jer|Lam|Ezek|Dan|Hos|Joel|Amos|Obad|Jon|Mic|Nah|Hab|Zeph|Hag|Zech|Mal|Wis|Sir|Macc|Bar|Tob|Jdt|Sin\.?\s*Palimps|Cureton|Cur\.|Philox|Pesh|LXX|Targ|Onk|Hex|Lexx|BA|BB|Chald|Aram|Ar\.|Arab|Assyr|Pers|Lat|Gr\.|Gk\.|cf\.|ib\.|ibid|passim)\.?\b"),
+    ("cut", r";|\.(?:\s|$)(?<!\be\.g\.\s)(?<!\bi\.e\.\s)(?<!\bSt\.\s)(?<!\bS\.\s)"),
+    ("open bracket", r"\([^)]*$"),
+    ("comma", r"\s+([,;:])"),
+    ("not a-z", r"[^a-z]+"),
+    ("letter", r"\p{L}")
+]
+
+/// The patterns, each compiled once.
+pub struct Patterns { by_name: Map<str, regex.PcreMatcher> }
+
+pub fn Patterns.new() -> Patterns fails { regex.Refused } {
+    let all: Map<str, regex.PcreMatcher> = Map.new()
+    for (name, p) in ALL { all.insert(name.clone(), regex.compile_pcre(p)?) }
+    Patterns { by_name: all }
+}
+
+/// Where the pattern first stands at or after `from`: the whole, then its groups, in bytes.
+pub fn Patterns.find(p: Patterns, name: str, s: str, from: u64) -> Option<Vec<Option<regex.Span>>> {
+    match p.by_name.get_view(name) { .Some(m) => m.captures_at(s, from), .None => .None }
+}
+
+pub fn Patterns.has(p: Patterns, name: str, s: str) -> bool { p.find(name, s, 0).is_some() }
+
+/// Every place the pattern stands, replaced by `with` and then its groups.
+pub fn Patterns.replace(p: Patterns, name: str, s: str, with: str) -> str {
+    let out = ""
+    let at: u64 = 0
+    while p.find(name, s, at) is .Some(g) {
+        let .Some(all) = g[0] else { break }
+        if all.hi == all.lo { break }
+        out.push(s[at..all.lo])
+        out.push(with)
+        for i in 1..g.len() { if g[i] is .Some(x) { out.push(s[x.lo..x.hi]) } }
+        at = all.hi
+    }
+    out.push(s[at..])
+    out
+}

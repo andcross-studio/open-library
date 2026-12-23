@@ -1,0 +1,184 @@
+/// The English of a lexicon's entry, as the OCR read it: cleaned, its part of speech, and a short gloss.
+/// As pipelines/syriac-peshitta/parse_lexicon.py, choice for choice.
+namespace syriac.gloss
+
+const NOT_NAMES: [str; 31] = ["god", "lord", "spirit", "christ", "see", "from", "root", "with", "used", "also", "the", "this", "that", "when", "where", "here", "not", "only", "same", "some", "many", "more", "most", "other", "another", "properly", "generally", "usually", "rarely", "literally", "metaphorically"]
+fn length(s: str) -> u64 { let n: u64 = 0; for _ in s.chars() { n += 1 }; n }
+
+/// The first `most` characters.
+pub fn first(s: str, most: u64) -> str {
+    let at: u64 = 0
+    let n: u64 = 0
+    while at < s.len() && n < most { at += std.text.scalar_len(s.byte(at)); n += 1 }
+    s[..at].clone()
+}
+
+/// Without white space at either end, and without any of `more` either.
+pub fn strip(s: str, more: str) -> str { let cs = nfc.scalars(s); nfc.text(edges(cs, nfc.scalars(more), true)) }
+
+/// Without any of `more` at the end.
+pub fn strip_end(s: str, more: str) -> str { let cs = nfc.scalars(s); nfc.text(edges(cs, nfc.scalars(more), false)) }
+
+fn off(c: u32, more: Vec<u32>) -> bool { if more.is_empty() { syriac.norm.space(c) } else { more.contains(c) } }
+
+fn edges(cs: Vec<u32>, more: Vec<u32>, both: bool) -> Vec<u32> {
+    let from: u64 = 0
+    let to = cs.len()
+    while both && from < to && off(cs[from], more) { from += 1 }
+    while to > from && off(cs[to - 1], more) { to -= 1 }
+    cs.slice(from, to)
+}
+
+fn trim(s: str) -> str { strip(s, "") }
+
+const ROUND: str = " ,;:-—–()"
+
+pub fn clean(p: syriac.patterns.Patterns, raw: str) -> str {
+    let s = raw.replace("\t", " ").replace("\r", " ").replace("\n", " ")
+    s = p.replace("hyphen", s, "")
+    s = s.replace("~/", " ")
+    s = p.replace("at", s, "a ")
+    s = p.replace("pound", s, "f. ")
+    s = p.replace("f", s, "f. ")
+    s = p.replace("m", s, "m. ")
+    s = p.replace("stop", s, "")
+    trim(p.replace("wide", s, " "))
+}
+
+/// Whether the pattern stands in the first `most` characters.
+fn early(p: syriac.patterns.Patterns, s: str, name: str, most: u64) -> bool { p.has(name, first(s, most)) }
+
+/// The part of speech the entry's opening gives, or "".
+pub fn part_of_speech(p: syriac.patterns.Patterns, rest: str, whole: str) -> str {
+    let head = trim(first(if rest.is_empty() { whole } else { rest }, 120))
+    let low = std.text.lower(head)
+    if early(p, low, "stems", 65) { return "verb" }
+    if p.has("forms", low) {
+        if early(p, low, "as subst", 55) && !early(p, low, "to verb", 80) { return "noun" }
+        return if early(p, low, "adj", 55) { "adj" } else { "verb" }
+    }
+    for kind in ["adv", "prep", "conj", "pron", "interj"] { if early(p, low, kind, 45) || (kind == "interj" && p.has("oh", low)) { return kind.clone() } }
+    if early(p, low, "num", 55) { return "num" }
+    if early(p, low, "adjective", 55) { return "adj" }
+    if early(p, low, "gender", 55) || p.has("pl gender", low) { return "noun" }
+    if p.has("did", low) { return "verb" }
+    if p.find("name", head, 0) is .Some(g) {
+        if g[1] is .Some(x) { let name = std.text.lower(head[x.lo..x.hi]); let known = false; for w in NOT_NAMES { if w == name { known = true } }; if !known { return "proper" } }
+    }
+    if p.has("past", head) { return "verb" }
+    if p.has("article", low) { "noun" } else { "" }
+}
+
+/// Leaves out what the English reader made of Syriac words.
+fn sensible(p: syriac.patterns.Patterns, s: str) -> str {
+    let out: Vec<str> = []
+    for w in s.split_whitespace() {
+        let core = strip(w, ".,;:!?()[]\"'—–-")
+        if core.is_empty() { continue }
+        let odd = false
+        for x in ["\\", "|", "{", "}", "^", "~", "§", "¥", "£", "»", "«", "°"] { if w.contains(x) { odd = true } }
+        if odd { continue }
+        let n = length(core)
+        let letters: u64 = 0
+        let at: u64 = 0
+        while p.find("letter", core, at) is .Some(g) { let .Some(x) = g[0] else { break }; letters += 1; at = x.hi }
+        let figure = match p.find("figure", core, 0) { .Some(g) => match g[0] { .Some(x) => x.lo == 0 && x.hi == core.len(), .None => false }, .None => false }
+        if n >= 2 && letters.to_f64() / n.to_f64() < 0.65 && !figure { continue }
+        if p.has("camel", core) || p.has("caps", core) { continue }
+        out.push(w.clone())
+    }
+    std.text.join(out, " ")
+}
+
+fn group(g: Vec<Option<regex.Span>>, i: u64) -> regex.Span { g[i] ?? regex.Span { lo: 0, hi: 0 } }
+
+/// Without the grammar an entry opens with: forms, roots, genders.
+fn past_grammar(p: syriac.patterns.Patterns, s: str) -> str {
+    let cur = s.clone()
+    for _ in 0..6u64 {
+        let done = true
+        for (name, least) in [("root", 3u64), ("gram", 2)] {
+            if !done { continue }
+            let .Some(g) = p.find(name, cur, 0) else { continue }
+            let next = trim(cur[group(g, 0).hi..])
+            if length(next) >= least { cur = next; done = false }
+        }
+        if done { break }
+    }
+    cur
+}
+
+/// Where the meaning begins: after "to …" for a verb, after the first sense's mark, or after the last label.
+fn meaning(p: syriac.patterns.Patterns, text: str, part: str) -> str {
+    let cur = text.clone()
+    if part == "verb" || p.has("verb forms", first(cur, 140)) {
+        let head = first(cur, 280)
+        if p.find("infinitive", head, 0) is .Some(g) { let x = group(g, 1); cur = trim(head[x.lo..x.hi]) }
+    }
+    if cur.starts_with("to ") { return cur }
+    let head = first(cur, 200)
+    if p.find("sense", head, 0) is .Some(g) {
+        let x = group(g, 1)
+        if length(head[..group(g, 0).lo]) < 160 { return trim(head[x.lo..x.hi]) }
+    }
+    let opening = first(cur, 140)
+    let end: Option<u64> = .None
+    let at: u64 = 0
+    while p.find("part of speech", opening, at) is .Some(g) {
+        let x = group(g, 0)
+        let tail = trim(cur[x.hi..])
+        if length(tail) >= 3 && p.has("two letters", first(tail, 40)) { end = .Some(x.hi) }
+        at = x.hi
+    }
+    if end is .Some(e) { trim(cur[e..]) } else { cur }
+}
+
+fn before_reference(p: syriac.patterns.Patterns, s: str) -> str {
+    let .Some(g) = p.find("ref", s, 0) else { return s.clone() }
+    let at = group(g, 0).lo
+    if length(s[..at]) >= 3 { s[..at].clone() } else { s.clone() }
+}
+
+/// Where the last `c` stands, a character of ASCII.
+fn last(s: str, c: str) -> Option<u64> {
+    let i = s.len()
+    while i > 0 { i -= 1; if s.byte(i) == c.byte(0) { return .Some(i) } }
+    .None
+}
+
+/// One to six words of English, of at most 68 characters, or "".
+pub fn short(p: syriac.patterns.Patterns, rest: str, whole: str, part: str) -> str {
+    let text = clean(p, if whole.is_empty() { rest } else { whole })
+    if text.is_empty() { return "" }
+    let cur = trim(before_reference(p, past_grammar(p, meaning(p, text, part))))
+    let gloss = if p.find("cut", cur, 0) is .Some(g) { cur[..group(g, 0).lo].clone() } else { cur.clone() }
+    gloss = sensible(p, strip(gloss, ROUND))
+    if p.find("open bracket", gloss, 0) is .Some(g) { gloss = gloss[..group(g, 0).lo].clone() }
+    gloss = strip(gloss, ROUND)
+    gloss = p.replace("comma", gloss, "")
+    gloss = strip(p.replace("wide", gloss, " "), " ,;:-—–")
+    if length(gloss) > 68 {
+        let cut = first(gloss, 68)
+        let comma = last(cut, ",")
+        let space = last(cut, " ")
+        gloss = cut.clone()
+        let long = if comma is .Some(c) { length(cut[..c]) >= 18 } else { false }
+        if long { gloss = trim(cut[..comma ?? 0]) } else if space is .Some(s) { gloss = strip(cut[..s], " ,;:") }
+    }
+    if length(gloss) >= 2 { return gloss }
+    let other = before_reference(p, sensible(p, clean(p, whole)))
+    for stop in [";", "."] { let at = try { other.find(stop)? } catch { std.NotFound {} => { continue } }; other = other[..at].clone() }
+    first(strip(other, ROUND), 68)
+}
+
+/// What two glosses are compared by: small letters and single spaces, 28 at most.
+pub fn key(p: syriac.patterns.Patterns, s: str) -> str { first(trim(p.replace("not a-z", std.text.lower(s), " ")), 28) }
+
+pub fn long(s: str, most: u64) -> str {
+    if length(s) <= most { return s.clone() }
+    let cut = first(s, most)
+    if last(cut, " ") is .Some(at) { cut = cut[..at].clone() }
+    "${strip_end(cut, " ,;:")}…"
+}
+
+pub fn characters(s: str) -> u64 { length(s) }
