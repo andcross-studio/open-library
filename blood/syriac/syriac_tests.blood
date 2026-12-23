@@ -100,3 +100,42 @@ test "a lexicon's corrections stop on a row they weren't made for" {
     assert syriac.lexicon.correct(mut rows, op)? == 1 && rows[0].gloss == "father"
     assert (try { let _ = syriac.lexicon.correct(mut rows, op)?; "" } catch { syriac.lexicon.BadLedger { why, .. } => why }) == "x:00001 has another short_gloss than the ledger expects"
 }
+
+fn reader() -> syriac.analyser.Lexicon fails { regex.Refused } {
+    let table = "id\tlemma\n"
+    for (i, key, part, gloss, source) in [
+        (1i64, "ܐܠܗܐ", "noun", "God", "jennings-1926"), (2, "ܡܠܬܐ", "noun", "a word", "jennings-1926"), (3, "ܒܪܐ", "noun", "a son", "jennings-1926"), (4, "ܝܠܝܕܘܬܐ", "noun", "birth, genealogy", "payne-smith-1903")
+        (5, "ܝܠܕ", "verb", "to beget, bear", "payne-smith-1903"), (6, "ܫܓܫ", "verb", "to trouble, disturb", "payne-smith-1903"), (7, "ܚܘܒܐ", "noun", "a debt, sin", "jennings-1926"), (8, "ܚܘܒܐ", "noun", "love, charity", "payne-smith-1903")
+        (9, "ܟܬܒܐ", "noun", "a book, writing", "jennings-1926"), (10, "ܟܬܒ", "verb", "to write", "payne-smith-1903"), (11, "ܠ", "prep", "to, for", "payne-smith-1903"), (12, "ܗܠܟ", "verb", "to walk", "payne-smith-1903")
+        (13, "ܡܠܐܟܐ", "noun", "an angel, messenger", "payne-smith-1903"), (14, "ܐܠܦ", "noun", "first letter of the alphabet", "payne-smith-1903")
+    ] { table.push("syr:$i\t$key\t$key\t$part\t$gloss\t$gloss.\t$source\t1\n") }
+    let hand = "consonantal_key\tlemma\tpos\n# a note\nܟܬܒ\tܟܬܲܒ\tverb\twrite\tto write\t\tsyr:10\n"
+    let p = syriac.sense.patterns()?
+    syriac.analyser.Lexicon.new(p, [table], hand)
+}
+
+fn found(l: syriac.analyser.Lexicon, word: str, near: str) -> str {
+    let a = l.read(word, syriac.sense.words(near))
+    match a.at { .Some(i) => "${l.entries[i].id} ${a.form} ${a.how}", .None => a.how.clone() }
+}
+
+test "a word's lexicon entry and form" {
+    let l = reader()?
+    for (word, want) in [
+        ("ܐܲܠܵܗܵܐ", "syr:1 exact exact"), ("ܕܝܠܝܕ݂ܘܼܬܹܗ", "syr:4 rel+noun.f.abstr+3s morph"), ("ܘܕܠܒܪܗ", "syr:3 conj+rel+prep:to+noun.sg+3ms irregular"), ("ܠܹܗ", "syr:11 prep+3s morph")
+        ("ܡܸܫܬܓܸܫ", "syr:6 verb.ethpe/ethpa.part morph"), ("ܡܲܠܲܐܟܹ̈ܐ", "syr:13 exact.pl exact"), ("ܟܬܝܒ", "syr:ov:0001 verb.perf/part.pass.part morph"), ("ܐܠܕܐ", "syr:5 verb.aphel.perf/impf.1s.part.fs/inf.I-yudh morph"), ("ܐܠܦ", "unmapped")
+        ("ܡܕܐܟܐ", "unmapped"), ("ܝܕܕ", "unmapped"), ("ܒܝܪܐ", "syr:3 orth.mater morph"), ("ܒܕܐ", "syr:3 ocr.dr-swap fuzzy"), ("ܚܘܼܒܵܐ", "syr:8 exact exact"), ("ܚܵܘܒܵܐ", "syr:7 exact exact")
+    ] { assert found(l, word, "") == want }
+    assert found(l, "ܚܘܒܐ", "") == "syr:7 exact exact" && found(l, "ܚܘܒܐ", "in love and charity") == "syr:8 exact exact"
+}
+
+test "a short meaning" {
+    let p = syriac.sense.patterns()?
+    for (raw, part, want) in [
+        ("@) holiness, sanctity", "noun", "holiness, sanctity"), ("/ruth", "noun", "truth"), ("a word", "noun", "word"), ("of place: above, upon, on", "prep", "above, upon"), ("Jixs, constr", "verb", ""), ("5, rt", "noun", "")
+        ("to go up", "verb", "go up"), ("to go up", "noun", "to go up")
+    ] { assert syriac.sense.short(p, raw, "", part) == want }
+    assert syriac.sense.short(p, "J$$o", "m. an altar; a table", "noun") == "altar"
+    assert syriac.sense.words("The King's king, of 2 kings") == ["king", "kings"]
+    assert syriac.analyser.distance("ܟܬܒ", "ܟܬܝܒܐ") == 2 && syriac.analyser.distance("", "ܐ") == 1
+}
