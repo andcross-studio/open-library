@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Unit tests for the Classic Car Restoration Ledger (`restoration_ledger.py`).
 
-Covers all 27 canonical op types, validation edge cases, exact-match text
+Covers all 28 canonical op types, validation edge cases, exact-match text
 application with zero silent misses, `listed` upstream transparency, `house`
 rule summarization, `andcross-book/1` export, Markdown Corrections page
 rendering, and CLI subcommands.
@@ -20,8 +20,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import restoration_ledger as rl
 
 
-def _all_27_valid_ops() -> list[dict]:
-    """Return one valid sample dict for every one of the 27 canonical ops."""
+def _all_28_valid_ops() -> list[dict]:
+    """Return one valid sample dict for every one of the 28 canonical ops."""
     return [
         {
             "op": "text",
@@ -173,22 +173,38 @@ def _all_27_valid_ops() -> list[dict]:
         },
         {"op": "class", "id": "ii.ii-p1", "class": "Attribution"},
         {"op": "unresolved", "id": "ii.ii-p20", "why": "consult 1867 Edinburgh witness"},
+        {"op": "normalize", "id": "*", "form": "NFC", "house": "unicode-nfc", "note": "Unicode normalised to NFC."},
     ]
 
 
 class TestRestorationLedger(unittest.TestCase):
-    def test_all_27_canonical_ops_count_and_validation(self) -> None:
-        self.assertEqual(len(rl.CANONICAL_OPS), 27)
-        ops = _all_27_valid_ops()
+    def test_all_28_canonical_ops_count_and_validation(self) -> None:
+        self.assertEqual(len(rl.CANONICAL_OPS), 28)
+        ops = _all_28_valid_ops()
         self.assertEqual({o["op"] for o in ops}, set(rl.CANONICAL_OPS))
         jsonl = "# comment line\n\n" + "\n".join(json.dumps(o) for o in ops) + "\n"
         entries = rl.parse_ledger_text(jsonl, source_file="sample.corrections.jsonl")
-        self.assertEqual(len(entries), 27)
+        self.assertEqual(len(entries), 28)
         self.assertEqual([e.op for e in entries], [o["op"] for o in ops])
+
+    def test_normalize_is_applied_where_it_stands_and_names_the_blocks_it_changed(self) -> None:
+        ops = [
+            {"op": "normalize", "id": "*", "form": "NFC", "house": "unicode-nfc"},
+            {"op": "text", "id": "a", "wrong": "\u1f71", "right": "x"},
+        ]
+        with self.assertRaises(rl.MissedTargetError):   # U+1F71 is U+03AC once composed
+            rl.apply_text_ops({"a": "\u1f71"}, rl.parse_ledger_text("\n".join(map(json.dumps, ops))))
+        ops[1]["wrong"] = "\u03ac"
+        entries = rl.parse_ledger_text("\n".join(map(json.dumps, ops)))
+        self.assertEqual(rl.apply_text_ops({"a": "\u1f71", "b": "e\u0301"}, entries)[0], {"a": "x", "b": "\u00e9"})
+        book = rl.export_andcross_book("v", [{"id": "a", "markup": "\u1f71"}, {"id": "c", "markup": "plain"}], entries)
+        self.assertEqual([r["house_rules"] for r in book["records"]], [["unicode-nfc"], []])
 
     def test_validation_rejects_invalid_ops_and_constraints(self) -> None:
         bad_cases = [
             {"op": "made-up", "id": "a"},
+            {"op": "normalize", "id": "*", "form": "nfc", "house": "unicode-nfc"},
+            {"op": "normalize", "id": "*", "form": "NFC"},
             {"op": "text", "id": "a", "wrong": "", "right": "x"},
             {"op": "text", "id": "a", "wrong": "x", "right": "y", "group": "invalid"},
             {"op": "text", "id": "a", "wrong": "x", "right": "y", "shows": ["only-one"]},

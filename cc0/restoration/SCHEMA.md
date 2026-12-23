@@ -11,7 +11,7 @@
 When digitizing historical Public Domain editions, we treat the source text like a classic car restoration:
 
 1. **Preserve the original intact.** Every record retains its unmodified `original` source text alongside the restored reading. We never modernize an author's translation silently.
-2. **Repair manufacturing defects transparently.** OCR misreads, dropped punctuation, garbled Greek accents, and miskeyed Scripture references are recorded line-by-line in an append-only, auditable JSON Lines ledger (`<volume>.corrections.jsonl`).
+2. **Repair manufacturing defects transparently.** OCR misreads, dropped punctuation, garbled Greek accents, and miskeyed Scripture references are recorded line-by-line in an append-only, auditable JSON Lines ledger (`<volume>.corrections.jsonl`, or `corrections.jsonl` in the volume's own folder).
 3. **Zero silent misses.** Every exact-match `text` correction must match the live source block verbatim; if the target substring is missing, the applier fails loudly.
 4. **Separate editorial fixes from house modernisations.** Individual repairs appear row-by-row on the reader-facing Corrections page; uniform house-wide typography or orthography rules (such as supplying standard accents to an unaccented 1850 Greek print) are tagged with `"house"` and summarized once with exact counts.
 5. **Account for upstream repairs.** Fixes performed upstream in an OCR or source-preparation recipe are recorded via `op: "listed"` so readers see every visible textual repair in one unified ledger.
@@ -24,8 +24,12 @@ A restoration ledger is a UTF-8 JSON Lines (`.jsonl`) file:
 
 - One JSON object per line.
 - Blank lines and lines beginning with `#` are ignored as comments.
-- Every object MUST contain `"op"` set to one of the **27 canonical operation types** below.
+- Every object MUST contain `"op"` set to one of the **28 canonical operation types** below.
 - Operations are evaluated in file order.
+
+### Which Shape a Ledger Has
+
+[`ledgers.json`](ledgers.json) lists every ledger in this repository with its shape. A new ledger has the `standard` shape, which is this document, and gets a line there. Six older ledgers name a place in another way (section 7). [`ledger_shapes.py`](ledger_shapes.py) and the repository's gate hold each ledger to the shape it is listed with, and refuse one that isn't listed.
 
 ### Companion File: `corrections-note.md`
 
@@ -56,13 +60,14 @@ Any operation may carry optional metadata fields used for editorial provenance, 
 
 ---
 
-## 4. All 27 Canonical Operation Types
+## 4. All 28 Canonical Operation Types
 
 ### 4.1 Text & Upstream Transparency Ops
 
 | `op` | Required Fields | Optional Fields | Semantics & Validation Rules |
 |---|---|---|---|
 | `text` | `id`, `wrong`, `right` | `note`, `why`, `house`, `group`, `shows`, `added`, `rule`, `source`, `page` | Exact-match substring replacement in block `id`'s stored markup (`wrong` must be non-empty). **Fails loudly** if `id` is missing or `wrong` does not occur in the current markup. Markup-only changes (same plain text and same OSIS refs) are not listed on the Corrections page. |
+| `normalize` | `id`, `form`, `house` | `note`, `why`, `kind`, `source`, `page` | Stores the text in one Unicode form: `NFC`, `NFD`, `NFKC` or `NFKD`. `id` is a block, or `"*"` for every block. It takes effect where it stands, so the `text` ops after it match the normalised text. Always a house rule; `house_rules[]` names it on the blocks it changed. |
 | `listed` | `id`, `now`, `note` | `was`, `words`, `was-none`, `now-none`, `why`, `group`, `shows`, `added`, `source`, `page` | Records a textual repair already performed upstream (e.g., in an OCR recipe) so it remains visible on the Corrections page and in `changes[]`. Makes no mutation during `text` application. `was-none` / `now-none` booleans italicize placeholder phrases (`*no text*`, etc.). |
 
 ### 4.2 Scripture Reference Ops
@@ -182,3 +187,19 @@ The reader-facing Markdown Corrections page organizes listed fixes into four can
 | `greek` | **Original Languages** | Greek/Hebrew/Syriac word repairs, accent/breathing fixes (non-house), transliteration notes |
 | `scripture` | **Scripture** | Corrected OSIS references, removed false-positive `not-scripture` tags, margin references added to untagged quotations |
 | `numbering` | **Numbering** | Standard chapter/section renumbering, joined or split chapters, approximate section placements |
+
+---
+
+## 7. The Older Shapes
+
+These ledgers were written before the standard shape was held to everywhere, and what reads them names a place their way. Their data stays as it is. The list is closed: a test refuses another. [`ledgers.json`](ledgers.json) gives each field's type; no other field is allowed.
+
+| Shape | Ledger | How it names a place | Operations |
+|---|---|---|---|
+| `work-blocks` | [`ccel-pd/corrections.jsonl`](../editions/ccel-pd/corrections.jsonl), [`restore-classics/corrections.jsonl`](../editions/restore-classics/corrections.jsonl) (empty) | the work (`work_id`) and its `block`, or a verse `marker` | `text`, `marker` |
+| `hymn-titles` | [`olney-1779.corrections.jsonl`](../../cc0/pipelines/hymns/corrections/olney-1779.corrections.jsonl) | the printing (`hymn`) and the field | `retitle` |
+| `verses` | [`peshitta-ot-mosul.corrections.jsonl`](../../cc0/scripture/syriac-peshitta/peshitta-ot-mosul.corrections.jsonl) | the verse (`osis`) in a `volume`, with its page in the scan | `text`, `listed` |
+| `table-rows` | [`jennings-1926.corrections.jsonl`](../../data/lexicon/syriac/jennings-1926.corrections.jsonl) | the table's file (`collection`) and the row's `id` | `set` |
+| `scan-words` | [`odes-solomon-harris-1911.corrections.jsonl`](../../data/ocr/december-2026/odes-solomon-harris-1911.corrections.jsonl) | the scan page, the words' number `n` on it, their OCR lines and box | `text`, `insert`, `delete` |
+
+The restoration tools (`restoration_ledger.py`) and release archives take the standard shape only.

@@ -1,5 +1,5 @@
 /// What must hold before anything is merged here: no secrets and no private names, no licence that isn't open, no archives or
-/// pictures, no file over 5 MiB, every JSON file readable, and every Python test passing. It says what scripts/check_open.py says.
+/// pictures, every correction ledger in its listed shape, no file over 5 MiB, every JSON file readable, and every Python test passing. It says what scripts/check_open.py says.
 ///   gate [--root DIR] [--skip-tests] [--jobs N]
 namespace gate
 
@@ -17,6 +17,18 @@ fn files(root: str, dir: str, mut out: Vec<Path>) needs { std.sys.Fs } fails { s
         else if e.name != ".git" { out.push(Path { rel, name: e.name.clone() }) }
     }
     for f in folders { files(root, f, mut out)? }
+}
+
+/// Every correction ledger, held to the shape the index lists it with.
+fn ledgers(root: str, all: Vec<Path>, mut errors: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if !std.sys.Fs.exists("$root/${gate.ledgers.INDEX}")? { errors.push("Missing ${gate.ledgers.INDEX}"); return }
+    let index = try { std.json.Value.parse_bytes(std.sys.Fs.read("$root/${gate.ledgers.INDEX}")?)? } catch { std.json.Bad { .. } => { return }, _ => ? }   // `contents` names it
+    let there = [f.rel.clone() for f in all if gate.ledgers.is(f.name)]
+    let sound = gate.ledgers.listed(index, there, mut errors)
+    for (rel, shape) in sound {
+        let why = gate.ledgers.check(std.text.from_utf8_lossy(std.sys.Fs.read("$root/$rel")?), release.item.last(rel), shape, index)
+        if !why.is_empty() { errors.push("$rel: $why") }
+    }
 }
 
 fn licence_file(root: str, mut errors: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
@@ -102,6 +114,7 @@ fn run(args: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Process, std.sys.Stdio 
     files(root, "", mut all)?
     licence_file(root, mut errors)?
     let json = contents(root, all, mut errors)?
+    ledgers(root, all, mut errors)?
     let ran: Vec<Suite> = if tests { suites(root, all, std.num.max(jobs, 1), mut errors)? } else { [] }
     let out = "[check_open] Scanned ${all.len()} files ($json JSON files).\n"
     for s in ran { out.push("  [${if s.passed { "PASS" } else { "FAIL" }}] ${s.dir}: ${s.summary}\n") }

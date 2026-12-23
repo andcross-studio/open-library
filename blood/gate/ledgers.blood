@@ -1,0 +1,97 @@
+/// Every correction ledger has the shape cc0/restoration/ledgers.json lists it with, in the words of cc0/restoration/ledger_shapes.py.
+namespace gate.ledgers
+
+pub const INDEX: str = "cc0/restoration/ledgers.json"
+
+/// The only ledgers that may have an older shape. A new ledger is standard.
+const CLOSED: [(str, str); 6] = [
+    ("cc0/editions/ccel-pd/corrections.jsonl", "work-blocks")
+    ("cc0/editions/restore-classics/corrections.jsonl", "work-blocks")
+    ("cc0/pipelines/hymns/corrections/olney-1779.corrections.jsonl", "hymn-titles")
+    ("cc0/scripture/syriac-peshitta/peshitta-ot-mosul.corrections.jsonl", "verses")
+    ("data/lexicon/syriac/jennings-1926.corrections.jsonl", "table-rows")
+    ("data/ocr/december-2026/odes-solomon-harris-1911.corrections.jsonl", "scan-words")
+]
+
+pub fn is(name: str) -> bool { name == "corrections.jsonl" || name.ends_with(".corrections.jsonl") }
+
+fn at(v: std.json.Value, key: str) -> std.json.Value { match v.get_view(key) { .Some(x) => x.to_owned(), .None => std.json.Value.Null } }
+fn keys_of(v: std.json.Value) -> Vec<str> { let .Object { keys, .. } = v else { return [] }; [keys.get(i).clone() for i in 0..keys.len()] }
+
+/// The ledgers to read and their shapes. What's wrong with the index itself goes to `errors`.
+pub fn listed(index: std.json.Value, there: Vec<str>, mut errors: Vec<str>) -> Vec<(str, str)> {
+    let ledgers = at(index, "ledgers")
+    let shapes = at(index, "shapes")
+    let files = there.clone()
+    files.sort()
+    for p in files { if ledgers.get_view(p).is_none() { errors.push("$INDEX: $p isn't listed; a new ledger is standard") } }
+    let out: Vec<(str, str)> = []
+    let names = keys_of(ledgers)
+    names.sort()
+    for p in names {
+        let shape = at(ledgers, p).as_str() ?? ""
+        let want = "standard"
+        for (path, older) in CLOSED { if path == p { want = older.clone() } }
+        if !there.contains(p) { errors.push("$INDEX: $p is listed and isn't there") }
+        else if shape != want { errors.push("$INDEX: $p is listed as $shape and must be $want") }
+        else if shape != "standard" && shapes.get_view(shape).is_none() { errors.push("$INDEX: no shape $shape") }
+        else { out.push((p.clone(), shape)) }
+    }
+    out
+}
+
+fn wholes(v: std.json.Value) -> bool {
+    if !v.is_array() { return false }
+    for i in 0..v.len() { if !(match v.at_view(i) { .Some(x) => release.value.whole(x), .None => false }) { return false } }
+    true
+}
+
+fn texts(v: std.json.Value) -> bool {
+    if !v.is_array() { return false }
+    for i in 0..v.len() { if !(match v.at_view(i) { .Some(x) => x.is_str(), .None => false }) { return false } }
+    true
+}
+
+fn fits(v: std.json.Value, kind: str) -> bool {
+    if kind == "text" { v.is_str() } else if kind == "words" { !(v.as_str() ?? "").is_empty() } else if kind == "whole" { release.value.whole(v) }
+    else if kind == "number" { v.is_number() } else if kind == "flag" { v.is_bool() } else if kind == "object" { v.is_object() }
+    else if kind == "texts" { texts(v) } else if kind == "wholes" { wholes(v) } else { kind == "box" && v.len() == 4 && wholes(v) }
+}
+
+/// What's wrong with one line of a ledger of this shape, or "".
+fn line(v: std.json.Value, ops: std.json.Value) -> str {
+    if !v.is_object() { return "operation must be a JSON object" }
+    let op = at(v, "op")
+    let fields = if op.as_str() is .Some(name) { at(ops, name) } else { std.json.Value.Null }
+    let q = release.value.shown(.Some(op))
+    if fields.is_null() { return "unknown op ${if v.get_view("op").is_none() { "None" } else { q }}" }
+    let required = at(fields, "required")
+    let optional = at(fields, "optional")
+    for k in keys_of(required) {
+        let .Some(x) = v.get_view(k) else { return "op $q: missing field ${release.value.quoted(k)}" }
+        let kind = at(required, k).as_str() ?? ""
+        if !fits(x, kind) { return "op $q: field ${release.value.quoted(k)} must be $kind" }
+    }
+    for k in keys_of(v) {
+        if k == "op" || required.get_view(k).is_some() { continue }
+        let .Some(kind) = at(optional, k).as_str() else { return "op $q: unknown field ${release.value.quoted(k)}" }
+        if !fits(at(v, k), kind) { return "op $q: field ${release.value.quoted(k)} must be $kind" }
+    }
+    ""
+}
+
+/// The first thing wrong with a ledger, or "".
+pub fn check(text: str, name: str, shape: str, index: std.json.Value) -> str {
+    if shape == "standard" { return try { let _ = release.ledger.check_all(text, name)?; "" } catch { release.ledger.Bad { why } => why } }
+    let ops = at(at(at(index, "shapes"), shape), "ops")
+    let n: u64 = 0
+    for raw in text.split("\n") {
+        n += 1
+        let bare = raw.trim()
+        if bare.is_empty() || bare.starts_with("#") { continue }
+        let v = try { std.json.Value.parse(raw)? } catch { std.json.Bad { .. } => { return "$name:$n: invalid JSON" } }
+        let why = line(v, ops)
+        if !why.is_empty() { return "$name:$n: $why" }
+    }
+    ""
+}

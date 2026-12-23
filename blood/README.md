@@ -4,7 +4,7 @@
 |---|---|
 | `library/` | reads the index, release archives and points files; it is handed bytes and opens nothing |
 | `openlib/` | the `./openlib` command: files, downloads (through `curl`) and messages |
-| `gate/` | what must hold before a merge: licences, secrets, sizes, JSON, and every Python test |
+| `gate/` | what must hold before a merge: licences, secrets, sizes, JSON, each correction ledger's shape, and every Python test |
 | `release/` | packs data into release archives, one kind of licence in each, and checks a packed release |
 | `licences/` | the open licences data may carry here, and what may go into what |
 | `tool` | builds one of these when its sources change, then runs it |
@@ -23,7 +23,8 @@ blood/tool gate                   # everything, the tests four suites at a time
 blood/tool gate --skip-tests      # only the files
 ```
 
-It reports what `scripts/check_open.py` reports, which stays beside it until 30 December 2026 as the way back. A change to one goes in both
+It reports what `scripts/check_open.py` reports, and holds each correction ledger to its shape in `cc0/restoration/ledgers.json` itself, where the
+Python does that in a test. `check_open.py` which stays beside it until 30 December 2026 as the way back. A change to one goes in both
 until then. It differs in four ways: a private name is found even with an accented letter against it, but not with the old
 letter ſ for its s; `NaN` in a JSON file is refused; and a broken JSON file is named with the byte it breaks at.
 
