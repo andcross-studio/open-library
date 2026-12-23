@@ -1,17 +1,5 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: CC0-1.0
 # Finds, fetches, checks and reads what this library publishes. The program is blood/openlib, in Blood (https://blood-lang.org).
-# The first run fetches the pinned compiler (blood/toolchain.tsv) and builds it, which needs Clang 16+; later runs start at once.
-set -euo pipefail
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-sha() { if command -v sha256sum >/dev/null; then sha256sum; else shasum -a 256; fi; }
-sources() { find . -name .blood -prune -o \( -name '*.blood' -o -name toolchain.tsv -o -name package.lock \) -type f -print | LC_ALL=C sort; }
-key="$(cd "$here/blood" && sources | while IFS= read -r f; do echo "$f"; cat "$f"; done | sha | cut -c1-24)"
-bin="$here/build/bin/openlib-$key"
-if [[ ! -x "$bin" ]]; then
-  mkdir -p "$here/build/bin"
-  echo "openlib: building it, once" >&2
-  (cd "$here/blood" && ./blood build openlib.main -o "$bin.$$") >&2 || { rm -f "$bin.$$"; echo "openlib: it didn't build" >&2; exit 70; }
-  mv "$bin.$$" "$bin"
-fi
-OPENLIB_ROOT="${OPENLIB_ROOT:-$here}" exec "$bin" "$@"
+OPENLIB_ROOT="${OPENLIB_ROOT:-$here}" exec "$here/blood/tool" openlib "$@"

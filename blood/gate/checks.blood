@@ -1,0 +1,128 @@
+/// The checks, each over one file's bytes. They open nothing.
+namespace gate.checks
+
+pub struct Rules { leaks: Vec<Leak>, licence: regex.Matcher, site: regex.Matcher }
+pub struct Leak { label: str, rx: regex.Matcher }
+
+pub fn Rules.new() -> Rules fails { regex.Refused } {
+    // By bytes: a word's edge is judged by ASCII letters alone, so an accent or a Greek letter beside a name never hides it.
+    let bytes = regex.CompileOptions { unicode: false }
+    let letters = regex.CompileOptions { ucp: true }
+    let leaks: Vec<Leak> = []
+    for r in gate.rules.leaks() { leaks.push(Leak { label: r.label.clone(), rx: regex.Matcher.compile(r.pattern, bytes)? }) }
+    Rules { leaks, licence: regex.Matcher.compile(gate.rules.BANNED_LICENCE, letters)?, site: regex.Matcher.compile(gate.rules.BANNED_SITE, letters)? }
+}
+
+/// 5242881 as 5,242,881.
+pub fn commas(n: u64) -> str {
+    let d = std.text.show(n)
+    let out = ""
+    for i in 0..d.len() {
+        if i > 0 && (d.len() - i) % 3 == 0 { out.push(",") }
+        out.push(d[i..i + 1])
+    }
+    out
+}
+
+/// The text as Python shows it in a message: in quotes, on one line.
+pub fn quoted(s: str) -> str {
+    let q: str = if s.contains("'") && !s.contains("\"") { "\"" } else { "'" }
+    let t = s.replace("\\", "\\\\").replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t")
+    if q == "'" { t = t.replace("'", "\\'") }
+    "$q$t$q"
+}
+
+/// The ending of a file's name, in small letters: `.gz` of a.tar.gz. A name such as .gitignore, or one ending in a dot, has none.
+pub fn ending(name: str) -> str {
+    let i = name.len()
+    while i > 0 && name.byte(i - 1) != '.' { i -= 1 }
+    if i < 2 || i == name.len() { return "" }
+    let end = name[i - 1..].clone()
+    std.text.ascii_lower_str(end)
+}
+
+const MAX: u64 = 5_242_880
+
+pub fn size_and_kind(rel: str, name: str, d: [u8], mut errors: Vec<str>) {
+    if d.len > MAX { errors.push("File exceeds 5 MiB limit (${commas(d.len)} bytes): $rel") }
+    let e = ending(name)
+    for b in gate.rules.BANNED_ENDINGS { if b == e { errors.push("Banned binary/archive extension ($e): $rel"); return } }
+    let to = std.num.min(d.len, 65_536)
+    if std.bytes.find_byte(d, 0, to, '\0') < to { errors.push("Binary content (NUL bytes) detected: $rel") }
+}
+
+/// Where each line after the first begins. A line ends wherever Python's splitlines ends one, so line numbers agree with it.
+fn line_starts(d: [u8]) -> Vec<u64> {
+    let out: Vec<u64> = []
+    let i: u64 = 0
+    while i < d.len {
+        let b = d[i]
+        let w: u64 = if b == '\r' && i + 1 < d.len && d[i + 1] == '\n' { 2 }
+            else if (b >= 0x0A && b <= 0x0D) || (b >= 0x1C && b <= 0x1E) { 1 }
+            else if b == 0xC2 && i + 1 < d.len && d[i + 1] == 0x85 { 2 }
+            else if b == 0xE2 && i + 2 < d.len && d[i + 1] == 0x80 && (d[i + 2] == 0xA8 || d[i + 2] == 0xA9) { 3 }
+            else { 0 }
+        if w > 0 { i += w; out.push(i) } else { i += 1 }
+    }
+    out
+}
+
+struct Hit { line: u64, rule: u64, at: u64, to: u64 }
+
+/// One finding for each rule on each line: its first.
+pub fn leaks(r: Rules, rel: str, d: [u8], mut errors: Vec<str>) {
+    try { std.bytes.validate_utf8(d)? } catch { std.Malformed { .. } => { errors.push("Non-UTF-8 file detected: $rel"); return } }
+    let hits: Vec<Hit> = []
+    let starts: Vec<u64> = []
+    for k in 0..r.leaks.len() {
+        let from: u64 = 0
+        while r.leaks[k].rx.find_bytes_at(d, from) is .Some(m) {
+            if hits.is_empty() { starts = line_starts(d) }
+            let line: u64 = 1
+            for s in starts { if s <= m.lo { line += 1 } else { break } }
+            let seen = hits.find_index({ h => h.line == line && h.rule == k }).is_some()
+            if !seen { hits.push(Hit { line, rule: k, at: m.lo, to: m.hi }) }
+            from = m.hi
+        }
+    }
+    hits.sort_by({ (a: Hit, b: Hit) -> std.Ordering => if a.line != b.line { a.line.cmp(b.line) } else { a.rule.cmp(b.rule) } })
+    for h in hits { errors.push("Leak check (${r.leaks[h.rule].label}) matched ${quoted(std.text.from_utf8_lossy(d[h.at..h.to]))} at $rel:${h.line}") }
+}
+
+fn has(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
+
+/// Every licence and address in a JSON file, however deep.
+pub fn walk(r: Rules, v: std.json.Value, path: str, rel: str, mut errors: Vec<str>) {
+    match v {
+        .Object { keys, values } => {
+            for i in 0..keys.len() {
+                let sub: str = if path.is_empty() { keys.get(i).clone() } else { "$path.${keys.get(i)}" }
+                let key = std.text.ascii_lower_str(keys.get(i))
+                let text = values.get(i).as_str()
+                if has(gate.rules.LICENCE_KEYS, key) && text is .Some(t) {
+                    if regex.is_match(r.licence, t) { errors.push("Prohibited NC/ND/OpenRAIL license ${quoted(t)} at $rel:$sub") }
+                } else if has(gate.rules.SITE_KEYS, key) && text is .Some(t) {
+                    if regex.is_match(r.site, t) { errors.push("Prohibited source domain ${quoted(t)} at $rel:$sub") }
+                } else { walk(r, values.get(i), sub, rel, mut errors) }
+            }
+        }
+        .List { items } => { for i in 0..items.len() { walk(r, items.get(i), "$path[$i]", rel, mut errors) } }
+        .Null | .Bool { .. } | .Number { .. } | .Str { .. } => {}
+    }
+}
+
+fn year(w: std.json.Value, key: str) -> Option<i64> { match w.get_view(key) { .Some(x) => x.as_i64(), .None => .None } }
+
+/// The scans in the OCR list must be public domain in the United States and in Europe.
+pub fn scans(m: std.json.Value, mut errors: Vec<str>) {
+    let .Some(works) = m.get_view("works") else { return }
+    for i in 0..works.len() {
+        let .Some(w) = works.at_view(i) else { continue }
+        let id: str = match w.get_view("id") { .Some(x) => x.as_str() ?? "<unknown>", .None => "<unknown>" }
+        let published: Option<i64> = match year(w, "published") { .Some(0) | .None => year(w, "publication_year"), .Some(y) => .Some(y) }
+        if published is .Some(y) { if y > 1930 { errors.push("cloud-ocr work $id published $y > 1930") } }
+        for f in ["author_death", "editor_death", "translator_death"] {
+            if year(w, f) is .Some(y) { if y > 1955 { errors.push("cloud-ocr work $id $f $y > 1955") } }
+        }
+    }
+}

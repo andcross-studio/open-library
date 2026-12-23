@@ -1,0 +1,62 @@
+namespace gate
+
+fn found(text: str) -> Vec<str> fails { regex.Refused } {
+    let out: Vec<str> = []
+    gate.checks.leaks(gate.checks.Rules.new()?, "f", text, mut out)
+    out
+}
+
+test "each kind of leak is found once a line, with its line" {
+    let host = gate.rules.halves("a7", "-b")
+    assert found("fine\n")?.is_empty()
+    assert found("x\n$host $host\n")? == ["Leak check (internal host name) matched '$host' at f:2"]
+    assert found("/home/$host")? == ["Leak check (internal home path) matched '/home/$host' at f:1", "Leak check (internal host name) matched '$host' at f:1"]
+    assert found("${host}x")?.is_empty()
+    assert found("${gate.rules.halves("NI", "V")}, 1984")?.len() == 1
+    for by in ["é", "\u{301}", "λ"] { assert found("$by$host$by")?.len() == 1 }
+    assert found("xgh${"p"}_${"A".repeat(24)}")?.is_empty()
+    assert found("gh${"p"}_${"A".repeat(24)}")?.len() == 1
+}
+
+test "lines are counted as Python counts them" {
+    let host = gate.rules.halves("a7", "-a")
+    for (brk, line) in [("\n", 2u64), ("\r\n", 2), ("\r", 2), ("\u{85}", 2), ("\u{2028}", 2), ("\t", 1)] {
+        assert found("é$brk$host")? == ["Leak check (internal host name) matched '$host' at f:$line"]
+    }
+}
+
+test "a file's ending" {
+    assert gate.checks.ending("a.tar.GZ") == ".gz"
+    assert gate.checks.ending(".gitignore") == "" && gate.checks.ending("a.") == "" && gate.checks.ending("LICENSE") == ""
+}
+
+test "size, archives and bytes that aren't text" {
+    let out: Vec<str> = []
+    gate.checks.size_and_kind("d/a.png", "a.png", "x", mut out)
+    gate.checks.size_and_kind("b", "b", "x\0", mut out)
+    gate.checks.size_and_kind("c", "c", std.bytes.Bytes.zeroed(5_242_881).view_of(), mut out)
+    assert out == [
+        "Banned binary/archive extension (.png): d/a.png"
+        "Binary content (NUL bytes) detected: b"
+        "File exceeds 5 MiB limit (5,242,881 bytes): c"
+        "Binary content (NUL bytes) detected: c"
+    ]
+}
+
+test "licences and addresses, however deep" {
+    let v = std.json.Value.parse("{\"a\":[{\"License\":\"CC BY-NC 4.0\"},{\"license\":{\"license_id\":\"by-nd\"}}],\"url\":\"https://sedra.bethmardutho.org/x\",\"note\":\"CC BY-NC\",\"license\":\"CC BY-SA 4.0\"}")?
+    let out: Vec<str> = []
+    gate.checks.walk(gate.checks.Rules.new()?, v, "", "m.json", mut out)
+    assert out == [
+        "Prohibited NC/ND/OpenRAIL license 'CC BY-NC 4.0' at m.json:a[0].License"
+        "Prohibited NC/ND/OpenRAIL license 'by-nd' at m.json:a[1].license.license_id"
+        "Prohibited source domain 'https://sedra.bethmardutho.org/x' at m.json:url"
+    ]
+}
+
+test "scans must be out of copyright on both sides of the Atlantic" {
+    let v = std.json.Value.parse("{\"works\":[{\"id\":\"a\",\"published\":1931},{\"id\":\"b\",\"published\":1900,\"author_death\":1956},{\"id\":\"c\",\"published\":1930,\"author_death\":1955}]}")?
+    let out: Vec<str> = []
+    gate.checks.scans(v, mut out)
+    assert out == ["cloud-ocr work a published 1931 > 1930", "cloud-ocr work b author_death 1956 > 1955"]
+}

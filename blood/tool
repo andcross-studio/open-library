@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: CC0-1.0
+# Runs one of the programs in this folder, building it when its sources changed: blood/tool <package> [arguments]
+# The first build fetches the pinned compiler (toolchain.tsv) and needs Clang 16+. Programs are kept in the cache under a hash of every
+# source, so a fresh copy of the repository doesn't build again. Exits 70 when a program doesn't build, 69 where there is no compiler.
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+name="${1:?usage: blood/tool <package> [arguments]}"; shift
+sha() { if command -v sha256sum >/dev/null; then sha256sum; else shasum -a 256; fi; }
+sources() { find . -name .blood -prune -o \( -name '*.blood' -o -name toolchain.tsv -o -name package.lock \) -type f -print | LC_ALL=C sort; }
+key="$(cd "$here" && sources | while IFS= read -r f; do echo "$f"; cat "$f"; done | sha | cut -c1-24)"
+bin="${ANDCROSS_BLOOD_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/andcross-blood}/bin/open-library-$name-$(uname -sm | tr ' ' '-')-$key"
+if [[ ! -x "$bin" ]]; then
+  "$here/blood" --toolchain-path >/dev/null || exit $?
+  mkdir -p "$(dirname "$bin")"
+  echo "$name: building it, once" >&2
+  if ! (cd "$here" && ./blood build "$name.main" -o "$bin.$$") >&2; then rm -f "$bin.$$"; echo "$name: it didn't build" >&2; exit 70; fi
+  mv "$bin.$$" "$bin"   # a rename: a run beside this one sees all of it or none
+fi
+exec "$bin" "$@"
