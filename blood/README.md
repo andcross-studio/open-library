@@ -33,6 +33,7 @@ Releases:
 blood/tool release export --tag TAG --spec FILE --out DIR
 blood/tool release check --spec FILE     # the entries that can't be packed, by their place in the file, and why
 blood/tool release verify DIR
+blood/tool release raw-ocr …              # page files from the OCR workers, as pipelines/cloud-ocr/build_raw_ocr_release.py packs them
 ```
 
 It takes the specs `scripts/export_open_release.py` takes, which stays beside it until 30 December 2026 in the same way. The archives hold the same
