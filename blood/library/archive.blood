@@ -1,0 +1,115 @@
+/// One resource out of a release archive: a gzipped tar with MANIFEST.json, NOTICE.txt and files/<folder>/….
+/// Nothing is handed over until every checksum has been compared.
+namespace library.archive
+
+pub struct Bad { pub why: str }
+
+pub struct File { pub name: str, pub bytes: Vec<u8> }
+
+@derive(std.Json)
+struct Item {
+    id: str
+    license: str
+    attribution: str
+    archive_path: str
+    sha256: str
+    note_archive_path: Option<str>
+    note_sha256: Option<str>
+}
+
+@derive(std.Json)
+struct Manifest { items: Vec<Item> }
+
+pub struct Taken { pub license: str, pub attribution: str, pub files: Vec<File> }
+
+/// The checksum a SHA256SUMS.txt gives for a file.
+pub fn listed(sums: str, name: str) -> Option<str> {
+    for line in sums.split("\n") {
+        if line.len() > 66 && line[64..66] == "  " && line[66..] == name { return .Some(line[0..64].clone()) }
+    }
+    .None
+}
+
+pub fn sha256(bytes: [u8]) -> str { std.enc.hex_32(std.crypto.sha256(bytes)) }
+
+/// Reads an archive a piece at a time and keeps what belongs to one folder.
+pub struct Reader {
+    priv sum: std.crypto.Sha256
+    priv gz: std.compress.gzip.Decoder
+    priv tar: tar.Reader
+    priv want: str
+    priv keeping: bool
+    priv kept: Vec<File>
+}
+
+pub fn Reader.new(folder: str) -> Reader {
+    Reader {
+        sum: std.crypto.Sha256.new()
+        gz: std.compress.gzip.Decoder.with_options(std.compress.gzip.Options { max_out: std.u64.MAX })
+        tar: tar.Reader.new()
+        want: "files/$folder/"
+        keeping: false
+        kept: []
+    }
+}
+
+pub fn Reader.push(mut r: Reader, piece: [u8]) fails { Bad } {
+    r.sum.update(piece)
+    let out: Vec<u8> = []
+    try { r.gz.push_bounded(piece, std.u64.MAX, mut out)? } catch { _ => { fail Bad { why: "the archive isn't whole gzip data" } } }
+    r.tar.push(out)
+    drain(mut r)?
+}
+
+priv fn drain(mut r: Reader) fails { Bad } {
+    loop {
+        let step = try { r.tar.next()? } catch { _ => { fail Bad { why: "the archive isn't a whole tar file" } } }
+        match step {
+            .Entry { header } => {
+                r.keeping = header.path == "MANIFEST.json" || header.path.starts_with(r.want)
+                if r.keeping { r.kept.push(File { name: header.path.clone(), bytes: [] }) }
+            }
+            .Data { at, len } => {
+                if r.keeping {
+                    let last = r.kept.len() - 1
+                    r.kept[last].bytes.push_bytes(r.tar.buffer()[at..at + len])
+                }
+            }
+            .EntryEnd => { r.keeping = false }
+            .NeedMore | .End => { break }
+        }
+    }
+}
+
+/// Ends the reading. `sha256` is what the archive's own checksum must be.
+pub fn Reader.finish(move r: Reader, folder: str, sha256: str) -> Taken fails { Bad } {
+    let got = std.enc.hex_32(r.sum.finish())
+    if got != sha256 { fail Bad { why: "the archive's sha256 is $got, but SHA256SUMS.txt says $sha256" } }
+    let out: Vec<u8> = []
+    try { r.gz.finish(mut out)? } catch { _ => { fail Bad { why: "the archive is cut short" } } }
+    r.tar.push(out)
+    r.tar.finish()
+    drain(mut r)?
+    take(r.kept, folder)?
+}
+
+priv fn take(kept: Vec<File>, folder: str) -> Taken fails { Bad } {
+    let .Some(m) = kept.find_index({ f => f.name == "MANIFEST.json" }) else { fail Bad { why: "the archive has no MANIFEST.json" } }
+    let manifest = try { std.json.decode_bytes<Manifest>(kept[m].bytes)? } catch { std.json.Bad { .. } => { fail Bad { why: "the archive's MANIFEST.json can't be read" } } }
+    let .Some(i) = manifest.items.find_index({ x => x.id == folder }) else { fail Bad { why: "$folder isn't in this archive" } }
+    let item = manifest.items[i]
+    let files: Vec<File> = [checked(kept, folder, item.archive_path, item.sha256)?]
+    if item.note_archive_path is .Some(note) { files.push(checked(kept, folder, note, item.note_sha256 ?? "")?) }
+    Taken { license: item.license.clone(), attribution: item.attribution.clone(), files }
+}
+
+/// The file, under its bare name: a name that would lead out of the folder it's written to is refused.
+priv fn checked(kept: Vec<File>, folder: str, path: str, sum: str) -> File fails { Bad } {
+    let .Some(i) = kept.find_index({ f => f.name == path }) else { fail Bad { why: "$path is in the manifest but not in the archive" } }
+    if sha256(kept[i].bytes) != sum { fail Bad { why: "$path doesn't match the sha256 in the manifest" } }
+    let front = "files/$folder/"
+    if !path.starts_with(front) { fail Bad { why: "$path is outside $front" } }
+    let name = path[front.len()..].clone()
+    if name.is_empty() || name.contains("/") || name.contains("\\") || name.starts_with(".") { fail Bad { why: "$path isn't a plain file name" } }
+    File { name, bytes: kept[i].bytes.clone() }
+}

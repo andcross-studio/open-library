@@ -1,0 +1,18 @@
+namespace openlib
+
+fn line(id: str, payload: str) -> str { "$id\t${library.archive.sha256(payload)}\t${library.archive.sha256("")}\t$payload\t{}\n" }
+
+test "only a whole copy of the published version counts as kept" {
+    provide { std.sys.MemFs } {
+        std.sys.Fs.make_dir_all("d")?
+        let old = std.compress.gzip.compress(line("a", "{\"n\":1}"))
+        let new = std.compress.gzip.compress("${line("a", "{\"n\":2}")}${line("b", "{}")}")
+        std.sys.Fs.write("d/x@v1.points.tsv.gz", old)?
+        std.sys.Fs.write("d/x@v2.points.tsv.gz", new)?
+        let hash = check("d/x@v2.points.tsv.gz")?
+        assert kept("d", hash)? == .Some("d/x@v2.points.tsv.gz")
+        std.sys.Fs.write("d/x@v2.points.tsv.gz", new.slice(0, new.len() - 9))?
+        assert kept("d", hash)? is .None
+        assert kept("none", hash)? is .None
+    }
+}

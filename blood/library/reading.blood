@@ -1,0 +1,63 @@
+/// The words of a work, in reading order. The lines are kept in order of id; each part of a work says its place, and each passage its place in the part.
+namespace library.reading
+
+pub struct Passage { part: str, seq: u64, pub place: str, pub words: str }
+
+pub struct Work { parts: Map<str, u64>, passages: Vec<Passage> }
+
+pub fn Work.new() -> Work { Work { parts: Map.new(), passages: [] } }
+
+priv fn text(v: std.json.Value, key: str) -> str {
+    match v.get_view(key) { .Some(x) => x.as_str() ?? "", .None => "" }
+}
+
+priv fn number(v: std.json.Value, key: str) -> u64 {
+    match v.get_view(key) { .Some(x) => x.as_u64() ?? 0, .None => 0 }
+}
+
+/// A dictionary article's words: body.p holds paragraphs of [depth, label, [[words, style?], …]].
+priv fn article(v: std.json.Value) -> str {
+    let out = text(v, "headword")
+    let .Some(body) = v.get_view("body") else { return out }
+    let .Some(ps) = body.get_view("p") else { return out }
+    for i in 0..ps.len() {
+        let .Some(p) = ps.at_view(i) else { continue }
+        out.push("\n  ")
+        if p.at_view(1) is .Some(label) { if label.as_str() is .Some(l) { out.push(l); out.push(" ") } }
+        let .Some(runs) = p.at_view(2) else { continue }
+        for k in 0..runs.len() {
+            let .Some(run) = runs.at_view(k) else { continue }
+            if run.at_view(0) is .Some(w) { out.push(w.as_str() ?? "") }
+        }
+    }
+    out
+}
+
+pub fn Work.add(mut w: Work, payload: [u8]) fails { std.json.Bad } {
+    let v = std.json.Value.parse_bytes(payload)?
+    let record = text(v, "record")
+    if record == "text" {
+        w.parts.insert(text(v, "key"), number(v, "ord"))
+    } else if record == "passage" {
+        w.passages.push(Passage { part: text(v, "text"), seq: number(v, "seq"), place: text(v, "ref"), words: text(v, "content") })
+    } else if record == "article" {
+        w.passages.push(Passage { part: "", seq: number(v, "ord"), place: text(v, "headword"), words: article(v) })
+    } else if record == "block" {
+        w.passages.push(Passage { part: "", seq: number(v, "seq"), place: text(v, "id"), words: text(v, "text") })
+    } else if record == "" && text(v, "kind") == "passage" {
+        w.passages.push(Passage { part: "", seq: number(v, "seq"), place: text(v, "ref"), words: text(v, "text") })
+    }
+}
+
+/// Whether `place` is `asked` or lies in it: John.3.16 lies in John.3 and in John.
+pub fn within(place: str, asked: str) -> bool { asked.is_empty() || place == asked || place.starts_with("$asked.") }
+
+pub fn Work.read(mut w: Work, asked: str) -> Vec<Passage> {
+    let order = [w.parts.lookup(p.part) ?? 0 for p in w.passages]
+    let at: Vec<u64> = [i for i in 0..w.passages.len() if within(w.passages[i].place, asked) && !w.passages[i].words.is_empty()]
+    at.sort_by({ (a: u64, b: u64) -> std.Ordering =>
+        let first = order[a].cmp(order[b])
+        if first != .Equal { first } else { w.passages[a].seq.cmp(w.passages[b].seq) }
+    })
+    [w.passages[i].clone() for i in at]
+}

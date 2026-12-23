@@ -1,0 +1,65 @@
+/// The index of what is published: data/live/index, one line of JSON for each resource.
+namespace library.index
+
+@derive(std.Json)
+pub struct Row {
+    pub id: str
+    pub version: u64
+    pub content_hash: str
+    pub license: str
+    pub archive: str
+    pub tag: str
+}
+
+/// What is wrong, and on which line, counted from 1.
+pub struct Bad { pub line: u64, pub why: str }
+
+pub fn parse(text: str) -> Vec<Row> fails { Bad } {
+    let rows: Vec<Row> = []
+    let n: u64 = 0
+    for line in text.split("\n") {
+        n += 1
+        if line.trim().is_empty() { continue }
+        let row = try { std.json.decode<Row>(line)? } catch { std.json.Bad { .. } => { fail Bad { line: n, why: "not a line of the index" } } }
+        rows.push(move row)
+    }
+    rows
+}
+
+/// The rows whose id has every one of these words in it, whatever their case.
+pub fn having(rows: Vec<Row>, words: Vec<str>) -> Vec<u64> {
+    let low = [std.text.ascii_lower_str(w) for w in words]
+    let found: Vec<u64> = []
+    for i in 0..rows.len() {
+        let id = std.text.ascii_lower_str(rows[i].id)
+        let all = true
+        for w in low { if !id.contains(w) { all = false } }
+        if all { found.push(i) }
+    }
+    found
+}
+
+fn plain(b: u8) -> bool { (b >= 'a' && b <= 'z') || (b >= '0' && b <= '9') || b == '.' || b == '_' || b == '-' }
+
+/// The resource's folder inside its archive: `bible:kjv` is in `files/bible.kjv/`.
+pub fn folder(id: str) -> str {
+    let out = std.bytes.Bytes.new()
+    let gap = false
+    let low = std.text.ascii_lower_str(id)
+    for i in 0..low.len() {
+        let b = low.byte(i)
+        if plain(b) || b == ':' {
+            out.push_byte(if b == ':' { '.' } else { b })
+            gap = false
+        } else if !gap {
+            out.push_byte('-')
+            gap = true
+        }
+    }
+    let v = out.view_of()
+    let a: u64 = 0
+    let z = v.len
+    while a < z && v[a] == '-' { a += 1 }
+    while z > a && v[z - 1] == '-' { z -= 1 }
+    std.text.from_utf8_lossy(v[a..z])
+}

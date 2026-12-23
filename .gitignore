@@ -3,6 +3,9 @@
 dist/
 build/
 
+# Blood's own store
+.blood/
+
 # Binary & large archive artifacts
 *.sqlite
 *.sqlite3

@@ -1,0 +1,1 @@
+Package { name: "openlib", entry: "openlib.main", caps: [.Fs, .Env, .Stdio, .Process], deps: [Dep { name: "library", source: .Path { path: "../library" } }] }

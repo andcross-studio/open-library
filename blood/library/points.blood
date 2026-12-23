@@ -1,0 +1,95 @@
+/// `andcross-points-tsv/1`: gzipped lines of five fields, id, h, hv, payload and vectors, in order of id.
+///   h             sha256 of the payload's bytes
+///   hv            sha256 over each vector, by name: the name, a zero byte, the vector's bytes. Of nothing when there is none
+///   content_hash  sha256 over `id\th\thv\n` of every line. The index holds it, so a file is proved against the index alone
+namespace library.points
+
+pub struct Bad { pub line: u64, pub why: str }
+
+/// Cuts a gzipped file into lines, a piece at a time.
+pub struct Lines { priv gz: std.compress.gzip.Decoder, priv text: Vec<u8>, priv from: u64 }
+
+pub fn Lines.new() -> Lines { Lines { gz: std.compress.gzip.Decoder.with_options(std.compress.gzip.Options { max_out: std.u64.MAX }), text: [], from: 0 } }
+
+pub fn Lines.push(mut l: Lines, piece: [u8]) fails { std.compress.gzip.Error } {
+    if l.from > 0 {
+        let rest = l.text.view_of()[l.from..].to_vec()
+        l.text = move rest
+        l.from = 0
+    }
+    let _ = l.gz.push_bounded(piece, std.u64.MAX, mut l.text)?
+}
+
+/// Whether the file ended where it should, with no line cut short.
+pub fn Lines.finish(mut l: Lines) -> bool fails { std.compress.gzip.Error } {
+    l.gz.finish(mut l.text)?
+    l.gz.is_finished()
+}
+
+pub fn Lines.whole(l: Lines) -> bool { l.from == l.text.len() }
+
+/// The next line without its ending; .None when more must be pushed first.
+pub fn Lines.next(mut l: Lines) -> Option<(u64, u64)> {
+    let end = std.bytes.find_byte(l.text, l.from, l.text.len(), '\n')
+    if end == l.text.len() { return .None }
+    let start = l.from
+    l.from = end + 1
+    .Some((start, end))
+}
+
+pub fn Lines.at(l: Lines, place: (u64, u64)) -> [u8] { l.text.view_of()[place.0..place.1] }
+
+pub struct Fields { pub id: [u8], pub h: [u8], pub hv: [u8], pub payload: [u8], pub vectors: [u8], pub head: [u8] }
+
+pub fn fields(line: [u8]) -> Option<Fields> {
+    let tabs: [u64; 4] = [0, 0, 0, 0]
+    let from: u64 = 0
+    for i in 0..4u64 {
+        let t = std.bytes.find_byte(line, from, line.len, '\t')
+        if t == line.len { return .None }
+        tabs[i] = t
+        from = t + 1
+    }
+    if std.bytes.find_byte(line, from, line.len, '\t') != line.len { return .None }
+    .Some(Fields {
+        id: line[0..tabs[0]]
+        h: line[tabs[0] + 1..tabs[1]]
+        hv: line[tabs[1] + 1..tabs[2]]
+        payload: line[tabs[2] + 1..tabs[3]]
+        vectors: line[tabs[3] + 1..line.len]
+        head: line[0..tabs[2]]
+    })
+}
+
+priv fn vectors_hash(json: [u8]) -> Option<str> {
+    let h = std.crypto.Sha256.new()
+    try {
+        let c = std.json.Cursor.new(json)
+        while c.next_field()? is .Some(f) {
+            h.update(f.key_raw)
+            h.update(b"\0")
+            h.update(std.enc.base64_decode_vec(f.value.as_str_raw()?, .Standard)?)
+        }
+    } catch { std.json.Bad { .. } => { return .None }, std.Malformed { .. } => { return .None } }
+    .Some(std.enc.hex_32(h.finish()))
+}
+
+/// Checks every line, and works out the content hash.
+pub struct Check { priv sum: std.crypto.Sha256, priv last: Vec<u8>, pub lines: u64 }
+
+pub fn Check.new() -> Check { Check { sum: std.crypto.Sha256.new(), last: [], lines: 0 } }
+
+pub fn Check.line(mut c: Check, line: [u8]) fails { Bad } {
+    c.lines += 1
+    let .Some(f) = fields(line) else { fail Bad { line: c.lines, why: "it doesn't have five fields" } }
+    if !std.bytes.eq(std.enc.hex_32(std.crypto.sha256(f.payload)), f.h) { fail Bad { line: c.lines, why: "the payload doesn't match its sha256" } }
+    let .Some(hv) = vectors_hash(f.vectors) else { fail Bad { line: c.lines, why: "the vectors can't be read" } }
+    if !std.bytes.eq(hv, f.hv) { fail Bad { line: c.lines, why: "the vectors don't match their sha256" } }
+    if std.bytes.cmp(c.last, f.head) == .Greater { fail Bad { line: c.lines, why: "it's out of order" } }
+    c.last.clear()
+    c.last.push_bytes(f.head)
+    c.sum.update(f.head)
+    c.sum.update(b"\n")
+}
+
+pub fn Check.content_hash(mut c: Check) -> str { std.enc.hex_32(c.sum.finish()) }
