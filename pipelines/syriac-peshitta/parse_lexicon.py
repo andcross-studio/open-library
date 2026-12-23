@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Parse checkpointed bilingual OCR JSON pages from Jennings (1926) and Payne Smith (1903)
-into clean, deduplicated, NFC-normalized structured Syriac->English lexicon TSV files
-under `data/lexicon/syriac/`.
+into clean, deduplicated, NFC-normalized structured Syriac->English lexicon TSV files.
+
+The published tables are in `data/lexicon/syriac/`. This writes to `build/lexicon/` unless told otherwise, and applies a table's
+correction ledger (`<table>.corrections.jsonl` beside the published one) before writing, so a rebuild never loses a correction.
 
 Pure Python 3.9+ stdlib. Zero SEDRA / ETCBC / CAL / NC / ND data.
 
@@ -586,7 +588,7 @@ def parse_source_pages(
         else:
             full_def_out = full_def
 
-        seen_ck_in_entry: Set[str] = set()
+        seen_ck_in_entry: List[str] = []   # in order: a set gave another "first" headword, and another table, on every run
         for hw_i, raw_hw in enumerate(ent["headwords"]):
             repaired = repair_headword(
                 raw_hw,
@@ -612,13 +614,13 @@ def parse_source_pages(
                 if not _is_allowed_headword_start(ck_compact, allowed_letters, is_payne_smith=is_ps):
                     continue
                 if seen_ck_in_entry:
-                    prim_ck = next(iter(seen_ck_in_entry)).replace(" ", "")
+                    prim_ck = seen_ck_in_entry[0].replace(" ", "")
                     shared = sum(1 for ch in set(ck_compact) if ch in prim_ck)
                     if shared < 2:
                         continue
             if ck in seen_ck_in_entry:
                 continue
-            seen_ck_in_entry.add(ck)
+            seen_ck_in_entry.append(ck)
 
             expanded.append(
                 {
@@ -678,6 +680,28 @@ def parse_source_pages(
             }
         )
     return final_rows
+
+
+def apply_ledger(rows: List[Dict[str, str]], ledger: Path) -> int:
+    """Apply a ledger of `set` operations: fields of the row with this id. A row that isn't there, or that no longer reads as the
+    ledger's `before`, stops the build: the ledger was made for another parse. Returns how many were applied."""
+    if not ledger.is_file():
+        return 0
+    by_id = {r["id"]: r for r in rows}
+    done = 0
+    for n, line in enumerate(ledger.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        op = json.loads(line)
+        row = by_id.get(op["id"])
+        if op["op"] != "set" or row is None:
+            raise ValueError(f"{ledger.name}:{n}: {op['op']} {op['id']}: no such row or operation")
+        for field, before in op["before"].items():
+            if row.get(field) != before:
+                raise ValueError(f"{ledger.name}:{n}: {op['id']} {field} is {row.get(field)!r}, the ledger expects {before!r}")
+        row.update(op["after"])
+        done += 1
+    return done
 
 
 def write_lexicon_tsvs(
@@ -765,7 +789,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--source", choices=sorted(SOURCE_META.keys()), default=None)
     ap.add_argument("--all", action="store_true", help="Parse both jennings and payne-smith")
     ap.add_argument("--data-dir", type=Path, default=default_data_dir())
-    ap.add_argument("--out-dir", type=Path, default=REPO_ROOT / "data" / "lexicon" / "syriac")
+    ap.add_argument("--out-dir", type=Path, default=REPO_ROOT / "build" / "lexicon")
+    ap.add_argument("--ledger-dir", type=Path, default=REPO_ROOT / "data" / "lexicon" / "syriac")
     ap.add_argument("--max-def-chars", type=int, default=480)
     args = ap.parse_args(argv)
 
@@ -775,10 +800,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     for src in sources:
         ocr_dir = data_dir / "ocr-out" / SOURCE_META[src]["ocr_subdir"]
         rows = parse_source_pages(src, ocr_dir, max_def_chars=args.max_def_chars)
+        fixed = apply_ledger(rows, args.ledger_dir / f"{SOURCE_META[src]['out_stem']}.corrections.jsonl")
         files = write_lexicon_tsvs(src, rows, args.out_dir)
         uniq_keys = len({r["consonantal_key"] for r in rows})
         sizes = ", ".join(f"{f.name} ({f.stat().st_size / 1024:.1f} KiB)" for f in files)
-        print(f"[parse_lexicon] {src}: {len(rows)} entries ({uniq_keys} unique consonantal keys) -> {sizes}")
+        print(f"[parse_lexicon] {src}: {len(rows)} entries ({uniq_keys} unique consonantal keys), {fixed} corrections applied -> {sizes}")
     return 0
 
 

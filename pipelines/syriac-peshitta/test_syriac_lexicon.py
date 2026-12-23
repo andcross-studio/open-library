@@ -7,6 +7,9 @@ Python 3.9+ compatible; zero network calls, zero external data dependencies.
 
 from __future__ import annotations
 
+import json
+import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -270,6 +273,36 @@ class TestCommittedLexiconFiles(unittest.TestCase):
         self.assertEqual(sn.transliterate_syriac("ܡܸܠܬ݂ܵܐ.", mark_spirants=True, strip_punct=True), "melṯā")
         self.assertEqual(sn.transliterate_syriac("ܐܲܠܵܗܵܐ.", mark_spirants=True, strip_punct=True), "ʾalāhā")
         self.assertEqual(sn.transliterate_syriac("ܐܵܡܹܝܢ.", mark_spirants=True, strip_punct=True), "ʾāmēn")
+
+
+class LedgerOnRebuild(unittest.TestCase):
+    def test_a_rebuild_applies_the_ledger_or_stops(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            ledger = Path(td) / "x.corrections.jsonl"
+            rows = [{"id": "a", "lemma": "1", "definition": "old"}]
+            self.assertEqual(pl.apply_ledger(rows, ledger), 0)
+            op = {"op": "set", "id": "a", "before": {"definition": "old"}, "after": {"definition": "new"}}
+            ledger.write_text(json.dumps(op) + "\n", encoding="utf-8")
+            self.assertEqual((pl.apply_ledger(rows, ledger), rows[0]["definition"]), (1, "new"))
+            with self.assertRaises(ValueError):   # it no longer reads as the ledger expects
+                pl.apply_ledger(rows, ledger)
+            with self.assertRaises(ValueError):
+                pl.apply_ledger([], ledger)
+
+    def test_the_third_headword_is_judged_by_the_first(self) -> None:
+        line = {"is_entry_start": True, "headwords": ["ܣܠܐ", "ܣܪܐ", "ܣܠܬ"], "eng_rest": "f. the back hair.", "eng_full": "f. the back hair."}
+        with tempfile.TemporaryDirectory() as td:
+            (Path(td) / "pages").mkdir()
+            page = {"pdf_page": 394, "printed_page": 378, "columns": [{"lines": [line]}]}
+            (Path(td) / "pages" / "p0394.json").write_text(json.dumps(page), encoding="utf-8")
+            code = "import sys; sys.path.insert(0, sys.argv[1]); import parse_lexicon as p; from pathlib import Path; print([r['consonantal_key'] for r in p.parse_source_pages('payne-smith', Path(sys.argv[2]))])"
+            said = {subprocess.run([sys.executable, "-B", "-c", code, str(Path(pl.__file__).parent), td], capture_output=True, text=True,
+                                   env={**os.environ, "PYTHONHASHSEED": str(seed), "PYTHONIOENCODING": "utf-8"}).stdout for seed in range(6)}
+        self.assertEqual(said, {"['ܣܠܐ', 'ܣܪܐ', 'ܣܠܬ']\n"})
+
+    def test_the_default_output_is_not_the_published_folder(self) -> None:
+        source = Path(pl.__file__).read_text(encoding="utf-8")
+        self.assertIn('"--out-dir", type=Path, default=REPO_ROOT / "build" / "lexicon"', source)
 
 
 if __name__ == "__main__":

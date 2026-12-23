@@ -48,7 +48,7 @@ nice -n 19 python3 -I pipelines/syriac-peshitta/ocr_pilot.py --tesseract-only
 | `parse_mosul_ot.py` | Mosul 1887–1888 OT + Deuterocanon verse parser (all 1,389 Vol. 1 + Vol. 2 pages) producing `cc0/scripture/syriac-peshitta/peshitta-ot1-mosul1887.tsv`, `peshitta-ot2-mosul1888.tsv`, optional out-of-repo combined TSVs, and `data/mosul-ot-qa-report.json` with canonical `peshitta-ot-mosul.corrections.jsonl` ledger support |
 | `test_parse_mosul_ot.py` | Offline stdlib unit tests for Mosul OT + Deuterocanon parsing, mid-page splits, Psalm/Deuterocanon headings, transposed Chronicles recovery, corrections ledger, QA report, and committed TSV integrity |
 | `ocr_lexicon.py` | Resumable, checkpointed bilingual Syriac+English dictionary OCR runner (hybrid English TSV layout + stacked pure-`syr` headword crops) for Jennings (1926) and Payne Smith (1903) |
-| `parse_lexicon.py` | Monotonic-abjad DP parser producing clean NFC-normalized TSVs under `data/lexicon/syriac/` (`jennings-1926.tsv`, `payne-smith-1903.tsv`) |
+| `parse_lexicon.py` | Monotonic-abjad DP parser producing clean NFC-normalized TSVs (`jennings-1926.tsv`, `payne-smith-1903.tsv`) in `build/lexicon/`, a table's correction ledger applied |
 | `syriac_morph.py` | Clean-room Classical Syriac morphological analyzer & lemmatizer (proclitics, possessive/object suffixes, nominal states, seyame, Peal/Pael/Aphel/Ethpeel/Ethpaal/Ettaphal/Shaphel, weak roots, and optional read-only GNT contextual disambiguation) |
 | `test_syriac_peshitta.py` | Offline stdlib unit tests for normalization, numerals, and source hygiene |
 | `test_parse_mosul.py` | Offline stdlib unit tests for Mosul NT parsing and ALTO extraction |
@@ -64,7 +64,9 @@ SYRPESHITTA_DATA=/path/to/syriac-peshitta-data \
 SYRPESHITTA_DATA=/path/to/syriac-peshitta-data \
   nice -n 19 python3 -I pipelines/syriac-peshitta/ocr_lexicon.py --source payne-smith --workers 4
 
-# 2. Parse into committed pure-PD TSVs under data/lexicon/syriac/ (< 4.5 MiB per file)
+# 2. Parse into build/lexicon/, with Jennings's 2,088 corrections applied from its ledger. The published tables are not touched:
+#    Jennings comes out as published. Payne Smith does not: until 23 December 2026 each run could keep or drop a few headwords by chance,
+#    and ids are numbered by position. Don't copy it over the published table, whose ids are in use.
 SYRPESHITTA_DATA=/path/to/syriac-peshitta-data \
   python3 -I pipelines/syriac-peshitta/parse_lexicon.py --all
 
