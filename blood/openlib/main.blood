@@ -79,10 +79,7 @@ fn keep(root: str, folder: str) -> str { "$root/build/openlib/$folder" }
 fn get(root: str, row: library.index.Row) -> str needs { std.sys.Fs, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, Stop } {
     let folder = library.index.folder(row.id)
     let dir = keep(root, folder)
-    if kept_points(dir)? is .Some(have) {
-        if check(have)? == row.content_hash { return have }
-        std.sys.Stdio.eprintln("${row.id}: the copy here isn't the published version ${row.version}; fetching it")
-    }
+    if kept(dir, row.content_hash)? is .Some(have) { return have }
     let store = "$root/build/openlib/archives"
     std.sys.Fs.make_dir_all(store)?
     let archive = "$store/${row.archive}"
@@ -105,17 +102,21 @@ fn get(root: str, row: library.index.Row) -> str needs { std.sys.Fs, std.sys.Pro
     let taken = try { library.archive.Reader.finish(move r, folder, sum)? } catch { library.archive.Bad { why } => { fail unusable(archive, why) } }
     std.sys.Fs.make_dir_all(dir)?
     for f in taken.files { std.sys.Fs.write_atomic("$dir/${f.name}", f.bytes)? }
-    let .Some(points) = kept_points(dir)? else { fail Stop { why: "${row.id} has no points file in ${row.archive}" } }
-    let hash = check(points)?
-    if hash != row.content_hash { fail Stop { why: "$points has the content hash $hash, but the index says ${row.content_hash}" } }
+    let .Some(points) = kept(dir, row.content_hash)? else { fail Stop { why: "${row.archive} doesn't hold version ${row.version} of ${row.id}, which the index names" } }
     points
 }
 
 fn unusable(archive: str, why: str) -> Stop { Stop { why: "$why\nDelete $archive and try again." } }
 
-fn kept_points(dir: str) -> Option<str> needs { std.sys.Fs } fails { std.sys.IoError } {
+/// The points file in this folder whose content is what the index says. An older version or a damaged copy isn't it.
+fn kept(dir: str, content_hash: str) -> Option<str> needs { std.sys.Fs } fails { std.sys.IoError } {
     if !std.sys.Fs.exists(dir)? { return .None }
-    for e in std.sys.Fs.list(dir)? { if e.name.ends_with(".points.tsv.gz") { return .Some("$dir/${e.name}") } }
+    for e in std.sys.Fs.list(dir)? {
+        if !e.name.ends_with(".points.tsv.gz") { continue }
+        let path = "$dir/${e.name}"
+        let hash = try { check(path)? } catch { Stop { why } => why, _ => ? }
+        if hash == content_hash { return .Some(path) }
+    }
     .None
 }
 

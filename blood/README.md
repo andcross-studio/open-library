@@ -8,7 +8,7 @@
 
 ```sh
 cd blood
-./blood test library      # the tests
+./blood test      # the tests
 ./blood check && ./blood lint openlib library
 ```
 
