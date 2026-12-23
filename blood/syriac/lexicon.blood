@@ -107,7 +107,7 @@ fn one_of(b: Vec<u32>, words: [str]) -> bool { for w in words { if nfc.scalars(w
 fn split(cs: Vec<u32>) -> Vec<Vec<u32>> {
     let out: Vec<Vec<u32>> = []
     let now: Vec<u32> = []
-    for c in cs { if syriac.norm.space(c) { if !now.is_empty() { out.push(now.clone()); now = [] } } else { now.push(c) } }
+    for c in cs { if textkit.space(c) { if !now.is_empty() { out.push(now.clone()); now = [] } } else { now.push(c) } }
     if !now.is_empty() { out.push(now) }
     out
 }
@@ -160,7 +160,7 @@ fn entries(pages: Vec<Page>) -> Vec<Entry> {
     for i in 0..pages.len() {
         for l in pages[i].lines {
             if l.starts { out.push(Entry { at: i, heads: l.heads.clone(), rest: l.rest.clone(), lines: [l.rest.clone()] }); continue }
-            let t = syriac.gloss.strip(l.whole, "")
+            let t = textkit.strip(l.whole, "")
             if !out.is_empty() && !t.is_empty() { out[out.len() - 1].lines.push(t) }
         }
     }
@@ -168,7 +168,7 @@ fn entries(pages: Vec<Page>) -> Vec<Entry> {
 }
 
 /// Every headword of every entry that stands up, in the book's order.
-fn expanded(p: syriac.patterns.Patterns, pages: Vec<Page>, ps: bool) -> Vec<Row> {
+fn expanded(p: textkit.Patterns, pages: Vec<Page>, ps: bool) -> Vec<Row> {
     let places = sections(pages, ps)
     let es = entries(pages)
     let firsts: Vec<Option<u32>> = []
@@ -179,10 +179,10 @@ fn expanded(p: syriac.patterns.Patterns, pages: Vec<Page>, ps: bool) -> Vec<Row>
         let s = places[e.at]
         let whole = syriac.gloss.clean(p, std.text.join(e.lines, " "))
         let rest = syriac.gloss.clean(p, e.rest)
-        if syriac.gloss.characters(whole) < 3 { continue }
+        if textkit.length(whole) < 3 { continue }
         let part = syriac.gloss.part_of_speech(p, rest, whole)
         let gloss = syriac.gloss.short(p, rest, whole, part)
-        if syriac.gloss.characters(gloss) < 2 { continue }
+        if textkit.length(gloss) < 2 { continue }
         let letter: Option<u32> = .Some(nfc.scalars(LETTERS)[s.letter])
         let near = (i == 0 || firsts[i - 1] == letter) && (i + 1 == es.len() || firsts[i + 1] == letter)
         let seen: Vec<str> = []
@@ -211,7 +211,7 @@ fn expanded(p: syriac.patterns.Patterns, pages: Vec<Page>, ps: bool) -> Vec<Row>
 
 /// The entries of a book, without those that say the same of the same word, and at most four of a word. `prefix` and the place make the id.
 pub fn read(pages: Vec<Page>, ps: bool, prefix: str) -> Vec<Row> fails { regex.Refused } {
-    let p = syriac.patterns.Patterns.new()?
+    let p = syriac.patterns.all()?
     let out: Vec<Row> = []
     let at: Map<str, u64> = Map.new()
     let times: Map<str, u64> = Map.new()
@@ -219,7 +219,7 @@ pub fn read(pages: Vec<Page>, ps: bool, prefix: str) -> Vec<Row> fails { regex.R
         let pair = "${r.key}\t${syriac.gloss.key(p, r.gloss)}"
         if at.lookup(pair) is .Some(k) {
             let had = out[k]
-            if r.primary && (syriac.gloss.characters(r.lemma) > syriac.gloss.characters(had.lemma) || !had.primary) { out[k] = r.clone() }
+            if r.primary && (textkit.length(r.lemma) > textkit.length(had.lemma) || !had.primary) { out[k] = r.clone() }
             continue
         }
         let n = times.lookup(r.key) ?? 0

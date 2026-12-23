@@ -1,0 +1,138 @@
+/// The Latin dictionaries' entries, each linked to its word in the LiLa Lemma Bank.
+///   latin links --inputs DIR --decisions DIR --out DIR     links.tsv, review.tsv and stats.json, from the pinned inputs and the decisions made by hand
+///   latin entries --inputs DIR --decisions DIR     each entry as it was read, a line each
+///   latin forms FILE     each line's keys, apart by tabs: exact, loose, without marks, without its number; and its second word made whole after its first
+namespace latin
+
+struct Stop { why: str }
+
+fn option(args: Vec<str>, name: str) -> str { for i in 1..args.len() { if args[i - 1] == name { return args[i].clone() } }; "" }
+
+fn text(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } { std.text.from_utf8_lossy(std.sys.Fs.read(path)?) }
+
+const BOOKS: [(str, str, str); 2] = [("ls", "lat.ls.perseus-eng2.xml", "entryFree"), ("elem", "viaf2845558.viaf001.xml", "entry")]
+const BANK: str = "LiLa_Lemma-Bank-V1.2.zip"
+
+/// Every entry of both books, corrected.
+fn entries(inputs: str, fixes: Vec<latin.fixes.Fix>) -> Vec<latin.entry.Entry> needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let p = try { latin.entry.patterns()? } catch { regex.Refused { why, .. } => { fail Stop { why: "a pattern doesn't compile: $why" } } }
+    let out: Vec<latin.entry.Entry> = []
+    for (source, file, name) in BOOKS {
+        let doc = text("$inputs/$file")?
+        let trees = try { latin.tree.read(doc, name)? } catch { latin.tree.Bad { why } => { fail Stop { why: "$file: $why" } }, _ => { fail Stop { why: "$file isn't sound XML" } } }
+        let seen: Map<str, i64> = Map.new()
+        let used: Vec<str> = []
+        let n: i64 = 0
+        for t in trees {
+            let key = if !t.key.is_empty() { t.key.clone() } else if !t.id.is_empty() { t.id.clone() } else { "#$n" }
+            n += 1
+            let times = (seen.lookup(key) ?? 0) + 1
+            seen.insert(key.clone(), times)
+            let id = if times > 1 { "$source:$key~$times" } else { "$source:$key" }
+            let mended = t.clone()
+            let done: Vec<str> = []
+            for f in fixes {
+                if f.source != source || f.record != id { continue }
+                try { latin.fixes.mend(mut mended, f)? } catch { latin.fixes.Bad { why } => { fail Stop { why } } }
+                done.push(f.id.clone())
+                used.push(f.id.clone())
+            }
+            let e = latin.entry.of(p, mended, source == "elem", id)
+            e.corrected = done
+            out.push(e)
+        }
+        for f in fixes { if f.source == source && !used.contains(f.id) { fail Stop { why: "correction ${f.id} names ${f.record}, which isn't there" } } }
+    }
+    out
+}
+
+/// The bank's text in the archive, or "".
+fn member(bytes: Vec<u8>, o: zip.Options) -> str fails { zip.Error } {
+    let z = zip.Archive.from_bytes_with(bytes, o)?
+    let all = z.entries()
+    for i in 0..all.len { if all[i].path == "rdf/lemmaBank.ttl" || all[i].path.ends_with("/rdf/lemmaBank.ttl") { return std.text.from_utf8_lossy(z.bytes_at(i, o)?) } }
+    ""
+}
+
+fn bank(inputs: str, fixes: Vec<latin.fixes.Fix>) -> latin.bank.Bank needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let bytes = std.sys.Fs.read("$inputs/$BANK")?
+    let limit: u64 = 2_000_000_000
+    let o = zip.Options { max_archive_bytes: limit, max_entry_bytes: limit, max_inflated_bytes: limit, max_inflate_bytes: limit }
+    let turtle = try { member(bytes, o)? } catch { _ => { fail Stop { why: "$BANK can't be read" } } }
+    if turtle.is_empty() { fail Stop { why: "$BANK has no rdf/lemmaBank.ttl" } }
+    try {
+        let items = latin.bank.read(turtle)?
+        for f in fixes {
+            if f.source != "lila" { continue }
+            let .Some(i) = items.find_index({ x => x.id == f.record }) else { fail Stop { why: "correction ${f.id} names ${f.record}, which isn't there" } }
+            latin.fixes.mend_item(mut items[i], f)?
+        }
+        latin.bank.Bank.new(move items)?
+    } catch { latin.bank.Bad { why } => { fail Stop { why: "$BANK: $why" } }, latin.fixes.Bad { why } => { fail Stop { why } }, _ => ? }
+}
+
+fn decisions(path: str, wanted: Vec<str>) -> Vec<Vec<str>> needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let t = text(path)?
+    try { latin.fixes.table(t, wanted)? } catch { latin.fixes.Bad { why } => { fail Stop { why: "$path: $why" } } }
+}
+
+fn links(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, Stop } {
+    let inputs = option(args, "--inputs")
+    let hand = option(args, "--decisions")
+    let out = option(args, "--out")
+    if inputs.is_empty() || hand.is_empty() || out.is_empty() { fail Stop { why: "usage: latin links --inputs DIR --decisions DIR --out DIR" } }
+    let fixes = corrections(hand)?
+    let decided: Map<str, str> = Map.new()
+    for r in decisions("$hand/overrides.tsv", ["entry", "lila"])? { decided.insert(r[0].clone(), r[1].clone()) }
+    let held: Map<str, bool> = Map.new()
+    for r in decisions("$hand/council.tsv", ["entry", "status"])? { if r[1] == "unresolved" { held.insert(r[0].clone(), true) } }
+    let b = bank(inputs, fixes)?
+    let es = entries(inputs, fixes)?
+    let p = try { latin.links.patterns()? } catch { regex.Refused { why, .. } => { fail Stop { why: "a pattern doesn't compile: $why" } } }
+    let m = latin.links.Matcher.new(move b, move p, move decided, move held, es)
+    let ls = try { m.every(es)? } catch { latin.links.Bad { why } => { fail Stop { why } } }
+    std.sys.Fs.make_dir_all(out)?
+    std.sys.write_text("$out/links.tsv", latin.report.links(m.bank, es, ls))?
+    std.sys.write_text("$out/review.tsv", latin.report.review(m.bank, es, ls))?
+    let stats = latin.report.stats(es, ls)
+    std.sys.write_text("$out/stats.json", "${std.json.encode_pretty(stats)}\n")?
+    let n: i64 = 0
+    for l in ls { if l.item.is_some() { n += 1 } }
+    std.sys.Stdio.write_out("${es.len()} entries, $n linked to ${m.bank.items.len()} words, in $out\n")?
+}
+
+fn corrections(hand: str) -> Vec<latin.fixes.Fix> needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let t = text("$hand/corrections.tsv")?
+    try { latin.fixes.read(t)? } catch { latin.fixes.Bad { why } => { fail Stop { why } } }
+}
+
+fn forms(line: str) -> str {
+    let (word, n) = latin.form.homograph(line)
+    let two = textkit.squash(line).split(" ")
+    std.text.join([
+        latin.form.norm(line), latin.form.skeleton(line), latin.form.strip_marks(line), word, if n is .Some(x) { std.text.show(x) } else { "" }
+        if two.len() > 1 { latin.form.whole(two[0], two[1]) } else { "" }
+    ], "\t")
+}
+
+fn run(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, Stop } {
+    let what = if args.is_empty() { "" } else { args[0].clone() }
+    if what == "links" { return links(args)? }
+    if what == "entries" {
+        let fixes = corrections(option(args, "--decisions"))?
+        let out = ""
+        for e in entries(option(args, "--inputs"), fixes)? { out.push(latin.report.entry(e)) }
+        return std.sys.Stdio.write_out(out)?
+    }
+    if what != "forms" || args.len() != 2 { fail Stop { why: "usage: latin links … | latin entries … | latin forms FILE" } }
+    let out = ""
+    for line in text(args[1])?.split("\n") { out.push(forms(line)); out.push("\n") }
+    std.sys.Stdio.write_out(out)?
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Stdio } {
+    try { run(std.os.args())?; 0 } catch {
+        Stop { why } => { std.sys.Stdio.eprintln("latin: $why"); 1 }
+        std.sys.IoError { path, .. } => { std.sys.Stdio.eprintln("latin: couldn't read or write $path"); 1 }
+    }
+}

@@ -170,8 +170,8 @@ fn text(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } { std.t
 fn pairs(path: str) -> Vec<(str, str)> needs { std.sys.Fs } fails { std.sys.IoError } {
     let out: Vec<(str, str)> = []
     for line in text(path)?.split("\n") {
-        if line.starts_with("#") || syriac.gloss.strip(line, "").is_empty() { continue }
-        let c = syriac.gloss.strip_end(line, "\r").split("\t")
+        if line.starts_with("#") || textkit.strip(line, "").is_empty() { continue }
+        let c = textkit.strip_end(line, "\r").split("\t")
         if c.len() >= 2 { out.push((c[0].clone(), c[1].clone())) }
     }
     out

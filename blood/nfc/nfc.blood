@@ -64,15 +64,15 @@ fn joined(a: u32, b: u32) -> Option<u32> {
     if at < nfc.table.JOINED.len && nfc.table.JOINED[at] == a && nfc.table.JOINED[at + 1] == b { .Some(nfc.table.JOINED[at + 2]) } else { .None }
 }
 
-/// The scalars in NFC.
-pub fn compose(cs: [u32]) -> Vec<u32> {
+/// The scalars in NFD: letters and marks apart, each letter's marks in one order.
+pub fn decompose(cs: [u32]) -> Vec<u32> { let classes: Vec<u32> = []; spread(cs, mut classes) }
+
+/// As decompose, with each scalar's class.
+fn spread(cs: [u32], mut classes: Vec<u32>) -> Vec<u32> {
     let all: Vec<u32> = Vec.with_capacity(cs.len)
-    let plain = true
-    for c in cs { if c >= 0x300 { plain = false; break } }
-    if plain { return cs.to_vec() }
     for c in cs { apart(c, mut all) }
     // marks in order of their class, those of one class as they came
-    let classes = [class(c) for c in all]
+    for c in all { classes.push(class(c)) }
     for i in 1..all.len() {
         let k = classes[i]
         if k == 0 { continue }
@@ -82,6 +82,16 @@ pub fn compose(cs: [u32]) -> Vec<u32> {
         all[at] = c
         classes[at] = k
     }
+    all
+}
+
+/// The scalars in NFC.
+pub fn compose(cs: [u32]) -> Vec<u32> {
+    let plain = true
+    for c in cs { if c >= 0x300 { plain = false; break } }
+    if plain { return cs.to_vec() }
+    let classes: Vec<u32> = []
+    let all = spread(cs, mut classes)
     let out: Vec<u32> = Vec.with_capacity(all.len())
     let base: Option<u64> = .None   // where in `out` the letter is that a mark could join
     let last: u32 = 0

@@ -47,36 +47,4 @@ const ALL: [(str, str); 42] = [
 ]
 
 /// The patterns, each compiled once.
-pub struct Patterns { by_name: Map<str, regex.PcreMatcher> }
-
-pub fn Patterns.new() -> Patterns fails { regex.Refused } { Patterns.from([(name.clone(), p.clone()) for (name, p) in ALL])? }
-
-/// The same for another list of names and patterns.
-pub fn Patterns.from(list: Vec<(str, str)>) -> Patterns fails { regex.Refused } {
-    let all: Map<str, regex.PcreMatcher> = Map.new()
-    for (name, p) in list { all.insert(name.clone(), regex.compile_pcre(p)?) }
-    Patterns { by_name: all }
-}
-
-/// Where the pattern first stands at or after `from`: the whole, then its groups, in bytes.
-pub fn Patterns.find(p: Patterns, name: str, s: str, from: u64) -> Option<Vec<Option<regex.Span>>> {
-    match p.by_name.get_view(name) { .Some(m) => m.captures_at(s, from), .None => .None }
-}
-
-pub fn Patterns.has(p: Patterns, name: str, s: str) -> bool { p.find(name, s, 0).is_some() }
-
-/// Every place the pattern stands, replaced by `with` and then its groups.
-pub fn Patterns.replace(p: Patterns, name: str, s: str, with: str) -> str {
-    let out = ""
-    let at: u64 = 0
-    while p.find(name, s, at) is .Some(g) {
-        let .Some(all) = g[0] else { break }
-        if all.hi == all.lo { break }
-        out.push(s[at..all.lo])
-        out.push(with)
-        for i in 1..g.len() { if g[i] is .Some(x) { out.push(s[x.lo..x.hi]) } }
-        at = all.hi
-    }
-    out.push(s[at..])
-    out
-}
+pub fn all() -> textkit.Patterns fails { regex.Refused } { textkit.Patterns.from([(name.clone(), p.clone()) for (name, p) in ALL])? }

@@ -1,0 +1,55 @@
+namespace latin
+
+test "the keys of a word" {
+    for (s, want) in [("Ăărōn", "aaron"), ("abăcŭlus", "abaculus"), ("ab-aliēnō", "abalieno"), ("Jūpĭter", "iupiter"), ("Æne^a_s", "aeneas"), ("ўmnus 2", "ymnus"), ("ß", "ss")] { assert latin.form.norm(s) == want }
+    for (s, want) in [("adfero", "afero"), ("conlega", "colega"), ("philosophia", "filosofia"), ("rhythmus", "ritmus"), ("aër", "aer"), ("aer", "er"), ("coëmo", "coemo"), ("exfero", "efero")] { assert latin.form.skeleton(s) == want }
+    assert latin.form.homograph("abactus2") == ("abactus", .Some(2)) && latin.form.homograph("12") == ("12", .None)
+}
+
+test "a spelling printed in part" {
+    for (head, part, want) in [
+        ("quaestōrīcĭus", "-tĭus", "quaestoritius"), ("irrĭgātĭo", "inr-", "inrigatio"), ("Appiolae", "Api-", "apiolae"), ("approbātiō", "adp-", "adprobatio"), ("abc", "xyz", "xyz"), ("abc", "-", ""), ("abc", "-xyzuu", "")
+    ] { assert latin.form.whole(head, part) == want }
+}
+
+const TURTLE: str = "@prefix lila: <x> .\nlilaLemma:1 a lila:Lemma ;\n rdfs:label \"malus\" ;\n lila:hasPOS lila:adjective ; lila:hasInflectionType lila:n6 ; ontolex:writtenRep \"malus\" .\nlilaLemma:2 a lila:Lemma ; rdfs:label \"malus\" ; lila:hasPOS lila:noun ; lila:hasInflectionType lila:n2 ; lila:hasGender lila:feminine ; ontolex:writtenRep \"malus\" , \"mālus\" .\nlilaBase:4 a lila:Base .\nlilaLemma:3 a lila:Lemma ; rdfs:label \"abigo\" ; lila:hasPOS lila:verb ; lila:hasInflectionType lila:v3r ; ontolex:writtenRep \"abigo\" .\nlilaIpoLemma:9 a lila:Hypolemma ; rdfs:label \"abactus\" ; lila:hasPOS lila:adjective ; lila:hasInflectionType lila:n6 ; lila:isHypolemma lilaLemma:3 ; ontolex:writtenRep \"abactus\" .\n"
+
+const BOOK: str = "<?xml version=\"1.0\"?><!DOCTYPE x [<!ENTITY a \"b>\">]><x><!-- note --><e key=\"malus1\"><orth>m&amacr;lus</orth>, <itype>a, um</itype>, <pos>adj.</pos> <sense><hi rend=\"ital\">bad</hi></sense></e><e key=\"malus2\"><orth>mālus</orth>, <itype>i</itype>, <gen>f.</gen> <sense><hi rend=\"ital\">f.</hi> <hi rend=\"ital\">an apple-tree</hi>,</sense></e><e key=\"abactus\"><orth>ăbactus</orth>, <itype>a, um</itype>, <mood>Part.</mood> of abigo.</e><e key=\"habigo\"><orth>hăbĭgo</orth>, <itype>ēgi, actum, 3</itype>, <pos>v. a.</pos></e><e key=\"xyz\"><orth>xyz</orth></e></x>"
+
+fn read() -> Vec<latin.entry.Entry> fails { regex.Refused, latin.tree.Bad, xml.Error } {
+    let p = latin.entry.patterns()?
+    [latin.entry.of(p, t, false, "ls:${t.key}") for t in latin.tree.read(BOOK, "e")?]
+}
+
+test "an entry's grammar" {
+    let es = read()?
+    let said: Vec<str> = ["${e.headword} ${e.pos} ${e.class} ${e.genders} ${e.of} ${e.gloss}" for e in es]
+    assert said == ["mālus adjective a12 0  bad", "mālus noun n2 2  an apple-tree", "ăbactus participle a12 0 abigo ", "hăbĭgo verb v3 0  ", "xyz   0  "]
+    assert es[0].homograph == .Some(1) && es[4].bare && !es[3].bare
+}
+
+test "each entry's word, and homographs apart" {
+    let es = read()?
+    let bank = latin.bank.Bank.new(latin.bank.read(TURTLE)?)?
+    let decided: Map<str, str> = Map.new()
+    let held: Map<str, bool> = Map.new()
+    let m = latin.links.Matcher.new(move bank, latin.links.patterns()?, move decided, move held, es)
+    let said: Vec<str> = ["${l.stage} ${if l.item is .Some(i) { m.bank.items[i].id } else { l.reason }}" for l in m.every(es)?]
+    assert said == ["exact lemma:1", "exact lemma:2", "variant hypolemma:9", "fuzzy lemma:3", "review no candidate"]
+}
+
+test "what stops a build" {
+    for bad in ["lilaLemma:1 a lila:Lemma", "lilaLemma:1 a ; .", "lilaLemma:1 a lila:Lemma lila:Base .", "lilaLemma:1 a \"x .", "x:1 a lila:Lemma ."] { assert (try { let _ = latin.bank.read(bad)?; false } catch { latin.bank.Bad => true }) }
+    assert (try { let _ = latin.bank.Bank.new(latin.bank.read("lilaIpoLemma:9 a lila:Hypolemma ; lila:isHypolemma lilaLemma:3 .")?)?; "" } catch { latin.bank.Bad { why } => why }) == "hypolemma:9 is filed under lemma:3, which isn't there"
+    assert (try { let _ = latin.tree.read("<e>&nosuch;</e>", "e")?; "" } catch { latin.tree.Bad { why } => why, _ => ? }) == "the sign &nosuch; has no meaning here"
+}
+
+test "a correction is made once, where it says" {
+    let heading = "id\tsource\trecord\tfield\told\tnew\tevidence\tdecided_by\n"
+    let fixes = latin.fixes.read("# note\n${heading}c1\tls\tls:xyz\torth\txyz\t\"x\"\"y\"\tp. 1\tme\nc2\tls\tls:malus1\ttext\tbad\tevil\tp. 2\tme\n")?
+    let ts = latin.tree.read(BOOK, "e")?
+    latin.fixes.mend(mut ts[4], fixes[0])?
+    latin.fixes.mend(mut ts[0], fixes[1])?
+    assert ts[4].squashed(0) == "x\"y" && ts[0].squashed(0).ends_with("evil")
+    assert (try { latin.fixes.mend(mut ts[0], fixes[1])?; "" } catch { latin.fixes.Bad { why } => why }) == "correction c2: bad occurs 0 times in ls:malus1, not once"
+}

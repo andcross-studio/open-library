@@ -18,7 +18,7 @@ pub fn clean(raw: [u32], mut strays: Vec<str>) -> Vec<u32> {
     let stops = nfc.scalars(".,:;?!܀܁܂܃܄")
     let out: Vec<u32> = []
     for c in kept {
-        if stops.contains(c) { while !out.is_empty() && syriac.norm.space(out[out.len() - 1]) { out.truncate(out.len() - 1) } }
+        if stops.contains(c) { while !out.is_empty() && textkit.space(out[out.len() - 1]) { out.truncate(out.len() - 1) } }
         if (c == ' ' || c == '\t') && !out.is_empty() && out[out.len() - 1] == ' ' { continue }
         out.push(if c == '\t' { ' ' } else { c })
     }

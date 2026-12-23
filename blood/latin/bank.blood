@@ -1,0 +1,193 @@
+/// The LiLa Lemma Bank: Latin's words, each with an id, its spellings, part of speech and inflection. As pipelines/latin-vulgate/lexicon/lila.py.
+namespace latin.bank
+
+pub struct Item {
+    pub id: str, pub label: str, pub forms: Vec<str>, pub pos: str, pub infl: str
+    pub genders: u32   // 1 masculine, 2 feminine, 4 neuter
+    pub parent: str, pub variants: Vec<str>
+    pub lemma: bool   // and not a form filed under one
+    pub order: u64   // lemmas first, then by number
+    pub class: str   // the inflection as the dictionaries name it
+    pub key: str   // the label's
+}
+
+pub struct Bad { pub why: str }
+
+const POS: [(str, str); 14] = [
+    ("noun", "noun"), ("proper_noun", "proper_noun"), ("adjective", "adjective"), ("adverb", "adverb"), ("verb", "verb"), ("numeral", "numeral"), ("pronoun", "pronoun")
+    ("determiner", "pronoun"), ("adposition", "preposition"), ("coordinating_conjunction", "conjunction"), ("subordinating_conjunction", "conjunction")
+    ("interjection", "interjection"), ("particle", "particle"), ("other", "other")
+]
+
+/// LiLa's inflection (n1, n2ne, v3r) as the dictionaries' classes: n1 to n5, a12, a3, v1 to v4, virr, inv, or "".
+pub fn class(code: str) -> str {
+    if code == "i" { return "inv" }
+    if code.len() < 2 { return "" }
+    let d = code[1..2]
+    if code.starts_with("n") && d >= "1" && d <= "7" { return match d { "6" => "a12", "7" => "a3", _ => "n$d" } }
+    if !code.starts_with("v") || d < "1" || d > "6" { return "" }
+    for i in 2..code.len() { if !std.text.is_ascii_lower(code.byte(i)) { return "" } }
+    match d { "5" => "v3", "6" => "virr", _ => "v$d" }
+}
+
+/// Lemmas before the forms under them, each by its number.
+fn order(id: str) -> u64 {
+    let at: u64 = if id.starts_with("lemma:") { 6 } else { 10 }
+    (try { std.text.parse_u64(id[at..])? } catch { std.Malformed {} => 0, std.Overflow {} => 0 }) + if at == 6 { 0 } else { 1_000_000_000_000 }
+}
+
+fn id_of(name: str) -> str {
+    for (before, kind) in [("lilaLemma:", "lemma:"), ("lilaIpoLemma:", "hypolemma:")] {
+        if !name.starts_with(before) || name.len() == before.len() { continue }
+        for i in before.len()..name.len() { if !std.text.is_ascii_digit(name.byte(i)) { return "" } }
+        return "$kind${name[before.len()..]}"
+    }
+    ""
+}
+
+/// One statement's objects, by what is said.
+struct Said { types: Vec<str>, label: Vec<str>, forms: Vec<str>, pos: Vec<str>, infl: Vec<str>, gender: Vec<str>, parent: Vec<str>, variants: Vec<str> }
+
+fn Said.new() -> Said { Said { types: [], label: [], forms: [], pos: [], infl: [], gender: [], parent: [], variants: [] } }
+
+fn Said.add(mut s: Said, what: str, object: str) {
+    let o = object.clone()
+    match what {
+        "a" => { s.types.push(o) }, "rdfs:label" => { s.label.push(o) }, "ontolex:writtenRep" => { s.forms.push(o) }, "lila:hasPOS" => { s.pos.push(o) }
+        "lila:hasInflectionType" => { s.infl.push(o) }, "lila:hasGender" => { s.gender.push(o) }, "lila:isHypolemma" => { s.parent.push(o) }
+        "lila:lemmaVariant" => { s.variants.push(o) }, _ => {}
+    }
+}
+
+fn literal(t: str) -> str fails { Bad } {
+    if t.len() < 2 || !t.starts_with("\"") || !t.ends_with("\"") { fail Bad { why: "expected words in quotes, got $t" } }
+    t[1..t.len() - 1].clone()
+}
+
+fn local(t: str) -> str fails { Bad } { let at = try { t.find(":")? } catch { std.NotFound {} => { fail Bad { why: "$t has no colon" } } }; t[at + 1..].clone() }
+
+fn Said.item(s: Said, subject: str) -> Item fails { Bad } {
+    let id = id_of(subject)
+    if id.is_empty() { fail Bad { why: "unexpected subject $subject" } }
+    let forms: Vec<str> = []
+    for f in s.forms { let x = literal(f)?; if !forms.contains(x) { forms.push(x) } }
+    let label = if s.label.is_empty() { "" } else { literal(s.label[0])? }
+    let named = if s.pos.is_empty() { "other" } else { local(s.pos[0])? }
+    let pos = "other"
+    for (theirs, ours) in POS { if theirs == named { pos = ours.clone() } }
+    let infl = if s.infl.is_empty() { "" } else { local(s.infl[0])? }
+    let genders: u32 = 0
+    for g in s.gender { genders = genders | match local(g)? { "masculine" => 1u32, "feminine" => 2, "neuter" => 4, _ => 0 } }
+    let parents: Vec<str> = [id_of(p) for p in s.parent if !id_of(p).is_empty()]
+    Item {
+        order: order(id), lemma: id.starts_with("lemma:"), id, key: latin.form.norm(label), label, forms, pos, class: class(infl), infl, genders
+        parent: if parents.is_empty() { "" } else { parents[0].clone() }, variants: [id_of(v) for v in s.variants if !id_of(v).is_empty()]
+    }
+}
+
+/// What a statement looks for next.
+enum Next { Subject, What, Object, Stop }
+
+/// The lemmas and their forms in the bank's Turtle, which is a narrow kind: names, words in quotes, and ; , . between them. Anything else stops it.
+pub fn read(text: str) -> Vec<Item> fails { Bad } {
+    let out: Vec<Item> = []
+    let next: Next = .Subject
+    let subject = ""
+    let what = ""
+    let said = Said.new()
+    let n: u64 = 0
+    for raw in text.split("\n") {
+        n += 1
+        let line = textkit.strip(raw, "")
+        if line.is_empty() || line.starts_with("#") { continue }
+        if line.starts_with("@prefix") { if !(next is .Subject) { fail Bad { why: "line $n: a prefix inside a statement" } }; continue }
+        let at: u64 = 0
+        while at < line.len() {
+            let b = line.byte(at)
+            if b == ' ' || b == '\t' { at += 1; continue }
+            let end = at + 1
+            if b == '"' {
+                while end < line.len() && line.byte(end) != '"' { end += 1 }
+                if end == line.len() { fail Bad { why: "line $n: a quote that doesn't close" } }
+                end += 1
+            } else if b != ';' && b != ',' && b != '.' {
+                while end < line.len() { let c = line.byte(end); if c == ' ' || c == '\t' || c == ';' || c == ',' || c == '"' { break }; end += 1 }
+            }
+            let t = line[at..end].clone()
+            at = end
+            let stop = t == ";" || t == "," || t == "."
+            match next {
+                .Subject => { subject = t; said = Said.new(); next = .What }
+                .What => { what = t; next = .Object }
+                .Object => {
+                    if stop { fail Bad { why: "line $n: expected an object, got $t" } }
+                    said.add(what, t)
+                    next = .Stop
+                }
+                .Stop => {
+                    if !stop { fail Bad { why: "line $n: expected ; , or ., got $t" } }
+                    if t == "." {
+                        if said.types.contains("lila:Lemma") || said.types.contains("lila:Hypolemma") { out.push(said.item(subject)?) }
+                        next = .Subject
+                    } else { next = if t == ";" { .What } else { .Object } }
+                }
+            }
+        }
+    }
+    if !(next is .Subject) { fail Bad { why: "the bank ends inside a statement" } }
+    out
+}
+
+pub struct Bank {
+    pub items: Vec<Item>
+    pub keys: Vec<Vec<str>>   // each item's spellings as keys, each once
+    by_id: Map<str, u64>, by_form: Map<str, Vec<u64>>, group: Map<u64, Vec<u64>>
+}
+
+/// Puts the items in their order.
+pub fn sorted(items: Vec<Item>, ids: Vec<u64>) -> Vec<u64> { let keyed: Vec<(u64, u64)> = [(items[i].order, i) for i in ids]; keyed.sort(); [i for (_, i) in keyed] }
+
+pub fn Bank.new(move items: Vec<Item>) -> Bank fails { Bad } {
+    let by_id: Map<str, u64> = Map.new()
+    for i in 0..items.len() { if by_id.contains(items[i].id) { fail Bad { why: "${items[i].id} is there twice" } }; by_id.insert(items[i].id.clone(), i) }
+    for i in items { if !i.parent.is_empty() && !by_id.contains(i.parent) { fail Bad { why: "${i.id} is filed under ${i.parent}, which isn't there" } } }
+    let found: Map<str, Vec<u64>> = Map.new()
+    let links: Map<u64, Vec<u64>> = Map.new()
+    let keys: Vec<Vec<str>> = []
+    for i in 0..items.len() {
+        let mine: Vec<str> = []
+        for f in items[i].forms { let k = latin.form.norm(f); if !k.is_empty() && !mine.contains(k) { mine.push(k) } }
+        if !items[i].key.is_empty() && !mine.contains(items[i].key) { mine.push(items[i].key.clone()) }
+        for k in mine { found.push_entry(k.clone(), i) }
+        keys.push(mine)
+        for v in items[i].variants { if by_id.lookup(v) is .Some(k) { links.push_entry(i, k); links.push_entry(k, i) } }
+    }
+    let by_form: Map<str, Vec<u64>> = Map.new()
+    for k in found.keys() { by_form.insert(k.clone(), sorted(items, found.lookup(k) ?? [])) }
+    // the lemmas that are variants of one another, however many steps apart
+    let group: Map<u64, Vec<u64>> = Map.new()
+    for start in links.keys() {
+        if group.contains(start) { continue }
+        let all: Vec<u64> = [start]
+        let at: u64 = 0
+        while at < all.len() { for x in links.lookup(all[at]) ?? [] { if !all.contains(x) { all.push(x) } }; at += 1 }
+        let one = sorted(items, all)
+        for x in all { group.insert(x, one.clone()) }
+    }
+    Bank { items, keys, by_id, by_form, group }
+}
+
+pub fn Bank.find(b: Bank, key: str) -> Vec<u64> { b.by_form.lookup(key) ?? [] }
+pub fn Bank.at(b: Bank, id: str) -> Option<u64> { b.by_id.lookup(id) }
+pub fn Bank.variants(b: Bank, i: u64) -> Vec<u64> { b.group.lookup(i) ?? [] }
+
+/// The lemma a form is filed under, through other forms if need be.
+pub fn Bank.lemma_of(b: Bank, i: u64) -> u64 {
+    let seen: Vec<u64> = []
+    let at = i
+    while !b.items[at].lemma && !seen.contains(at) {
+        seen.push(at)
+        match b.by_id.lookup(b.items[at].parent) { .Some(p) => { at = p }, .None => { break } }
+    }
+    at
+}

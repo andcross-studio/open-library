@@ -11,7 +11,7 @@ fn pointed(c: u32) -> bool { letter(c) || (c >= 0x730 && c <= 0x74A) || c == 0x3
 fn arabic(c: u32) -> bool { c >= 0x600 && c <= 0x6FF }
 fn digit(c: u32) -> bool { c >= '0' && c <= '9' }
 
-fn skip(cs: [u32], from: u64) -> u64 { let at = from; while at < cs.len && syriac.norm.space(cs[at]) { at += 1 }; at }
+fn skip(cs: [u32], from: u64) -> u64 { let at = from; while at < cs.len && textkit.space(cs[at]) { at += 1 }; at }
 
 fn start(cs: [u32], token: u64, rest: u64) -> Option<Start> { .Some(Start { token: cs[..token].to_vec(), rest: syriac.norm.trimmed(cs[rest..]) }) }
 
@@ -80,7 +80,7 @@ fn one_of(cs: [u32], at: u64, some: str) -> bool { at < cs.len && nfc.scalars(so
 /// Where the word "chapter" may end at the head of an unpointed line, as the scan's many readings of ܩܦܠܐܘܢ have it, likeliest first.
 fn stems(cs: [u32]) -> Vec<u64> {
     let from: u64 = 0
-    while from < cs.len && (cs[from] == ':' || cs[from] == '.' || syriac.norm.space(cs[from])) { from += 1 }
+    while from < cs.len && (cs[from] == ':' || cs[from] == '.' || textkit.space(cs[from])) { from += 1 }
     let out: Vec<u64> = []
     let at = if one_of(cs, from, "ܩܒܢ") { from + 1 } else { from }
     if one_of(cs, at, "ܦܟ") {
@@ -107,7 +107,7 @@ pub fn heading_number(cs: [u32]) -> Option<Vec<u32>> {
     .None
 }
 
-fn lead(cs: [u32]) -> u64 { let at: u64 = 0; while at < cs.len && (cs[at] == ':' || cs[at] == '.' || syriac.norm.space(cs[at])) { at += 1 }; at }
+fn lead(cs: [u32]) -> u64 { let at: u64 = 0; while at < cs.len && (cs[at] == ':' || cs[at] == '.' || textkit.space(cs[at])) { at += 1 }; at }
 
 /// Where the word "psalm" ends at the head of an unpointed line, in the scan's readings of ܡܙܡܘܪܐ.
 fn psalm_stem(cs: [u32]) -> Option<u64> {
@@ -154,13 +154,13 @@ pub fn subheading(cs: [u32]) -> bool {
 pub fn colophon(cs: [u32]) -> bool {
     let .Some(end) = at_word(cs, 0, "ܫܠܡ") else { return false }
     let at = if one_of(cs, end, "ܬ") { end + 1 } else { end }
-    at == cs.len || syriac.norm.space(cs[at]) || one_of(cs, at, ".:܀")
+    at == cs.len || textkit.space(cs[at]) || one_of(cs, at, ".:܀")
 }
 
 /// Whether a line is short enough to be a heading: 24 characters and three words.
 pub fn short(cs: [u32]) -> bool {
     let words: u64 = 0
-    for i in 0..cs.len { if !syriac.norm.space(cs[i]) && (i == 0 || syriac.norm.space(cs[i - 1])) { words += 1 } }
+    for i in 0..cs.len { if !textkit.space(cs[i]) && (i == 0 || textkit.space(cs[i - 1])) { words += 1 } }
     cs.len <= 24 && words <= 3
 }
 

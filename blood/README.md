@@ -8,6 +8,8 @@
 | `release/` | packs data into release archives, one kind of licence in each, and checks a packed release |
 | `nfc/` | Unicode's composed form (NFC), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
 | `syriac/` | the Syriac Peshitta: text in one form, its verses from the OCR's page files, the entries of two Syriac lexicons, and the lexicon's word for each word of a text |
+| `latin/` | the entries of two Latin dictionaries, each linked to its word in the LiLa Lemma Bank |
+| `textkit/` | patterns by name, and a text without what stands around it |
 | `licences/` | the open licences data may carry here, and what may go into what |
 | `tool` | builds one of these when its sources change, then runs it |
 | `toolchain.tsv`, `blood` | the pinned compiler and its checksums; `blood` fetches it once, checks it and runs it |
@@ -15,7 +17,7 @@
 ```sh
 cd blood
 ./blood test      # the tests
-./blood check && ./blood lint openlib library gate release syriac nfc
+./blood check && ./blood lint openlib library gate release syriac latin textkit nfc
 ```
 
 The gate, from the top of the repository:
@@ -76,6 +78,19 @@ blood/tool syriac words --lexicon data/lexicon/syriac --by-hand pipelines/syriac
 It gives each word what `syriac_morph.py` gives it, and the same report. The Python prints the report's tables too, and doesn't write the words out.
 Where the Python can read the English of a verse's Greek from a database, to tell apart words of the same letters, this reads it from a table: `--near`,
 a verse and its English words on a line. `syriac/compare_analyser.py` holds the two against each other, on the New Testament and on made words.
+
+The Latin dictionaries, each entry linked to its word in the LiLa Lemma Bank:
+
+```sh
+L=pipelines/latin-vulgate/lexicon
+python3 -I $L/fetch.py                                                      # the pinned inputs
+blood/tool latin links --inputs $L/.data/raw --decisions $L/data --out DIR
+```
+
+It writes `links.tsv`, `review.tsv` and `stats.json` to the byte as `build.py` does, but not its `manifest.json`, which holds the time and the commit.
+It stops where a form is filed under a lemma the bank hasn't, which the Python only finds when it needs that lemma. `latin/compare_links.py` holds
+the two against each other, on damaged books too. It and `syriac/compare_analyser.py` also check, with `both_ways.py`, that each choice the Python
+makes went both ways in what they compared.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

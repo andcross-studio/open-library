@@ -25,7 +25,7 @@ fn entry(id: str, lemma: str, key: str, part: str, gloss: str, source: str, mean
     if small.is_empty() { worth -= 2.0 } else {
         for x in ["see ", "see under", "pl. of", "fem. of", "f. of"] { if small.starts_with(x) { worth -= 1.2; break } }
     }
-    let n = syriac.gloss.characters(gloss)
+    let n = textkit.length(gloss)
     if n >= 2 && n <= 36 { worth += 0.3 }
     for x in ["?", "\\", "|", "~", "@", "_"] { if gloss.contains(x) { worth -= 0.8; break } }
     let kind = part.split(":")[0].clone()
@@ -37,20 +37,20 @@ fn rows(text: str, head: str) -> Vec<Vec<str>> {
     let out: Vec<Vec<str>> = []
     let headed = false
     for line in text.split("\n") {
-        if line.starts_with("#") || syriac.gloss.strip(line, "").is_empty() { continue }
+        if line.starts_with("#") || textkit.strip(line, "").is_empty() { continue }
         if !headed && line.starts_with("$head\t") { headed = true; continue }
-        out.push(syriac.gloss.strip_end(line, "\r").split("\t"))
+        out.push(textkit.strip_end(line, "\r").split("\t"))
     }
     out
 }
 
 /// A lexicon's published table.
-pub fn table(p: syriac.patterns.Patterns, text: str, mut into: Vec<Entry>) {
+pub fn table(p: textkit.Patterns, text: str, mut into: Vec<Entry>) {
     for r in rows(text, "id") {
         if r.len() < 8 { continue }
         let cleaned = syriac.sense.short(p, r[4], r[5], r[3])
         let gloss = if cleaned.is_empty() { r[4].clone() } else { cleaned }
-        let means = syriac.sense.words("$gloss ${r[4]} ${syriac.gloss.first(r[5], 160)}")
+        let means = syriac.sense.words("$gloss ${r[4]} ${textkit.first(r[5], 160)}")
         into.push(entry(r[0], r[1], r[2], r[3], gloss, r[6], means, false, if r[6] == JENNINGS { r[0] } else { "" }, if r[6] == PAYNE { r[0] } else { "" }, syriac.sense.letter_name(p, gloss, r[5])))
     }
 }
@@ -60,7 +60,7 @@ pub fn by_hand(text: str, mut into: Vec<Entry>) {
     let n: i64 = 0
     for r in rows(text, "consonantal_key") {
         if r.len() < 5 { continue }
-        let c = [syriac.gloss.strip(x, "") for x in r]
+        let c = [textkit.strip(x, "") for x in r]
         let lemma = syriac.norm.normal(c[1])
         if c[0].is_empty() || lemma.is_empty() { continue }
         n += 1
@@ -81,7 +81,7 @@ fn frame(key: str) -> str {
     nfc.text(out)
 }
 
-pub fn Lexicon.new(p: syriac.patterns.Patterns, texts: Vec<str>, hand: str) -> Lexicon {
+pub fn Lexicon.new(p: textkit.Patterns, texts: Vec<str>, hand: str) -> Lexicon {
     let entries: Vec<Entry> = []
     let l = Lexicon { entries: [], by_key: Map.new(), joined: Map.new(), by_frame: Map.new(), prepositions: Map.new(), irregular: Map.new() }
     for t in texts { table(p, t, mut entries) }
@@ -94,7 +94,7 @@ pub fn Lexicon.new(p: syriac.patterns.Patterns, texts: Vec<str>, hand: str) -> L
         l.by_key.push_entry(e.key.clone(), i)
         let joined = e.key.replace(" ", "")
         let f = frame(joined)
-        if syriac.gloss.characters(f) >= 2 { l.by_frame.push_entry(f, i) }
+        if textkit.length(f) >= 2 { l.by_frame.push_entry(f, i) }
         l.joined.push_entry(joined, i)
     }
     l.entries = move entries
@@ -450,7 +450,7 @@ pub struct Tally {
 }
 
 pub fn Tally.new(verses: Vec<str>) -> Tally {
-    Tally { words: 0, hows: Counts.new(), sources: Counts.new(), unread: Counts.new(), examples: [], wanted: [syriac.gloss.strip(v, "") for v in verses], shown: Map.new() }
+    Tally { words: 0, hows: Counts.new(), sources: Counts.new(), unread: Counts.new(), examples: [], wanted: [textkit.strip(v, "") for v in verses], shown: Map.new() }
 }
 
 pub fn Tally.matched(t: Tally) -> i64 { t.words - t.hows.of("unmapped") }

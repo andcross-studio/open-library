@@ -2,12 +2,6 @@
 /// read as numbers. As pipelines/syriac-peshitta/syriac_norm.py.
 namespace syriac.norm
 
-/// What Python's strip and isspace take for white space.
-pub fn space(c: u32) -> bool {
-    (c >= 9 && c <= 13) || (c >= 0x1C && c <= 0x20) || c == 0x85 || c == 0xA0 || c == 0x1680 || (c >= 0x2000 && c <= 0x200A)
-        || c == 0x2028 || c == 0x2029 || c == 0x202F || c == 0x205F || c == 0x3000
-}
-
 pub fn syriac(c: u32) -> bool { c >= 0x700 && c <= 0x74F }
 pub fn consonant(c: u32) -> bool { c >= 0x710 && c <= 0x72F && c != 0x711 }
 pub fn mark(c: u32) -> bool { c == 0x711 || nfc.class(c) != 0 }
@@ -25,8 +19,8 @@ fn rank(c: u32) -> u32 {
 pub fn trimmed(cs: [u32]) -> Vec<u32> {
     let from: u64 = 0
     let to = cs.len
-    while from < to && space(cs[from]) { from += 1 }
-    while to > from && space(cs[to - 1]) { to -= 1 }
+    while from < to && textkit.space(cs[from]) { from += 1 }
+    while to > from && textkit.space(cs[to - 1]) { to -= 1 }
     cs[from..to].to_vec()
 }
 
@@ -84,7 +78,7 @@ pub fn words(s: str) -> Vec<str> {
     let at: u64 = 0
     while at < all.len() {
         let end = at
-        while end < all.len() && !space(all[end]) { end += 1 }
+        while end < all.len() && !textkit.space(all[end]) { end += 1 }
         let from = at
         let to = end
         while from < to && around.contains(all[from]) { from += 1 }
@@ -178,7 +172,7 @@ pub fn latin(s: str, style: Style) -> str {
         i = j
         if g.is_empty() {
             if c >= 0x700 && c <= 0x702 { out.push(".") } else if c >= 0x703 && c <= 0x705 { out.push(":") }
-            else if space(c) || (c < 0x80 && ".,;:?!-()[]".contains(nfc.text([c]))) { out.push(nfc.text([c])) }
+            else if textkit.space(c) || (c < 0x80 && ".,;:?!-()[]".contains(nfc.text([c]))) { out.push(nfc.text([c])) }
             continue
         }
         if c == 0x71D && v == "i" { out.push(if ascii { "i" } else { "ī" }) }
