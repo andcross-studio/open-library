@@ -24,6 +24,15 @@ pub fn by_colon(cs: [u32]) -> Option<Start> {
     start(cs, n, at + 1)
 }
 
+/// The same, with stray Latin letters in the number too, as the Old Testament's pages have them.
+pub fn by_colon_loose(cs: [u32]) -> Option<Start> {
+    let n: u64 = 0
+    while n < cs.len && (pointed(cs[n]) || digit(cs[n]) || arabic(cs[n]) || (cs[n] < 0x80 && std.text.is_ascii_alpha(cs[n].to_u8()))) { n += 1 }
+    let at = skip(cs, n)
+    if n == 0 || n > 10 || at == cs.len || !colon(cs[at]) { return .None }
+    start(cs, n, at + 1)
+}
+
 /// `<number> . <words>`: the colon read as a stop.
 pub fn by_stop(cs: [u32]) -> Option<Start> {
     let n: u64 = 0
@@ -48,6 +57,13 @@ pub fn bare_colon(cs: [u32]) -> Option<Vec<u32>> {
     let at = skip(cs, 1)
     if at == 1 || at == cs.len || !letter(cs[at]) { return .None }
     .Some(syriac.norm.trimmed(cs[at..]))
+}
+
+/// The same, with or without a space after the colon.
+pub fn bare_colon_loose(cs: [u32]) -> Option<Vec<u32>> {
+    if cs.len == 0 || !colon(cs[0]) { return .None }
+    let at = skip(cs, 1)
+    if at == cs.len || !letter(cs[at]) { .None } else { .Some(syriac.norm.trimmed(cs[at..])) }
 }
 
 pub fn vowelled(cs: [u32]) -> bool { for c in cs { if c == 0x711 || (c >= 0x730 && c <= 0x73F) { return true } }; false }
@@ -91,6 +107,49 @@ pub fn heading_number(cs: [u32]) -> Option<Vec<u32>> {
     .None
 }
 
+fn lead(cs: [u32]) -> u64 { let at: u64 = 0; while at < cs.len && (cs[at] == ':' || cs[at] == '.' || syriac.norm.space(cs[at])) { at += 1 }; at }
+
+/// Where the word "psalm" ends at the head of an unpointed line, in the scan's readings of ܡܙܡܘܪܐ.
+fn psalm_stem(cs: [u32]) -> Option<u64> {
+    let at = lead(cs)
+    if one_of(cs, at, "ܡܣ") { at += 1 }
+    if !one_of(cs, at, "ܙ") || !one_of(cs, at + 1, "ܡܣ") { return .None }
+    at += 2
+    if one_of(cs, at, "ܘ") { at += 1 }
+    if one_of(cs, at, "ܪܟܕ") && one_of(cs, at + 1, "ܐܘ") { .Some(at + 2) } else { .None }
+}
+
+pub fn psalm(cs: [u32]) -> bool { psalm_stem(cs).is_some() }
+
+/// The letters and digits of a psalm's number.
+pub fn psalm_number(cs: [u32]) -> Option<Vec<u32>> {
+    let .Some(end) = psalm_stem(cs) else { return .None }
+    let at = skip(cs, end)
+    if at < cs.len && (colon(cs[at]) || cs[at] == '.' || cs[at] == '-') { at = skip(cs, at + 1) }
+    let n: u64 = 0
+    while n < 5 && at + n < cs.len && (letter(cs[at + n]) || digit(cs[at + n])) { n += 1 }
+    if n > 0 { .Some(cs[at..at + n].to_vec()) } else { .None }
+}
+
+/// "Psalm of David", which runs along the top of the Psalms.
+pub fn psalms_title(cs: [u32]) -> bool {
+    let .Some(end) = at_word(cs, 0, "ܡܙܡܘܪܐ") else { return false }
+    let at = skip(cs, end)
+    at == cs.len || (at > end && at_word(cs, at, "ܕܕܘ").is_some())
+}
+
+/// A heading inside a chapter: "on Bel", or a piece of the word "chapter".
+pub fn subheading(cs: [u32]) -> bool {
+    for w in ["ܩܦܠ", "ܩܦܠܐ"] { if at_word(cs, 0, w) == .Some(cs.len) { return true } }
+    for w in ["ܥܠ", "ܥ"] {
+        let .Some(end) = at_word(cs, 0, w) else { continue }
+        let at = skip(cs, end)
+        if at == end { continue }
+        if at_word(cs, at, "ܒܝܠ") is .Some(e) { if e == cs.len || (e + 1 == cs.len && cs[e] == '.') { return true } }
+    }
+    false
+}
+
 /// The words that close a book: "finished …".
 pub fn colophon(cs: [u32]) -> bool {
     let .Some(end) = at_word(cs, 0, "ܫܠܡ") else { return false }
@@ -98,19 +157,26 @@ pub fn colophon(cs: [u32]) -> bool {
     at == cs.len || syriac.norm.space(cs[at]) || one_of(cs, at, ".:܀")
 }
 
-/// The title that runs along the top of a page: a book's name and then "chapter".
-pub fn running_title(cs: [u32]) -> bool {
+/// Whether a line is short enough to be a heading: 24 characters and three words.
+pub fn short(cs: [u32]) -> bool {
+    let words: u64 = 0
+    for i in 0..cs.len { if !syriac.norm.space(cs[i]) && (i == 0 || syriac.norm.space(cs[i - 1])) { words += 1 } }
+    cs.len <= 24 && words <= 3
+}
+
+/// The title that runs along the top of a page: a book's name (its first word, and what the next begins with), and later one of `ends`.
+pub fn running_title(cs: [u32], titles: [(str, str)], ends: [str]) -> bool {
     let from: Option<u64> = .None
     for i in 0..cs.len {
-        for (word, more) in [("ܟܪܘܙܘܬܐ", "ܕ"), ("ܦܪܟܣܝܣ", ""), ("ܐܓܪܬܐ", "ܕ"), ("ܓܠܝܢܐ", "")] {
+        for (word, more) in titles {
             let .Some(e) = at_word(cs, i, word) else { continue }
             let end = e
-            if !more.is_empty() { let s = skip(cs, e); if s == e || !one_of(cs, s, more) { continue }; end = s + 1 }
+            if !more.is_empty() { let s = skip(cs, e); if s == e { continue }; let .Some(m) = at_word(cs, s, more) else { continue }; end = m }
             if end < (from ?? std.u64.MAX) { from = .Some(end) }
         }
     }
     let .Some(f) = from else { return false }
-    for i in f..cs.len { if at_word(cs, i, "ܦܠܐܘܢ").is_some() { return true } }
+    for i in f..cs.len { for e in ends { if at_word(cs, i, e).is_some() { return true } } }
     false
 }
 
@@ -149,17 +215,60 @@ fn within(part: [u32], whole: [u32]) -> bool {
 /// A letter no Syriac verse has: Latin, Cyrillic or Arabic, or a digit.
 pub fn stray(c: u32) -> bool { digit(c) || (c < 0x80 && std.text.is_ascii_alpha(c.to_u8())) || (c >= 0x400 && c <= 0x4FF) || arabic(c) }
 
-/// Whether the token may be the number `want`, misread in one place.
-pub fn misread(token: [u32], want: i64) -> bool {
-    let got = [c for c in syriac.norm.inside(syriac.norm.bare(token)) if !stray(c)]
-    let real = printed(want)
-    if got.is_empty() || real.is_empty() { return false }
-    if got == real || (real.len() == 1 && got.len() == 2 && got[0] == real[0] && got[1] == real[0]) { return true }
-    if got.len() + 1 == real.len() { return within(got, real) }
-    if real.len() + 1 == got.len() { return within(real, got) }
-    if got.len() != real.len() { return false }
+/// How many letters there are, stops aside.
+pub fn number_letters(cs: [u32]) -> u64 {
+    let all = syriac.norm.bare(cs)
+    let edge = nfc.scalars(" .:܀")
+    let from: u64 = 0
+    let to = all.len()
+    while from < to && edge.contains(all[from]) { from += 1 }
+    while to > from && edge.contains(all[to - 1]) { to -= 1 }
+    to - from
+}
+
+fn bare_number(token: [u32]) -> Vec<u32> { [c for c in syriac.norm.inside(syriac.norm.bare(token)) if !stray(c)] }
+
+/// Each run of one letter as a single one.
+fn single(cs: [u32]) -> Vec<u32> { let out: Vec<u32> = []; for c in cs { if out.is_empty() || out[out.len() - 1] != c { out.push(c) } }; out }
+
+/// The number, when letters printed twice are taken once. .None when none was.
+pub fn undoubled(token: [u32]) -> Option<i64> {
+    let cs = bare_number(token)
+    let one = single(cs)
+    if cs.len() == one.len() { .None } else { syriac.norm.number(one) }
+}
+
+/// One letter lost, added, or taken for one like it.
+fn near(got: [u32], real: [u32], old: bool) -> bool {
+    if got.len + 1 == real.len { return within(got, real) }
+    if real.len + 1 == got.len { return within(real, got) }
+    if got.len != real.len { return false }
     let off: u64 = 0
     let place: u64 = 0
-    for i in 0..got.len() { if got[i] != real[i] { off += 1; place = i } }
-    off == 1 && alike(got[place], real[place])
+    for i in 0..got.len { if got[i] != real[i] { off += 1; place = i } }
+    off == 1 && (alike(got[place], real[place]) || (old && old_alike(got[place], real[place])))
+}
+
+/// What else is taken for what in the Old Testament's volumes: ܙ and ܛ.
+fn old_alike(a: u32, b: u32) -> bool {
+    let sets: [(u32, str); 2] = [(0x719, "ܨܢܐܫܩ"), (0x71B, "ܡܥ")]
+    for (c, others) in sets { let o = nfc.scalars(others); if (a == c && o.contains(b)) || (b == c && o.contains(a)) { return true } }
+    false
+}
+
+/// Whether the token may be the number `want`, misread in one place.
+pub fn misread(token: [u32], want: i64) -> bool {
+    let got = bare_number(token)
+    let real = printed(want)
+    if got.is_empty() || real.is_empty() { return false }
+    got == real || (real.len() == 1 && got.len() == 2 && got[0] == real[0] && got[1] == real[0]) || near(got, real, false)
+}
+
+/// The same for the Old Testament, where any letter may also be doubled.
+pub fn misread_old(token: [u32], want: i64) -> bool {
+    let got = bare_number(token)
+    let real = printed(want)
+    if got.is_empty() || real.is_empty() { return false }
+    let one = single(got)
+    got == real || one == real || near(got, real, true) || near(one, real, true)
 }

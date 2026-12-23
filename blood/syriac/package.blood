@@ -1,1 +1,1 @@
-Package { name: "syriac", entry: "syriac.main", caps: [.Fs, .Env, .Stdio], deps: [Dep { name: "nfc", source: .Path { path: "../nfc" } }] }
+Package { name: "syriac", entry: "syriac.main", caps: [.Fs, .Env, .Stdio], deps: [Dep { name: "nfc", source: .Path { path: "../nfc" } }, Dep { name: "regex", source: .Blood }] }

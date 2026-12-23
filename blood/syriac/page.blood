@@ -1,0 +1,59 @@
+/// The page files the OCR wrote: their lines in reading order, with what a parse asks of each line worked out once.
+namespace syriac.page
+
+pub struct Line {
+    pub page: i64
+    pub y: i64
+    pub height: i64
+    pub col: str
+    /// In order, and without its marks.
+    pub text: Vec<u32>
+    pub plain: Vec<u32>
+}
+
+pub struct Sheet { pub height: i64, pub top: i64, pub lines: Vec<Line> }
+
+pub fn field(v: std.json.Value, key: str, other: i64) -> i64 { match v.get_view(key) { .Some(x) => (x.as_f64() ?? other.to_f64()).to_i64(), .None => other } }
+pub fn words(v: std.json.Value, key: str) -> str { match v.get_view(key) { .Some(x) => x.as_str() ?? "", .None => "" } }
+pub fn part(of: i64, share: f64) -> i64 { (share * of.to_f64()).to_i64() }
+
+pub fn Line.new(page: i64, y: i64, col: str, raw: str) -> Line {
+    let text = syriac.norm.ordered(nfc.scalars(raw))
+    let plain = syriac.norm.trimmed(syriac.norm.bare(text))
+    Line { page, y, height: 0, col: col.clone(), text, plain }
+}
+
+/// A page's lines as the file has them. A line without a place stands at -1.
+pub fn sheet(v: std.json.Value, page: i64) -> Sheet {
+    let height: i64 = match v.get_view("image_size") { .Some(s) => match s.at_view(1) { .Some(h) => (h.as_f64() ?? 0.0).to_i64(), .None => 0 }, .None => 0 }
+    let top: i64 = match v.get_view("column_rule") { .Some(r) => field(r, "y_top", 0), .None => 0 }
+    let out = Sheet { height, top, lines: [] }
+    let .Some(lines) = v.get_view("lines") else { return out }
+    for i in 0..lines.len() {
+        let .Some(o) = lines.at_view(i) else { continue }
+        let l = Line.new(page, field(o, "y", -1), words(o, "col"), words(o, "text"))
+        l.height = field(o, "h", 0)
+        out.lines.push(move l)
+    }
+    out
+}
+
+/// A running title, a page's number or an ornament.
+pub fn noise(l: Line, height: i64) -> bool {
+    let y = std.num.max(l.y, 0)
+    if l.text.is_empty() || (height > 0 && y < part(height, 0.075)) || syriac.norm.count(l.text) == 0 || syriac.marks.running_title(l.plain, NT_TITLES, ["ܦܠܐܘܢ"]) { return true }
+    if l.plain.len() > 3 { return false }
+    for c in l.plain { if c == ':' || c == 0x703 || c == 0x704 || c == '.' { return false } }
+    syriac.norm.number(l.plain).is_some() && height > 0 && (y < part(height, 0.10) || y > part(height, 0.89))
+}
+
+/// Where a book begins, pieces of its ornamental title stand over the left column.
+pub fn banner(l: Line, s: Sheet) -> bool {
+    let y = std.num.max(l.y, 0)
+    l.col == "left" && s.height > 0 && ((s.top > part(s.height, 0.30) && y < s.top - 180) || (y < part(s.height, 0.36) && l.height >= 165))
+}
+
+/// A gap wide enough for a heading, between two lines of one column.
+pub fn gap(before: Line, l: Line) -> bool { l.y >= 0 && before.y >= 0 && l.page == before.page && l.col == before.col && l.y - before.y >= 250 }
+
+const NT_TITLES: [(str, str); 4] = [("ܟܪܘܙܘܬܐ", "ܕ"), ("ܦܪܟܣܝܣ", ""), ("ܐܓܪܬܐ", "ܕ"), ("ܓܠܝܢܐ", "")]

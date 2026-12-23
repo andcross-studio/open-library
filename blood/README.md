@@ -42,14 +42,18 @@ blood/tool release raw-ocr …              # page files from the OCR workers, a
 It takes the specs `scripts/export_open_release.py` takes, which stays beside it until 30 December 2026 in the same way. The archives hold the same
 bytes once unpacked. Compressed they come out slightly smaller, so their own checksums differ from what the Python would have given.
 
-The Syriac New Testament, from the page files of its OCR:
+The Syriac Peshitta, from the page files of its OCR:
 
 ```sh
+P=cc0/scripture/syriac-peshitta
 blood/tool syriac nt --pages DIR --fixes pipelines/syriac-peshitta/data/mosul-nt-fixes.json --out FILE --report FILE
+blood/tool syriac ot --vol1 DIR --vol2 DIR --corrections $P/peshitta-ot-mosul.corrections.jsonl --kjv data/scripture/kjv-versification.tsv \
+  --out1 FILE --out2 FILE --report FILE
 ```
 
-It makes `data/scripture/peshitta-nt-mosul1891.tsv` to the byte, as `parse_mosul_nt.py` does; that one also takes other page ranges and can compare
-the verses with a Greek New Testament. `syriac/compare_norm.py` and `syriac/compare_nt.py` hold the two against each other, on damaged pages too.
+They make the three published tables to the byte, as `parse_mosul_nt.py` and `parse_mosul_ot.py` do. Those two also compare the verses with Hebrew,
+Greek and Latin Bibles from a database, take other page ranges, and write the volumes into one file. `syriac/compare_norm.py`, `compare_nt.py` and
+`compare_ot.py` hold the two against each other, on damaged pages too.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 
