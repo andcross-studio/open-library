@@ -4,10 +4,10 @@ namespace release.ledger
 
 pub struct Bad { pub why: str }
 
-const OPS: [str; 27] = [
+const OPS: [str; 28] = [
     "text", "listed", "osis", "not-scripture", "note", "retitle", "voice", "merge", "retype", "drop", "drop-div", "rule", "lift", "front"
     "promote-div", "move", "author", "lineate", "list", "keep-untagged", "keep-markup", "keep-greek", "keep-unreferenced", "keep-prose"
-    "anchor", "class", "unresolved"
+    "anchor", "class", "unresolved", "normalize"
 ]
 const GROUPS: [str; 4] = ["text", "greek", "scripture", "numbering"]
 
@@ -77,6 +77,9 @@ pub fn check(v: std.json.Value, mut seen: Seen) fails { Bad } {
     let id = need(v, "id", op)?
     if op == "osis" {
         let _ = need(v, "osis", op)?
+    } else if op == "normalize" {
+        let _ = need(v, "house", op)?
+        if !has(["NFC", "NFD", "NFKC", "NFKD"], release.value.text(v, "form") ?? "") { fail Bad { why: "normalize: 'form' ${release.value.shown(v.get_view("form"))} must be one of NFC, NFD, NFKC, NFKD" } }
     } else if op == "text" {
         let _ = need(v, "wrong", op)?
         let _ = need_any(v, "right", op)?

@@ -60,3 +60,24 @@ test "scans must be out of copyright on both sides of the Atlantic" {
     gate.checks.scans(v, mut out)
     assert out == ["cloud-ocr work a published 1931 > 1930", "cloud-ocr work b author_death 1956 > 1955"]
 }
+
+test "a ledger has the shape it's listed with, and a new one is standard" {
+    let index = std.json.Value.parse("{\"ledgers\":{\"new/corrections.jsonl\":\"verses\",\"cc0/editions/ccel-pd/corrections.jsonl\":\"work-blocks\",\"gone.corrections.jsonl\":\"standard\"},\"shapes\":{\"work-blocks\":{\"ops\":{\"text\":{\"required\":{\"block\":\"words\",\"box\":\"box\"},\"optional\":{\"n\":\"whole\"}}}}}}")?
+    let out: Vec<str> = []
+    let sound = gate.ledgers.listed(index, ["b.corrections.jsonl", "new/corrections.jsonl", "cc0/editions/ccel-pd/corrections.jsonl"], mut out)
+    assert sound == [("cc0/editions/ccel-pd/corrections.jsonl", "work-blocks")]
+    assert out == [
+        "cc0/restoration/ledgers.json: b.corrections.jsonl isn't listed; a new ledger is standard"
+        "cc0/restoration/ledgers.json: gone.corrections.jsonl is listed and isn't there"
+        "cc0/restoration/ledgers.json: new/corrections.jsonl is listed as verses and must be standard"
+    ]
+    for (line, why) in [
+        ("\"op\":\"text\",\"block\":\"a\",\"box\":[1,2,3,4],\"n\":1", "")
+        ("\"op\":\"set\"", "l:1: unknown op 'set'")
+        ("\"op\":\"text\",\"block\":\"a\"", "l:1: op 'text': missing field 'box'")
+        ("\"op\":\"text\",\"block\":\"\",\"box\":[1,2,3,4]", "l:1: op 'text': field 'block' must be words")
+        ("\"op\":\"text\",\"block\":\"a\",\"box\":[1,2,3]", "l:1: op 'text': field 'box' must be box")
+        ("\"op\":\"text\",\"block\":\"a\",\"box\":[1,2,3,4],\"n\":1.5", "l:1: op 'text': field 'n' must be whole")
+        ("\"op\":\"text\",\"block\":\"a\",\"box\":[1,2,3,4],\"x\":1", "l:1: op 'text': unknown field 'x'")
+    ] { assert gate.ledgers.check("{$line}\n", "l", "work-blocks", index) == why }
+}

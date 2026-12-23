@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Transparent 'Classic Car Restoration' Ledger validator, applier, and exporter.
 
-Implements the canonical 27-op `*.corrections.jsonl` restoration ledger format:
-  - Strict validation of all 27 canonical op types and shared metadata
+Implements the canonical 28-op `*.corrections.jsonl` restoration ledger format:
+  - Strict validation of all 28 canonical op types and shared metadata
   - Exact-match `op: "text"` applier (fails loudly on any missed target)
   - Upstream-fix recorder for `op: "listed"`
   - House-rule (`"house"` / `HOUSE_FORM_RULES`) aggregator
@@ -21,6 +21,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
@@ -55,6 +56,7 @@ CANONICAL_OPS: Tuple[str, ...] = (
     "anchor",
     "class",
     "unresolved",
+    "normalize",
 )
 CANONICAL_OP_SET = frozenset(CANONICAL_OPS)
 
@@ -68,6 +70,8 @@ KEEP_OPS = frozenset(
         "keep-prose",
     }
 )
+
+NORMAL_FORMS: Tuple[str, ...] = ("NFC", "NFD", "NFKC", "NFKD")
 
 VALID_GROUPS: Tuple[str, ...] = ("text", "greek", "scripture", "numbering")
 GROUP_TITLES: Dict[str, str] = {
@@ -88,6 +92,7 @@ RULE_NOTES: Dict[str, str] = {
 }
 
 HOUSE_RULE_DESCRIPTIONS: Dict[str, str] = {
+    "unicode-nfc": "Unicode normalised to its composed form (NFC): the same letters and accents, each stored one way.",
     "typography": "Typography made consistent: dashes closed up, curly quotes, spacing, and no-break spaces.",
     "supplied-italic": "Words the translators supplied, bracketed in the source, set in italic.",
     "reporter-voice": "A later author’s narration framing a preserved Father’s words, bracketed in the source, set in reporter voice without brackets.",
@@ -120,7 +125,7 @@ _HTML_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 
 
 class LedgerValidationError(ValueError):
-    """Raised when a restoration ledger op violates the 27-op schema."""
+    """Raised when a restoration ledger op violates the 28-op schema."""
 
 
 class MissedTargetError(LookupError):
@@ -291,7 +296,7 @@ def diff_window(was: str, now: str) -> Tuple[str, str]:
 
 
 # ---------------------------------------------------------------------------
-# Validation for all 27 canonical ops
+# Validation for all 28 canonical ops
 # ---------------------------------------------------------------------------
 
 
@@ -347,7 +352,7 @@ class _LedgerState:
 
 
 def validate_op(op_obj: Any, state: Optional[_LedgerState] = None) -> str:
-    """Validate a single restoration op dict against the 27-op schema.
+    """Validate a single restoration op dict against the 28-op schema.
 
     Returns the validated `op` name or raises `LedgerValidationError`.
     """
@@ -366,6 +371,13 @@ def validate_op(op_obj: Any, state: Optional[_LedgerState] = None) -> str:
 
     elif op_name == "not-scripture":
         _require_str(op_obj, "id", op_name, allow_empty=False)
+
+    elif op_name == "normalize":
+        _require_str(op_obj, "id", op_name, allow_empty=False)
+        _require_str(op_obj, "house", op_name, allow_empty=False)
+        form = op_obj.get("form")
+        if form not in NORMAL_FORMS:
+            raise LedgerValidationError(f"normalize: 'form' {form!r} must be one of {', '.join(NORMAL_FORMS)}")
 
     elif op_name == "text":
         _require_str(op_obj, "id", op_name, allow_empty=False)
@@ -579,7 +591,8 @@ def apply_text_ops(
     blocks: Mapping[str, str],
     entries: Sequence[LedgerEntry],
 ) -> Tuple[Dict[str, str], Dict[str, List[LedgerEntry]]]:
-    """Apply every `op: "text"` entry in order using exact substring matching.
+    """Apply every `op: "text"` entry in order using exact substring matching, and every
+    `op: "normalize"` where it stands among them (`id: "*"` is every block).
 
     Returns `(updated_blocks, applied_by_id)`.
     Raises `MissedTargetError` loudly if a block id does not exist or if `wrong`
@@ -589,6 +602,16 @@ def apply_text_ops(
     applied: Dict[str, List[LedgerEntry]] = {}
 
     for entry in entries:
+        if entry.op == "normalize":
+            target = entry.data["id"]
+            if target != "*" and target not in updated:
+                raise MissedTargetError(f"{entry.src}: normalize op targets unknown block id {target!r}")
+            for bid in list(updated) if target == "*" else [target]:
+                normal = unicodedata.normalize(entry.data["form"], updated[bid])
+                if normal != updated[bid]:
+                    updated[bid] = normal
+                    applied.setdefault(bid, []).append(entry)
+            continue
         if entry.op != "text":
             continue
         bid = entry.data["id"]
@@ -700,7 +723,7 @@ def aggregate_house_rules(entries: Sequence[LedgerEntry]) -> Dict[str, HouseRule
         bid = entry.data.get("id") if isinstance(entry.data.get("id"), str) else None
         h_rule = is_house_op(entry.data)
         if h_rule:
-            record(h_rule, bid)
+            record(h_rule, None if bid == "*" else bid)
         elif entry.op == "voice":
             record("reporter-voice", bid)
 
@@ -1031,7 +1054,7 @@ def export_andcross_book(
         and ``counts``.
     """
     raw_markup: Dict[str, str] = {str(b["id"]): str(b.get("markup", "")) for b in blocks}
-    corrected_markup, _ = apply_text_ops(raw_markup, entries)
+    corrected_markup, applied_by_id = apply_text_ops(raw_markup, entries)
 
     fixes = extract_fixes(entries)
     fix_by_line: Dict[int, Fix] = {f.source_line: f for f in fixes if f.source_line}
@@ -1065,6 +1088,11 @@ def export_andcross_book(
             continue
 
         h_rule = is_house_op(d)
+        if h_rule and op == "normalize":   # only the blocks it changed
+            for bid, done in applied_by_id.items():
+                if any(e is entry for e in done):
+                    house_by_id.setdefault(bid, set()).add(h_rule)
+            continue
         if h_rule:
             bid = d.get("id")
             if isinstance(bid, str):

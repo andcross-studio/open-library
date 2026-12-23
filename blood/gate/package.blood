@@ -1,1 +1,1 @@
-Package { name: "gate", entry: "gate.main", caps: [.Fs, .Env, .Stdio, .Process], deps: [Dep { name: "regex", source: .Blood }] }
+Package { name: "gate", entry: "gate.main", caps: [.Fs, .Env, .Stdio, .Process], deps: [Dep { name: "regex", source: .Blood }, Dep { name: "release", source: .Path { path: "../release" }, caps: [.Fs, .Env, .Stdio] }] }

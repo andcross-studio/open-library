@@ -49,6 +49,8 @@ test "a ledger is held to its shape" {
     assert ledger("# a note\n\n{\"op\":\"text\",\"id\":\"p\",\"wrong\":\"a\",\"right\":\"\"}\n") == "1"
     assert ledger("{\"op\":\"nope\"}") == "l:1: unknown correction op 'nope'"
     assert ledger("{\"op\":\"text\",\"id\":\"p\",\"wrong\":\"\",\"right\":\"\"}") == "l:1: op 'text': field 'wrong' must be non-empty"
+    assert ledger("{\"op\":\"normalize\",\"id\":\"*\",\"form\":\"NFC\",\"house\":\"unicode-nfc\"}") == "1"
+    assert ledger("{\"op\":\"normalize\",\"id\":\"*\",\"form\":\"nfc\",\"house\":\"unicode-nfc\"}") == "l:1: normalize: 'form' 'nfc' must be one of NFC, NFD, NFKC, NFKD"
     let retitle = "{\"op\":\"retitle\",\"id\":\"d\",\"was\":\"a\",\"title\":\"b\",\"note\":\"c\"}\n"
     assert ledger("$retitle$retitle") == "l:2: retitle: 'd' retitled twice"
 }

@@ -1,0 +1,83 @@
+{
+ "format": "openlib-ledger-shapes/1",
+ "note": "Every correction ledger here and the shape of its lines. `standard` is SCHEMA.md; a new ledger is always standard. The other shapes are older, and which ledgers have them is a closed list.",
+ "ledgers": {
+  "cc0/editions/ccel-pd/corrections.jsonl": "work-blocks",
+  "cc0/editions/restore-classics/corrections.jsonl": "work-blocks",
+  "cc0/editions/restore-classics/proofread/bernard-song-of-songs-eales-1895/corrections.jsonl": "standard",
+  "cc0/editions/restore-classics/proofread/lawrence-practice-revell-1895/corrections.jsonl": "standard",
+  "cc0/editions/restore-classics/proofread/procopius-buildings-stewart-1888/corrections.jsonl": "standard",
+  "cc0/editions/restore-classics/proofread/teresa-interior-castle-dalton-1852/corrections.jsonl": "standard",
+  "cc0/editions/restore-classics/proofread/teresa-way-of-perfection-dalton-1852/corrections.jsonl": "standard",
+  "cc0/pipelines/hymns/corrections/olney-1779.corrections.jsonl": "hymn-titles",
+  "cc0/scripture/syriac-peshitta/peshitta-ot-mosul.corrections.jsonl": "verses",
+  "data/lexicon/syriac/jennings-1926.corrections.jsonl": "table-rows",
+  "data/ocr/december-2026/aristides-apology-1891.corrections.jsonl": "standard",
+  "data/ocr/december-2026/bright-canons-four-councils-1892.corrections.jsonl": "standard",
+  "data/ocr/december-2026/jennings-syriac-lexicon-1926.corrections.jsonl": "standard",
+  "data/ocr/december-2026/odes-solomon-harris-1911.corrections.jsonl": "scan-words"
+ },
+ "shapes": {
+  "hymn-titles": {
+   "about": "A hymn's title as one printing gives it, named by the printing. cc0/pipelines/hymns/hymns.py applies it.",
+   "ops": {
+    "retitle": {
+     "required": {"hymn": "words", "field": "words", "before": "words", "after": "words", "kind": "words", "note": "words", "evidence": "object"},
+     "optional": {"aka": "texts"}
+    }
+   }
+  },
+  "work-blocks": {
+   "about": "A block of one work's parsed source: `find` stands in it once and becomes `replace`. `marker` does the same to a commentary's verse marker. The CCEL and restore-classics builds apply it.",
+   "ops": {
+    "text": {
+     "required": {"work_id": "words", "block": "words", "find": "words", "replace": "text", "rule": "words", "note": "words", "why": "words"},
+     "optional": {}
+    },
+    "marker": {
+     "required": {"work_id": "words", "marker": "words", "find": "words", "replace": "text", "rule": "words", "note": "words", "why": "words"},
+     "optional": {}
+    }
+   }
+  },
+  "verses": {
+   "about": "A verse, named by its OSIS code and volume. pipelines/syriac-peshitta/parse_mosul_ot.py applies it. In `text`, `before` becomes `after`; `listed` gives a verse the scan lacks, with where it was taken from.",
+   "ops": {
+    "text": {
+     "required": {"volume": "words", "osis": "words", "pdf_page": "whole", "before": "text", "after": "text", "rule": "words", "why": "words"},
+     "optional": {"split_into": "object"}
+    },
+    "listed": {
+     "required": {"volume": "words", "osis": "words", "kind": "words", "was": "text", "now": "text", "source": "words", "rule": "words", "why": "words", "note": "words"},
+     "optional": {"pdf_page": "whole", "was-none": "flag", "after_osis": "words", "before_osis": "words", "prepend": "flag"}
+    }
+   }
+  },
+  "table-rows": {
+   "about": "Fields of one row of a table, named by the table's file and the row's id. `before` and `after` hold the same fields.",
+   "ops": {
+    "set": {
+     "required": {"collection": "words", "id": "words", "what": "text", "before": "object", "after": "object", "kind": "words", "rule": "words", "match_score": "number", "evidence": "words"},
+     "optional": {"uncertain": "text"}
+    }
+   }
+  },
+  "scan-words": {
+   "about": "Words on a scanned page, named by the page, their number `n` on it (a fraction such as 4.5 puts words between two others), the OCR lines and their box in pixels.",
+   "ops": {
+    "text": {
+     "required": {"work": "words", "pdf_page": "whole", "n": "number", "ocr_lines": "wholes", "box": "box", "before": "text", "after": "text", "kind": "words", "script": "words", "decided_by": "words", "why": "words"},
+     "optional": {"role": "words"}
+    },
+    "insert": {
+     "required": {"work": "words", "pdf_page": "whole", "n": "number", "ocr_lines": "wholes", "box": "box", "before": "text", "after": "words", "kind": "words", "script": "words", "decided_by": "words", "why": "words"},
+     "optional": {"role": "words"}
+    },
+    "delete": {
+     "required": {"work": "words", "pdf_page": "whole", "n": "number", "ocr_lines": "wholes", "box": "box", "before": "words", "after": "text", "kind": "words", "script": "words", "decided_by": "words", "why": "words"},
+     "optional": {"role": "words"}
+    }
+   }
+  }
+ }
+}

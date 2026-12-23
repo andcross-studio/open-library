@@ -41,7 +41,7 @@ Every GitHub Release built by [`scripts/export_open_release.py`](../scripts/expo
 - **Word Alignments & Verse Mappings:** Universal Hub-aligned word alignments (`pipelines/word-align/`), KJV/LXX versification tables (`data/scripture/`), poetic lineation ratios (`data/scripture/poetic-structure.tsv`), and Church History chronology (`data/chronology/`).
 
 ### C. Classic Car Restoration Ledgers (`category: "restoration"`)
-- Per-volume `*.corrections.jsonl` ledgers (all 27 canonical ops validated before packaging) alongside optional companion `corrections-note.md` editorial introductions (`CC0-1.0`). See [`cc0/restoration/SCHEMA.md`](../cc0/restoration/SCHEMA.md).
+- Per-volume `*.corrections.jsonl` ledgers (all 28 canonical ops validated before packaging) alongside optional companion `corrections-note.md` editorial introductions (`CC0-1.0`). See [`cc0/restoration/SCHEMA.md`](../cc0/restoration/SCHEMA.md).
 
 ---
 
