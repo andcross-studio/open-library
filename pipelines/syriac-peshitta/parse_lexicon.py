@@ -33,6 +33,8 @@ if str(HERE) not in sys.path:
 
 import syriac_norm as sn  # noqa: E402
 
+PUBLISHED = (REPO_ROOT / "data" / "lexicon").resolve()
+
 # Standard Syriac abjad order (22 consonants)
 SYRIAC_ABJAD = "ܐܒܓܕܗܘܙܚܛܝܟܠܡܢܣܥܦܨܩܪܫܬ"
 ABJAD_INDEX = {ch: idx for idx, ch in enumerate(SYRIAC_ABJAD)}
@@ -704,6 +706,14 @@ def apply_ledger(rows: List[Dict[str, str]], ledger: Path) -> int:
     return done
 
 
+def refuse_published(out_dir: Path) -> None:
+    """Stop before anything is written where published tables are: this repository's lexicon folder, or any folder with a correction
+    ledger in it (another checkout's). A published table changes only through its ledger, and its ids never change."""
+    real = out_dir.resolve()
+    if real == PUBLISHED or PUBLISHED in real.parents or (real.is_dir() and any(real.glob("*.corrections.jsonl"))):
+        raise SystemExit(f"parse_lexicon: {out_dir} holds published tables, and this never writes over one. Write to build/lexicon/ and compare.")
+
+
 def write_lexicon_tsvs(
     source_key: str,
     rows: Sequence[Dict[str, str]],
@@ -713,6 +723,7 @@ def write_lexicon_tsvs(
 ) -> List[Path]:
     """Write structured lexicon TSV(s), automatically splitting into `-a.tsv`, `-b.tsv`, ...
     if a single file would exceed `max_file_bytes` (keeping well below the 5 MiB OSS gate)."""
+    refuse_published(out_dir)
     meta = SOURCE_META[source_key]
     out_dir.mkdir(parents=True, exist_ok=True)
     header_block = "\n".join(meta["header"]) + "\n"
@@ -796,11 +807,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     sources = sorted(SOURCE_META.keys()) if args.all else ([args.source] if args.source else ["jennings"])
     data_dir = args.data_dir.expanduser().resolve()
+    refuse_published(args.out_dir)   # before the minutes of parsing
 
     for src in sources:
         ocr_dir = data_dir / "ocr-out" / SOURCE_META[src]["ocr_subdir"]
         rows = parse_source_pages(src, ocr_dir, max_def_chars=args.max_def_chars)
-        fixed = apply_ledger(rows, args.ledger_dir / f"{SOURCE_META[src]['out_stem']}.corrections.jsonl")
+        if src == "payne-smith":   # numbered by position, and its published ids are fixed: this output is only for comparing
+            print("[parse_lexicon] payne-smith: the ids here are not the published ones; its ledger belongs to the published table")
+        fixed = 0 if src == "payne-smith" else apply_ledger(rows, args.ledger_dir / f"{SOURCE_META[src]['out_stem']}.corrections.jsonl")
         files = write_lexicon_tsvs(src, rows, args.out_dir)
         uniq_keys = len({r["consonantal_key"] for r in rows})
         sizes = ", ".join(f"{f.name} ({f.stat().st_size / 1024:.1f} KiB)" for f in files)

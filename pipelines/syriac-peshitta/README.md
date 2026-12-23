@@ -66,7 +66,7 @@ SYRPESHITTA_DATA=/path/to/syriac-peshitta-data \
 
 # 2. Parse into build/lexicon/, with Jennings's 2,088 corrections applied from its ledger. The published tables are not touched:
 #    Jennings comes out as published. Payne Smith does not: until 23 December 2026 each run could keep or drop a few headwords by chance,
-#    and ids are numbered by position. Don't copy it over the published table, whose ids are in use.
+#    and ids are numbered by position. Published ids are permanent, so its table changes only through its ledger (data/lexicon/README.md).
 SYRPESHITTA_DATA=/path/to/syriac-peshitta-data \
   python3 -I pipelines/syriac-peshitta/parse_lexicon.py --all
 
@@ -76,7 +76,7 @@ python3 -I pipelines/syriac-peshitta/syriac_morph.py \
   --lexicon-dir data/lexicon/syriac
 ```
 
-- **Committed pure-PD lexicons:** `data/lexicon/syriac/jennings-1926.tsv` (2,693 entries, 483 KiB) and `data/lexicon/syriac/payne-smith-1903.tsv` (13,517 entries, 2.45 MiB) — **16,210 total entries** across **13,061 unique consonantal keys** and all 22 Syriac letters.
+- **Committed pure-PD lexicons:** `data/lexicon/syriac/jennings-1926.tsv` (2,693 entries, 483 KiB) and `data/lexicon/syriac/payne-smith-1903.tsv` (13,516 entries, 2.45 MiB) — **16,209 total entries** across **13,061 unique consonantal keys** and all 22 Syriac letters.
 - **Mosul 1891 NT coverage:** **95.44%** (**105,168 / 110,193** tokens across all 7,953 verses; 19,240 exact, 31,185 irregular/paradigm, 53,648 morphological, 1,095 conservative `ܕ↔ܪ` fuzzy; balanced 52,302 Jennings / 52,866 Payne Smith).
 
 ## Pilot headline findings
