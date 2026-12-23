@@ -1,0 +1,291 @@
+/// The entries of the two Syriac lexicons, Jennings (1926) and Payne Smith (1903), from the page files their OCR wrote. The books are in the
+/// order of the alphabet, so a page's letter tells a misread headword from a right one.
+/// As pipelines/syriac-peshitta/parse_lexicon.py, choice for choice.
+namespace syriac.lexicon
+
+const LETTERS: str = "ܐܒܓܕܗܘܙܚܛܝܟܠܡܢܣܥܦܨܩܪܫܬ"
+
+/// What each letter, in that order, is misread as at a word's head.
+const MISTAKEN: [str; 22] = ["ܕܙܠܪ", "ܟܢ", "ܠܥ", "ܐܙܪ", "ܚܣ", "ܕܙܝܪ", "ܐܕܘܪ", "ܗܝܥ", "ܨܬ", "ܘܚܢ", "ܒܡܢ", "ܐܓܥ", "ܟܣ", "ܒܝܟ", "ܡܦܩ", "ܓܠܨ", "ܣܩ", "ܛܥ", "ܣܦ", "ܕܘܙ", "ܣܬ", "ܐܛ"]
+pub struct Row { pub id: str, pub lemma: str, pub key: str, pub part: str, pub gloss: str, pub text: str, pub page: i64, primary: bool }
+
+struct Line { starts: bool, heads: Vec<str>, rest: str, whole: str }
+pub struct Page { pdf: i64, printed: i64, lines: Vec<Line> }
+
+pub fn page(v: std.json.Value) -> Page {
+    let pdf = syriac.page.field(v, "pdf_page", 0)
+    let out = Page { pdf, printed: syriac.page.field(v, "printed_page", pdf), lines: [] }
+    let .Some(columns) = v.get_view("columns") else { return out }
+    for i in 0..columns.len() {
+        let .Some(c) = columns.at_view(i) else { continue }
+        let .Some(lines) = c.get_view("lines") else { continue }
+        for k in 0..lines.len() {
+            let .Some(l) = lines.at_view(k) else { continue }
+            let heads: Vec<str> = []
+            if l.get_view("headwords") is .Some(hs) { for j in 0..hs.len() { if hs.at_view(j) is .Some(h) { heads.push(h.as_str() ?? "") } } }
+            let starts = match l.get_view("is_entry_start") { .Some(b) => b.as_bool() ?? false, .None => false }
+            out.lines.push(Line { starts: starts && !heads.is_empty(), heads, rest: syriac.page.words(l, "eng_rest"), whole: syriac.page.words(l, "eng_full") })
+        }
+    }
+    out
+}
+
+/// The consonants alone, a final semkath as any other.
+fn bones(cs: [u32]) -> Vec<u32> { [if c == 0x724 { 0x723 } else { c } for c in syriac.norm.bare(cs) if syriac.norm.consonant(c)] }
+
+fn place(c: u32) -> Option<u64> { nfc.scalars(LETTERS).find_index({ x => x == c }) }
+
+/// A page's letter, and the letters its entries may begin with, a bit for each.
+struct Section { letter: u64, allowed: u32 }
+
+const EVERY: u32 = 0x3FFFFF
+/// Payne Smith's addenda begin here, in no order.
+const ADDENDA: i64 = 640
+
+/// Gives each page its letter: the run through the alphabet, never backwards, that agrees with the most headwords.
+fn sections(pages: Vec<Page>, ps: bool) -> Vec<Section> {
+    let counts: Vec<Vec<f64>> = []
+    for p in pages {
+        if ps && p.pdf >= ADDENDA { continue }
+        let n: Vec<f64> = [0.0 for _ in 0..22u64]
+        for l in p.lines { if l.starts { let b = bones(nfc.scalars(l.heads[0])); if !b.is_empty() { if place(b[0]) is .Some(k) { n[k] += 1.0 } } } }
+        counts.push(n)
+    }
+    let assigned: Vec<u64> = []
+    if !counts.is_empty() {
+        let score = counts[0].clone()
+        let back: Vec<Vec<u64>> = [[c for c in 0..22u64]]
+        for i in 1..counts.len() {
+            let now: Vec<f64> = []
+            let from: Vec<u64> = []
+            let best = -1.0e18
+            let best_at: u64 = 0
+            for c in 0..22u64 {
+                if score[c] > best { best = score[c]; best_at = c }
+                let step = best - 0.1
+                if score[c] >= step { now.push(score[c] + counts[i][c]); from.push(c) } else { now.push(step + counts[i][c]); from.push(best_at) }
+            }
+            score = move now
+            back.push(from)
+        }
+        let c: u64 = 0
+        for k in 1..22u64 { if score[k] > score[c] { c = k } }
+        let backwards: Vec<u64> = [c]
+        for i in 1..counts.len() { c = back[counts.len() - i][c]; backwards.push(c) }
+        assigned = [backwards[backwards.len() - 1 - i] for i in 0..backwards.len()]
+    }
+    let out: Vec<Section> = []
+    let i: u64 = 0
+    for p in pages {
+        if ps && p.pdf >= ADDENDA { out.push(Section { letter: 0, allowed: EVERY }); continue }
+        let lo = if i > 0 { assigned[i - 1] } else { assigned[i] }
+        let hi = if i + 1 < assigned.len() { assigned[i + 1] } else { assigned[i] }
+        let allowed: u32 = 0
+        for k in lo..hi + 1 { allowed = allowed | (1u32 << k.to_u32()) }
+        out.push(Section { letter: assigned[i], allowed })
+        i += 1
+    }
+    out
+}
+
+fn may(c: u32, allowed: u32) -> bool { match place(c) { .Some(k) => (allowed >> k.to_u32()) & 1 == 1, .None => false } }
+
+/// Whether a word may begin here: with a letter of the page, or in Payne Smith with a verb's prefix before one.
+fn begins(b: Vec<u32>, allowed: u32, ps: bool) -> bool {
+    if b.is_empty() { return false }
+    if may(b[0], allowed) { return true }
+    if !ps { return false }
+    for prefix in ["ܐܬܬ", "ܡܬܬ", "ܐܫܬ", "ܡܫܬ", "ܐܬ", "ܡܬ", "ܐ", "ܡ", "ܬ"] {
+        let x = nfc.scalars(prefix)
+        if b.len() > x.len() && b.slice(0, x.len()) == x && may(b[x.len()], allowed) { return true }
+    }
+    false
+}
+
+fn one_of(b: Vec<u32>, words: [str]) -> bool { for w in words { if nfc.scalars(w) == b { return true } }; false }
+
+fn split(cs: Vec<u32>) -> Vec<Vec<u32>> {
+    let out: Vec<Vec<u32>> = []
+    let now: Vec<u32> = []
+    for c in cs { if syriac.norm.space(c) { if !now.is_empty() { out.push(now.clone()); now = [] } } else { now.push(c) } }
+    if !now.is_empty() { out.push(now) }
+    out
+}
+
+fn joined(ws: Vec<Vec<u32>>, gap: bool) -> Vec<u32> {
+    let out: Vec<u32> = []
+    for i in 0..ws.len() { if gap && i > 0 { out.push(' ') }; for c in ws[i] { out.push(c) } }
+    out
+}
+
+/// A headword put right where the page's place in the alphabet shows how, or .None when it can't be one.
+/// `near`: whether the entries before and after begin with the page's letter.
+fn headword(raw: str, s: Section, near: bool, primary: bool, ps: bool) -> Option<Vec<u32>> {
+    let all = split(syriac.norm.ordered(nfc.scalars(raw)))
+    let words: Vec<Vec<u32>> = [w.clone() for w in all if syriac.norm.count(w) > 0]
+    if words.is_empty() { return .None }
+    if words.len() >= 2 && !begins(bones(words[0]), s.allowed, ps) {
+        for k in 1..words.len() { if begins(bones(words[k]), s.allowed, ps) { words = words.slice(k, words.len()); break } }
+    }
+    if words.len() >= 2 {
+        let end = bones(words[words.len() - 1])
+        if end.len() == 1 && !one_of(end, ["ܐ", "ܒ", "ܕ", "ܠ"]) { words.truncate(words.len() - 1) }
+    }
+    let word = joined(words, true)
+    let b = bones(word)
+    if b.is_empty() || (b.len() == 1 && !may(b[0], s.allowed)) { return .None }
+    // a comma before the word, read as a letter
+    if b.len() >= 3 && (b[0] == 0x715 || b[0] == 0x719) && !may(b[0], s.allowed) && may(b[1], s.allowed) && (word[0] == 0x715 || word[0] == 0x719) {
+        let at: u64 = 1
+        while at < word.len() && pointing(word[at]) { at += 1 }
+        word = syriac.norm.trimmed(word.view_of()[at..])
+        b = bones(word)
+    }
+    // a word the reader broke in two, unless its first is one that stands before another
+    let parts = split(word)
+    if parts.len() == 2 && !one_of(bones(parts[0]), ["ܒܪ", "ܒܪܬ", "ܒܢܝ", "ܒܝܬ", "ܒܥܠ", "ܪܝܫ", "ܠܐ", "ܡܢ", "ܥܠ", "ܟܠ", "ܐܝܟ", "ܩܕܡ", "ܒܬܪ"]) { word = joined(parts, false); b = bones(word) }
+    if primary && b.len() >= 2 && !may(b[0], s.allowed) && near && !begins(b, s.allowed, ps) && nfc.scalars(MISTAKEN[s.letter]).contains(b[0]) {
+        for i in 0..word.len() { if syriac.norm.consonant(word[i]) { word[i] = nfc.scalars(LETTERS)[s.letter]; b = bones(word); break } }
+    }
+    if primary && !begins(b, s.allowed, ps) { return .None }
+    .Some(syriac.norm.ordered(word))
+}
+
+fn pointing(c: u32) -> bool { (c >= 0x730 && c <= 0x74A) || c == 0x304 || c == 0x307 || c == 0x308 || c == 0x323 || c == 0x331 || c == 0x711 }
+
+struct Entry { at: u64, heads: Vec<str>, rest: str, lines: Vec<str> }
+
+fn entries(pages: Vec<Page>) -> Vec<Entry> {
+    let out: Vec<Entry> = []
+    for i in 0..pages.len() {
+        for l in pages[i].lines {
+            if l.starts { out.push(Entry { at: i, heads: l.heads.clone(), rest: l.rest.clone(), lines: [l.rest.clone()] }); continue }
+            let t = syriac.gloss.strip(l.whole, "")
+            if !out.is_empty() && !t.is_empty() { out[out.len() - 1].lines.push(t) }
+        }
+    }
+    out
+}
+
+/// Every headword of every entry that stands up, in the book's order.
+fn expanded(p: syriac.patterns.Patterns, pages: Vec<Page>, ps: bool) -> Vec<Row> {
+    let places = sections(pages, ps)
+    let es = entries(pages)
+    let firsts: Vec<Option<u32>> = []
+    for e in es { let b = bones(nfc.scalars(e.heads[0])); firsts.push(if b.is_empty() { .None } else { .Some(b[0]) }) }
+    let out: Vec<Row> = []
+    for i in 0..es.len() {
+        let e = es[i]
+        let s = places[e.at]
+        let whole = syriac.gloss.clean(p, std.text.join(e.lines, " "))
+        let rest = syriac.gloss.clean(p, e.rest)
+        if syriac.gloss.characters(whole) < 3 { continue }
+        let part = syriac.gloss.part_of_speech(p, rest, whole)
+        let gloss = syriac.gloss.short(p, rest, whole, part)
+        if syriac.gloss.characters(gloss) < 2 { continue }
+        let letter: Option<u32> = .Some(nfc.scalars(LETTERS)[s.letter])
+        let near = (i == 0 || firsts[i - 1] == letter) && (i + 1 == es.len() || firsts[i + 1] == letter)
+        let seen: Vec<str> = []
+        for h in 0..e.heads.len() {
+            let .Some(word) = headword(e.heads[h], s, near, h == 0, ps) else { continue }
+            let key = syriac.norm.key(nfc.text(word))
+            let b = bones(word)
+            if b.is_empty() || b.len() > 20 || split(nfc.scalars(key)).len() > 2 { continue }
+            if b.len() == 1 && part != "num" && !one_of(b, ["ܐ", "ܒ", "ܕ", "ܘ", "ܠ"]) { continue }
+            if h > 0 {
+                if !begins(b, s.allowed, ps) { continue }
+                if !seen.is_empty() {
+                    let main = nfc.scalars(seen[0])
+                    let shared: Vec<u32> = []
+                    for c in b { if main.contains(c) && !shared.contains(c) { shared.push(c) } }
+                    if shared.len() < 2 { continue }
+                }
+            }
+            if seen.contains(key) { continue }
+            seen.push(key.clone())
+            out.push(Row { id: "", lemma: nfc.text(word), key, part: part.clone(), gloss: gloss.clone(), text: syriac.gloss.long(whole, 480), page: pages[e.at].printed, primary: h == 0 })
+        }
+    }
+    out
+}
+
+/// The entries of a book, without those that say the same of the same word, and at most four of a word. `prefix` and the place make the id.
+pub fn read(pages: Vec<Page>, ps: bool, prefix: str) -> Vec<Row> fails { regex.Refused } {
+    let p = syriac.patterns.Patterns.new()?
+    let out: Vec<Row> = []
+    let at: Map<str, u64> = Map.new()
+    let times: Map<str, u64> = Map.new()
+    for r in expanded(p, pages, ps) {
+        let pair = "${r.key}\t${syriac.gloss.key(p, r.gloss)}"
+        if at.lookup(pair) is .Some(k) {
+            let had = out[k]
+            if r.primary && (syriac.gloss.characters(r.lemma) > syriac.gloss.characters(had.lemma) || !had.primary) { out[k] = r.clone() }
+            continue
+        }
+        let n = times.lookup(r.key) ?? 0
+        if n >= 4 { continue }
+        at.insert(pair, out.len())
+        times.insert(r.key.clone(), n + 1)
+        out.push(r.clone())
+    }
+    for i in 0..out.len() { let n = std.text.show(i + 100_001); out[i].id = "$prefix:${n[1..]}" }
+    out
+}
+
+pub struct BadLedger { pub line: u64, pub why: str }
+
+fn at_field(r: Row, name: str) -> str {
+    if name == "lemma" { r.lemma.clone() } else if name == "consonantal_key" { r.key.clone() } else if name == "pos" { r.part.clone() }
+    else if name == "short_gloss" { r.gloss.clone() } else if name == "definition" { r.text.clone() } else if name == "page" { std.text.show(r.page) } else { "" }
+}
+
+/// Carries out a ledger of the `table-rows` shape (cc0/restoration/ledgers.json). A row that no longer reads as the ledger's `before` stops
+/// it: the ledger was made for another parse. How many operations there were.
+pub fn correct(mut rows: Vec<Row>, text: str) -> i64 fails { BadLedger } {
+    let at: Map<str, u64> = Map.new()
+    for i in 0..rows.len() { at.insert(rows[i].id.clone(), i) }
+    let done: i64 = 0
+    let n: u64 = 0
+    for line in text.split("\n") {
+        n += 1
+        if line.trim().is_empty() || line.starts_with("#") { continue }
+        let op = try { std.json.Value.parse(line)? } catch { std.json.Bad { .. } => { fail BadLedger { line: n, why: "it isn't JSON" } } }
+        let id = syriac.page.words(op, "id")
+        let .Some(i) = at.lookup(id) else { fail BadLedger { line: n, why: "there's no $id" } }
+        if syriac.page.words(op, "op") != "set" { fail BadLedger { line: n, why: "the operation isn't set" } }
+        for side in ["before", "after"] {
+            let .Some(v) = op.get_view(side) else { fail BadLedger { line: n, why: "it has no $side" } }
+            for name in ["lemma", "consonantal_key", "pos", "short_gloss", "definition"] {
+                let .Some(x) = v.get_view(name) else { continue }
+                let value = x.as_str() ?? ""
+                if side == "before" { if at_field(rows[i], name) != value { fail BadLedger { line: n, why: "$id has another $name than the ledger expects" } } }
+                else if name == "lemma" { rows[i].lemma = value } else if name == "consonantal_key" { rows[i].key = value } else if name == "pos" { rows[i].part = value }
+                else if name == "short_gloss" { rows[i].gloss = value } else { rows[i].text = value }
+            }
+        }
+        done += 1
+    }
+    done
+}
+
+const JENNINGS: str = """
+# Syriac-English Lexicon: William Jennings, Lexicon to the Syriac New Testament (Oxford: Clarendon Press, 1926; Pure Public Domain)
+# Source: Internet Archive lexicontosyriacn0000jenn.pdf (sha256 8f816ef06f43d6c14abc1dabe4cb2104b6ed796fdb6e9b1e787e3045c5603d69)
+# OCR: Tesseract 5 (Apache-2.0 eng + tessdata_best/syr.traineddata); zero SEDRA/ETCBC/CAL/NC/ND data.
+
+"""
+const PAYNE_SMITH: str = """
+# Syriac-English Lexicon: J. Payne Smith (Mrs. Margoliouth), A Compendious Syriac Dictionary (Oxford: Clarendon Press, 1903; Pure Public Domain)
+# Source: Internet Archive compendioussyria00payn.pdf (sha256 499e33f120257eab553c80504508132dcb72c26c4042b184225a492d45741ab2)
+# OCR: Tesseract 5 (Apache-2.0 eng + tessdata_best/syr.traineddata); zero SEDRA/ETCBC/CAL/NC/ND data.
+
+"""
+
+/// A row a line, under the table's heading.
+pub fn table(rows: Vec<Row>, ps: bool) -> str {
+    let out: str = if ps { PAYNE_SMITH.clone() } else { JENNINGS.clone() }
+    out.push("id\tlemma\tconsonantal_key\tpos\tshort_gloss\tdefinition\tsource\tpage\n")
+    let source = if ps { "payne-smith-1903" } else { "jennings-1926" }
+    for r in rows { out.push("${r.id}\t${r.lemma}\t${r.key}\t${r.part}\t${r.gloss}\t${r.text}\t$source\t${r.page}\n") }
+    out
+}

@@ -78,3 +78,25 @@ test "a ledger's corrections" {
     assert std.text.join(["${v.osis}${v.text}${v.page}" for v in verses], " ") == "aܐ ܓ2 cܗ3 bܕ2"
     assert done.text == 1 && done.listed == 1 && done.other == 1 && done.missed.len() == 1
 }
+
+test "a lexicon's English" {
+    let p = syriac.patterns.Patterns.new()?
+    assert syriac.gloss.clean(p, "hus- band ,\t £ x f, y") == "husband, f. x f. y"
+    for (text, part, gloss) in [
+        ("m. a loss; ruin", "noun", "a loss"), ("fut. xx. to perish, Mt. x 4", "verb", "to perish"), ("adj. from abc def. holy. x", "adj", "holy")
+        ("adv. quickly", "adv", "quickly"), ("Abraham, son of Terah", "proper", "Abraham, son of Terah"), ("gushed, flowed", "verb", "gushed, flowed"), ("came, went", "", "came, went")
+    ] {
+        assert syriac.gloss.part_of_speech(p, text, text) == part
+        assert syriac.gloss.short(p, text, text, part) == gloss
+    }
+    assert syriac.gloss.long("one two three", 9) == "one two…" && syriac.gloss.long("one", 9) == "one"
+}
+
+test "a lexicon's corrections stop on a row they weren't made for" {
+    let v = std.json.Value.parse("{\"pdf_page\":1,\"columns\":[{\"lines\":[{\"is_entry_start\":true,\"headwords\":[\"ܐܒܐ\"],\"eng_rest\":\"m. a father\",\"eng_full\":\"\"}]}]}")?
+    let rows = syriac.lexicon.read([syriac.lexicon.page(v)], false, "x")?
+    assert rows.len() == 1 && rows[0].id == "x:00001" && rows[0].key == "ܐܒܐ" && rows[0].gloss == "a father"
+    let op = "{\"op\":\"set\",\"id\":\"x:00001\",\"before\":{\"short_gloss\":\"a father\"},\"after\":{\"short_gloss\":\"father\"}}"
+    assert syriac.lexicon.correct(mut rows, op)? == 1 && rows[0].gloss == "father"
+    assert (try { let _ = syriac.lexicon.correct(mut rows, op)?; "" } catch { syriac.lexicon.BadLedger { why, .. } => why }) == "x:00001 has another short_gloss than the ledger expects"
+}
