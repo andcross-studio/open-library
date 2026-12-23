@@ -1,0 +1,184 @@
+/// One entry of a release: what it must say before it may be packed, and which archive it goes in.
+/// An archive holds one kind of licence only, so no term of one ever reaches the data of another.
+namespace release.item
+
+pub struct Refused { pub why: str }
+
+pub const KINDS: [str; 3] = ["bible", "reference", "restoration"]
+pub const BUCKETS: [str; 3] = ["cc0-pd", "cc-by", "cc-by-sa"]
+
+pub fn bucket_licence(bucket: str) -> str {
+    if bucket == "cc0-pd" { "CC0-1.0 / Worldwide Public Domain" }
+    else if bucket == "cc-by" { "CC BY 4.0 / Permissive Attribution (Apache-2.0 / MIT)" }
+    else { "CC BY-SA 4.0 (Isolated Share-Alike)" }
+}
+
+/// The licence an archive as a whole is under.
+fn archive_licence(bucket: str) -> str { if bucket == "cc0-pd" { "CC0-1.0" } else if bucket == "cc-by" { "CC-BY-4.0" } else { "CC-BY-SA-4.0" } }
+
+/// The ways a licence may be written, the licence each means, and its archive. What isn't here is refused.
+pub struct Named { pub written: str, pub id: str, pub bucket: str }
+
+pub const NAMES: [Named; 20] = [
+    Named { written: "pd", id: "PD", bucket: "cc0-pd" }
+    Named { written: "public-domain", id: "PD", bucket: "cc0-pd" }
+    Named { written: "public domain", id: "PD", bucket: "cc0-pd" }
+    Named { written: "worldwide-pd", id: "PD", bucket: "cc0-pd" }
+    Named { written: "cc0", id: "CC0-1.0", bucket: "cc0-pd" }
+    Named { written: "cc0-1.0", id: "CC0-1.0", bucket: "cc0-pd" }
+    Named { written: "cc0 1.0", id: "CC0-1.0", bucket: "cc0-pd" }
+    Named { written: "cc0 1.0 universal", id: "CC0-1.0", bucket: "cc0-pd" }
+    Named { written: "cc-by", id: "CC-BY-4.0", bucket: "cc-by" }
+    Named { written: "cc-by-4.0", id: "CC-BY-4.0", bucket: "cc-by" }
+    Named { written: "cc by 4.0", id: "CC-BY-4.0", bucket: "cc-by" }
+    Named { written: "cc-by-3.0", id: "CC-BY-3.0", bucket: "cc-by" }
+    Named { written: "cc by 3.0", id: "CC-BY-3.0", bucket: "cc-by" }
+    Named { written: "cc-by-3.0-br", id: "CC-BY-3.0-BR", bucket: "cc-by" }
+    Named { written: "cc by 3.0 br", id: "CC-BY-3.0-BR", bucket: "cc-by" }
+    Named { written: "apache-2.0", id: "Apache-2.0", bucket: "cc-by" }
+    Named { written: "mit", id: "MIT", bucket: "cc-by" }
+    Named { written: "cc-by-sa", id: "CC-BY-SA-4.0", bucket: "cc-by-sa" }
+    Named { written: "cc-by-sa-4.0", id: "CC-BY-SA-4.0", bucket: "cc-by-sa" }
+    Named { written: "cc by-sa 4.0", id: "CC-BY-SA-4.0", bucket: "cc-by-sa" }
+]
+
+const PROHIBITED: str = r"(?i)(?:\bCC[\s_-]*BY[\s_-]*(?:NC|ND)\b|\bBY[\s_-]*NC\b|\bBY[\s_-]*ND\b|\bNC[\s_-]*SA\b|\bNC[\s_-]*ND\b|\bNON[\s_-]*COMMERCIAL\b|\bNO[\s_-]*DERIV|\bALL[\s_-]*RIGHTS[\s_-]*RESERVED\b|\bARR\b|\bPROPRIETARY\b|\bPRIVATE\b|\bCOPYRIGHTED\b|\bRESTRICTED\b|\bOPENRAIL\b|\bA?GPL(?:[\s_-]*[0-9.]+)?\b|\bGFDL\b)"
+
+/// The Bibles under copyright, by the codes they go by. Each is written in two halves: the gate refuses the codes themselves.
+pub fn closed_bibles() -> Vec<str> {
+    let halves: [(str, str); 12] = [("n", "iv"), ("e", "sv"), ("n", "lt"), ("c", "sb"), ("na", "sb"), ("nk", "jv"), ("nr", "sv"), ("rs", "v"), ("ni", "rv"), ("amp", "c"), ("ms", "g"), ("hcs", "b")]
+    let out: Vec<str> = []
+    for (a, b) in halves { out.push("$a$b") }
+    out
+}
+
+pub struct Item {
+    pub id: str
+    pub category: str
+    pub path: str
+    pub license: str
+    pub bucket: str
+    pub title: str
+    pub language: str
+    pub attribution: str
+    pub archive_name: str
+    pub note: Option<str>
+    pub flags: Vec<str>
+}
+
+pub struct Rules { prohibited: regex.Matcher, closed: Vec<str> }
+
+pub fn Rules.new() -> Rules fails { regex.Refused } {
+    Rules { prohibited: regex.Matcher.compile(PROHIBITED, regex.CompileOptions { ucp: true })?, closed: closed_bibles() }
+}
+
+/// The archive a licence belongs in.
+pub fn bucket(r: Rules, licence: str) -> str fails { Refused } {
+    if release.value.blank(licence) { fail Refused { why: "Missing or empty license field" } }
+    let raw = licence.trim()
+    if regex.is_match(r.prohibited, raw) { fail Refused { why: "Prohibited license rejected: ${release.value.quoted(raw)}" } }
+    let words = [w.clone() for w in std.text.ascii_lower_str(raw).replace("\t", " ").replace("\n", " ").split(" ") if !w.is_empty()]
+    let plain = std.text.join(words, " ")
+    for n in NAMES {
+        if n.written != plain { continue }
+        if licences.refusal(archive_licence(n.bucket), [n.id.clone()]) is .Some(why) { fail Refused { why } }
+        return n.bucket.clone()
+    }
+    fail Refused { why: "Unrecognized or unapproved license ${release.value.quoted(raw)}; allowed: PD, CC0-1.0, CC BY 4.0, CC BY-SA 4.0, Apache-2.0, MIT" }
+}
+
+fn small(b: u8) -> bool { (b >= 'a' && b <= 'z') || (b >= '0' && b <= '9') }
+
+/// Letters and digits first, then those and any of `more`.
+fn slug(s: str, more: str) -> bool {
+    if s.is_empty() || !small(s.byte(0)) { return false }
+    for i in 1..s.len() { if !small(s.byte(i)) && std.bytes.find_byte(more, 0, more.len(), s.byte(i)) == more.len() { return false } }
+    true
+}
+
+priv fn not_closed(r: Rules, raw: std.json.Value, id: str, title: str) fails { Refused } {
+    let q = release.value.quoted(id)
+    if release.value.is(raw, "private", true) { fail Refused { why: "Item $q is marked private and cannot be exported" } }
+    if release.value.is(raw, "copyrighted", true) { fail Refused { why: "Item $q is marked copyrighted and cannot be exported" } }
+    if release.value.is(raw, "redistributable", false) { fail Refused { why: "Item $q is marked non-redistributable" } }
+    let codes: Vec<str> = [id.clone()]
+    if release.value.text(raw, "abbreviation") is .Some(a) { if !release.value.blank(a) { codes.push(a.trim()) } }
+    for c in codes {
+        let words: Vec<str> = []
+        let word = ""
+        let low = std.text.ascii_lower_str(c)
+        for i in 0..low.len() {
+            if small(low.byte(i)) { word.push(low[i..i + 1]) } else { words.push(word.clone()); word = "" }
+        }
+        words.push(word)
+        let hits = [h.clone() for h in r.closed if words.contains(h)]
+        hits.sort()
+        if !hits.is_empty() { fail Refused { why: "Proprietary/copyrighted Bible code ${release.value.quoted(hits[0])} rejected in item $q ($title)" } }
+    }
+}
+
+/// A path as given when it's absolute, else from `base`.
+pub fn placed(base: str, path: str) -> str { if path.starts_with("/") { path.clone() } else { std.path.normalize("$base/$path") } }
+
+/// Everything about an entry that can be judged without opening its files.
+pub fn read(r: Rules, raw: std.json.Value, base: str) -> Item fails { Refused } {
+    if !raw.is_object() { fail Refused { why: "Release item must be a JSON object" } }
+    let id = release.value.text(raw, "id") ?? ""
+    if !slug(id, "._:-") { fail Refused { why: "Invalid item id ${release.value.shown(raw.get_view("id"))}" } }
+    let q = release.value.quoted(id)
+    let category = release.value.text(raw, "category") ?? ""
+    if !has(KINDS, category) { fail Refused { why: "Item $q: category ${release.value.shown(raw.get_view("category"))} must be one of bible, reference, restoration" } }
+    let title = (release.value.text(raw, "title") ?? "").trim()
+    if title.is_empty() { fail Refused { why: "Item $q: missing non-empty 'title'" } }
+    not_closed(r, raw, id, title)?
+
+    let license = release.value.text(raw, "license") ?? ""
+    let b = bucket(r, license)?
+    if release.value.given(raw, "bucket") is .Some(d) {
+        let said = d.as_str() ?? ""
+        if !has(BUCKETS, said) { fail Refused { why: "Item $q: unknown bucket ${release.value.shown(.Some(d))}" } }
+        if said != b { fail Refused { why: "Cross-bucket contamination rejected for $q: license ${release.value.quoted(license)} belongs in '$b', not '$said'" } }
+    }
+    let attribution = ""
+    if release.value.given(raw, "attribution") is .Some(a) {
+        let .Some(t) = a.as_str() else { fail Refused { why: "Item $q: attribution must be a string" } }
+        attribution = t.trim()
+    }
+    if b != "cc0-pd" && attribution.is_empty() { fail Refused { why: "Item $q ($b): attribution text is required for ${release.value.quoted(license)}" } }
+
+    let path = release.value.text(raw, "path") ?? ""
+    if release.value.blank(path) { fail Refused { why: "Item $q: missing 'path'" } }
+    let note: Option<str> = .None
+    if release.value.given(raw, "note_path") is .Some(n) {
+        let t = n.as_str() ?? ""
+        if release.value.blank(t) { fail Refused { why: "Item $q: invalid 'note_path'" } }
+        note = .Some(placed(base, t))
+    }
+    let archive_name = last(placed(base, path))
+    if release.value.given(raw, "archive_name") is .Some(a) {
+        let .Some(t) = a.as_str() else { fail Refused { why: "Item $q: invalid archive_name ${release.value.shown(.Some(a))}" } }
+        if !t.is_empty() { archive_name = t }
+    }
+    if archive_name.contains("/") || archive_name.contains("\\") || archive_name.starts_with(".") { fail Refused { why: "Item $q: invalid archive_name ${release.value.quoted(archive_name)}" } }
+    let language = ""
+    if raw.get_view("language") is .Some(l) {
+        let .Some(t) = l.as_str() else { fail Refused { why: "Item $q: language must be a string" } }
+        language = t.trim()
+    }
+    let flags: Vec<str> = []
+    if raw.get_view("flags") is .Some(f) {
+        let good = f.is_array()
+        for i in 0..f.len() {
+            let t: str = match f.at_view(i) { .Some(x) => x.as_str() ?? "", .None => "" }
+            if !slug(t, "-") { good = false }
+            if !flags.contains(t) { flags.push(t) }
+        }
+        if !good { fail Refused { why: "Item $q: flags must be a list of lowercase slugs" } }
+    }
+    flags.sort()
+    Item { id, category, path: placed(base, path), license: license.trim(), bucket: b, title, language, attribution, archive_name, note, flags }
+}
+
+fn has(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
+
+pub fn last(path: str) -> str { let parts = path.split("/"); parts[parts.len() - 1].clone() }

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "lexicon-syriac-jennings-1926",
+    "category": "reference",
+    "title": "William Jennings (1926) Syriac New Testament Lexicon (Clean-Room OCR)",
+    "language": "syr",
+    "license": "CC0-1.0",
+    "path": "data/lexicon/syriac/jennings-1926.tsv"
+  },
+  {
+    "id": "lexicon-syriac-payne-smith-1903",
+    "category": "reference",
+    "title": "Jessie Payne Smith (1903) Compendious Syriac Dictionary (Clean-Room OCR)",
+    "language": "syr",
+    "license": "CC0-1.0",
+    "path": "data/lexicon/syriac/payne-smith-1903.tsv"
+  },
+  {
+    "id": "bible-syriac-peshitta-mosul-1891",
+    "category": "bible",
+    "title": "Syriac Peshitta New Testament — Mosul 1891 Edition (Clean-Room OCR)",
+    "language": "syr",
+    "license": "CC0-1.0",
+    "path": "data/scripture/peshitta-nt-mosul1891.tsv"
+  },
+  {
+    "id": "ref-poetic-structure",
+    "category": "reference",
+    "title": "Hub-Aligned Canonical Biblical Poetic Structure Table",
+    "language": "mul",
+    "license": "CC0-1.0",
+    "path": "data/scripture/poetic-structure.tsv"
+  },
+  {
+    "id": "ref-versification-kjv",
+    "category": "reference",
+    "title": "KJV (1769) Chapter and Verse Count Table",
+    "language": "en",
+    "license": "Public Domain",
+    "path": "data/scripture/kjv-versification.tsv"
+  },
+  {
+    "id": "ref-versification-lxx",
+    "category": "reference",
+    "title": "Septuagint Extra-Apocryphal Verse Count Table (Rahlfs / Charles 1917)",
+    "language": "grc",
+    "license": "MIT",
+    "attribution": "SIL Global libpalaso (MIT) and R. H. Charles 1917 (Public Domain)",
+    "path": "data/scripture/lxx-versification.tsv"
+  },
+  {
+    "id": "ref-chronology-ages",
+    "category": "reference",
+    "title": "Canonical Church History Ages Taxonomy",
+    "language": "en",
+    "license": "CC0-1.0",
+    "path": "data/chronology/ages.json"
+  }
+]

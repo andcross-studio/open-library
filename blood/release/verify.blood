@@ -1,0 +1,98 @@
+/// Checks a packed release: every checksum it lists, every file in every archive, and that no archive holds two kinds of licence.
+namespace release.verify
+
+/// What an archive holds, read a piece at a time: each file's checksum, and the manifest itself.
+pub struct Reader {
+    priv sum: std.crypto.Sha256
+    priv gz: std.compress.gzip.Decoder
+    priv tar: tar.Reader
+    priv one: std.crypto.Sha256
+    priv name: str
+    pub files: Map<str, str>
+    pub manifest: Vec<u8>
+    pub broken: bool
+}
+
+pub fn Reader.new() -> Reader {
+    Reader {
+        sum: std.crypto.Sha256.new()
+        gz: std.compress.gzip.Decoder.with_options(std.compress.gzip.Options { max_out: std.u64.MAX })
+        tar: tar.Reader.new()
+        one: std.crypto.Sha256.new()
+        name: ""
+        files: Map.new()
+        manifest: []
+        broken: false
+    }
+}
+
+/// The archive isn't whole: what comes after can't be read.
+@derive(Copy)
+struct Cut {}
+
+pub fn Reader.push(mut r: Reader, piece: [u8]) {
+    r.sum.update(piece)
+    if r.broken { return }
+    try { feed(mut r, piece)? } catch { Cut {} => { r.broken = true } }
+}
+
+/// Ends the reading, and gives the archive's own checksum.
+pub fn Reader.finish(mut r: Reader) -> str {
+    if !r.broken { try { last(mut r)? } catch { Cut {} => { r.broken = true } } }
+    std.enc.hex_32(r.sum.finish())
+}
+
+priv fn feed(mut r: Reader, piece: [u8]) fails { Cut } {
+    let out: Vec<u8> = []
+    try { let _ = r.gz.push_bounded(piece, std.u64.MAX, mut out)? } catch { _ => { fail Cut {} } }
+    r.tar.push(out)
+    drain(mut r)?
+}
+
+priv fn last(mut r: Reader) fails { Cut } {
+    let out: Vec<u8> = []
+    try { let _ = r.gz.finish(mut out)? } catch { _ => { fail Cut {} } }
+    r.tar.push(out)
+    r.tar.finish()
+    drain(mut r)?
+}
+
+priv fn drain(mut r: Reader) fails { Cut } {
+    loop {
+        let step = try { r.tar.next()? } catch { _ => { fail Cut {} } }
+        match step {
+            .Entry { header } => { r.name = header.path.clone(); r.one = std.crypto.Sha256.new() }
+            .Data { at, len } => {
+                r.one.update(r.tar.buffer()[at..at + len])
+                if r.name == "MANIFEST.json" { r.manifest.push_bytes(r.tar.buffer()[at..at + len]) }
+            }
+            .EntryEnd => { r.files.insert(r.name.clone(), std.enc.hex_32(r.one.finish())) }
+            .NeedMore | .End => { break }
+        }
+    }
+}
+
+/// What is wrong inside an archive whose own checksum was right. `bucket` is the kind of licence the release says it holds.
+pub fn inside(r: Reader, rules: release.item.Rules, name: str, bucket: str, mut errors: Vec<str>) {
+    if r.broken { errors.push("$name: it isn't a whole archive"); return }
+    if !r.files.contains("MANIFEST.json") || !r.files.contains("NOTICE.txt") { errors.push("$name: missing MANIFEST.json or NOTICE.txt"); return }
+    let m = try { std.json.Value.parse_bytes(r.manifest)? } catch { std.json.Bad { .. } => { errors.push("$name: its MANIFEST.json can't be read"); return } }
+    let said = release.value.text(m, "bucket") ?? "None"
+    if said != bucket { errors.push("$name: bucket mismatch ($said vs $bucket)") }
+    let .Some(items) = m.get_view("items") else { return }
+    for i in 0..items.len() {
+        let .Some(it) = items.at_view(i) else { continue }
+        let id = release.value.text(it, "id") ?? "None"
+        let b = try { release.item.bucket(rules, release.value.text(it, "license") ?? "")? } catch { release.item.Refused { why } => { errors.push("$name: $why"); continue } }
+        if b != bucket { errors.push("$name: item $id has license bucket $b inside $bucket") }
+        held(r, name, release.value.text(it, "archive_path") ?? "", release.value.text(it, "sha256") ?? "", mut errors)
+        if release.value.text(it, "note_archive_path") is .Some(n) { held(r, name, n, release.value.text(it, "note_sha256") ?? "", mut errors) }
+    }
+}
+
+fn held(r: Reader, name: str, path: str, want: str, mut errors: Vec<str>) {
+    match r.files.get_view(path) {
+        .Some(got) => { if got != want { errors.push("$name: inner SHA-256 mismatch for $path") } }
+        .None => { errors.push("$name: missing archived member $path") }
+    }
+}

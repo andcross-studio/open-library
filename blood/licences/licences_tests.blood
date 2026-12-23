@@ -1,0 +1,28 @@
+namespace licences
+
+test "data never becomes freer than what it was made from" {
+    assert refusal("CC0-1.0", ["PD"]).is_none()
+    assert refusal("CC-BY-SA-4.0", ["PD", "CC-BY-4.0", "CC-BY-SA-4.0"]).is_none()
+    assert refusal("CC0-1.0", ["CC-BY-4.0"]).is_some()
+    assert refusal("CC-BY-4.0", ["CC-BY-SA-4.0"]).is_some()
+}
+
+test "what isn't on the list is refused, whatever it is" {
+    for bad in ["CC-BY-NC-4.0", "CC-BY-ND-4.0", "by permission", "", "cc0-1.0"] {
+        assert refusal(bad, []).is_some()
+        assert refusal("CC-BY-SA-4.0", [bad.clone()]).is_some()
+    }
+}
+
+test "data that asks credit goes under its own licence, or CC-BY-4.0, or share-alike" {
+    for id in ["CC-BY-3.0", "CC-BY-3.0-BR", "Apache-2.0", "MIT"] {
+        assert known(id)
+        assert refusal(id, [id.clone(), "PD"]).is_none()
+        assert refusal("CC-BY-4.0", [id.clone()]).is_none()
+        assert refusal("CC-BY-SA-4.0", [id.clone()]).is_none()
+        assert refusal(id, ["CC-BY-4.0"]).is_some()
+        assert refusal("CC0-1.0", [id.clone()]).is_some()
+        assert refusal(id, ["CC-BY-SA-4.0"]).is_some()
+    }
+    assert refusal("MIT", ["Apache-2.0"]).is_some()
+}

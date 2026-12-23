@@ -67,6 +67,7 @@ fn line_starts(d: [u8]) -> Vec<u64> {
     out
 }
 
+@derive(Copy)
 struct Hit { line: u64, rule: u64, at: u64, to: u64 }
 
 /// One finding for each rule on each line: its first.

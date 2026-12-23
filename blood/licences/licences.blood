@@ -1,0 +1,28 @@
+/// The licences data may carry here, and which may go into which. The list is closed: what isn't on it can't be entered.
+///
+/// This holds a rule of caution, not legal advice. Whatever goes into a folder keeps its own credit and notices, which the folder must carry.
+namespace licences
+
+/// Nothing is asked.
+const FREE: [str; 2] = ["CC0-1.0", "PD"]
+
+/// Free with credit. Apache-2.0 and MIT are meant for code, and ask that their notice be kept.
+const CREDIT: [str; 5] = ["CC-BY-4.0", "CC-BY-3.0", "CC-BY-3.0-BR", "Apache-2.0", "MIT"]
+
+/// Free with credit, and what's made from it stays under it.
+const ALIKE: [str; 1] = ["CC-BY-SA-4.0"]
+
+fn among(id: str, all: [str]) -> bool { for x in all { if x == id { return true } }; false }
+
+pub fn known(id: str) -> bool { among(id, FREE) || among(id, CREDIT) || among(id, ALIKE) }
+
+/// Why data made from `inputs` can't be under `licence`; .None when it can. What is free goes anywhere. What asks credit goes under its own licence, CC-BY-4.0 or CC-BY-SA-4.0. What's share-alike stays so.
+pub fn refusal(licence: str, inputs: Vec<str>) -> Option<str> {
+    if !known(licence) { return .Some("$licence isn't on the list of open licences") }
+    for i in inputs {
+        if !known(i) { return .Some("it was made from data under $i, which isn't on the list of open licences") }
+        let may = i == licence || among(i, FREE) || among(i, CREDIT) && (licence == "CC-BY-4.0" || among(licence, ALIKE))
+        if !may { return .Some("it was made from data under $i, so it can't be under $licence") }
+    }
+    .None
+}

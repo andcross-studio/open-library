@@ -1,0 +1,84 @@
+/// Release archives: which entries go together, what MANIFEST.json and NOTICE.txt say, and the archive's bytes. The same entries
+/// always give the same bytes.
+namespace release.pack
+
+pub const FORMAT: str = "andcross-open-release/1"
+
+pub struct Member { pub name: str, pub bytes: Vec<u8> }
+
+pub fn sha256(d: [u8]) -> str { std.enc.hex_32(std.crypto.sha256(d)) }
+
+pub fn str_value(s: str) -> std.json.Value { std.json.Value.Str { value: s.clone() } }
+
+pub fn object() -> std.json.ObjectBuilder { std.json.ObjectBuilder { keys: Vec.new<str>().items, values: Vec.new<std.json.Value>().items } }
+
+/// JSON as it's kept in a release: keys in order, two spaces, one line feed at the end.
+pub fn pretty(v: std.json.Value) -> str fails { std.json.Bad } { "${std.json.format_pretty(v.encode())?}\n" }
+
+/// One entry's part of MANIFEST.json, its keys in order.
+pub fn entry(it: release.item.Item, archive_path: str, data: [u8], note: Option<Member>) -> std.json.Value {
+    let o = object()
+    o.push("archive_path", str_value(archive_path))
+    o.push("attribution", str_value(it.attribution))
+    o.push("bucket", str_value(it.bucket))
+    o.push("bytes", std.json.Value.from_u64(data.len))
+    o.push("category", str_value(it.category))
+    if !it.flags.is_empty() { o.push("flags", std.json.Value.List { items: [str_value(f) for f in it.flags].items }) }
+    o.push("id", str_value(it.id))
+    o.push("language", str_value(it.language))
+    o.push("license", str_value(it.license))
+    if note is .Some(n) {
+        o.push("note_archive_path", str_value(n.name))
+        o.push("note_sha256", str_value(sha256(n.bytes)))
+    }
+    o.push("sha256", str_value(sha256(data)))
+    o.push("title", str_value(it.title))
+    std.json.ObjectBuilder.finish(move o)
+}
+
+pub fn manifest(tag: str, category: str, bucket: str, move entries: Vec<std.json.Value>) -> std.json.Value {
+    let o = object()
+    o.push("bucket", str_value(bucket))
+    o.push("bucket_license", str_value(release.item.bucket_licence(bucket)))
+    o.push("category", str_value(category))
+    o.push("format", str_value(FORMAT))
+    o.push("item_count", std.json.Value.from_u64(entries.len()))
+    o.push("items", std.json.Value.List { items: entries.items })
+    o.push("release_tag", str_value(tag))
+    std.json.ObjectBuilder.finish(move o)
+}
+
+pub fn notice(tag: str, category: str, bucket: str, items: Vec<release.item.Item>) -> str {
+    let out = """
+Open Library Release Archive — $tag
+Category: $category
+License Bucket: $bucket (${release.item.bucket_licence(bucket)})
+
+Strict Bucket Isolation Notice:
+  Every file in this archive belongs exclusively to the license bucket above.
+  No NC, ND, All-Rights-Reserved, or incompatible Share-Alike materials are mixed here.
+
+Included Items & Provenance:
+
+"""
+    for it in items {
+        out.push("  - ${it.id}")
+        if !it.language.is_empty() { out.push(" [${it.language}]") }
+        out.push(": ${it.title} (${it.license})")
+        if !it.attribution.is_empty() { out.push(" — Attribution: ${it.attribution}") }
+        if !it.flags.is_empty() { out.push(" [flags: ${std.text.join(it.flags, ", ")}]") }
+        out.push("\n")
+    }
+    out
+}
+
+/// An uncompressed tar: members in order of name, no times, no owners, filled up to a whole 10 KiB record.
+pub fn tarred(move members: Vec<Member>) -> Vec<u8> fails { tar.Error } {
+    members.sort_by({ (a: Member, b: Member) -> std.Ordering => std.text.cmp(a.name, b.name) })
+    let w = tar.Writer.for_format(.Ustar, tar.Options.raw())
+    let out: Vec<u8> = []
+    for m in members { w.write_entry(tar.Header { path: m.name.clone(), size: m.bytes.len() }, m.bytes, mut out)? }
+    tar.Writer.finish(move w, mut out)?
+    while out.len() % 10_240 != 0 { out.push_byte(0) }
+    out
+}
