@@ -1,0 +1,103 @@
+/// Carries out a correction ledger of the `verses` shape (cc0/restoration/ledgers.json) on the verses read from the scan.
+namespace syriac.ledger
+
+/// What became of a volume's corrections.
+pub struct Done { pub text: i64, pub listed: i64, pub noted: i64, pub other: i64, pub missed: Vec<std.json.Value> }
+
+pub fn Done.json(d: Done) -> std.json.Value {
+    let n = syriac.report.Note.new()
+    n.number("text_ops_applied", d.text)
+    n.number("listed_restorations_applied", d.listed)
+    n.number("documented_omissions", d.noted)
+    n.number("skipped_other_volume", d.other)
+    n.list("unmatched_ops", d.missed)
+    syriac.report.Note.done(move n)
+}
+
+pub struct Bad { pub line: u64 }
+
+/// The ledger's operations. Blank lines and those that begin with # are left out.
+pub fn parse(text: str) -> Vec<std.json.Value> fails { Bad } {
+    let out: Vec<std.json.Value> = []
+    let n: u64 = 0
+    for raw in text.split("\n") {
+        n += 1
+        let line = raw.trim()
+        if line.is_empty() || line.starts_with("#") { continue }
+        out.push(try { std.json.Value.parse(line)? } catch { std.json.Bad { .. } => { fail Bad { line: n } } })
+    }
+    out
+}
+
+fn at(verses: Vec<syriac.verses.Verse>, osis: str) -> Option<u64> { if osis.is_empty() { .None } else { verses.find_index({ x => x.osis == osis }) } }
+
+fn put(mut verses: Vec<syriac.verses.Verse>, place: u64, v: syriac.verses.Verse) {
+    let rest = verses.slice(place, verses.len())
+    verses.truncate(place)
+    verses.push(v.clone())
+    verses.append_move(rest)
+}
+
+fn clean(s: str) -> str { let none: Vec<str> = []; nfc.text(syriac.verses.clean(nfc.scalars(s), mut none)) }
+
+fn missed(mut d: Done, osis: str, why: str) {
+    let n = syriac.report.Note.new()
+    n.text("op", "text")
+    n.text("osis", osis)
+    n.text("reason", why)
+    d.missed.push(syriac.report.Note.done(move n))
+}
+
+fn text_op(mut verses: Vec<syriac.verses.Verse>, op: std.json.Value, mut d: Done) {
+    let osis = syriac.page.words(op, "osis")
+    let before = syriac.page.words(op, "before")
+    let after = syriac.page.words(op, "after")
+    let .Some(k) = at(verses, osis) else { missed(mut d, osis, "osis_missing"); return }
+    let now = verses[k].text.clone()
+    let new = after.clone()
+    if !before.is_empty() && before != "*" {
+        let from = try { now.find(before)? } catch { std.NotFound {} => { missed(mut d, osis, "before_not_found"); return } }
+        new = "${now[..from]}$after${now[from + before.len()..]}"
+    }
+    let page = syriac.page.field(op, "pdf_page", verses[k].page)
+    verses[k].text = clean(new)
+    verses[k].page = page
+    d.text += 1
+    // two verses run together across the columns
+    let .Some(more) = op.get_view("split_into") else { return }
+    let name = syriac.page.words(more, "osis")
+    if name.is_empty() || syriac.page.words(more, "text").is_empty() { return }
+    let v = syriac.verses.Verse { osis: name, text: clean(syriac.page.words(more, "text")), page: syriac.page.field(more, "pdf_page", page) }
+    if at(verses, v.osis) is .Some(j) { verses[j] = v; return }
+    let anchor: str = match more.get_view("after_osis") { .Some(x) => x.as_str() ?? "", .None => osis }
+    put(mut verses, match at(verses, anchor) { .Some(j) => j + 1, .None => verses.len() }, v)
+}
+
+fn listed_op(mut verses: Vec<syriac.verses.Verse>, op: std.json.Value, mut d: Done) {
+    let kind = syriac.page.words(op, "kind")
+    let osis = syriac.page.words(op, "osis")
+    let now = syriac.page.words(op, "now")
+    if kind == "ms-omission" || kind == "editorial-note" || osis.is_empty() || now.is_empty() { d.noted += 1; return }
+    let text = clean(now)
+    let page = syriac.page.field(op, "pdf_page", 0)
+    if at(verses, osis) is .Some(k) {
+        let first = match op.get_view("prepend") { .Some(x) => x.as_bool() ?? false, .None => false }
+        verses[k].text = if first { clean("$text ${verses[k].text}") } else { text }
+        if page != 0 { verses[k].page = page }
+    } else {
+        let place = if at(verses, syriac.page.words(op, "after_osis")) is .Some(j) { j + 1 } else if at(verses, syriac.page.words(op, "before_osis")) is .Some(j) { j } else { verses.len() }
+        put(mut verses, place, syriac.verses.Verse { osis, text, page })
+    }
+    d.listed += 1
+}
+
+/// Carries out one volume's operations, in order.
+pub fn apply(mut verses: Vec<syriac.verses.Verse>, ops: Vec<std.json.Value>, volume: str) -> Done {
+    let d = Done { text: 0, listed: 0, noted: 0, other: 0, missed: [] }
+    for op in ops {
+        if op.get_view("volume") is .Some(v) { if v.as_str() is .Some(name) { if name != volume { d.other += 1; continue } } }
+        let kind = syriac.page.words(op, "op")
+        if kind == "text" { text_op(mut verses, op, mut d) } else if kind == "listed" { listed_op(mut verses, op, mut d) }
+    }
+    d
+}

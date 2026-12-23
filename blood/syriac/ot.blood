@@ -1,0 +1,353 @@
+/// The verses of the Mosul Old Testament of 1887 and 1888, from the page files its OCR wrote. It reads as syriac.nt does, and looks further
+/// ahead: books begin and end in the middle of pages, verses stand out of order, and two leaves are missing from the scan.
+/// As pipelines/syriac-peshitta/parse_mosul_ot.py, choice for choice.
+namespace syriac.ot
+
+/// Where a book, or a part of one, stands: from `top` on its first page to `foot` on its last. `top` is 0 when it opens the page.
+pub struct Span { pub volume: i64, pub book: str, pub from: i64, pub top: i64, pub to: i64, pub foot: i64, pub first: i64, pub chapters: i64 }
+
+/// In the order of the Bible, not always of the pages: Lamentations 5 stands below chapter 4, and the Epistle of Jeremiah (Baruch 6) before Baruch.
+pub const SPANS: [Span; 48] = [
+    Span { volume: 1, book: "Gen", from: 19, top: 0, to: 91, foot: 1950, first: 1, chapters: 50 }
+    Span { volume: 1, book: "Exod", from: 91, top: 1950, to: 150, foot: 99999, first: 1, chapters: 40 }
+    Span { volume: 1, book: "Lev", from: 151, top: 0, to: 193, foot: 99999, first: 1, chapters: 27 }
+    Span { volume: 1, book: "Num", from: 194, top: 0, to: 254, foot: 99999, first: 1, chapters: 36 }
+    Span { volume: 1, book: "Deut", from: 255, top: 0, to: 305, foot: 2278, first: 1, chapters: 34 }
+    Span { volume: 1, book: "Josh", from: 305, top: 2278, to: 341, foot: 99999, first: 1, chapters: 24 }
+    Span { volume: 1, book: "Judg", from: 342, top: 0, to: 375, foot: 99999, first: 1, chapters: 21 }
+    Span { volume: 1, book: "Ruth", from: 376, top: 0, to: 381, foot: 2192, first: 1, chapters: 4 }
+    Span { volume: 1, book: "1Sam", from: 381, top: 2192, to: 426, foot: 1976, first: 1, chapters: 31 }
+    Span { volume: 1, book: "2Sam", from: 426, top: 1976, to: 463, foot: 99999, first: 1, chapters: 24 }
+    Span { volume: 1, book: "1Kgs", from: 464, top: 0, to: 505, foot: 99999, first: 1, chapters: 22 }
+    Span { volume: 1, book: "2Kgs", from: 506, top: 0, to: 545, foot: 99999, first: 1, chapters: 25 }
+    Span { volume: 1, book: "1Chr", from: 546, top: 0, to: 589, foot: 99999, first: 1, chapters: 29 }
+    Span { volume: 1, book: "2Chr", from: 590, top: 0, to: 638, foot: 99999, first: 1, chapters: 36 }
+    Span { volume: 1, book: "Ezra", from: 639, top: 0, to: 653, foot: 99999, first: 1, chapters: 10 }
+    Span { volume: 1, book: "Neh", from: 654, top: 0, to: 674, foot: 99999, first: 1, chapters: 13 }
+    Span { volume: 1, book: "Tob", from: 675, top: 0, to: 689, foot: 99999, first: 1, chapters: 14 }
+    Span { volume: 1, book: "Jdt", from: 690, top: 0, to: 710, foot: 99999, first: 1, chapters: 16 }
+    Span { volume: 1, book: "Esth", from: 711, top: 0, to: 728, foot: 99999, first: 1, chapters: 16 }
+    Span { volume: 2, book: "Job", from: 13, top: 0, to: 51, foot: 1200, first: 1, chapters: 42 }
+    Span { volume: 2, book: "Ps", from: 51, top: 2400, to: 145, foot: 99999, first: 1, chapters: 150 }
+    Span { volume: 2, book: "Prov", from: 146, top: 0, to: 178, foot: 1200, first: 1, chapters: 31 }
+    Span { volume: 2, book: "Eccl", from: 178, top: 2300, to: 188, foot: 99999, first: 1, chapters: 12 }
+    Span { volume: 2, book: "Song", from: 189, top: 0, to: 194, foot: 2000, first: 1, chapters: 8 }
+    Span { volume: 2, book: "Wis", from: 194, top: 3000, to: 215, foot: 99999, first: 1, chapters: 19 }
+    Span { volume: 2, book: "Sir", from: 216, top: 2100, to: 267, foot: 99999, first: 1, chapters: 51 }
+    Span { volume: 2, book: "Isa", from: 268, top: 0, to: 334, foot: 99999, first: 1, chapters: 66 }
+    Span { volume: 2, book: "Jer", from: 335, top: 0, to: 412, foot: 2400, first: 1, chapters: 52 }
+    Span { volume: 2, book: "Lam", from: 412, top: 2750, to: 420, foot: 1800, first: 1, chapters: 4 }
+    Span { volume: 2, book: "Lam", from: 420, top: 1800, to: 421, foot: 1200, first: 5, chapters: 5 }
+    Span { volume: 2, book: "Bar", from: 429, top: 1900, to: 436, foot: 99999, first: 1, chapters: 5 }
+    Span { volume: 2, book: "Bar", from: 421, top: 1650, to: 425, foot: 1300, first: 6, chapters: 6 }
+    Span { volume: 2, book: "Ezek", from: 437, top: 0, to: 507, foot: 99999, first: 1, chapters: 48 }
+    Span { volume: 2, book: "Dan", from: 508, top: 0, to: 539, foot: 99999, first: 1, chapters: 14 }
+    Span { volume: 2, book: "Hos", from: 540, top: 0, to: 550, foot: 99999, first: 1, chapters: 14 }
+    Span { volume: 2, book: "Joel", from: 551, top: 0, to: 555, foot: 1600, first: 1, chapters: 3 }
+    Span { volume: 2, book: "Amos", from: 555, top: 3000, to: 563, foot: 99999, first: 1, chapters: 9 }
+    Span { volume: 2, book: "Obad", from: 564, top: 0, to: 565, foot: 2400, first: 1, chapters: 1 }
+    Span { volume: 2, book: "Jonah", from: 565, top: 3200, to: 568, foot: 2500, first: 1, chapters: 4 }
+    Span { volume: 2, book: "Mic", from: 568, top: 3500, to: 574, foot: 99999, first: 1, chapters: 7 }
+    Span { volume: 2, book: "Nah", from: 575, top: 0, to: 577, foot: 99999, first: 1, chapters: 3 }
+    Span { volume: 2, book: "Hab", from: 578, top: 0, to: 581, foot: 1200, first: 1, chapters: 3 }
+    Span { volume: 2, book: "Zeph", from: 581, top: 2000, to: 584, foot: 2300, first: 1, chapters: 3 }
+    Span { volume: 2, book: "Hag", from: 584, top: 3200, to: 586, foot: 99999, first: 1, chapters: 2 }
+    Span { volume: 2, book: "Zech", from: 587, top: 0, to: 599, foot: 2000, first: 1, chapters: 14 }
+    Span { volume: 2, book: "Mal", from: 599, top: 2800, to: 602, foot: 99999, first: 1, chapters: 4 }
+    Span { volume: 2, book: "1Macc", from: 603, top: 0, to: 652, foot: 1000, first: 1, chapters: 16 }
+    Span { volume: 2, book: "2Macc", from: 652, top: 2100, to: 691, foot: 99999, first: 1, chapters: 15 }
+]
+/// The First Epistle of Baruch (2 Baruch 78-87), numbered on from the Epistle of Jeremiah: read for the report, not a book of the table.
+pub const APPENDIX: Span = Span { volume: 2, book: "2Bar", from: 425, top: 1900, to: 429, foot: 1400, first: 1, chapters: 1 }
+pub const APPENDIX_VERSE: i64 = 73
+
+pub const PAGES: [(i64, i64); 2] = [(19, 728), (13, 691)]
+
+/// Each book with its volume and how many chapters it has.
+pub const BOOKS: [(str, i64, i64); 46] = [
+    ("Gen", 1, 50), ("Exod", 1, 40), ("Lev", 1, 27), ("Num", 1, 36), ("Deut", 1, 34), ("Josh", 1, 24), ("Judg", 1, 21), ("Ruth", 1, 4)
+    ("1Sam", 1, 31), ("2Sam", 1, 24), ("1Kgs", 1, 22), ("2Kgs", 1, 25), ("1Chr", 1, 29), ("2Chr", 1, 36), ("Ezra", 1, 10), ("Neh", 1, 13)
+    ("Tob", 1, 14), ("Jdt", 1, 16), ("Esth", 1, 16), ("Job", 2, 42), ("Ps", 2, 150), ("Prov", 2, 31), ("Eccl", 2, 12), ("Song", 2, 8)
+    ("Wis", 2, 19), ("Sir", 2, 51), ("Isa", 2, 66), ("Jer", 2, 52), ("Lam", 2, 5), ("Bar", 2, 6), ("Ezek", 2, 48), ("Dan", 2, 14)
+    ("Hos", 2, 14), ("Joel", 2, 3), ("Amos", 2, 9), ("Obad", 2, 1), ("Jonah", 2, 4), ("Mic", 2, 7), ("Nah", 2, 3), ("Hab", 2, 3)
+    ("Zeph", 2, 3), ("Hag", 2, 2), ("Zech", 2, 14), ("Mal", 2, 4), ("1Macc", 2, 16), ("2Macc", 2, 15)
+]
+pub const LATER: [str; 7] = ["Tob", "Jdt", "Wis", "Sir", "Bar", "1Macc", "2Macc"]
+
+/// Where a leaf is missing before a page, the verse the page goes on with.
+const GOES_ON: [(str, i64, i64, i64); 2] = [("2Kgs", 506, 1, 3), ("Jer", 342, 6, 19)]
+
+const TITLES: [(str, str); 9] = [
+    ("ܣܦܪ", "ܕ"), ("ܣܦܪܐ", "ܕ"), ("ܟܬܒܐ", "ܕ"), ("ܬܫܥܝܬ", "ܕ"), ("ܐܘܠܝܬܐ", "ܕ"), ("ܨܠܘܬܗ", "ܕ"), ("ܐܓܪܬܐ", "ܕ"), ("ܣܦܪ", "ܡܠܟ"), ("ܣܦܪ", "ܕܝܢܐ")
+]
+
+fn noise(l: syriac.page.Line, height: i64) -> bool {
+    if syriac.page.noise(l, height) || syriac.marks.running_title(l.plain, TITLES, ["ܦܠܐܘܢ", "ܩܦܠܘܢ", "ܡܙܡܘܪܐ"]) || syriac.marks.subheading(l.plain) { return true }
+    if height <= 0 || std.num.max(l.y, 0) >= syriac.page.part(height, 0.092) { return false }
+    if syriac.marks.psalms_title(l.plain) { return true }
+    if l.plain.len() > 4 { return false }
+    for c in l.plain { if c == ':' || c == 0x703 || c == 0x704 { return false } }
+    syriac.norm.number(l.plain).is_some()
+}
+
+/// The lines of one page that belong to the span, the right column before the left.
+pub fn lines(s: syriac.page.Sheet, page: i64, span: Span, mut out: Vec<syriac.page.Line>) {
+    for side in 0..3u64 {
+        let mine: Vec<syriac.page.Line> = []
+        for l in s.lines {
+            let y = std.num.max(l.y, 0)
+            let of: u64 = if l.col == "right" { 0 } else if l.col == "left" { 1 } else { 2 }
+            if of != side || (page == span.from && y < span.top) || (page == span.to && y >= span.foot) || noise(l, s.height) { continue }
+            if page == span.from && span.top == 0 && syriac.page.banner(l, s) { continue }
+            // by height, and as they came where two stand level
+            let at = mine.len()
+            while at > 0 && mine[at - 1].y > l.y { at -= 1 }
+            let after = mine.slice(at, mine.len())
+            mine.truncate(at)
+            mine.push(l.clone())
+            mine.append_move(after)
+        }
+        out.append_move(mine)
+    }
+}
+
+/// What a line looks like to one looking ahead.
+enum Sign { Heading, Words, Unread, Verse { number: i64 } }
+
+fn verse_like(v: Option<i64>) -> bool { let n = v ?? 0; n >= 1 && n <= 176 }
+
+fn heading_line(book: str, plain: [u32]) -> bool {
+    plain.len <= 34 && (syriac.marks.heading(plain) || (book == "Ps" && syriac.marks.psalm(plain) && !syriac.marks.psalms_title(plain)))
+}
+
+fn sign(book: str, l: syriac.page.Line) -> Sign {
+    if heading_line(book, l.plain) { return .Heading }
+    if syriac.marks.by_colon_loose(l.text) is .Some(s) {
+        let letters = syriac.norm.inside(syriac.norm.bare(s.token)).len()
+        let bare = !syriac.marks.vowelled(s.token)
+        let v = syriac.norm.number(s.token)
+        if verse_like(v) && (bare || letters <= 2) { return .Verse { number: v ?? 0 } }
+        let once = syriac.marks.undoubled(s.token)
+        if verse_like(once) && bare { return .Verse { number: once ?? 0 } }
+        if bare && letters >= 1 && letters <= 4 { return .Unread }
+    }
+    if syriac.marks.bare_colon_loose(l.text).is_some() { return .Unread }
+    if syriac.marks.by_stop(l.text) is .Some(s) {
+        let v = syriac.norm.number(s.token)
+        if verse_like(v) && !syriac.marks.vowelled(s.token) { return .Verse { number: v ?? 0 } }
+    }
+    .Words
+}
+
+/// The verses that open in the next lines, as far as the next heading: a number, or .None where it couldn't be read.
+fn markers(signs: Vec<Sign>, from: u64, most: u64) -> Vec<Option<i64>> {
+    let out: Vec<Option<i64>> = []
+    for i in from..std.num.min(signs.len(), from + most) {
+        match signs[i] { .Heading => { break }, .Words => {}, .Unread => { out.push(.None) }, .Verse { number } => { out.push(.Some(number)) } }
+    }
+    out
+}
+
+fn numbers(ms: Vec<Option<i64>>) -> Vec<i64> { let out: Vec<i64> = []; for m in ms { if m is .Some(v) { out.push(v) } }; out }
+
+/// Whether what follows bears out that this line is verse `want`.
+fn borne_out(want: i64, ms: Vec<Option<i64>>, reading: bool) -> bool {
+    let next = numbers(ms)
+    if syriac.verses.soon(next, 2, want + 1, want + 2) { return true }
+    for k in 0..std.num.min(ms.len(), 6) { if ms[k] == .Some(want + k.to_i64() + 1) { return true } }
+    reading && (next.is_empty() || next[0] == 1)
+}
+
+/// The chapter a heading's number gives, and whether it had to be put right. Chapters only ever follow one another. `low`: the least it can be.
+fn follow(s: syriac.verses.State, had: bool, number: Option<i64>, low: i64, first: i64) -> Option<(i64, bool)> {
+    let next = s.chapter + 1
+    if had {
+        if number is .Some(n) {
+            if n >= low && n <= s.most {
+                if n == s.chapter && s.verse.is_none() { return .Some((n, false)) }
+                return if n == next { .Some((n, false)) } else if next <= s.most { .Some((next, true)) } else { .Some((n, false)) }
+            }
+        }
+        if next <= s.most { return .Some((next, true)) }
+    }
+    if s.chapter == first && s.verse.is_none() { return .Some((first, false)) }
+    if next <= s.most { .Some((next, true)) } else { .None }
+}
+
+fn heading(s: syriac.verses.State, l: syriac.page.Line, first: i64) -> Option<(i64, bool)> {
+    let short = syriac.marks.short(l.plain)
+    if s.book == "Ps" {
+        if syriac.marks.psalms_title(l.plain) { return .None }
+        if short && syriac.marks.psalm(l.plain) {
+            let digits = syriac.marks.psalm_number(l.plain)
+            let number: Option<i64> = match digits { .Some(d) => { let left = [c for c in d if !syriac.marks.stray(c)]; syriac.norm.number(left) }, .None => .None }
+            let found = follow(s, digits.is_some(), number, 1, first)
+            if found.is_some() { return found }
+        }
+    }
+    if !short || !syriac.marks.heading(l.plain) { return .None }
+    let letters = syriac.marks.heading_number(l.plain)
+    follow(s, letters.is_some(), match letters { .Some(d) => syriac.norm.number(d), .None => .None }, first, first)
+}
+
+fn note_repaired(mut s: syriac.verses.State, verse: i64, got: Option<i64>, next: Option<i64>, l: syriac.page.Line, m: syriac.marks.Start) {
+    let e = syriac.verses.repaired(mut s, "verse_num_repaired", verse, l, .Some(m.token.clone()), m.rest)
+    e.maybe("parsed", got)
+    e.maybe("lookahead", next)
+    s.note(move e)
+}
+
+/// A line that opens with something and a colon.
+fn read_colon(mut s: syriac.verses.State, l: syriac.page.Line, ms: Vec<Option<i64>>, m: syriac.marks.Start, want: i64) {
+    if syriac.norm.count(m.rest) == 0 { return }   // a piece of a heading
+    let got = syriac.norm.number(m.token)
+    let once: Option<i64> = if got.is_none() || (got ?? 0) > want + 15 { syriac.marks.undoubled(m.token) } else { .None }
+    let next = numbers(ms)
+    let first: Option<i64> = if next.is_empty() { .None } else { .Some(next[0]) }
+    let read = s.verse ?? 0
+    let bare = !syriac.marks.vowelled(m.token)
+    if got == .Some(want) { s.begin(want, l.page, m.rest); return }
+    let least: i64 = if s.book == "Ps" { 2 } else { 4 }
+    if got == .Some(1) && read >= least && s.chapter < s.most && syriac.verses.soon(next, 2, 2, 3) { syriac.verses.new_chapter(mut s, "implicit_chapter_advance", 1, l, m.rest); return }
+    if got == .Some(2) && read >= 5 && s.chapter < s.most && syriac.verses.soon(next, 2, 3, 3) && (syriac.verses.soon(next, 3, 4, 4) || next.len() == 1) {
+        syriac.verses.new_chapter(mut s, "implicit_chapter_advance_v2", 2, l, m.rest)
+        return
+    }
+    let v = got ?? 0
+    let skips = v > want && v <= want + 15 && syriac.verses.soon(next, 2, v + 1, v + 2)
+    if !skips && syriac.marks.misread_old(m.token, want) && borne_out(want, ms, s.verse.is_some()) { note_repaired(mut s, want, got, first, l, m); return }
+    if once is .Some(o) { if bare && o > want && o <= want + 15 && syriac.verses.soon(next, 2, o + 1, o + 2) { note_repaired(mut s, o, got, first, l, m); return } }
+    if skips { syriac.verses.skipped(mut s, want, v, first, l, m.rest); return }
+    // verses the Peshitta itself has in another order, such as 2 Chronicles 28:23-25 before 16-21
+    if bare && v > 1 && v < want && !s.has(v) && (syriac.verses.soon(next, 2, v + 1, v + 1) || (syriac.verses.soon(next, 2, v + 2, v + 2) && syriac.verses.soon(next, 3, v + 3, v + 3))) {
+        s.begin(v, l.page, m.rest)
+        let e = syriac.report.Note.kind("transposed_verse_recovered")
+        e.text("osis", s.place(v))
+        e.number("pdf_page", l.page)
+        e.number("expected", want)
+        e.maybe("lookahead", first)
+        s.note(move e)
+        return
+    }
+    if v > want && v <= want + 4 && first.is_none() { syriac.verses.skipped(mut s, want, v, .None, l, m.rest); return }
+    if s.verse.is_some() { s.add(l.text) }   // a word that ends in a colon
+}
+
+/// A colon whose number is lost. Whether the line is used up.
+fn read_bare(mut s: syriac.verses.State, l: syriac.page.Line, ms: Vec<Option<i64>>, rest: [u32], want: i64) -> bool {
+    let next = numbers(ms)
+    let first: Option<i64> = if next.is_empty() { .None } else { .Some(next[0]) }
+    if first == .Some(1) && syriac.marks.number_letters(rest) <= 2 {   // the number of a heading, broken off
+        let e = syriac.report.Note.kind("fragmented_heading_numeral_skipped")
+        e.text("book", s.book)
+        e.number("chapter", s.chapter)
+        e.number("pdf_page", l.page)
+        e.scalars("raw", l.text, std.u64.MAX)
+        s.note(move e)
+        return true
+    }
+    if !borne_out(want, ms, s.verse.is_some()) { return false }
+    let e = syriac.verses.repaired(mut s, "bare_colon_verse_repaired", want, l, .None, rest)
+    e.maybe("lookahead", first)
+    s.note(move e)
+    true
+}
+
+/// A wide gap and then verse 1 or 2: a chapter whose heading wasn't read. Whether the line is used up.
+fn read_gap(mut s: syriac.verses.State, l: syriac.page.Line, next: Vec<i64>) -> bool {
+    let first = syriac.verses.soon(next, 2, 1, 1) && syriac.verses.soon(next, 4, 2, 2)
+    if !first && !(syriac.verses.soon(next, 2, 2, 2) && syriac.verses.soon(next, 4, 3, 3)) { return false }
+    syriac.verses.gap(mut s, l, next)
+    let opens: Option<i64> = if syriac.marks.by_colon(l.text) is .Some(x) { syriac.norm.number(x.token) } else if syriac.marks.by_stop(l.text) is .Some(x) { syriac.norm.number(x.token) } else { .None }
+    if opens == .Some(1) { return false }
+    if l.plain.len() <= 22 && next[0] == 1 { return true }
+    if syriac.marks.bare_colon_loose(l.text).is_some() || next[0] != 2 { return false }
+    s.verse = .Some(1)
+    s.page = l.page
+    s.add(l.text)
+    true
+}
+
+/// Reads a span's lines into verses. `opens`: the number its first verse has.
+pub fn read(span: Span, opens: i64, ls: Vec<syriac.page.Line>, mut events: Vec<std.json.Value>) -> Vec<syriac.verses.Verse> {
+    let s = syriac.verses.State.new(span.book, span.chapters, span.first, ls)
+    let signs = [sign(span.book, l) for l in ls]
+    let gone_on = false
+    let least: i64 = if span.book == "Ps" { 2 } else { 4 }
+    for i in 0..ls.len() {
+        let l = ls[i]
+        for (book, page, chapter, verse) in GOES_ON {
+            if gone_on || book != span.book || page != l.page { continue }
+            gone_on = true
+            s.end()
+            s.chapter = chapter
+            s.verse = .Some(verse)
+            s.page = page
+            let e = syriac.report.Note.kind("missing_leaf_continuation")
+            e.text("book", book)
+            e.number("pdf_page", page)
+            e.text("resumed_osis", s.place(verse))
+            s.note(move e)
+        }
+        let gap = i > 0 && syriac.page.gap(ls[i - 1], l)
+        if l.text.is_empty() { continue }
+        if syriac.marks.colophon(l.plain) && l.plain.len() <= 60 && i + 4 >= ls.len() { syriac.verses.closing(mut s, l); continue }
+        if heading(s, l, span.first) is .Some((n, repaired)) {
+            // Esther 10 has its number printed again before verse 4, where the Greek additions begin
+            if span.book == "Esth" && s.chapter == 10 && s.verse == .Some(3) {
+                let ten = match syriac.marks.heading_number(l.plain) { .Some(d) => syriac.norm.number(d) == .Some(10), .None => false }
+                let next = numbers(markers(signs, i + 1, 28))
+                if ten && !next.is_empty() && next[0] == 4 {
+                    let e = syriac.report.Note.kind("esther_10_4_subhead_kept")
+                    e.text("book", span.book)
+                    e.number("pdf_page", l.page)
+                    e.scalars("raw", l.text, std.u64.MAX)
+                    s.note(move e)
+                    continue
+                }
+            }
+            syriac.verses.chapter(mut s, l, n, repaired, span.first)
+            continue
+        }
+        if gap && (s.verse ?? 0) >= least && s.chapter < span.chapters { if read_gap(mut s, l, numbers(markers(signs, i, 14))) { continue } }
+        let want: i64 = if s.verse is .Some(v) { v + 1 } else if s.chapter == span.first && s.verses.is_empty() { opens } else { 1 }
+        let ms = markers(signs, i + 1, 28)
+        if syriac.marks.by_colon_loose(l.text) is .Some(m) { read_colon(mut s, l, ms, m, want); continue }
+        if syriac.marks.bare_colon_loose(l.text) is .Some(rest) { if read_bare(mut s, l, ms, rest, want) { continue } }
+        let sure = borne_out(want, ms, s.verse.is_some())
+        if syriac.marks.by_stop(l.text) is .Some(m) {
+            if sure && !syriac.marks.vowelled(m.token) && (syriac.norm.number(m.token) == .Some(want) || syriac.marks.misread_old(m.token, want)) {
+                let e = syriac.verses.repaired(mut s, "dot_separator_verse_repaired", want, l, .Some(m.token.clone()), m.rest)
+                s.note(move e)
+                continue
+            }
+        }
+        if syriac.marks.by_space(l.text) is .Some(m) {
+            if want >= 10 && sure && syriac.norm.number(m.token) == .Some(want) {
+                let e = syriac.verses.repaired(mut s, "space_separator_verse_repaired", want, l, .Some(m.token.clone()), m.rest)
+                s.note(move e)
+                continue
+            }
+        }
+        if s.verse.is_some() { s.add(l.text) } else { syriac.verses.orphan(mut s, l) }
+    }
+    s.end()
+    for e in s.events { events.push(e.clone()) }
+    s.verses.clone()
+}
+
+/// The heading of a volume's table.
+pub fn head(volume: i64) -> str {
+    let (year, sha, scan, leaf) = if volume == 1 {
+        (1887i64, "37efd5760f6fd082ad6910bea937a2b5f7c01a37ba7f2b7aee79634befdc3a3c", "01", "pp. 488–489 (1Kgs 22:23–2Kgs 1:3) restored from Urmia 1913 oldtestamentins00lond.pdf pp. 237–238")
+    } else {
+        (1888i64, "d90169a8033de09ce3d95796db9746ae9876e13dc9c8897704f237489025b719", "02", "pp. 330–331 (Jer 5:10–6:19) restored from Urmia 1913 oldtestamentins00lond.pdf pp. 434–435")
+    }
+    """
+    # Syriac Peshitta Old Testament + Deuterocanon (Mosul $year Vol. $volume, Dominican Press; Pure Public Domain)
+    # Source: Internet Archive bibliasacrajuxta${scan}unse.pdf (Princeton Theological Seminary Library, sha256 $sha); missing physical leaf $leaf per peshitta-ot-mosul.corrections.jsonl
+    # OCR: Kraken 7.2 + Apache-2.0 mosul_east_syriac.safetensors (Zenodo 10.5281/zenodo.24615674); zero SEDRA/ETCBC/CAL data.
+    # Columns: osis<TAB>text<TAB>pdf_page
+
+    """
+}

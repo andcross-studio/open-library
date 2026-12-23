@@ -38,7 +38,7 @@ test "what a line opens with" {
 }
 
 fn read(lines: Vec<str>, mut events: Vec<std.json.Value>) -> str {
-    let ls = [syriac.nt.Line.new(1, 100 * i.to_i64(), "right", lines[i]) for i in 0..lines.len()]
+    let ls = [syriac.page.Line.new(1, 100 * i.to_i64(), "right", lines[i]) for i in 0..lines.len()]
     std.text.join(["${v.osis} ${v.text}" for v in syriac.nt.read("Mark", 16, ls, mut events)], "|")
 }
 
@@ -49,8 +49,32 @@ test "verses begin at their numbers, and a lost number is put back" {
 }
 
 test "a fix by hand" {
-    let verses: Vec<syriac.nt.Verse> = [syriac.nt.Verse { osis: "a", text: "x", page: 1 }, syriac.nt.Verse { osis: "b", text: "y", page: 2 }]
+    let verses: Vec<syriac.verses.Verse> = [syriac.verses.Verse { osis: "a", text: "x", page: 1 }, syriac.verses.Verse { osis: "b", text: "y", page: 2 }]
     let doc = std.json.Value.parse("{\"ops\":[{\"op\":\"insert_after\",\"after\":\"a\",\"osis\":\"c\",\"pdf_page\":3,\"text\":\"ܐ\"},{\"op\":\"delete\",\"osis\":\"a\"},{\"op\":\"rename\",\"from\":\"b\",\"to\":\"d\"}]}")?
     assert syriac.nt.fix(mut verses, doc)? == 3
     assert std.text.join(["${v.osis}${v.text}${v.page}" for v in verses], " ") == "cܐ3 dy2"
+}
+
+fn old(book: str, chapters: i64, lines: Vec<str>, mut events: Vec<std.json.Value>) -> str {
+    let ls = [syriac.page.Line.new(1, 100 * i.to_i64(), "right", lines[i]) for i in 0..lines.len()]
+    let s = syriac.ot.Span { volume: 1, book: book.clone(), from: 1, top: 0, to: 1, foot: 99999, first: 1, chapters }
+    std.text.join(["${v.osis} ${v.text}" for v in syriac.ot.read(s, 1, ls, mut events)], "|")
+}
+
+test "the Old Testament: a psalm's heading, a doubled letter, verses in another order" {
+    let events: Vec<std.json.Value> = []
+    assert old("Ps", 150, ["ܡܙܡܘܪܐ: ܐ.", "ܐ: ܛܘܒ", "ܡܙܡܘܪܐ: ܒ.", "ܐ: ܠܡܢܐ"], mut events) == "Ps.1.1 ܛܘܒ|Ps.2.1 ܠܡܢܐ"
+    assert syriac.marks.undoubled(line("ܝܚܚ")) == .Some(18) && syriac.marks.undoubled(line("ܝܚ")).is_none()
+    assert syriac.marks.misread_old(line("ܝܨ"), 17) && !syriac.marks.misread(line("ܝܨ"), 17)
+    assert syriac.marks.psalms_title(line("ܡܙܡܘܪܐ ܕܕܘܝܕ")) && syriac.marks.subheading(line("ܥܠ ܒܝܠ."))
+    assert old("Gen", 50, ["ܐ: ܩ", "ܕ: ܩ", "ܗ: ܩ", "ܒ: ܩ", "ܓ: ܩ", "ܘ: ܩ"], mut events).starts_with("Gen.1.1 ܩ|Gen.1.4 ܩ|Gen.1.5 ܩ|Gen.1.2 ܩ|Gen.1.3 ܩ")
+    assert syriac.report.kinds(events).encode().contains("\"transposed_verse_recovered\":1")
+}
+
+test "a ledger's corrections" {
+    let verses: Vec<syriac.verses.Verse> = [syriac.verses.Verse { osis: "a", text: "ܐ ܒ", page: 1 }]
+    let ops = syriac.ledger.parse("# a note\n{\"op\":\"text\",\"volume\":\"vol1\",\"osis\":\"a\",\"pdf_page\":2,\"before\":\"ܒ\",\"after\":\"ܓ\",\"split_into\":{\"osis\":\"b\",\"text\":\"ܕ\"}}\n{\"op\":\"listed\",\"volume\":\"vol1\",\"osis\":\"c\",\"after_osis\":\"a\",\"now\":\"ܗ\",\"kind\":\"x\",\"pdf_page\":3}\n{\"op\":\"text\",\"volume\":\"vol1\",\"osis\":\"z\",\"before\":\"\",\"after\":\"ܘ\"}\n{\"op\":\"text\",\"volume\":\"vol2\",\"osis\":\"a\"}")?
+    let done = syriac.ledger.apply(mut verses, ops, "vol1")
+    assert std.text.join(["${v.osis}${v.text}${v.page}" for v in verses], " ") == "aܐ ܓ2 cܗ3 bܕ2"
+    assert done.text == 1 && done.listed == 1 && done.other == 1 && done.missed.len() == 1
 }

@@ -1,0 +1,149 @@
+/// How whole the Old Testament's verses are: book by book against the King James numbering, and what stands out.
+namespace syriac.audit
+
+/// Verses in each chapter of the King James Bible, by "Book chapter".
+pub struct Numbering { chapters: Vec<(str, i64, i64)> }
+
+/// From data/scripture/kjv-versification.tsv: a book, a tab, and chapter:verses. The additions to Esther count with Esther.
+pub fn Numbering.parse(text: str) -> Numbering {
+    let out: Vec<(str, i64, i64)> = []
+    for line in text.split("\n") {
+        if line.trim().is_empty() || line.starts_with("#") { continue }
+        let at = try { line.find("\t")? } catch { std.NotFound {} => { continue } }
+        let book = line[..at].clone()
+        for pair in line[at + 1..].split_whitespace() {
+            let colon = try { pair.find(":")? } catch { std.NotFound {} => { continue } }
+            let c = std.num.parse_i64(pair[..colon]) ?? 0
+            let n = std.num.parse_i64(pair[colon + 1..]) ?? 0
+            if book == "AddEsth" && c > 10 { out.push(("Esth", c, n)) }
+            out.push((book.clone(), c, n))
+        }
+    }
+    Numbering { chapters: out }
+}
+
+pub fn Numbering.total(n: Numbering, book: str) -> i64 { let sum: i64 = 0; for (b, _, v) in n.chapters { if b == book { sum += v } }; sum }
+
+struct Letters { syriac: i64, other: i64 }
+
+/// `other`: what finds a letter or number of any alphabet.
+fn Letters.add(mut l: Letters, s: str, other: regex.Matcher) {
+    let cs = nfc.scalars(s)
+    l.syriac += syriac.norm.count(cs).to_i64()
+    let others: Vec<u32> = [c for c in cs if c > 0x7F && !syriac.norm.syriac(c) || (c < 0x80 && std.text.is_ascii_alnum(c.to_u8()))]
+    let rest = nfc.text(others)
+    let from: u64 = 0
+    while other.find_bytes_at(rest, from) is .Some(m) { l.other += 1; from = m.hi }
+}
+
+/// The share that is Syriac, to six places.
+fn Letters.share(l: Letters) -> std.json.Value {
+    let all = l.syriac + l.other
+    if all == 0 { return std.json.Value.from_f64(0.0) }
+    std.json.Value.from_f64((l.syriac.to_f64() / all.to_f64() * 1000000.0).round() / 1000000.0)
+}
+
+/// A verse's book, chapter and number.
+fn parts(osis: str) -> (str, i64, i64) { let p = osis.split("."); if p.len() < 3 { (osis.clone(), 0, 0) } else { (p[0].clone(), std.num.parse_i64(p[1]) ?? 0, std.num.parse_i64(p[2]) ?? 0) } }
+
+fn odd(verses: Vec<syriac.verses.Verse>, long: bool) -> Vec<std.json.Value> {
+    let out: Vec<std.json.Value> = []
+    for v in verses {
+        let cs = nfc.scalars(v.text)
+        let n = syriac.norm.count(cs)
+        if if long { n <= 650 } else { n >= 8 } { continue }
+        let e = syriac.report.Note.new()
+        e.text("osis", v.osis)
+        e.number("pdf_page", v.page)
+        e.number("syr_chars", n.to_i64())
+        e.scalars("text", cs, if long { 120 } else { std.u64.MAX })
+        out.push(syriac.report.Note.done(move e))
+    }
+    out
+}
+
+fn later(book: str) -> bool { for b in syriac.ot.LATER { if b == book { return true } }; false }
+
+/// The report on these verses of these books. The counts in Hebrew, Greek and Latin are nought: parse_mosul_ot.py takes them from a database.
+pub fn report(verses: Vec<syriac.verses.Verse>, books: Vec<(str, i64, i64)>, kjv: Numbering, ops: Vec<std.json.Value>) -> std.json.Value fails { regex.Refused } {
+    let other = regex.Matcher.compile(r"[\p{L}\p{N}]", regex.CompileOptions { ucp: true })?
+    let by_book: Vec<std.json.Value> = []
+    let whole = Letters { syriac: 0, other: 0 }
+    let old: i64 = 0
+    let new: i64 = 0
+    let late: i64 = 0
+    for (book, volume, chapters) in books {
+        let seen: Vec<i64> = []
+        let n: i64 = 0
+        let l = Letters { syriac: 0, other: 0 }
+        for v in verses {
+            let (b, c, _) = parts(v.osis)
+            if b != book { continue }
+            n += 1
+            if !seen.contains(c) { seen.push(c) }
+            l.add(v.text, other)
+        }
+        whole.syriac += l.syriac
+        whole.other += l.other
+        let second = later(book)
+        if second { new += n; late += 1 } else { old += n }
+        let want = kjv.total(book)
+        let against: i64 = if second || book == "Esth" || book == "Dan" { 0 } else { want }
+        let e = syriac.report.Note.new()
+        e.text("book", book)
+        e.text("volume", if volume == 1 { "vol1" } else { "vol2" })
+        e.text("section", if second { "deuterocanon" } else { "ot" })
+        e.number("expected_chapters", chapters)
+        e.number("syr_chapters", seen.len().to_i64())
+        e.list("missing_chapters", [std.json.Value.from_i64(c) for c in 1..chapters + 1 if !seen.contains(c)])
+        e.number("syr_verses", n)
+        e.number("kjv_verses", want)
+        e.number("hb_verses", 0)
+        e.number("lxx_verses", 0)
+        e.number("vul_verses", 0)
+        e.number("delta_vs_ref", if against != 0 { n - against } else { 0 })
+        e.number("syriac_chars", l.syriac)
+        e.number("non_syriac_alnum", l.other)
+        e.value("syriac_density", l.share())
+        by_book.push(syriac.report.Note.done(move e))
+    }
+    let esther: i64 = 0
+    let daniel: i64 = 0
+    let jeremiah: i64 = 0
+    for v in verses {
+        let (b, c, n) = parts(v.osis)
+        if b == "Esth" && (c >= 11 || (c == 10 && n >= 4)) { esther += 1 }
+        if b == "Dan" && (c == 13 || c == 14 || (c == 3 && n >= 24 && n <= 90)) { daniel += 1 }
+        if b == "Bar" && c == 6 { jeremiah += 1 }
+    }
+    let additions = syriac.report.Note.new()
+    additions.number("AddEsth_in_Esth_10_4_to_16", esther)
+    additions.number("PrAzar_Sus_Bel_in_Dan", daniel)
+    additions.number("EpJer_in_Bar_6", jeremiah)
+    let left_out: Vec<std.json.Value> = []
+    for op in ops {
+        let kind = syriac.page.words(op, "kind")
+        if syriac.page.words(op, "op") != "listed" || (kind != "ms-omission" && kind != "editorial-note") { continue }
+        let e = syriac.report.Note.new()
+        e.text("osis", syriac.page.words(op, "osis"))
+        e.text("note", syriac.page.words(op, if op.get_view("note").is_some() { "note" } else { "why" }))
+        e.text("source", syriac.page.words(op, "source"))
+        left_out.push(syriac.report.Note.done(move e))
+    }
+    let r = syriac.report.Note.new()
+    r.number("syr_total", verses.len().to_i64())
+    r.number("books_count", books.len().to_i64())
+    r.number("canonical_ot_books", books.len().to_i64() - late)
+    r.number("deuterocanon_books", late)
+    r.number("canonical_ot_verses", old)
+    r.number("deuterocanon_book_verses", new)
+    r.value("deuterocanon_additions", syriac.report.Note.done(move additions))
+    r.number("total_syriac_chars", whole.syriac)
+    r.number("total_non_syriac_alnum", whole.other)
+    r.value("overall_syriac_density", whole.share())
+    r.list("short_verses", odd(verses, false))
+    r.list("long_verses", odd(verses, true))
+    r.list("documented_ms_omissions", left_out)
+    r.list("by_book", by_book)
+    syriac.report.Note.done(move r)
+}

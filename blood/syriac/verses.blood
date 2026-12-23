@@ -1,0 +1,170 @@
+/// Verses as they're read from a book's lines, and the notes of what was decided on the way.
+namespace syriac.verses
+
+pub struct Verse { pub osis: str, pub text: str, pub page: i64 }
+
+/// A verse's words as printed: single spaces, none before a stop, no stop before the first word, nothing that isn't Syriac. The strays go to `strays`.
+pub fn clean(raw: [u32], mut strays: Vec<str>) -> Vec<u32> {
+    let cs = syriac.norm.ordered(raw)
+    let kept: Vec<u32> = []
+    let i: u64 = 0
+    while i < cs.len() {
+        if !syriac.marks.stray(cs[i]) { kept.push(cs[i]); i += 1; continue }
+        let from = i
+        while i < cs.len() && syriac.marks.stray(cs[i]) { i += 1 }
+        strays.push(nfc.text(cs.view_of()[from..i]))
+        kept.push(' ')
+    }
+    let stops = nfc.scalars(".,:;?!܀܁܂܃܄")
+    let out: Vec<u32> = []
+    for c in kept {
+        if stops.contains(c) { while !out.is_empty() && syriac.norm.space(out[out.len() - 1]) { out.truncate(out.len() - 1) } }
+        if (c == ' ' || c == '\t') && !out.is_empty() && out[out.len() - 1] == ' ' { continue }
+        out.push(if c == '\t' { ' ' } else { c })
+    }
+    let one = syriac.norm.trimmed(out)
+    let leading = nfc.scalars(":܃܄.,;")
+    let at: u64 = 0
+    while at < one.len() && leading.contains(one[at]) { at += 1 }
+    syriac.norm.trimmed(one.view_of()[at..])
+}
+
+/// A book as far as it's read.
+pub struct State { pub book: str, pub most: i64, pub chapter: i64, pub verse: Option<i64>, pub page: i64, pub words: Vec<u32>, pub verses: Vec<Verse>, pub events: Vec<std.json.Value> }
+
+pub fn State.place(s: State, verse: i64) -> str { "${s.book}.${s.chapter}.$verse" }
+
+/// Whether this chapter already has the verse.
+pub fn State.has(s: State, verse: i64) -> bool { let osis = s.place(verse); s.verses.find_index({ x => x.osis == osis }).is_some() }
+
+/// Ends the verse being read.
+pub fn State.end(mut s: State) {
+    if s.verse is .Some(v) && !s.words.is_empty() {
+        let osis = s.place(v)
+        let strays: Vec<str> = []
+        let text = clean(s.words, mut strays)
+        if !strays.is_empty() {
+            let n = syriac.report.Note.kind("non_syriac_stripped")
+            n.text("osis", osis)
+            n.number("pdf_page", s.page)
+            n.list("tokens", [std.json.Value.Str { value: x.clone() } for x in strays])
+            s.events.push(syriac.report.Note.done(move n))
+        }
+        if !text.is_empty() {
+            let had = s.verses.find_index({ x => x.osis == osis })
+            if had is .Some(i) {
+                let n = syriac.report.Note.kind("duplicate_osis_merged")
+                n.text("osis", osis)
+                n.number("pdf_page", s.page)
+                n.scalars("extra_text", text, 80)
+                s.events.push(syriac.report.Note.done(move n))
+                s.verses[i].text = "${s.verses[i].text} ${nfc.text(text)}"
+            } else { s.verses.push(Verse { osis, text: nfc.text(text), page: s.page }) }
+        }
+    }
+    s.verse = .None
+    s.words = []
+}
+
+pub fn State.add(mut s: State, cs: [u32]) { if cs.len == 0 { return }; if !s.words.is_empty() { s.words.push(' ') }; for c in cs { s.words.push(c) } }
+
+pub fn State.begin(mut s: State, verse: i64, page: i64, rest: [u32]) { s.end(); s.verse = .Some(verse); s.page = page; s.add(rest) }
+
+pub fn State.note(mut s: State, move n: syriac.report.Note) { s.events.push(syriac.report.Note.done(move n)) }
+
+pub fn State.new(book: str, most: i64, first: i64, lines: Vec<syriac.page.Line>) -> State {
+    State { book: book.clone(), most, chapter: first, verse: .None, page: if lines.is_empty() { 0 } else { lines[0].page }, words: [], verses: [], events: [] }
+}
+
+/// Opens the chapter a heading gives. `first`: the chapter the book's lines begin with.
+pub fn chapter(mut s: State, l: syriac.page.Line, n: i64, repaired: bool, first: i64) {
+    s.end()
+    if repaired {
+        let e = syriac.report.Note.kind("chapter_heading_repaired")
+        e.text("book", s.book)
+        e.number("pdf_page", l.page)
+        e.scalars("raw", l.text, std.u64.MAX)
+        e.number("assigned_chapter", n)
+        s.note(move e)
+    } else if n != s.chapter + 1 && !(s.chapter == first && n == first) {
+        let e = syriac.report.Note.kind("chapter_jump")
+        e.text("book", s.book)
+        e.number("pdf_page", l.page)
+        e.number("from_ch", s.chapter)
+        e.number("to_ch", n)
+        e.scalars("raw", l.text, std.u64.MAX)
+        s.note(move e)
+    }
+    s.chapter = n
+}
+
+/// Opens the next chapter after a wide gap, given the verse numbers that follow it.
+pub fn gap(mut s: State, l: syriac.page.Line, next: Vec<i64>) {
+    s.end()
+    s.chapter += 1
+    let e = syriac.report.Note.kind("gap_chapter_advance")
+    e.text("book", s.book)
+    e.number("pdf_page", l.page)
+    e.number("new_chapter", s.chapter)
+    e.list("ahead", [std.json.Value.from_i64(next[k]) for k in 0..std.num.min(next.len(), 4)])
+    e.scalars("first_line", l.text, 60)
+    s.note(move e)
+}
+
+/// Leaves out the words that close a book.
+pub fn closing(mut s: State, l: syriac.page.Line) {
+    let e = syriac.report.Note.kind("colophon_stripped")
+    e.text("book", s.book)
+    e.number("pdf_page", l.page)
+    e.scalars("text", l.text, std.u64.MAX)
+    s.note(move e)
+}
+
+/// A line before a chapter's first verse.
+pub fn orphan(mut s: State, l: syriac.page.Line) {
+    let e = syriac.report.Note.kind("orphan_line_before_v1")
+    e.text("book", s.book)
+    e.number("chapter", s.chapter)
+    e.number("pdf_page", l.page)
+    e.scalars("text", l.text, 80)
+    s.note(move e)
+}
+
+/// Whether one of the first `most` is `a` or `b`.
+pub fn soon(next: Vec<i64>, most: u64, a: i64, b: i64) -> bool { for i in 0..std.num.min(next.len(), most) { if next[i] == a || next[i] == b { return true } }; false }
+
+pub fn new_chapter(mut s: State, kind: str, verse: i64, l: syriac.page.Line, rest: [u32]) {
+    s.end()
+    s.chapter += 1
+    let e = syriac.report.Note.kind(kind)
+    e.text("book", s.book)
+    e.number("pdf_page", l.page)
+    e.number("new_chapter", s.chapter)
+    e.scalars("raw", l.text, 60)
+    s.note(move e)
+    s.begin(verse, l.page, rest)
+}
+
+pub fn skipped(mut s: State, want: i64, got: i64, next: Option<i64>, l: syriac.page.Line, rest: [u32]) {
+    s.begin(got, l.page, rest)
+    let e = syriac.report.Note.kind("verse_skip")
+    e.text("book", s.book)
+    e.number("chapter", s.chapter)
+    e.number("pdf_page", l.page)
+    e.number("expected", want)
+    e.number("got", got)
+    e.maybe("lookahead", next)
+    s.note(move e)
+}
+
+pub fn repaired(mut s: State, kind: str, want: i64, l: syriac.page.Line, token: Option<Vec<u32>>, rest: [u32]) -> syriac.report.Note {
+    s.begin(want, l.page, rest)
+    let e = syriac.report.Note.kind(kind)
+    e.text("osis", s.place(want))
+    e.number("pdf_page", l.page)
+    if token is .Some(t) { e.scalars("raw_num", t, std.u64.MAX) }
+    e
+}
+
+/// A verse a line, under the table's heading.
+pub fn table(head: str, verses: Vec<Verse>) -> str { let out = head.clone(); for v in verses { out.push("${v.osis}\t${v.text}\t${v.page}\n") }; out }
