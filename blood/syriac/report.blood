@@ -1,0 +1,28 @@
+/// What a parse had to decide for itself, as JSON objects in the order it happened.
+namespace syriac.report
+
+/// A JSON object put together field by field.
+pub struct Note { priv o: std.json.ObjectBuilder }
+
+pub fn Note.new() -> Note { Note { o: std.json.ObjectBuilder { keys: Vec.new<str>().items, values: Vec.new<std.json.Value>().items } } }
+pub fn Note.kind(kind: str) -> Note { let n = Note.new(); n.text("kind", kind); n }
+pub fn Note.text(mut n: Note, key: str, v: str) { n.o.push(key, std.json.Value.Str { value: v.clone() }) }
+pub fn Note.number(mut n: Note, key: str, v: i64) { n.o.push(key, std.json.Value.from_i64(v)) }
+pub fn Note.maybe(mut n: Note, key: str, v: Option<i64>) { n.o.push(key, match v { .Some(x) => std.json.Value.from_i64(x), .None => std.json.Value.Null }) }
+pub fn Note.scalars(mut n: Note, key: str, cs: [u32], most: u64) { n.text(key, nfc.text(cs[..std.num.min(cs.len, most)])) }
+pub fn Note.list(mut n: Note, key: str, vs: Vec<std.json.Value>) { n.o.push(key, std.json.Value.List { items: vs.items.clone() }) }
+pub fn Note.value(mut n: Note, key: str, v: std.json.Value) { n.o.push(key, v.clone()) }
+pub fn Note.done(move n: Note) -> std.json.Value { std.json.ObjectBuilder.finish(move n.o) }
+
+/// How many there are of each kind, in the order the kinds first came.
+pub fn kinds(events: Vec<std.json.Value>) -> std.json.Value {
+    let names: Vec<str> = []
+    let counts: Vec<i64> = []
+    for e in events {
+        let k: str = match e.get_view("kind") { .Some(x) => x.as_str() ?? "", .None => "" }
+        match names.find_index({ x => x == k }) { .Some(i) => { counts[i] += 1 }, .None => { names.push(k); counts.push(1) } }
+    }
+    let n = Note.new()
+    for i in 0..names.len() { n.number(names[i], counts[i]) }
+    Note.done(move n)
+}

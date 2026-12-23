@@ -1,0 +1,165 @@
+/// What a printed line of the Mosul Peshitta begins with: a verse's number, a chapter's heading, or neither. A line comes as the scalars of
+/// its ordered text. As the patterns in pipelines/syriac-peshitta/parse_mosul_nt.py.
+namespace syriac.marks
+
+/// A verse's number as printed, and the words after it.
+pub struct Start { pub token: Vec<u32>, pub rest: Vec<u32> }
+
+fn letter(c: u32) -> bool { c >= 0x710 && c <= 0x72C }
+fn colon(c: u32) -> bool { c == ':' || c == 0x703 || c == 0x704 }
+fn pointed(c: u32) -> bool { letter(c) || (c >= 0x730 && c <= 0x74A) || c == 0x304 || c == 0x307 || c == 0x308 || c == 0x323 || c == 0x331 }
+fn arabic(c: u32) -> bool { c >= 0x600 && c <= 0x6FF }
+fn digit(c: u32) -> bool { c >= '0' && c <= '9' }
+
+fn skip(cs: [u32], from: u64) -> u64 { let at = from; while at < cs.len && syriac.norm.space(cs[at]) { at += 1 }; at }
+
+fn start(cs: [u32], token: u64, rest: u64) -> Option<Start> { .Some(Start { token: cs[..token].to_vec(), rest: syriac.norm.trimmed(cs[rest..]) }) }
+
+/// `<number> : <words>`. A stray digit or Arabic letter may stand in the number.
+pub fn by_colon(cs: [u32]) -> Option<Start> {
+    let n: u64 = 0
+    while n < cs.len && (pointed(cs[n]) || digit(cs[n]) || arabic(cs[n])) { n += 1 }
+    let at = skip(cs, n)
+    if n == 0 || n > 10 || at == cs.len || !colon(cs[at]) { return .None }
+    start(cs, n, at + 1)
+}
+
+/// `<number> . <words>`: the colon read as a stop.
+pub fn by_stop(cs: [u32]) -> Option<Start> {
+    let n: u64 = 0
+    while n < cs.len && pointed(cs[n]) { n += 1 }
+    let at = skip(cs, n)
+    if n == 0 || n > 10 || at == cs.len || cs[at] != '.' || skip(cs, at + 1) == at + 1 { return .None }
+    start(cs, n, at + 1)
+}
+
+/// `<number> <words>`: the colon lost.
+pub fn by_space(cs: [u32]) -> Option<Start> {
+    let n: u64 = 0
+    while n < cs.len && letter(cs[n]) { n += 1 }
+    let at = skip(cs, n)
+    if n == 0 || n > 4 || at == n || at == cs.len || !letter(cs[at]) { return .None }
+    start(cs, n, at)
+}
+
+/// `: <words>`: the number lost. The words.
+pub fn bare_colon(cs: [u32]) -> Option<Vec<u32>> {
+    if cs.len == 0 || !colon(cs[0]) { return .None }
+    let at = skip(cs, 1)
+    if at == 1 || at == cs.len || !letter(cs[at]) { return .None }
+    .Some(syriac.norm.trimmed(cs[at..]))
+}
+
+pub fn vowelled(cs: [u32]) -> bool { for c in cs { if c == 0x711 || (c >= 0x730 && c <= 0x73F) { return true } }; false }
+
+fn at_word(cs: [u32], at: u64, word: str) -> Option<u64> {
+    let w = nfc.scalars(word)
+    if at + w.len() > cs.len { return .None }
+    for i in 0..w.len() { if cs[at + i] != w[i] { return .None } }
+    .Some(at + w.len())
+}
+
+fn one_of(cs: [u32], at: u64, some: str) -> bool { at < cs.len && nfc.scalars(some).contains(cs[at]) }
+
+/// Where the word "chapter" may end at the head of an unpointed line, as the scan's many readings of ܩܦܠܐܘܢ have it, likeliest first.
+fn stems(cs: [u32]) -> Vec<u64> {
+    let from: u64 = 0
+    while from < cs.len && (cs[from] == ':' || cs[from] == '.' || syriac.norm.space(cs[from])) { from += 1 }
+    let out: Vec<u64> = []
+    let at = if one_of(cs, from, "ܩܒܢ") { from + 1 } else { from }
+    if one_of(cs, at, "ܦܟ") {
+        let next = if one_of(cs, at + 1, "ܠܓX") { at + 2 } else { at + 1 }
+        for end in ["ܐܘܢ", "ܝܘܢ", "ܐܢ"] { if at_word(cs, next, end) is .Some(e) { out.push(e); break } }
+    }
+    if at_word(cs, from, "ܩܦܠܘܢ") is .Some(e) { out.push(e) }
+    if at_word(cs, at, "ܦܠܐܘ") is .Some(e) { out.push(e) }
+    if at_word(cs, from, "ܠܐܘܢ") is .Some(e) { out.push(e) }
+    out
+}
+
+pub fn heading(cs: [u32]) -> bool { !stems(cs).is_empty() }
+
+/// The letters of a heading's number, whether or not they are one.
+pub fn heading_number(cs: [u32]) -> Option<Vec<u32>> {
+    for end in stems(cs) {
+        let at = skip(cs, end)
+        if at < cs.len && (colon(cs[at]) || cs[at] == '.' || cs[at] == '-') { at = skip(cs, at + 1) }
+        let n: u64 = 0
+        while n < 4 && at + n < cs.len && letter(cs[at + n]) { n += 1 }
+        if n > 0 { return .Some(cs[at..at + n].to_vec()) }
+    }
+    .None
+}
+
+/// The words that close a book: "finished …".
+pub fn colophon(cs: [u32]) -> bool {
+    let .Some(end) = at_word(cs, 0, "ܫܠܡ") else { return false }
+    let at = if one_of(cs, end, "ܬ") { end + 1 } else { end }
+    at == cs.len || syriac.norm.space(cs[at]) || one_of(cs, at, ".:܀")
+}
+
+/// The title that runs along the top of a page: a book's name and then "chapter".
+pub fn running_title(cs: [u32]) -> bool {
+    let from: Option<u64> = .None
+    for i in 0..cs.len {
+        for (word, more) in [("ܟܪܘܙܘܬܐ", "ܕ"), ("ܦܪܟܣܝܣ", ""), ("ܐܓܪܬܐ", "ܕ"), ("ܓܠܝܢܐ", "")] {
+            let .Some(e) = at_word(cs, i, word) else { continue }
+            let end = e
+            if !more.is_empty() { let s = skip(cs, e); if s == e || !one_of(cs, s, more) { continue }; end = s + 1 }
+            if end < (from ?? std.u64.MAX) { from = .Some(end) }
+        }
+    }
+    let .Some(f) = from else { return false }
+    for i in f..cs.len { if at_word(cs, i, "ܦܠܐܘܢ").is_some() { return true } }
+    false
+}
+
+/// A number in letters, as printed: 25 is ܟܗ.
+pub fn printed(n: i64) -> Vec<u32> {
+    let out: Vec<u32> = []
+    let left = n
+    if n <= 0 || n >= 1000 { return out }
+    for (v, c) in [
+        (400i64, 0x72Cu32), (300, 0x72B), (200, 0x72A), (100, 0x729), (90, 0x728), (80, 0x726), (70, 0x725), (60, 0x723), (50, 0x722), (40, 0x721)
+        (30, 0x720), (20, 0x71F), (10, 0x71D), (9, 0x71B), (8, 0x71A), (7, 0x719), (6, 0x718), (5, 0x717), (4, 0x715), (3, 0x713), (2, 0x712), (1, 0x710)
+    ] { while left >= v { out.push(c); left -= v } }
+    out
+}
+
+/// The letters each letter is misread as.
+const ALIKE: [(str, str); 22] = [
+    ("ܕ", "ܪܟܒܙ"), ("ܪ", "ܕܙܘ"), ("ܛ", "ܠܟ"), ("ܠ", "ܛܢ"), ("ܝ", "ܚܢܘܙ"), ("ܚ", "ܝܗܬ"), ("ܒ", "ܟܕ"), ("ܟ", "ܒܕܛ"), ("ܗ", "ܚܬ"), ("ܘ", "ܙܝܪܣ"), ("ܙ", "ܘܪܝܕܦ")
+    ("ܢ", "ܝܠ"), ("ܥ", "ܟܦܣ"), ("ܦ", "ܟܥܙ"), ("ܨ", "ܥ"), ("ܩ", "ܣܡ"), ("ܣ", "ܡܩܤܥܘ"), ("ܤ", "ܣ"), ("ܡ", "ܣܩ"), ("ܐ", "ܠ"), ("ܓ", "ܥ"), ("ܬ", "ܚܗ")
+]
+
+fn alike(a: u32, b: u32) -> bool {
+    for (letter, others) in ALIKE {
+        let c = std.text.scalar_at(letter, 0)
+        if (c == a && nfc.scalars(others).contains(b)) || (c == b && nfc.scalars(others).contains(a)) { return true }
+    }
+    false
+}
+
+fn within(part: [u32], whole: [u32]) -> bool {
+    if part.len > whole.len { return false }
+    for i in 0..whole.len - part.len + 1 { let same = true; for k in 0..part.len { if whole[i + k] != part[k] { same = false } }; if same { return true } }
+    false
+}
+
+/// A letter no Syriac verse has: Latin, Cyrillic or Arabic, or a digit.
+pub fn stray(c: u32) -> bool { digit(c) || (c < 0x80 && std.text.is_ascii_alpha(c.to_u8())) || (c >= 0x400 && c <= 0x4FF) || arabic(c) }
+
+/// Whether the token may be the number `want`, misread in one place.
+pub fn misread(token: [u32], want: i64) -> bool {
+    let got = [c for c in syriac.norm.inside(syriac.norm.bare(token)) if !stray(c)]
+    let real = printed(want)
+    if got.is_empty() || real.is_empty() { return false }
+    if got == real || (real.len() == 1 && got.len() == 2 && got[0] == real[0] && got[1] == real[0]) { return true }
+    if got.len() + 1 == real.len() { return within(got, real) }
+    if real.len() + 1 == got.len() { return within(real, got) }
+    if got.len() != real.len() { return false }
+    let off: u64 = 0
+    let place: u64 = 0
+    for i in 0..got.len() { if got[i] != real[i] { off += 1; place = i } }
+    off == 1 && alike(got[place], real[place])
+}

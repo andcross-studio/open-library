@@ -1,0 +1,232 @@
+/// Syriac text in one form: marks in one order on each letter, letters without their marks, academic transliteration, and letters
+/// read as numbers. As pipelines/syriac-peshitta/syriac_norm.py.
+namespace syriac.norm
+
+/// What Python's strip and isspace take for white space.
+pub fn space(c: u32) -> bool {
+    (c >= 9 && c <= 13) || (c >= 0x1C && c <= 0x20) || c == 0x85 || c == 0xA0 || c == 0x1680 || (c >= 0x2000 && c <= 0x200A)
+        || c == 0x2028 || c == 0x2029 || c == 0x202F || c == 0x205F || c == 0x3000
+}
+
+pub fn syriac(c: u32) -> bool { c >= 0x700 && c <= 0x74F }
+pub fn consonant(c: u32) -> bool { c >= 0x710 && c <= 0x72F && c != 0x711 }
+pub fn mark(c: u32) -> bool { c == 0x711 || nfc.class(c) != 0 }
+fn unseen(c: u32) -> bool { (c >= 0x200B && c <= 0x200F) || c == 0x61C || c == 0xFEFF || c == 0x70F }
+
+/// The place of a mark on its letter: hardness, vowel, plural dots, then the rest.
+fn rank(c: u32) -> u32 {
+    match c {
+        0x741 => 1, 0x742 => 2, 0x730 | 0x731 | 0x732 => 3, 0x733 | 0x734 | 0x735 => 4, 0x73F => 5, 0x736 | 0x737 | 0x738 => 6, 0x739 => 7
+        0x73A | 0x73B | 0x73C | 0x73D | 0x73E => 8, 0x711 => 9, 0x308 => 10, 0x307 => 11, 0x323 => 12, 0x304 => 13, 0x331 => 14
+        0x747 => 15, 0x748 => 16, 0x740 => 17, _ => 99
+    }
+}
+
+pub fn trimmed(cs: [u32]) -> Vec<u32> {
+    let from: u64 = 0
+    let to = cs.len
+    while from < to && space(cs[from]) { from += 1 }
+    while to > from && space(cs[to - 1]) { to -= 1 }
+    cs[from..to].to_vec()
+}
+
+/// The marks of each letter in one order, no invisible controls, single spaces.
+pub fn ordered(cs: [u32]) -> Vec<u32> {
+    let out: Vec<u32> = Vec.with_capacity(cs.len)
+    let first: u64 = 0   // where the marks at the end of `out` begin
+    for c in nfc.compose(cs) {
+        if unseen(c) { continue }
+        if mark(c) {
+            let at = out.len()
+            out.push(c)
+            while at > first && later(out[at - 1], c) { out[at] = out[at - 1]; at -= 1 }
+            out[at] = c
+            continue
+        }
+        if (c == ' ' || c == '\t') && first == out.len() && first > 0 && out[out.len() - 1] == ' ' { continue }
+        out.push(if c == '\t' { ' ' } else { c })
+        first = out.len()
+    }
+    trimmed(out)
+}
+
+fn later(a: u32, b: u32) -> bool { let x = rank(a); let y = rank(b); x > y || (x == y && a > b) }
+
+pub fn normal(s: str) -> str { nfc.text(ordered(nfc.scalars(s))) }
+
+/// Without vowels and marks.
+pub fn bare(cs: [u32]) -> Vec<u32> { let all = ordered(cs); [c for c in all if !mark(c)] }
+
+pub fn letters(s: str) -> str { nfc.text(bare(nfc.scalars(s))) }
+
+/// What a word is looked up by: its consonants alone, a final semkath as any other, words apart by one space.
+pub fn key(s: str) -> str {
+    let out: Vec<u32> = []
+    let gap = false
+    for c in bare(nfc.scalars(s)) {
+        if !consonant(c) { gap = true; continue }
+        if gap && !out.is_empty() { out.push(' ') }
+        gap = false
+        out.push(if c == 0x724 { 0x723 } else { c })
+    }
+    nfc.text(out)
+}
+
+pub fn count(cs: [u32]) -> u64 { let n: u64 = 0; for c in cs { if syriac(c) { n += 1 } }; n }
+
+const AROUND: str = ".,;:?!܀܁܂܃܄܅܆܇܈܉܊܋܌܍*+()[]\"'"
+
+/// The words, without the punctuation around them.
+pub fn words(s: str) -> Vec<str> {
+    let around = nfc.scalars(AROUND)
+    let out: Vec<str> = []
+    let all = ordered(nfc.scalars(s))
+    let at: u64 = 0
+    while at < all.len() {
+        let end = at
+        while end < all.len() && !space(all[end]) { end += 1 }
+        let from = at
+        let to = end
+        while from < to && around.contains(all[from]) { from += 1 }
+        while to > from && around.contains(all[to - 1]) { to -= 1 }
+        if count(all.view_of()[from..to]) > 0 { out.push(nfc.text(all.view_of()[from..to])) }
+        at = end + 1
+    }
+    out
+}
+
+fn worth(c: u32) -> i64 {
+    match c {
+        0x710 => 1, 0x712 => 2, 0x713 => 3, 0x715 => 4, 0x717 => 5, 0x718 => 6, 0x719 => 7, 0x71A => 8, 0x71B => 9, 0x71D => 10, 0x71F => 20
+        0x720 => 30, 0x721 => 40, 0x722 => 50, 0x723 | 0x724 => 60, 0x725 => 70, 0x726 => 80, 0x728 => 90, 0x729 => 100, 0x72A => 200
+        0x72B => 300, 0x72C => 400, _ => 0
+    }
+}
+
+/// Without the stops, colons and stars around a number.
+pub fn inside(cs: [u32]) -> Vec<u32> {
+    let around = nfc.scalars(" .:܀*()")
+    let from: u64 = 0
+    let to = cs.len
+    while from < to && around.contains(cs[from]) { from += 1 }
+    while to > from && around.contains(cs[to - 1]) { to -= 1 }
+    cs[from..to].to_vec()
+}
+
+/// A number in letters, hundreds before tens before ones: 123 for ܩܟܓ. .None when it isn't one.
+pub fn number(cs: [u32]) -> Option<i64> {
+    let sum: i64 = 0
+    let before: i64 = 1000
+    for c in inside(bare(cs)) {
+        let v = worth(c)
+        if v == 0 || (v >= before && !(v == 400 && before == 400)) { return .None }
+        sum += v
+        before = v
+    }
+    if sum > 0 { .Some(sum) } else { .None }
+}
+
+/// How to spell the Latin letters.
+pub enum Style {
+    /// Letters every keyboard has: h. t. sh `
+    Ascii
+    /// ḥ ṭ š ʿ, with long vowels marked
+    Academic
+    /// Academic, with softened letters lined (ḇ ḡ ḏ) and silent endings left out
+    Spirants
+}
+
+fn glyph(c: u32, ascii: bool) -> str {
+    match c {
+        0x710 => if ascii { "'" } else { "ʾ" }, 0x712 => "b", 0x713 | 0x714 => "g", 0x715 | 0x716 => "d", 0x717 => "h", 0x718 => "w", 0x719 => "z"
+        0x71A => if ascii { "h." } else { "ḥ" }, 0x71B | 0x71C => if ascii { "t." } else { "ṭ" }, 0x71D => "y", 0x71E => "yh", 0x71F => "k"
+        0x720 => "l", 0x721 => "m", 0x722 => "n", 0x723 | 0x724 => "s", 0x725 => if ascii { "`" } else { "ʿ" }, 0x726 | 0x727 => "p"
+        0x728 => if ascii { "s." } else { "ṣ" }, 0x729 => "q", 0x72A => "r", 0x72B => if ascii { "sh" } else { "š" }, 0x72C => "t", _ => ""
+    }
+}
+
+fn has(marks: [u32], m: u32) -> bool { for x in marks { if x == m { return true } }; false }
+
+fn softened(c: u32) -> str { match c { 0x712 => "ḇ", 0x713 => "ḡ", 0x715 => "ḏ", 0x71F => "ḵ", 0x726 => "p̄", 0x72C => "ṯ", _ => "" } }
+
+fn vowel(c: u32) -> str {
+    match c {
+        0x730 | 0x731 | 0x732 => "a", 0x733 | 0x734 | 0x73F => "o", 0x735 => "ā", 0x736 | 0x737 | 0x738 => "e", 0x739 => "ē"
+        0x73A | 0x73B | 0x73C => "i", 0x73D | 0x73E => "u", _ => ""
+    }
+}
+
+const VOWELS: [str; 10] = ["a", "ā", "e", "ē", "i", "ī", "o", "ō", "u", "ū"]
+
+fn among(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
+
+/// The text in Latin letters.
+pub fn latin(s: str, style: Style) -> str {
+    let ascii = style is .Ascii
+    let spirants = style is .Spirants
+    let cs = ordered(nfc.scalars(s))
+    let out: Vec<str> = []
+    let i: u64 = 0
+    while i < cs.len() {
+        let c = cs[i]
+        let j = i + 1
+        let v = ""
+        while j < cs.len() && mark(cs[j]) { if v.is_empty() { v = vowel(cs[j]) }; j += 1 }
+        let marks = cs.view_of()[i + 1..j]
+        let last: str = if out.is_empty() { "" } else { out[out.len() - 1].clone() }
+        let g = glyph(c, ascii)
+        i = j
+        if g.is_empty() {
+            if c >= 0x700 && c <= 0x702 { out.push(".") } else if c >= 0x703 && c <= 0x705 { out.push(":") }
+            else if space(c) || (c < 0x80 && ".,;:?!-()[]".contains(nfc.text([c]))) { out.push(nfc.text([c])) }
+            continue
+        }
+        if c == 0x71D && v == "i" { out.push(if ascii { "i" } else { "ī" }) }
+        else if spirants && c == 0x71D && v.is_empty() && (last == "ē" || last == "ī") {}   // only lengthens the vowel before it
+        else if c == 0x718 && (v == "u" || v == "i") && (has(marks, 0x73C) || has(marks, 0x73D) || has(marks, 0x73E)) { out.push(if ascii { "u" } else { "ū" }) }
+        else if c == 0x718 && has(marks, 0x73F) { out.push(if ascii { "o" } else { "ō" }) }
+        else if c == 0x710 && !(j < cs.len() && consonant(cs[j])) && v.is_empty() && among(VOWELS, last) {}   // silent at a word's end
+        else if (has(marks, 0x304) || has(marks, 0x331)) && v.is_empty() {}   // the line marks a silent letter
+        else {
+            let soft = if spirants && has(marks, 0x742) { softened(c) } else { "" }
+            out.push(if soft.is_empty() { g } else { soft })
+            if !v.is_empty() { out.push(if ascii && v == "ā" { "a" } else if ascii && v == "ē" { "e" } else { v }) }
+        }
+    }
+    let done = nfc.text(squeezed(nfc.scalars(std.text.join(out, ""))))
+    if spirants { endings(done) } else { done }
+}
+
+fn squeezed(cs: [u32]) -> Vec<u32> {
+    let out: Vec<u32> = []
+    for c in cs { if c == ' ' || c == '\t' { if out.is_empty() || out[out.len() - 1] != ' ' { out.push(' ') } } else { out.push(c) } }
+    trimmed(out)
+}
+
+/// The suffix -āwhy is said -āw: its silent letters go. So does the h of -āwh.
+fn endings(s: str) -> str {
+    let with = s.starts_with("ʾīṯ")
+    let once = ending(s, "why", with)
+    ending(once, "wh", false)
+}
+
+fn ending(s: str, tail: str, existence: bool) -> str {
+    let out = ""
+    let at: u64 = 0
+    while at < s.len() {
+        let long = s[at..].starts_with("ā")
+        let n: u64 = if long { "ā".len() } else if s[at..].starts_with("a") { 1 } else { 0 }
+        let end = at + n + tail.len()
+        if n > 0 && end <= s.len() && s[at + n..].starts_with(tail) && edge(s, end) {
+            out.push(if long && !existence { "āw" } else { "aw" })
+            at = end
+            continue
+        }
+        let w = std.text.scalar_len(s.byte(at))
+        out.push(s[at..at + w])
+        at += w
+    }
+    out
+}
+
+fn edge(s: str, at: u64) -> bool { at == s.len() || (s.byte(at) < 0x80 && !std.text.is_ascii_alnum(s.byte(at)) && s.byte(at) != '_') }

@@ -1,0 +1,56 @@
+namespace syriac
+
+test "marks are put in one order, and what can't be seen goes" {
+    assert syriac.norm.normal("\u{200F}\u{712}\u{308}\u{732}\u{741}\u{200E}  \u{724}") == "\u{712}\u{741}\u{732}\u{308} \u{724}"
+    assert syriac.norm.normal(" \t ") == ""
+    assert syriac.norm.key("ܒܪܹܫܝܼܬ݂ ܒܪܵܐ ܐܲܠܵܗܵܐ ܝܵܬ݂ ܫܡܲܝܵܐ ܘܝܵܬ݂ ܐܲܪܥܵܐ.") == "ܒܪܫܝܬ ܒܪܐ ܐܠܗܐ ܝܬ ܫܡܝܐ ܘܝܬ ܐܪܥܐ"
+    assert syriac.norm.key("ܦܵܘܠܘܿܤ.") == "ܦܘܠܘܣ"
+}
+
+test "Genesis 1:1 in Latin letters" {
+    let s = "ܒܪܹܫܝܼܬ݂ ܒܪܵܐ ܐܲܠܵܗܵܐ"
+    assert syriac.norm.latin(s, .Academic) == "brēšīt brā ʾalāhā"
+    assert syriac.norm.latin(s, .Ascii) == "breshit bra 'alaha"
+    assert syriac.norm.latin(s, .Spirants) == "brēšīṯ brā ʾalāhā"
+    assert syriac.norm.latin("ܒܢܵܘ̈ܗܝ", .Spirants) == "bnāw"
+}
+
+test "numbers in letters" {
+    for (s, n) in [("ܐ", 1i64), ("ܝܛ", 19), ("ܟܗ", 25), ("ܩܥܘ", 176), ("ܬܬ", 800)] { assert syriac.norm.number(nfc.scalars(s)) == .Some(n) }
+    for s in ["ܐܝ", "ܐܠܗܐ", "", "11"] { assert syriac.norm.number(nfc.scalars(s)).is_none() }
+}
+
+test "words" {
+    assert syriac.norm.words("ܐ: ܒܪܹܫܝܼܬ݂ ܒܪܵܐ ܀") == ["ܐ", "ܒܪܹܫܝܼܬ݂", "ܒܪܵܐ"]
+}
+
+fn line(s: str) -> Vec<u32> { syriac.norm.ordered(nfc.scalars(s)) }
+
+test "what a line opens with" {
+    assert (match syriac.marks.by_colon(line("ܝܐ: ܘܐܡܪ")) { .Some(s) => nfc.text(s.token) == "ܝܐ" && nfc.text(s.rest) == "ܘܐܡܪ", .None => false })
+    assert syriac.marks.by_colon(line("ܘܐܡܪ ܠܗ")).is_none() && syriac.marks.by_stop(line("ܝܐ. ܘܐܡܪ")).is_some() && syriac.marks.by_space(line("ܝܐ ܘܐܡܪ")).is_some()
+    assert syriac.marks.bare_colon(line(": ܘܐܡܪ")).is_some() && syriac.marks.bare_colon(line(":ܘܐܡܪ")).is_none()
+    assert syriac.marks.heading(line("ܩܦܠܐܘܢ: ܒ.")) && !syriac.marks.heading(line("ܢܦܠܘܢ"))
+    assert (match syriac.marks.heading_number(line("ܩܦܠܐܘܢ: ܒ.")) { .Some(n) => syriac.norm.number(n) == .Some(2), .None => false })
+    assert syriac.marks.colophon(line("ܫܠܡ ܐܘܢܓܠܝܘܢ")) && !syriac.marks.colophon(line("ܫܠܡܐ"))
+    assert nfc.text(syriac.marks.printed(176)) == "ܩܥܘ"
+    assert syriac.marks.misread(line("ܝܙ"), 16) && syriac.marks.misread(line("ܝ9"), 17) && !syriac.marks.misread(line("ܐܠܗܐ"), 5)
+}
+
+fn read(lines: Vec<str>, mut events: Vec<std.json.Value>) -> str {
+    let ls = [syriac.nt.Line.new(1, 100 * i.to_i64(), "right", lines[i]) for i in 0..lines.len()]
+    std.text.join(["${v.osis} ${v.text}" for v in syriac.nt.read("Mark", 16, ls, mut events)], "|")
+}
+
+test "verses begin at their numbers, and a lost number is put back" {
+    let events: Vec<std.json.Value> = []
+    assert read(["ܐ: ܫܘܪܝܐ", "ܕܐܘܢܓܠܝܘܢ .", "ܒ: ܟܬܝܒ abc", ": ܩܠܐ", "ܩܦܠܐܘܢ: ܒ.", "ܐ: ܥܠ"], mut events) == "Mark.1.1 ܫܘܪܝܐ ܕܐܘܢܓܠܝܘܢ.|Mark.1.2 ܟܬܝܒ|Mark.1.3 ܩܠܐ|Mark.2.1 ܥܠ"
+    assert syriac.report.kinds(events).encode() == "{\"non_syriac_stripped\":1,\"bare_colon_verse_repaired\":1}"
+}
+
+test "a fix by hand" {
+    let verses: Vec<syriac.nt.Verse> = [syriac.nt.Verse { osis: "a", text: "x", page: 1 }, syriac.nt.Verse { osis: "b", text: "y", page: 2 }]
+    let doc = std.json.Value.parse("{\"ops\":[{\"op\":\"insert_after\",\"after\":\"a\",\"osis\":\"c\",\"pdf_page\":3,\"text\":\"ܐ\"},{\"op\":\"delete\",\"osis\":\"a\"},{\"op\":\"rename\",\"from\":\"b\",\"to\":\"d\"}]}")?
+    assert syriac.nt.fix(mut verses, doc)? == 3
+    assert std.text.join(["${v.osis}${v.text}${v.page}" for v in verses], " ") == "cܐ3 dy2"
+}
