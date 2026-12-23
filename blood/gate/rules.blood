@@ -1,0 +1,41 @@
+/// What may not be in this repository. Each rule is a pattern and the words for what it finds.
+/// The gate reads this file too, so a word that would find itself is written in two halves.
+namespace gate.rules
+
+pub struct Rule { pub label: str, pub pattern: str }
+
+fn halves(a: str, b: str) -> str { "$a$b" }
+
+pub fn leaks() -> Vec<Rule> {
+    let host = halves("a7", "-")
+    let mesh = halves("tail", "scale")
+    let stores = std.text.join([halves("qdr", "ant"), halves("vector", "ize"), halves("wrangler", r"\.toml"), halves("d1_", "databases")], "|")
+    let codes = std.text.join([halves("NI", "V"), halves("ES", "V"), halves("NL", "T"), halves("CS", "B"), halves("NAS", "B"), halves("NKJ", "V")], "|")
+    [
+        Rule { label: "private key material", pattern: "-----BEGIN (?:RSA |EC |DSA |OPENSSH |PGP )?PRIVATE KEY-----" }
+        Rule { label: "GitHub token", pattern: r"\bgh[pousr]_[A-Za-z0-9_]{20,}\b" }
+        Rule { label: "AWS access key", pattern: r"\bAKIA[0-9A-Z]{16}\b" }
+        Rule { label: "Google API key", pattern: r"\bAIza[0-9A-Za-z_-]{35}\b" }
+        Rule { label: "OpenAI/Anthropic secret key", pattern: r"\bsk-(?:proj-|ant-)?[A-Za-z0-9_-]{24,}\b" }
+        Rule { label: "internal home path", pattern: "(?i)/home/${host}b\\b" }
+        Rule { label: "internal host name", pattern: "(?i)\\b${host}[ab]\\b" }
+        Rule { label: "${halves("Tail", "scale")} domain/host", pattern: "(?i)\\.ts\\.net\\b|\\b$mesh\\b" }
+        Rule { label: "private vector DB / Cloudflare infra", pattern: "(?i)\\b(?:$stores)\\b" }
+        Rule { label: "copyrighted Bible code", pattern: "\\b(?:$codes)\\b" }
+    ]
+}
+
+pub const BANNED_LICENCE: str = r"(?i)(?:\bCC\s*BY-(?:NC|ND)[^\s,;]*|\bBY-NC\b|\bBY-ND\b|\bNC-SA\b|\bNC-ND\b|OpenRAIL)"
+pub const BANNED_SITE: str = r"(?i)(?:corpusthomisticum\.org|sedra\.bethmardutho\.org)"
+
+pub const LICENCE_KEYS: [str; 4] = ["license", "licence", "license_id", "license_kind"]
+pub const SITE_KEYS: [str; 4] = ["url", "pdf_url", "manifest_url", "source_url"]
+
+pub const SKIPPED: [str; 8] = [".git", "__pycache__", ".data", ".venv", "venv", "dist", "build", ".blood"]
+
+pub const BANNED_ENDINGS: [str; 30] = [
+    ".sqlite", ".sqlite3", ".db", ".xz", ".pdf", ".zip", ".safetensors"
+    ".mlmodel", ".traineddata", ".tar", ".gz", ".tgz", ".bz2", ".zst"
+    ".bin", ".pt", ".pth", ".onnx", ".jp2", ".tif", ".tiff", ".png"
+    ".jpg", ".jpeg", ".webp", ".exe", ".dll", ".so", ".dylib", ".pyc"
+]

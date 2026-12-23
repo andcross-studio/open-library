@@ -4,13 +4,26 @@
 |---|---|
 | `library/` | reads the index, release archives and points files; it is handed bytes and opens nothing |
 | `openlib/` | the `./openlib` command: files, downloads (through `curl`) and messages |
+| `gate/` | what must hold before a merge: licences, secrets, sizes, JSON, and every Python test |
+| `tool` | builds one of these when its sources change, then runs it |
 | `toolchain.tsv`, `blood` | the pinned compiler and its checksums; `blood` fetches it once, checks it and runs it |
 
 ```sh
 cd blood
 ./blood test      # the tests
-./blood check && ./blood lint openlib library
+./blood check && ./blood lint openlib library gate
 ```
+
+The gate, from the top of the repository:
+
+```sh
+blood/tool gate                   # everything, the tests four suites at a time
+blood/tool gate --skip-tests      # only the files
+```
+
+It reports what `scripts/check_open.py` reports, which stays beside it until 30 December 2026 as the way back. A change to one goes in both
+until then. It differs in four ways: a private name is found even with an accented letter against it, but not with the old
+letter ſ for its s; `NaN` in a JSON file is refused; and a broken JSON file is named with the byte it breaks at.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

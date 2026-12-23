@@ -1,0 +1,122 @@
+/// What must hold before anything is merged here: no secrets and no private names, no licence that isn't open, no archives or
+/// pictures, no file over 5 MiB, every JSON file readable, and every Python test passing. It says what scripts/check_open.py says.
+///   gate [--root DIR] [--skip-tests] [--jobs N]
+namespace gate
+
+struct Path { rel: str, name: str }
+
+fn has(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
+
+/// Every file under `dir`: its own first, then each folder's, by name.
+fn files(root: str, dir: str, mut out: Vec<Path>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let all = std.sys.Fs.list(if dir.is_empty() { root.clone() } else { "$root/$dir" })?
+    let folders: Vec<str> = []
+    for e in all {
+        let rel: str = if dir.is_empty() { e.name.clone() } else { "$dir/${e.name}" }
+        if e.kind == .Dir { if !has(gate.rules.SKIPPED, e.name) { folders.push(rel) } }
+        else if e.name != ".git" { out.push(Path { rel, name: e.name.clone() }) }
+    }
+    for f in folders { files(root, f, mut out)? }
+}
+
+fn licence_file(root: str, mut errors: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if !std.sys.Fs.exists("$root/LICENSE")? { errors.push("Missing root LICENSE file"); return }
+    let text = std.text.from_utf8_lossy(std.sys.Fs.read("$root/LICENSE")?)
+    if !text.contains("CC0 1.0 Universal") || !text.contains("Statement of Purpose") {
+        errors.push("Root LICENSE does not contain verbatim CC0 1.0 Universal legal code")
+    }
+}
+
+/// Reads each file once. The findings come out in the order of the checks, as they always have.
+fn contents(root: str, all: Vec<Path>, mut errors: Vec<str>) -> u64 needs { std.sys.Fs } fails { std.sys.IoError, regex.Refused } {
+    let rules = gate.checks.Rules.new()?
+    let leaks: Vec<str> = []
+    let data: Vec<str> = []
+    let scans: Vec<str> = []
+    let json: u64 = 0
+    let d = std.bytes.Bytes.new()
+    for f in all {
+        d.clear()
+        std.sys.Fs.read_into("$root/${f.rel}", mut d)?
+        gate.checks.size_and_kind(f.rel, f.name, d.view_of(), mut errors)
+        if f.rel != "scripts/check_open.py" { gate.checks.leaks(rules, f.rel, d.view_of(), mut leaks) }
+        if gate.checks.ending(f.name) != ".json" { continue }
+        json += 1
+        let v = try { std.json.Value.parse_bytes(d.view_of())? } catch { std.json.Bad { at, .. } => { data.push("Invalid JSON in ${f.rel} at byte $at"); continue } }
+        if f.name == "manifest.json" || f.name == "sources.json" || f.rel.starts_with("pipelines/") || f.rel.starts_with("data/") || f.rel.starts_with("cc0/") {
+            gate.checks.walk(rules, v, "", f.rel, mut data)
+        }
+        if f.rel == "pipelines/cloud-ocr/manifest.json" { gate.checks.scans(v, mut scans) }
+    }
+    errors.append_move(move leaks)
+    errors.append_move(move data)
+    errors.append_move(move scans)
+    json
+}
+
+struct Suite { dir: str, passed: bool, summary: str }
+
+fn suites(root: str, all: Vec<Path>, jobs: u64, mut errors: Vec<str>) -> Vec<Suite> needs { std.sys.Fs, std.sys.Process } fails { std.sys.IoError } {
+    if !std.sys.Fs.exists("$root/pipelines")? { errors.push("Missing pipelines/ directory"); return [] }
+    let dirs: Vec<str> = []
+    for f in all {
+        if !f.name.starts_with("test_") || !f.name.ends_with(".py") { continue }
+        if !(f.rel.starts_with("pipelines/") || f.rel.starts_with("cc0/") || f.rel.starts_with("scripts/")) { continue }
+        let dir = f.rel[..f.rel.len() - f.name.len() - 1].clone()
+        if !dirs.contains(dir) { dirs.push(dir) }
+    }
+    dirs.sort()
+    let runs: Vec<std.sys.Command> = []
+    for dir in dirs {
+        let c = std.sys.argv_command(["python3", "-B", "-I", "-m", "unittest", "discover", "-s", dir.clone(), "-p", "test_*.py"])
+        std.sys.in_dir(mut c, root)
+        std.sys.timeout(mut c, 1_800_000_000_000)
+        runs.push(move c)
+    }
+    let ran = std.sys.run_batch(runs, jobs)?
+    let out: Vec<Suite> = []
+    for i in 0..ran.len() {
+        let said = [l.clone() for l in ran[i].stderr.split("\n") if !l.trim().is_empty()]
+        let last: Vec<str> = said.slice(if said.len() > 2 { said.len() - 2 } else { 0 }, said.len())
+        let passed = ran[i].status == .Code(0) && !ran[i].timed_out
+        if !passed { errors.push("Unit test suite failed in ${dirs[i]}:\n${ran[i].stdout}\n${ran[i].stderr}") }
+        out.push(Suite { dir: dirs[i].clone(), passed, summary: if last.is_empty() { "(no output)" } else { std.text.join(last, " | ") } })
+    }
+    out
+}
+
+fn run(args: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError, regex.Refused } {
+    let root = "."
+    let tests = true
+    let jobs: u64 = 4
+    let i: u64 = 0
+    while i < args.len() {
+        if args[i] == "--skip-tests" { tests = false }
+        else if args[i] == "--root" && i + 1 < args.len() { root = args[i + 1].clone(); i += 1 }
+        else if args[i] == "--jobs" && i + 1 < args.len() { jobs = std.num.parse_u64(args[i + 1]) ?? 4; i += 1 }
+        else { std.sys.Stdio.eprintln("usage: gate [--root DIR] [--skip-tests] [--jobs N]"); return 2 }
+        i += 1
+    }
+    let errors: Vec<str> = []
+    let all: Vec<Path> = []
+    files(root, "", mut all)?
+    licence_file(root, mut errors)?
+    let json = contents(root, all, mut errors)?
+    let ran: Vec<Suite> = if tests { suites(root, all, std.num.max(jobs, 1), mut errors)? } else { [] }
+    let out = "[check_open] Scanned ${all.len()} files ($json JSON files).\n"
+    for s in ran { out.push("  [${if s.passed { "PASS" } else { "FAIL" }}] ${s.dir}: ${s.summary}\n") }
+    if errors.is_empty() { out.push("[check_open] PASSED: 0 leaks, 0 NC/ND manifests, 0 binaries/>5 MiB files, ${ran.len()}/${ran.len()} test suites green!\n") }
+    std.sys.Stdio.write_out(out)?
+    if errors.is_empty() { return 0 }
+    let bad = "\n[check_open] FAILED with ${errors.len()} error(s):\n"
+    for e in errors { bad.push("  - $e\n") }
+    std.sys.Stdio.write_err_bytes(bad)?
+    1
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } {
+    try { run(std.os.args())? } catch {
+        std.sys.IoError { path, .. } => { std.sys.Stdio.eprintln("gate: couldn't read $path"); 1 }
+        regex.Refused { why, .. } => { std.sys.Stdio.eprintln("gate: a pattern doesn't compile: $why"); 1 }
+    }
+}
