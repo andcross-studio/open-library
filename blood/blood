@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: CC0-1.0
+# The pinned Blood compiler (toolchain.tsv): fetched once into the cache, checked against its sha256, then run.
+#   blood/blood <blood arguments>     e.g. (cd blood && ./blood test)
+#   blood/blood --toolchain-path      where it is, fetching it if needed
+# Blood needs Clang 16+: BLOOD_CC when set, else clang on PATH, else the one beside the installed Swift toolchain's `swift`.
+# ANDCROSS_BLOOD_DIR overrides the cache folder. Exits 69 where there is no build for this machine.
+set -euo pipefail
+here="$(cd "$(dirname "$0")" && pwd)"
+case "$(uname -sm)" in
+  "Darwin arm64") platform=macos-arm64 ;;
+  "Linux x86_64") platform=linux-x86_64 ;;
+  "Linux aarch64") platform=linux-arm64 ;;
+  *) echo "blood: no compiler for $(uname -sm)" >&2; exit 69 ;;
+esac
+IFS=$'\t' read -r version _ want < <(awk -F'\t' -v p="$platform" '$2 == p' "$here/toolchain.tsv")
+root="${ANDCROSS_BLOOD_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/andcross-blood}"
+dir="$root/$version-${want:0:12}"
+if [[ ! -x "$dir/blood" ]]; then
+  mkdir -p "$root"
+  tmp="$(mktemp -d "$root/.fetch.XXXXXX")"
+  trap 'chmod -R u+w "$tmp" 2>/dev/null || true; rm -rf "$tmp"' EXIT
+  archive="blood-$version-$platform.tar.gz"
+  echo "blood: fetching $archive" >&2
+  curl -fsSL --retry 3 -o "$tmp/$archive" "https://github.com/anomalyco/blood/releases/download/v$version/$archive"
+  if command -v sha256sum >/dev/null; then got="$(sha256sum "$tmp/$archive")"; else got="$(shasum -a 256 "$tmp/$archive")"; fi
+  if [[ "${got%% *}" != "$want" ]]; then echo "blood: $archive is not the pinned build (sha256 ${got%% *})" >&2; exit 1; fi
+  mkdir "$tmp/tree"
+  tar -xzf "$tmp/$archive" -C "$tmp/tree"
+  # another run may have finished first: keep whichever is there
+  [[ -x "$dir/blood" ]] || mv "$tmp/tree" "$dir" 2>/dev/null || [[ -x "$dir/blood" ]]
+  chmod -R u+w "$tmp" 2>/dev/null || true; rm -rf "$tmp"; trap - EXIT
+fi
+if [[ "${1:-}" == --toolchain-path ]]; then echo "$dir"; exit 0; fi
+if [[ -z "${BLOOD_CC:-}" ]] && ! command -v clang >/dev/null && command -v swift >/dev/null; then
+  beside="$(dirname "$(readlink -f "$(command -v swift)")")/clang"
+  if [[ -x "$beside" ]]; then export BLOOD_CC="$beside"; fi
+fi
+# Blood 0.0.19 on Linux x86-64: a dev-profile link, which `test` and `run` make, is refused ("__blood_arena_base: TLS
+# definition mismatches non-TLS reference", anomalyco/blood issue 59). The generic CPU target links; `build` isn't affected.
+# Drop this when toolchain.tsv moves to a release with the fix.
+if [[ "$platform" == linux-x86_64 && -z "${BLOOD_CPU:-}" ]]; then
+  for a in "$@"; do case "$a" in test|run) export BLOOD_CPU=generic; break ;; build|--) break ;; esac; done
+fi
+exec "$dir/blood" "$@"

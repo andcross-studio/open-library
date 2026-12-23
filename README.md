@@ -25,6 +25,31 @@ The large editions, alignment databases and OCR outputs are on the
 git clone --depth 1 https://github.com/andcross-studio/open-library.git
 ```
 
+**Use the data with nothing installed.** Everything here is a plain file: tables are tab-separated text, records are JSON, and
+releases are `.tar.gz` archives with their checksums. The [index](data/live/index/) has one line for each resource, naming the release
+and the archive it is in. For the World English Bible:
+
+```sh
+grep -h '"bible:web"' data/live/index/bible.jsonl      # its "tag" and "archive"
+base=https://github.com/andcross-studio/open-library/releases/download/TAG
+curl -fLO "$base/ARCHIVE" && curl -fLO "$base/SHA256SUMS.txt"
+sha256sum --ignore-missing -c SHA256SUMS.txt           # on a Mac: shasum -a 256 --ignore-missing -c SHA256SUMS.txt
+tar -xzf ARCHIVE files/bible.web
+gzip -dc files/bible.web/*.points.tsv.gz | cut -f4     # one JSON record a line
+```
+
+**Or let `./openlib` do it.** It fetches a resource, checks it line by line against the index in this repository, and prints its words:
+
+```sh
+./openlib find web bible                 # what there is
+./openlib get bible:web                  # fetch and check it; kept in build/openlib/
+./openlib read bible:web John.3.16       # or a whole book: John
+./openlib check some.points.tsv.gz       # check a file you already have
+```
+
+It is written in [Blood](https://blood-lang.org), in [`blood/`](blood/). The first run fetches the pinned compiler, checks it and builds
+the program, which takes a few minutes and needs Clang 16 or later, on an Apple silicon Mac or on Linux. After that it starts at once.
+
 **The API, in one call.** The same library is served live at `https://andcross.studio/api/v1`: free,
 read-only, no key, JSON with a citation and licence on every passage
 ([docs](https://andcross.studio/developers/), [OpenAPI](https://andcross.studio/api/v1/openapi.json)).

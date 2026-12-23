@@ -28,7 +28,7 @@ from typing import Any, List, Sequence, Tuple
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MAX_FILE_BYTES = 5 * 1024 * 1024  # 5 MiB
 
-SKIP_DIRS = {".git", "__pycache__", ".data", ".venv", "venv", "dist", "build"}
+SKIP_DIRS = {".git", "__pycache__", ".data", ".venv", "venv", "dist", "build", ".blood"}
 
 BANNED_EXTENSIONS = {
     ".sqlite", ".sqlite3", ".db", ".xz", ".pdf", ".zip", ".safetensors",

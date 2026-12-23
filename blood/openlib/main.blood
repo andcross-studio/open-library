@@ -1,0 +1,196 @@
+/// Finds, fetches, checks and reads what the andcross open library publishes.
+namespace openlib
+
+const USAGE: str = """
+The andcross open library: public-domain and openly licensed Christian texts.
+
+  openlib find WORD…              what is published, by the words in its id
+  openlib get ID…                 fetch it, check it and keep it in build/openlib/
+  openlib check FILE.gz…          check a file you already have, line by line
+  openlib read ID|FILE.gz [PLACE] print its words, e.g. openlib read bible:web John.3.16
+
+Bible ids look like bible:web, books like book:pursuit-of-god. Each file keeps its own licence: see the .meta.json beside it.
+"""
+
+const HOME: str = "https://github.com/andcross-studio/open-library/releases/download"
+const PIECE: u64 = 262_144
+
+/// Something the reader of the message can act on.
+pub struct Stop { pub why: str }
+
+fn say(line: str) needs { std.sys.Stdio } fails { std.sys.IoError } { std.sys.Stdio.write_out("$line\n")? }
+
+/// The repository this is run from: the nearest folder above with an index in it.
+fn root() -> str needs { std.sys.Fs, std.sys.Env } fails { std.sys.IoError, Stop } {
+    let at = std.sys.Env.var("OPENLIB_ROOT") ?? "."
+    for _ in 0..12 {
+        if std.sys.Fs.exists("$at/data/live/index")? { return at }
+        at = "$at/.."
+    }
+    fail Stop { why: "run this inside a copy of the open-library repository" }
+}
+
+fn index(root: str) -> Vec<library.index.Row> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, Stop } {
+    let rows: Vec<library.index.Row> = []
+    let top = "$root/data/live/index"
+    let files: Vec<str> = []
+    for e in std.sys.Fs.list(top)? {
+        if e.name.ends_with(".jsonl") { files.push("$top/${e.name}") } else if !e.name.contains(".") {
+            for x in std.sys.Fs.list("$top/${e.name}")? { if x.name.ends_with(".jsonl") { files.push("$top/${e.name}/${x.name}") } }
+        }
+    }
+    for f in files {
+        let more = try { library.index.parse(std.sys.Fs.read_text(f)?)? } catch { library.index.Bad { line, why } => { fail Stop { why: "$f, line $line: $why" } }, _ => ? }
+        rows.append_move(move more)
+    }
+    rows
+}
+
+fn find(words: Vec<str>) needs { std.sys.Fs, std.sys.Env, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, Stop } {
+    let rows = index(root()?)?
+    let found = library.index.having(rows, words)
+    for i in found { say("${rows[i].id}\t${rows[i].license}")? }
+    std.sys.Stdio.eprintln("${found.len()} of ${rows.len()} resources")
+}
+
+fn curl(url: str, to: str, more: Vec<str>) needs { std.sys.Process } fails { std.sys.IoError, Stop } {
+    let c = std.sys.argv_command(["curl", "-fL", "--retry", "3", "-o", to.clone(), url.clone()])
+    for m in more { c.args.push(m.clone()) }
+    std.sys.timeout(mut c, 7_200_000_000_000)
+    let r = std.sys.run_batch([move c], 1)?
+    match r[0].status {
+        .Code(0) => {}
+        _ => { fail Stop { why: "couldn't fetch $url\n${r[0].stderr}" } }
+    }
+}
+
+/// The next piece of an open file, in `buf`; false at its end.
+fn piece(fd: std.os.Fd, mut at: u64, mut buf: std.bytes.Bytes) -> bool needs { std.sys.Fs } fails { std.sys.IoError } {
+    buf.clear()
+    let n = std.sys.Fs.read_at(fd, at, PIECE, mut buf)?
+    at += n
+    n > 0
+}
+
+fn keep(root: str, folder: str) -> str { "$root/build/openlib/$folder" }
+
+/// Fetches one resource, unless a whole copy is already here. The archive is checked against the release's own checksums and its manifest,
+/// and the points against the index, before anything is written.
+fn get(root: str, row: library.index.Row) -> str needs { std.sys.Fs, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, Stop } {
+    let folder = library.index.folder(row.id)
+    let dir = keep(root, folder)
+    if kept_points(dir)? is .Some(have) {
+        if check(have)? == row.content_hash { return have }
+        std.sys.Stdio.eprintln("${row.id}: the copy here isn't the published version ${row.version}; fetching it")
+    }
+    let store = "$root/build/openlib/archives"
+    std.sys.Fs.make_dir_all(store)?
+    let archive = "$store/${row.archive}"
+    let sums = "$store/${row.tag}.SHA256SUMS.txt"
+    if !std.sys.Fs.exists(archive)? {
+        std.sys.Stdio.eprintln("fetching ${row.archive}")
+        curl("$HOME/${row.tag}/SHA256SUMS.txt", sums, ["-sS"])?
+        curl("$HOME/${row.tag}/${row.archive}", "$archive.part", ["-C", "-", "-sS"])?
+        std.sys.Fs.rename("$archive.part", archive)?
+    }
+    let .Some(sum) = library.archive.listed(std.sys.Fs.read_text(sums)?, row.archive) else { fail Stop { why: "${row.archive} isn't in the release's SHA256SUMS.txt" } }
+    let r = library.archive.Reader.new(folder)
+    let fd = std.sys.Fs.open(archive, .Read)?
+    defer std.sys.Fs.close_quiet(move fd)
+    let buf = std.bytes.Bytes.with_capacity(PIECE)
+    let at: u64 = 0
+    while piece(fd, mut at, mut buf)? {
+        try { r.push(buf.view_of())? } catch { library.archive.Bad { why } => { fail unusable(archive, why) } }
+    }
+    let taken = try { library.archive.Reader.finish(move r, folder, sum)? } catch { library.archive.Bad { why } => { fail unusable(archive, why) } }
+    std.sys.Fs.make_dir_all(dir)?
+    for f in taken.files { std.sys.Fs.write_atomic("$dir/${f.name}", f.bytes)? }
+    let .Some(points) = kept_points(dir)? else { fail Stop { why: "${row.id} has no points file in ${row.archive}" } }
+    let hash = check(points)?
+    if hash != row.content_hash { fail Stop { why: "$points has the content hash $hash, but the index says ${row.content_hash}" } }
+    points
+}
+
+fn unusable(archive: str, why: str) -> Stop { Stop { why: "$why\nDelete $archive and try again." } }
+
+fn kept_points(dir: str) -> Option<str> needs { std.sys.Fs } fails { std.sys.IoError } {
+    if !std.sys.Fs.exists(dir)? { return .None }
+    for e in std.sys.Fs.list(dir)? { if e.name.ends_with(".points.tsv.gz") { return .Some("$dir/${e.name}") } }
+    .None
+}
+
+/// Hands over every line of a points file.
+fn lines<E>(path: str, each: |[u8]| fails E) needs { std.sys.Fs } fails { std.sys.IoError, Stop, E } {
+    let l = library.points.Lines.new()
+    let fd = std.sys.Fs.open(path, .Read)?
+    defer std.sys.Fs.close_quiet(move fd)
+    let buf = std.bytes.Bytes.with_capacity(PIECE)
+    let from: u64 = 0
+    while piece(fd, mut from, mut buf)? {
+        try { l.push(buf.view_of())? } catch { _ => { fail Stop { why: "$path isn't whole gzip data" } } }
+        while l.next() is .Some(at) { each(l.at(at))? }
+    }
+    let ended = try { l.finish()? } catch { _ => { fail Stop { why: "$path is cut short or damaged" } } }
+    while l.next() is .Some(at) { each(l.at(at))? }
+    if !ended || !l.whole() { fail Stop { why: "$path is cut short" } }
+}
+
+/// Checks every line of a points file, and gives its content hash.
+fn check(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let c = library.points.Check.new()
+    lines<Stop>(path, { x => try { c.line(x)? } catch { library.points.Bad { line, why } => { fail Stop { why: "$path, line $line: $why" } } } })?
+    c.content_hash()
+}
+
+fn row_of(rows: Vec<library.index.Row>, id: str) -> u64 fails { Stop } {
+    let .Some(i) = rows.find_index({ r => r.id == id }) else { fail Stop { why: "$id isn't in the index; try: openlib find ${id.replace(":", " ")}" } }
+    i
+}
+
+fn read(what: str, place: str) needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, Stop } {
+    let path = what.clone()
+    if !what.ends_with(".gz") {
+        let at = root()?
+        let rows = index(at)?
+        path = get(at, rows[row_of(rows, what)?])?
+    }
+    let w = library.reading.Work.new()
+    lines<Stop>(path, { x =>
+        let .Some(f) = library.points.fields(x) else { fail Stop { why: "$path has a line that doesn't have five fields" } }
+        try { w.add(f.payload)? } catch { std.json.Bad { .. } => { fail Stop { why: "$path has a payload that isn't JSON" } } }
+    })?
+    let out = w.read(place)
+    if out.is_empty() { fail Stop { why: if place.is_empty() { "$what holds data rather than words; its lines are JSON: gzip -dc $path" } else { "$what has nothing at $place" } } }
+    for p in out { say("${p.place}\t${p.words}")? }
+}
+
+fn run(args: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, Stop } {
+    let words: Vec<str> = if args.len() > 1 { args.slice(1, args.len()) } else { [] }
+    let verb: str = if args.is_empty() { "" } else { args[0].clone() }
+    if verb == "find" {
+        find(words)?
+    } else if verb == "get" && !words.is_empty() {
+        let at = root()?
+        let rows = index(at)?
+        for id in words {
+            let row = rows[row_of(rows, id)?].clone()
+            say("${get(at, row)?}\t${row.license}")?
+        }
+    } else if verb == "check" && !words.is_empty() {
+        for f in words { say("$f\tsound\t${check(f)?}")? }
+    } else if verb == "read" && (words.len() == 1 || words.len() == 2) {
+        read(words[0], if words.len() == 2 { words[1].clone() } else { "" })?
+    } else {
+        std.sys.Stdio.write_err_bytes(USAGE)?
+        return 2
+    }
+    0
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } {
+    try { run(std.os.args())? } catch {
+        Stop { why } => { std.sys.Stdio.eprintln("openlib: $why"); 1 }
+        std.sys.IoError { path, .. } => { std.sys.Stdio.eprintln("openlib: couldn't read or write $path"); 1 }
+        std.Malformed { .. } => { std.sys.Stdio.eprintln("openlib: a file that should be text isn't UTF-8"); 1 }
+    }
+}

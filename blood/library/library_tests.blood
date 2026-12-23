@@ -1,0 +1,121 @@
+namespace library
+
+fn zip(text: str) -> Vec<u8> { std.compress.gzip.compress(text) }
+
+/// A line of a points file, with its checksums right.
+fn line(id: str, payload: str) -> str {
+    "$id\t${library.archive.sha256(payload)}\t${library.archive.sha256("")}\t$payload\t{}"
+}
+
+fn fault(text: str) -> str {
+    let c = library.points.Check.new()
+    try { c.line(text)?; "" } catch { library.points.Bad { line, why } => "$line: $why" }
+}
+
+test "the index reads back, and a damaged line is named" {
+    let row = "{\"archive\": \"a.tar.gz\", \"bucket\": \"cc0-pd\", \"content_hash\": \"00\", \"id\": \"bible:web\", \"license\": \"pd\", \"release_id\": \"r1\", \"tag\": \"t\", \"version\": 10}"
+    let rows = library.index.parse("$row\n$row\n")?
+    assert rows.len() == 2 && rows[1].id == "bible:web" && rows[1].version == 10
+    let why = try { let _ = library.index.parse("$row\n{\"id\":\n")?; "" } catch { library.index.Bad { line, why } => "$line: $why" }
+    assert why == "2: not a line of the index"
+    assert library.index.having(rows, ["BIBLE", "web"]) == [0, 1]
+    assert library.index.having(rows, ["kjv"]).is_empty()
+}
+
+test "a resource's folder" {
+    assert library.index.folder("bible:web") == "bible.web"
+    assert library.index.folder("Book:A b/É-c") == "book.a-b--c"
+    assert library.index.folder("-x-") == "x"
+}
+
+test "a points line is checked field by field" {
+    let good = line("a", "{\"x\":1}")
+    assert fault(good) == ""
+    assert fault(good.replace(":1", ":2")) == "1: the payload doesn't match its sha256"
+    assert fault("a\tb") == "1: it doesn't have five fields"
+    assert fault("$good\t") == "1: it doesn't have five fields"
+    assert fault("${good[..good.len() - 2]}{\"v\":\"AAAA\"}") == "1: the vectors don't match their sha256"
+}
+
+test "lines out of order are refused" {
+    let c = library.points.Check.new()
+    c.line(line("b", "{}"))?
+    let why = try { c.line(line("a", "{}"))?; "" } catch { library.points.Bad { line, why } => "$line: $why" }
+    assert why == "2: it's out of order"
+}
+
+test "a gzipped file is cut into the same lines wherever it is split" (seed: u64) {
+    let r = std.rand.seeded(seed)
+    let want = [std.text.show(r.below(1_000_000)) for _ in 0..r.below(200)]
+    let text = ""
+    for w in want { text.push(w); text.push("\n") }
+    let packed = zip(text)
+    let l = library.points.Lines.new()
+    let got: Vec<str> = []
+    let at: u64 = 0
+    while at < packed.len() {
+        let to = std.num.min(at + 1 + r.below(90), packed.len())
+        l.push(packed.view_of()[at..to])?
+        while l.next() is .Some(x) { got.push(std.text.from_utf8_lossy(l.at(x))) }
+        at = to
+    }
+    assert l.finish()?
+    while l.next() is .Some(x) { got.push(std.text.from_utf8_lossy(l.at(x))) }
+    assert l.whole()
+    assert got == want
+}
+
+test "a work is read in its own order, and by place" {
+    let w = library.reading.Work.new()
+    for p in [
+        "{\"record\":\"passage\",\"text\":\"t:b\",\"seq\":0,\"ref\":\"B.1.1\",\"content\":\"third\"}"
+        "{\"record\":\"passage\",\"text\":\"t:a\",\"seq\":10,\"ref\":\"A.1.10\",\"content\":\"second\"}"
+        "{\"record\":\"passage\",\"text\":\"t:a\",\"seq\":2,\"ref\":\"A.1.1\",\"content\":\"first\"}"
+        "{\"record\":\"text\",\"key\":\"t:b\",\"ord\":2}"
+        "{\"record\":\"text\",\"key\":\"t:a\",\"ord\":1}"
+        "{\"record\":\"chunk\",\"text\":\"first second\"}"
+    ] { w.add(p)? }
+    assert [p.words.clone() for p in w.read("")] == ["first", "second", "third"]
+    assert [p.words.clone() for p in w.read("A.1.1")] == ["first"]
+    assert w.read("C").is_empty()
+}
+
+fn packed(note: str, sum: str, name: str) -> Vec<u8> fails { tar.Error } {
+    let manifest = "{\"items\":[{\"archive_path\":\"$name\",\"attribution\":\"\",\"id\":\"x\",\"license\":\"CC0-1.0\",\"sha256\":\"$sum\"}]}"
+    let w = tar.Writer.new()
+    let out: Vec<u8> = []
+    w.write_entry(tar.Header.file("MANIFEST.json", manifest.len()), manifest, mut out)?
+    w.write_entry(tar.Header.file("files/other/a.txt", 2), "no", mut out)?
+    w.write_entry(tar.Header.file(name, note.len()), note, mut out)?
+    tar.Writer.finish(move w, mut out)?
+    std.compress.gzip.compress(out)
+}
+
+fn taken(bytes: [u8], sum: str) -> str {
+    let r = library.archive.Reader.new("x")
+    try {
+        for i in 0..bytes.len { r.push(bytes[i..i + 1])? }
+        let t = library.archive.Reader.finish(move r, "x", sum)?
+        "${t.files.len()} ${t.files[0].name} ${std.text.from_utf8_lossy(t.files[0].bytes)}"
+    } catch { library.archive.Bad { why } => why }
+}
+
+test "one resource comes out of an archive, and only when every checksum agrees" {
+    let ok = library.archive.sha256("hello")
+    let a = packed("hello", ok, "files/x/a.txt")?
+    let sum = library.archive.sha256(a)
+    assert taken(a, sum) == "1 a.txt hello"
+    assert taken(a, ok).contains("SHA256SUMS.txt says")
+    let b = packed("hellO", ok, "files/x/a.txt")?
+    assert taken(b, library.archive.sha256(b)).contains("doesn't match")
+    let c = packed("hello", ok, "files/x/sub/a.txt")?
+    assert taken(c, library.archive.sha256(c)).contains("isn't a plain file name")
+    let half = a.view_of()[..a.len() - 20]
+    assert taken(half, library.archive.sha256(half)) != "1 a.txt hello"
+}
+
+test "checksums are found by whole name" {
+    let h = library.archive.sha256("a")
+    assert library.archive.listed("$h  a.tar.gz\n", "a.tar.gz") == .Some(h.clone())
+    assert library.archive.listed("$h  a.tar.gz\n", "tar.gz").is_none()
+}
