@@ -1,0 +1,164 @@
+/// Raw page OCR, not proofread, as a release: one work's page files become one JSON line a page, with a README saying which scan and which
+/// model it came from. The pages must be complete, and must have been read by the model the scan list names.
+namespace release.raw_ocr
+
+pub struct Bad { pub why: str }
+
+pub const FORMAT: str = "andcross-ocr-source-pages/1"
+
+/// The page a file is for: 12 for p0012.json.
+pub fn page_of(name: str) -> Option<u64> {
+    if !name.starts_with("p") || !name.ends_with(".json") || name.len() < 10 { return .None }
+    let digits = name[1..name.len() - 5].clone()
+    for i in 0..digits.len() { if digits.byte(i) < '0' || digits.byte(i) > '9' { return .None } }
+    try { .Some(std.num.parse_u64(digits)?) } catch { std.Malformed { .. } => .None, std.Overflow { .. } => .None }
+}
+
+/// The true page counts: `count<tab>url` lines.
+pub fn count_for(text: str, url: str) -> Option<u64> {
+    let found: Option<u64> = .None
+    for line in text.split("\n") {
+        let at = try { line.find("\t")? } catch { std.NotFound {} => { continue } }
+        if line[at + 1..].trim() == url { found = try { .Some(std.num.parse_u64(line[..at].trim())?) } catch { std.Malformed { .. } => .None, std.Overflow { .. } => .None } }
+    }
+    found
+}
+
+pub struct Page { pub n: u64, pub row: str, pub probe: bool }
+
+fn field(v: std.json.Value, key: str) -> str { match release.value.given(v, key) { .Some(x) => x.as_str() ?? x.encode(), .None => "" } }
+
+/// Takes in a page file. A page read twice must have come out the same, unless one of them was a trial run: then the full run's is kept.
+pub fn take(mut pages: Map<u64, Page>, mut notes: Vec<str>, work: str, file: str, n: u64, bytes: [u8], shard: str) fails { Bad } {
+    let v = try { std.json.Value.parse_bytes(bytes)? } catch { std.json.Bad { at, .. } => { fail Bad { why: "$file: it breaks at byte $at" } } }
+    let said: Option<u64> = match v.get_view("pdf_page") { .Some(x) => x.as_u64(), .None => .None }
+    if said != .Some(n) { fail Bad { why: "$file: pdf_page ${release.value.shown(v.get_view("pdf_page"))} != file number $n" } }
+    if release.value.text(v, "work_id") != .Some(work.clone()) { fail Bad { why: "$file: work_id ${release.value.shown(v.get_view("work_id"))} != ${release.value.quoted(work)}" } }
+    let row = v.encode()
+    let probe = shard.contains("probe")
+    if pages.get_view(n) is .Some(before) {
+        if before.row == row { return }
+        if probe && !before.probe { notes.push("p$n: probe shard $shard dropped for full shard"); return }
+        if !before.probe || probe { fail Bad { why: "$work: page $n differs between shards (${std.path.parent(file) ?? "."})" } }
+        notes.push("p$n: full shard $shard replaces probe")
+    }
+    pages.insert(n, Page { n, row, probe })
+}
+
+fn listed(ns: Vec<u64>) -> str { "[${std.text.join([std.text.show(ns[i]) for i in 0..std.num.min(ns.len(), 10)], ", ")}]" }
+
+/// The pages in order, once they're all there.
+pub fn whole(pages: Map<u64, Page>, work: str, count: u64) -> Vec<str> fails { Bad } {
+    let rows: Vec<str> = []
+    let missing: Vec<u64> = []
+    for n in 1..=count { match pages.get_view(n) { .Some(p) => { rows.push(p.row.clone()) }, .None => { missing.push(n) } } }
+    let extra = [n for n in pages.keys_view() if n == 0 || n > count]
+    extra.sort()
+    if !missing.is_empty() || !extra.is_empty() {
+        let more: str = if missing.len() > 10 { "…" } else { "" }
+        fail Bad { why: "$work: pages incomplete for $count-page PDF: missing ${listed(missing)}$more (${missing.len()}), extra ${listed(extra)}" }
+    }
+    rows
+}
+
+pub struct Read { pub model: str, pub with_text: u64 }
+
+/// Which model read the pages, held to the scan list, and how many pages have any text.
+pub fn model(rows: Vec<str>, work: str, models: std.json.Value) -> Read fails { Bad, std.json.Bad } {
+    let ids: Vec<str> = []
+    let with_text: u64 = 0
+    let all = [std.json.Value.parse(r)? for r in rows]
+    for v in all {
+        let id = field(v, "model_id")
+        if !ids.contains(id) { ids.push(id) }
+        if release.value.given(v, "line_count") is .Some(x) { if x.encode() != "0" { with_text += 1 } }
+    }
+    if ids.len() != 1 { ids.sort(); fail Bad { why: "$work: mixed OCR models [${std.text.join([release.value.quoted(i) for i in ids], ", ")}]" } }
+    let .Some(m) = models.get_view(ids[0]) else { fail Bad { why: "$work: model ${ids[0]} isn't in the scan list" } }
+    for v in all {
+        let page = field(v, "pdf_page")
+        let md5 = field(v, "model_md5")
+        if !field(m, "md5").is_empty() && !md5.is_empty() && md5 != "none" && md5 != field(m, "md5") { fail Bad { why: "$work p$page: model md5 $md5 != manifest" } }
+        let sha = field(v, "model_sha256")
+        if !field(m, "sha256").is_empty() && !sha.is_empty() && sha != field(m, "sha256") { fail Bad { why: "$work p$page: model sha256 mismatch" } }
+    }
+    Read { model: ids[0].clone(), with_text }
+}
+
+/// The scan's pinned address and checksums, those that are given.
+pub fn pin(work: std.json.Value) -> std.json.Value fails { Bad } {
+    let o = release.pack.object()
+    for k in ["url", "details_url", "bytes", "sha1_ia", "sha256", "md5"] {
+        if release.value.given(work, k) is .Some(x) { if x.encode() != "\"\"" && x.encode() != "0" { o.push(k, x.to_owned()) } }
+    }
+    let p = std.json.ObjectBuilder.finish(move o)
+    if field(p, "sha1_ia").is_empty() && field(p, "sha256").is_empty() { fail Bad { why: "${field(work, "id")}: scan has no pinned sha1/sha256 in the manifest" } }
+    p
+}
+
+fn or(s: str, other: str) -> str { if s.is_empty() { other.clone() } else { s.clone() } }
+
+pub fn readme(work: std.json.Value, pin: std.json.Value, read: Read, m: std.json.Value, n: u64, tag: str) -> str {
+    let sums: Vec<str> = []
+    for k in ["sha256", "sha1_ia"] { if !field(pin, k).is_empty() { sums.push("$k `${field(pin, k)}`") } }
+    """
+# ${field(work, "title")} — raw page OCR (UNPROOFREAD)
+
+**Status: unproofread machine OCR.** Rows are the recognizer's output exactly as produced,
+including running heads, column numbers, apparatus and recognition errors. Do not cite it
+as a transcription of the edition.
+
+- Edition: ${field(work, "edition")} — Public Domain (published ${field(work, "pub_year")}).
+- Scan: ${field(pin, "url")} (${or(field(pin, "bytes"), "?")} bytes; ${std.text.join(sums, ", ")}).
+- Pages: $n PDF pages, 1–$n, complete and unique; ${read.with_text} with recognized lines.
+- OCR: Kraken, model `${read.model}` — ${field(m, "file")} (${field(m, "license")}, DOI ${or(field(m, "doi"), "n/a")}, ${field(m, "url")}). The model is credited; it places no terms on its output.
+- Licence of this file: the OCR output is dedicated to the public domain under CC0-1.0;
+  the underlying edition is in the public domain.
+- Release: `$tag`. Format: JSONL, one row per PDF page in page order (`$FORMAT`).
+
+"""
+}
+
+/// The work's entry in the release.
+pub fn entry(work: std.json.Value, pin: std.json.Value, read: Read, m: std.json.Value, jsonl: str, note: str) -> std.json.Value {
+    let o = release.pack.object()
+    o.push("id", release.pack.str_value(field(work, "id")))
+    o.push("category", release.pack.str_value("reference"))
+    o.push("title", release.pack.str_value("${field(work, "title")} — raw page OCR (UNPROOFREAD)"))
+    o.push("language", release.pack.str_value(field(work, "language")))
+    o.push("license", release.pack.str_value("CC0-1.0"))
+    o.push("attribution", release.pack.str_value("Edition: ${field(work, "edition")} (Public Domain); scan ${field(pin, "url")}. OCR model ${read.model} (${field(m, "license")}, ${or(field(m, "doi"), field(m, "url"))}), credited; OCR output CC0-1.0, unproofread."))
+    o.push("path", release.pack.str_value(jsonl))
+    o.push("note_path", release.pack.str_value(note))
+    o.push("flags", flags())
+    std.json.ObjectBuilder.finish(move o)
+}
+
+pub fn flags() -> std.json.Value {
+    let two: Vec<std.json.Value> = [release.pack.str_value("unproofread"), release.pack.str_value("uncorrected")]
+    std.json.Value.List { items: two.items }
+}
+
+fn same(v: std.json.Value, key: str) -> std.json.Value { match v.get_view(key) { .Some(x) => x.to_owned(), .None => std.json.Value.Null } }
+
+/// The work's part of ocr-manifest.json.
+pub fn record(work: std.json.Value, pin: std.json.Value, read: Read, m: std.json.Value, sha256: str, n: u64, notes: Vec<str>) -> std.json.Value {
+    let o = release.pack.object()
+    o.push("work", same(work, "id"))
+    for k in ["title", "author", "edition", "language"] { o.push(k, same(work, k)) }
+    o.push("source_url", release.pack.str_value(or(field(work, "details_url"), field(work, "url"))))
+    o.push("scan", pin.clone())
+    o.push("license", release.pack.str_value("Public Domain"))
+    o.push("ocr_license", release.pack.str_value("CC0-1.0"))
+    let by = release.pack.object()
+    by.push("id", release.pack.str_value(read.model))
+    for k in ["file", "license", "doi", "url"] { by.push(k, same(m, k)) }
+    o.push("ocr_model", std.json.ObjectBuilder.finish(move by))
+    o.push("artifact_item", same(work, "id"))
+    o.push("jsonl_sha256", release.pack.str_value(sha256))
+    o.push("pdf_pages", std.json.Value.from_u64(n))
+    o.push("pages_with_detected_lines", std.json.Value.from_u64(read.with_text))
+    let said: Vec<std.json.Value> = [release.pack.str_value(x) for x in notes]
+    o.push("merge_notes", std.json.Value.List { items: said.items })
+    std.json.ObjectBuilder.finish(move o)
+}
