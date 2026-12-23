@@ -272,6 +272,27 @@
       "pdf_page": 438,
       "why": "Scan-verified p438 left col bottom: split space between `ܕܡܵܪܲܢ` and `ܝܼܫܘܿܥ` (OCR fused `ܕܡܵܪܲܢܝܼܫܘܿܥ`)",
       "text": "ܛܲܝܒ݁ܘܼܬܹܗ ܕܡܵܪܲܢ ܝܼܫܘܿܥ ܡܫܝܼܚܵܐ ܥܲܡ ܟܠܗܘܿܢ ܩܲܕ݁ܝܼܫܹ̈ܐ. ܐܵܡܹܝܢ."
+    },
+    {
+      "op": "replace",
+      "osis": "Rom.16.12",
+      "pdf_page": 278,
+      "why": "Read twice on the scan, 23 December 2026: `ܒמܵܪܕܲܢ` is `ܒܡܵܪܲܢ`; the OCR read a letter of another alphabet",
+      "text": "ܫܲܐܸܠܘ ܒܲܫܠܵܡܵܐ ܕܲܛܪܘܿܦܸܢܵܐ ܘܕܲܛܪܘܿܦܸܵܐ ܕܲܠܐܝܼ̈ܝܹܢ ܒܡܵܪܲܢ. ܫܲܐܠܘ ܒܲܫܠܵܡܵܐ ܕܦܲܪܣ̣ܣ ܚܲܒ݁ܝܼܒ݂ܬ݁ܝ. ܐܲܝܕܵܐ ܕܣܲܓܝܼ ܠܸܐܝܲܬܸ ܒܡܵܪܲܢ."
+    },
+    {
+      "op": "replace",
+      "osis": "1Cor.7.39",
+      "pdf_page": 287,
+      "why": "Read twice on the scan, 23 December 2026: `ܒמܪܲܢ` is `ܒܡܵܪܲܢ`; the OCR read a letter of another alphabet",
+      "text": "ܐܲܢ̄ܬ݁ܬ݂ܵܐ ܟܡܵܐ ܕܚܲܝ ܒܲܥܠܵܗ̇. ܐܲܣܝܼܪܵܐ ܗ̄ܝ ܒܢܵܡܘܿܣܵܐ. ܐܸܢ ܕܹܝܢ ܢܸܕ݂ܡܲܟ ܒܲܥܠܵܗ̇. ܡܚܲܪܪܵܐ ܗ̄ܝܼ ܕܬܸܗܘܸܐ ܠܡܲܢ ܕܨܵܒ݂ܝܵܐ ܒܲܠܚܘܿܕ݂ ܒܡܵܪܲܢ."
+    },
+    {
+      "op": "replace",
+      "osis": "Jas.5.9",
+      "pdf_page": 392,
+      "why": "Read twice on the scan, 23 December 2026: `סܐܡ` is `ܩܵܐܹܡ`; the OCR read a letter of another alphabet",
+      "text": "ܠܵܐ ܬܸܬܲܢܚܘܼܢ ܚܲܕ݂ ܥܲܠ ܚܲܕ݂ܐܲܚܲܝ̈. ܪܠܵܐ ܬܸܬ݁ܕܲܝܼܢܘܼܢ. ܗܵܐ ܓܹܝܪ ܕܝܼܢܵܐ ܩܕ݂ܵܡ ܬܲܪܥܵܐ ܩܵܐܹܡ."
     }
   ]
 }

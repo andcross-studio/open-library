@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import sys
 import tempfile
+import unicodedata
 import unittest
 from pathlib import Path
 
@@ -288,6 +289,21 @@ class TestCommittedMosulOtOutputs(unittest.TestCase):
         self.assertGreater(rep["audit"]["overall_syriac_density"], 0.999)
         for brow in rep["audit"]["by_book"]:
             self.assertEqual(brow["missing_chapters"], [], f"{brow['book']} missing chapters")
+
+
+class TestPublishedTextIsSyriac(unittest.TestCase):
+    """On 23 December 2026, 30 published verses held a letter of another alphabet, and seven a page's heading or number."""
+
+    def test_no_foreign_letter_and_no_page_heading(self) -> None:
+        for rel in ("cc0/scripture/syriac-peshitta/peshitta-ot1-mosul1887.tsv", "cc0/scripture/syriac-peshitta/peshitta-ot2-mosul1888.tsv", "data/scripture/peshitta-nt-mosul1891.tsv"):
+            for line in (REPO / rel).read_text(encoding="utf-8").splitlines():
+                if line.startswith("#"):
+                    continue
+                osis, text, _ = line.split("\t")
+                foreign = [c for c in text if not "\u0700" <= c <= "\u074f" and unicodedata.category(c)[0] in "LN" or unicodedata.category(c) == "Mc"]
+                self.assertEqual(foreign, [], osis)
+                plain = sn.strip_diacritics(text)
+                self.assertNotRegex(plain, "ܣܦܪܐ ܕܬܢܝܢ ܢܡܘ|ܩܦܠܐܘܢ\\s*[:.]|ܡܙܡܘܪܐ\\s*:\\s*[ܐ-ܬ]{1,4}\\.", osis)
 
 
 if __name__ == "__main__":
