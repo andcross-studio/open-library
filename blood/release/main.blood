@@ -1,0 +1,273 @@
+/// Packs data into release archives, one kind of licence in each, and checks a packed release.
+///   release export --tag TAG [--spec FILE] [--from-repo] --out DIR [--prefix NAME]
+///   release check --spec FILE
+///   release verify DIR
+namespace release
+
+const USAGE: str = """
+usage: release export --tag TAG [--spec FILE] [--from-repo] --out DIR [--prefix NAME]
+       release check --spec FILE      the entries that can't be packed, and why
+       release verify DIR
+
+"""
+
+pub struct Stop { pub why: str }
+
+fn sum(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    let h = std.crypto.Sha256.new()
+    each(path, { p => h.update(p) })?
+    std.enc.hex_32(h.finish())
+}
+
+/// Hands a file over a mebibyte at a time.
+fn each(path: str, take: |[u8]|) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let fd = std.sys.Fs.open(path, .Read)?
+    defer std.sys.Fs.close_quiet(move fd)
+    let buf = std.bytes.Bytes.with_capacity(1_048_576)
+    let at: u64 = 0
+    loop {
+        buf.clear()
+        let n = std.sys.Fs.read_at(fd, at, 1_048_576, mut buf)?
+        if n == 0 { break }
+        take(buf.view_of())
+        at += n
+    }
+}
+
+fn is_file(path: str) -> bool needs { std.sys.Fs } { try { std.sys.Fs.exists(path)? && std.sys.Fs.stat(path)?.kind != .Dir } catch { std.sys.IoError { .. } => false } }
+
+/// The tables this repository holds that go into a release of its own.
+fn own(root: str) -> Vec<std.json.Value> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let list = std.json.Value.parse(std.sys.Fs.read_text("$root/blood/release/own.json")?)?
+    let out: Vec<std.json.Value> = []
+    for i in 0..list.len() {
+        let .Some(v) = list.at_view(i) else { continue }
+        if is_file("$root/${release.value.text(v, "path") ?? ""}") { out.push(v.to_owned()) }
+    }
+    out
+}
+
+/// Reads an entry, and holds its files to what they must be.
+fn item(rules: release.item.Rules, raw: std.json.Value, base: str) -> release.item.Item needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, Stop } {
+    let it = try { release.item.read(rules, raw, base)? } catch { release.item.Refused { why } => { fail Stop { why } } }
+    let q = release.value.quoted(it.id)
+    if !is_file(it.path) { fail Stop { why: "Item $q: source file does not exist: ${it.path}" } }
+    if it.category == "restoration" && it.path.ends_with(".jsonl") {
+        try { let _ = release.ledger.check_all(std.sys.Fs.read_text(it.path)?, release.item.last(it.path))? } catch {
+            release.ledger.Bad { why } => { fail Stop { why: "Item $q: invalid restoration ledger: $why" } }
+            _ => ?
+        }
+    }
+    if it.note is .Some(n) { if !is_file(n) { fail Stop { why: "Item $q: companion note file missing: $n" } } }
+    it
+}
+
+/// Where the paths in a spec start from.
+fn beside(spec: str) -> str { std.path.parent(spec) ?? "." }
+
+fn entries(spec: str) -> Vec<std.json.Value> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let v = std.json.Value.parse(std.sys.Fs.read_text(spec)?)?
+    let out: Vec<std.json.Value> = []
+    if v.get_view("items") is .Some(xs) { for i in 0..xs.len() { if xs.at_view(i) is .Some(x) { out.push(x.to_owned()) } } }
+    out
+}
+
+/// The entries of a spec that can't be packed: which, counted from 0, and why. One bad entry needn't stop the rest.
+fn refused(spec: str) -> Vec<(u64, str)> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad, regex.Refused } {
+    let rules = release.item.Rules.new()?
+    let all = entries(spec)?
+    let out: Vec<(u64, str)> = []
+    for i in 0..all.len() { try { let _ = item(rules, all[i], beside(spec))? } catch { Stop { why } => { out.push((i, why)) }, _ => ? } }
+    out
+}
+
+fn tag_ok(tag: str) -> bool {
+    if tag.is_empty() { return false }
+    for i in 0..tag.len() {
+        let b = tag.byte(i)
+        let plain = (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || (b >= '0' && b <= '9')
+        if !plain && (i == 0 || !(b == '.' || b == '_' || b == '-')) { return false }
+    }
+    true
+}
+
+struct Packed { filename: str, category: str, bucket: str, items: u64, bytes: u64, sha256: str }
+
+fn pack(tag: str, prefix: str, category: str, bucket: str, items: Vec<release.item.Item>, out: str) -> Packed needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, Stop } {
+    let members: Vec<release.pack.Member> = []
+    let entries: Vec<std.json.Value> = []
+    for it in items {
+        let data = std.sys.Fs.read(it.path)?
+        let name = "files/${it.id}/${it.archive_name}"
+        let note: Option<release.pack.Member> = match it.note {
+            .Some(n) => .Some(release.pack.Member { name: "files/${it.id}/${release.item.last(n)}", bytes: std.sys.Fs.read(n)? })
+            .None => .None
+        }
+        entries.push(release.pack.entry(it, name, data, note))
+        members.push(release.pack.Member { name, bytes: move data })
+        if move note is .Some(n) { members.push(move n) }
+    }
+    let manifest = release.pack.pretty(release.pack.manifest(tag, category, bucket, move entries))?
+    members.push(release.pack.Member { name: "MANIFEST.json", bytes: std.bytes.of_str(manifest) })
+    members.push(release.pack.Member { name: "NOTICE.txt", bytes: std.bytes.of_str(release.pack.notice(tag, category, bucket, items)) })
+    let tar = try { release.pack.tarred(move members)? } catch { _ => { fail Stop { why: "a file in $category/$bucket can't be named in a tar archive" } } }
+    let gz = std.compress.gzip.compress_level(tar, 9)
+    let filename = "$prefix-$tag-$category-$bucket.tar.gz"
+    std.sys.Fs.write_atomic("$out/$filename", gz)?
+    Packed { filename, category: category.clone(), bucket: bucket.clone(), items: items.len(), bytes: gz.len(), sha256: release.pack.sha256(gz) }
+}
+
+fn export(root: str, tag: str, prefix: str, spec: Option<str>, from_repo: bool, out: str) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, std.json.Bad, regex.Refused, Stop } {
+    let raw: Vec<std.json.Value> = if from_repo { own(root)? } else { [] }
+    let mine = raw.len()
+    let base = root.clone()
+    if spec is .Some(s) { base = beside(s); raw.append_move(entries(s)?) }
+    if raw.is_empty() { fail Stop { why: "provide --spec and/or --from-repo" } }
+    if !tag_ok(tag) { fail Stop { why: "Invalid release tag ${release.value.quoted(tag)}" } }
+    let rules = release.item.Rules.new()?
+    let items: Vec<release.item.Item> = []
+    let ids: Set<str> = Set.new()
+    for i in 0..raw.len() {
+        let it = item(rules, raw[i], if i < mine { root } else { base })?
+        if !ids.insert(it.id.clone()) { fail Stop { why: "Duplicate item id ${release.value.quoted(it.id)}" } }
+        items.push(move it)
+    }
+    items.sort_by({ (a: release.item.Item, b: release.item.Item) -> std.Ordering => std.text.cmp(a.id, b.id) })
+
+    std.sys.Fs.make_dir_all(out)?
+    let packed: Vec<Packed> = []
+    let sums = ""
+    for c in release.item.KINDS {
+        for b in release.item.BUCKETS {
+            let group = [it.clone() for it in items if it.category == c && it.bucket == b]
+            if group.is_empty() { continue }
+            let p = pack(tag, prefix, c, b, group, out)?
+            sums.push("${p.sha256}  ${p.filename}\n")
+            packed.push(move p)
+        }
+    }
+    let top = release.pack.pretty(top_manifest(tag, items.len(), packed))?
+    std.sys.write_text("$out/release-manifest.json", top)?
+    sums.push("${release.pack.sha256(top)}  release-manifest.json\n")
+    std.sys.write_text("$out/SHA256SUMS.txt", sums)?
+    say("[export_open_release] Built ${packed.len()} archive(s) (${items.len()} items) in $out")?
+    for p in packed { say("  - ${p.filename} (${p.bucket}, ${p.items} item(s), ${commas(p.bytes)} bytes)")? }
+}
+
+fn top_manifest(tag: str, items: u64, packed: Vec<Packed>) -> std.json.Value {
+    let all: Vec<std.json.Value> = []
+    for p in packed {
+        let o = release.pack.object()
+        o.push("bucket", release.pack.str_value(p.bucket))
+        o.push("bucket_license", release.pack.str_value(release.item.bucket_licence(p.bucket)))
+        o.push("bytes", std.json.Value.from_u64(p.bytes))
+        o.push("category", release.pack.str_value(p.category))
+        o.push("filename", release.pack.str_value(p.filename))
+        o.push("item_count", std.json.Value.from_u64(p.items))
+        o.push("sha256", release.pack.str_value(p.sha256))
+        all.push(std.json.ObjectBuilder.finish(move o))
+    }
+    let o = release.pack.object()
+    o.push("archive_count", std.json.Value.from_u64(packed.len()))
+    o.push("archives", std.json.Value.List { items: all.items })
+    o.push("format", release.pack.str_value(release.pack.FORMAT))
+    o.push("release_tag", release.pack.str_value(tag))
+    o.push("total_items", std.json.Value.from_u64(items))
+    std.json.ObjectBuilder.finish(move o)
+}
+
+fn say(line: str) needs { std.sys.Stdio } fails { std.sys.IoError } { std.sys.Stdio.write_out("$line\n")? }
+
+fn commas(n: u64) -> str {
+    let d = std.text.show(n)
+    let out = ""
+    for i in 0..d.len() { if i > 0 && (d.len() - i) % 3 == 0 { out.push(",") }; out.push(d[i..i + 1]) }
+    out
+}
+
+fn verify(dir: str) -> Vec<str> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad, regex.Refused } {
+    let errors: Vec<str> = []
+    if !is_file("$dir/release-manifest.json") { return ["Missing release-manifest.json in $dir"] }
+    if !is_file("$dir/SHA256SUMS.txt") { return ["Missing SHA256SUMS.txt in $dir"] }
+    // Each archive is read once, for its own checksum and for what's inside it.
+    let rules = release.item.Rules.new()?
+    let read: Map<str, str> = Map.new()
+    let findings: Vec<str> = []
+    let top = std.json.Value.parse(std.sys.Fs.read_text("$dir/release-manifest.json")?)?
+    if top.get_view("archives") is .Some(all) {
+        for i in 0..all.len() {
+            let .Some(a) = all.at_view(i) else { continue }
+            let name = release.value.text(a, "filename") ?? ""
+            if !is_file("$dir/$name") { findings.push("Missing archive $name"); continue }
+            let r = release.verify.Reader.new()
+            each("$dir/$name", { p => r.push(p) })?
+            let got = r.finish()
+            if release.value.text(a, "sha256") == .Some(got.clone()) { release.verify.inside(r, rules, name, release.value.text(a, "bucket") ?? "", mut findings) }
+            else { findings.push("Archive hash mismatch for $name") }
+            read.insert(name, got)
+        }
+    }
+    let line: u64 = 0
+    for l in std.sys.Fs.read_text("$dir/SHA256SUMS.txt")?.split("\n") {
+        line += 1
+        if l.trim().is_empty() { continue }
+        let at = try { l.find("  ")? } catch { std.NotFound {} => { errors.push("SHA256SUMS.txt:$line: malformed checksum line"); continue } }
+        let name = l[at + 2..].clone()
+        if !is_file("$dir/$name") { errors.push("SHA256SUMS.txt:$line: missing file $name"); continue }
+        let got: str = match read.lookup(name) { .Some(g) => g, .None => sum("$dir/$name")? }
+        if got != l[..at] { errors.push("SHA256SUMS.txt:$line: SHA-256 mismatch for $name") }
+    }
+    errors.append_move(move findings)
+    errors
+}
+
+/// The repository this is run from: the nearest folder above that has these tools in it.
+fn root() -> str needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let at = "."
+    for _ in 0..12 { if std.sys.Fs.exists("$at/blood/release/own.json")? { return at }; at = "$at/.." }
+    fail Stop { why: "run this inside a copy of the open-library repository" }
+}
+
+fn run(args: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, std.Malformed, std.json.Bad, regex.Refused, Stop } {
+    if args.len() == 2 && args[0] == "verify" {
+        let errors = verify(args[1])?
+        for e in errors { std.sys.Stdio.eprintln("ERROR: $e") }
+        if errors.is_empty() { say("[export_open_release] VERIFIED OK: ${args[1]}")?; return 0 }
+        return 1
+    }
+    if args.len() == 3 && args[0] == "check" && args[1] == "--spec" {
+        for (i, why) in refused(args[2])? { say("$i\t${why.replace("\n", " ")}")? }
+        return 0
+    }
+    let tag = ""
+    let out = ""
+    let prefix = "open-library"
+    let spec: Option<str> = .None
+    let from_repo = false
+    let good = args.len() > 0 && args[0] == "export"
+    let i: u64 = 1
+    while i < args.len() {
+        let has = i + 1 < args.len()
+        if args[i] == "--from-repo" { from_repo = true; i += 1; continue }
+        if args[i] == "--tag" && has { tag = args[i + 1].clone() }
+        else if args[i] == "--out" && has { out = args[i + 1].clone() }
+        else if args[i] == "--prefix" && has { prefix = args[i + 1].clone() }
+        else if args[i] == "--spec" && has { spec = .Some(args[i + 1].clone()) }
+        else { good = false }
+        i += 2
+    }
+    if !good || tag.is_empty() || out.is_empty() { std.sys.Stdio.write_err_bytes(USAGE)?; return 2 }
+    let at: str = if from_repo { root()? } else { "." }
+    export(at, tag, prefix, spec, from_repo, out)?
+    0
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Stdio } {
+    try { run(std.os.args())? } catch {
+        Stop { why } => { std.sys.Stdio.eprintln("ERROR: $why"); 1 }
+        std.sys.IoError { path, .. } => { std.sys.Stdio.eprintln("ERROR: couldn't read or write $path"); 1 }
+        std.Malformed { .. } => { std.sys.Stdio.eprintln("ERROR: a file that should be text isn't UTF-8"); 1 }
+        std.json.Bad { at, .. } => { std.sys.Stdio.eprintln("ERROR: a JSON file breaks at byte $at"); 1 }
+        regex.Refused { why, .. } => { std.sys.Stdio.eprintln("ERROR: a pattern doesn't compile: $why"); 1 }
+    }
+}

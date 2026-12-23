@@ -1,0 +1,170 @@
+/// A correction ledger: one JSON object a line, each an operation of cc0/restoration/SCHEMA.md. This holds each to its shape;
+/// applying them is cc0/restoration/restoration_ledger.py's work.
+namespace release.ledger
+
+pub struct Bad { pub why: str }
+
+const OPS: [str; 27] = [
+    "text", "listed", "osis", "not-scripture", "note", "retitle", "voice", "merge", "retype", "drop", "drop-div", "rule", "lift", "front"
+    "promote-div", "move", "author", "lineate", "list", "keep-untagged", "keep-markup", "keep-greek", "keep-unreferenced", "keep-prose"
+    "anchor", "class", "unresolved"
+]
+const GROUPS: [str; 4] = ["text", "greek", "scripture", "numbering"]
+
+fn has(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
+fn q(s: str) -> str { release.value.quoted(s) }
+
+/// What may be said only once in a ledger.
+pub struct Seen { priv keys: Set<str> }
+pub fn Seen.new() -> Seen { Seen { keys: Set.new() } }
+
+fn need(v: std.json.Value, key: str, op: str) -> str fails { Bad } {
+    let t = need_any(v, key, op)?
+    if t.is_empty() { fail Bad { why: "op ${q(op)}: field ${q(key)} must be non-empty" } }
+    t
+}
+
+fn need_any(v: std.json.Value, key: str, op: str) -> str fails { Bad } {
+    let .Some(t) = release.value.text(v, key) else { fail Bad { why: "op ${q(op)}: missing or non-string required field ${q(key)}" } }
+    t
+}
+
+fn shared(v: std.json.Value, op: str) fails { Bad } {
+    for k in ["note", "why", "house", "rule", "source", "at", "was", "printed"] {
+        if release.value.given(v, k) is .Some(x) { if !x.is_str() { fail Bad { why: "op ${q(op)}: metadata ${q(k)} must be a string" } } }
+    }
+    if release.value.given(v, "page") is .Some(x) { if !x.is_str() && !release.value.whole(x) { fail Bad { why: "op ${q(op)}: metadata 'page' must be a string or integer" } } }
+    if release.value.given(v, "group") is .Some(x) {
+        if !has(GROUPS, x.as_str() ?? "") { fail Bad { why: "op ${q(op)}: group ${release.value.shown(.Some(x))} must be one of text, greek, scripture, numbering" } }
+    }
+    if release.value.given(v, "shows") is .Some(x) {
+        if !x.is_array() || x.len() != 2 || !every_str(x) { fail Bad { why: "op ${q(op)}: 'shows' must be a 2-element list of strings" } }
+    }
+    if release.value.given(v, "added") is .Some(x) { if !x.is_bool() { fail Bad { why: "op ${q(op)}: 'added' must be a boolean" } } }
+}
+
+fn every_str(x: std.json.Value) -> bool {
+    for i in 0..x.len() { if !(match x.at_view(i) { .Some(y) => y.is_str(), .None => false }) { return false } }
+    true
+}
+
+fn once(mut seen: Seen, key: str, why: str) fails { Bad } { if !seen.keys.insert(key.clone()) { fail Bad { why: why.clone() } } }
+
+/// A list of pairs, each held to `first` and a string.
+fn pairs(v: std.json.Value, key: str, least: u64, levels: bool) -> bool {
+    let .Some(xs) = v.get_view(key) else { return false }
+    if !xs.is_array() || xs.len() < least { return false }
+    for i in 0..xs.len() {
+        let .Some(x) = xs.at_view(i) else { return false }
+        if !x.is_array() || x.len() != 2 { return false }
+        let .Some(a) = x.at_view(0) else { return false }
+        let .Some(b) = x.at_view(1) else { return false }
+        let level = a.as_i64() ?? 0
+        let ok = if levels { release.value.whole(a) && level >= 1 && level <= 3 } else { a.is_str() }
+        if !ok || !b.is_str() { return false }
+    }
+    true
+}
+
+/// Holds one operation to its shape.
+pub fn check(v: std.json.Value, mut seen: Seen) fails { Bad } {
+    if !v.is_object() { fail Bad { why: "operation must be a JSON object" } }
+    let op = release.value.text(v, "op") ?? ""
+    if !has(OPS, op) { fail Bad { why: "unknown correction op ${release.value.shown(v.get_view("op"))}" } }
+    shared(v, op)?
+    if op == "unresolved" { return }
+    if op == "merge" { return merge(v)? }
+    let id = need(v, "id", op)?
+    if op == "osis" {
+        let _ = need(v, "osis", op)?
+    } else if op == "text" {
+        let _ = need(v, "wrong", op)?
+        let _ = need_any(v, "right", op)?
+    } else if op == "listed" {
+        let _ = need_any(v, "now", op)?
+        let _ = need(v, "note", op)?
+        for k in ["was-none", "now-none"] { if v.get_view(k) is .Some(x) { if !x.is_bool() { fail Bad { why: "op 'listed': ${q(k)} must be a boolean" } } } }
+        if v.get_view("words") is .Some(x) { if !x.is_str() { fail Bad { why: "op 'listed': 'words' must be a string" } } }
+    } else if op == "author" {
+        let _ = need(v, "why", op)?
+        let _ = need_any(v, "was", op)?
+        let _ = need(v, "author", op)?
+        if id.contains(".") { fail Bad { why: "author: ${q(id)} is not a top-level part (must be a div1 id without '.')" } }
+        once(mut seen, "author $id", "author: ${q(id)} given twice")?
+    } else if op == "retitle" {
+        for k in ["was", "title", "note"] { let _ = need(v, k, op)? }
+        once(mut seen, "retitle $id", "retitle: ${q(id)} retitled twice")?
+    } else if op == "note" {
+        let _ = need(v, "after", op)?
+        let note = need(v, "note_id", op)?
+        let markup = need(v, "markup", op)?.trim()
+        if !note.starts_with("$id.ed") { fail Bad { why: "note: note_id ${q(note)} must start with ${q("$id.ed")}" } }
+        if !markup.starts_with("[") || !markup.ends_with("]") { fail Bad { why: "note ${q(note)}: added note markup must stand in editors' brackets '[...]'" } }
+        once(mut seen, "note $note", "note ${q(note)}: added twice")?
+    } else if op == "retype" {
+        let _ = need(v, "block_type", op)?
+        if release.value.given(v, "level") is .Some(x) { if !release.value.whole(x) { fail Bad { why: "retype: 'level' must be an integer" } } }
+    } else if op == "class" {
+        if release.value.given(v, "class") is .Some(x) { if !x.is_str() { fail Bad { why: "class: 'class' must be a string or null" } } }
+    } else if op == "drop" {
+        if v.get_view("carry") is .Some(x) { if !x.is_bool() { fail Bad { why: "drop: 'carry' must be a boolean" } } }
+    } else if op == "move" {
+        let _ = need(v, "after", op)?
+    } else if op == "anchor" {
+        let _ = need(v, "s1", op)?
+        for k in ["s2", "before"] { if release.value.given(v, k) is .Some(x) { if !x.is_str() { fail Bad { why: "anchor: ${q(k)} must be a string" } } } }
+    } else if has(["keep-untagged", "keep-markup", "keep-greek"], op) {
+        let _ = need(v, "printed", op)?
+        let _ = need(v, "note", op)?
+    } else if op == "voice" {
+        let opens = need(v, "opens", op)?
+        let who = need(v, "who", op)?
+        let _ = need(v, "why", op)?
+        let lost = false
+        if v.get_view("lost_open") is .Some(x) {
+            let .Some(b) = x.as_bool() else { fail Bad { why: "voice: 'lost_open' must be a boolean" } }
+            lost = b
+        }
+        if release.value.blank(opens) || opens.starts_with("[") { fail Bad { why: "voice ${q(id)}: 'opens' must give the span's first words without its opening bracket" } }
+        once(mut seen, "voice $id\0$opens\0$who\0$lost", "voice ${q(id)}: ${q(opens)} given twice")?
+    } else if op == "keep-unreferenced" || op == "keep-prose" || op == "lineate" {
+        let _ = need(v, "quote", op)?
+        let _ = need(v, "why", op)?
+        if op == "lineate" && !pairs(v, "lines", 2, true) { fail Bad { why: "op lineate: lines must be two or more [level 1-3, words]" } }
+    } else if op == "list" {
+        let _ = need(v, "why", op)?
+        if !pairs(v, "items", 3, false) { fail Bad { why: "op list: items must be three or more [number, words]" } }
+    }
+}
+
+fn merge(v: std.json.Value) fails { Bad } {
+    let ids: Vec<str> = []
+    let good = false
+    if v.get_view("ids") is .Some(x) {
+        good = x.is_array() && x.len() >= 2 && every_str(x)
+        for i in 0..x.len() { if x.at_view(i) is .Some(y) { ids.push(y.as_str() ?? "") } }
+    }
+    if !good || ids.contains("") { fail Bad { why: "merge: 'ids' must be a list of two or more non-empty strings" } }
+    if release.value.given(v, "as") is .Some(x) { if !has(["list", "verse"], x.as_str() ?? "") { fail Bad { why: "merge: 'as' ${release.value.shown(.Some(x))} must be 'list' or 'verse'" } } }
+    if v.get_view("into") is .Some(x) {
+        let into = x.as_str() ?? ""
+        if !x.is_str() || !ids.contains(into) { fail Bad { why: "merge: 'into' ${release.value.shown(.Some(x))} is not among its ids" } }
+    }
+    if v.get_view("sep") is .Some(x) { if !x.is_str() { fail Bad { why: "merge: 'sep' must be a string" } } }
+}
+
+/// Holds every line of a ledger to its shape, and says how many operations it has.
+pub fn check_all(text: str, name: str) -> u64 fails { Bad } {
+    let seen = Seen.new()
+    let n: u64 = 0
+    let line: u64 = 0
+    for raw in text.split("\n") {
+        line += 1
+        let bare = raw.trim()
+        if bare.is_empty() || bare.starts_with("#") { continue }
+        let v = try { std.json.Value.parse(raw)? } catch { std.json.Bad { at, .. } => { fail Bad { why: "$name:$line: invalid JSON at byte $at" } } }
+        try { check(v, mut seen)? } catch { Bad { why } => { fail Bad { why: "$name:$line: $why" } } }
+        n += 1
+    }
+    n
+}

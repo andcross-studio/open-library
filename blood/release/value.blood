@@ -1,0 +1,31 @@
+/// Reading JSON whose shape isn't trusted, and showing it in a message as Python would.
+namespace release.value
+
+pub fn text(v: std.json.Value, key: str) -> Option<str> { match v.get_view(key) { .Some(x) => x.as_str(), .None => .None } }
+
+pub fn is(v: std.json.Value, key: str, want: bool) -> bool { match v.get_view(key) { .Some(x) => x.as_bool() == .Some(want), .None => false } }
+
+/// The value under `key` when there is one and it isn't null.
+pub fn given(v: std.json.Value, key: str) -> Option<view std.json.Value> {
+    let .Some(x) = v.get_view(key) else { return .None }
+    if x.is_null() { .None } else { .Some(x) }
+}
+
+pub fn whole(v: std.json.Value) -> bool { v.is_number() && v.as_i64().is_some() }
+
+pub fn quoted(s: str) -> str {
+    let q: str = if s.contains("'") && !s.contains("\"") { "\"" } else { "'" }
+    let t = s.replace("\\", "\\\\").replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t")
+    if q == "'" { t = t.replace("'", "\\'") }
+    "$q$t$q"
+}
+
+pub fn shown(v: Option<view std.json.Value>) -> str {
+    let .Some(x) = v else { return "None" }
+    if x.as_str() is .Some(s) { return quoted(s) }
+    if x.is_null() { return "None" }
+    if x.as_bool() is .Some(b) { return if b { "True" } else { "False" } }
+    x.encode()
+}
+
+pub fn blank(s: str) -> bool { s.trim().is_empty() }

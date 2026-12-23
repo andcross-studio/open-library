@@ -85,7 +85,7 @@ fn suites(root: str, all: Vec<Path>, jobs: u64, mut errors: Vec<str>) -> Vec<Sui
     out
 }
 
-fn run(args: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError, regex.Refused } {
+fn run(args: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Process, std.sys.Stdio } fails { std.sys.IoError, regex.Refused } {
     let root = "."
     let tests = true
     let jobs: u64 = 4

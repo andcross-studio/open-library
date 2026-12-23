@@ -1,0 +1,10 @@
+Package {
+    name: "release"
+    entry: "release.main"
+    caps: [.Fs, .Env, .Stdio]
+    deps: [
+        Dep { name: "licences", source: .Path { path: "../licences" } }
+        Dep { name: "regex", source: .Blood }
+        Dep { name: "tar", source: .Blood }
+    ]
+}

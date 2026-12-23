@@ -1,1 +1,1 @@
-Workspace { members: ["library", "openlib", "gate"] }
+Workspace { members: ["library", "openlib", "gate", "licences", "release"] }

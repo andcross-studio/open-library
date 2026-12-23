@@ -1,0 +1,75 @@
+namespace release
+
+fn base(more: str) -> str { "{\"id\":\"a-1\",\"category\":\"bible\",\"title\":\"A\",\"path\":\"in/a.tsv\",\"license\":\"CC0-1.0\"$more}" }
+
+/// What an entry is refused for, or the archive it goes in.
+fn judged(json: str) -> str {
+    try { release.item.read(release.item.Rules.new()?, std.json.Value.parse(json)?, "/b")?.bucket } catch {
+        release.item.Refused { why } => why
+        std.json.Bad { .. } => "bad json"
+        regex.Refused { why, .. } => why
+    }
+}
+
+fn licensed(l: str, more: str) -> str { judged("{\"id\":\"a\",\"category\":\"bible\",\"title\":\"A\",\"path\":\"a\",\"license\":\"$l\"$more}") }
+
+test "every spelling means a licence on the list, and goes in its archive" {
+    for n in release.item.NAMES {
+        assert licences.known(n.id)
+        assert licensed(std.text.ascii_upper_str(n.written), ",\"attribution\":\"X\"") == n.bucket
+    }
+    assert licensed(" CC   BY 4.0 ", ",\"attribution\":\"X\"") == "cc-by"
+}
+
+test "closed licences are refused, however they're written" {
+    for l in ["CC BY-NC 4.0", "CC BY-ND 4.0", "All Rights Reserved", "ARR", "Proprietary", "Copyrighted", "GPL-3.0", "AGPL", "GFDL-1.3", "OpenRAIL-M", "Non-Commercial Only", "No-Derivatives", "private"] {
+        assert licensed(l, ",\"attribution\":\"X\"").starts_with("Prohibited license rejected")
+    }
+    for l in ["Something", "cc_by_nc_sa"] { assert licensed(l, "").starts_with("Unrecognized") }
+    assert licensed(" ", "") == "Missing or empty license field"
+}
+
+test "an entry says what it must" {
+    assert judged(base("")) == "cc0-pd"
+    assert judged(base(",\"private\":true")).contains("marked private")
+    assert judged(base(",\"redistributable\":false")).contains("non-redistributable")
+    assert judged(base(",\"abbreviation\":\"${std.text.ascii_upper_str(release.item.closed_bibles()[0])}\"")).starts_with("Proprietary")
+    assert judged(base("").replace("a-1", "en-${release.item.closed_bibles()[1]}")).starts_with("Proprietary")
+    assert judged(base("").replace("CC0-1.0", "CC BY 4.0")).contains("attribution text is required")
+    assert judged(base(",\"bucket\":\"cc-by\"")).starts_with("Cross-bucket")
+    assert judged(base(",\"archive_name\":\"../x\"")).contains("invalid archive_name")
+    assert judged(base("").replace("in/a.tsv", "in/.a")).contains("invalid archive_name '.a'")
+    assert judged(base(",\"flags\":[\"Not A Slug\"]")).contains("lowercase slugs")
+    assert judged(base("").replace("a-1", "A")) == "Invalid item id 'A'"
+}
+
+fn ledger(text: str) -> str { try { std.text.show(release.ledger.check_all(text, "l")?) } catch { release.ledger.Bad { why } => why } }
+
+test "a ledger is held to its shape" {
+    assert ledger("# a note\n\n{\"op\":\"text\",\"id\":\"p\",\"wrong\":\"a\",\"right\":\"\"}\n") == "1"
+    assert ledger("{\"op\":\"nope\"}") == "l:1: unknown correction op 'nope'"
+    assert ledger("{\"op\":\"text\",\"id\":\"p\",\"wrong\":\"\",\"right\":\"\"}") == "l:1: op 'text': field 'wrong' must be non-empty"
+    let retitle = "{\"op\":\"retitle\",\"id\":\"d\",\"was\":\"a\",\"title\":\"b\",\"note\":\"c\"}\n"
+    assert ledger("$retitle$retitle") == "l:2: retitle: 'd' retitled twice"
+}
+
+test "a release is packed the same twice, and any change to it is found" {
+    provide { std.sys.MemFs, std.sys.Stdio.Null } {
+        std.sys.Fs.make_dir_all("/b/in")?
+        std.sys.write_text("/b/in/a.tsv", "Gen.1.1\tEn el principio\n")?
+        std.sys.write_text("/b/in/n.md", "a note\n")?
+        std.sys.write_text("/b/s.json", "{\"items\":[${base(",\"note_path\":\"in/n.md\"")},${base("").replace("a-1", "b").replace("CC0-1.0\"", "CC BY 4.0\",\"attribution\":\"X\"")}]}")?
+        std.sys.write_text("/b/mixed.json", "{\"items\":[${base("")},${base("").replace("CC0-1.0", "GPL")},${base("").replace("a.tsv", "none")}]}")?
+        let no = refused("/b/mixed.json")?
+        assert no.len() == 2 && no[0].0 == 1 && no[0].1.starts_with("Prohibited") && no[1].0 == 2 && no[1].1.contains("does not exist")
+        for out in ["/one", "/two"] { export(".", "v1", "p", .Some("/b/s.json"), false, out)? }
+        assert verify("/one")?.is_empty()
+        for f in ["p-v1-bible-cc0-pd.tar.gz", "p-v1-bible-cc-by.tar.gz", "SHA256SUMS.txt", "release-manifest.json"] {
+            assert std.sys.Fs.read("/one/$f")? == std.sys.Fs.read("/two/$f")?
+        }
+        let gz = std.sys.Fs.read("/one/p-v1-bible-cc0-pd.tar.gz")?
+        gz.push_byte(1)
+        std.sys.Fs.write("/one/p-v1-bible-cc0-pd.tar.gz", gz)?
+        assert verify("/one")? == ["SHA256SUMS.txt:1: SHA-256 mismatch for p-v1-bible-cc0-pd.tar.gz", "Archive hash mismatch for p-v1-bible-cc0-pd.tar.gz"]
+    }
+}
