@@ -95,10 +95,11 @@
       "id": "vulgate",
       "file": "latVUC_usfm.zip",
       "url": "https://ebible.org/Scriptures/latVUC_usfm.zip",
-      "sha256": "5d73ce3473e40b70cfcc976b967e0f259cbb031d6c0cd4f9798fbabf9f5b4e6c",
+      "sha256": "ae12bacfab45884bde5a5583a6da07d2403b85d5d5ae22277150e332003af907",
+      "text": {"ending": ".usfm", "sha256": "cfc7dc9c47fbccfcb3e0e5c6422bd0d659c8ec962799e3b259b51003c2804c3b", "licencePage": "copr.htm", "says": "Public Domain"},
       "role": "latin text",
       "title": "Clementine Vulgate (1592/1598), eBible.org latVUC USFM (with the Glossa Ordinaria of Migne 1880 as footnotes, which we drop)",
-      "licence": "Public domain (eBible.org details page for latVUC: 'public domain'; copr.htm in the zip). eBible rebuilds its zips from time to time: a new sha256 means re-check, then re-pin.",
+      "licence": "Public domain (eBible.org details page for latVUC: 'public domain'; copr.htm in the zip). eBible rebuilds its zips from time to time with the same text, so `text` pins the .usfm files and the licence page's own words: a rebuilt zip with both is taken. Re-pinned 2026-12-23: the 74 text files are the same as in the Internet Archive's copies of July 2025 and January 2026.",
       "use": "the Latin verses (footnotes and Glossa removed)"
     },
     {

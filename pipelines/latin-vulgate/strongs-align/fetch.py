@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Download the pinned inputs (sources.json) into pipelines/latin-vulgate/strongs-align/.data/raw/ (git-ignored; or
-$STRLAT_RAW), each checked against its sha256. A file already there with the right sha256 is kept;
+$STRLAT_RAW), each checked against its sha256 (or, for a zip its
+source rebuilds, against its text and licence: `text` in sources.json). A file already there with the right sha256 is kept;
 a download with another sha256 is refused and deleted.
 
     python3 -I pipelines/latin-vulgate/strongs-align/fetch.py            # every input
@@ -14,6 +15,7 @@ import json
 import os
 import subprocess
 import sys
+import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -26,6 +28,25 @@ def sha256(p: Path) -> str:
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def same_text(p: Path, text: dict | None) -> bool:
+    """Whether a rebuilt zip still holds the pinned text and the pinned licence. `text` (sources.json): the `ending` of
+    the files that hold the text, the `sha256` over their names and bytes in order, and what the `licencePage` `says`."""
+    if not text or not zipfile.is_zipfile(p):
+        return False
+    h = hashlib.sha256()
+    with zipfile.ZipFile(p) as z:
+        names = sorted(z.namelist())
+        for n in names:
+            if n.endswith(text["ending"]):
+                h.update(n.encode() + b"\0" + z.read(n) + b"\0")
+        licensed = text["licencePage"] in names and text["says"].encode() in z.read(text["licencePage"])
+    return licensed and h.hexdigest() == text["sha256"]
+
+
+def pinned(p: Path, source: dict) -> bool:
+    return sha256(p) == source["sha256"] or same_text(p, source.get("text"))
 
 
 def sources() -> list[dict]:
@@ -51,13 +72,13 @@ def main(argv: list[str]) -> int:
         if wanted and s["id"] not in wanted:
             continue
         dest = RAW / s["file"]
-        if dest.exists() and sha256(dest) == s["sha256"]:
+        if dest.exists() and pinned(dest, s):
             print(f"ok      {s['file']}")
             continue
         tmp = dest.with_name(dest.name + ".part")
         subprocess.run(["curl", "-sfL", "--retry", "3", "-o", str(tmp), s["url"]], check=True)
-        got = sha256(tmp)
-        if got != s["sha256"]:
+        if not pinned(tmp, s):
+            got = sha256(tmp)
             tmp.unlink()
             bad.append(f"{s['file']}: sha256 {got}, pinned {s['sha256']} (the source changed: re-check its licence, then re-pin)")
             continue

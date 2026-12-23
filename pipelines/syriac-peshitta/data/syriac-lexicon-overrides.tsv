@@ -388,7 +388,7 @@ consonantal_key	lemma	pos	short_gloss	definition	jennings_id	ps_id
 ܨܠܐ	ܨܲܠܝܼ	verb	pray	Pael verb: to pray, entreat, make supplication.		
 ܩܒܠ	ܩܲܒܸ݁ܠ	verb	receive, accept	Pael verb: to receive, accept, welcome, endure.		
 ܩܕܝܡ	ܩܕ݂ܝܼܡ	adv	formerly, of old	Formerly, of old, beforehand (ܡܢ ܩܕܝܡ: from of old).		syr:ps:10534
-ܩܕܝܫܐ	ܩܲܕ݁ܝܼܫܵܐ	adj	holy, saint	Holy, sacred; pl.: the saints, holy ones.	syr:jennings:02292	
+ܩܕܝܫܐ	ܩܲܕ݁ܝܼܫܵܐ	adj	holy, saint	Holy, sacred; pl.: the saints, holy ones.	syr:jennings:02174	
 ܩܕܡ	ܩܕ݂ܵܡ	prep	before, in front of	Before, in the presence of, in front of.		syr:ps:10541
 ܩܕܡ	ܩܲܕܸܡ	verb	precede, anticipate	Peal/Pael: to go before, precede, anticipate.	syr:jennings:02168	
 ܩܕܡܝܐ	ܩܲܕ݂ܡܵܝܵܐ	adj	first, former	First, foremost, former.		syr:ps:10547
@@ -460,6 +460,6 @@ consonantal_key	lemma	pos	short_gloss	definition	jennings_id	ps_id
 ܬܪܥܝܬܐ	ܬܲܪܥܝܼܬ݂ܵܐ	noun:f	mind, thought	Mind, thought, opinion, understanding.		
 ܬܪܥܣܪ	ܬܪܸܥܣܲܪ	num	twelve	Twelve (m. ܬܪܸܥܣܲܪ, f. ܬܲܪܬܲܥܸܣܪܹ̈ܐ).		syr:ps:13419
 ܬܪܬܥܣܪܐ	ܬܲܪܬܲܥܸܣܪܹ̈ܐ	num	twelve	Twelve (feminine form).		syr:ps:13419
-ܬܪܬܝܢ	ܬܲܪܬܹܝܢ	num	two (f.)	Two (feminine).		syr:ps:12989
+ܬܪܬܝܢ	ܬܲܪܬܹܝܢ	num	two (f.)	Two (feminine).	syr:jennings:02679	
 ܬܫܒܘܚܬܐ	ܬܸܫܒ݁ܘܿܚܬܵܐ	noun:f	glory, praise	Glory, praise, honor, hymn of praise.		
 ܬܫܡܫܬܐ	ܬܸܫܡܸܫܬܵܐ	noun:f	service, ministry	Service, ministry, attendance, worship.		syr:ps:13433
