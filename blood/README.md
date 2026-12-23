@@ -7,7 +7,7 @@
 | `gate/` | what must hold before a merge: licences, secrets, sizes, JSON, each correction ledger's shape, and every Python test |
 | `release/` | packs data into release archives, one kind of licence in each, and checks a packed release |
 | `nfc/` | Unicode's composed form (NFC), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
-| `syriac/` | the Syriac Peshitta: text in one form, its verses from the OCR's page files, and the entries of two Syriac lexicons |
+| `syriac/` | the Syriac Peshitta: text in one form, its verses from the OCR's page files, the entries of two Syriac lexicons, and the lexicon's word for each word of a text |
 | `licences/` | the open licences data may carry here, and what may go into what |
 | `tool` | builds one of these when its sources change, then runs it |
 | `toolchain.tsv`, `blood` | the pinned compiler and its checksums; `blood` fetches it once, checks it and runs it |
@@ -65,6 +65,17 @@ blood/tool syriac lexicon --book payne-smith --pages DIR --out DIR
 Jennings comes out as published, to the byte. Payne Smith's published ids are fixed ([the rule](../data/lexicon/README.md)), so what this makes of it
 is only for comparing. Neither is ever written into a folder that holds published tables. `syriac/compare_lexicon.py` holds this against
 `parse_lexicon.py`, on damaged pages too.
+
+The lexicon's word, form and short meaning for each word of a text:
+
+```sh
+blood/tool syriac words --lexicon data/lexicon/syriac --by-hand pipelines/syriac-peshitta/data/syriac-lexicon-overrides.tsv \
+  --corpus data/scripture/peshitta-nt-mosul1891.tsv --out FILE --report FILE
+```
+
+It gives each word what `syriac_morph.py` gives it, and the same report. The Python prints the report's tables too, and doesn't write the words out.
+Where the Python can read the English of a verse's Greek from a database, to tell apart words of the same letters, this reads it from a table: `--near`,
+a verse and its English words on a line. `syriac/compare_analyser.py` holds the two against each other, on the New Testament and on made words.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

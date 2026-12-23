@@ -77,7 +77,7 @@ python3 -I pipelines/syriac-peshitta/syriac_morph.py \
 ```
 
 - **Committed pure-PD lexicons:** `data/lexicon/syriac/jennings-1926.tsv` (2,693 entries, 483 KiB) and `data/lexicon/syriac/payne-smith-1903.tsv` (13,516 entries, 2.45 MiB) — **16,209 total entries** across **13,061 unique consonantal keys** and all 22 Syriac letters.
-- **Mosul 1891 NT coverage:** **95.44%** (**105,168 / 110,193** tokens across all 7,953 verses; 19,240 exact, 31,185 irregular/paradigm, 53,648 morphological, 1,095 conservative `ܕ↔ܪ` fuzzy; balanced 52,302 Jennings / 52,866 Payne Smith).
+- **Mosul 1891 NT coverage:** **98.69%** (**108,748 / 110,194** tokens across all 7,953 verses; 19,956 exact, 44,643 irregular/paradigm, 44,116 morphological, 33 conservative `ܕ↔ܪ` fuzzy; 57,823 Jennings / 21,896 Payne Smith / 29,029 curated).
 
 ## Pilot headline findings
 

@@ -1,0 +1,193 @@
+/// The grammar of Classical Syriac the analyser goes by: what stands before a word, what is joined to its end, and the words that follow
+/// no rule. As pipelines/syriac-peshitta/syriac_morph.py, row for row and in its order: of two equal readings the first is kept.
+namespace syriac.grammar
+
+/// Particles before a word, and what they are.
+pub const BEFORE: [(str, str); 15] = [
+    ("ܘܕܒ", "conj+rel+prep:in"), ("ܘܕܠ", "conj+rel+prep:to"), ("ܘܒܕ", "conj+prep:in+rel"), ("ܘܠܕ", "conj+prep:to+rel"), ("ܘܒ", "conj+prep:in"),
+    ("ܘܠ", "conj+prep:to"), ("ܘܕ", "conj+rel"), ("ܕܒ", "rel+prep:in"), ("ܕܠ", "rel+prep:to"), ("ܒܕ", "prep:in+rel"), ("ܠܕ", "prep:to+rel"),
+    ("ܘ", "conj"), ("ܕ", "rel"), ("ܒ", "prep:in"), ("ܠ", "prep:to")
+]
+
+/// A preposition with its ending: the form, the word it is of, what it is.
+pub const PREPOSITIONS: [(str, str, str); 109] = [
+    ("ܒܝ", "ܒ", "prep+1s"), ("ܒܟ", "ܒ", "prep+2ms"), ("ܒܟܝ", "ܒ", "prep+2fs"), ("ܒܗ", "ܒ", "prep+3s"), ("ܒܢ", "ܒ", "prep+1p"),
+    ("ܒܟܘܢ", "ܒ", "prep+2mp"), ("ܒܟܝܢ", "ܒ", "prep+2fp"), ("ܒܗܘܢ", "ܒ", "prep+3mp"), ("ܒܗܝܢ", "ܒ", "prep+3fp"), ("ܠܝ", "ܠ", "prep+1s"),
+    ("ܠܟ", "ܠ", "prep+2ms"), ("ܠܟܝ", "ܠ", "prep+2fs"), ("ܠܗ", "ܠ", "prep+3s"), ("ܠܢ", "ܠ", "prep+1p"), ("ܠܟܘܢ", "ܠ", "prep+2mp"),
+    ("ܠܟܝܢ", "ܠ", "prep+2fp"), ("ܠܗܘܢ", "ܠ", "prep+3mp"), ("ܠܗܝܢ", "ܠ", "prep+3fp"), ("ܡܢܝ", "ܡܢ", "prep+1s"), ("ܡܢܟ", "ܡܢ", "prep+2ms"),
+    ("ܡܢܟܝ", "ܡܢ", "prep+2fs"), ("ܡܢܗ", "ܡܢ", "prep+3s"), ("ܡܢܢ", "ܡܢ", "prep+1p"), ("ܡܢܟܘܢ", "ܡܢ", "prep+2mp"), ("ܡܢܗܘܢ", "ܡܢ", "prep+3mp"),
+    ("ܡܢܗܝܢ", "ܡܢ", "prep+3fp"), ("ܥܠܝ", "ܥܠ", "prep+1s"), ("ܥܠܝܟ", "ܥܠ", "prep+2ms"), ("ܥܠܝܟܝ", "ܥܠ", "prep+2fs"), ("ܥܠܘܗܝ", "ܥܠ", "prep+3ms"),
+    ("ܥܠܝܗ", "ܥܠ", "prep+3fs"), ("ܥܠܝܢ", "ܥܠ", "prep+1p"), ("ܥܠܝܟܘܢ", "ܥܠ", "prep+2mp"), ("ܥܠܝܗܘܢ", "ܥܠ", "prep+3mp"), ("ܥܠܝܗܝܢ", "ܥܠ", "prep+3fp"),
+    ("ܥܡܝ", "ܥܡ", "prep+1s"), ("ܥܡܟ", "ܥܡ", "prep+2ms"), ("ܥܡܟܝ", "ܥܡ", "prep+2fs"), ("ܥܡܗ", "ܥܡ", "prep+3s"), ("ܥܡܢ", "ܥܡ", "prep+1p"),
+    ("ܥܡܟܘܢ", "ܥܡ", "prep+2mp"), ("ܥܡܗܘܢ", "ܥܡ", "prep+3mp"), ("ܥܡܗܝܢ", "ܥܡ", "prep+3fp"), ("ܠܘܬܝ", "ܠܘܬ", "prep+1s"), ("ܠܘܬܟ", "ܠܘܬ", "prep+2ms"),
+    ("ܠܘܬܗ", "ܠܘܬ", "prep+3s"), ("ܠܘܬܢ", "ܠܘܬ", "prep+1p"), ("ܠܘܬܟܘܢ", "ܠܘܬ", "prep+2mp"), ("ܠܘܬܗܘܢ", "ܠܘܬ", "prep+3mp"), ("ܩܕܡܝ", "ܩܕܡ", "prep+1s"),
+    ("ܩܕܡܝܟ", "ܩܕܡ", "prep+2ms"), ("ܩܕܡܘܗܝ", "ܩܕܡ", "prep+3ms"), ("ܩܕܡܝܗ", "ܩܕܡ", "prep+3fs"), ("ܩܕܡܝܢ", "ܩܕܡ", "prep+1p"),
+    ("ܩܕܡܝܟܘܢ", "ܩܕܡ", "prep+2mp"), ("ܩܕܡܝܗܘܢ", "ܩܕܡ", "prep+3mp"), ("ܒܬܪܝ", "ܒܬܪ", "prep+1s"), ("ܒܬܪܟ", "ܒܬܪ", "prep+2ms"),
+    ("ܒܬܪܗ", "ܒܬܪ", "prep+3s"), ("ܒܬܪܢ", "ܒܬܪ", "prep+1p"), ("ܒܬܪܟܘܢ", "ܒܬܪ", "prep+2mp"), ("ܒܬܪܗܘܢ", "ܒܬܪ", "prep+3mp"), ("ܕܝܠܝ", "ܕܝܠ", "poss+1s"),
+    ("ܕܝܠܟ", "ܕܝܠ", "poss+2ms"), ("ܕܝܠܟܝ", "ܕܝܠ", "poss+2fs"), ("ܕܝܠܗ", "ܕܝܠ", "poss+3s"), ("ܕܝܠܢ", "ܕܝܠ", "poss+1p"), ("ܕܝܠܟܘܢ", "ܕܝܠ", "poss+2mp"),
+    ("ܕܝܠܗܘܢ", "ܕܝܠ", "poss+3mp"), ("ܕܝܠܗܝܢ", "ܕܝܠ", "poss+3fp"), ("ܐܝܬܝ", "ܐܝܬ", "exist+1s"), ("ܐܝܬܝܟ", "ܐܝܬ", "exist+2ms"),
+    ("ܐܝܬܘܗܝ", "ܐܝܬ", "exist+3ms"), ("ܐܝܬܝܗ", "ܐܝܬ", "exist+3fs"), ("ܐܝܬܝܢ", "ܐܝܬ", "exist+1p"), ("ܐܝܬܝܟܘܢ", "ܐܝܬ", "exist+2mp"),
+    ("ܐܝܬܝܗܘܢ", "ܐܝܬ", "exist+3mp"), ("ܐܝܬܝܗܝܢ", "ܐܝܬ", "exist+3fp"), ("ܠܝܬܘܗܝ", "ܠܝܬ", "neg.exist+3ms"), ("ܠܝܬܝܗ", "ܠܝܬ", "neg.exist+3fs"),
+    ("ܠܝܬܝܗܘܢ", "ܠܝܬ", "neg.exist+3mp"), ("ܟܠܗ", "ܟܠ", "quant+3s"), ("ܟܠܗܘܢ", "ܟܠ", "quant+3mp"), ("ܟܠܗܝܢ", "ܟܠ", "quant+3fp"),
+    ("ܟܠܢ", "ܟܠ", "quant+1p"), ("ܟܠܟܘܢ", "ܟܠ", "quant+2mp"), ("ܟܠܡܕܡ", "ܟܠ", "quant+pron:everything"), ("ܟܠܢܫ", "ܟܠ", "quant+noun:everyone"),
+    ("ܡܛܠܬܝ", "ܡܛܠ", "prep+1s"), ("ܡܛܠܬܟ", "ܡܛܠ", "prep+2ms"), ("ܡܛܠܬܗ", "ܡܛܠ", "prep+3s"), ("ܡܛܠܬܢ", "ܡܛܠ", "prep+1p"),
+    ("ܡܛܠܬܟܘܢ", "ܡܛܠ", "prep+2mp"), ("ܡܛܠܬܗܘܢ", "ܡܛܠ", "prep+3mp"), ("ܐܟܘܬܝ", "ܐܝܟ", "prep+1s"), ("ܐܟܘܬܟ", "ܐܝܟ", "prep+2ms"),
+    ("ܐܟܘܬܗ", "ܐܝܟ", "prep+3s"), ("ܐܟܘܬܢ", "ܐܝܟ", "prep+1p"), ("ܐܟܘܬܟܘܢ", "ܐܝܟ", "prep+2mp"), ("ܐܟܘܬܗܘܢ", "ܐܝܟ", "prep+3mp"),
+    ("ܒܝܢܬܗܘܢ", "ܒܝܢܬ", "prep+3mp"), ("ܒܝܢܬܟܘܢ", "ܒܝܢܬ", "prep+2mp"), ("ܒܝܢܬܢ", "ܒܝܢܬ", "prep+1p"), ("ܚܠܦܝ", "ܚܠܦ", "prep+1s"),
+    ("ܚܠܦܝܟ", "ܚܠܦ", "prep+2ms"), ("ܚܠܦܘܗܝ", "ܚܠܦ", "prep+3ms"), ("ܚܠܦܝܢ", "ܚܠܦ", "prep+1p"), ("ܚܠܦܝܟܘܢ", "ܚܠܦ", "prep+2mp"),
+    ("ܚܠܦܝܗܘܢ", "ܚܠܦ", "prep+3mp")
+]
+
+/// Forms no rule gives: the form, the words it may be of (the first the lexicon has), what it is.
+pub const IRREGULAR: [(str, str, str); 367] = [
+    ("ܒܪ", "ܒܪܐ ܒܪ", "noun.constr.sg"), ("ܒܪܗ", "ܒܪܐ ܒܪ", "noun.sg+3ms"), ("ܒܪܝ", "ܒܪܐ ܒܪ", "noun.sg+1s"), ("ܒܪܟ", "ܒܪܐ ܒܪ", "noun.sg+2ms"),
+    ("ܒܪܢ", "ܒܪܐ ܒܪ", "noun.sg+1p"), ("ܒܪܗܘܢ", "ܒܪܐ ܒܪ", "noun.sg+3mp"), ("ܒܢܝܐ", "ܒܪܐ ܒܪ", "noun.pl.emph"), ("ܒܢܝ", "ܒܪܐ ܒܪ", "noun.pl.constr"),
+    ("ܒܢܝܢ", "ܒܪܐ ܒܪ", "noun.pl.abs"), ("ܒܢܘܗܝ", "ܒܪܐ ܒܪ", "noun.pl+3ms"), ("ܒܢܝܗ", "ܒܪܐ ܒܪ", "noun.pl+3fs"), ("ܒܢܝܟ", "ܒܪܐ ܒܪ", "noun.pl+2ms"),
+    ("ܒܢܝܟܘܢ", "ܒܪܐ ܒܪ", "noun.pl+2mp"), ("ܒܢܝܗܘܢ", "ܒܪܐ ܒܪ", "noun.pl+3mp"), ("ܒܪܬ", "ܒܪܬܐ ܒܪܐ", "noun.f.constr"), ("ܒܪܬܗ", "ܒܪܬܐ ܒܪܐ", "noun.f+3s"),
+    ("ܒܪܬܝ", "ܒܪܬܐ ܒܪܐ", "noun.f+1s"), ("ܒܢܬ", "ܒܪܬܐ ܒܪܐ", "noun.f.pl.constr"), ("ܒܢܬܐ", "ܒܪܬܐ ܒܪܐ", "noun.f.pl.emph"),
+    ("ܐܒܘܗܝ", "ܐܒܐ ܐܒ", "noun.sg+3ms"), ("ܐܒܘܟ", "ܐܒܐ ܐܒ", "noun.sg+2ms"), ("ܐܒܘܢ", "ܐܒܐ ܐܒ", "noun.sg+1p"), ("ܐܒܘܟܘܢ", "ܐܒܐ ܐܒ", "noun.sg+2mp"),
+    ("ܐܒܘܗܘܢ", "ܐܒܐ ܐܒ", "noun.sg+3mp"), ("ܐܒܝ", "ܐܒܐ ܐܒ", "noun.sg+1s"), ("ܐܒܗܬܐ", "ܐܒܐ ܐܒ", "noun.pl.emph"), ("ܐܒܗܝ", "ܐܒܐ ܐܒ", "noun.pl+1s"),
+    ("ܐܒܗܝܢ", "ܐܒܐ ܐܒ", "noun.pl+1p"), ("ܐܒܗܝܟܘܢ", "ܐܒܐ ܐܒ", "noun.pl+2mp"), ("ܐܒܗܝܗܘܢ", "ܐܒܐ ܐܒ", "noun.pl+3mp"), ("ܐܚܘܗܝ", "ܐܚܐ", "noun.sg/pl+3ms"),
+    ("ܐܚܘܟ", "ܐܚܐ", "noun.sg+2ms"), ("ܐܚܘܢ", "ܐܚܐ", "noun.sg+1p"), ("ܐܚܘܟܘܢ", "ܐܚܐ", "noun.sg+2mp"), ("ܐܚܘܗܘܢ", "ܐܚܐ", "noun.sg+3mp"),
+    ("ܐܚܝ", "ܐܚܐ", "noun.sg/pl+1s"), ("ܐܚܝܟ", "ܐܚܐ", "noun.pl+2ms"), ("ܐܚܝܢ", "ܐܚܐ", "noun.pl+1p"), ("ܐܚܝܟܘܢ", "ܐܚܐ", "noun.pl+2mp"),
+    ("ܐܚܝܗܘܢ", "ܐܚܐ", "noun.pl+3mp"), ("ܢܫܐ", "ܐܢܬܬܐ ܢܫܐ", "noun.f.pl.emph"), ("ܢܫܝܗܘܢ", "ܐܢܬܬܐ ܢܫܐ", "noun.f.pl+3mp"),
+    ("ܢܫܝܟܘܢ", "ܐܢܬܬܐ ܢܫܐ", "noun.f.pl+2mp"), ("ܒܬܐ", "ܒܝܬܐ", "noun.pl.emph"), ("ܒܬܝ", "ܒܝܬܐ", "noun.pl.constr"), ("ܒܬܝܗܘܢ", "ܒܝܬܐ", "noun.pl+3mp"),
+    ("ܒܬܝܟܘܢ", "ܒܝܬܐ", "noun.pl+2mp"), ("ܫܡܗܐ", "ܫܡܐ", "noun.pl.emph"), ("ܫܡܗܝܗܘܢ", "ܫܡܐ", "noun.pl+3mp"), ("ܡܪܝܐ", "ܡܪܝܐ ܡܪܐ", "noun.emph"),
+    ("ܡܪܢ", "ܡܪܐ ܡܪܝܐ", "noun.sg+1p"), ("ܡܪܝ", "ܡܪܐ ܡܪܝܐ", "noun.sg+1s"), ("ܡܪܗ", "ܡܪܐ ܡܪܝܐ", "noun.sg+3s"), ("ܡܪܟ", "ܡܪܐ ܡܪܝܐ", "noun.sg+2ms"),
+    ("ܡܪܗܘܢ", "ܡܪܐ ܡܪܝܐ", "noun.sg+3mp"), ("ܡܪܟܘܢ", "ܡܪܐ ܡܪܝܐ", "noun.sg+2mp"), ("ܐܢܫ", "ܐܢܫܐ ܐܢܫ", "noun.abs"), ("ܢܫ", "ܐܢܫܐ ܐܢܫ", "noun.abs"),
+    ("ܒܪܢܫܐ", "ܒܪܢܫܐ ܐܢܫܐ ܐܢܫ", "noun.comp"), ("ܒܢܝܢܫܐ", "ܒܪܢܫܐ ܐܢܫܐ ܐܢܫ", "noun.comp.pl"), ("ܟܠܡܢ", "ܟܠܡܢ ܟܠ", "pron.comp:whoever"),
+    ("ܟܠܡܐ", "ܟܠܡܐ ܟܠ", "pron.comp:whatever"), ("ܟܠܡܕܡ", "ܟܠܡܕܡ ܟܠ", "pron.comp:everything"), ("ܟܠܢܫ", "ܟܠܢܫ ܟܠ", "pron.comp:everyone"),
+    ("ܟܠ", "ܟܠ", "quant"), ("ܟܠܙܒܢ", "ܙܒܢܐ ܙܒܢ", "quant+noun:always"), ("ܟܠܝܘܡ", "ܝܘܡܐ ܝܘܡ", "quant+noun:daily"),
+    ("ܡܛܠܗܢܐ", "ܡܛܠ ܗܢܐ", "conj.comp:therefore"), ("ܒܠܚܘܕ", "ܒܠܚܘܕ ܠܚܘܕ", "adv:alone"), ("ܒܠܚܘܕܘܗܝ", "ܒܠܚܘܕ ܠܚܘܕ", "adv+3ms:alone"),
+    ("ܒܠܚܘܕܝܗܘܢ", "ܒܠܚܘܕ ܠܚܘܕ", "adv+3mp:alone"), ("ܒܠܥܕ", "ܒܠܥܕ", "prep"), ("ܒܠܥܕܘܗܝ", "ܒܠܥܕ", "prep+3ms"),
+    ("ܪܫܝܬ", "ܪܫܝܬܐ ܪܝܫܝܬܐ ܪܫܐ", "noun.f.constr"), ("ܡܢܘܢ", "ܡܢܬܐ ܡܢܬ", "noun.f.pl.abs"), ("ܕܡܘܢ", "ܕܡܘܬܐ ܕܡܘ", "noun.f.pl.abs"),
+    ("ܝܘܡܬܐ", "ܝܘܡܐ", "noun.pl.emph"), ("ܥܡܡܐ", "ܥܡܡܐ ܥܡܐ", "noun.pl.emph"), ("ܡܠܐ", "ܡܠܬܐ ܡܠܐ", "noun.f.pl/verb"), ("ܐܝܕܗ", "ܐܝܕܐ", "noun.f.sg+3s"),
+    ("ܐܝܕܟ", "ܐܝܕܐ", "noun.f.sg+2ms"), ("ܐܝܕܝ", "ܐܝܕܐ", "noun.f.sg+1s"), ("ܐܝܕܝܗܘܢ", "ܐܝܕܐ", "noun.f.pl+3mp"), ("ܐܝܕܝܟܘܢ", "ܐܝܕܐ", "noun.f.pl+2mp"),
+    ("ܐܝܕܘܗܝ", "ܐܝܕܐ", "noun.f.pl+3ms"), ("ܐܝܕܝܐ", "ܐܝܕܐ", "noun.f.pl.emph"), ("ܐܡܗ", "ܐܡܐ", "noun.f.sg+3s"), ("ܐܡܟ", "ܐܡܐ", "noun.f.sg+2ms"),
+    ("ܐܡܝ", "ܐܡܐ", "noun.f.sg+1s"), ("ܐܦܘܗܝ", "ܐܦܝܐ", "noun.f.pl+3ms"), ("ܐܦܝܗܘܢ", "ܐܦܝܐ", "noun.f.pl+3mp"), ("ܐܦܝܟ", "ܐܦܝܐ", "noun.f.pl+2ms"),
+    ("ܫܢܝܢ", "ܫܢܬܐ", "noun.f.pl.abs"), ("ܐܝܠܝܢ", "ܐܝܠܝܢ ܐܝܢܐ", "pron.rel.pl"), ("ܗܝܕܝܢ", "ܗܝܕܝܢ", "adv"), ("ܡܟܝܠ", "ܡܟܝܠ", "adv"),
+    ("ܥܕܟܝܠ", "ܥܕܟܝܠ", "adv"), ("ܟܕܘ", "ܟܕܘ", "adv"), ("ܠܥܠ", "ܠܥܠ", "adv"), ("ܠܥܠܡ", "ܠܥܠܡ ܥܠܡܐ", "adv"), ("ܠܝܬ", "ܠܝܬ", "neg.exist"),
+    ("ܩܕܝܡ", "ܩܕܝܡ ܩܕܡ", "adv"), ("ܐܟܚܕܐ", "ܐܟܚܕܐ", "adv"), ("ܡܚܕܐ", "ܡܚܕܐ", "adv"), ("ܬܪܥܣܪ", "ܬܪܥܣܪ", "num"), ("ܬܪܬܥܣܪܐ", "ܬܪܬܥܣܪܐ ܬܪܥܣܪ", "num.f"),
+    ("ܬܪܥܣܪܬܗ", "ܬܪܥܣܪ", "num+3ms"), ("ܐܪܒܥܣܪܐ", "ܐܪܒܥܣܪܐ", "num"), ("ܪܒܟܗܢܐ", "ܪܒܟܗܢܐ", "noun.comp"), ("ܪܒܟܘܡܪܐ", "ܪܒܟܘܡܪܐ", "noun.comp"),
+    ("ܐܟܠܩܪܨܐ", "ܐܟܠܩܪܨܐ", "noun.comp"), ("ܒܥܠܕܒܒܐ", "ܒܥܠܕܒܒܐ", "noun.comp"), ("ܒܥܠܕܒܒܘܬܐ", "ܒܥܠܕܒܒܐ", "noun.f.abstr"),
+    ("ܒܝܬ", "ܒܝܬ ܒܝܬܐ", "noun.constr.sg"), ("ܢܬܠ", "ܝܗܒ", "verb.peal.impf.3ms"), ("ܬܬܠ", "ܝܗܒ", "verb.peal.impf.2ms/3fs"),
+    ("ܐܬܠ", "ܝܗܒ", "verb.peal.impf.1s"), ("ܢܬܠܘܢ", "ܝܗܒ", "verb.peal.impf.3mp"), ("ܬܬܠܘܢ", "ܝܗܒ", "verb.peal.impf.2mp"),
+    ("ܡܬܠ", "ܝܗܒ", "verb.peal.inf"), ("ܗܒ", "ܝܗܒ", "verb.peal.imp.ms"), ("ܗܒܘ", "ܝܗܒ", "verb.peal.imp.mp"), ("ܗܒܝ", "ܝܗܒ", "verb.peal.imp.fs"),
+    ("ܐܬܝܗܒ", "ܝܗܒ", "verb.ethpe.perf.3ms"), ("ܐܬܝܗܒܬ", "ܝܗܒ", "verb.ethpe.perf.3fs/1s"), ("ܢܬܝܗܒ", "ܝܗܒ", "verb.ethpe.impf.3ms"),
+    ("ܡܬܝܗܒ", "ܝܗܒ", "verb.ethpe.part"), ("ܗܘܐ", "ܗܘܐ", "verb.peal.perf.3ms"), ("ܗܘܬ", "ܗܘܐ", "verb.peal.perf.3fs"),
+    ("ܗܘܘ", "ܗܘܐ", "verb.peal.perf.3mp"), ("ܗܘܝܬ", "ܗܘܐ", "verb.peal.perf.1s/2ms"), ("ܗܘܝܢ", "ܗܘܐ", "verb.peal.perf.1p"),
+    ("ܗܘܝܬܘܢ", "ܗܘܐ", "verb.peal.perf.2mp"), ("ܢܗܘܐ", "ܗܘܐ", "verb.peal.impf.3ms"), ("ܬܗܘܐ", "ܗܘܐ", "verb.peal.impf.2ms/3fs"),
+    ("ܐܗܘܐ", "ܗܘܐ", "verb.peal.impf.1s"), ("ܢܗܘܘܢ", "ܗܘܐ", "verb.peal.impf.3mp"), ("ܬܗܘܘܢ", "ܗܘܐ", "verb.peal.impf.2mp"),
+    ("ܗܘܝ", "ܗܘܐ", "verb.peal.imp"), ("ܢܐܙܠ", "ܐܙܠ", "verb.peal.impf.3ms"), ("ܬܐܙܠ", "ܐܙܠ", "verb.peal.impf.2ms/3fs"),
+    ("ܐܙܠ", "ܐܙܠ", "verb.peal.perf/impf"), ("ܢܐܙܠܘܢ", "ܐܙܠ", "verb.peal.impf.3mp"), ("ܬܐܙܠܘܢ", "ܐܙܠ", "verb.peal.impf.2mp"),
+    ("ܙܠ", "ܐܙܠ", "verb.peal.imp.ms"), ("ܙܠܘ", "ܐܙܠ", "verb.peal.imp.mp"), ("ܙܠܝ", "ܐܙܠ", "verb.peal.imp.fs"), ("ܢܐܬܐ", "ܐܬܐ", "verb.peal.impf.3ms"),
+    ("ܬܐܬܐ", "ܐܬܐ", "verb.peal.impf.2ms/3fs"), ("ܐܬܐ", "ܐܬܐ", "verb.peal.perf.3ms"), ("ܐܬܬ", "ܐܬܐ", "verb.peal.perf.3fs"),
+    ("ܐܬܘ", "ܐܬܐ", "verb.peal.perf.3mp"), ("ܐܬܝܬ", "ܐܬܐ", "verb.peal.perf.1s/2ms"), ("ܐܬܝܢ", "ܐܬܐ", "verb.peal.part.mp"),
+    ("ܐܬܝܐ", "ܐܬܐ", "verb.peal.part.fs"), ("ܬܐ", "ܐܬܐ", "verb.peal.imp.ms"), ("ܬܘ", "ܐܬܐ", "verb.peal.imp.mp"),
+    ("ܐܝܬܝ", "ܐܬܐ", "verb.aphel.perf.3ms"), ("ܐܝܬܝܘ", "ܐܬܐ", "verb.aphel.perf.3mp"), ("ܚܙܐ", "ܚܙܐ", "verb.peal.perf.3ms"),
+    ("ܚܙܘ", "ܚܙܐ", "verb.peal.perf.3mp"), ("ܚܙܬ", "ܚܙܐ", "verb.peal.perf.3fs"), ("ܚܙܝܬ", "ܚܙܐ", "verb.peal.perf.1s/2ms"),
+    ("ܚܙܝܬܘܢ", "ܚܙܐ", "verb.peal.perf.2mp"), ("ܚܙܝܢ", "ܚܙܐ", "verb.peal.part.mp"), ("ܚܙܝܗܝ", "ܚܙܐ", "verb.peal.perf.3ms+3ms"),
+    ("ܚܙܝܘܗܝ", "ܚܙܐ", "verb.peal.perf.3mp+3ms"), ("ܢܚܙܐ", "ܚܙܐ", "verb.peal.impf.3ms"), ("ܬܚܙܐ", "ܚܙܐ", "verb.peal.impf.2ms/3fs"),
+    ("ܐܚܙܐ", "ܚܙܐ", "verb.peal.impf.1s"), ("ܢܚܙܘܢ", "ܚܙܐ", "verb.peal.impf.3mp"), ("ܬܚܙܘܢ", "ܚܙܐ", "verb.peal.impf.2mp"),
+    ("ܬܚܙܘܢܢܝ", "ܚܙܐ", "verb.peal.impf.2mp+1s"), ("ܚܙܝ", "ܚܙܐ", "verb.peal.imp.ms"), ("ܐܬܚܙܝ", "ܚܙܐ", "verb.ethpe.perf.3ms"),
+    ("ܐܬܚܙܝܬ", "ܚܙܐ", "verb.ethpe.perf.3fs/1s"), ("ܐܬܚܙܝܘ", "ܚܙܐ", "verb.ethpe.perf.3mp"), ("ܡܬܚܙܐ", "ܚܙܐ", "verb.ethpe.part.ms"),
+    ("ܡܬܚܙܝܐ", "ܚܙܐ", "verb.ethpe.part.fs"), ("ܡܬܚܙܝܢ", "ܚܙܐ", "verb.ethpe.part.mp"), ("ܢܬܚܙܐ", "ܚܙܐ", "verb.ethpe.impf.3ms"),
+    ("ܬܬܚܙܐ", "ܚܙܐ", "verb.ethpe.impf.2ms/3fs"), ("ܢܣܩ", "ܣܠܩ", "verb.peal.impf.3ms"), ("ܬܣܩ", "ܣܠܩ", "verb.peal.impf.2ms/3fs"),
+    ("ܐܣܩ", "ܣܠܩ", "verb.aphel.perf/impf"), ("ܢܣܩܘܢ", "ܣܠܩ", "verb.peal.impf.3mp"), ("ܡܣܩ", "ܣܠܩ", "verb.peal.inf"),
+    ("ܢܕܥ", "ܝܕܥ", "verb.peal.impf.3ms"), ("ܬܕܥ", "ܝܕܥ", "verb.peal.impf.2ms/3fs"), ("ܐܕܥ", "ܝܕܥ", "verb.peal.impf.1s"),
+    ("ܢܕܥܘܢ", "ܝܕܥ", "verb.peal.impf.3mp"), ("ܬܕܥܘܢ", "ܝܕܥ", "verb.peal.impf.2mp"), ("ܡܕܥ", "ܝܕܥ", "verb.peal.inf"),
+    ("ܕܥ", "ܝܕܥ", "verb.peal.imp.ms"), ("ܕܥܘ", "ܝܕܥ", "verb.peal.imp.mp"), ("ܐܘܕܥ", "ܝܕܥ", "verb.aphel.perf.3ms"),
+    ("ܐܬܝܕܥ", "ܝܕܥ", "verb.ethpe.perf.3ms"), ("ܐܬܝܕܥܬ", "ܝܕܥ", "verb.ethpe.perf.3fs"), ("ܬܬܝܕܥ", "ܝܕܥ", "verb.ethpe.impf.3fs/2ms"),
+    ("ܢܬܝܕܥ", "ܝܕܥ", "verb.ethpe.impf.3ms"), ("ܝܕܝܥ", "ܝܕܥ", "verb.peal.pass.part"), ("ܝܕܝܥܝܢ", "ܝܕܥ", "verb.peal.pass.part.mp"),
+    ("ܐܘܠܕ", "ܝܠܕ", "verb.aphel.perf.3ms"), ("ܐܘܠܕܬ", "ܝܠܕ", "verb.aphel.perf.3fs/1s"), ("ܢܘܠܕ", "ܝܠܕ", "verb.aphel.impf.3ms"),
+    ("ܐܬܝܠܕ", "ܝܠܕ", "verb.ethpe.perf.3ms"), ("ܐܬܝܠܕܬ", "ܝܠܕ", "verb.ethpe.perf.3fs/1s"), ("ܐܬܝܠܕܘ", "ܝܠܕ", "verb.ethpe.perf.3mp"),
+    ("ܡܬܝܠܕ", "ܝܠܕ", "verb.ethpe.part"), ("ܢܬܝܠܕ", "ܝܠܕ", "verb.ethpe.impf.3ms"), ("ܝܠܝܕ", "ܝܠܕ", "verb.peal.pass.part"),
+    ("ܡܝܨܠܐ", "ܨܠܐ", "verb.pael.part"), ("ܡܝܨܠܝܢ", "ܨܠܐ", "verb.pael.part.mp"), ("ܡܝܨܠܝܘ", "ܨܠܐ", "verb.pael.inf"), ("ܡܨܠܐ", "ܨܠܐ", "verb.pael.part"),
+    ("ܡܨܠܝܢ", "ܨܠܐ", "verb.pael.part.mp"), ("ܨܠܘ", "ܨܠܐ", "verb.pael.imp.mp"), ("ܢܐܡܪ", "ܐܡܪ", "verb.peal.impf.3ms"),
+    ("ܬܐܡܪ", "ܐܡܪ", "verb.peal.impf.2ms/3fs"), ("ܐܡܪ", "ܐܡܪ", "verb.peal.perf.3ms"), ("ܐܡܪܬ", "ܐܡܪ", "verb.peal.perf.1s/2ms/3fs"),
+    ("ܐܡܪܘ", "ܐܡܪ", "verb.peal.perf.3mp"), ("ܐܡܪܝܢ", "ܐܡܪ", "verb.peal.part.mp"), ("ܐܡܪܐ", "ܐܡܪ", "verb.peal.part.fs"),
+    ("ܢܐܡܪܘܢ", "ܐܡܪ", "verb.peal.impf.3mp"), ("ܬܐܡܪܘܢ", "ܐܡܪ", "verb.peal.impf.2mp"), ("ܠܡܐܡܪ", "ܐܡܪ", "prep+verb.peal.inf"),
+    ("ܡܐܡܪ", "ܐܡܪ", "verb.peal.inf"), ("ܢܣܒ", "ܢܣܒ", "verb.peal.perf/impf"), ("ܣܒ", "ܢܣܒ", "verb.peal.imp.ms"), ("ܣܒܘ", "ܢܣܒ", "verb.peal.imp.mp"),
+    ("ܐܦܩ", "ܢܦܩ", "verb.aphel.perf.3ms"), ("ܢܦܩ", "ܢܦܩ", "verb.peal.perf.3ms"), ("ܢܦܘܩ", "ܢܦܩ", "verb.peal.impf.3ms"),
+    ("ܦܘܩ", "ܢܦܩ", "verb.peal.imp.ms"), ("ܐܚܬ", "ܢܚܬ", "verb.aphel.perf.3ms"), ("ܢܚܬ", "ܢܚܬ", "verb.peal.perf.3ms"),
+    ("ܢܚܘܬ", "ܢܚܬ", "verb.peal.impf.3ms"), ("ܢܦܠ", "ܢܦܠ", "verb.peal.perf.3ms"), ("ܢܦܘܠ", "ܢܦܠ", "verb.peal.impf.3ms"),
+    ("ܐܫܟܚ", "ܫܟܚ", "verb.aphel.perf.3ms"), ("ܢܫܟܚ", "ܫܟܚ", "verb.aphel.impf.3ms"), ("ܬܫܟܚ", "ܫܟܚ", "verb.aphel.impf.2ms/3fs"),
+    ("ܡܫܟܚ", "ܫܟܚ", "verb.aphel.part"), ("ܡܫܟܚܝܢ", "ܫܟܚ", "verb.aphel.part.mp"), ("ܐܫܟܚܘ", "ܫܟܚ", "verb.aphel.perf.3mp"),
+    ("ܡܙܕܕܩ", "ܙܕܩ", "verb.ethpa.part"), ("ܢܙܕܕܩ", "ܙܕܩ", "verb.ethpa.impf.3ms"), ("ܐܙܕܕܩ", "ܙܕܩ", "verb.ethpa.perf.3ms"),
+    ("ܐܚܝܬܟܝ", "ܚܝܐ", "verb.aphel.perf.3fs+2fs"), ("ܢܐܒܕ", "ܐܒܕ", "verb.peal.impf.3ms"), ("ܬܐܨܦܘܢ", "ܝܨܦ", "verb.peal.impf.2mp"),
+    ("ܢܐܨܦ", "ܝܨܦ", "verb.peal.impf.3ms"), ("ܢܫܬܒܩ", "ܫܒܩ", "verb.ethpe.impf.3ms"), ("ܐܫܬܒܩ", "ܫܒܩ", "verb.ethpe.perf.3ms"),
+    ("ܫܒܘܩ", "ܫܒܩ", "verb.peal.imp.ms"), ("ܫܒܘܩܘ", "ܫܒܩ", "verb.peal.imp.mp"), ("ܡܣܝܒܪ", "ܣܝܒܪ", "verb.part"), ("ܡܣܝܒܪܝܢ", "ܣܝܒܪ", "verb.part.mp"),
+    ("ܣܝܒܪ", "ܣܝܒܪ", "verb.perf.3ms"), ("ܩܡ", "ܩܘܡ", "verb.peal.perf.3ms"), ("ܩܡܘ", "ܩܘܡ", "verb.peal.perf.3mp"),
+    ("ܩܡܬ", "ܩܘܡ", "verb.peal.perf.3fs"), ("ܩܐܡ", "ܩܘܡ", "verb.peal.part.ms"), ("ܩܝܡ", "ܩܘܡ", "verb.peal.part.ms"),
+    ("ܩܝܡܝܢ", "ܩܘܡ", "verb.peal.part.mp"), ("ܩܝܡܐ", "ܩܘܡ", "verb.peal.part.fs"), ("ܢܩܘܡ", "ܩܘܡ", "verb.peal.impf.3ms"),
+    ("ܬܩܘܡ", "ܩܘܡ", "verb.peal.impf.2ms/3fs"), ("ܬܩܘܡܘܢ", "ܩܘܡ", "verb.peal.impf.2mp"), ("ܢܩܘܡܘܢ", "ܩܘܡ", "verb.peal.impf.3mp"),
+    ("ܩܘܡ", "ܩܘܡ", "verb.peal.imp.ms"), ("ܩܘܡܘ", "ܩܘܡ", "verb.peal.imp.mp"), ("ܐܩܝܡ", "ܩܘܡ", "verb.aphel.perf.3ms"),
+    ("ܐܩܝܡܗ", "ܩܘܡ", "verb.aphel.perf.3ms+3ms"), ("ܣܡ", "ܣܝܡ", "verb.peal.perf.3ms"), ("ܣܡܘ", "ܣܝܡ", "verb.peal.perf.3mp"),
+    ("ܣܡܬ", "ܣܝܡ", "verb.peal.perf.3fs"), ("ܢܣܝܡ", "ܣܝܡ", "verb.peal.impf.3ms"), ("ܬܣܝܡ", "ܣܝܡ", "verb.peal.impf.2ms/3fs"),
+    ("ܣܝܡ", "ܣܝܡ", "verb.peal.pass.part"), ("ܢܩܘܘܢ", "ܩܘܐ", "verb.pael.impf.3mp"), ("ܨܠܘܒܝܗܝ", "ܨܠܒ", "verb.peal.imp.ms+3ms"),
+    ("ܗܪܛܘ", "ܪܗܛ", "verb.peal.perf.3mp"), ("ܡܫܬܥܒܕܐ", "ܫܥܒܕ", "verb.eshtaph.part.fs"), ("ܐܫܬܥܒܕܘ", "ܫܥܒܕ", "verb.eshtaph.perf.3mp"),
+    ("ܡܗܝܡܢܬܐ", "ܗܝܡܢ", "verb.pass.part.fs"), ("ܠܘܩܒܠܗܘܢ", "ܠܘܩܒܠ", "prep+3mp"), ("ܠܘܩܒܠܗ", "ܠܘܩܒܠ", "prep+3s"), ("ܠܘܩܒܠܟܘܢ", "ܠܘܩܒܠ", "prep+2mp"),
+    ("ܒܥܐ", "ܒܥܐ", "verb.peal.perf.3ms"), ("ܒܥܝܢ", "ܒܥܐ", "verb.peal.part.mp"), ("ܒܥܘ", "ܒܥܐ", "verb.peal.perf.3mp"),
+    ("ܢܒܥܐ", "ܒܥܐ", "verb.peal.impf.3ms"), ("ܐܢܐ", "ܐܢܐ", "pron.1s"), ("ܐܢܬ", "ܐܢܬ", "pron.2ms"), ("ܐܢܬܝ", "ܐܢܬܝ ܐܢܬ", "pron.2fs"),
+    ("ܗܘ", "ܗܘ", "pron.3ms"), ("ܗܝ", "ܗܝ", "pron.3fs"), ("ܚܢܢ", "ܚܢܢ", "pron.1p"), ("ܐܢܬܘܢ", "ܐܢܬܘܢ ܐܢܬ", "pron.2mp"),
+    ("ܐܢܬܝܢ", "ܐܢܬܝܢ ܐܢܬ", "pron.2fp"), ("ܗܢܘܢ", "ܗܢܘܢ", "pron.3mp"), ("ܗܢܝܢ", "ܗܢܝܢ", "pron.3fp"), ("ܐܢܘܢ", "ܐܢܘܢ ܗܢܘܢ", "pron.3mp.encl"),
+    ("ܐܢܝܢ", "ܐܢܝܢ ܗܢܝܢ", "pron.3fp.encl"), ("ܗܢܐ", "ܗܢܐ", "dem.ms"), ("ܗܕܐ", "ܗܕܐ", "dem.fs"), ("ܗܠܝܢ", "ܗܠܝܢ", "dem.pl"),
+    ("ܗܢܘ", "ܗܢܘ ܗܢܐ", "dem.ms+cop"), ("ܗܘܝܘ", "ܗܘ", "pron.3ms+cop"), ("ܗܝܝ", "ܗܝ", "pron.3fs+cop"), ("ܕܝܢ", "ܕܝܢ", "conj"), ("ܓܝܪ", "ܓܝܪ", "conj"),
+    ("ܐܠܐ", "ܐܠܐ", "conj"), ("ܐܢ", "ܐܢ", "conj"), ("ܐܦ", "ܐܦ", "conj"), ("ܐܦܢ", "ܐܦܢ ܐܦ", "conj"), ("ܐܦܠܐ", "ܐܦܠܐ ܠܐ", "conj.neg"),
+    ("ܠܐ", "ܠܐ", "neg"), ("ܟܕ", "ܟܕ", "conj"), ("ܡܢ", "ܡܢ", "prep"), ("ܥܠ", "ܥܠ", "prep"), ("ܥܡ", "ܥܡ", "prep"), ("ܐܝܟ", "ܐܝܟ", "prep"),
+    ("ܡܛܠ", "ܡܛܠ", "prep"), ("ܥܕܡܐ", "ܥܕܡܐ", "prep"), ("ܒܬܪ", "ܒܬܪ", "prep"), ("ܠܘܩܒܠ", "ܠܘܩܒܠ", "prep"), ("ܠܘܩܒܠܝ", "ܠܘܩܒܠ", "prep+1s"),
+    ("ܡܢܘ", "ܡܢܘ ܡܢ", "interrog:who"), ("ܡܢܐ", "ܡܢܐ", "interrog:what"), ("ܗܟܢܐ", "ܗܟܢܐ", "adv"), ("ܗܟܝܠ", "ܗܟܝܠ", "conj"), ("ܗܫܐ", "ܗܫܐ", "adv"),
+    ("ܬܘܒ", "ܬܘܒ", "adv"), ("ܬܡܢ", "ܬܡܢ", "adv"), ("ܗܪܟܐ", "ܗܪܟܐ", "adv"), ("ܝܫܘܥ", "ܝܫܘܥ", "proper"), ("ܕܘܝܕ", "ܕܘܝܕ", "proper"),
+    ("ܕܘܘܝܕ", "ܕܘܝܕ", "proper"), ("ܐܒܪܗܡ", "ܐܒܪܗܡ", "proper"), ("ܦܘܠܘܣ", "ܦܘܠܘܣ", "proper"), ("ܦܛܪܘܣ", "ܦܛܪܘܣ", "proper"),
+    ("ܝܘܚܢܢ", "ܝܘܚܢܢ", "proper"), ("ܝܥܩܘܒ", "ܝܥܩܘܒ", "proper"), ("ܗܪܘܕܣ", "ܗܪܘܕܣ", "proper"), ("ܒܪܢܒܐ", "ܒܪܢܒܐ", "proper"),
+    ("ܣܟܪܝܘܛܐ", "ܣܟܪܝܘܛܐ", "proper"), ("ܐܝܣܪܝܠ", "ܐܝܣܪܐܝܠ ܐܝܣܪܝܠ", "proper"), ("ܐܝܣܪܐܝܠ", "ܐܝܣܪܐܝܠ ܐܝܣܪܝܠ", "proper"),
+    ("ܝܣܪܝܠ", "ܐܝܣܪܐܝܠ ܐܝܣܪܝܠ", "proper"), ("ܐܘܪܫܠܡ", "ܐܘܪܫܠܡ", "proper"), ("ܡܘܫܐ", "ܡܘܫܐ", "proper"), ("ܡܪܝܡ", "ܡܪܝܡ", "proper"),
+    ("ܦܝܠܛܘܣ", "ܦܝܠܛܘܣ", "proper"), ("ܓܠܝܠܐ", "ܓܠܝܠܐ", "proper"), ("ܢܨܪܬ", "ܢܨܪܬ", "proper"), ("ܙܟܪܝܐ", "ܙܟܪܝܐ", "proper"),
+    ("ܐܠܝܫܒܥ", "ܐܠܝܫܒܥ", "proper"), ("ܠܥܙܪ", "ܠܥܙܪ", "proper"), ("ܢܝܩܕܡܘܣ", "ܢܝܩܕܡܘܣ", "proper"), ("ܐܦܣܘܣ", "ܐܦܣܘܣ", "proper"),
+    ("ܐܢܛܝܘܟܝ", "ܐܢܛܝܘܟܝ", "proper"), ("ܟܦܪܢܚܘܡ", "ܟܦܪܢܚܘܡ", "proper"), ("ܝܘܪܕܢܢ", "ܝܘܪܕܢܢ", "proper"), ("ܐܓܪܦܘܣ", "ܐܓܪܦܘܣ", "proper")
+]
+
+/// Whose it is, at a noun's end: the ending, what it is, what may stand in its place in the lexicon (- for nothing).
+pub const POSSESSIVE: [(str, str, str); 36] = [
+    ("ܝܗܘܢ", "pl+3mp", "ܐ ܝܐ ܬܐ -"), ("ܝܗܝܢ", "pl+3fp", "ܐ ܝܐ ܬܐ -"), ("ܝܟܘܢ", "pl+2mp", "ܐ ܝܐ ܬܐ -"), ("ܝܟܝܢ", "pl+2fp", "ܐ ܝܐ ܬܐ -"),
+    ("ܘܗܝ", "pl+3ms", "ܐ ܝܐ ܬܐ -"), ("ܝܟܝ", "pl+2fs", "ܐ ܝܐ -"), ("ܝܟ", "pl+2ms", "ܐ ܝܐ -"), ("ܝܗ", "pl+3fs", "ܐ ܝܐ ܬܐ -"),
+    ("ܝܢ", "pl.abs/pl+1p", "ܐ ܝܐ ܬܐ -"), ("ܘܬܗܘܢ", "f.abstr+3mp", "ܘܬܐ"), ("ܘܬܗܝܢ", "f.abstr+3fp", "ܘܬܐ"), ("ܘܬܟܘܢ", "f.abstr+2mp", "ܘܬܐ"),
+    ("ܘܬܟܝܢ", "f.abstr+2fp", "ܘܬܐ"), ("ܘܬܗ", "f.abstr+3s", "ܘܬܐ"), ("ܘܬܟ", "f.abstr+2ms", "ܘܬܐ"), ("ܘܬܟܝ", "f.abstr+2fs", "ܘܬܐ"),
+    ("ܘܬܝ", "f.abstr+1s", "ܘܬܐ"), ("ܘܬܢ", "f.abstr+1p", "ܘܬܐ"), ("ܬܗܘܢ", "f+3mp", "ܬܐ ܐ"), ("ܬܗܝܢ", "f+3fp", "ܬܐ ܐ"), ("ܬܟܘܢ", "f+2mp", "ܬܐ ܐ"),
+    ("ܬܟܝܢ", "f+2fp", "ܬܐ ܐ"), ("ܬܗ", "f+3s", "ܬܐ ܐ"), ("ܬܟ", "f+2ms", "ܬܐ ܐ"), ("ܬܟܝ", "f+2fs", "ܬܐ ܐ"), ("ܬܝ", "f+1s", "ܬܐ ܐ"),
+    ("ܬܢ", "f+1p", "ܬܐ ܐ"), ("ܗܘܢ", "sg+3mp", "ܐ ܬܐ -"), ("ܗܝܢ", "sg+3fp", "ܐ ܬܐ -"), ("ܟܘܢ", "sg+2mp", "ܐ ܬܐ -"), ("ܟܝܢ", "sg+2fp", "ܐ ܬܐ -"),
+    ("ܟܝ", "sg+2fs", "ܐ -"), ("ܗ", "sg+3s", "ܐ ܬܐ -"), ("ܟ", "sg+2ms", "ܐ ܬܐ -"), ("ܝ", "sg+1s/pl.constr", "ܐ ܝܐ ܬܐ -"), ("ܢ", "sg+1p", "ܐ ܬܐ -")
+]
+
+/// A noun's state, number and gender, in the same form.
+pub const NOUN_ENDINGS: [(str, str, str); 11] = [
+    ("ܐܝܬ", "adv", "ܐ ܝܐ ܐܝܬ"), ("ܘܬܐ", "noun.f.abstr", "ܘܬܐ ܐ ܝܐ"), ("ܝܬܐ", "noun/adj.f.emph", "ܝܐ ܝܬܐ ܐ"), ("ܬܐ", "noun/adj.f.emph", "ܬܐ ܐ -"),
+    ("ܬ", "noun.f.constr", "ܬܐ ܐ"), ("ܝܐ", "noun/adj.emph", "ܝܐ ܐ -"), ("ܢܐ", "noun/adj.emph", "ܢܐ ܐ -"), ("ܐ", "noun.emph", "ܐ - ܬܐ"),
+    ("ܝ", "noun.pl.constr", "ܐ ܝܐ -"), ("ܝܢ", "noun/adj.pl.abs", "ܐ ܝܐ ܬܐ -"), ("ܢ", "noun.f.pl.abs", "ܬܐ ܐ")
+]
+
+/// What a verb's form begins with: the letters, the form, the root's first letter they hide.
+pub const VERB_BEGINS: [(str, str, str); 41] = [
+    ("ܡܬܬ", "ettaph.part", ""), ("ܢܬܬ", "ettaph.impf", ""), ("ܬܬܬ", "ettaph.impf", ""), ("ܐܬܬ", "ettaph.perf", ""), ("ܡܬ", "ethpe/ethpa.part", ""),
+    ("ܢܬ", "ethpe/ethpa.impf", ""), ("ܬܬ", "ethpe/ethpa.impf", ""), ("ܐܬ", "ethpe/ethpa.perf", ""), ("ܡܫܬ", "ethpe/ethpa.part", "ܫ"),
+    ("ܢܫܬ", "ethpe/ethpa.impf", "ܫ"), ("ܬܫܬ", "ethpe/ethpa.impf", "ܫ"), ("ܐܫܬ", "ethpe/ethpa.perf", "ܫ"), ("ܡܣܬ", "ethpe/ethpa.part", "ܣ"),
+    ("ܢܣܬ", "ethpe/ethpa.impf", "ܣ"), ("ܬܣܬ", "ethpe/ethpa.impf", "ܣ"), ("ܐܣܬ", "ethpe/ethpa.perf", "ܣ"), ("ܡܙܕ", "ethpe/ethpa.part", "ܙ"),
+    ("ܢܙܕ", "ethpe/ethpa.impf", "ܙ"), ("ܬܙܕ", "ethpe/ethpa.impf", "ܙ"), ("ܐܙܕ", "ethpe/ethpa.perf", "ܙ"), ("ܡܨܛ", "ethpe/ethpa.part", "ܨ"),
+    ("ܢܨܛ", "ethpe/ethpa.impf", "ܨ"), ("ܬܨܛ", "ethpe/ethpa.impf", "ܨ"), ("ܐܨܛ", "ethpe/ethpa.perf", "ܨ"), ("ܡܫ", "shaph.part", ""),
+    ("ܢܫ", "shaph.impf", ""), ("ܬܫ", "shaph.impf", ""), ("ܐܫ", "shaph.perf", ""), ("ܡܘ", "aphel.part", "ܝ"), ("ܢܘ", "aphel.impf", "ܝ"),
+    ("ܬܘ", "aphel.impf", "ܝ"), ("ܐܘ", "aphel.perf", "ܝ"), ("ܡܘ", "aphel.part", "ܐ"), ("ܢܘ", "aphel.impf", "ܐ"), ("ܬܘ", "aphel.impf", "ܐ"),
+    ("ܐܘ", "aphel.perf", "ܐ"), ("ܡ", "part/inf", ""), ("ܢ", "impf.3m/1p", ""), ("ܬ", "impf.2/3f", ""), ("ܐ", "aphel.perf/impf.1s", ""),
+    ("", "perf/part", "")
+]
+
+/// What it ends with: who does it, and to whom.
+pub const VERB_ENDS: [(str, str); 52] = [
+    ("ܘܢܝܗܝ", "impf.3mp+3ms"), ("ܘܢܗܘܢ", "impf.3mp+3mp"), ("ܘܢܟܘܢ", "impf.3mp+2mp"), ("ܝܢܝܗܝ", "part.mp+3ms"), ("ܬܘܢܢܝ", "2mp+1s"),
+    ("ܬܘܢܗ", "2mp+3s"), ("ܘܢܢܝ", "impf.3mp+1s"), ("ܘܢܗ", "impf.3mp+3s"), ("ܘܢܟ", "impf.3mp+2ms"), ("ܝܘܗܝ", "3mp+3ms"), ("ܝܬܘܢ", "perf.2mp"),
+    ("ܝܬܗ", "perf+3s"), ("ܝܬܟ", "perf+2ms"), ("ܬܘܢ", "2mp"), ("ܬܝܢ", "2fp"), ("ܘܗܝ", "3mp+3ms"), ("ܝܗܝ", "+3ms"), ("ܘܢܝ", "3mp+1s"),
+    ("ܘܢܢ", "3mp+1p"), ("ܘܟܘܢ", "3mp+2mp"), ("ܘܗܘܢ", "3mp+3mp"), ("ܘܗ", "3mp+3s"), ("ܘܟ", "3mp+2ms"), ("ܬܢܝ", "perf+1s"), ("ܬܗ", "perf+3s"),
+    ("ܬܟܝ", "perf+2fs"), ("ܬܟ", "perf+2ms"), ("ܬܟܘܢ", "perf+2mp"), ("ܬܗܘܢ", "perf+3mp"), ("ܗܘܢ", "+3mp"), ("ܗܝܢ", "+3fp"), ("ܟܘܢ", "+2mp"),
+    ("ܟܝܢ", "+2fp"), ("ܝܘܢ", "impf.mp"), ("ܢܢܝ", "1p+1s"), ("ܘܢ", "impf.3mp/2mp"), ("ܝܢ", "part.mp/2fs"), ("ܝܘ", "perf.3mp"), ("ܢܝ", "+1s"),
+    ("ܢܢ", "+1p"), ("ܢܗ", "+3s"), ("ܢܟ", "+2ms"), ("ܝܬ", "perf.1s/2ms"), ("ܬܝ", "perf.2fs"), ("ܬ", "perf.3fs/1s/2ms"), ("ܘ", "perf.3mp/imp.mp"),
+    ("ܝ", "perf.3fp/imp.fs"), ("ܢ", "perf.1p/impf.fp"), ("ܐ", "part.fs/inf"), ("ܗ", "+3s"), ("ܟ", "+2ms"), ("", "")
+]

@@ -1,0 +1,155 @@
+/// A lexicon entry's meaning in one to three English words, for a reader who sees it under a Syriac word.
+/// As clean_short_gloss in pipelines/syriac-peshitta/syriac_morph.py, choice for choice.
+namespace syriac.sense
+
+/// What the OCR misread in the lexicons' English, and what stands there.
+const FIXES: [(str, str); 27] = [
+    (r"\bpertshed\b", "perished"),
+    (r"\bfruiz\b", "fruit"),
+    (r"\balfar\b", "altar"),
+    (r"\bfruth\b", "truth"),
+    (r"/ruth\b", "truth"),
+    (r"\bspiri[eé]\b", "spirit"),
+    (r"\bgnuashed\b", "gnashed"),
+    (r"\badjwration\b", "adjuration"),
+    (r"\bstmiltiude\b", "similitude"),
+    (r"\bewisting\b", "existing"),
+    (r"\bcall te mind\b", "call to mind"),
+    (r"\bdoor-heeper\b", "door-keeper"),
+    (r"\bfarried\b", "tarried"),
+    (r"\bwas[eé]e\b", "waste"),
+    (r"\baffichon\b", "affliction"),
+    (r"\blability\b", "liability"),
+    (r"\bprofiiablie\b", "profitable"),
+    (r"\bshe people\b", "people"),
+    (r"\bshe head\b", "head"),
+    (r"\bthe eve\b", "eye"),
+    (r"\bfill down\b", "fall down"),
+    (r"\bthe atr\b", "the air"),
+    (r"\banp,\s*", ""),
+    (r"\bdnp,\s*", ""),
+    (r"\bZo or for\b", "to, for"),
+    (r"\bfor\s+Sor\b", "for"),
+    (r"\bSor,\s*", "for, ")
+]
+
+const PATTERNS: [(str, str); 19] = [
+    ("alphabet", r"(?i)\b(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|thirteenth|fourteenth|fifteenth|sixteenth|seventeenth|eighteenth|nineteenth|twentieth|twenty-first|twenty-second)\s+letter\s+of\s+the\s+(?:syriac\s+)?alphabet\b"),
+    ("lead", r"^[\s@*#_/\\|\x22'`“”‘’.,;:!?()\[\]\d-]+"),
+    ("label", r"(?i)^(?:[a-z]\)|[a-z]\.|m\.|f\.|pl\.|sg\.|sf\)|cf\.|lit\.|metaph\.|esp\.|usu\.|gen\.|orig\.|prop\.|fig\.|eccl\.|abs\.|constr\.|emph\.|rt\.?)\s+"),
+    ("of place", r"(?i)^(?:of\s+(?:place|time|persons|things|men|anger|manner)[^:,;]*[:,;]\s*)"),
+    ("preamble", r"(?i)^(?:inseparable\s+prefix|adverb|preposition|conjunction|interjection|particle|defective\s+verb|indeclinable)[^,;:.]*[,;:.]\s*"),
+    ("stub", r"(?i)\s+(?:with|opp\.?|esp\.?|fut\.?|impf\.?|perf\.?|inf\.?|infin\.?|constr\.?|pl\.?|sg\.?|cf\.?|see\s+.*)$"),
+    ("comma stub", r"(?i),\s*(?:fut|constr|pl|sg|opp|esp|infin|suff|emph|abs|rt|trs|intrans)\.?$"),
+    ("bracket", r"\s*\([^)]*\)\s*"),
+    ("two small", r"[a-z]{2,}"),
+    ("gap", r"\s+"),
+    ("article", r"(?i)^(?:a|an|the)\s+"),
+    ("to", r"(?i)^to\s+"),
+    ("consonants", r"[bcdfghjklmnpqrstvwxz]{5,}"),
+    ("not English", r"(?:xs\b|jx|zx|jq|qj|vx|xj|jix|juco|bdao|jct\b)"),
+    ("number", r"^(?:[ivxlcdm]+\s*\d+|\d+\s*[a-z]?|[a-z]{1,2})$"),
+    ("great", r"\p{Lu}"),
+    ("small", r"\p{Ll}"),
+    ("digit", r"[\p{Nd}²³¹]"),
+    ("letter", r"\p{L}")
+]
+
+/// Words that carry no meaning to compare two glosses by.
+const EMPTY: [str; 74] = [
+    "a", "also", "an", "and", "any", "are", "as", "at", "be", "been", "being", "but", "by", "did", "do", "does", "down", "esp", "for",
+    "from", "gen", "had", "has", "have", "he", "her", "him", "his", "i", "in", "into", "is", "it", "its", "lit", "me", "metaph", "more",
+    "most", "my", "no", "not", "obj", "of", "on", "one", "or", "our", "out", "pl", "same", "sg", "she", "some", "that", "the", "their",
+    "them", "these", "they", "this", "those", "to", "up", "us", "used", "usu", "very", "was", "we", "were", "with", "you", "your"
+]
+
+/// Grammar and book names that stand alone where a meaning should.
+const NOT_MEANINGS: [str; 46] = [
+    "act", "adj", "adv", "ae", "col", "conj", "constr", "cor", "cstr", "eph", "f", "fut", "gal", "heb", "imp", "infin", "inl", "interj",
+    "io", "jas", "jn", "lk", "m", "mk", "mt", "n", "oo", "part", "pas", "pass", "perf", "pers", "pet", "phil", "pl", "prep", "pron", "ps",
+    "rev", "rom", "rt", "see", "suff", "thess", "tim", "v"
+]
+
+const CAPITALS: [str; 16] = ["GOD", "LORD", "NT", "OT", "LXX", "KJV", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+const EDGE: str = " ,;:.!?\"'`“”‘’/-"
+
+pub fn patterns() -> syriac.patterns.Patterns fails { regex.Refused } {
+    let all: Vec<(str, str)> = [(name.clone(), p.clone()) for (name, p) in PATTERNS]
+    for (p, _) in FIXES { all.push((p.clone(), p.clone())) }
+    syriac.patterns.Patterns.from(all)?
+}
+
+fn among(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
+
+/// Whether the entry is of a letter's name and not of a word.
+pub fn letter_name(p: syriac.patterns.Patterns, gloss: str, text: str) -> bool { p.has("alphabet", "$gloss ${syriac.gloss.first(text, 120)}") }
+
+/// The words two glosses can be compared by, each once.
+pub fn words(text: str) -> Vec<str> {
+    let low = std.text.lower(text)
+    let out: Vec<str> = []
+    let from: u64 = 0
+    for i in 0..low.len() + 1 {
+        if i < low.len() && std.text.is_ascii_lower(low.byte(i)) { continue }
+        if i - from >= 3 { let w = low[from..i].clone(); if !among(EMPTY, w) && !out.contains(w) { out.push(w) } }
+        from = i + 1
+    }
+    out
+}
+
+/// Whether a word is what the English reader made of Syriac letters.
+fn garbled(p: syriac.patterns.Patterns, word: str) -> bool {
+    let t = syriac.gloss.strip(word, ".,;:!?()[]'\"`“”‘’")
+    if t.is_empty() { return false }
+    for x in ["$$", "\\", "|", "~", "^", "=", "@", "£", "§", "<", ">", "/", "_"] { if t.contains(x) { return true } }
+    if p.has("digit", t) && p.has("letter", t) { return true }
+    let great = p.has("great", t)
+    let small = p.has("small", t)
+    let n = syriac.gloss.characters(t)
+    if n >= 3 && great && !small && !among(CAPITALS, t) { return true }
+    if n >= 2 && small && p.has("great", t[std.text.scalar_len(t.byte(0))..]) { return true }
+    let low = std.text.lower(t)
+    if p.has("consonants", low) && !among(["strength", "lengths", "twelfth", "eighths", "world"], low) { return true }
+    p.has("not English", low)
+}
+
+/// One or two short phrases from `raw`, or "".
+fn phrases(p: syriac.patterns.Patterns, raw: str, part: str) -> str {
+    let s = syriac.gloss.strip(raw, "")
+    if s.is_empty() { return "" }
+    for (wrong, right) in FIXES { s = p.replace(wrong, s, right) }
+    for name in ["lead", "label", "of place", "preamble", "stub", "comma stub"] { s = p.replace(name, s, "") }
+    s = p.replace("bracket", s, " ")
+    s = syriac.gloss.strip(p.replace("gap", s, " "), EDGE)
+    let kept: Vec<str> = []
+    let total: u64 = 0
+    for c in s.replace(";", ",").split(",") {
+        let phrase = syriac.gloss.strip(c, EDGE)
+        if part == "" || part == "noun" || part == "noun:m" || part == "noun:f" { phrase = p.replace("article", phrase, "") }
+        if part == "verb" && phrase.split_whitespace().len() <= 3 { phrase = p.replace("to", phrase, "") }
+        let ws = phrase.split_whitespace()
+        if ws.is_empty() || ws.len() > 5 { continue }
+        let bad = false
+        for w in ws { if garbled(p, w) { bad = true } }
+        let low = std.text.lower(phrase)
+        for x in ["see ", "pl ", "fem ", "f of ", "formed from ", "compound of ", "used at ", "much used ", "the same"] { if low.starts_with(x) { bad = true } }
+        if bad || among(NOT_MEANINGS, low) || p.has("number", low) || !p.has("two small", phrase) { continue }
+        let n = syriac.gloss.characters(phrase)
+        if !kept.is_empty() && total + n + 2 > 32 { break }
+        kept.push(phrase)
+        total += n + 2
+        if kept.len() >= 2 { break }
+    }
+    std.text.join(kept, ", ")
+}
+
+/// The meaning from the entry's short gloss, or from the first phrase of its text that has one, or "".
+pub fn short(p: syriac.patterns.Patterns, gloss: str, text: str, part: str) -> str {
+    let got = phrases(p, gloss, part)
+    if !got.is_empty() { return got }
+    for piece in syriac.gloss.first(text, 240).replace(";", ".").replace(":", ".").split(".") {
+        let one = phrases(p, piece, part)
+        if syriac.gloss.characters(one) >= 3 { return one }
+    }
+    ""
+}

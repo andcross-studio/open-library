@@ -1,0 +1,512 @@
+/// Each word of the Peshitta: the lexicon's word it is of, what form it is, and a short meaning. Every reading the grammar allows is
+/// scored, and the best is kept. As pipelines/syriac-peshitta/syriac_morph.py, choice for choice and in its order.
+namespace syriac.analyser
+
+pub struct Entry {
+    pub id: str, pub lemma: str, pub key: str, pub part: str, pub gloss: str, pub source: str, pub jennings: str, pub payne: str
+    kind: str   // the part of speech without its gender
+    small: str   // the gloss in small letters
+    means: Vec<str>, ours: bool, worth: f64
+    named: bool   // it is of a letter's name
+}
+
+pub struct Lexicon {
+    pub entries: Vec<Entry>
+    by_key: Map<str, Vec<u64>>, joined: Map<str, Vec<u64>>, by_frame: Map<str, Vec<u64>>
+    prepositions: Map<str, u64>, irregular: Map<str, u64>
+}
+
+const JENNINGS: str = "jennings-1926"
+const PAYNE: str = "payne-smith-1903"
+
+fn entry(id: str, lemma: str, key: str, part: str, gloss: str, source: str, means: Vec<str>, ours: bool, jennings: str, payne: str, named: bool) -> Entry {
+    let small = std.text.lower(gloss)
+    let worth: f64 = if ours { 2.6 } else if source == JENNINGS { 1.4 } else { 0.8 }
+    if small.is_empty() { worth -= 2.0 } else {
+        for x in ["see ", "see under", "pl. of", "fem. of", "f. of"] { if small.starts_with(x) { worth -= 1.2; break } }
+    }
+    let n = syriac.gloss.characters(gloss)
+    if n >= 2 && n <= 36 { worth += 0.3 }
+    for x in ["?", "\\", "|", "~", "@", "_"] { if gloss.contains(x) { worth -= 0.8; break } }
+    let kind = part.split(":")[0].clone()
+    Entry { id: id.clone(), lemma: lemma.clone(), key: key.clone(), part: part.clone(), gloss: gloss.clone(), source: source.clone(), jennings: jennings.clone(), payne: payne.clone(), kind, small, means: means.clone(), ours, worth, named }
+}
+
+/// The rows of a table: neither its notes nor its heading, which begins with `head`.
+fn rows(text: str, head: str) -> Vec<Vec<str>> {
+    let out: Vec<Vec<str>> = []
+    let headed = false
+    for line in text.split("\n") {
+        if line.starts_with("#") || syriac.gloss.strip(line, "").is_empty() { continue }
+        if !headed && line.starts_with("$head\t") { headed = true; continue }
+        out.push(syriac.gloss.strip_end(line, "\r").split("\t"))
+    }
+    out
+}
+
+/// A lexicon's published table.
+pub fn table(p: syriac.patterns.Patterns, text: str, mut into: Vec<Entry>) {
+    for r in rows(text, "id") {
+        if r.len() < 8 { continue }
+        let cleaned = syriac.sense.short(p, r[4], r[5], r[3])
+        let gloss = if cleaned.is_empty() { r[4].clone() } else { cleaned }
+        let means = syriac.sense.words("$gloss ${r[4]} ${syriac.gloss.first(r[5], 160)}")
+        into.push(entry(r[0], r[1], r[2], r[3], gloss, r[6], means, false, if r[6] == JENNINGS { r[0] } else { "" }, if r[6] == PAYNE { r[0] } else { "" }, syriac.sense.letter_name(p, gloss, r[5])))
+    }
+}
+
+/// The entries made by hand, which stand before the lexicons' own of the same word.
+pub fn by_hand(text: str, mut into: Vec<Entry>) {
+    let n: i64 = 0
+    for r in rows(text, "consonantal_key") {
+        if r.len() < 5 { continue }
+        let c = [syriac.gloss.strip(x, "") for x in r]
+        let lemma = syriac.norm.normal(c[1])
+        if c[0].is_empty() || lemma.is_empty() { continue }
+        n += 1
+        let j = if c.len() > 5 { c[5].clone() } else { "" }
+        let ps = if c.len() > 6 { c[6].clone() } else { "" }
+        let source = if !j.is_empty() { JENNINGS } else if !ps.is_empty() { PAYNE } else { "curated" }
+        let number = std.text.show(n + 10000)
+        into.push(entry("syr:ov:${number[1..]}", lemma, c[0], c[2], c[3], source, syriac.sense.words("${c[3]} ${c[4]}"), true, j, ps, false))
+    }
+}
+
+/// A word without the ܘ and ܝ inside it, which one spelling writes and another leaves out.
+fn frame(key: str) -> str {
+    let cs = nfc.scalars(key)
+    if cs.len() <= 2 { return key.clone() }
+    let out: Vec<u32> = []
+    for i in 0..cs.len() { if i == 0 || i + 1 == cs.len() || (cs[i] != 0x718 && cs[i] != 0x71D) { out.push(cs[i]) } }
+    nfc.text(out)
+}
+
+pub fn Lexicon.new(p: syriac.patterns.Patterns, texts: Vec<str>, hand: str) -> Lexicon {
+    let entries: Vec<Entry> = []
+    let l = Lexicon { entries: [], by_key: Map.new(), joined: Map.new(), by_frame: Map.new(), prepositions: Map.new(), irregular: Map.new() }
+    for t in texts { table(p, t, mut entries) }
+    by_hand(hand, mut entries)
+    let ours: Map<str, bool> = Map.new()
+    for e in entries { if e.ours { ours.insert(e.key.clone(), true) } }
+    for i in 0..entries.len() {
+        let e = entries[i]
+        if !e.ours && (ours.contains(e.key) || e.named) { continue }
+        l.by_key.push_entry(e.key.clone(), i)
+        let joined = e.key.replace(" ", "")
+        let f = frame(joined)
+        if syriac.gloss.characters(f) >= 2 { l.by_frame.push_entry(f, i) }
+        l.joined.push_entry(joined, i)
+    }
+    l.entries = move entries
+    for i in 0..syriac.grammar.PREPOSITIONS.len { let (form, _, _) = syriac.grammar.PREPOSITIONS[i]; l.prepositions.insert(form.clone(), i) }
+    for i in 0..syriac.grammar.IRREGULAR.len { let (form, _, _) = syriac.grammar.IRREGULAR[i]; l.irregular.insert(form.clone(), i) }
+    l
+}
+
+fn Lexicon.find(l: Lexicon, key: str) -> Vec<u64> { l.by_key.lookup(key) ?? (l.joined.lookup(key.replace(" ", "")) ?? []) }
+
+/// The word being read.
+struct Word { marks: Vec<u32>, key: str, plural: bool, near: Vec<str> }
+
+/// A reading, and how well it fits.
+struct Reading { form: str, how: str, at: u64, score: f64 }
+
+struct Best { w: Word, first: Option<Reading> }
+
+pub struct Answer { pub surface: str, pub key: str, pub form: str, pub how: str, pub at: Option<u64>, pub score: f64 }
+
+/// Whether one of the marks `lo` to `hi` stands on the letter anywhere.
+fn over(cs: Vec<u32>, letter: u32, lo: u32, hi: u32) -> bool {
+    for i in 0..cs.len() {
+        if cs[i] != letter { continue }
+        let j = i + 1
+        while j < cs.len() && cs[j] >= 0x730 && cs[j] <= 0x74A { if cs[j] >= lo && cs[j] <= hi { return true }; j += 1 }
+    }
+    false
+}
+
+fn any(cs: Vec<u32>, lo: u32, hi: u32) -> bool { for c in cs { if c >= lo && c <= hi { return true } }; false }
+
+fn either(yes: bool, a: f64, b: f64) -> f64 { if yes { a } else { b } }
+
+/// What the vowels say for or against an entry whose letters another word has too.
+fn vowels(w: Word, before: str, e: Entry) -> f64 {
+    let s = w.marks
+    let ck = w.key
+    let long = any(s, 0x733, 0x733) || any(s, 0x735, 0x735)
+    let round = any(s, 0x73C, 0x73E)
+    if ck == "ܘܠܐ" {   // and not; it is fitting
+        let verb = over(s, 0x718, 0x735, 0x735)
+        if before == "conj" && e.key == "ܠܐ" { return either(verb, -6.0, 6.0) }
+        if e.key == "ܘܠܐ" { return either(verb, 6.0, -6.0) }
+    }
+    if ck == "ܕܠܐ" {   // without
+        if before == "rel" && e.key == "ܠܐ" { return 6.0 }
+        if e.key == "ܕܠܐ" { return -6.0 }
+    }
+    match e.key {
+        "ܚܘܒܐ" => {   // love; debt
+            let open = over(s, 0x71A, 0x730, 0x735)
+            if round && !open { return either(e.small.contains("love"), 4.5, -3.0) }
+            if open && !round { return either(e.small.contains("debt"), 4.5, -3.0) }
+        }
+        "ܗܘ" => {   // he; that
+            if long && !round { return either(e.kind == "dem", 3.5, -2.0) }
+            if round { return either(e.kind == "pron", 3.5, -2.0) }
+        }
+        "ܗܝ" => { return if long { either(e.kind == "dem", 3.5, -2.0) } else { either(e.kind == "pron", 2.0, 0.0) } }   // she; that
+        "ܡܢ" => { return if any(s, 0x730, 0x732) { either(e.kind == "interrog", 4.0, -2.5) } else { either(e.kind == "prep", 3.5, -1.5) } }   // who; from
+        "ܥܒܕܐ" => {   // servant; work
+            let work = over(s, 0x712, 0x733, 0x735)
+            if work { return either(e.small.contains("work"), 4.0, -2.5) }
+            if over(s, 0x725, 0x730, 0x732) { return either(e.small.contains("servant"), 4.0, -2.5) }
+        }
+        "ܫܠܡܐ" => { return if over(s, 0x72B, 0x730, 0x732) { either(e.small.contains("whole"), 3.5, -2.0) } else { either(e.small.contains("peace"), 2.5, -1.0) } }   // whole; peace
+        "ܬܘܒ" => { if ck.ends_with("ܬܘܒ") && !any(s, 0x735, 0x735) { return either(e.kind == "adv", 3.0, -1.5) } }   // again; repent
+        _ => {}
+    }
+    if ck.ends_with("ܡܠܐ") && (w.plural || over(s, 0x721, 0x736, 0x739)) && e.key == "ܡܠܬܐ" { return 4.5 }   // words; be full
+    match e.key {
+        "ܚܕܐ" => { return if ck.ends_with("ܚܕܐ") { either(e.kind == "num", 4.0, -2.5) } else { either(e.kind == "verb", 3.0, -1.5) } }   // one; rejoice
+        "ܩܕܡ" => {   // precede; before
+            if over(s, 0x729, 0x730, 0x732) { return either(e.kind == "verb", 3.5, -2.0) }
+            if ck == "ܩܕܡ" || ck == "ܒܩܕܡ" || ck == "ܡܢܩܕܡ" || ck.starts_with("ܩܕܡܝ") || ck.starts_with("ܩܕܡܘ") { return either(e.kind == "prep", 3.5, -2.0) }
+        }
+        "ܐܘ" => { return if any(s, 0x73F, 0x73F) { either(e.kind == "interj", 3.5, -2.0) } else { either(e.kind == "conj", 2.5, -1.0) } }   // O!; or
+        _ => {}
+    }
+    0.0
+}
+
+fn one_of(s: str, list: [str]) -> bool { for x in list { if x == s { return true } }; false }
+
+/// What an entry of the part of speech that is looked for has more.
+fn fitting(want: str, kind: str) -> f64 {
+    match want {
+        "verb" => either(kind == "verb", 1.5, 0.0)
+        "noun" => either(one_of(kind, ["noun", "adj", "proper"]), 1.0, 0.0)
+        "prep" => either(one_of(kind, ["prep", "conj", "adv", "neg", "part"]), 2.2, 0.0)
+        "proper" => either(kind == "proper", 1.4, 0.0)
+        "pron" => either(one_of(kind, ["pron", "dem", "interrog"]), 1.4, 0.0)
+        _ => 0.0
+    }
+}
+
+/// Scores each entry as a reading, and keeps the best yet. Of equals: ours, then Jennings's, then the lower id, then the first.
+fn Lexicon.offer(l: Lexicon, mut b: Best, entries: Vec<u64>, base: f64, before: str, form: str, how: str, want: str, voiced: bool) {
+    for at in entries {
+        let e = l.entries[at]
+        let score = base + e.worth
+        if voiced { score += vowels(b.w, before, e) }
+        score += fitting(want, e.kind)
+        let shared: u64 = 0
+        for x in b.w.near { if e.means.contains(x) { shared += 1 } }
+        if shared > 0 { score += std.num.min(4.5, 2.5 + 0.8 * (shared - 1).to_f64()) }
+        let better = match b.first {
+            .None => true
+            .Some(r) => {
+                let o = l.entries[r.at]
+                if score != r.score { score > r.score }
+                else if e.ours != o.ours { e.ours }
+                else if (e.source == JENNINGS) != (o.source == JENNINGS) { e.source == JENNINGS }
+                else { e.id < o.id }
+            }
+        }
+        if better { b.first = .Some(Reading { form: if before.is_empty() { form.clone() } else { "$before+$form" }, how: how.clone(), at, score }) }
+    }
+}
+
+fn Lexicon.nouns(l: Lexicon, key: str) -> Vec<u64> { [i for i in l.find(key) if one_of(l.entries[i].kind, ["noun", "adj", "proper", "num", ""])] }
+
+/// A Syriac letter is two bytes, and a word here has nothing else.
+fn size(s: str) -> u64 { s.len() / 2 }
+fn letter(s: str, i: u64) -> str { s[2 * i..2 * i + 2].clone() }
+
+/// The roots a verb's bare letters may be of, each with what became of it. The first is the letters as they stand.
+fn roots(s: str) -> Vec<(str, str)> {
+    let out: Vec<(str, str)> = [(s.clone(), "")]
+    let n = size(s)
+    if n < 2 || n > 4 { return out }
+    let a = letter(s, 0)
+    let b = letter(s, 1)
+    if n == 2 {
+        for (root, why) in [("${s}ܐ", "III-alaph"), ("${a}ܘ$b", "hollow-w"), ("${a}ܝ$b", "hollow-y"), ("ܢ$s", "I-nun"), ("ܝ$s", "I-yudh"), ("ܐ$s", "I-alaph"), ("$s$b", "geminate")] { out.push((root.clone(), why.clone())) }
+        return out
+    }
+    let c = letter(s, 2)
+    if n == 3 {
+        if c == "ܝ" { out.push(("$a${b}ܐ", "III-alaph")) }
+        if b == "ܐ" { out.push(("$a$c", "act.part.hollow")); out.push(("${a}ܘ$c", "act.part.hollow-w")); out.push(("${a}ܝ$c", "act.part.hollow-y")) }
+        if b == "ܘ" { out.push(("$a$c", "hollow-short")) }
+        if b == "ܝ" { out.push(("$a$c", "hollow-short")); out.push(("${a}ܘ$c", "aphel.hollow")) }
+        return out
+    }
+    let d = letter(s, 3)
+    if c == "ܝ" { out.push(("$a$b$d", "pass.part")) }
+    if c == "ܘ" { out.push(("$a$b$d", "plene-w")) }
+    if b == "ܐ" { out.push(("$a$c$d", "part-a")) }
+    if d == "ܝ" { out.push(("$a$b${c}ܐ", "III-alaph")) }
+    out
+}
+
+/// The part of speech an irregular form's description names.
+fn wanted(form: str) -> str {
+    if form.starts_with("verb") { return "verb" }
+    if form == "proper" { return "proper" }
+    if form.starts_with("pron") || form.starts_with("dem") || form.starts_with("interrog") { return "pron" }
+    if one_of(form, ["prep", "conj", "adv", "neg", "neg.exist", "quant"]) { return "prep" }
+    if form.starts_with("noun") { "noun" } else { "" }
+}
+
+fn blank(s: str) -> str { if s == "-" { "" } else { s.clone() } }
+
+/// Every reading the grammar gives the word once `before` is taken off it.
+fn Lexicon.stem(l: Lexicon, mut b: Best, s: str, before: str) {
+    let bare = before.is_empty()
+    let pl = if b.w.plural { ".pl" } else { "" }
+    let n = size(s)
+    let direct = l.find(s)
+    l.offer(mut b, direct, either(bare, 20.0, 17.5), before, if bare { "exact$pl" } else { "stem$pl" }, if bare { "exact" } else { "morph" }, if b.w.plural { "noun" } else { "" }, true)
+    if l.prepositions.lookup(s) is .Some(i) {
+        let (_, of, form) = syriac.grammar.PREPOSITIONS[i]
+        l.offer(mut b, l.find(of), either(bare, 21.0, 18.4), before, form, "morph", "prep", true)
+    }
+    if l.irregular.lookup(s) is .Some(i) {
+        let (_, of, form) = syriac.grammar.IRREGULAR[i]
+        for key in of.split(" ") {
+            let found = l.find(key)
+            if found.is_empty() { continue }
+            l.offer(mut b, found, either(bare, 20.6, 18.0), before, form, "irregular", wanted(form), true)
+            break
+        }
+    }
+    let same = either(bare, 18.2, 16.4)   // with -ܐ or without, it is one word
+    if n >= 2 {
+        for (end, form) in [("ܐ", "noun.abs/constr"), ("ܬܐ", "noun.f.abs"), ("ܝܐ", "adj.abs")] {
+            if end == "ܬܐ" && n < 3 { continue }
+            l.offer(mut b, l.nouns("$s$end"), if end == "ܐ" { same } else { either(bare, 15.8, 14.5) }, before, "$form$pl", "morph", "noun", true)
+        }
+        for (end, form, instead) in syriac.grammar.NOUN_ENDINGS {
+            if !s.ends_with(end) || n < size(end) + 2 { continue }
+            let base = s[..s.len() - end.len()].clone()
+            for y in instead.split(" ") {
+                let x = blank(y)
+                let key = "$base$x"
+                if key == s { continue }
+                l.offer(mut b, l.nouns(key), if end == "ܐ" && x.is_empty() { same } else { either(bare, 15.2, 14.0) }, before, "$form$pl", "morph", "noun", true)
+            }
+        }
+    }
+    for (end, form, instead) in syriac.grammar.POSSESSIVE {
+        if !s.ends_with(end) || n < size(end) + 2 { continue }
+        let base = s[..s.len() - end.len()].clone()
+        for y in instead.split(" ") {
+            let x = blank(y)
+            let more = std.num.min(0.8, size(end).to_f64() * 0.15)
+            l.offer(mut b, l.nouns("$base$x"), either(bare, 15.0, 13.8) + more + either(one_of(x, ["ܐ", "ܬܐ", "ܘܬܐ"]), 0.7, 0.0), before, "noun.$form", "morph", "noun", true)
+        }
+    }
+    if n >= 3 { l.verb(mut b, s, before) }
+}
+
+fn Lexicon.verb(l: Lexicon, mut b: Best, s: str, before: str) {
+    let seen: Vec<str> = []
+    for (begin, form, hidden) in syriac.grammar.VERB_BEGINS {
+        if !s.starts_with(begin) { continue }
+        let after = "$hidden${s[begin.len()..]}"
+        if size(after) < 2 { continue }
+        for (end, who) in syriac.grammar.VERB_ENDS {
+            if !after.ends_with(end) { continue }
+            let core = after[..after.len() - end.len()].clone()
+            if size(core) < 2 || size(core) > 5 { continue }
+            let all = roots(core)
+            for i in 0..all.len() {
+                if i == 0 && begin.is_empty() && end.is_empty() { continue }   // the word itself, looked up already
+                let (root, why) = all[i]
+                if size(root) == 2 && !begin.is_empty() && !end.is_empty() { continue }
+                let found = l.find(root)
+                let verbs = [k for k in found if l.entries[k].kind == "verb"]
+                let sure = !verbs.is_empty()
+                if !sure && size(root) >= 3 { verbs = [k for k in found if l.entries[k].part.is_empty()] }
+                if verbs.is_empty() { continue }
+                let what = "verb.$form"
+                if !who.is_empty() { what = "$what.$who" }
+                if !why.is_empty() { what = "$what.$why" }
+                let mark = "$root $what"
+                if seen.contains(mark) { continue }
+                seen.push(mark)
+                let base = either(bare(before), 15.2, 14.0)
+                if !sure { base -= 0.7 }
+                if !why.is_empty() { base -= 0.9 }
+                if size(core) == 2 { base -= 0.8 }
+                l.offer(mut b, verbs, base, before, what, "morph", "verb", true)
+            }
+        }
+    }
+}
+
+fn bare(before: str) -> bool { before.is_empty() }
+
+/// How many letters must change to make one word the other.
+pub fn distance(a: str, b: str) -> u64 {
+    let x = nfc.scalars(a)
+    let y = nfc.scalars(b)
+    let row: Vec<u64> = [j for j in 0..y.len() + 1]
+    for i in 0..x.len() {
+        let corner = row[0]
+        row[0] = i + 1
+        for j in 0..y.len() {
+            let next = std.num.min(std.num.min(row[j + 1], row[j]) + 1, corner + if x[i] == y[j] { 0 } else { 1 })
+            corner = row[j + 1]
+            row[j + 1] = next
+        }
+    }
+    row[y.len()]
+}
+
+/// When the grammar has no reading: another spelling of ܘ and ܝ, or else ܕ read for ܪ. Whether it found any.
+fn Lexicon.near(l: Lexicon, mut b: Best, s: str, before: str) -> bool {
+    let any = false
+    if size(s) >= 3 {
+        for (end, form, most, base, want) in [("", "orth.mater", 2u64, 11.2f64, ""), ("ܐ", "orth.mater+emph", 1, 10.6, "noun")] {
+            let whole = "$s$end"
+            for i in l.by_frame.lookup(frame(whole)) ?? [] {
+                let key = l.entries[i].key.replace(" ", "")
+                if distance(whole, key) > most { continue }
+                any = true
+                l.offer(mut b, [i], base, before, form, "morph", want, false)
+            }
+        }
+    }
+    if any { return true }
+    for i in 0..size(s) {
+        let c = letter(s, i)
+        if c != "ܕ" && c != "ܪ" { continue }
+        let other = "${s[..2 * i]}${if c == "ܕ" { "ܪ" } else { "ܕ" }}${s[2 * i + 2..]}"
+        let found = l.find(other)
+        if !found.is_empty() { l.offer(mut b, found, 9.8, before, "ocr.dr-swap", "fuzzy", "", false); any = true; continue }
+        if size(other) < 3 { continue }
+        let longer = l.find("${other}ܐ")
+        if !longer.is_empty() { l.offer(mut b, longer, 9.2, before, "ocr.dr-swap+emph", "fuzzy", "noun", false); any = true }
+    }
+    any
+}
+
+/// The best reading of one word. `near`: the English of the same verse in Greek, which tells apart words of the same letters.
+pub fn Lexicon.read(l: Lexicon, word: str, near: Vec<str>) -> Answer {
+    let marks = syriac.norm.ordered(nfc.scalars(word))
+    let surface = nfc.text(marks)
+    let key = syriac.norm.key(surface).replace(" ", "")
+    let b = Best { w: Word { plural: marks.contains(0x308), marks, key: key.clone(), near: near.clone() }, first: .None }
+    if !key.is_empty() {
+        l.stem(mut b, key, "")
+        for (before, what) in syriac.grammar.BEFORE { if key.starts_with(before) && size(key) >= size(before) + 2 { l.stem(mut b, key[before.len()..], what) } }
+        if b.first.is_none() { l.guess(mut b, key) }
+    }
+    match b.first {
+        .Some(r) => Answer { surface, key, form: r.form.clone(), how: r.how.clone(), at: .Some(r.at), score: r.score }
+        .None => Answer { surface, key, form: "unmapped", how: "unmapped", at: .None, score: 0.0 }
+    }
+}
+
+fn Lexicon.guess(l: Lexicon, mut b: Best, key: str) {
+    l.near(mut b, key, "")
+    for (before, what) in syriac.grammar.BEFORE {
+        if !key.starts_with(before) || size(key) < size(before) + 3 { continue }
+        let rest = key[before.len()..].clone()
+        l.near(mut b, rest, what)
+        for i in 0..22u64 {
+            let (end, form, instead) = syriac.grammar.POSSESSIVE[i]
+            if !rest.ends_with(end) || size(rest) < size(end) + 3 { continue }
+            l.near(mut b, "${rest[..rest.len() - end.len()]}${blank(instead.split(" ")[0])}", "$what+$form")
+        }
+    }
+}
+
+/// How many there are of each, in the order each first came.
+struct Counts { names: Map<str, u64>, n: Vec<i64> }
+
+fn Counts.new() -> Counts { Counts { names: Map.new(), n: [] } }
+fn Counts.add(mut c: Counts, name: str) -> bool {
+    if c.names.lookup(name) is .Some(i) { c.n[i] += 1; return false }
+    c.names.insert(name.clone(), c.n.len())
+    c.n.push(1)
+    true
+}
+fn Counts.of(c: Counts, name: str) -> i64 { if c.names.lookup(name) is .Some(i) { c.n[i] } else { 0 } }
+fn Counts.json(c: Counts) -> std.json.Value {
+    let n = syriac.report.Note.new()
+    let names = c.names.keys()
+    for i in 0..names.len() { n.number(names[i], c.n[i]) }
+    syriac.report.Note.done(move n)
+}
+
+/// What came of a whole text.
+pub struct Tally {
+    pub words: i64
+    hows: Counts, sources: Counts, unread: Counts
+    examples: Vec<str>   // where each unread word first stands
+    wanted: Vec<str>, shown: Map<str, std.json.Value>
+}
+
+pub fn Tally.new(verses: Vec<str>) -> Tally {
+    Tally { words: 0, hows: Counts.new(), sources: Counts.new(), unread: Counts.new(), examples: [], wanted: [syriac.gloss.strip(v, "") for v in verses], shown: Map.new() }
+}
+
+pub fn Tally.matched(t: Tally) -> i64 { t.words - t.hows.of("unmapped") }
+
+/// The table of the text's words: a line each, with its verse, form, lexicon word and meaning.
+pub fn Tally.read(mut t: Tally, l: Lexicon, verses: Vec<(str, str)>, near: Map<str, Vec<str>>) -> str {
+    let out = "# verse\tword\tkey\tform\tfound by\tscore\tlemma\tlemma's key\tpart of speech\tmeaning\tsource\tid\tJennings\tPayne Smith\n"
+    let known: Map<str, Answer> = Map.new()   // a word is read once, unless its verse has a say
+    for (verse, text) in verses {
+        let english = near.lookup(verse) ?? []
+        let shown: Vec<std.json.Value> = []
+        for w in syriac.norm.words(text) {
+            let before: Option<Answer> = if english.is_empty() { known.lookup(w) } else { .None }
+            let a = match before { .Some(x) => x, .None => { let x = l.read(w, english); if english.is_empty() { known.insert(w.clone(), x.clone()) }; x } }
+            let e = if a.at is .Some(i) { l.entries[i].clone() } else { entry("", "", "", "", "", "", [], false, "", "", false) }
+            let key = if a.at.is_some() { e.key.clone() } else { a.key.clone() }
+            out.push(std.text.join([verse.clone(), a.surface.clone(), a.key.clone(), a.form.clone(), a.how.clone(), std.text.fmt_f64_fixed_ties_even(a.score, 3), e.lemma.clone(), key.clone(), e.part.clone(), e.gloss.clone(), e.source.clone(), e.id.clone(), e.jennings.clone(), e.payne.clone()], "\t"))
+            out.push("\n")
+            t.words += 1
+            t.hows.add(a.how)
+            if !e.source.is_empty() { t.sources.add(e.source) }
+            if a.at.is_none() && t.unread.add(a.key) { t.examples.push("${a.surface} ($verse)") }
+            if t.wanted.contains(verse) {
+                let n = syriac.report.Note.new()
+                for (name, v) in [("surface", a.surface), ("lemma", e.lemma), ("consonantal_key", key), ("morph", a.form), ("short_gloss", e.gloss), ("source", e.source), ("match_kind", a.how)] { n.text(name, v) }
+                shown.push(syriac.report.Note.done(move n))
+            }
+        }
+        if t.wanted.contains(verse) { t.shown.insert(verse.clone(), std.json.Value.List { items: shown.items.clone() }) }
+    }
+    out
+}
+
+pub fn Tally.report(t: Tally, verses: u64, most: u64) -> std.json.Value {
+    let share = 100.0 * t.matched().to_f64() / std.num.max(1, t.words).to_f64()
+    let r = syriac.report.Note.new()
+    r.number("verses", verses.to_i64())
+    r.number("total_tokens", t.words)
+    r.number("matched_tokens", t.matched())
+    r.value("coverage_pct", std.json.Value.from_f64((try { std.num.parse_f64(std.text.fmt_f64_fixed_ties_even(share, 2))? } catch { std.Malformed {} => share })))
+    r.value("by_match_kind", t.hows.json())
+    r.value("by_source", t.sources.json())
+    let names = t.unread.names.keys()
+    let order: Vec<(i64, u64)> = [(-t.unread.n[i], i) for i in 0..names.len()]
+    order.sort()
+    let top: Vec<std.json.Value> = []
+    for (_, i) in order.slice(0, std.num.min(most, order.len())) {
+        let n = syriac.report.Note.new()
+        n.text("consonantal_key", names[i])
+        n.number("count", t.unread.n[i])
+        n.text("example", t.examples[i])
+        top.push(syriac.report.Note.done(move n))
+    }
+    r.list("top_unmapped", top)
+    let shown = syriac.report.Note.new()
+    for v in t.shown.keys() { if t.shown.lookup(v) is .Some(x) { shown.value(v, x) } }
+    r.value("qa_verses", syriac.report.Note.done(move shown))
+    syriac.report.Note.done(move r)
+}
