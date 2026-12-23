@@ -12,6 +12,7 @@
   "cc0/pipelines/hymns/corrections/olney-1779.corrections.jsonl": "hymn-titles",
   "cc0/scripture/syriac-peshitta/peshitta-ot-mosul.corrections.jsonl": "verses",
   "data/lexicon/syriac/jennings-1926.corrections.jsonl": "table-rows",
+  "data/lexicon/syriac/payne-smith-1903.corrections.jsonl": "standard",
   "data/ocr/december-2026/aristides-apology-1891.corrections.jsonl": "standard",
   "data/ocr/december-2026/bright-canons-four-councils-1892.corrections.jsonl": "standard",
   "data/ocr/december-2026/jennings-syriac-lexicon-1926.corrections.jsonl": "standard",

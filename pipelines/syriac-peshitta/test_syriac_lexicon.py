@@ -275,6 +275,35 @@ class TestCommittedLexiconFiles(unittest.TestCase):
         self.assertEqual(sn.transliterate_syriac("ܐܵܡܹܝܢ.", mark_spirants=True, strip_punct=True), "ʾāmēn")
 
 
+class PublishedTables(unittest.TestCase):
+    """data's rule for every lexicon (README.md beside the tables): ids are permanent, and a change is in the ledger."""
+
+    def test_every_table_agrees_with_its_ledger(self) -> None:
+        ledgers = sorted((pl.PUBLISHED / "syriac").glob("*.corrections.jsonl"))
+        self.assertEqual([p.name.split(".")[0] for p in ledgers], ["jennings-1926", "payne-smith-1903"])
+        for ledger in ledgers:
+            table = ledger.with_name(ledger.name.replace(".corrections.jsonl", ".tsv"))
+            rows = [ln.split("\t") for ln in table.read_text(encoding="utf-8").splitlines() if ln.startswith("syr:")]
+            by_id = {r[0]: r for r in rows}
+            self.assertEqual(len(by_id), len(rows), f"{table.name}: an id stands twice")
+            names = ["id", "lemma", "consonantal_key", "pos", "short_gloss", "definition", "source", "page"]
+            for op in map(json.loads, ledger.read_text(encoding="utf-8").splitlines()):
+                if op["op"] == "drop":
+                    self.assertNotIn(op["id"], by_id, "a retired id is used again")
+                    self.assertTrue(op["was"].startswith(op["id"] + "\t") and op["why"])
+                elif op["op"] == "text":
+                    self.assertIn(op["right"], "\t".join(by_id[op["id"]]))
+                else:
+                    self.assertEqual({k: dict(zip(names, by_id[op["id"]]))[k] for k in op["after"]}, op["after"])
+
+    def test_payne_smiths_ids_are_the_published_ones(self) -> None:
+        text = (pl.PUBLISHED / "syriac" / "payne-smith-1903.tsv").read_text(encoding="utf-8")
+        ids = [ln.split("\t")[0] for ln in text.splitlines() if ln.startswith("syr:ps:")]
+        first = [f"syr:ps:{n:05d}" for n in range(1, 13518) if n != 14]   # 13,517 published on 2 December 2026; 14 is retired
+        self.assertEqual(ids[:len(first)], first)
+        self.assertEqual(ids[len(first):], sorted(ids[len(first):]))
+
+
 class LedgerOnRebuild(unittest.TestCase):
     def test_a_rebuild_applies_the_ledger_or_stops(self) -> None:
         with tempfile.TemporaryDirectory() as td:
@@ -299,6 +328,21 @@ class LedgerOnRebuild(unittest.TestCase):
             said = {subprocess.run([sys.executable, "-B", "-c", code, str(Path(pl.__file__).parent), td], capture_output=True, text=True,
                                    env={**os.environ, "PYTHONHASHSEED": str(seed), "PYTHONIOENCODING": "utf-8"}).stdout for seed in range(6)}
         self.assertEqual(said, {"['ܣܠܐ', 'ܣܪܐ', 'ܣܠܬ']\n"})
+
+    def test_it_never_writes_where_published_tables_are(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            other, link = Path(td) / "other", Path(td) / "link"
+            other.mkdir()
+            (other / "x.corrections.jsonl").write_text("", encoding="utf-8")
+            link.symlink_to(pl.PUBLISHED / "syriac")
+            for out in (pl.PUBLISHED / "syriac", pl.PUBLISHED, pl.PUBLISHED / "new", link, other):
+                before = sorted((p.name, p.stat().st_mtime_ns) for p in out.glob("*"))
+                with self.assertRaises(SystemExit):
+                    pl.write_lexicon_tsvs("jennings", [], out)
+                with self.assertRaises(SystemExit):
+                    pl.main(["--source", "jennings", "--out-dir", str(out), "--data-dir", td])
+                self.assertEqual(before, sorted((p.name, p.stat().st_mtime_ns) for p in out.glob("*")))
+            self.assertFalse((pl.PUBLISHED / "new").exists())
 
     def test_the_default_output_is_not_the_published_folder(self) -> None:
         source = Path(pl.__file__).read_text(encoding="utf-8")
