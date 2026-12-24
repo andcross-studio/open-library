@@ -108,3 +108,19 @@ test "whether two meanings agree" {
     assert a.shared == ["love", "king"] && a.labels == ["conjunction"] && a.label() == "strong"
     assert g.agree(g.read("house"), g.read("king"), false).label() == "none"
 }
+
+test "a word that is linked and yet weighs little" {
+    let l = latin.nodes.Lexicon.new(latin.bank.Bank.new([])?, [], [])?
+    for (soft, name, want) in [
+        (0.3f64, false, "mapped "), (0.2, false, "review rare: the gloss agrees with rex, the alignment prefers rex"), (0.1, false, "review rare: aligned to rex, the glosses do not agree")
+        (0.3, true, "none proper name: Lewis & Short has only a namesake (Latin rex, ls:rex)"), (0.2, true, "none proper name: no aligned Latin name with a Lewis & Short entry")
+    ] {
+        let n = latin.bible.Number { id: "G1", lemma: "x", used: true, name, sound: "", parts: ["noun"], gloss: "", english: "" }
+        let c = latin.map.Candidate {
+            node: "lemma:1", group: "lemma:1", label: "rex", links: 1, refs: [], units: 1, soft_a: soft, soft_b: soft, times: 5, latin_times: 1, given_source: 0.0, given_node: 0.0
+            agrees: latin.gloss.Agreement { score: 6.0, shared: ["love", "king"], labels: [] }, sounds: 0.0, ls: ["ls:rex"], elem: [], first: "ls:rex", bank: ["lemma:1"], share: 1.0, fits: 1, name: true, status: ""
+        }
+        let d = latin.map.decide(n, [c], 5, [], l, latin.map.patterns()?)
+        assert "${d.status} ${d.reason}" == want
+    }
+}

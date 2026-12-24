@@ -37,8 +37,23 @@ WATCHED = [AL.train, AL.align, AL._best, AL._normalize, B.parse_ref, B.strong_id
            W.read_uniques, W._gender_ok, W.fits, W._citation_infl, W.tackon, W.citation, W.Analyzer.load.__func__, W.Analyzer.analyze, W.Analyzer._is_form, W.Analyzer.lemmas, W.Analyzer.syncope, BU.make_corpus, BU.latin_english,
            DC.name_key, DC.name_similarity, DC.pos_fit, DC.is_function, DC.Candidate.gloss.fget, DC.Candidate.target.fget, DC.candidates, DC._tied, DC.decide_one, DC._name, DC._rare, DC._none_or_review, DC.mark_unresolved, DC._reason_class] + [
     getattr(LT.Lexicon, n) for n in ("nodes_of", "word_nodes", "unknown_nodes", "entries", "_follow_see", "_entry_rank", "lila_of", "name_like", "pos_of", "label")]
+LIGHT = "a word that is linked and yet weighs less than half: no verse here has one, so latin_tests.blood tests it by itself"
+# Choices that only the whole texts take both ways, for --part.
+WHOLE = {
+    "and not (len(glossed) > 1 and _tied(glossed[0], glossed[1])):": (1, "a rare number whose meaning two homographs have"),
+    "hit = next((c for c in cands if c.node == o.node), None)": (1, "a ruling for a word the verses give too"),
+    "if hit is None:  # a council decision for a node the alignment did not propose": (1, "the same"),
+    "rivals = [m for m in best[1:] if _tied(m, lead)]": (1, "a rare number with two homographs"),
+    "if rivals:": (1, "the same"),
+    "if self.entry_lila.get(t) in group and t not in out[:1]:": (2, "a pointer to a variant of the same word"),
+    "return [t] + [x for x in out if x != t]": (1, "the same"),
+}
 # Choices that can't go the other way, by the line they stand in: how many, and why.
 NEVER = {
+    "if self.entry_lila.get(t) in group and t not in out[:1]:": (1, "an entry never points to its own spelling"),
+    'named = sorted([c for c in cands if c.gloss in ("name", "strong") and c.name_like': (1, LIGHT),
+    'if _soft(lead) >= MIN_SOFT and lead.gloss in ("strong", "name") and lead.pos_fit and lead.target:': (1, LIGHT),
+    'glossed = sorted([c for c in cands if c.gloss in ("strong", "name") and _soft(c) >= MIN_SOFT / 2 and c.pos_fit and c.target],': (1, LIGHT),
     "if z <= 0:": (1, "some weight is always above nothing"),
     "if z > 0:": (1, "what is counted is above nothing"),
     "if i != NULL and z > 0 and w / z >= KEEP * 10:": (1, "some weight is always above nothing"),
@@ -112,6 +127,11 @@ def damaged(job):
     os.makedirs(d / "texts")
     subprocess.run([sys.executable, "-B", "-I", str(ROOT / "blood/latin/compare_links.py"), "make", str(lexicon), str(d), str(100 + i)], check=True)
     C.load = lambda *a: []
+    with zipfile.ZipFile(d / "in/LiLa_Lemma-Bank-V1.2.zip", "a") as z:   # two compounds, one a noun there
+        name = z.namelist()[0]
+        bank = z.read(name).decode("utf-8")
+    with zipfile.ZipFile(d / "in/LiLa_Lemma-Bank-V1.2.zip", "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr(name, bank + "".join(f'\n\nlilaLemma:{9999990 + k} a lila:Lemma ; rdfs:label "{w}" ; lila:hasPOS lila:{p} ; ontolex:writtenRep "{w}" .' for k, (w, p) in enumerate([("unusquisque", "noun"), ("unusquisque", "pronoun"), ("unaquaeque", "noun")])) + "\n")
     t = d / "texts"
     for f in os.listdir(texts):
         if f.endswith((".md", "LICENCE.txt")):
@@ -159,7 +179,9 @@ def damaged(job):
                     return m[1] + " ".join(w[:2]) + "\n"
                 if y < .08:
                     return m[1] + "\\f + \\ft et deus\\f* \\w " + m[2] + " \\w* verbum\\qs*Sela \\nd Dominus\\nd*\n"
-                if y < .3:
+                if y < .2:   # of any length, for the limits a verse is joined to the next by
+                    return m[1] + " ".join(r.choice(WORDS + w) for _ in range(r.randrange(1, 50))) + "\n"
+                if y < .4:
                     k = r.randrange(len(w))
                     x = r.choice(WORDS)
                     w[k] = x if r.random() < .5 else w[k] + r.choice(["que", "ne", "ve", "cum", "x"])
@@ -171,7 +193,7 @@ def damaged(job):
     s = (t / "whitaker-DICTLINE.GEN").read_text(encoding="latin-1").split("\n")
     line = lambda stem, gram, meaning: f"{stem:19}{stem:19}{stem:19}{stem:19}{gram:24}X X X A O {meaning}"
     out = [line("first", "N      1 1 F T", "| of nothing"), line("xenauiss", "N      3 1 F T", "a made word"), line("n", "N", "noun"), line("n", "N      x 1 F", "noun"), line("n", "N      3 1", "noun"), line("n", "N      3 1 M", "noun"),
-           line("v", "V      1 1", "verb"), line("aq", "N      1 1 X T", "water"), line("qu", "PRON   1 0 X", "(w/-cumque) not alone"), line("qu", "PACK   8 8 X", "(w/-dam) of no class")]
+           line("v", "V      1 1", "verb"), line("aq", "N      1 1 X T", "water"), line("qu", "PRON   1 0 X", "(w/-cumque) not alone"), *(line("qu", "PACK   1 0 INDEF", f"(w/-{x}) any {x}") for x in TACKONS), line("qu", "PACK   8 8 X", "(w/-dam) of no class")]
     for x in s:
         y = r.random()
         if y < .3:
@@ -195,7 +217,7 @@ def damaged(job):
             if len(c) > 6 and r.random() < .4:
                 c[5] = r.choice(["N:N-M-P", "G:N-F", "H:Adv", "G:V/G:N", "x", "", "G:PREP", "A:DemP", "G:PRT", "G:INJ", "G:A"])
                 c[6] = r.choice([c[6], "", "love", "house, king", "who", "sincerity; truth"])
-                rows[k] = "\t".join(c if r.random() < .9 else c[:6])
+                rows[k] = "\t".join(c if r.random() < .9 else c[:r.choice([6, 7])])
         (t / f).write_text("\ufeff" + "\n".join(rows), encoding="utf-8")
     s = (t / "strongsgreek.xml").read_text(encoding="utf-8")
     (t / "strongsgreek.xml").write_text(re.sub(r"<(greek|kjv_def|strongs_def)\b[^>]*?(/>|>.*?</\1>)", lambda m: "" if r.random() < .02 else m[0], s, flags=re.S), encoding="utf-8")
@@ -225,7 +247,25 @@ def damaged(job):
 
 
 WORDS = ("Jordanem Abrahæ Isaac Salomonem Jacobum Aaronis Josephi Nabuchodonosor Philippos Thomæ vult vultis nosti abiit audisset amasse amasti portarunt cognorat unusquisque quidam quædam quodcumque quisquam mecum nobiscum tecum idem eadem ejusdem "
-         "eumdem deusque estne siccine sive neve quis quibus aliquis sum esse fuit futurus est eamus cælum cælus ait aiunt inquit cœpit odit memini mille centum duo prima xyz a Abel que ne × xenasse").split()
+         "eumdem deusque estne siccine sive neve quis quibus aliquis sum esse fuit futurus est eamus cælum cælus ait aiunt inquit cœpit odit memini mille centum duo prima xyz a Abel que ne × xenasse unaquæque").split()
+
+
+TACKONS = [*sorted(W._QUI_TACKONS), "nam", "piam", "que"]
+WORDS += [q + x for x in TACKONS for q in ("qui", "quis", "quem")] + ["por" + a for a, _ in W.Analyzer._SYNCOPE]
+
+
+def tables():
+    """The lists and limits in Blood that aren't the Python's."""
+    source = {f: Path(__file__).with_name(f + ".blood").read_text(encoding="utf-8") for f in ("words", "nodes", "gloss", "map")}
+
+    def rows(f, name):
+        return re.findall(r'"([^"]*)"', re.search(rf"const {name}: [^=]*= \[(.*?)\n?\]\n", source[f], re.S)[1])
+    flat = lambda ps: [x for p in ps for x in p]
+    endings = re.search(r"for suf, rep in \((.*?)\):\n", open(GL.__file__, encoding="utf-8").read(), re.S)[1]
+    want = {
+        ("words", "SHORT"): flat(W.Analyzer._SYNCOPE), ("nodes", "NAMES"): flat((a, " ".join(x or "-" for x in b)) for a, b in LT.Lexicon._NAME_ENDINGS), ("map", "FOLDED"): flat(DC._NAME_FOLD),
+        ("gloss", "EMPTY"): sorted(GL.STOP), ("gloss", "LATIN"): sorted(GL.LATIN_STOP), ("gloss", "SMALL"): sorted(GL.FUNCTION_STEMS), ("gloss", "LABELS"): flat(GL.FEATURES.items()), ("gloss", "ENDINGS"): re.findall(r'"([^"]*)"', endings)}
+    return [f"{n} isn't the Python's" for (f, n), w in want.items() if rows(f, n) != w]
 
 
 def turned(chapters, at):
@@ -269,7 +309,8 @@ def main():
             for x in bad[:5]:
                 print("  " + x[:900])
             failed |= bool(bad)
-    wrong = [f"went one way only, {x}" for x in one_way(went, WATCHED, NEVER)]
+    wrong = [f"went one way only, {x}" for x in one_way(went, WATCHED, NEVER | (WHOLE if "--part" in sys.argv else {}))]
+    wrong += tables()
     for x in wrong:
         print(x)
     return failed or bool(wrong)
