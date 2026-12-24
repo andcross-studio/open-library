@@ -1,0 +1,283 @@
+/// The dictionary lines a Latin word can be a form of, by William Whitaker's WORDS data: a stem and an ending that agree. The verses, not this,
+/// decide among them. As pipelines/latin-vulgate/strongs-align/whitaker.py, choice for choice.
+namespace latin.words
+
+pub struct Line {
+    pub id: u64   // its line in DICTLINE; 0 for esse, which the data leaves out
+    pub stems: Vec<str>, pub pos: str, pub which: i64, pub variant: i64, pub gender: str, pub kind: str, pub meaning: str, pub citation: str
+    tackon: str   // the ending it can't do without: quis-que, i-dem
+}
+
+struct Ending { pos: str, which: i64, variant: i64, fields: Vec<str>, stem: u64, ending: str, common: str }
+
+pub struct Bad { pub why: str }
+
+fn inflected(pos: str) -> bool { one_of(pos, ["N", "ADJ", "V", "VPAR", "SUPINE", "PRON", "NUM", "PACK"]) }
+fn one_of(s: str, list: [str]) -> bool { for x in list { if x == s { return true } }; false }
+
+/// The part of speech as the lexicons name it.
+pub fn Line.part(e: Line) -> str {
+    if e.pos == "N" && e.kind == "N" { return "proper_noun" }
+    match e.pos {
+        "N" => "noun", "ADJ" => "adjective", "V" => "verb", "ADV" => "adverb", "PREP" => "preposition", "CONJ" => "conjunction", "INTERJ" => "interjection", "PRON" | "PACK" => "pronoun"
+        "NUM" => "numeral", _ => "other"
+    }
+}
+
+const PATTERNS: [(str, str); 2] = [
+    ("line", r"^(.{19})(.{19})(.{19})(.{19})(\S+)(.*?)\s([A-Z]) ([A-Z]) ([A-Z]) ([A-Z]) ([A-Z]) (.*)$"), ("tackon", r"^\(w/-([a-z]+)")
+]
+
+pub fn patterns() -> textkit.Patterns fails { regex.Refused } { textkit.Patterns.from([(n.clone(), p.clone()) for (n, p) in PATTERNS])? }
+
+fn split(s: str) -> Vec<str> { let t = textkit.squash(s); if t.is_empty() { [] } else { t.split(" ") } }
+fn number(s: str) -> i64 fails { Bad } { try { std.text.parse_i64(s)? } catch { _ => { fail Bad { why: "$s should be a number" } } } }
+fn digits(s: str) -> bool { for i in 0..s.len() { if !std.text.is_ascii_digit(s.byte(i)) { return false } }; !s.is_empty() }
+
+fn dictionary(p: textkit.Patterns, text: str) -> Vec<Line> fails { Bad } {
+    let out: Vec<Line> = []
+    let n: u64 = 0
+    for raw in text.split("\n") {
+        n += 1
+        let line = raw.clone()
+        for _ in std.num.min(textkit.length(raw), 110)..110 { line.push(" ") }
+        let .Some(g) = p.find("line", line, 0) else { continue }
+        let cell: Vec<str> = [if x is .Some(at) { line[at.lo..at.hi].clone() } else { "" } for x in g]
+        let stems: Vec<str> = [if textkit.strip(cell[k], "") == "zzz" { "" } else { latin.form.norm(cell[k]) } for k in 1..5u64]
+        let pos = cell[5].clone()
+        let rest = split(cell[6])
+        let meaning = textkit.strip(cell[12], "")
+        if meaning.starts_with("|") && !out.is_empty() {   // more senses of the line above
+            let last = out.len() - 1
+            if out[last].stems == stems && out[last].pos == pos {
+                let from: u64 = 0
+                while from < meaning.len() && meaning.byte(from) == '|' { from += 1 }
+                out[last].meaning.push(" ${meaning[from..]}")
+                continue
+            }
+        }
+        let e = Line { id: n, stems, pos: pos.clone(), which: 0, variant: 0, gender: "", kind: "", meaning, citation: "", tackon: "" }
+        if inflected(pos) && rest.len() >= 2 && digits(rest[0]) {
+            e.which = number(rest[0])?
+            e.variant = number(rest[1])?
+            let more = if pos == "N" { e.gender = if rest.len() > 2 { rest[2].clone() } else { "X" }; 3u64 } else { 2 }
+            if rest.len() > more { e.kind = rest[more].clone() }
+        } else if !rest.is_empty() { e.kind = rest[0].clone() }
+        out.push(e)
+    }
+    out.push(Line { id: 0, stems: ["s", "", "fu", "fut"], pos: "V", which: 5, variant: 1, gender: "", kind: "TO_BEING", meaning: "be; exist; (also used to form verb perfect passive tenses) with NOM PERF PPL", citation: "sum", tackon: "" })
+    out
+}
+
+fn endings(text: str) -> Vec<Ending> fails { Bad } {
+    let out: Vec<Ending> = []
+    for raw in text.split("\n") {
+        let t = split(raw.split("--")[0])
+        let n = t.len()
+        if n < 4 { continue }
+        let none = t[n - 3] == "0"
+        let at = if none { n - 4 } else { n - 5 }
+        let fields = t.slice(1, at)
+        let e = Ending { pos: t[0].clone(), which: 0, variant: 0, fields: [], stem: number(t[at])?.to_u64(), ending: if none { "" } else { latin.form.norm(t[n - 3]) }, common: t[n - 1].clone() }
+        if inflected(e.pos) { e.which = number(fields[0])?; e.variant = number(fields[1])?; fields = fields.slice(2, fields.len()) }
+        e.fields = fields
+        out.push(e)
+    }
+    out
+}
+
+/// A verb's participles and supines are of its family.
+fn family(pos: str) -> str { if pos == "VPAR" || pos == "SUPINE" { "V" } else { pos.clone() } }
+
+fn genders(a: str, b: str) -> bool { a == b || a == "X" || a.is_empty() || b == "X" || b.is_empty() || (a == "C" && one_of(b, ["M", "F"])) || (b == "C" && one_of(a, ["M", "F"])) }
+
+/// Whether an ending goes with a line. `citing`: the form qui and quis are cited by may come from any line of their class.
+fn fits(i: Ending, e: Line, citing: bool) -> bool {
+    if family(i.pos) != e.pos && !(e.pos == "PACK" && i.pos == "PRON") { return false }
+    if citing && (e.pos == "PRON" || e.pos == "PACK") && e.which == 1 && i.which == 1 { return true }
+    if !inflected(i.pos) { return true }
+    if i.which != 0 && i.which != e.which { return false }
+    if i.variant != 0 && e.variant != 0 && i.variant != e.variant { return false }
+    !(i.pos == "N" && i.fields.len() >= 3 && !genders(i.fields[2], e.gender))
+}
+
+fn place(s: str, among: str) -> i64 { let i: i64 = 0; for c in among.split(" ") { if c == s { return i }; i += 1 }; -1 }
+const COMMON: str = "A B C D E F I M N"
+fn flag(b: bool) -> i64 { if b { 1 } else { 0 } }
+
+/// How near an ending comes to giving the form a word is cited by; .None when it can't. The least is taken.
+fn rank(i: Ending, e: Line) -> Option<Vec<i64>> {
+    if !fits(i, e, true) || (e.stems[i.stem - 1].is_empty() && e.id != 0) { return .None }
+    let f = i.fields
+    let other = flag(i.variant != e.variant)
+    if one_of(e.pos, ["N", "PRON", "PACK", "ADJ", "NUM"]) {
+        if i.pos != (if e.pos == "PACK" { "PRON" } else { e.pos.clone() }) || f.len() < 3 { return .None }
+        let form = place("${f[0]}-${f[1]}", "NOM-S NOM-P GEN-S GEN-X GEN-P")
+        if form < 0 { return .None }
+        if e.pos == "ADJ" && f.len() >= 4 && f[3] != "POS" && f[3] != "X" { return .None }
+        if e.pos == "NUM" && (f.len() < 4 || f[3] != "CARD") { return .None }
+        let g = place(f[2], "M C X F N")
+        if g < 0 { g = 9 }
+        if e.pos == "N" { return .Some([form, other, 0, 0]) }
+        if (e.pos == "PRON" || e.pos == "PACK") && e.which == 1 {   // the family of qui and quis has a line for each form
+            let common = if e.pos == "PACK" { !one_of(e.tackon, ["dam", "cumque", "cunque", "libet", "lubet"]) } else { e.kind == "INTERR" || e.kind == "INDEF" }
+            g = if f[2] == (if common { "C" } else { "M" }) { 0 } else { g + 1 }
+        }
+        return .Some([form, g, place(i.common, COMMON), other])
+    }
+    if e.pos != "V" || i.pos != "V" || f.len() < 5 || f[2] != "IND" || f[4] != "S" { return .None }
+    let tense = if e.kind == "PERFDEF" { "PERF" } else { "PRES" }
+    if f[0] != tense || f[1] != (if e.kind == "DEP" { "PASSIVE" } else { "ACTIVE" }) { return .None }
+    if f[3] == (if e.kind == "IMPERS" { "3" } else { "1" }) { return .Some([0, other, 0, 0]) }
+    let person = place(f[3], "0 1 2 3")
+    if person > 0 { .Some([1, other, person, 0]) } else { .None }   // aio, which has ait
+}
+
+fn less(a: Vec<i64>, b: Vec<i64>) -> bool { for k in 0..a.len() { if a[k] != b[k] { return a[k] < b[k] } }; false }
+
+fn cited(e: Line, all: Vec<Ending>) -> str {
+    if !e.citation.is_empty() { return e.citation.clone() }
+    if !e.tackon.is_empty() || (inflected(e.pos) && !(e.pos == "N" && e.which == 9)) {
+        let best: Option<(Vec<i64>, u64)> = .None
+        for k in 0..all.len() {
+            let .Some(r) = rank(all[k], e) else { continue }
+            let common = place(all[k].common, COMMON)
+            r.push(all[k].stem.to_i64())
+            r.push(if common < 0 { 9 } else { common })
+            let better = match best { .Some((b, _)) => less(r, b), .None => true }
+            if better { best = .Some((r, k)) }
+        }
+        if best is .Some((_, k)) { return "${e.stems[all[k].stem - 1]}${all[k].ending}${e.tackon}" }
+    }
+    if e.stems[0].is_empty() { e.stems[1].clone() } else { e.stems[0].clone() }
+}
+
+/// The English words of a meaning, without the smallest.
+fn meant(s: str) -> Vec<str> {
+    let low = std.text.lower(s)
+    let out: Vec<str> = []
+    let from: u64 = 0
+    for i in 0..low.len() + 1 {
+        if i < low.len() && std.text.is_ascii_lower(low.byte(i)) { continue }
+        if i > from { let w = low[from..i].clone(); if !one_of(w, ["be", "to", "of", "the", "a", "an", "and", "or", "in", "on", "at", "for", "with", "by", "w", "pl", "abb"]) && !out.contains(w) { out.push(w) } }
+        from = i + 1
+    }
+    out
+}
+
+pub struct Words {
+    pub lines: Vec<Line>
+    endings: Vec<Ending>, by_ending: Map<str, Vec<u64>>, by_stem: Map<str, Vec<u64>>, irregular: Map<str, Vec<u64>>, tackons: Vec<u64>
+}
+
+/// `irregular` has forms with no rule (vult); each joins the lines with its part of speech and the most of its meaning (volo).
+pub fn Words.new(p: textkit.Patterns, dictline: str, inflects: str, uniques: str) -> Words fails { Bad } {
+    let all = endings(inflects)?
+    let lines = dictionary(p, dictline)?
+    let by_class: Map<str, Vec<u64>> = Map.new()
+    for k in 0..lines.len() {
+        let e = lines[k].clone()
+        if e.pos == "PACK" || (e.pos == "PRON" && textkit.first(e.meaning, 12).contains("ONLY")) {
+            if p.find("tackon", e.meaning, 0) is .Some(g) { if g[1] is .Some(x) { e.tackon = latin.form.norm(e.meaning[x.lo..x.hi]) } }
+        }
+        e.citation = cited(e, all)
+        by_class.push_entry("${e.pos} ${e.which} ${e.variant}", k)
+        lines[k] = e
+    }
+    let irregular: Map<str, Vec<u64>> = Map.new()
+    let rows: Vec<str> = [r.clone() for r in uniques.split("\n") if !textkit.strip(r, "").is_empty() && !r.starts_with("--")]
+    let k: u64 = 0
+    while k + 2 < rows.len() {
+        let form = latin.form.norm(rows[k])
+        let t = split(rows[k + 1])
+        let words = meant(rows[k + 2])
+        k += 3
+        if t.len() < 3 || !digits(t[1]) { continue }
+        let best: u64 = 0
+        let found: Vec<u64> = []
+        for i in by_class.lookup("${t[0]} ${number(t[1])?} ${number(t[2])?}") ?? [] {
+            if textkit.first(lines[i].citation, 1) != textkit.first(form, 1) { continue }
+            let n: u64 = 0
+            for w in meant(lines[i].meaning) { if words.contains(w) { n += 1 } }
+            if n > best { best = n; found = [] }
+            if n == best && n > 0 { found.push(i) }
+        }
+        for i in found { irregular.push_entry(form.clone(), i) }
+    }
+    let by_ending: Map<str, Vec<u64>> = Map.new()
+    for k in 0..all.len() { by_ending.push_entry(all[k].ending.clone(), k) }
+    let by_stem: Map<str, Vec<u64>> = Map.new()
+    let tackons: Vec<u64> = []
+    for k in 0..lines.len() {
+        let e = lines[k]
+        for s in 0..4u64 { if !e.stems[s].is_empty() || e.id == 0 { by_stem.push_entry("${e.stems[s]} ${s + 1} ${e.pos}", k) } }
+        if !e.tackon.is_empty() { tackons.push(k) }
+    }
+    Words { lines, endings: all, by_ending, by_stem, irregular, tackons }
+}
+
+/// The lines a word can be a form of, as it stands.
+fn Words.analyse(w: Words, word: str) -> Vec<u64> {
+    let found: Vec<(u64, u64)> = []
+    for k in w.irregular.lookup(word) ?? [] { found.push((w.lines[k].id, k)) }
+    for cut in 0..word.len() + 1 {
+        let .Some(all) = w.by_ending.get_view_str(word[cut..]) else { continue }
+        for j in 0..all.len() {
+            let n = w.endings[all[j]]
+            let .Some(lines) = w.by_stem.get_view("${word[..cut]} ${n.stem} ${family(n.pos)}") else { continue }
+            for at in 0..lines.len() { let k = lines[at]; let e = w.lines[k]; if fits(n, e, false) && !(e.pos == "PRON" && !e.tackon.is_empty()) { found.push((e.id, k)) } }
+        }
+    }
+    for k in w.tackons {
+        let t = w.lines[k].tackon
+        if word.len() > t.len() && word.ends_with(t) && w.forms(word[..word.len() - t.len()], w.lines[k]) { found.push((w.lines[k].id, k)) }
+    }
+    found.sort()
+    let out: Vec<u64> = []
+    for (_, k) in found { if out.is_empty() || out[out.len() - 1] != k { out.push(k) } }
+    out
+}
+
+/// Whether a word is a form of a line's pronoun.
+fn Words.forms(w: Words, word: str, e: Line) -> bool {
+    for cut in 0..word.len() + 1 {
+        for i in w.by_ending.lookup(word[cut..].clone()) ?? [] {
+            let n = w.endings[i]
+            if n.pos == "PRON" && e.stems[n.stem - 1] == word[..cut] && fits(n, e, true) { return true }
+        }
+    }
+    false
+}
+
+/// Perfects cut short, and their full endings: abiit is abivit, amasse is amavisse.
+const SHORT: [(str, str); 31] = [
+    ("issent", "iuissent"), ("isset", "iuisset"), ("issem", "iuissem"), ("isse", "iuisse"), ("istis", "iuistis"), ("isti", "iuisti"), ("ierunt", "iuerunt"), ("ierant", "iuerant")
+    ("ierat", "iuerat"), ("ieram", "iueram"), ("ieritis", "iueritis"), ("ierit", "iuerit"), ("ierim", "iuerim"), ("iero", "iuero"), ("iit", "iuit"), ("ii", "iui"), ("assent", "auissent")
+    ("asset", "auisset"), ("asse", "auisse"), ("astis", "auistis"), ("asti", "auisti"), ("arunt", "auerunt"), ("arant", "auerant"), ("arat", "auerat"), ("aram", "aueram")
+    ("esse", "euisse"), ("erunt", "euerunt"), ("osse", "ouisse"), ("osti", "ouisti"), ("ostis", "ouistis"), ("orunt", "ouerunt")
+]
+
+/// The word's lines: of one word, or of two where another hangs on its end (dixitque) or it is two (unusquisque). An empty list where it has none.
+pub fn Words.lemmas(w: Words, printed: str) -> Vec<Vec<u64>> {
+    let word = latin.form.norm(printed)
+    if word.is_empty() { return [] }
+    let whole = w.analyse(word)
+    if !whole.is_empty() { return [whole] }
+    for end in ["que", "ne", "ue", "cum"] {
+        if word.len() <= end.len() + 1 || !word.ends_with(end) { continue }
+        let host = w.analyse(word[..word.len() - end.len()])
+        if !host.is_empty() { return [host, w.analyse(end)] }
+    }
+    for (end, full) in SHORT {
+        if !word.ends_with(end) { continue }
+        let verbs = [k for k in w.analyse("${word[..word.len() - end.len()]}$full") if w.lines[k].pos == "V"]
+        if !verbs.is_empty() { return [verbs] }
+    }
+    let k: u64 = 2
+    while k + 4 < word.len() {
+        let right = [i for i in w.analyse(word[k..]) if w.lines[i].pos == "PACK"]
+        if !right.is_empty() { let left = w.analyse(word[..k]); if !left.is_empty() { return [left, right] } }
+        k += 1
+    }
+    [[]]
+}

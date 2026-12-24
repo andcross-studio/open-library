@@ -5,7 +5,8 @@ namespace latin.tree
 @derive(Eq)
 pub enum Tag { Sense, Orth, Hi, Tr, Itype, Gen, Pos, Mood, Other }
 
-pub struct Node { pub tag: Tag, pub text: str, pub tail: str, pub end: u64, pub italic: bool }   // `end`: the first element after it and all in it
+/// `end` is the first element after it and all in it. `name` and `attrs` are kept only where they are asked for.
+pub struct Node { pub tag: Tag, pub text: str, pub tail: str, pub end: u64, pub italic: bool, pub name: str, pub attrs: Vec<(str, str)> }
 
 pub struct Tree { pub nodes: Vec<Node>, pub key: str, pub id: str, pub n: str, pub kind: str }
 
@@ -34,6 +35,16 @@ fn plain(raw: str) -> str fails { Bad } {
         while end < raw.len() && raw.byte(end) != ';' && end < at + 40 { end += 1 }
         let name = if end < raw.len() { raw[at + 1..std.num.min(end, raw.len())].clone() } else { "" }
         let known = false
+        if name.starts_with("#x") {
+            let c: u64 = 0
+            for i in 2..name.len() {
+                let d = std.text.ascii_lower(name.byte(i))
+                if !std.text.is_ascii_hexdigit(d) || c > 0x10FFFF { fail Bad { why: "the sign &$name; has no meaning here" } }
+                c = c * 16 + if d <= '9' { (d - '0').to_u64() } else { (d - 'a').to_u64() + 10 }
+            }
+            out.push(nfc.text([c.to_u32()]))
+            known = true
+        }
         for (n, sign) in NAMED { if n == name { out.push(sign); known = true; break } }
         if !known { fail Bad { why: "the sign &$name; has no meaning here" } }
         at = end + 1
@@ -59,7 +70,19 @@ fn body(doc: str) -> str {
 }
 
 /// Every element `name` of the document as a tree. None may stand inside another.
-pub fn read(doc: str, name: str) -> Vec<Tree> fails { Bad, xml.Error } {
+pub fn read(doc: str, name: str) -> Vec<Tree> fails { Bad, xml.Error } { scan(doc, name, false)? }
+
+/// The same, with each element's name and attributes.
+pub fn read_whole(doc: str, name: str) -> Vec<Tree> fails { Bad, xml.Error } { scan(doc, name, true)? }
+
+fn attributes(t: xml.Token, b: [u8]) -> Vec<(str, str)> fails { Bad } {
+    let out: Vec<(str, str)> = []
+    let all = t.attrs(b)
+    while all.next(b) is .Some(a) { out.push((string(a.qualified(b)), plain(string(a.raw_value(b)).replace("\n", " ").replace("\t", " "))?)) }
+    out
+}
+
+fn scan(doc: str, name: str, whole: bool) -> Vec<Tree> fails { Bad, xml.Error } {
     let out: Vec<Tree> = []
     let s = xml.Scanner.new()
     let bytes = std.bytes.of_str(body(doc))
@@ -78,18 +101,18 @@ pub fn read(doc: str, name: str) -> Vec<Tree> fails { Bad, xml.Error } {
                     if !t.named(b, name) { continue }
                     head = Tree { nodes: [], key: attribute(t, b, "key")?, id: attribute(t, b, "id")?, n: attribute(t, b, "n")?, kind: attribute(t, b, "type")? }
                 } else if t.named(b, name) { fail Bad { why: "an entry inside ${head.key}" } }
-                nodes.push(Node { tag: tag(string(t.qualified(b))), text: "", tail: "", end: 0, italic: attribute(t, b, "rend")? == "ital" })
+                nodes.push(Node { tag: tag(string(t.qualified(b))), text: "", tail: "", end: 0, italic: attribute(t, b, "rend")? == "ital", name: if whole { string(t.qualified(b)) } else { "" }, attrs: if whole { attributes(t, b)? } else { [] } })
                 open.push(nodes.len() - 1)
                 last = .None
                 if t.kind is .StartTag { continue }
             }
-            .Text => {
+            .Text | .Cdata => {
                 if open.is_empty() { continue }
-                let words = plain(string(t.content(b)))?
+                let raw = string(t.content(b))
+                let words = if t.kind is .Cdata { raw } else { plain(raw)? }
                 match last { .Some(i) => { nodes[i].tail.push(words) }, .None => { nodes[open[open.len() - 1]].text.push(words) } }
                 continue
             }
-            .Cdata => { fail Bad { why: "an unparsed part, which neither book has" } }
             .EndTag => { if open.is_empty() { continue } }
             _ => { continue }
         }
@@ -118,6 +141,25 @@ fn Tree.gather(t: Tree, i: u64, mut out: str) {
     out.push(t.nodes[i].text)
     let k = i + 1
     while k < t.nodes[i].end { t.gather(k, mut out); out.push(t.nodes[k].tail); k = t.nodes[k].end }
+}
+
+/// The element's own children by that name, the first of them.
+pub fn Tree.child(t: Tree, i: u64, name: str) -> Option<u64> {
+    let k = i + 1
+    while k < t.nodes[i].end { if t.nodes[k].name == name { return .Some(k) }; k = t.nodes[k].end }
+    .None
+}
+
+/// An attribute, or "".
+pub fn Tree.said(t: Tree, i: u64, name: str) -> str { for (n, v) in t.nodes[i].attrs { if n == name { return v.clone() } }; "" }
+
+/// The pieces of text in an element, with a space between.
+pub fn Tree.pieces(t: Tree, i: u64) -> str { let out: Vec<str> = []; t.each(i, mut out); std.text.join(out, " ") }
+
+fn Tree.each(t: Tree, i: u64, mut out: Vec<str>) {
+    if !t.nodes[i].text.is_empty() { out.push(t.nodes[i].text.clone()) }
+    let k = i + 1
+    while k < t.nodes[i].end { t.each(k, mut out); if !t.nodes[k].tail.is_empty() { out.push(t.nodes[k].tail.clone()) }; k = t.nodes[k].end }
 }
 
 pub fn Tree.squashed(t: Tree, i: u64) -> str { textkit.squash(t.words(i)) }

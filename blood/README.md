@@ -8,7 +8,7 @@
 | `release/` | packs data into release archives, one kind of licence in each, and checks a packed release |
 | `nfc/` | Unicode's composed form (NFC), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
 | `syriac/` | the Syriac Peshitta: text in one form, its verses from the OCR's page files, the entries of two Syriac lexicons, and the lexicon's word for each word of a text |
-| `latin/` | the entries of two Latin dictionaries, each linked to its word in the LiLa Lemma Bank |
+| `latin/` | the entries of two Latin dictionaries, each linked to its word in the LiLa Lemma Bank, and the Latin words for each Strong's number |
 | `textkit/` | patterns by name, and a text without what stands around it |
 | `licences/` | the open licences data may carry here, and what may go into what |
 | `tool` | builds one of these when its sources change, then runs it |
@@ -91,6 +91,19 @@ It writes `links.tsv`, `review.tsv` and `stats.json` to the byte as `build.py` d
 It stops where a form is filed under a lemma the bank hasn't, which the Python only finds when it needs that lemma. `latin/compare_links.py` holds
 the two against each other, on damaged books too. It and `syriac/compare_analyser.py` also check, with `both_ways.py`, that each choice the Python
 makes went both ways in what they compared.
+
+The Latin for each Strong's number, learnt from the verses of the Greek, the Hebrew and the Vulgate:
+
+```sh
+S=pipelines/latin-vulgate/strongs-align
+python3 -I $S/fetch.py                                                      # the pinned texts and lexicons
+blood/tool latin map --inputs $L/.data/raw --decisions $L/data --links DIR/links.tsv --texts $S/.data/raw --rulings $S/data --out DIR2
+```
+
+It writes `map.tsv`, `review.tsv`, `none.tsv`, `evidence.tsv` and `stats.json` to the byte as `build.py` does, in half a minute instead of twelve, but
+not `manifest.json`. It stops at a ruling for a word that neither the bank nor the books have, which the Python prints. The weights the two reach differ
+in the fifteenth digit, so both take weights that agree to nine digits for equal, and the first of them. `latin/compare_map.py` holds the two
+against each other, on damaged texts too.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

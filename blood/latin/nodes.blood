@@ -1,0 +1,247 @@
+/// What a Latin word of the Vulgate may be in the lexicons, by names that say where each comes from: `lemma:1` a word of the LiLa bank, `ls:rex` a
+/// Lewis & Short entry the bank hasn't, `ww:rex|noun` a word only WORDS has, `form:abraham` one nobody has. And back: the entries a name stands for.
+/// As pipelines/latin-vulgate/strongs-align/latin.py, choice for choice.
+namespace latin.nodes
+
+pub struct Lexicon {
+    pub bank: latin.bank.Bank, pub entries: Vec<latin.entry.Entry>
+    links: Map<str, Vec<u64>>   // a bank word's entries, as links.tsv has them
+    linked: Map<str, str>   // an entry's bank word
+    at: Map<str, u64>, by_norm: Map<str, Vec<u64>>, under: Map<str, Vec<u64>>
+}
+
+pub struct Bad { pub why: str }
+
+/// `links`: each entry with its bank word, in the order of links.tsv.
+pub fn Lexicon.new(move bank: latin.bank.Bank, move entries: Vec<latin.entry.Entry>, links: Vec<(str, str)>) -> Lexicon fails { Bad } {
+    let l = Lexicon { bank: move bank, entries: move entries, links: Map.new(), linked: Map.new(), at: Map.new(), by_norm: Map.new(), under: Map.new() }
+    for i in 0..l.entries.len() {
+        let e = l.entries[i]
+        l.at.insert(e.id.clone(), i)
+        if e.source == "ls" && e.kind != "spur" { l.by_norm.push_entry(e.norm.clone(), i) }
+    }
+    for (entry, word) in links {
+        if word.is_empty() { continue }
+        let .Some(i) = l.at.lookup(entry) else { fail Bad { why: "the links name $entry, which isn't in the books" } }
+        l.links.push_entry(word.clone(), i)
+        l.linked.insert(entry.clone(), word.clone())
+    }
+    for i in 0..l.bank.items.len() { let p = l.bank.items[i].parent; if !p.is_empty() { l.under.push_entry(p.clone(), i) } }
+    l
+}
+
+fn one_of(s: str, list: Vec<str>) -> bool { list.contains(s) }
+
+/// What a part of speech of WORDS may be in the others.
+fn may_be(pos: str) -> Vec<str> {
+    match pos {
+        "noun" => ["noun", "proper_noun"], "proper_noun" => ["proper_noun", "noun"], "adjective" => ["adjective", "numeral", "pronoun"], "verb" => ["verb"], "adverb" => ["adverb", "conjunction", "particle"]
+        "preposition" => ["preposition", "adverb"], "conjunction" => ["conjunction", "adverb", "particle"], "interjection" => ["interjection"], "pronoun" => ["pronoun", "adjective"]
+        "numeral" => ["numeral", "adjective"], _ => [pos.clone()]
+    }
+}
+
+fn class(e: latin.words.Line) -> str {
+    match e.pos {
+        "N" => if e.which >= 1 && e.which <= 5 { "n${e.which}" } else { "" }
+        "V" => if e.which >= 1 && e.which <= 4 { "v${e.which}" } else if e.which == 5 || e.which == 6 { "virr" } else { "" }
+        "ADJ" => if e.which == 1 || e.which == 2 { "a12" } else if e.which == 3 { "a3" } else { "" }
+        _ => ""
+    }
+}
+
+/// How well a bank word of the right form fits a line: no conflict of class or gender, then one with entries, then a name for a name, then the same
+/// part of speech.
+fn Lexicon.fit(l: Lexicon, e: latin.words.Line, i: latin.bank.Item) -> i64 {
+    let score: i64 = 16
+    let c = class(e)
+    if !c.is_empty() && !i.class.is_empty() && i.class != "inv" && c != i.class { score -= 8 }
+    if e.pos == "N" && i.genders != 0 {
+        let g: u32 = match e.gender { "M" => 1, "F" => 2, "N" => 4, _ => 0 }
+        if g != 0 && g & i.genders == 0 { score -= 8 }
+    }
+    if l.links.contains(i.id) { score += 4 }
+    if !(e.pos == "N" && (e.kind == "N") != (i.pos == "proper_noun")) { score += 2 }
+    if e.part() == "other" || e.part() == i.pos { score += 1 }
+    score
+}
+
+pub fn Lexicon.of_line(l: Lexicon, e: latin.words.Line) -> Vec<str> {
+    let pos = e.part()
+    let ok = may_be(pos)
+    let best: i64 = -1
+    let out: Vec<str> = []
+    let here = l.bank.find(e.citation)
+    for k in here {
+        let i = l.bank.items[k]
+        if !one_of(i.pos, ok) { continue }
+        let s = l.fit(e, i)
+        if s > best { best = s; out = [] }
+        if s == best { out.push(i.id.clone()) }
+    }
+    if !out.is_empty() { return out }
+    for k in l.by_norm.lookup(e.citation) ?? [] { let x = l.entries[k]; if x.pos.is_empty() || one_of(x.pos, ok) { out.push(x.id.clone()) } }
+    // else a word of its spelling that the bank has as another part of speech: mille, a numeral there
+    if out.is_empty() { for k in here { let i = l.bank.items[k]; if l.links.contains(i.id) && i.pos != "proper_noun" { out.push(i.id.clone()) } } }
+    if out.is_empty() { ["ww:${e.citation}|$pos"] } else { out }
+}
+
+/// A name's endings, and what the dictionaries print for them: Jordanem is Iordanes or Jordanis.
+const NAMES: [(str, str); 13] = [
+    ("orum", "us i"), ("ibus", "is es -"), ("ae", "a e es am as"), ("am", "a as"), ("as", "a"), ("em", "is es -"), ("um", "us um"), ("is", "us es -"), ("os", "us"), ("i", "us is"), ("o", "us"), ("e", "es a"), ("en", "es")
+]
+
+fn Lexicon.unknown(l: Lexicon, word: str) -> Vec<str> {
+    let w = latin.form.norm(word)
+    let keys: Vec<str> = [w.clone()]
+    let first = textkit.first(word, 1)
+    if std.text.lower(first) != first {
+        for (end, others) in NAMES {
+            if !w.ends_with(end) || w.len() <= end.len() + 2 { continue }
+            for x in others.split(" ") { keys.push("${w[..w.len() - end.len()]}${if x == "-" { "" } else { x.clone() }}") }
+        }
+    }
+    for k in keys {
+        let all: Vec<str> = [l.bank.items[i].id.clone() for i in l.bank.find(k) if l.bank.items[i].pos == "proper_noun" || l.bank.items[i].pos == "noun"]
+        if all.is_empty() { continue }
+        let linked: Vec<str> = [x.clone() for x in all if l.links.contains(x)]
+        return if linked.is_empty() { all } else { linked }
+    }
+    ["form:$w"]
+}
+
+/// For each word a printed word is made of, the names it may have. A compound the bank has whole stays whole.
+pub fn Lexicon.of_word(l: Lexicon, w: latin.words.Words, of_line: Vec<Vec<str>>, word: str) -> Vec<Vec<str>> {
+    let parts = w.lemmas(word)
+    if parts.len() == 2 {
+        let pack = false
+        for k in parts[1] { if w.lines[k].pos == "PACK" { pack = true } }
+        if pack {
+            let whole: Vec<str> = [l.bank.items[i].id.clone() for i in l.bank.find(latin.form.norm(word)) if l.bank.items[i].pos == "pronoun" || l.bank.items[i].pos == "adjective"]
+            if !whole.is_empty() { return [whole] }
+        }
+    }
+    let out: Vec<Vec<str>> = []
+    for lines in parts {
+        if lines.is_empty() { out.push(l.unknown(word)); continue }
+        let one: Vec<str> = []
+        for k in lines { for n in of_line[k] { if !one.contains(n) { one.push(n.clone()) } } }
+        out.push(one)
+    }
+    out
+}
+
+pub fn Lexicon.item(l: Lexicon, node: str) -> Option<u64> { l.bank.at(node) }
+
+/// Whether anybody has it: a name of the bank or of Lewis & Short that isn't there stands for nothing.
+pub fn Lexicon.knows(l: Lexicon, node: str) -> bool { if node.starts_with("lemma:") || node.starts_with("hypolemma:") { l.item(node).is_some() } else { !node.starts_with("ls:") || l.at.contains(node) } }
+fn Lexicon.entry(l: Lexicon, node: str) -> Option<u64> { if node.starts_with("ls:") { l.at.lookup(node) } else { .None } }
+
+/// The entries a name stands for: Lewis & Short's before the Elementary's, the best of each first.
+pub fn Lexicon.entries_of(l: Lexicon, node: str) -> Vec<u64> {
+    if node.starts_with("ls:") {
+        let .Some(me) = l.at.lookup(node) else { return [] }
+        let out: Vec<u64> = [me]
+        if l.linked.lookup(node) is .Some(word) {
+            let more: Vec<(str, u64)> = [(l.entries[i].id.clone(), i) for i in l.links.lookup(word) ?? [] if l.entries[i].source == "elem"]
+            more.sort()
+            for (_, i) in more { out.push(i) }
+        }
+        return out
+    }
+    if node.starts_with("form:") {
+        let word = node[5..].clone()
+        let items = l.bank.find(word)
+        if items.is_empty() { return l.by_norm.lookup(word) ?? [] }
+        let out: Vec<u64> = []
+        for i in items { out.append_move(l.entries_of(l.bank.items[i].id)) }
+        return out
+    }
+    let .Some(me) = l.bank.at(node) else { return [] }
+    let item = l.bank.items[me]
+    let got = l.links.lookup(node) ?? []
+    if got.is_empty() && item.lemma { for h in latin.bank.sorted(l.bank.items, l.under.lookup(node) ?? []) { got.append_move(l.links.lookup(l.bank.items[h].id) ?? []) } }
+    let has = false
+    for i in got { if l.entries[i].source == "ls" { has = true } }
+    if !has {   // Lewis & Short may be filed under a word of the same spelling and a neighbouring part of speech
+        let ok = may_be(item.pos)
+        for k in l.bank.find(item.key) {
+            let i = l.bank.items[k]
+            if k == me || i.key != item.key || !(i.pos == item.pos || one_of(i.pos, ok)) { continue }
+            for x in l.links.lookup(i.id) ?? [] { if l.entries[x].source == "ls" { got.push(x) } }
+        }
+    }
+    // the entry printed as the word is spelled, a full one before a pointer, the lower number
+    let ranked: Vec<(i64, i64, str, u64)> = []
+    for i in got {
+        let e = l.entries[i]
+        let full = e.see.is_empty() && (e.kind == "main" || e.kind == "hapax" || e.kind == "greek")
+        ranked.push(((if e.source == "ls" { 0i64 } else { 4 }) + (if e.norm == item.key { 0i64 } else { 2 }) + (if full { 0i64 } else { 1 }), e.homograph ?? 0, e.id.clone(), i))
+    }
+    ranked.sort()
+    let out: Vec<u64> = []
+    for (_, _, _, i) in ranked { if !out.contains(i) { out.push(i) } }
+    l.pointed(me, out)
+}
+
+/// Where the best entry only points to another (caelus, "v. caelum"), that one first, if it is of a variant of the same word.
+fn Lexicon.pointed(l: Lexicon, me: u64, out: Vec<u64>) -> Vec<u64> {
+    let .Some(first) = out.find_index({ i => l.entries[i].source == "ls" }) else { return out.clone() }
+    let see = l.entries[out[first]].see
+    if see.is_empty() { return out.clone() }
+    let kin: Vec<str> = [l.bank.items[i].id.clone() for i in l.bank.variants(me)]
+    if kin.is_empty() { kin.push(l.bank.items[me].id.clone()) }
+    for t in l.by_norm.lookup(see) ?? [] {
+        let of = l.linked.lookup(l.entries[t].id) ?? ""
+        if of.is_empty() || !kin.contains(of) || t == out[0] { continue }
+        let new: Vec<u64> = [t]
+        for x in out { if x != t { new.push(x) } }
+        return new
+    }
+    out.clone()
+}
+
+/// The bank words of a name.
+pub fn Lexicon.bank_of(l: Lexicon, node: str) -> Vec<str> {
+    if node.starts_with("lemma:") || node.starts_with("hypolemma:") { return [node.clone()] }
+    if node.starts_with("form:") { return [l.bank.items[i].id.clone() for i in l.bank.find(node[5..])] }
+    if node.starts_with("ls:") { if l.linked.lookup(node) is .Some(w) { return [w] } }
+    []
+}
+
+/// Whether it is a proper name, or may be.
+pub fn Lexicon.is_name(l: Lexicon, node: str) -> bool {
+    if l.bank.at(node) is .Some(i) {
+        if l.bank.items[i].pos == "proper_noun" { return true }
+        for e in l.entries_of(node) { if l.entries[e].proper { return true } }
+        return false
+    }
+    if l.entry(node) is .Some(e) { return l.entries[e].proper }
+    node.starts_with("form:") || node.ends_with("|proper_noun")
+}
+
+pub fn Lexicon.part(l: Lexicon, node: str) -> str {
+    if l.bank.at(node) is .Some(i) { return l.bank.items[i].pos.clone() }
+    if l.entry(node) is .Some(e) { return l.entries[e].pos.clone() }
+    if node.starts_with("ww:") { let x = node.split("|"); return x[x.len() - 1].clone() }
+    ""
+}
+
+pub fn Lexicon.label(l: Lexicon, node: str) -> str {
+    if l.bank.at(node) is .Some(i) { return l.bank.items[i].label.clone() }
+    if l.entry(node) is .Some(e) { return l.entries[e].headword.clone() }
+    let at = (try { node.find(":")? } catch { std.NotFound {} => 0 }) + 1
+    node[at..].clone().split("|")[0].clone()
+}
+
+/// The English of a name's entries, and of what they point to.
+pub fn Lexicon.english(l: Lexicon, node: str) -> str {
+    let out: Vec<str> = []
+    for i in few(l.entries_of(node), 3) {
+        out.push(textkit.first(l.entries[i].text, 800))
+        if !l.entries[i].see.is_empty() { for x in few(l.by_norm.lookup(l.entries[i].see) ?? [], 2) { out.push(textkit.first(l.entries[x].text, 800)) } }
+    }
+    std.text.join(out, " ")
+}
+
+fn few(v: Vec<u64>, n: u64) -> Vec<u64> { v.slice(0, std.num.min(n, v.len())) }

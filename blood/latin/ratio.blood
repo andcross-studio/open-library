@@ -1,0 +1,33 @@
+/// How alike two words are, from 0 to 1, as Python's difflib measures it: twice the letters in the runs they share, by all their letters.
+namespace latin.ratio
+
+/// The longest run both have, the first of equals: where it begins in each, and its length.
+fn longest(a: [u32], b: [u32]) -> (u64, u64, u64) {
+    let best: (u64, u64, u64) = (0, 0, 0)
+    let before: Vec<u64> = [0u64 for _ in 0..b.len + 1]
+    for i in 0..a.len {
+        let now: Vec<u64> = [0u64 for _ in 0..b.len + 1]
+        for j in 0..b.len {
+            if a[i] != b[j] { continue }
+            let k = before[j] + 1
+            now[j + 1] = k
+            if k > best.2 { best = (i + 1 - k, j + 1 - k, k) }
+        }
+        before = now
+    }
+    best
+}
+
+fn shared(a: [u32], b: [u32]) -> u64 {
+    if a.len == 0 || b.len == 0 { return 0 }
+    let (i, j, n) = longest(a, b)
+    if n == 0 { return 0 }
+    n + shared(a[..i], b[..j]) + shared(a[i + n..], b[j + n..])
+}
+
+pub fn ratio(a: str, b: str) -> f64 {
+    let x = nfc.scalars(a)
+    let y = nfc.scalars(b)
+    if x.len() + y.len() == 0 { return 1.0 }
+    2.0 * shared(x, y).to_f64() / (x.len() + y.len()).to_f64()
+}

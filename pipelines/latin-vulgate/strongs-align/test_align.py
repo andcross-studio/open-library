@@ -50,6 +50,11 @@ class Align(unittest.TestCase):
         res = AL.align(corpus(units))
         self.assertEqual(best(res, "G2443"), "ut")
 
+    def test_equal_weights_take_the_first_on_every_machine(self):
+        w = 0.1 + 0.2  # 0.30000000000000004, which another machine's arithmetic may make 0.3
+        self.assertEqual(AL._best([(0, 0, 0.1), (1, 1, 0.3), (2, 2, w)]), (1, 1, 0.3))
+        self.assertEqual(AL._best([(0, 0, 0.3), (1, 1, 0.300001)]), (1, 1, 0.300001))
+
     def test_counts(self):
         res = AL.align(corpus([(["G1"], [("a", ("a",))]), (["G1"], [("a", ("a",))])]))
         c = res.corpus

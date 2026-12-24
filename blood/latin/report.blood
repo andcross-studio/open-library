@@ -2,7 +2,7 @@
 namespace latin.report
 
 /// A line of a table: a field with a quote or a break in it stands in quotes.
-fn row(cells: Vec<str>) -> str {
+pub fn row(cells: Vec<str>) -> str {
     let out: Vec<str> = [if c.contains("\"") || c.contains("\t") || c.contains("\n") || c.contains("\r") { "\"${c.replace("\"", "\"\"")}\"" } else { c.clone() } for c in cells]
     "${std.text.join(out, "\t")}\n"
 }
@@ -27,6 +27,17 @@ pub fn links(b: latin.bank.Bank, entries: Vec<latin.entry.Entry>, ls: Vec<latin.
     out
 }
 
+/// To so many decimals.
+pub fn rounded(x: f64, places: u64) -> f64 { try { std.num.parse_f64(std.text.fmt_f64_fixed_ties_even(x, places))? } catch { std.Malformed {} => x } }
+
+/// With so many decimals at most, one at least.
+pub fn decimal(x: f64, places: u64) -> str {
+    let s = std.text.fmt_f64_fixed_ties_even(x, places)
+    let end = s.len()
+    while s.byte(end - 1) == '0' && s.byte(end - 2) != '.' { end -= 1 }
+    s[..end].clone()
+}
+
 /// Two decimals at most, one at least.
 fn short(x: f64) -> str { let s = std.text.fmt_f64_fixed_ties_even(x, 2); if s.ends_with("0") { s[..s.len() - 1].clone() } else { s } }
 
@@ -45,9 +56,9 @@ pub fn review(b: latin.bank.Bank, entries: Vec<latin.entry.Entry>, ls: Vec<latin
 
 const STAGES: [str; 6] = ["exact", "variant", "fuzzy", "override", "review", "none"]
 
-fn put(mut o: std.json.ObjectBuilder, name: str, v: std.json.Value) { o.push(name, v.clone()) }
-fn object() -> std.json.ObjectBuilder { std.json.ObjectBuilder { keys: Vec.new<str>().items, values: Vec.new<std.json.Value>().items } }
-fn whole(n: i64) -> std.json.Value { std.json.Value.from_i64(n) }
+pub fn put(mut o: std.json.ObjectBuilder, name: str, v: std.json.Value) { o.push(name, v.clone()) }
+pub fn object() -> std.json.ObjectBuilder { std.json.ObjectBuilder { keys: Vec.new<str>().items, values: Vec.new<std.json.Value>().items } }
+pub fn whole(n: i64) -> std.json.Value { std.json.Value.from_i64(n) }
 
 fn share(n: i64, of: i64) -> std.json.Value {
     let x = 100.0 * n.to_f64() / std.num.max(1, of).to_f64()
