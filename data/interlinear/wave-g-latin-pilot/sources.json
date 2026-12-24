@@ -43,10 +43,7 @@
     "passage_orig_tokens.tsv": {
       "rows": 55,
       "sha256": "966ec1f2defb8cb949e0455fb292c750daf08f833850200dd065e8e249210c7d"
-    },
-    "passage_word_align.tsv": {
-      "rows": 4374,
-      "sha256": "66091729bf5efa6b4d8f3d3432baa15ece8fad734150f9795da2e495ad8a509e"
     }
-  }
+  },
+  "withdrawn": "passage_word_align.tsv, 2026-12-24: only 61-65% of its links were right."
 }

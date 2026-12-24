@@ -5,8 +5,6 @@ Verifies:
   1. Canonical patristic section-ref parsing & EN <-> Original passage alignment (1:1, 1:N, N:1, sequential)
   2. 6-field raw-DEFLATE wire format roundtrip matching `original.sqlite` `verse.words`
   3. Greek (`grc`), Latin (`la`), and Syriac (`syr`) morphological tagger bridges against `original.sqlite`
-  4. English <-> Original UTF-16 word-span alignment, surrogate safety, and hard-invariant validation
-  5. Additive SQLite schema compatibility and zero lexicon duplication
 
 Run:
     python3 -I cc0/pipelines/patristic-interlinear/test_patristic_interlinear.py -v
@@ -32,12 +30,6 @@ from align_sections import (  # noqa: E402
     parse_canonical_ref,
     parse_roman,
     split_text_proportionally,
-)
-from align_words import (  # noqa: E402
-    align_work_words,
-    u16_slice,
-    validate_patristic_word_align,
-    write_interlinear_sqlite,
 )
 from tag_original import (  # noqa: E402
     GreekOriginalTagger,
@@ -297,78 +289,6 @@ class TestTaggersAndWireFormat(unittest.TestCase):
         self.assertEqual(toks[1].lemma_id, "XS00005")
         self.assertTrue(toks[0].morph.startswith("S-"))
         self.assertTrue(bool(toks[0].translit))
-
-
-class TestWordAlignAndAdditiveSQLite(unittest.TestCase):
-    def setUp(self) -> None:
-        self._tmp = tempfile.TemporaryDirectory()
-        self.tmp_dir = pathlib.Path(self._tmp.name)
-        self.orig_db = _make_mini_original_sqlite(self.tmp_dir / "original.sqlite")
-        self.index = OriginalLexiconIndex(self.orig_db, load_grc_forms=True, load_la_forms=True)
-
-    def tearDown(self) -> None:
-        self._tmp.cleanup()
-
-    def test_word_align_and_additive_sqlite(self) -> None:
-        en_text = "The Church of God sent the word"
-        pair = AlignedPassagePair(
-            en=TextPassage(1, "anf01:ii.ii.i-p1", "1clement", "en", "fathers:anf01", en_text, CanonicalRef(None, 1), "1"),
-            orig_lang="grc",
-            orig_resource="fathers:orig-greek-cc-by-sa",
-            orig_ref="1.1",
-            orig_text="Ἡ ἐκκλησία τοῦ θεοῦ ἀπέστειλεν λόγον",
-            canonical_ref="1 Clem 1",
-            relation="exact",
-            confidence=980,
-        )
-        tg = GreekOriginalTagger(self.index)
-        orig_toks = tg.tag_passage(pair.orig_text)
-        rows, stats = align_work_words([pair], [orig_toks], index=self.index)
-        self.assertGreaterEqual(stats["en_content_aligned_pct"], 75.0)
-
-        # Check key lexical alignments directly on UTF-16 slices
-        aligned_pairs = {(u16_slice(en_text, r[1], r[2]).lower(), r[5]) for r in rows}
-        self.assertIn(("church", "G1577"), aligned_pairs)
-        self.assertIn(("god", "G2316"), aligned_pairs)
-        self.assertIn(("word", "G3056"), aligned_pairs)
-
-        # Embed into a simulated existing item.sqlite (min_app_pack_schema: 1) and verify zero lexicon duplication
-        item_db = self.tmp_dir / "item.sqlite"
-        con = sqlite3.connect(item_db)
-        con.execute("CREATE TABLE passages (id INTEGER PRIMARY KEY, content TEXT NOT NULL)")
-        con.execute("INSERT INTO passages VALUES (1, ?)", (en_text,))
-        con.commit()
-        con.close()
-
-        counts = write_interlinear_sqlite(item_db, [pair], [orig_toks], rows, validate=True)
-        self.assertEqual(counts["passage_section_align"], 1)
-        self.assertEqual(counts["passage_orig_tokens"], 1)
-        self.assertGreater(counts["passage_word_align"], 0)
-
-        con = sqlite3.connect(item_db)
-        tables = {r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-        # Zero lexicon duplication!
-        self.assertNotIn("lexicon", tables)
-        self.assertNotIn("study_article", tables)
-        # Original passages untouched
-        self.assertEqual(con.execute("SELECT content FROM passages WHERE id=1").fetchone()[0], en_text)
-        # 6-field blob decodes cleanly
-        blob = con.execute("SELECT tokens FROM passage_orig_tokens WHERE passage_id=1 AND orig_lang='grc'").fetchone()[0]
-        self.assertEqual(len(decode_tokens_blob(blob)), len(orig_toks))
-        con.close()
-
-    def test_utf16_surrogate_validation_catches_bad_spans(self) -> None:
-        # Emoji '✝️' / non-BMP '𐀀' uses 2 UTF-16 code units!
-        txt = "𐀀 God"
-        # '𐀀' is u16 [0..2), space is [2..3), 'God' is [3..6)
-        self.assertEqual(u16_slice(txt, 3, 6), "God")
-        validate_patristic_word_align({1: txt}, {(1, "grc"): 1}, [(1, 3, 6, "grc", 0, "G2316", "content", 900)])
-        # Mid-surrogate offset 1 must fail!
-        with self.assertRaises(ValueError):
-            validate_patristic_word_align({1: txt}, {(1, "grc"): 1}, [(1, 1, 6, "grc", 0, "G2316", "content", 900)])
-        # Out-of-bounds orig_pos must fail!
-        with self.assertRaises(ValueError):
-            validate_patristic_word_align({1: txt}, {(1, "grc"): 1}, [(1, 3, 6, "grc", 2, "G2316", "content", 900)])
 
 
 if __name__ == "__main__":
