@@ -6,4 +6,10 @@ test "letters and marks join, and marks change places" {
         ("ש\u{5BC}\u{5C1}", "ש\u{5BC}\u{5C1}"), ("\u{FB2A}", "ש\u{5C1}"), ("ܒ\u{308}\u{742}", "ܒ\u{742}\u{308}"), ("\u{212B}", "Å"), ("abc", "abc"), ("", "")
     ] { assert normal(from) == to }
     assert class('a') == 0 && class(0x301) == 230 && class(0x5C1) == 24
+    assert normalize("é", "NFD") == "e\u{301}"
+    assert normalize("ﬁ", "NFKC") == "fi"
+    assert normalize("ﬁ", "NFKD") == "fi"
+    assert normalize("\u{00A0}²\u{1E9B}", "NFKC") == " 2\u{1E61}"
+    assert normalize("\u{1E9B}", "NFKD") == "s\u{307}"
+    assert normalize("\u{FB01}\u{0301}", "NFKC") == "f\u{00ED}"
 }

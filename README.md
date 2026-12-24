@@ -109,7 +109,7 @@ This repository publishes:
 
 | Path | Description | License Bucket |
 |---|---|---|
-| [`cc0/restoration/`](cc0/restoration/) | Transparent "Classic Car Restoration" Ledger schema (`SCHEMA.md`), 28-op validator, exact-match applier, `andcross-book/1` exporter, and Markdown Corrections page generator (`restoration_ledger.py`) | `CC0-1.0` |
+| [`cc0/restoration/`](cc0/restoration/) | Transparent "Classic Car Restoration" Ledger schema (`SCHEMA.md`) and ledger index (`ledgers.json`); 28-op validator, exact-match applier, `andcross-book/1` exporter, and Markdown Corrections page generator in [`blood/restoration/`](blood/restoration/) (`blood/tool restoration`) | `CC0-1.0` |
 | [`cc0/pipelines/pre800-wave3/`](cc0/pipelines/pre800-wave3/) | SHA-256-pinned fetcher, parser, and deterministic emitter for Wave 3 pre-800s patristic writings (English PD, Latin PD, isolated Greek/Wikisource CC BY-SA) | `CC0-1.0` code; PD / isolated `CC BY-SA 4.0` outputs |
 | [`cc0/pipelines/early-historians/`](cc0/pipelines/early-historians/) | Early Non-Christian Historians & Primary Witnesses (Josephus, Philo, Tacitus, Pliny, Suetonius, Julian, Ammianus, Procopius, etc.) with EN↔Greek/Latin section alignment | `CC0-1.0` code; PD English & Latin / isolated `CC BY-SA 4.0` Greek |
 | [`cc0/pipelines/patristic-interlinear/`](cc0/pipelines/patristic-interlinear/) | Patristic & historical English ↔ Greek/Latin/Syriac section & UTF-16 word-span interlinear engine + 6-field raw-DEFLATE morphological tagger | `CC0-1.0` code |
@@ -129,7 +129,7 @@ This repository publishes:
 | [`data/scripture/`](data/scripture/) | `peshitta-nt-mosul1891.tsv` (7,953 verses), `poetic-structure.tsv` (10,018 hub verses), `kjv-versification.tsv`, `lxx-versification.tsv`, & `book-names-i18n.json` | `CC0-1.0` / PD / MIT metadata |
 | [`data/chronology/`](data/chronology/) | Canonical Church History Ages taxonomy (`ages.ts`, `ages.json`, `movements.json`, `chronology.json`) | `CC0-1.0` |
 | [`docs/`](docs/) | Release publishing guide ([`RELEASES.md`](docs/RELEASES.md)), 1st–19th century PD roadmap ([`century-audit-1-1900.md`](docs/century-audit-1-1900.md)), & open World Bibles audit ([`world-bibles-catalog.md`](docs/world-bibles-catalog.md)) | `CC0-1.0` |
-| [`blood/`](blood/) | Blood tools: visitor CLI (`./openlib`), CI hygiene gate (`blood/tool gate`), release exporter (`blood/tool release`), Syriac, Latin/Vulgate, and Wave 3 builders | `CC0-1.0` |
+| [`blood/`](blood/) | Blood tools: visitor CLI (`./openlib`), CI hygiene gate (`blood/tool gate`), release exporter (`blood/tool release`), restoration ledger (`blood/tool restoration`), Syriac, Latin/Vulgate, and Wave 3 builders | `CC0-1.0` |
 | [`cc0/`](cc0/), [`upstream/cc-by/`](upstream/cc-by/), [`upstream/cc-by-sa/`](upstream/cc-by-sa/) | Strict license bucket boundaries for generated datasets | Isolated per [`LICENSING.md`](LICENSING.md) |
 
 ---
@@ -152,8 +152,8 @@ blood/tool gate
 ### 2. Validate & Render a Classic Car Restoration Ledger
 
 ```bash
-python3 -I cc0/restoration/restoration_ledger.py validate path/to/vol.corrections.jsonl
-python3 -I cc0/restoration/restoration_ledger.py render \
+blood/tool restoration validate path/to/vol.corrections.jsonl
+blood/tool restoration render \
   --title "Ante-Nicene Fathers, Vol. I" \
   --ledger path/to/vol.corrections.jsonl \
   --note path/to/corrections-note.md

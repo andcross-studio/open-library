@@ -42,7 +42,7 @@ pub fn class(c: u32) -> u32 {
     if lo * 3 < nfc.table.CLASSES.len && nfc.table.CLASSES[lo * 3] <= c { nfc.table.CLASSES[lo * 3 + 2] } else { 0 }
 }
 
-fn apart(c: u32, mut out: Vec<u32>) {
+fn apart(c: u32, compat: bool, mut out: Vec<u32>) {
     if c >= SYLLABLE && c < SYLLABLE + 11172 {
         let i = c - SYLLABLE
         out.push(LEAD + i / (VOWELS * TRAILS))
@@ -50,11 +50,25 @@ fn apart(c: u32, mut out: Vec<u32>) {
         if i % TRAILS > 0 { out.push(TRAIL + i % TRAILS) }
         return
     }
-    if c < 0xC0 { out.push(c); return }
-    let at = row(nfc.table.APART, c, .None)
-    if at == nfc.table.APART.len || nfc.table.APART[at] != c { out.push(c); return }
-    apart(nfc.table.APART[at + 1], mut out)
-    if nfc.table.APART[at + 2] != 0 { apart(nfc.table.APART[at + 2], mut out) }
+    if c < 0xA0 { out.push(c); return }
+    if c >= 0xC0 {
+        let at = row(nfc.table.APART, c, .None)
+        if at < nfc.table.APART.len && nfc.table.APART[at] == c {
+            apart(nfc.table.APART[at + 1], compat, mut out)
+            if nfc.table.APART[at + 2] != 0 { apart(nfc.table.APART[at + 2], compat, mut out) }
+            return
+        }
+    }
+    if compat {
+        let at = row(nfc.table.COMPAT_IDX, c, .None)
+        if at < nfc.table.COMPAT_IDX.len && nfc.table.COMPAT_IDX[at] == c {
+            let off = nfc.table.COMPAT_IDX[at + 1].to_u64()
+            let len = nfc.table.COMPAT_IDX[at + 2].to_u64()
+            for i in 0..len { apart(nfc.table.COMPAT_PARTS[off + i], true, mut out) }
+            return
+        }
+    }
+    out.push(c)
 }
 
 fn joined(a: u32, b: u32) -> Option<u32> {
@@ -65,12 +79,15 @@ fn joined(a: u32, b: u32) -> Option<u32> {
 }
 
 /// The scalars in NFD: letters and marks apart, each letter's marks in one order.
-pub fn decompose(cs: [u32]) -> Vec<u32> { let classes: Vec<u32> = []; spread(cs, mut classes) }
+pub fn decompose(cs: [u32]) -> Vec<u32> { let classes: Vec<u32> = []; spread(cs, false, mut classes) }
+
+/// The scalars in NFKD: canonical and compatibility decompositions, canonically ordered.
+pub fn decompose_compat(cs: [u32]) -> Vec<u32> { let classes: Vec<u32> = []; spread(cs, true, mut classes) }
 
 /// As decompose, with each scalar's class.
-fn spread(cs: [u32], mut classes: Vec<u32>) -> Vec<u32> {
+fn spread(cs: [u32], compat: bool, mut classes: Vec<u32>) -> Vec<u32> {
     let all: Vec<u32> = Vec.with_capacity(cs.len)
-    for c in cs { apart(c, mut all) }
+    for c in cs { apart(c, compat, mut all) }
     // marks in order of their class, those of one class as they came
     for c in all { classes.push(class(c)) }
     for i in 1..all.len() {
@@ -85,13 +102,7 @@ fn spread(cs: [u32], mut classes: Vec<u32>) -> Vec<u32> {
     all
 }
 
-/// The scalars in NFC.
-pub fn compose(cs: [u32]) -> Vec<u32> {
-    let plain = true
-    for c in cs { if c >= 0x300 { plain = false; break } }
-    if plain { return cs.to_vec() }
-    let classes: Vec<u32> = []
-    let all = spread(cs, mut classes)
+fn pack_composed(all: Vec<u32>, classes: Vec<u32>) -> Vec<u32> {
     let out: Vec<u32> = Vec.with_capacity(all.len())
     let base: Option<u64> = .None   // where in `out` the letter is that a mark could join
     let last: u32 = 0
@@ -110,4 +121,32 @@ pub fn compose(cs: [u32]) -> Vec<u32> {
     out
 }
 
+/// The scalars in NFC.
+pub fn compose(cs: [u32]) -> Vec<u32> {
+    let plain = for c in cs { if c >= 0x300 { break false } } else { true }
+    if plain { return cs.to_vec() }
+    let classes: Vec<u32> = []
+    let all = spread(cs, false, mut classes)
+    pack_composed(all, classes)
+}
+
+/// The scalars in NFKC.
+pub fn compose_compat(cs: [u32]) -> Vec<u32> {
+    let plain = for c in cs { if c >= 0xA0 { break false } } else { true }
+    if plain { return cs.to_vec() }
+    let classes: Vec<u32> = []
+    let all = spread(cs, true, mut classes)
+    pack_composed(all, classes)
+}
+
 pub fn normal(s: str) -> str { text(compose(scalars(s))) }
+
+/// Normalize `s` to one of NFC, NFD, NFKC, NFKD.
+pub fn normalize(s: str, form: str) -> str {
+    let cs = scalars(s)
+    if form == "NFC" { text(compose(cs)) }
+    else if form == "NFD" { text(decompose(cs)) }
+    else if form == "NFKC" { text(compose_compat(cs)) }
+    else if form == "NFKD" { text(decompose_compat(cs)) }
+    else { s.clone() }
+}

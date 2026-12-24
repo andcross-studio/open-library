@@ -1,0 +1,100 @@
+/// Reader-facing Markdown Corrections page generator.
+/// Matches `cc0/restoration/restoration_ledger.py`.
+namespace restoration.render
+
+/// Strip HTML comments from `corrections-note.md` and return non-empty paragraphs.
+pub fn parse_corrections_note(p: restoration.text.TextPatterns, note_markdown: str) -> Vec<str> {
+    let cleaned = ""
+    let at: u64 = 0
+    while p.html_comment.captures_at(note_markdown, at) is .Some(g) {
+        let .Some(all) = g[0] else { break }
+        if all.hi == all.lo { break }
+        cleaned.push(note_markdown[at..all.lo])
+        at = all.hi
+    }
+    cleaned.push(note_markdown[at..])
+    let trimmed = textkit.strip(cleaned, "")
+    if trimmed.is_empty() { return [] }
+
+    let paras: Vec<str> = []
+    let pos: u64 = 0
+    while p.blank_para.captures_at(trimmed, pos) is .Some(g) {
+        let .Some(all) = g[0] else { break }
+        if all.hi == all.lo { break }
+        let piece = textkit.strip(trimmed[pos..all.lo], "")
+        if !piece.is_empty() { paras.push(piece) }
+        pos = all.hi
+    }
+    let tail = textkit.strip(trimmed[pos..], "")
+    if !tail.is_empty() { paras.push(tail) }
+    paras
+}
+
+fn md_escape(s: str) -> str {
+    s.replace("\\", "\\\\").replace("|", "\\|").replace("\n", " ")
+}
+
+priv fn format_cell(s: str, is_none: bool, is_added: bool) -> str {
+    let esc = md_escape(s)
+    if is_none { "*$esc*" }
+    else if is_added { "$esc *(added)*" }
+    else { esc }
+}
+
+/// Render a reader-facing Markdown Corrections page from a ledger and optional note.
+pub fn render_corrections_markdown(
+    p: restoration.text.TextPatterns
+    title: str
+    entries: Vec<restoration.schema.LedgerEntry>
+    corrections_note: str
+    numbering_fixes: Vec<restoration.apply.Fix>
+    places: Map<str, str>
+) -> str {
+    let fixes = restoration.apply.extract_fixes(p, entries, numbering_fixes, places)
+    let house_summary = restoration.apply.aggregate_house_rules(entries)
+    let intro_paragraphs = parse_corrections_note(p, corrections_note)
+
+    let lines: Vec<str> = ["# Corrections — $title", ""]
+
+    for para in intro_paragraphs {
+        lines.push(para.clone())
+        lines.push("")
+    }
+
+    if !house_summary.is_empty() {
+        lines.push("## House Modernisations")
+        lines.push("")
+        lines.push("| Rule | Count | Description |")
+        lines.push("|---|---:|---|")
+        for s in house_summary {
+            lines.push("| `${md_escape(s.rule_id)}` | ${s.count} | ${md_escape(s.description)} |")
+        }
+        lines.push("")
+    }
+
+    let any_table = false
+    for group_key in restoration.schema.VALID_GROUPS {
+        let rows: Vec<restoration.apply.Fix> = [f.clone() for f in fixes if f.group == group_key]
+        if rows.is_empty() { continue }
+        any_table = true
+        lines.push("## ${restoration.schema.group_title(group_key)}")
+        lines.push("")
+        lines.push("| # | Place | Source | Edition | Note |")
+        lines.push("|---:|---|---|---|---|")
+        for f in rows {
+            let was_cell = format_cell(f.was, f.was_none, false)
+            let now_cell = format_cell(f.now, f.now_none, f.now_added)
+            let place_cell = md_escape(if !f.place.is_empty() { f.place } else { f.point })
+            let note_cell = md_escape(f.note)
+            lines.push("| ${f.n} | $place_cell | $was_cell | $now_cell | $note_cell |")
+        }
+        lines.push("")
+    }
+
+    if !any_table && house_summary.is_empty() {
+        lines.push("*No reader-visible corrections recorded.*")
+        lines.push("")
+    }
+
+    "${textkit.strip_end(std.text.join(lines, "\n"), "")}\n"
+}

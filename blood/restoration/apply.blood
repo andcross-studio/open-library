@@ -1,0 +1,403 @@
+/// Exact-match text/normalize applier, house-rule aggregator, and reader-facing fix extractor.
+/// Matches `cc0/restoration/restoration_ledger.py`.
+namespace restoration.apply
+
+pub struct Missed { pub why: str }
+
+pub struct Fix {
+    pub n: u64
+    pub group: str
+    pub point: str
+    pub was: str
+    pub now: str
+    pub note: str
+    pub src: str
+    pub was_none: bool
+    pub now_none: bool
+    pub now_added: bool
+    pub op: str
+    pub source_line: u64
+    pub place: str
+}
+
+pub struct HouseRuleSummary {
+    pub rule_id: str
+    pub count: u64
+    pub block_ids: Vec<str>
+    pub description: str
+}
+
+pub struct ApplyResult {
+    pub order: Vec<str>
+    pub updated: Map<str, str>
+    pub applied_indices: Map<str, Vec<u64>>
+}
+
+/// Apply every `op: "text"` and `op: "normalize"` entry in order.
+/// Fails loudly with `Missed` on unknown block id or missing `wrong` substring.
+pub fn apply_text_ops(blocks: Vec<(str, str)>, entries: Vec<restoration.schema.LedgerEntry>) -> ApplyResult fails { Missed } {
+    let order: Vec<str> = Vec.with_capacity(blocks.len())
+    let updated: Map<str, str> = Map.new()
+    let applied_indices: Map<str, Vec<u64>> = Map.new()
+    for (bid, markup) in blocks {
+        if !updated.contains(bid) { order.push(bid.clone()) }
+        updated.insert(bid.clone(), markup.clone())
+    }
+
+    for idx in 0..entries.len() {
+        let entry = entries[idx]
+        if entry.op == "normalize" {
+            let target = restoration.schema.get_str(entry.data, "id") ?? ""
+            let form = restoration.schema.get_str(entry.data, "form") ?? "NFC"
+            if target != "*" && !updated.contains(target) {
+                fail Missed { why: "${entry.src()}: normalize op targets unknown block id ${restoration.schema.quoted(target)}" }
+            }
+            let ids: Vec<str> = if target == "*" { order.clone() } else { [target.clone()] }
+            for bid in ids {
+                let cur = updated.lookup(bid) ?? ""
+                let norm = nfc.normalize(cur, form)
+                if norm != cur {
+                    updated.insert(bid.clone(), norm)
+                    let list = applied_indices.lookup(bid) ?? []
+                    list.push(idx)
+                    applied_indices.insert(bid.clone(), list)
+                }
+            }
+            continue
+        }
+        if entry.op != "text" { continue }
+        let bid = restoration.schema.get_str(entry.data, "id") ?? ""
+        let wrong = restoration.schema.get_str(entry.data, "wrong") ?? ""
+        let right = restoration.schema.get_str(entry.data, "right") ?? ""
+        let .Some(cur) = updated.lookup(bid) else {
+            fail Missed { why: "${entry.src()}: text op targets unknown block id ${restoration.schema.quoted(bid)}" }
+        }
+        let pos_opt: Option<u64> = try { .Some(cur.find(wrong)?) } catch { std.NotFound { .. } => .None }
+        let .Some(pos) = pos_opt else {
+            fail Missed { why: "${entry.src()}: text op missed target in block ${restoration.schema.quoted(bid)}: ${restoration.schema.quoted(wrong)} not found" }
+        }
+        let next = "${cur[..pos]}$right${cur[pos + wrong.len()..]}"
+        updated.insert(bid.clone(), next)
+        let list = applied_indices.lookup(bid) ?? []
+        list.push(idx)
+        applied_indices.insert(bid.clone(), list)
+    }
+
+    ApplyResult { order, updated, applied_indices }
+}
+
+/// Return the house rule id if an op represents a house-wide modernisation.
+pub fn is_house_op(data: std.json.Value) -> Option<str> {
+    if restoration.schema.get_str(data, "house") is .Some(h) {
+        if !h.is_empty() { return .Some(h) }
+    }
+    if restoration.schema.get_str(data, "rule") is .Some(r) {
+        if restoration.schema.has(restoration.schema.HOUSE_FORM_RULES, r) {
+            if r.starts_with("data.") { return .Some(r[5..].clone()) }
+            return .Some(r)
+        }
+    }
+    .None
+}
+
+/// Aggregate all house-wide modernisation ops (`house`, `HOUSE_FORM_RULES`, `voice`), sorted by `rule_id`.
+pub fn aggregate_house_rules(entries: Vec<restoration.schema.LedgerEntry>) -> Vec<HouseRuleSummary> {
+    let counts: Map<str, u64> = Map.new()
+    let blocks: Map<str, Vec<str>> = Map.new()
+    let keys: Vec<str> = []
+
+    for entry in entries {
+        let bid = restoration.schema.get_str(entry.data, "id")
+        let rule_opt: Option<str> = if is_house_op(entry.data) is .Some(h) {
+            .Some(h)
+        } else if entry.op == "voice" {
+            .Some("reporter-voice")
+        } else {
+            .None
+        }
+        let .Some(rid) = rule_opt else { continue }
+        let prev = counts.lookup(rid) ?? 0
+        if prev == 0 { keys.push(rid.clone()) }
+        counts.insert(rid.clone(), prev + 1)
+        if bid is .Some(b) {
+            let allow = if is_house_op(entry.data).is_some() { b != "*" } else { true }
+            if allow && !b.is_empty() {
+                let lst = blocks.lookup(rid) ?? []
+                if !lst.contains(b) {
+                    lst.push(b)
+                    blocks.insert(rid.clone(), lst)
+                }
+            }
+        }
+    }
+
+    keys.sort()
+    let out: Vec<HouseRuleSummary> = []
+    for rid in keys {
+        out.push(HouseRuleSummary {
+            rule_id: rid.clone()
+            count: counts.lookup(rid) ?? 0
+            block_ids: blocks.lookup(rid) ?? []
+            description: restoration.schema.house_rule_description(rid)
+        })
+    }
+    out
+}
+
+/// Resolve the reader-facing note (`note` field, else `RULE_NOTES[rule]`).
+pub fn resolve_op_note(data: std.json.Value) -> str {
+    if restoration.schema.get_str(data, "note") is .Some(n) {
+        if !n.is_empty() { return n }
+    }
+    if restoration.schema.get_str(data, "rule") is .Some(r) {
+        return restoration.schema.rule_note(r)
+    }
+    ""
+}
+
+fn has_added_ref(rw: Vec<str>, rr: Vec<str>) -> bool {
+    for c in rr {
+        if !rw.contains(c) { return true }
+    }
+    false
+}
+
+/// Convert validated ledger entries into numbered reader-facing `Fix` rows.
+pub fn extract_fixes(
+    p: restoration.text.TextPatterns
+    entries: Vec<restoration.schema.LedgerEntry>
+    numbering_fixes: Vec<Fix>
+    places: Map<str, str>
+) -> Vec<Fix> {
+    let out: Vec<Fix> = []
+
+    for entry in entries {
+        let data = entry.data
+        let op = entry.op
+        let note = resolve_op_note(data)
+        let fix_opt: Option<Fix> = .None
+
+        if op == "text" {
+            if is_house_op(data).is_some() { continue }
+            let wrong = restoration.schema.get_str(data, "wrong") ?? ""
+            let right = restoration.schema.get_str(data, "right") ?? ""
+            let pw = restoration.text.plain(p, wrong)
+            let pr = restoration.text.plain(p, right)
+            let rw = restoration.text.extract_refs(p, wrong)
+            let rr = restoration.text.extract_refs(p, right)
+            if pw == pr && rw == rr { continue }
+
+            let added = has_added_ref(rw, rr)
+            let pw_r = textkit.strip_end(pw, "")
+            let pr_r = textkit.strip_end(pr, "")
+            let pw_len = textkit.length(pw)
+            let pr_len = textkit.length(pr)
+            let is_ref_change = pw == pr || (added && pr_r.ends_with(pw_r) && pr_len < pw_len + 4)
+
+            if is_ref_change {
+                let was_str = restoration.text.format_osis_list(rw)
+                let now_str = restoration.text.format_osis_list(rr)
+                let coded = ""
+                let at: u64 = 0
+                while p.wrapped_ref.captures_at(right, at) is .Some(g) {
+                    let .Some(all) = g[0] else { break }
+                    let whole_match = right[all.lo..all.hi]
+                    if !wrong.contains(whole_match) {
+                        if g.len() > 1 {
+                            if g[1] is .Some(inner) {
+                                let cand = textkit.strip(restoration.text.plain(p, right[inner.lo..inner.hi]), "")
+                                if !cand.is_empty() && pw.contains(cand) {
+                                    coded = cand
+                                    break
+                                }
+                            }
+                        }
+                    }
+                    if all.hi <= at { at += 1 } else { at = all.hi }
+                }
+                let was_final: str = if !coded.is_empty() && was_str.is_empty() { coded }
+                    else if was_str.is_empty() { "no reference" }
+                    else { was_str.clone() }
+                let was_none = coded.is_empty() && was_str.is_empty()
+                fix_opt = .Some(Fix {
+                    n: 0
+                    group: "scripture"
+                    point: restoration.schema.get_str(data, "id") ?? ""
+                    was: was_final
+                    now: if !now_str.is_empty() { now_str.clone() } else { "no reference" }
+                    note: note.clone()
+                    src: entry.src()
+                    was_none
+                    now_none: now_str.is_empty()
+                    now_added: false
+                    op: op.clone()
+                    source_line: entry.line
+                    place: ""
+                })
+            } else {
+                let (was_w, now_w) = restoration.text.diff_window(p, pw, pr)
+                let group: str = if restoration.text.is_original_language(was_w) || restoration.text.is_original_language(now_w) {
+                    "greek"
+                } else {
+                    "text"
+                }
+                fix_opt = .Some(Fix {
+                    n: 0
+                    group
+                    point: restoration.schema.get_str(data, "id") ?? ""
+                    was: was_w
+                    now: now_w
+                    note: note.clone()
+                    src: entry.src()
+                    was_none: false
+                    now_none: false
+                    now_added: false
+                    op: op.clone()
+                    source_line: entry.line
+                    place: ""
+                })
+            }
+        } else if op == "retitle" {
+            fix_opt = .Some(Fix {
+                n: 0
+                group: "text"
+                point: restoration.schema.get_str(data, "id") ?? ""
+                was: textkit.strip(restoration.text.plain(p, restoration.schema.get_str(data, "was") ?? ""), "")
+                now: textkit.strip(restoration.text.plain(p, restoration.schema.get_str(data, "title") ?? ""), "")
+                note: note.clone()
+                src: entry.src()
+                was_none: false
+                now_none: false
+                now_added: false
+                op: op.clone()
+                source_line: entry.line
+                place: ""
+            })
+        } else if op == "voice" {
+            let own_note = restoration.schema.get_str(data, "note") ?? ""
+            if own_note.is_empty() { continue }
+            let words = restoration.text.split_ws(restoration.schema.get_str(data, "opens") ?? "")
+            let take: u64 = if words.len() < 3 { words.len() } else { 3 }
+            let first3: Vec<str> = [words[i].clone() for i in 0..take]
+            let opens = std.text.join(first3, " ")
+            fix_opt = .Some(Fix {
+                n: 0
+                group: "text"
+                point: restoration.schema.get_str(data, "id") ?? ""
+                was: "[$opens …]"
+                now: "$opens …"
+                note: note.clone()
+                src: entry.src()
+                was_none: false
+                now_none: false
+                now_added: false
+                op: op.clone()
+                source_line: entry.line
+                place: ""
+            })
+        } else if op == "listed" {
+            let was_none = match data.get_view("was-none") { .Some(x) => x.as_bool() ?? false, .None => false }
+            let now_none = match data.get_view("now-none") { .Some(x) => x.as_bool() ?? false, .None => false }
+            fix_opt = .Some(Fix {
+                n: 0
+                group: "text"
+                point: restoration.schema.get_str(data, "id") ?? ""
+                was: restoration.schema.get_str(data, "was") ?? ""
+                now: restoration.schema.get_str(data, "now") ?? ""
+                note: note.clone()
+                src: entry.src()
+                was_none
+                now_none
+                now_added: false
+                op: op.clone()
+                source_line: entry.line
+                place: ""
+            })
+        } else if op == "note" {
+            fix_opt = .Some(Fix {
+                n: 0
+                group: "text"
+                point: restoration.schema.get_str(data, "note_id") ?? ""
+                was: "no note"
+                now: textkit.strip(restoration.text.plain(p, restoration.schema.get_str(data, "markup") ?? ""), "")
+                note: note.clone()
+                src: entry.src()
+                was_none: true
+                now_none: false
+                now_added: true
+                op: op.clone()
+                source_line: entry.line
+                place: ""
+            })
+        } else if op == "osis" || op == "not-scripture" {
+            let is_not = op == "not-scripture"
+            let was_codes = restoration.text.split_ws(restoration.schema.get_str(data, "was") ?? "")
+            let now_codes: Vec<str> = if is_not { [] } else { restoration.text.split_ws(restoration.schema.get_str(data, "osis") ?? "") }
+            let printed = restoration.schema.get_str(data, "printed") ?? ""
+            let was_display: str = if !printed.is_empty() { printed } else { restoration.text.format_osis_list(was_codes) }
+            let at_val = restoration.schema.get_str(data, "at") ?? ""
+            let point: str = if !at_val.is_empty() { at_val } else { restoration.schema.get_str(data, "id") ?? "" }
+            fix_opt = .Some(Fix {
+                n: 0
+                group: "scripture"
+                point
+                was: was_display
+                now: if is_not { "not Scripture" } else { restoration.text.format_osis_list(now_codes) }
+                note: note.clone()
+                src: entry.src()
+                was_none: false
+                now_none: is_not
+                now_added: false
+                op: op.clone()
+                source_line: entry.line
+                place: ""
+            })
+        }
+
+        let .Some(fix) = fix_opt else { continue }
+
+        if restoration.schema.get_given(data, "shows") is .Some(sh) {
+            if sh.is_array() && sh.len() == 2 {
+                fix.was = match sh.at_view(0) { .Some(x) => x.as_str() ?? "", .None => "" }
+                fix.now = match sh.at_view(1) { .Some(x) => x.as_str() ?? "", .None => "" }
+                fix.was_none = false
+                fix.now_none = false
+            }
+        }
+
+        let added_flag = match data.get_view("added") { .Some(x) => x.as_bool() ?? false, .None => false }
+        fix.now_added = added_flag || op == "note"
+
+        if restoration.schema.get_str(data, "group") is .Some(g) {
+            fix.group = g
+        }
+
+        let bid = restoration.schema.get_str(data, "id") ?? ""
+        fix.place = places.lookup(fix.point) ?? (places.lookup(bid) ?? fix.point.clone())
+        out.push(fix)
+    }
+
+    for nf in numbering_fixes {
+        let pl = if !nf.place.is_empty() { nf.place.clone() } else { places.lookup(nf.point) ?? nf.point.clone() }
+        out.push(Fix {
+            n: 0
+            group: "numbering"
+            point: nf.point.clone()
+            was: nf.was.clone()
+            now: nf.now.clone()
+            note: nf.note.clone()
+            src: nf.src.clone()
+            was_none: nf.was_none
+            now_none: nf.now_none
+            now_added: nf.now_added
+            op: if !nf.op.is_empty() { nf.op.clone() } else { "renumber" }
+            source_line: nf.source_line
+            place: pl
+        })
+    }
+
+    for i in 0..out.len() {
+        out[i].n = i + 1
+    }
+    out
+}

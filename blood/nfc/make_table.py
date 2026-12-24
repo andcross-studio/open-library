@@ -13,8 +13,15 @@ def rows(name, about, items):
     return out + ["]", ""]
 
 
+def flat(name, about, items):
+    out = [f"/// {about}", f"pub const {name}: [u32; {len(items)}] = ["]
+    for i in range(0, len(items), 16):
+        out.append("    " + ", ".join(f"0x{x:X}" for x in items[i:i + 16]))
+    return out + ["]", ""]
+
+
 def main():
-    apart, joined, classes = [], [], []
+    apart, joined, classes, compat_idx, compat_parts = [], [], [], [], []
     for c in ALL:
         d = u.decomposition(chr(c))
         if d and d[0] != "<":
@@ -22,6 +29,10 @@ def main():
             apart.append((c, a, b))
             if b and u.normalize("NFC", chr(c)) == chr(c):
                 joined.append((a, b, c))
+        elif d and d[0] == "<":
+            parts = [int(x, 16) for x in d.split()[1:]]
+            compat_idx.append((c, len(compat_parts), len(parts)))
+            compat_parts.extend(parts)
         k = u.combining(chr(c))
         if k and classes and classes[-1][1] == c - 1 and classes[-1][2] == k:
             classes[-1] = (classes[-1][0], c, k)
@@ -32,6 +43,8 @@ def main():
     text += rows("APART", "Each character that comes apart, and its one or two parts.", apart)
     text += rows("JOINED", "Each pair that joins, and what it makes, in order of the pair.", sorted(joined))
     text += rows("CLASSES", "The first and last of each run of marks, and their combining class.", classes)
+    text += rows("COMPAT_IDX", "Compatibility decompositions: (scalar, offset in COMPAT_PARTS, length).", compat_idx)
+    text += flat("COMPAT_PARTS", "Flattened compatibility decomposition target scalars.", compat_parts)
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "table.blood"), "w", encoding="utf-8") as f:
         f.write("\n".join(text))
 

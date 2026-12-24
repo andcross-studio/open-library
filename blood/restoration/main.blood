@@ -1,0 +1,198 @@
+/// Classic Car Restoration Ledger CLI: validate, apply, export, and render `*.corrections.jsonl`.
+///   restoration validate FILE...
+///   restoration apply  --ledger FILE --blocks FILE [--out FILE]
+///   restoration export --volume VOL --ledger FILE --blocks FILE [--out FILE]
+///   restoration render --title TITLE --ledger FILE [--note FILE] [--out FILE]
+namespace restoration
+
+struct Stop { code: u8, why: str }
+
+fn usage() -> str {
+    "usage: restoration {validate,apply,export,render} ...\n"
+}
+
+fn basename(path: str) -> str {
+    let parts = path.split("/")
+    if parts.is_empty() { path.clone() } else { parts[parts.len() - 1].clone() }
+}
+
+fn load_ledger_file(path: str) -> Vec<restoration.schema.LedgerEntry> needs { std.sys.Fs } fails { Stop } {
+    let raw = try { std.sys.Fs.read(path)? } catch {
+        std.sys.IoError { .. } => { fail Stop { code: 1, why: "cannot read ledger: $path" } }
+    }
+    let text = std.text.from_utf8_lossy(raw)
+    try { restoration.schema.parse_ledger_text(text, basename(path))? } catch {
+        restoration.schema.Bad { why } => { fail Stop { code: 1, why } }
+    }
+}
+
+fn write_or_print(out_path: Option<str>, content: str) needs { std.sys.Fs, std.sys.Stdio } fails { Stop } {
+    if out_path is .Some(p) {
+        try { std.sys.write_text(p, content)? } catch {
+            std.sys.IoError { .. } => { fail Stop { code: 1, why: "cannot write output: $p" } }
+        }
+    } else {
+        try { std.sys.Stdio.write_out(content)? } catch {
+            std.sys.IoError { .. } => { fail Stop { code: 1, why: "cannot write stdout" } }
+        }
+    }
+}
+
+fn need_opt(val: Option<str>, flag: str) -> str fails { Stop } {
+    let .Some(s) = val else { fail Stop { code: 2, why: "missing required option $flag" } }
+    s.clone()
+}
+
+fn run_validate(args: Vec<str>, pat: restoration.text.TextPatterns) needs { std.sys.Fs, std.sys.Stdio } fails { Stop } {
+    if args.is_empty() { fail Stop { code: 2, why: "usage: restoration validate FILE..." } }
+    let total: u64 = 0
+    for path in args {
+        let entries = load_ledger_file(path)?
+        total += entries.len()
+        let house = restoration.apply.aggregate_house_rules(entries)
+        let fixes = restoration.apply.extract_fixes(pat, entries, [], Map.new())
+        let house_total: u64 = 0
+        for h in house { house_total += h.count }
+        let line = "[ok] $path: ${entries.len()} ops (${fixes.len()} listed fixes, $house_total house ops)\n"
+        write_or_print(.None, line)?
+    }
+    let summary = "[restoration_ledger] Validated ${args.len()} file(s), $total ops total.\n"
+    write_or_print(.None, summary)?
+}
+
+fn run_apply(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { Stop } {
+    let ledger: Option<str> = .None
+    let blocks_path: Option<str> = .None
+    let out_path: Option<str> = .None
+    let i: u64 = 0
+    while i < args.len() {
+        let a = args[i]
+        if a == "--ledger" && i + 1 < args.len() { ledger = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--blocks" && i + 1 < args.len() { blocks_path = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--out" && i + 1 < args.len() { out_path = .Some(args[i + 1].clone()); i += 2 }
+        else { fail Stop { code: 2, why: "unknown or incomplete option: $a" } }
+    }
+    let lp = need_opt(ledger, "--ledger")?
+    let bp = need_opt(blocks_path, "--blocks")?
+    let entries = load_ledger_file(lp)?
+    let raw = try { std.sys.Fs.read(bp)? } catch {
+        std.sys.IoError { .. } => { fail Stop { code: 1, why: "cannot read blocks: $bp" } }
+    }
+    let v = try { std.json.Value.parse_bytes(raw)? } catch {
+        std.json.Bad { at, .. } => { fail Stop { code: 1, why: "invalid JSON in $bp at byte $at" } }
+    }
+    let pairs: Vec<(str, str)> = []
+    if v is .Object { keys, values } {
+        for idx in 0..keys.len() {
+            let k = keys.get(idx).clone()
+            let val = values.get(idx).as_str() ?? ""
+            pairs.push((k, val))
+        }
+    } else {
+        fail Stop { code: 1, why: "blocks file must be a JSON object mapping id -> markup" }
+    }
+    let res = try { restoration.apply.apply_text_ops(pairs, entries)? } catch {
+        restoration.apply.Missed { why } => { fail Stop { code: 1, why } }
+    }
+    let o = restoration.json_fmt.obj()
+    for bid in res.order {
+        o.push(bid.clone(), restoration.json_fmt.str_val(res.updated.lookup(bid) ?? ""))
+    }
+    let payload = restoration.json_fmt.pretty(std.json.ObjectBuilder.finish(move o))
+    write_or_print(out_path, payload)?
+}
+
+fn run_export(args: Vec<str>, pat: restoration.text.TextPatterns) needs { std.sys.Fs, std.sys.Stdio } fails { Stop } {
+    let volume: Option<str> = .None
+    let ledger: Option<str> = .None
+    let blocks_path: Option<str> = .None
+    let out_path: Option<str> = .None
+    let i: u64 = 0
+    while i < args.len() {
+        let a = args[i]
+        if a == "--volume" && i + 1 < args.len() { volume = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--ledger" && i + 1 < args.len() { ledger = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--blocks" && i + 1 < args.len() { blocks_path = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--out" && i + 1 < args.len() { out_path = .Some(args[i + 1].clone()); i += 2 }
+        else { fail Stop { code: 2, why: "unknown or incomplete option: $a" } }
+    }
+    let vol = need_opt(volume, "--volume")?
+    let lp = need_opt(ledger, "--ledger")?
+    let bp = need_opt(blocks_path, "--blocks")?
+    let entries = load_ledger_file(lp)?
+    let raw = try { std.sys.Fs.read(bp)? } catch {
+        std.sys.IoError { .. } => { fail Stop { code: 1, why: "cannot read blocks: $bp" } }
+    }
+    let v = try { std.json.Value.parse_bytes(raw)? } catch {
+        std.json.Bad { at, .. } => { fail Stop { code: 1, why: "invalid JSON in $bp at byte $at" } }
+    }
+    let blks: Vec<std.json.Value> = []
+    if v is .List { items } {
+        for idx in 0..items.len() { blks.push(items.get(idx).clone()) }
+    } else {
+        fail Stop { code: 1, why: "blocks file must be a JSON list of block objects" }
+    }
+    let result = try { restoration.export.export_andcross_book(pat, vol, blks, entries)? } catch {
+        restoration.apply.Missed { why } => { fail Stop { code: 1, why } }
+    }
+    let payload = restoration.json_fmt.pretty(result)
+    write_or_print(out_path, payload)?
+}
+
+fn run_render(args: Vec<str>, pat: restoration.text.TextPatterns) needs { std.sys.Fs, std.sys.Stdio } fails { Stop } {
+    let title: Option<str> = .None
+    let ledger: Option<str> = .None
+    let note_path: Option<str> = .None
+    let out_path: Option<str> = .None
+    let i: u64 = 0
+    while i < args.len() {
+        let a = args[i]
+        if a == "--title" && i + 1 < args.len() { title = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--ledger" && i + 1 < args.len() { ledger = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--note" && i + 1 < args.len() { note_path = .Some(args[i + 1].clone()); i += 2 }
+        else if a == "--out" && i + 1 < args.len() { out_path = .Some(args[i + 1].clone()); i += 2 }
+        else { fail Stop { code: 2, why: "unknown or incomplete option: $a" } }
+    }
+    let t = need_opt(title, "--title")?
+    let lp = need_opt(ledger, "--ledger")?
+    let entries = load_ledger_file(lp)?
+    let note_text = ""
+    if note_path is .Some(np) {
+        let exists = try { std.sys.Fs.exists(np)? } catch { std.sys.IoError { .. } => false }
+        if exists {
+            let raw = try { std.sys.Fs.read(np)? } catch {
+                std.sys.IoError { .. } => { fail Stop { code: 1, why: "cannot read note: $np" } }
+            }
+            note_text = std.text.from_utf8_lossy(raw)
+        }
+    }
+    let md = restoration.render.render_corrections_markdown(pat, t, entries, note_text, [], Map.new())
+    write_or_print(out_path, md)?
+}
+
+fn run(argv: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { Stop } {
+    if argv.is_empty() { fail Stop { code: 2, why: usage() } }
+    let cmd = argv[0].clone()
+    let rest = argv.slice(1, argv.len())
+    let pat = try { restoration.text.TextPatterns.new()? } catch {
+        regex.Refused { .. } => { fail Stop { code: 1, why: "failed to compile patterns" } }
+    }
+    if cmd == "validate" { run_validate(rest, pat)? }
+    else if cmd == "apply" { run_apply(rest)? }
+    else if cmd == "export" { run_export(rest, pat)? }
+    else if cmd == "render" { run_render(rest, pat)? }
+    else { fail Stop { code: 2, why: "unknown subcommand '$cmd'\n${usage()}" } }
+}
+
+pub fn main() -> u8 needs { std.sys.Env, std.sys.Fs, std.sys.Stdio } {
+    let argv = std.os.args()
+    try {
+        run(argv)?
+        0
+    } catch {
+        Stop { code, why } => {
+            std.sys.Stdio.eprintln(textkit.strip_end(why, "\n"))
+            code
+        }
+    }
+}
