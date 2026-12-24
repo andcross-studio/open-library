@@ -1,5 +1,5 @@
 /// Exact-match text/normalize applier, house-rule aggregator, and reader-facing fix extractor.
-/// Matches `cc0/restoration/restoration_ledger.py`.
+/// As cc0/restoration/SCHEMA.md says.
 namespace restoration.apply
 
 pub struct Missed { pub why: str }

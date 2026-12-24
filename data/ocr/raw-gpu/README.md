@@ -13,4 +13,4 @@ the OCR model, the JSONL SHA-256 and the page counts.
   text as a transcription. Proofread editions are published separately when they are ready.
 - **Licence:** the editions are in the public domain, and our OCR output is CC0-1.0. The OCR models (Kraken; CLLG
   Polytonic Greek v3, CC-BY-4.0; Mosul East Syriac, Apache-2.0) are credited and place no terms on their output.
-- **Rebuild:** use [`pipelines/cloud-ocr/build_raw_ocr_release.py`](../../../pipelines/cloud-ocr/build_raw_ocr_release.py).
+- **Rebuild:** use `blood/tool release raw-ocr` ([`blood/release`](../../../blood/release/)).

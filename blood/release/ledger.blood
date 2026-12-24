@@ -1,5 +1,5 @@
 /// A correction ledger: one JSON object a line, each an operation of cc0/restoration/SCHEMA.md. This holds each to its shape;
-/// applying them is cc0/restoration/restoration_ledger.py's work.
+/// applying them is the restoration package's work.
 namespace release.ledger
 
 pub struct Bad { pub why: str }

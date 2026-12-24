@@ -40,7 +40,7 @@ Releases:
 blood/tool release export --tag TAG --spec FILE --out DIR
 blood/tool release check --spec FILE     # the entries that can't be packed, by their place in the file, and why
 blood/tool release verify DIR
-blood/tool release raw-ocr …              # page files from the OCR workers, as pipelines/cloud-ocr/build_raw_ocr_release.py packs them
+blood/tool release raw-ocr …              # page files from the OCR workers
 ```
 
 It takes release specs and packs archives whose unpacked bytes match the Python exporter's (compressed archives are slightly smaller under Blood's
@@ -124,7 +124,7 @@ blood/tool restoration export --volume anf01 --ledger path/to/vol.corrections.js
 blood/tool restoration render --title "ANF Vol. I" --ledger path/to/vol.corrections.jsonl --note corrections-note.md --out corrections.md
 ```
 
-It matches `cc0/restoration/restoration_ledger.py` byte-for-byte on `validate`, `apply`, `export` (`andcross-book/1` JSON with `h_corrected` and `h` SHA-256), and `render`.
+It was proven byte for byte against the Python it replaced (`cc0/restoration/restoration_ledger.py`, last in `4c0b7f134e13`) on `validate`, `apply`, `export` (`andcross-book/1` JSON with `h_corrected` and `h` SHA-256), and `render`.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

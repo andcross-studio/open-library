@@ -1,5 +1,5 @@
 /// Text, markup, OSIS citation formatting, and word-bounded diff window helpers.
-/// Matches `cc0/restoration/restoration_ledger.py`.
+/// As cc0/restoration/SCHEMA.md says.
 namespace restoration.text
 
 pub struct TextPatterns {
