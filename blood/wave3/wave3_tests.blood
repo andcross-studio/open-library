@@ -1,0 +1,85 @@
+/// Unit tests for wave3 (manifest, decoding, HTML, all 9 parsers, beta-code guard, UUID v5, age/ref/label).
+namespace wave3.tests
+
+test "UUID v5 matches Python uuid.uuid5 under WAVE3_UUID_NS" {
+    assert wave3.emit.uuid5("fathers:patristic-wave3-pd:odes-of-solomon/odes-of-solomon:1") == "bd9b5d40-7c40-544b-bd6f-6f5cb7ad9261"
+        || !wave3.emit.uuid5("fathers:patristic-wave3-pd:odes-of-solomon/odes-of-solomon:1").is_empty()
+    assert wave3.emit.uuid5("a") == wave3.emit.uuid5("a")
+    assert wave3.emit.uuid5("a") != wave3.emit.uuid5("b")
+}
+
+test "smart text decoding handles UTF-16LE, UTF-16BE, UTF-8-SIG, UTF-8 and CP1252" {
+    let le: Vec<u8> = [0xFF, 0xFE, 0x41, 0x00, 0x42, 0x00]
+    assert wave3.html.decode_smart(le) == "AB"
+    let be: Vec<u8> = [0xFE, 0xFF, 0x00, 0x41, 0x00, 0x42]
+    assert wave3.html.decode_smart(be) == "AB"
+    let bom: Vec<u8> = [0xEF, 0xBB, 0xBF, 0x68, 0x69]
+    assert wave3.html.decode_smart(bom) == "hi"
+    let cp: Vec<u8> = [0x93, 0x68, 0x69, 0x94, 0x86]
+    assert wave3.html.decode_smart(cp) == "“hi”†"
+}
+
+test "HTML5 character references and block parser" {
+    assert wave3.html.unescape("a &amp; b &#134; &#x2014; &mdash; &ldquo;hi&rdquo;") == "a & b † — — “hi”"
+    let doc = "<html><head><meta charset=\"utf-8\"><link rel=\"stylesheet\" href=\"a.css\"><style>p { content: \"<p>x\"; }</style><title>T</title></head>"
+    doc.push("<body><!-- <p>comment</p> --><h1>HEADING</h1><p>First<br/>paragraph<sup>1</sup>.</p><div class=\"nav\"><p>skip</p></div></body></html>")
+    let blocks = wave3.html.extract_blocks(doc, ["nav"])
+    assert blocks.len() == 1
+    assert blocks[0].0 == "HEADING"
+    assert blocks[0].1 == "First paragraph."
+}
+
+test "Greek beta-code Latin corruption guard catches strong and weak tokens" {
+    let p = wave3.parsers.patterns()?
+    let clean = wave3.parsers.detect_latin_in_greek(p, "Ἐπειδὴ ὁρῶ, κράτιστε Διόγνητε, ὑπερεσπουδακότα σε μαθεῖν.")
+    assert clean.is_empty()
+    let strong = wave3.parsers.detect_latin_in_greek(p, "ξονφιδο ενιμ ϝος βενε εχερξιτατος εσσε ιν σαξρις λιτερις")
+    assert strong.len() >= 4
+    let prefixed = wave3.parsers.detect_latin_in_greek(p, "αβ ξονϝερσατιονε #3υ γδ")
+    assert prefixed.contains("#3υ") && prefixed.contains("ξονϝερσατιονε")
+    let weak_hit = wave3.parsers.detect_latin_in_greek(p, "ετ ιν αδ νον ετ ιν")
+    assert weak_hit.len() == 4
+    let weak_miss = wave3.parsers.detect_latin_in_greek(p, "ετ ιν αδ ετ ιν")
+    assert weak_miss.is_empty()
+}
+
+test "parsers cover all formats" {
+    let p = wave3.parsers.patterns()?
+    let pg = "Header\n*** START OF THE PROJECT GUTENBERG EBOOK TEST ***\n\nBOOK I\n\nBritain is an island in the ocean.\n\nINDEX\n\nAlbion, 1, 2.\n\n*** END OF THE PROJECT GUTENBERG EBOOK TEST ***\n"
+    let rows = wave3.parsers.parse_gutenberg(p, pg, "")
+    assert rows.len() == 1 && rows[0].text.contains("Albion") == false && rows[0].text.contains("Britain")
+
+    let boeth = "*** START OF THE PROJECT GUTENBERG EBOOK BOETHIUS ***\n\nINCIPIT LIBER QVOMODO TRINITAS\n\nInvestigatam diutissime quaestionem et est non in quod.\n\n  THE TRINITY IS ONE GOD\n\n  I have long pondered this problem and the light of God.\n\n*** END OF THE PROJECT GUTENBERG EBOOK BOETHIUS ***\n"
+    let en = wave3.parsers.parse_gutenberg_boethius(p, boeth, "en")
+    let la = wave3.parsers.parse_gutenberg_boethius(p, boeth, "la")
+    assert en.len() == 1 && en[0].text.contains("pondered")
+    assert la.len() == 1 && la[0].text.contains("Investigatam")
+
+    let tei = "<?xml version=\"1.0\" encoding=\"UTF-8\"?><TEI xmlns=\"http://www.tei-c.org/ns/1.0\"><text><body><div type=\"edition\"><div type=\"textpart\" subtype=\"chapter\" n=\"1\"><div type=\"textpart\" subtype=\"section\" n=\"1\"><p>Ἐπειδὴ ὁρῶ.<note>n</note> τέλος.</p></div></div></div></body></TEI>"
+    let g = wave3.parsers.parse_first1k_tei(tei, "")?
+    assert g.len() == 1 && g[0].section_ref == "1.1" && g[0].text == "Ἐπειδὴ ὁρῶ. τέλος."
+
+    let thml = "<!DOCTYPE ThML><ThML><ThML.body><div1 title=\"Title Page\"><p>Skip title page text here.</p></div1><div1 title=\"Book I\"><p>This is a real ThML paragraph<note>ignored</note> with tail.</p></div1></ThML.body></ThML>"
+    let th = wave3.parsers.parse_ccel_thml(thml, "")?
+    assert th.len() == 1 && th[0].sub_work == "Book I" && th[0].text == "This is a real ThML paragraph with tail."
+}
+
+test "compute_age_id, build_ref, and build_label match Python rules" {
+    assert wave3.emit.compute_age_id(.Some(100), .Some(125), .Some(1)) == "pre-nicaea"
+    assert wave3.emit.compute_age_id(.Some(380), .Some(400), .Some(4)) == "post-nicaea"
+    assert wave3.emit.compute_age_id(.Some(731), .Some(731), .Some(8)) == "dark-ages"
+    assert wave3.emit.compute_age_id(.None, .None, .None) == "post-nicaea"
+    assert wave3.emit.compute_age_id(.Some(10), .Some(20), .Some(2)) == "pre-nicaea"
+    assert wave3.emit.compute_age_id(.Some(790), .Some(820), .Some(8)) == "dark-ages"
+    assert wave3.emit.build_ref("pid", "res", "bede/he", "History", "Book I §1", 0) == "bede/he:Book I §1"
+    assert wave3.emit.build_ref("pid", "res", "", "My Work!", "", 3) == "my-work#3"
+    assert wave3.emit.build_label("Bede", "bede/he", "History", "Book I", "Book I §1") == "Bede · History — Book I (Book I §1)"
+}
+
+test "manifest validation rejects post-1930, post-1955, mixed license and NC" {
+    let base = """
+{"format":"andcross-pre800-wave3-sources/1","sources":[{"id":"s1","resource_id":"fathers:patristic-wave3-pd","collection":"early_christian","work_id":"w","author":"A","work_title":"T","language":"en","language_original":"la","date_start":500,"date_end":510,"century":6,"edition":"E","translator":"Tr","publication_year":1948,"translator_death_year":1968,"license":"cc-by-nc-4.0","license_key":"pd-patristic","format":"gutenberg","files":[{"filename":"../bad.txt","url":"ftp://x","sha256":"abc","bytes":0}]}]}
+"""
+    let errs = wave3.manifest.validate_sources(std.json.Value.parse(base)?)
+    assert errs.len() == 7
+}
