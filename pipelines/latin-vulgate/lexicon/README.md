@@ -7,15 +7,12 @@ provenance): [`docs/data/latin-lexicon.md`](../../docs/data/latin-lexicon.md). L
 rules every change must keep: [`THIRD_PARTY.md`](THIRD_PARTY.md). The data is CC BY-SA 4.0 and is
 not published without maintainers's yes.
 
-From a clean clone (public inputs, pinned by sha256; Python 3 standard library only):
+From a clean clone (public inputs, pinned by sha256):
 
 ```sh
 python3 -I pipelines/latin-vulgate/lexicon/fetch.py      # the pinned inputs → pipelines/latin-vulgate/lexicon/.data/raw (about 105 MB)
-nice -n 19 python3 -I pipelines/latin-vulgate/lexicon/build.py   # → pipelines/latin-vulgate/lexicon/.data/out (about 20 s, 1.2 GB)
-python3 -I -m unittest discover -s pipelines/latin-vulgate/lexicon -p 'test_*.py'
-python3 -I pipelines/latin-vulgate/lexicon/sample.py score       # precision from labels/ against the current build
-python3 -I pipelines/latin-vulgate/lexicon/sample.py draw        # redraw the samples after a rule change (keeps labels that still apply)
-python3 -I pipelines/latin-vulgate/lexicon/scans.py ls interlido # where an entry is printed: scan page, image URL, OCR snippet
+blood/tool latin links --inputs pipelines/latin-vulgate/lexicon/.data/raw --decisions pipelines/latin-vulgate/lexicon/data --out pipelines/latin-vulgate/lexicon/.data/out
+(cd blood && ./blood test latin)
 ```
 
 `.data/` is git-ignored; `$LATLEX_RAW` and `$LATLEX_OUT` move the inputs and the output. Run the
@@ -89,3 +86,11 @@ Typos in the sources are fixed only as corrections with provenance (`data/correc
 (`scans.py` finds them in the Internet Archive scans of the 1879 and 1890 printings).
 
 Match rates per stage and the hand-checked precision samples are in [`STATS.md`](STATS.md).
+
+## Historical Python scripts (git archive)
+
+The linker now runs in Blood (`blood/tool latin links`; see [`blood/latin/`](../../../blood/latin/)). The replaced Python linker (`build.py`, `corrections.py`, `dictionary.py`, `lila.py`, `match.py`, `normalize.py`, and their tests) and the one-off November 2026 review scripts below were removed after parity proof; the last commit containing all of them is `4c50d93c96b02be9610c6f4cf1d06c4f259c4b7c`:
+
+- `council.py` (`test_council.py`) — produced `data/council.tsv` and `data/overrides.tsv` from two-member council review packets (last commit: `4c50d93c96b02be9610c6f4cf1d06c4f259c4b7c`).
+- `sample.py` (`test_sample.py`) — produced the fixed 50-entry precision samples in `labels/` and the precision tables in `STATS.md` (last commit: `4c50d93c96b02be9610c6f4cf1d06c4f259c4b7c`).
+- `scans.py` — looked up Internet Archive scan leaves, page numbers, and OCR snippets to cite provenance in `data/corrections.tsv` (last commit: `4c50d93c96b02be9610c6f4cf1d06c4f259c4b7c`).
