@@ -122,7 +122,7 @@ def features(text: str) -> set[str]:
 @dataclass(frozen=True)
 class Agreement:
     score: float  # sum of the shared stems' idf
-    shared: tuple[str, ...]  # the shared stems, rarest first (at most 6)
+    shared: tuple[str, ...]  # the shared stems, rarest first, equally rare ones by the alphabet (at most 6)
     features: tuple[str, ...]  # shared grammatical labels
 
     @property
@@ -142,6 +142,6 @@ def agree(vocab: Vocabulary, strongs_text: str, latin_text: str, function_word: 
     """`function_word`: the Strong's number is a pronoun, conjunction, preposition, particle or
     adverb, so FUNCTION_STEMS count."""
     a, b = vocab.stems(strongs_text), vocab.stems(latin_text)
-    shared = sorted((x for x in a & b if function_word or x not in FUNCTION_STEMS), key=lambda s: -vocab.weight(s))
+    shared = sorted((x for x in a & b if function_word or x not in FUNCTION_STEMS), key=lambda s: (-vocab.weight(s), s))
     return Agreement(round(sum(vocab.weight(s) for s in shared), 3), tuple(shared[:6]),
                      tuple(sorted(features(strongs_text) & features(latin_text))))

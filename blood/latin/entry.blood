@@ -14,6 +14,7 @@ pub struct Entry {
     pub corrected: Vec<str>
     pub norm: str
     pub proper: bool   // a name, by its capital
+    pub text: str   // what it says, 1,200 characters at most
 }
 
 const PATTERNS: [(str, str); 30] = [
@@ -224,6 +225,6 @@ pub fn of(p: textkit.Patterns, t: latin.tree.Tree, elem: bool, id: str) -> Entry
         id: id.clone(), source: if elem { "elem" } else { "ls" }, key: t.key.clone(), homograph, pos, class: c.class.clone(), genders: g, alts
         deponent: c.deponent || p.has("dep", std.text.lower(std.text.join(named, " "))), of: if of == norm { "" } else { of }, see: if see == norm { "" } else { see }
         kind: or(t.kind, "main"), gloss: gloss(p, t), bare: endings.is_empty() && g == 0 && named.is_empty(), corrected: []
-        proper: proper && textkit.length(trim(latin.form.strip_marks(headword))) > 2, headword, norm
+        proper: proper && textkit.length(trim(latin.form.strip_marks(headword))) > 2, headword, norm, text: textkit.first(all, 1200)
     }
 }

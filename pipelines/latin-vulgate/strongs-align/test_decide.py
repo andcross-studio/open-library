@@ -28,6 +28,12 @@ class Gloss(unittest.TestCase):
         self.assertEqual(a.label, "strong")
         self.assertEqual(GL.agree(VOCAB, "heaven", "chisel; engraving tool").label, "none")
 
+    def test_equally_rare_words_come_by_the_alphabet(self):
+        # each run of Python orders a set anew, so an order left to it differs from run to run
+        english = " ".join(["zeal", "yoke", "wine", "vine", "tomb", "salt", "rope", "oxen"])
+        vocab = GL.Vocabulary.from_meanings([english] + [f"filler{i}" for i in range(50)], [english])
+        self.assertEqual(GL.agree(vocab, english, english).shared, ("oxen", "rope", "salt", "tomb", "vine", "wine"))
+
     def test_function_words_only_for_function_words(self):
         self.assertEqual(GL.agree(VOCAB, "without partiality", "without, apart from").label, "none")
         self.assertNotEqual(GL.agree(VOCAB, "without", "without, apart from", function_word=True).label, "none")

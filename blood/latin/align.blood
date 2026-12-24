@@ -1,0 +1,275 @@
+/// Which Latin word stands for which Strong's number, learnt from the verses themselves: IBM Model 1 both ways with a pull to the diagonal, where a
+/// Latin word is a few words of the lexicon and the alignment picks one. As pipelines/latin-vulgate/strongs-align/align.py, to the last bit: sums
+/// run in its order, and are corrected for rounding where Python's `sum` corrects them.
+namespace latin.align
+
+/// A verse: its Strong's numbers, and for each Latin word the lexicon words it may be. All by their place in the lists of names.
+pub struct Unit { pub source: Vec<u64>, pub target: Vec<Vec<u64>> }
+
+pub struct Corpus {
+    pub sources: u64, pub nodes: u64, pub units: Vec<Unit>
+    pub forms: Vec<u64>   // for each lexicon word, how many forms it has here
+}
+
+/// A number and a lexicon word that share a verse.
+pub struct Pair {
+    pub source: u64, pub node: u64
+    pub links: i64, pub units: Vec<u64>   // where both ways choose it
+    pub soft_a: f64, pub soft_b: f64   // what each way expects
+    pub given_source: f64, pub given_node: f64
+    pub seen: bool   // it had some share in either way
+}
+
+/// A sum as Python's `sum` makes it: what each step rounds off is kept, and added at the end.
+struct Sum { high: f64, low: f64 }
+
+fn Sum.new() -> Sum { Sum { high: 0.0, low: 0.0 } }
+fn Sum.add(mut s: Sum, x: f64) {
+    let t = s.high + x
+    s.low += if std.f64.abs(s.high) >= std.f64.abs(x) { (s.high - t) + x } else { (x - t) + s.high }
+    s.high = t
+}
+fn Sum.done(s: Sum) -> f64 { s.high + s.low }
+
+/// For each of `rows` places, how likely each of `n` is by its distance from the diagonal.
+fn prior(n: u64, rows: u64, pull: f64) -> Vec<f64> {
+    let out: Vec<f64> = Vec.with_capacity(n * rows)
+    for j in 0..rows {
+        let from = out.len()
+        let z = Sum.new()
+        for i in 0..n {
+            let x = std.f64.exp(-pull * std.f64.abs((i.to_f64() + 0.5) / n.to_f64() - (j.to_f64() + 0.5) / rows.to_f64()))
+            z.add(x)
+            out.push(x)
+        }
+        let all = z.done()
+        for k in from..out.len() { out[k] = out[k] / all }
+    }
+    out
+}
+
+/// As `prior`, for the other way: the same distance, written the way round it was computed there.
+fn back(n: u64, rows: u64, pull: f64) -> Vec<f64> {
+    let out: Vec<f64> = Vec.with_capacity(n * rows)
+    for i in 0..rows {
+        let from = out.len()
+        let z = Sum.new()
+        for j in 0..n {
+            let x = std.f64.exp(-pull * std.f64.abs((i.to_f64() + 0.5) / rows.to_f64() - (j.to_f64() + 0.5) / n.to_f64()))
+            z.add(x)
+            out.push(x)
+        }
+        let all = z.done()
+        for k in from..out.len() { out[k] = out[k] / all }
+    }
+    out
+}
+
+const KEEP: f64 = 0.001   // a share below this isn't counted
+const FLOOR: f64 = 1.0e-7
+const PULL: f64 = 4.0
+const NOTHING: f64 = 0.08   // the share of words that stand for nothing
+const ROUNDS: u64 = 5
+/// Weights this near to each other are equal: what is left between them is rounding, which differs by machine.
+const TIE: f64 = 1.0e-9
+
+/// Counts by pair, and for each owner its pairs in the order they first came, which is the order they are summed in.
+struct Counts { n: Vec<f64>, there: Vec<bool>, order: Vec<Vec<u64>> }
+
+fn Counts.new(pairs: u64, owners: u64) -> Counts { Counts { n: [0.0f64 for _ in 0..pairs], there: [false for _ in 0..pairs], order: [[] for _ in 0..owners] } }
+
+fn Counts.add(mut c: Counts, owner: u64, pair: u64, x: f64) {
+    if !c.there[pair] { c.there[pair] = true; c.order[owner].push(pair) }
+    c.n[pair] += x
+}
+
+/// Each count as a share of its owner's, none below the floor.
+fn Counts.shares(c: Counts) -> Vec<f64> {
+    let out: Vec<f64> = [FLOOR for _ in 0..c.n.len()]
+    for owner in c.order {
+        let z = Sum.new()
+        for p in owner { z.add(c.n[p]) }
+        let all = z.done()
+        if all > 0.0 { for p in owner { out[p] = std.num.max(c.n[p] / all, FLOOR) } }
+    }
+    out
+}
+
+/// The unit with its pairs: for word j, choice k and number i, the pair's place.
+struct Laid { source: Vec<u64>, target: Vec<Vec<u64>>, starts: Vec<u64>, pairs: Vec<u32> }
+
+fn Laid.pair(l: Laid, j: u64, k: u64, i: u64) -> u64 { l.pairs[(l.starts[j] + k) * l.source.len() + i].to_u64() }
+
+pub fn align(c: Corpus) -> Vec<Pair> {
+    let out: Vec<Pair> = []
+    let places: Map<u64, u32> = Map.new()
+    let laid: Vec<Laid> = []
+    for u in c.units {
+        let l = Laid { source: u.source.clone(), target: u.target.clone(), starts: [], pairs: [] }
+        let n: u64 = 0
+        for cands in u.target {
+            l.starts.push(n)
+            n += cands.len()
+            for node in cands {
+                for s in u.source {
+                    let key = s * c.nodes + node
+                    let at = match places.lookup(key) { .Some(p) => p, .None => { let p = out.len().to_u32(); places.insert(key, p); out.push(Pair { source: s, node, links: 0, units: [], soft_a: 0.0, soft_b: 0.0, given_source: FLOOR, given_node: FLOOR, seen: false }); p } }
+                    l.pairs.push(at)
+                }
+            }
+        }
+        laid.push(l)
+    }
+    let emit: Vec<f64> = [std.f64.pow(1.0 / std.num.max(1u64, n).to_f64(), 0.5) for n in c.forms]
+    let t_a: Vec<f64> = [1.0f64 for _ in 0..out.len()]
+    let t_b = t_a.clone()
+    let null_a: Vec<f64> = [1.0f64 for _ in 0..c.nodes]
+    let null_b: Vec<f64> = [1.0f64 for _ in 0..c.sources]
+    for round in 0..ROUNDS {
+        let ca = Counts.new(out.len(), c.sources)
+        let cb = Counts.new(out.len(), c.nodes)
+        let na = Counts.new(c.nodes, 1)
+        let nb = Counts.new(c.sources, 1)
+        for l in laid {
+            let n = l.source.len()
+            let m = l.target.len()
+            if n == 0 || m == 0 { continue }
+            let even = round == 0   // the first round has no pull
+            let pa = if even { [] } else { prior(n, m, PULL) }
+            let pb = if even { [] } else { back(m, n, PULL) }
+            let ws: Vec<f64> = []
+            for j in 0..m {
+                let cands = l.target[j]
+                ws.clear()
+                let z: f64 = 0.0
+                for k in 0..cands.len() {
+                    let e = emit[cands[k]]
+                    let w0 = NOTHING * null_a[cands[k]] * e
+                    ws.push(w0)
+                    z += w0
+                    for i in 0..n {
+                        let w = (1.0 - NOTHING) * (if even { 1.0 / n.to_f64() } else { pa[j * n + i] }) * t_a[l.pair(j, k, i)] * e
+                        ws.push(w)
+                        z += w
+                    }
+                }
+                if z <= 0.0 { continue }
+                let at: u64 = 0
+                for k in 0..cands.len() {
+                    let q0 = ws[at] / z
+                    if !(q0 < KEEP) { na.add(0, cands[k], q0) }
+                    for i in 0..n { let q = ws[at + 1 + i] / z; if !(q < KEEP) { ca.add(l.source[i], l.pair(j, k, i), q) } }
+                    at += n + 1
+                }
+            }
+            let shares: Vec<f64> = []
+            for cands in l.target { let z = Sum.new(); for node in cands { z.add(emit[node]) }; shares.push(z.done()) }
+            for i in 0..n {
+                ws.clear()
+                let w0 = NOTHING * null_b[l.source[i]]
+                let z = w0
+                for j in 0..m {
+                    let p = (1.0 - NOTHING) * (if even { 1.0 / m.to_f64() } else { pb[i * m + j] }) / shares[j]
+                    let cands = l.target[j]
+                    for k in 0..cands.len() { let w = p * emit[cands[k]] * t_b[l.pair(j, k, i)]; ws.push(w); z += w }
+                }
+                if z <= 0.0 { continue }
+                let q0 = w0 / z
+                if !(q0 < KEEP) { nb.add(0, l.source[i], q0) }
+                let at: u64 = 0
+                for j in 0..m {
+                    let cands = l.target[j]
+                    for k in 0..cands.len() { let q = ws[at] / z; at += 1; if !(q < KEEP) { cb.add(cands[k], l.pair(j, k, i), q) } }
+                }
+            }
+        }
+        t_a = ca.shares()
+        t_b = cb.shares()
+        null_a = na.shares()
+        null_b = nb.shares()
+    }
+    for u in 0..laid.len() { choose(u, laid[u], emit, t_a, t_b, null_a, null_b, mut out) }
+    for p in 0..out.len() { out[p].given_source = t_a[p]; out[p].given_node = t_b[p] }
+    [p.clone() for p in out if p.seen]
+}
+
+/// What a word stands for at best: the other side's place and the choice, or nothing.
+struct Choice { at: u64, k: u64, some: bool }
+
+/// The heaviest choice, of equals the first: nothing before all else, then as `ws` has them. For a word, by choice and number; or, given a
+/// number, by word and choice.
+fn first(ws: Vec<f64>, none: f64, top: f64, l: Laid, number: Option<u64>) -> Choice {
+    let least = top * (1.0 - TIE)
+    if none >= least { return Choice { at: 0, k: 0, some: false } }
+    let at: u64 = 0
+    while at + 1 < ws.len() && !(ws[at] >= least) { at += 1 }
+    if number.is_none() { return Choice { at: at % l.source.len(), k: at / l.source.len(), some: true } }
+    let word: u64 = 0
+    while word + 1 < l.starts.len() && l.starts[word + 1] <= at { word += 1 }
+    Choice { at: word, k: at - l.starts[word], some: true }
+}
+
+/// Adds a verse's shares, and its links: the pairs that are each other's best.
+fn choose(u: u64, l: Laid, emit: Vec<f64>, t_a: Vec<f64>, t_b: Vec<f64>, null_a: Vec<f64>, null_b: Vec<f64>, mut out: Vec<Pair>) {
+    let n = l.source.len()
+    let m = l.target.len()
+    if n == 0 || m == 0 { return }
+    let pa = prior(n, m, PULL)
+    let pb = back(m, n, PULL)
+    let best_a: Vec<Choice> = []
+    let ws: Vec<f64> = []
+    for j in 0..m {
+        let cands = l.target[j]
+        ws.clear()
+        let z = Sum.new()
+        let top: f64 = 0.0
+        let none: f64 = 0.0
+        for node in cands { let w = NOTHING * null_a[node] * emit[node]; z.add(w); none = std.num.max(none, w) }
+        top = none
+        for k in 0..cands.len() {
+            for i in 0..n {
+                let w = (1.0 - NOTHING) * pa[j * n + i] * t_a[l.pair(j, k, i)] * emit[cands[k]]
+                ws.push(w)
+                z.add(w)
+                top = std.num.max(top, w)
+            }
+        }
+        let all = z.done()
+        let at: u64 = 0
+        for k in 0..cands.len() { for i in 0..n { let w = ws[at]; at += 1; if all > 0.0 && w / all >= KEEP * 10.0 { let p = l.pair(j, k, i); out[p].seen = true; out[p].soft_a += w / all } } }
+        best_a.push(first(ws, none, top, l, .None))
+    }
+    let best_b: Vec<Choice> = []
+    let shares: Vec<f64> = []
+    for cands in l.target { let z = Sum.new(); for node in cands { z.add(emit[node]) }; shares.push(z.done()) }
+    for i in 0..n {
+        ws.clear()
+        let top = NOTHING * null_b[l.source[i]]
+        let none = top
+        let z = Sum.new()
+        z.add(top)
+        for j in 0..m {
+            let cands = l.target[j]
+            for k in 0..cands.len() {
+                let w = (1.0 - NOTHING) * pb[i * m + j] * emit[cands[k]] / shares[j] * t_b[l.pair(j, k, i)]
+                ws.push(w)
+                z.add(w)
+                top = std.num.max(top, w)
+            }
+        }
+        let all = z.done()
+        let at: u64 = 0
+        for j in 0..m { for k in 0..l.target[j].len() { let w = ws[at]; at += 1; if all > 0.0 && w / all >= KEEP * 10.0 { let p = l.pair(j, k, i); out[p].seen = true; out[p].soft_b += w / all } } }
+        best_b.push(first(ws, none, top, l, .Some(i)))
+    }
+    for j in 0..m {
+        let a = best_a[j]
+        if !a.some { continue }
+        let b = best_b[a.at]
+        if !b.some || b.at != j || b.k != a.k { continue }
+        let p = l.pair(j, a.k, a.at)
+        out[p].seen = true
+        out[p].links += 1
+        if out[p].units.is_empty() || out[p].units[out[p].units.len() - 1] != u { out[p].units.push(u) }
+    }
+}

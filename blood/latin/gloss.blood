@@ -1,0 +1,139 @@
+/// Whether the English of a Strong's number and of a Latin entry agree: both as the stems of their English words, each weighed by how rare it is.
+/// As pipelines/latin-vulgate/strongs-align/gloss.py, choice for choice.
+namespace latin.gloss
+
+/// Words with no meaning to compare, and the words dictionaries describe with.
+const EMPTY: [str; 255] = [
+    "a", "abb", "abl", "acc", "act", "active", "ad", "adj", "adv", "after", "also", "an", "and", "aramaic", "are", "art", "as", "at", "auct", "be",
+    "become", "becomes", "been", "before", "being", "between", "but", "by", "c", "case", "cases", "cf", "cite", "cited", "class", "classical",
+    "claus", "clause", "common", "comp", "compound", "compounds", "conj", "constr", "construction", "dat", "denote", "denotes", "denoting", "deriv",
+    "derived", "dim", "direct", "do", "done", "early", "ed", "edd", "edition", "editor", "eg", "engl", "english", "esp", "especially", "etc", "etym",
+    "even", "express", "expressed", "expression", "fem", "fig", "foll", "followed", "following", "for", "form", "forms", "fr", "freq", "from", "fut",
+    "gen", "general", "ger", "gerund", "get", "got", "gr", "greek", "had", "has", "have", "heb", "hebrew", "here", "ib", "ibid", "id", "ie", "ii",
+    "iii", "imp", "impers", "in", "inch", "ind", "indirect", "inf", "interj", "into", "intrans", "introduc", "introduce", "introducing", "is", "it",
+    "its", "iv", "kind", "l", "lat", "late", "later", "latin", "less", "like", "lit", "made", "make", "manner", "masc", "meaning", "means", "mid",
+    "middle", "more", "moreover", "most", "ms", "mss", "much", "neut", "nom", "nor", "noun", "nouns", "num", "numeral", "obj", "object", "of", "on",
+    "only", "opp", "or", "origin", "original", "part", "particl", "particle", "parts", "pass", "passive", "perf", "person", "persons", "phrase", "pl",
+    "places", "plur", "poet", "poets", "ppl", "preced", "preceding", "prep", "pres", "pron", "prop", "properly", "prose", "quotation", "quote",
+    "quoted", "rare", "read", "reading", "rel", "s", "said", "same", "see", "sense", "senses", "sg", "signif", "signification", "signify", "simpl",
+    "simple", "since", "sing", "so", "someone", "something", "sometim", "sometimes", "sort", "stem", "strict", "strictly", "subj", "subject", "subst",
+    "such", "sup", "syn", "t", "text", "texts", "than", "the", "then", "there", "thing", "things", "third", "thought", "times", "to", "trans",
+    "usage", "use", "used", "usual", "usually", "v", "verb", "verbs", "very", "vi", "vid", "viz", "voc", "w", "was", "way", "were", "with", "writer",
+    "writers", "x", "yet"
+]
+
+/// Latin that dictionaries quote among the English.
+const LATIN: [str; 78] = [
+    "ab", "ac", "ad", "ager", "ante", "apud", "atque", "aut", "circum", "contra", "cum", "de", "deus", "dies", "ego", "eius", "enim", "esse", "est",
+    "et", "etiam", "ex", "extra", "fuit", "genu", "haec", "hic", "hoc", "iam", "illa", "ille", "illud", "infra", "inter", "intra", "ipsa", "ipse",
+    "ipsum", "me", "ne", "nec", "neque", "nisi", "non", "nos", "nunc", "per", "post", "prae", "pro", "quae", "quam", "quem", "qui", "quid", "quod",
+    "rei", "rem", "res", "se", "sed", "si", "sic", "sua", "sub", "sui", "sunt", "supra", "suum", "suus", "tam", "te", "tu", "tum", "ultra", "ut",
+    "vel", "vos"
+]
+
+/// Stems that only say something of a pronoun, a preposition or the like.
+const SMALL: [str; 94] = [
+    "about", "after", "again", "against", "all", "also", "although", "among", "another", "any", "around", "away", "because", "befor", "between",
+    "both", "certain", "down", "each", "either", "even", "every", "far", "he", "her", "here", "him", "his", "how", "i", "if", "it", "its", "lest",
+    "me", "my", "near", "neither", "no", "none", "nor", "not", "now", "off", "one", "only", "other", "our", "out", "over", "own", "round", "same",
+    "self", "she", "some", "still", "that", "thee", "their", "them", "then", "there", "therefor", "these", "they", "this", "those", "thou", "though",
+    "through", "thu", "thy", "together", "toward", "under", "up", "upon", "us", "we", "what", "when", "where", "whether", "whi", "which", "who",
+    "whom", "why", "within", "without", "yet", "you", "your"
+]
+
+/// Labels of grammar: they tell homographs apart, and never make two words agree.
+const LABELS: [(str, str); 25] = [
+    ("conj", "conjunction"), ("conjunction", "conjunction"), ("prep", "preposition"), ("preposition", "preposition"), ("rel", "relative"),
+    ("relative", "relative"), ("interrog", "interrogative"), ("interrogative", "interrogative"), ("interr", "interrogative"), ("indef", "indefinite"),
+    ("indefinite", "indefinite"), ("demonstr", "demonstrative"), ("demonstrative", "demonstrative"), ("demons", "demonstrative"), ("pers",
+    "personal"), ("personal", "personal"), ("neg", "negative"), ("negative", "negative"), ("adv", "adverb"), ("adverb", "adverb"), ("pron",
+    "pronoun"), ("pronoun", "pronoun"), ("interj", "interjection"), ("interjection", "interjection"), ("particle", "particle")
+]
+
+/// The endings a stem is without, and what stands in their place. The first that fits.
+const ENDINGS: [(str, str); 13] = [
+    ("iness", "y"), ("ness", ""), ("fully", ""), ("ful", ""), ("ically", "ic"), ("ily", "y"), ("ly", ""), ("ies", "y"), ("ied", "y"), ("ing", ""), ("ed", ""), ("es", ""), ("s", "")
+]
+
+/// loves, loved and loving are all "lov".
+pub fn stem(word: str) -> str {
+    let w = word.clone()
+    for (end, new) in ENDINGS {
+        if !w.ends_with(end) || w.len() < end.len() + 3 || (end == "s" && w.ends_with("ss")) { continue }
+        w = "${w[..w.len() - end.len()]}$new"
+        break
+    }
+    let n = w.len()
+    if n > 4 && w.byte(n - 1) == w.byte(n - 2) && w.byte(n - 1) != 'l' && w.byte(n - 1) != 's' { w = w[..n - 1].clone() }
+    if w.len() > 4 && w.ends_with("e") { w[..w.len() - 1].clone() } else { w }
+}
+
+/// The words that matter, and what each says: its stem, or a label.
+pub struct Gloss {
+    stems: Map<str, f64>   // the English there is, with each stem's weight
+    empty: Map<str, bool>, small: Map<str, bool>, labels: Map<str, str>
+}
+
+fn Gloss.words(g: Gloss, text: str) -> Vec<str> {
+    let low = std.text.lower(text)
+    let out: Vec<str> = []
+    let from: u64 = 0
+    for i in 0..low.len() + 1 {
+        if i < low.len() && std.text.is_ascii_lower(low.byte(i)) { continue }
+        if i > from { out.push(low[from..i].clone()) }
+        from = i + 1
+    }
+    out
+}
+
+fn Gloss.every(g: Gloss, text: str) -> Map<str, bool> {
+    let out: Map<str, bool> = Map.new()
+    for w in g.words(text) { if w.len() > 2 && !g.empty.contains(w) { out.insert(stem(w), true) } }
+    out
+}
+
+/// `meanings` give the weights; a word counts only if `english` has it too, which keeps out the Latin and the abbreviations.
+pub fn Gloss.new(meanings: Vec<str>, english: Vec<str>) -> Gloss {
+    let g = Gloss { stems: Map.new(), empty: Map.new(), small: Map.new(), labels: Map.new() }
+    for w in EMPTY { g.empty.insert(w.clone(), true) }
+    for w in LATIN { g.empty.insert(w.clone(), true) }
+    for w in SMALL { g.small.insert(w.clone(), true) }
+    for (w, l) in LABELS { g.labels.insert(w.clone(), l.clone()) }
+    let count: Map<str, i64> = Map.new()
+    for m in meanings { for s in g.every(m).keys() { count.insert(s.clone(), (count.lookup(s) ?? 0) + 1) } }
+    let seen: Map<str, bool> = Map.new()
+    for t in english { for s in g.every(t).keys() { seen.insert(s.clone(), true) } }
+    let n = meanings.len().to_f64()
+    for s in count.keys() { if seen.contains(s) { g.stems.insert(s.clone(), std.f64.ln(n / (count.lookup(s) ?? 1).to_f64())) } }
+    g
+}
+
+/// A text as it is compared.
+pub struct Meaning { stems: Map<str, bool>, labels: Vec<str> }
+
+pub fn Gloss.read(g: Gloss, text: str) -> Meaning {
+    let stems: Map<str, bool> = Map.new()
+    for s in g.every(text).keys() { if g.stems.contains(s) { stems.insert(s.clone(), true) } }
+    let labels: Vec<str> = []
+    for w in g.words(text) { if g.labels.lookup(w) is .Some(l) { if !labels.contains(l) { labels.push(l) } } }
+    labels.sort()
+    Meaning { stems, labels }
+}
+
+pub struct Agreement { pub score: f64, pub shared: Vec<str>, pub labels: Vec<str> }
+
+/// `small`: the number is of a pronoun, a preposition or the like.
+pub fn Gloss.agree(g: Gloss, a: Meaning, b: Meaning, small: bool) -> Agreement {
+    let all: Vec<(f64, str)> = []
+    for s in a.stems.keys_view() { if b.stems.contains(s) && (small || !g.small.contains(s)) { all.push((-(g.stems.lookup(s) ?? 0.0), s.clone())) } }
+    for i in 1..all.len() {   // the rarest first, equally rare ones by the alphabet
+        let k = i
+        while k > 0 && (all[k].0 < all[k - 1].0 || (all[k].0 == all[k - 1].0 && all[k].1 < all[k - 1].1)) { all.swap(k - 1, k); k -= 1 }
+    }
+    let sum: f64 = 0.0
+    for (w, _) in all { sum -= w }
+    Agreement { score: latin.report.rounded(sum, 3), shared: [s.clone() for (_, s) in all.slice(0, std.num.min(6, all.len()))], labels: [l.clone() for l in a.labels if b.labels.contains(l)] }
+}
+
+/// strong (two stems, or a rare one), weak or none.
+pub fn Agreement.label(a: Agreement) -> str { if a.shared.is_empty() { "none" } else if a.shared.len() >= 2 || a.score >= 5.0 { "strong" } else { "weak" } }

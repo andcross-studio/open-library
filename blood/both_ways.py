@@ -34,8 +34,8 @@ def watch(functions):
 
 
 def hidden(before):
-    """Whether a jump is Python's own test that `any` is still the built-in one, and not a choice in the source."""
-    return len(before) > 1 and before[-1].opname == "IS_OP" and before[-2].opname == "LOAD_COMMON_CONSTANT"
+    """Whether a jump is Python's own and not a choice in the source: that `any` is still the built-in one, or how a `with` ends on an error."""
+    return any(i.opname == "WITH_EXCEPT_START" for i in before[-2:]) or len(before) > 1 and before[-1].opname == "IS_OP" and before[-2].opname == "LOAD_COMMON_CONSTANT"
 
 
 def one_way(went, functions, never):

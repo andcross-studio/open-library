@@ -1,7 +1,9 @@
 /// The Latin dictionaries' entries, each linked to its word in the LiLa Lemma Bank.
 ///   latin links --inputs DIR --decisions DIR --out DIR     links.tsv, review.tsv and stats.json, from the pinned inputs and the decisions made by hand
+///   latin map --inputs DIR --decisions DIR --links FILE --texts DIR --rulings DIR --out DIR     map.tsv, review.tsv, none.tsv, evidence.tsv and stats.json: the Latin for each Strong's number, from the verses
 ///   latin entries --inputs DIR --decisions DIR     each entry as it was read, a line each
 ///   latin forms FILE     each line's keys, apart by tabs: exact, loose, without marks, without its number; and its second word made whole after its first
+///   latin alike FILE     how alike each line's two words are, apart by a tab
 namespace latin
 
 struct Stop { why: str }
@@ -101,6 +103,117 @@ fn links(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoE
     std.sys.Stdio.write_out("${es.len()} entries, $n linked to ${m.bank.items.len()} words, in $out\n")?
 }
 
+/// A text of one byte a letter, as WORDS has it.
+fn latin1(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    let cs: Vec<u32> = [b.to_u32() for b in std.sys.Fs.read(path)?]
+    nfc.text(cs).replace("\r\n", "\n")
+}
+
+fn plain(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    let t = text(path)?.replace("\r\n", "\n")
+    if t.starts_with("\u{FEFF}") { t["\u{FEFF}".len()..].clone() } else { t }
+}
+
+/// Both languages' numbers, the Greek first.
+fn numbers(texts: str) -> Vec<latin.bible.Number> needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let greek = plain("$texts/strongsgreek.xml")?
+    let tbesg = plain("$texts/tbesg.txt")?
+    let hebrew = plain("$texts/oshb-HebrewStrong.xml")?
+    let tbesh = plain("$texts/tbesh.txt")?
+    let bdb = plain("$texts/oshb-BrownDriverBriggs.xml")?
+    let index = plain("$texts/oshb-LexicalIndex.xml")?
+    try {
+        let out = latin.bible.greek_numbers(greek, tbesg)?
+        out.append_move(latin.bible.hebrew_numbers(hebrew, tbesh, latin.bible.definitions(bdb, index)?)?)
+        out
+    } catch { latin.tree.Bad { why } => { fail Stop { why: "a lexicon in $texts: $why" } }, _ => { fail Stop { why: "a lexicon in $texts isn't sound XML" } } }
+}
+
+/// The Vulgate's verses, from its USFM files in one archive.
+fn vulgate(path: str) -> Vec<latin.bible.Latin> needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let bytes = std.sys.Fs.read(path)?
+    let books = try { usfm(bytes)? } catch { _ => { fail Stop { why: "$path can't be read" } } }
+    let out: Vec<latin.bible.Latin> = []
+    let places: Map<str, u64> = Map.new()
+    for b in books { latin.bible.vulgate(b, mut out, mut places) }
+    out
+}
+
+fn usfm(bytes: Vec<u8>) -> Vec<str> fails { zip.Error } {
+    let z = zip.Archive.from_bytes(bytes)?
+    let all: Vec<(str, u64)> = []
+    let entries = z.entries()
+    for i in 0..entries.len { if entries[i].path.ends_with(".usfm") { all.push((entries[i].path.clone(), i)) } }
+    all.sort()
+    let out: Vec<str> = []
+    for (_, i) in all { out.push(std.text.from_utf8_lossy(z.bytes_at(i, zip.Options.default())?).replace("\r\n", "\n")) }
+    out
+}
+
+fn map(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, Stop } {
+    for name in ["--inputs", "--decisions", "--links", "--texts", "--rulings", "--out"] { if option(args, name).is_empty() { fail Stop { why: "latin map needs $name" } } }
+    let inputs = option(args, "--inputs")
+    let texts = option(args, "--texts")
+    let hand = option(args, "--rulings")
+    let out = option(args, "--out")
+    let fixes = corrections(option(args, "--decisions"))?
+    let links: Vec<(str, str)> = [(r[0].clone(), r[1].clone()) for r in decisions(option(args, "--links"), ["entry", "lila"])?]
+    let b = bank(inputs, fixes)?
+    let es = entries(inputs, fixes)?
+    let l = try { latin.nodes.Lexicon.new(move b, move es, links)? } catch { latin.nodes.Bad { why } => { fail Stop { why } } }
+    let ps = try { (latin.words.patterns()?, latin.map.patterns()?) } catch { regex.Refused { why, .. } => { fail Stop { why: "a pattern doesn't compile: $why" } } }
+    let dictline = latin1("$texts/whitaker-DICTLINE.GEN")?
+    let inflects = latin1("$texts/whitaker-INFLECTS.LAT")?
+    let uniques = latin1("$texts/whitaker-UNIQUES.LAT")?
+    let w = try { latin.words.Words.new(ps.0, dictline, inflects, uniques)? } catch { latin.words.Bad { why } => { fail Stop { why: "WORDS: $why" } } }
+    let ns = numbers(texts)?
+    let g = latin.gloss.Gloss.new([e.meaning.clone() for e in w.lines], [n.english.clone() for n in ns])
+    // a line's meaning goes to its word; where it may be of several, only to those that get none of their own
+    let of_line: Vec<Vec<str>> = [l.of_line(e) for e in w.lines]
+    let meanings: Map<str, Vec<str>> = Map.new()
+    let shared: Map<str, Vec<str>> = Map.new()
+    for k in 0..w.lines.len() { for n in of_line[k] { if of_line[k].len() == 1 { meanings.push_entry(n.clone(), w.lines[k].meaning.clone()) } else { shared.push_entry(n.clone(), w.lines[k].meaning.clone()) } } }
+    for n in shared.keys() { if !meanings.contains(n) { meanings.insert(n.clone(), shared.lookup(n) ?? []) } }
+    let by_id: Map<str, latin.bible.Number> = Map.new()
+    let lemmas: Map<str, str> = Map.new()
+    for n in ns { by_id.insert(n.id.clone(), n.clone()); if n.id.starts_with("G") && !n.lemma.is_empty() { lemmas.insert(n.id.clone(), n.lemma.clone()) } }
+    let latin_verses = vulgate("$texts/latVUC_usfm.zip")?
+    let tvtms = plain("$texts/tvtms.txt")?
+    let found: Map<str, Vec<latin.map.Candidate>> = Map.new()
+    let times: Map<str, i64> = Map.new()
+    let hebrew: Vec<Map<str, Vec<latin.bible.Ref>>> = [Map.new(), latin.bible.numbering(tvtms, "Hebrew")]   // the Greek is numbered as the standard is
+    let latins = latin.bible.numbering(tvtms, "Latin")
+    for (files, old) in [("tagnt-mat-jhn tagnt-act-rev", false), ("tahot-gen-deu tahot-jos-est tahot-job-sng tahot-isa-mal", true)] {
+        let read: Vec<str> = []
+        for f in files.split(" ") { read.push(plain("$texts/$f.txt")?) }
+        let us = latin.bible.merged(latin.bible.units(latin.bible.tagged(read, old, lemmas), latin_verses, hebrew[if old { 1 } else { 0 }], latins))
+        let laid = latin.map.lay(us, l, w, of_line)
+        latin.map.candidates(laid, latin.align.align(laid.corpus), by_id, l, g, meanings, mut found)
+        latin.map.occurrences(laid, mut times)
+        std.sys.Stdio.write_out("${if old { "Old" } else { "New" }} Testament: ${us.len()} units, ${laid.groups.names.len()} Latin words\n")?
+    }
+    let rulings: Map<str, Vec<latin.map.Ruling>> = Map.new()
+    for r in decisions("$hand/overrides.tsv", ["strongs", "node", "decided_by", "note"])? {
+        if r[1] != "-" && !l.knows(r[1]) { fail Stop { why: "${r[0]} is ruled to be ${r[1]}, which neither the bank nor the books have" } }
+        rulings.push_entry(r[0].clone(), latin.map.Ruling { number: r[0].clone(), node: r[1].clone(), by: r[2].clone(), note: r[3].clone() })
+    }
+    let ds: Vec<latin.map.Decision> = [latin.map.decide(n, found.lookup(n.id) ?? [], times.lookup(n.id) ?? 0, rulings.lookup(n.id) ?? [], l, ps.1) for n in ns]
+    for r in decisions("$hand/council.tsv", ["strongs", "kind", "status", "codex", "opus"])? {   // what the council left open stays so
+        if r[1] != "review" || r[2] != "unresolved" { continue }
+        let .Some(i) = ns.find_index({ n => n.id == r[0] }) else { continue }
+        if ds[i].stage == "override" { continue }
+        ds[i].status = "review"
+        ds[i].stage = "review"
+        ds[i].accepted = []
+        ds[i].reason = "council unresolved (codex: ${r[3]}; opus: ${r[4]})"
+    }
+    std.sys.Fs.make_dir_all(out)?
+    let t = latin.map.tables(ns, ds, l)
+    for (name, body) in [("map", t.map.clone()), ("review", t.review.clone()), ("none", t.none.clone()), ("evidence", t.evidence.clone())] { std.sys.write_text("$out/$name.tsv", body)? }
+    std.sys.write_text("$out/stats.json", "${std.json.encode_pretty(latin.map.stats(ns, ds))}\n")?
+    std.sys.Stdio.write_out("${ns.len()} numbers, in $out\n")?
+}
+
 fn corrections(hand: str) -> Vec<latin.fixes.Fix> needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
     let t = text("$hand/corrections.tsv")?
     try { latin.fixes.read(t)? } catch { latin.fixes.Bad { why } => { fail Stop { why } } }
@@ -118,13 +231,19 @@ fn forms(line: str) -> str {
 fn run(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, Stop } {
     let what = if args.is_empty() { "" } else { args[0].clone() }
     if what == "links" { return links(args)? }
+    if what == "map" { return map(args)? }
     if what == "entries" {
         let fixes = corrections(option(args, "--decisions"))?
         let out = ""
         for e in entries(option(args, "--inputs"), fixes)? { out.push(latin.report.entry(e)) }
         return std.sys.Stdio.write_out(out)?
     }
-    if what != "forms" || args.len() != 2 { fail Stop { why: "usage: latin links … | latin entries … | latin forms FILE" } }
+    if what == "alike" && args.len() == 2 {
+        let out = ""
+        for line in text(args[1])?.split("\n") { let two = line.split("\t"); if two.len() == 2 { out.push("${std.text.fmt_f64_fixed_ties_even(latin.ratio.ratio(two[0], two[1]), 6)}\n") } }
+        return std.sys.Stdio.write_out(out)?
+    }
+    if what != "forms" || args.len() != 2 { fail Stop { why: "usage: latin links … | latin map … | latin entries … | latin forms FILE" } }
     let out = ""
     for line in text(args[1])?.split("\n") { out.push(forms(line)); out.push("\n") }
     std.sys.Stdio.write_out(out)?

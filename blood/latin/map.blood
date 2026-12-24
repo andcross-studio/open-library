@@ -1,0 +1,443 @@
+/// From what the verses show to the map: for each Strong's number the Latin words that render it, with the evidence; or that somebody must look; or
+/// that there is none, and why. As pipelines/latin-vulgate/strongs-align/decide.py, choice for choice and in its order.
+namespace latin.map
+
+/// The verses' words as the alignment wants them, and what each place in it stands for.
+pub struct Laid { pub corpus: latin.align.Corpus, pub sources: List, pub groups: List, pub members: Vec<Vec<str>>, pub refs: Vec<str> }
+
+/// Names in the order they first came.
+pub struct List { pub names: Vec<str>, at: Map<str, u64> }
+
+pub fn List.new() -> List { List { names: [], at: Map.new() } }
+fn List.place(mut l: List, name: str) -> u64 { match l.at.lookup(name) { .Some(i) => i, .None => { let i = l.names.len(); l.at.insert(name.clone(), i); l.names.push(name.clone()); i } } }
+
+/// Lexicon words that are candidates of just the same forms can't be told apart by any verse, so they go as one.
+pub fn lay(us: Vec<latin.bible.Unit>, l: latin.nodes.Lexicon, w: latin.words.Words, of_line: Vec<Vec<str>>) -> Laid {
+    let types = List.new()
+    let parts: Vec<Vec<Vec<str>>> = []
+    for u in us { for x in u.words { if types.at.contains(x) { continue }; let _ = types.place(x); parts.push(l.of_word(w, of_line, x)) } }
+    let forms: Map<str, str> = Map.new()   // for each lexicon word, where it is a candidate
+    let nodes: Vec<str> = []
+    for t in 0..parts.len() { for k in 0..parts[t].len() { for n in parts[t][k] {
+        let before = forms.lookup(n) ?? ""
+        if before.is_empty() { nodes.push(n.clone()) }
+        forms.insert(n.clone(), "$before $t:$k")
+    } } }
+    let alike: Map<str, Vec<str>> = Map.new()
+    for n in nodes { alike.push_entry(forms.lookup(n) ?? "", n.clone()) }
+    let group: Map<str, str> = Map.new()
+    let members: Map<str, Vec<str>> = Map.new()
+    for one in alike.values() {
+        let ns = one.clone()
+        ns.sort()
+        let name = std.text.join(ns, "+")
+        for n in ns { group.insert(n.clone(), name.clone()) }
+        members.insert(name, ns)
+    }
+    let out = Laid { corpus: latin.align.Corpus { sources: 0, nodes: 0, units: [], forms: [] }, sources: List.new(), groups: List.new(), members: [], refs: [] }
+    let written: Vec<Map<str, bool>> = []
+    for u in us {
+        let one = latin.align.Unit { source: [out.sources.place(t) for t in u.tokens], target: [] }
+        for x in u.words {
+            let t = types.at.lookup(x) ?? 0
+            for k in 0..parts[t].len() {
+                let cands: Vec<u64> = []
+                for n in parts[t][k] {
+                    let name = group.lookup(n) ?? ""
+                    let g = out.groups.place(name)
+                    if g == written.len() { written.push(Map.new()); out.members.push(members.lookup(name) ?? []) }
+                    written[g].insert("${latin.form.norm(x)}#$k", true)
+                    if !cands.contains(g) { cands.push(g) }
+                }
+                one.target.push(cands)
+            }
+        }
+        out.refs.push(u.at.text())
+        out.corpus.units.push(one)
+    }
+    out.corpus.sources = out.sources.names.len()
+    out.corpus.nodes = out.groups.names.len()
+    out.corpus.forms = [f.len() for f in written]
+    out
+}
+
+/// A number and a Latin word that may render it.
+pub struct Candidate {
+    pub node: str, pub group: str, pub label: str, pub links: i64, pub refs: Vec<str>, pub units: i64, pub soft_a: f64, pub soft_b: f64
+    pub times: i64, pub latin_times: i64   // how often each stands in the texts
+    pub given_source: f64, pub given_node: f64, pub agrees: latin.gloss.Agreement, pub sounds: f64   // like the name in Greek or Hebrew
+    pub ls: Vec<str>, pub elem: Vec<str>, pub first: str, pub bank: Vec<str>, pub share: f64
+    pub fits: i64   // 2 for the same part of speech, 1 for one that can render it, 0 for neither
+    pub name: bool, pub status: str
+}
+
+pub fn Candidate.gloss(c: Candidate) -> str { let g = c.agrees.label(); if c.sounds >= 0.75 && g != "strong" { "name" } else { g } }
+fn Candidate.target(c: Candidate) -> bool { !c.first.is_empty() || !c.bank.is_empty() }
+fn Candidate.soft(c: Candidate) -> f64 { c.soft_a + c.soft_b }
+
+const FOLDED: [(str, str); 15] = [
+    ("ph", "f"), ("th", "t"), ("ch", "c"), ("kh", "c"), ("sh", "s"), ("ts", "s"), ("k", "c"), ("q", "c"), ("y", "i"), ("j", "i"), ("v", "u"), ("w", "u"), ("z", "s"), ("x", "cs"), ("h", "")
+]
+
+/// A name by its sound, whichever language wrote it.
+fn sound(name: str) -> str {
+    let s = ""
+    for c in nfc.decompose(nfc.scalars(std.text.lower(name))) { if c >= 'a' && c <= 'z' { std.text.push_scalar(mut s, c) } }
+    for (a, b) in FOLDED { s = s.replace(a, b) }
+    let out = ""
+    for i in 0..s.len() { if i == 0 || s.byte(i) != s.byte(i - 1) { out.push(s[i..i + 1]) } }
+    out
+}
+
+fn alike(a: str, b: str) -> f64 { let x = sound(a); let y = sound(b); if x.is_empty() || y.is_empty() { 0.0 } else { latin.ratio.ratio(x, y) } }
+
+/// The Latin parts of speech that can render one of Strong's.
+fn renders(pos: str) -> Vec<str> {
+    match pos {
+        "noun" => ["noun", "proper_noun", "adjective", "pronoun"], "verb" => ["verb", "adjective"], "adjective" => ["adjective", "numeral", "pronoun", "adverb"]
+        "adverb" => ["adverb", "conjunction", "particle", "adjective", "preposition"], "preposition" => ["preposition", "adverb"], "conjunction" => ["conjunction", "adverb", "particle"]
+        "particle" => ["adverb", "particle", "conjunction", "interjection"], "interjection" => ["interjection", "adverb"], "pronoun" => ["pronoun", "adjective", "adverb", "numeral"], _ => [pos.clone()]
+    }
+}
+
+fn fitting(theirs: Vec<str>, pos: str) -> i64 {
+    if theirs.is_empty() || pos.is_empty() { return 1 }
+    for p in theirs { if p == pos || (p == "noun" && pos == "proper_noun") || (p == "particle" && pos == "adverb") { return 2 } }
+    for p in theirs { if renders(p).contains(pos) { return 1 } }
+    0
+}
+
+/// Whether a number is of a word that only joins others, or may be.
+fn small(n: latin.bible.Number) -> bool {
+    if n.parts.is_empty() { return true }
+    for p in n.parts { if p == "pronoun" || p == "conjunction" || p == "preposition" || p == "particle" || p == "adverb" || p == "interjection" { return true } }
+    false
+}
+
+/// What is known of a lexicon word, found once.
+struct Known { label: str, meaning: latin.gloss.Meaning, ls: Vec<str>, elem: Vec<str>, first: str, bank: Vec<str>, name: bool, pos: str }
+
+fn know(l: latin.nodes.Lexicon, g: latin.gloss.Gloss, node: str, meanings: Map<str, Vec<str>>) -> Known {
+    let entries: Vec<str> = [l.entries[i].id.clone() for i in l.entries_of(node)]
+    let words = meanings.lookup(node) ?? []
+    words.push(l.english(node))
+    Known {
+        label: l.label(node), meaning: g.read(std.text.join(words, " ")), ls: [e.clone() for e in entries if e.starts_with("ls:")], elem: [e.clone() for e in entries if e.starts_with("elem:")]
+        first: if entries.is_empty() { "" } else { entries[0].clone() }, bank: l.bank_of(node), name: l.is_name(node), pos: l.part(node)
+    }
+}
+
+/// Every candidate the verses give, by number.
+pub fn candidates(laid: Laid, pairs: Vec<latin.align.Pair>, numbers: Map<str, latin.bible.Number>, l: latin.nodes.Lexicon, g: latin.gloss.Gloss, meanings: Map<str, Vec<str>>, mut out: Map<str, Vec<Candidate>>) {
+    let total: Vec<i64> = [0i64 for _ in laid.sources.names]
+    for p in pairs { total[p.source] += p.links }
+    let times: Vec<i64> = [0i64 for _ in laid.sources.names]
+    let latin_times: Vec<i64> = [0i64 for _ in laid.groups.names]
+    for u in laid.corpus.units { for s in u.source { times[s] += 1 }; for w in u.target { for n in w { latin_times[n] += 1 } } }
+    let known: Map<str, Known> = Map.new()
+    let theirs: Map<str, latin.gloss.Meaning> = Map.new()
+    for p in pairs {
+        let id = laid.sources.names[p.source]
+        if latin.bible.filler(id) || (p.links == 0 && p.soft_a + p.soft_b < 0.5) { continue }
+        let .Some(n) = numbers.get_view(id) else { continue }
+        if !theirs.contains(id) { theirs.insert(id.clone(), g.read(n.english)) }
+        for node in laid.members[p.node] {
+            if !known.contains(node) { known.insert(node.clone(), know(l, g, node, meanings)) }
+            let .Some(k) = known.get_view(node) else { continue }
+            let .Some(m) = theirs.get_view(id) else { continue }
+            let refs: Vec<str> = []
+            for u in p.units { if refs.len() < 3 { refs.push(laid.refs[u].clone()) } }
+            out.push_entry(id.clone(), Candidate {
+                node: node.clone(), group: laid.groups.names[p.node].clone(), label: k.label.clone(), links: p.links, refs, units: p.units.len().to_i64(), soft_a: latin.report.rounded(p.soft_a, 2)
+                soft_b: latin.report.rounded(p.soft_b, 2), times: times[p.source], latin_times: latin_times[p.node], given_source: latin.report.rounded(p.given_source, 4)
+                given_node: latin.report.rounded(p.given_node, 4), agrees: g.agree(m, k.meaning, small(n)), sounds: if n.name { latin.report.rounded(alike(n.sound, k.label), 3) } else { 0.0 }
+                ls: k.ls.clone(), elem: k.elem.clone(), first: k.first.clone(), bank: k.bank.clone()
+                share: if total[p.source] == 0 { 0.0 } else { latin.report.rounded(p.links.to_f64() / total[p.source].to_f64(), 3) }, fits: fitting(n.parts, k.pos), name: k.name, status: ""
+            })
+        }
+    }
+}
+
+/// How often each number stands in the text.
+pub fn occurrences(laid: Laid, mut out: Map<str, i64>) { for u in laid.corpus.units { for s in u.source { let id = laid.sources.names[s]; out.insert(id.clone(), (out.lookup(id) ?? 0) + 1) } } }
+
+/// What the council decided: the word for a number, or "-" for none.
+pub struct Ruling { pub number: str, pub node: str, pub by: str, pub note: str }
+
+pub struct Decision { pub status: str, pub stage: str, pub reason: str, pub accepted: Vec<Candidate>, pub considered: Vec<Candidate> }
+
+fn order(gloss: str) -> i64 { match gloss { "strong" => 0, "name" => 1, "weak" => 2, _ => 3 } }
+
+/// -1 where `a` comes first of a group, 1 where `b` does. By the gloss, an entry in Lewis & Short, the part of speech, the labels, the score: as
+/// far as that two are tied; then by having any entry, and by name.
+fn before(a: Candidate, b: Candidate, tie: bool) -> i64 {
+    let x = [order(a.gloss()), flag(a.ls.is_empty()), -a.fits, -a.agrees.labels.len().to_i64()]
+    let y = [order(b.gloss()), flag(b.ls.is_empty()), -b.fits, -b.agrees.labels.len().to_i64()]
+    for k in 0..4u64 { if x[k] != y[k] { return if x[k] < y[k] { -1 } else { 1 } } }
+    if a.agrees.score != b.agrees.score { return if a.agrees.score > b.agrees.score { -1 } else { 1 } }
+    if tie { return 0 }
+    if a.first.is_empty() != b.first.is_empty() { return if b.first.is_empty() { -1 } else { 1 } }
+    if a.node == b.node { 0 } else if a.node < b.node { -1 } else { 1 }
+}
+
+fn flag(b: bool) -> i64 { if b { 1 } else { 0 } }
+
+/// By links, then by what is expected, then as in a group.
+fn stronger(a: Candidate, b: Candidate) -> bool {
+    if a.links != b.links { return a.links > b.links }
+    if a.soft() != b.soft() { return a.soft() > b.soft() }
+    before(a, b, false) < 0
+}
+
+/// Homographs nothing here can tell apart, with other entries in Lewis & Short.
+fn tied(a: Candidate, b: Candidate) -> bool { !a.ls.is_empty() && !b.ls.is_empty() && a.ls[0] != b.ls[0] && before(a, b, true) == 0 }
+
+/// The places of `ids` in order, the first of equals first.
+fn ranked(cs: Vec<Candidate>, ids: Vec<u64>, links: bool) -> Vec<u64> {
+    let out = ids.clone()
+    for i in 1..out.len() {
+        let k = i
+        while k > 0 && (if links { stronger(cs[out[k]], cs[out[k - 1]]) } else { before(cs[out[k]], cs[out[k - 1]], false) < 0 }) { out.swap(k - 1, k); k -= 1 }
+    }
+    out
+}
+
+fn decided(status: str, stage: str, reason: str, accepted: Vec<Candidate>, cs: Vec<Candidate>) -> Decision { Decision { status: status.clone(), stage: stage.clone(), reason: reason.clone(), accepted: accepted.clone(), considered: cs.clone() } }
+fn none(reason: str, cs: Vec<Candidate>) -> Decision { decided("none", "none", reason, [], cs) }
+fn review(reason: str, cs: Vec<Candidate>) -> Decision { decided("review", "review", reason, [], cs) }
+
+fn named(cs: Vec<Candidate>, ids: Vec<u64>) -> str { let out: Vec<str> = ["${cs[i].label} ${cs[i].node}" for i in ids]; "homographs the evidence cannot separate: ${std.text.join(out, ", ")}" }
+
+pub fn decide(n: latin.bible.Number, found: Vec<Candidate>, times: i64, rulings: Vec<Ruling>, l: latin.nodes.Lexicon, p: textkit.Patterns) -> Decision {
+    let cs: Vec<Candidate> = [found[i].clone() for i in ranked(found, [i for i in 0..found.len()], true)]
+    if !rulings.is_empty() {
+        let taken: Vec<Candidate> = []
+        for r in rulings {
+            if r.node == "-" { continue }
+            match cs.find_index({ c => c.node == r.node }) {
+                .Some(i) => { cs[i].status = "accepted"; taken.push(cs[i].clone()) }
+                .None => {   // one the verses didn't give
+                    let entries: Vec<str> = [l.entries[i].id.clone() for i in l.entries_of(r.node)]
+                    taken.push(Candidate {
+                        node: r.node.clone(), group: r.node.clone(), label: l.label(r.node), links: 0, refs: [], units: 0, soft_a: 0.0, soft_b: 0.0, times, latin_times: 0, given_source: 0.0, given_node: 0.0
+                        agrees: latin.gloss.Agreement { score: 0.0, shared: [], labels: [] }, sounds: 0.0, ls: [e.clone() for e in entries if e.starts_with("ls:")], elem: [e.clone() for e in entries if e.starts_with("elem:")]
+                        first: if entries.is_empty() { "" } else { entries[0].clone() }, bank: l.bank_of(r.node), share: 0.0, fits: 1, name: true, status: "accepted"
+                    })
+                }
+            }
+        }
+        return if taken.is_empty() { decided("none", "override", "council (${rulings[0].by}): no Latin equivalent", [], cs) } else { decided("mapped", "override", rulings[0].note, taken, cs) }
+    }
+    if !n.used { return none("not used (Strong's numbers this one out)", []) }
+    if times == 0 { return none("not in the tagged text (STEPBible tags these words with another number)", []) }
+    let need: i64 = if times <= 3 { 1 } else { 2 }
+    let groups: Vec<Vec<u64>> = []
+    for i in 0..cs.len() { match groups.find_index({ g => cs[g[0]].group == cs[i].group }) { .Some(k) => { groups[k].push(i) }, .None => { groups.push([i]) } } }
+    let accepted: Vec<u64> = []
+    let doubt = ""
+    for rank in 0..groups.len() {
+        let members = ranked(cs, groups[rank], false)
+        let at = members[0]
+        let top = cs[at].clone()
+        if top.links < need { break }
+        let best: Vec<u64> = [at]
+        for m in members.slice(1, members.len()) { if cs[m].gloss() != "none" && tied(cs[m], top) { best.push(m) } }
+        let primary = accepted.is_empty() && rank == 0
+        let g = top.gloss()
+        let good = g == "strong" || g == "name"
+        let ok = top.target() && if primary { good || (g == "weak" && top.share >= 0.25) } else { top.share >= 0.1 && (good || (g == "weak" && top.share >= 0.2)) }
+        let differ = false
+        for m in best { if cs[m].first != top.first { differ = true } }
+        if ok && differ {
+            if primary {
+                doubt = named(cs, best)
+                for m in best { cs[m].status = "review" }
+                break
+            }
+            ok = false
+        }
+        if ok { cs[at].status = "accepted"; accepted.push(at); continue }
+        for m in members { if cs[m].status.is_empty() { cs[m].status = "rejected" } }
+        if primary && top.share >= 0.5 && top.links >= std.num.max(need, 3) {
+            doubt = "aligned to ${top.label} (${top.links} links, ${std.f64.round_ties_even(100.0 * top.share).to_i64()} %) but the glosses do not agree"
+            cs[at].status = "review"
+            break
+        }
+    }
+    if n.name {
+        // a name's word must be a name too, or agree in meaning (Dominus): the spelling alone won't do (Ater isn't ater "black")
+        let names = [i for i in accepted if !cs[i].ls.is_empty() && (cs[i].name || cs[i].agrees.label() == "strong")]
+        if !names.is_empty() && doubt.is_empty() { return decided("mapped", "aligned", "", [cs[i].clone() for i in names], cs) }
+        for i in 0..cs.len() { if cs[i].status != "accepted" { cs[i].status = "" } }
+        return named_only(cs, times, need)
+    }
+    if !doubt.is_empty() { return review(doubt, cs) }
+    if !accepted.is_empty() { return decided("mapped", "aligned", "", [cs[i].clone() for i in accepted], cs) }
+    if times <= RARE { if rare(mut cs) is .Some(d) { return d } }
+    let some = false
+    for c in cs { if c.links >= 1 && c.gloss() != "none" { some = true } }
+    let joins = p.has("joins", textkit.first(n.english, 300)) || n.id == "G3588" || n.id == "H853"
+    let covered = if cs.is_empty() { 0.0 } else { cs[0].links.to_f64() / times.to_f64() }
+    if joins && covered < 0.1 { return none("function word the Vulgate does not render consistently", cs) }
+    if some { return review("weak evidence (few links or a weak gloss match)", cs) }
+    none(if times <= 3 { "too rare to align, and no candidate's gloss agrees" } else { "no consistent Latin rendering" }, cs)
+}
+
+/// A number used so often or less is judged by what is expected, not by links alone.
+const RARE: i64 = 10
+const SOFT: f64 = 0.5
+
+const PATTERNS: [(str, str); 1] = [("joins", r"(?i)\b(particle|article|conjunction|interjection|preposition|prefix|suffix|sign of|mark of|untranslat|demonstrative|pronoun|affix|definite)\b")]
+
+pub fn patterns() -> textkit.Patterns fails { regex.Refused } { textkit.Patterns.from([(n.clone(), p.clone()) for (n, p) in PATTERNS])? }
+
+/// A name no entry was accepted for: which Latin name it has, and that Lewis & Short lacks it or has only a namesake.
+fn named_only(cs: Vec<Candidate>, times: i64, need: i64) -> Decision {
+    let ids: Vec<u64> = []
+    for i in 0..cs.len() {
+        let g = cs[i].gloss()
+        if (g == "name" || g == "strong") && cs[i].name && (cs[i].links >= need || (times <= RARE && cs[i].soft() >= SOFT)) { ids.push(i) }
+    }
+    let all = ranked(cs, ids, true)
+    for i in all { if !cs[i].ls.is_empty() { return none("proper name: Lewis & Short has only a namesake (Latin ${cs[i].label}, ${cs[i].ls[0]})", cs) } }
+    if all.is_empty() { return none("proper name: no aligned Latin name with a Lewis & Short entry", cs) }
+    let c = cs[all[0]]
+    none("proper name: Lewis & Short has no entry (Latin ${c.label}${if c.bank.is_empty() { "" } else { ", ${c.bank[0]}" }})", cs)
+}
+
+fn rare(mut cs: Vec<Candidate>) -> Option<Decision> {
+    if cs.is_empty() { return .None }
+    let top: u64 = 0
+    for i in 1..cs.len() { if cs[i].soft() > cs[top].soft() || (cs[i].soft() == cs[top].soft() && order(cs[i].gloss()) < order(cs[top].gloss())) { top = i } }
+    let best = ranked(cs, [i for i in 0..cs.len() if cs[i].group == cs[top].group], false)
+    let lead = cs[best[0]].clone()
+    let g = lead.gloss()
+    if lead.soft() >= SOFT && (g == "strong" || g == "name") && lead.fits > 0 && lead.target() {
+        let same: Vec<u64> = [best[0]]
+        for i in best.slice(1, best.len()) { if tied(cs[i], lead) { same.push(i) } }
+        if same.len() > 1 { for i in same { cs[i].status = "review" }; return .Some(review(named(cs, same), cs)) }
+        cs[best[0]].status = "accepted"
+        return .Some(decided("mapped", "aligned-rare", "", [cs[best[0]].clone()], cs))
+    }
+    // another word of the same verses whose meaning agrees
+    let glossed: Vec<u64> = []
+    for i in 0..cs.len() {
+        let h = cs[i].gloss()
+        if (h == "strong" || h == "name") && cs[i].soft() >= SOFT / 2.0 && cs[i].fits > 0 && cs[i].target() { glossed.push(i) }
+    }
+    for i in 1..glossed.len() {
+        let k = i
+        while k > 0 && fuller(cs[glossed[k]].agrees, cs[glossed[k - 1]].agrees) { glossed.swap(k - 1, k); k -= 1 }
+    }
+    if !glossed.is_empty() {
+        let a = cs[glossed[0]].agrees.clone()
+        if g == "none" && (a.shared.len() >= 2 || a.score >= 7.0) && !(glossed.len() > 1 && tied(cs[glossed[0]], cs[glossed[1]])) {
+            cs[glossed[0]].status = "accepted"
+            return .Some(decided("mapped", "aligned-rare-gloss", "", [cs[glossed[0]].clone()], cs))
+        }
+        return .Some(review("rare: the gloss agrees with ${cs[glossed[0]].label}, the alignment prefers ${lead.label}", cs))
+    }
+    if g != "none" || (lead.links >= 1 && lead.given_node >= 0.1) { return .Some(review("rare: aligned to ${lead.label}, the glosses do not agree", cs)) }
+    if lead.links >= 1 || lead.soft() >= 0.8 { return .Some(none("rare: aligned only to common Latin words whose meaning differs (best ${lead.label})", cs)) }
+    .None
+}
+
+fn fuller(a: latin.gloss.Agreement, b: latin.gloss.Agreement) -> bool { a.shared.len() > b.shared.len() || (a.shared.len() == b.shared.len() && a.score > b.score) }
+
+fn text(n: i64) -> str { std.text.show(n) }
+fn cell(c: Candidate) -> str {
+    "${c.node}|${c.label}|${if c.ls.is_empty() { "" } else { c.ls[0].clone() }}|${c.links}|${latin.report.decimal(c.share, 3)}|${c.gloss()}:${std.text.join(c.agrees.shared.slice(0, std.num.min(3, c.agrees.shared.len())), ",")}"
+}
+
+/// The four tables: the map, what is for review, what has no Latin, and the evidence for it all.
+pub struct Tables { pub map: str, pub review: str, pub none: str, pub evidence: str }
+
+pub fn tables(numbers: Vec<latin.bible.Number>, ds: Vec<Decision>, l: latin.nodes.Lexicon) -> Tables {
+    let t = Tables { map: "", review: "", none: "", evidence: "" }
+    t.map.push(latin.report.row(["strongs", "lemma", "rank", "ls", "ls_headword", "ls_also", "elem", "lila", "lila_label", "stage", "links", "units", "share", "occurrences", "p_latin_given_strongs", "p_strongs_given_latin", "gloss", "gloss_shared", "examples"]))
+    t.review.push(latin.report.row(["strongs", "lemma", "gloss", "occurrences", "reason", "c1", "c2", "c3", "c4", "c5"]))
+    t.none.push(latin.report.row(["strongs", "lemma", "gloss", "name", "occurrences", "reason", "best_candidate"]))
+    t.evidence.push(latin.report.row([
+        "strongs", "node", "label", "group", "ls", "elem", "links", "units", "share", "occurrences", "latin_occurrences", "soft_a", "soft_b", "p_latin_given_strongs", "p_strongs_given_latin", "gloss", "gloss_score"
+        "gloss_shared", "features", "name_similarity", "status", "examples"
+    ]))
+    let places: Vec<(str, i64, u64)> = []
+    for i in 0..numbers.len() { let id = numbers[i].id; places.push((id[..1].clone(), (try { std.text.parse_i64(id[1..])? } catch { std.Malformed {} => 0, std.Overflow {} => 0 }), i)) }
+    places.sort()
+    for (_, _, i) in places {
+        let n = numbers[i]
+        let d = ds[i]
+        if d.status == "mapped" {
+            for k in 0..d.accepted.len() {
+                let c = d.accepted[k]
+                let labels: Vec<str> = [l.label(b) for b in c.bank if l.item(b).is_some()]
+                t.map.push(latin.report.row([
+                    n.id.clone(), n.lemma.clone(), text(k.to_i64() + 1), if c.ls.is_empty() { "" } else { c.ls[0].clone() }, if c.ls.is_empty() { "" } else { l.label(c.ls[0]) }
+                    std.text.join(c.ls.slice(std.num.min(1, c.ls.len()), c.ls.len()), " "), std.text.join(c.elem, " "), std.text.join(c.bank, " "), std.text.join(labels, " "), d.stage.clone(), text(c.links), text(c.units)
+                    latin.report.decimal(c.share, 3), text(c.times), latin.report.decimal(c.given_source, 4), latin.report.decimal(c.given_node, 4), c.gloss(), std.text.join(c.agrees.shared, " "), std.text.join(c.refs, " ")
+                ]))
+            }
+        } else if d.status == "review" {
+            let shown: Vec<str> = [n.id.clone(), n.lemma.clone(), n.gloss.clone(), if d.considered.is_empty() { "0" } else { text(d.considered[0].times) }, d.reason.clone()]
+            for k in 0..std.num.min(5u64, d.considered.len()) { shown.push(cell(d.considered[k])) }
+            t.review.push(latin.report.row(shown))
+        } else {
+            let some = !d.considered.is_empty()
+            t.none.push(latin.report.row([n.id.clone(), n.lemma.clone(), n.gloss.clone(), if n.name { "y" } else { "" }, if some { text(d.considered[0].times) } else { "" }, d.reason.clone(), if some { cell(d.considered[0]) } else { "" }]))
+        }
+        for c in d.considered {
+            t.evidence.push(latin.report.row([
+                n.id.clone(), c.node.clone(), c.label.clone(), c.group.clone(), std.text.join(c.ls, " "), std.text.join(c.elem, " "), text(c.links), text(c.units), latin.report.decimal(c.share, 3), text(c.times)
+                text(c.latin_times), latin.report.decimal(c.soft_a, 2), latin.report.decimal(c.soft_b, 2), latin.report.decimal(c.given_source, 4), latin.report.decimal(c.given_node, 4), c.gloss()
+                if c.agrees.shared.is_empty() { "0" } else { latin.report.decimal(c.agrees.score, 3) }, std.text.join(c.agrees.shared, " "), std.text.join(c.agrees.labels, " "), latin.report.decimal(c.sounds, 3), c.status.clone(), std.text.join(c.refs, " ")
+            ]))
+        }
+    }
+    t
+}
+
+/// A reason without what it says of this number alone.
+fn class(reason: str) -> str {
+    if reason.starts_with("proper name") { return reason.split(" (")[0].clone() }
+    if reason.starts_with("aligned to") { return "aligned often, the glosses do not agree" }
+    let at: u64 = 0
+    while at < reason.len() && reason.byte(at) != '(' && reason.byte(at) != ':' { at += 1 }
+    if at < reason.len() && reason.byte(at) == '(' { textkit.strip_end(reason[..at], "") } else { reason[..at].clone() }
+}
+
+/// How many of each, the most first; of equals the one that came first.
+fn counted(names: Vec<str>, sorted: bool) -> std.json.Value {
+    let n: Map<str, i64> = Map.new()
+    for x in names { n.insert(x.clone(), (n.lookup(x) ?? 0) + 1) }
+    let keys = n.keys()
+    let order: Vec<(i64, u64)> = [(if sorted { -(n.lookup(keys[i]) ?? 0) } else { 0 }, i) for i in 0..keys.len()]
+    order.sort()
+    let o = latin.report.object()
+    for (_, i) in order { latin.report.put(mut o, keys[i], latin.report.whole(n.lookup(keys[i]) ?? 0)) }
+    std.json.ObjectBuilder.finish(move o)
+}
+
+pub fn stats(numbers: Vec<latin.bible.Number>, ds: Vec<Decision>) -> std.json.Value {
+    let out = latin.report.object()
+    for language in ["G", "H"] {
+        let here: Vec<u64> = [i for i in 0..numbers.len() if numbers[i].id.starts_with(language)]
+        if here.is_empty() { continue }
+        let mapped: Vec<u64> = [i for i in here if ds[i].status == "mapped"]
+        let printed: i64 = 0
+        let many: i64 = 0
+        for i in mapped { let any = false; for c in ds[i].accepted { if !c.ls.is_empty() { any = true } }; if any { printed += 1 }; if ds[i].accepted.len() > 1 { many += 1 } }
+        let review: Vec<str> = [class(ds[i].reason) for i in here if ds[i].status == "review"]
+        let none: Vec<str> = [class(ds[i].reason) for i in here if ds[i].status == "none"]
+        let used: i64 = 0
+        for i in here { if numbers[i].used { used += 1 } }
+        let o = latin.report.object()
+        for (name, n) in [("numbers", here.len().to_i64()), ("used", used), ("mapped", mapped.len().to_i64()), ("mappedWithLewisShort", printed), ("mappedLatinOnly", mapped.len().to_i64() - printed), ("oneToMany", many)] { latin.report.put(mut o, name, latin.report.whole(n)) }
+        latin.report.put(mut o, "stages", counted([ds[i].stage.clone() for i in mapped], false))
+        latin.report.put(mut o, "review", latin.report.whole(review.len().to_i64()))
+        latin.report.put(mut o, "none", latin.report.whole(none.len().to_i64()))
+        latin.report.put(mut o, "noneReasons", counted(none, true))
+        latin.report.put(mut o, "reviewReasons", counted(review, true))
+        latin.report.put(mut out, language, std.json.ObjectBuilder.finish(move o))
+    }
+    std.json.ObjectBuilder.finish(move out)
+}

@@ -1,0 +1,400 @@
+/// The verses on both sides: the Greek and Hebrew with a Strong's number for each word, from STEPBible, and the Clementine Vulgate; put beside each
+/// other through the standard numbering. And the numbers' own English. As pipelines/latin-vulgate/strongs-align/bible.py, choice for choice.
+namespace latin.bible
+
+/// A verse; 0 is a psalm's title.
+@derive(Eq, Ord)
+pub struct Ref { pub book: str, pub chapter: i64, pub verse: i64 }
+
+pub fn Ref.text(r: Ref) -> str { "${r.book}.${r.chapter}.${r.verse}" }
+
+pub struct Bad { pub why: str }
+
+fn digit(s: str, i: u64) -> bool { i < s.len() && std.text.is_ascii_digit(s.byte(i)) }
+fn letter(s: str, i: u64) -> bool { i < s.len() && std.text.is_ascii_alpha(s.byte(i)) }
+
+/// The number that begins at `at`, which moves past it, or -1.
+fn number(s: str, mut at: u64) -> i64 { if !digit(s, at) { return -1 }; let n: i64 = 0; while digit(s, at) { n = n * 10 + (s.byte(at) - '0').to_i64(); at += 1 }; n }
+
+/// "Gen.1.1", "Psa.3:Title", "Exo.28:22.1", which is of verse 22.
+pub fn reference(text: str) -> Option<Ref> {
+    let s = textkit.strip(text, "")
+    let at: u64 = if digit(s, 0) { 1 } else { 0 }
+    if !letter(s, at) { return .None }
+    while letter(s, at) || digit(s, at) { at += 1 }
+    let book = std.text.upper(s[..at])
+    if at >= s.len() || s.byte(at) != '.' { return .None }
+    at += 1
+    let chapter = number(s, mut at)
+    if chapter < 0 || at >= s.len() || (s.byte(at) != '.' && s.byte(at) != ':') { return .None }
+    at += 1
+    if s[at..] == "Title" || s[at..].starts_with("Title.") { if after(s, at + 5) { return .Some(Ref { book, chapter, verse: 0 }) }; return .None }
+    let verse = number(s, mut at)
+    if verse < 0 || !after(s, at) { .None } else { .Some(Ref { book, chapter, verse }) }
+}
+
+/// Nothing, or a part of a verse, to the end.
+fn after(s: str, from: u64) -> bool { if from == s.len() { return true }; let at = from + 1; s.byte(from) == '.' && number(s, mut at) >= 0 && at == s.len() }
+
+/// "{H7225G}" is H7225.
+pub fn strong(tag: str) -> str {
+    for i in 0..tag.len() {
+        if (tag.byte(i) == 'G' || tag.byte(i) == 'H') && digit(tag, i + 1) { let at = i + 1; let n = number(tag, mut at); return "${tag[i..i + 1]}$n" }
+    }
+    ""
+}
+
+/// A mark STEPBible numbers itself, for and, the, in, my.
+pub fn filler(id: str) -> bool { if !id.starts_with("H") { return false }; let at: u64 = 1; number(id, mut at) >= 9000 }
+
+pub struct Verse { pub at: Ref, pub tokens: Vec<str> }
+
+fn alphabetic(c: u32) -> bool { for x in nfc.text([c]).chars() { if std.text.is_alphabetic(x) { return true } }; false }
+
+/// Greek without accents, small, with one sigma.
+fn greek(s: str) -> str {
+    let out: Vec<u32> = []
+    for c in nfc.decompose(nfc.scalars(std.text.lower(s))) { if nfc.class(c) == 0 && alphabetic(c) { out.push(if c == 0x3C2 { 0x3C3 } else { c }) } }
+    nfc.text(out)
+}
+
+fn without_nu(s: str) -> str { textkit.strip_end(s, "ν") }
+
+/// Strong's gave some common forms numbers of their own (ἐστί is G2076). The number of a word's form, if Strong's spells it so, or "".
+fn form_number(word: str, alt: str, lemmas: Map<str, str>) -> str {
+    let all: Vec<str> = [strong(x) for x in alt.split(",") if !strong(x).is_empty()]
+    if all.len() != 1 { return "" }
+    let .Some(lemma) = lemmas.lookup(all[0]) else { return "" }
+    let w = greek(word.split("(")[0])
+    let a = greek(lemma)
+    if w.is_empty() || a.is_empty() { return "" }
+    if w == a || without_nu(w) == without_nu(a) || latin.ratio.ratio(w, a) >= 0.8 { return all[0].clone() }
+    let two = textkit.squash(lemma).split(" ")   // a number for two words, on the first
+    if two.len() > 1 && greek(two[0]) == w { all[0].clone() } else { "" }
+}
+
+fn row(line: str, hebrew: bool) -> Option<(Ref, u64)> {
+    let at: u64 = if digit(line, 0) { 1 } else { 0 }
+    let from = at
+    while letter(line, at) { at += 1 }
+    if at == from { return .None }
+    let book = std.text.upper(line[..at])
+    if at >= line.len() || line.byte(at) != '.' { return .None }
+    at += 1
+    let chapter = number(line, mut at)
+    if chapter < 0 || at >= line.len() || line.byte(at) != '.' { return .None }
+    at += 1
+    let verse = number(line, mut at)
+    if verse < 0 { return .None }
+    if hebrew && at < line.len() && line.byte(at) == '(' {   // the Hebrew's own number
+        at += 1
+        chapter = number(line, mut at)
+        if chapter < 0 || at >= line.len() || line.byte(at) != '.' { return .None }
+        at += 1
+        verse = number(line, mut at)
+        if verse < 0 || at >= line.len() || line.byte(at) != ')' { return .None }
+        at += 1
+    }
+    if at >= line.len() || line.byte(at) != '#' { return .None }
+    at += 1
+    if number(line, mut at) < 0 || at >= line.len() || line.byte(at) != '=' || !letter(line, at + 1) { return .None }
+    .Some((Ref { book, chapter, verse }, at + 1))
+}
+
+/// The verses in their order. Of the Hebrew: the Leningrad text and what is read for it, not what other copies have.
+pub fn tagged(texts: Vec<str>, hebrew: bool, lemmas: Map<str, str>) -> Vec<Verse> {
+    let out: Vec<Verse> = []
+    let places: Map<str, u64> = Map.new()
+    for text in texts {
+        for line in text.split("\n") {
+            let .Some((at, kind)) = row(line, hebrew) else { continue }
+            if hebrew && line.byte(kind) != 'L' && line.byte(kind) != 'Q' { continue }
+            let c = line.split("\t")
+            let tags: Vec<str> = if hebrew { if c.len() > 4 { c[4].replace("\\", "/").split("/") } else { [] } } else if c.len() > 3 { c[3].split("=")[0].split("+") } else { [] }
+            let ids: Vec<str> = [strong(t) for t in tags if !strong(t).is_empty()]
+            if !hebrew && ids.len() == 1 && c.len() > 12 && !textkit.strip(c[12], "").is_empty() { let own = form_number(c[1], c[12], lemmas); if !own.is_empty() { ids[0] = own } }
+            let name = at.text()
+            match places.lookup(name) { .Some(i) => { out[i].tokens.append_move(ids) }, .None => { places.insert(name, out.len()); out.push(Verse { at, tokens: ids }) } }
+        }
+    }
+    out
+}
+
+/// The text without what the markers \f … \f* hold.
+fn without_notes(s: str) -> str {
+    let out = ""
+    let at: u64 = 0
+    while at < s.len() {
+        let next = at
+        while next < s.len() && !(s.byte(next) == '\\' && next + 2 < s.len() && s.byte(next + 1) == 'f' && blank(s.byte(next + 2))) { next += 1 }
+        out.push(s[at..next])
+        if next == s.len() { break }
+        let end = next + 3
+        while end + 2 < s.len() && !(s.byte(end) == '\\' && s.byte(end + 1) == 'f' && s.byte(end + 2) == '*') { end += 1 }
+        if end + 2 >= s.len() { out.push(s[next..]); break }   // one that never closes stays
+        out.push(" ")
+        at = end + 3
+    }
+    out
+}
+
+fn blank(b: u8) -> bool { b == ' ' || b == '\n' || b == '\t' || b == '\r' }
+
+/// The words of a piece of a verse, as printed, without its markers.
+fn printed(s: str, mut out: Vec<str>) {
+    let at: u64 = 0
+    while at < s.len() {
+        if s.byte(at) == '\\' && at + 1 < s.len() && std.text.is_ascii_lower(s.byte(at + 1)) {
+            at += 1
+            while at < s.len() && std.text.is_ascii_lower(s.byte(at)) { at += 1 }
+            while digit(s, at) { at += 1 }
+            if at < s.len() && s.byte(at) == '*' { at += 1 }
+            continue
+        }
+        let from = at
+        while at < s.len() {
+            let c = std.text.scalar_at(s, at)
+            if !(letter(s, at) || (c >= 0xC0 && c <= 0xFF) || c == 0x152 || c == 0x153) { break }
+            at += std.text.scalar_len(s.byte(at))
+        }
+        if at > from { out.push(s[from..at].clone()) } else { at += std.text.scalar_len(s.byte(at)) }
+    }
+}
+
+/// A verse of the Vulgate, with its words.
+pub struct Latin { pub at: Ref, pub words: Vec<str> }
+
+/// A book in USFM, by its own numbering.
+pub fn vulgate(text: str, mut out: Vec<Latin>, mut places: Map<str, u64>) {
+    let id = try { text.find("\\id")? } catch { std.NotFound {} => { return } }
+    let book = textkit.squash(text[id + 3..std.num.min(id + 12, text.len())]).split(" ")[0].clone()
+    if book.len() != 3 { return }
+    let s = without_notes(text)
+    let chapter: i64 = 0
+    let now: Option<u64> = .None
+    let at: u64 = 0
+    let from: u64 = 0
+    while at <= s.len() {
+        let mark = at + 2 < s.len() && s.byte(at) == '\\' && (s.byte(at + 1) == 'c' || s.byte(at + 1) == 'v') && blank(s.byte(at + 2))
+        let end = at + 2
+        if mark { while end < s.len() && blank(s.byte(end)) { end += 1 } }
+        if at < s.len() && !(mark && digit(s, end)) { at += 1; continue }
+        if now is .Some(k) { printed(s[from..at], mut out[k].words) }
+        if at == s.len() { break }
+        let chapters = s.byte(at + 1) == 'c'
+        let n = number(s, mut end)
+        now = .None
+        if chapters { chapter = n } else {
+            let r = Ref { book: book.clone(), chapter, verse: n }
+            let name = r.text()
+            now = .Some(match places.lookup(name) { .Some(k) => { out[k].words = []; k }, .None => { places.insert(name, out.len()); out.push(Latin { at: r, words: [] }); out.len() - 1 } })
+        }
+        at = end
+        from = end
+    }
+}
+
+/// From one tradition's numbering to the standard's, for the verses that differ: STEPBible's TVTMS.
+pub fn numbering(text: str, tradition: str) -> Map<str, Vec<Ref>> {
+    let out: Map<str, Vec<Ref>> = Map.new()
+    let inside = false
+    for line in text.split("\n") {
+        if line.starts_with("#DataStart(Expanded)") { inside = true; continue }
+        if line.starts_with("#DataEnd(Expanded)") { break }
+        if !inside { continue }
+        let c = line.split("\t")
+        if c.len() < 3 || !textkit.strip(c[0], "").split("+").contains(tradition) { continue }
+        let .Some(from) = reference(c[1]) else { continue }
+        let .Some(to) = reference(c[2]) else { continue }
+        let name = from.text()
+        let all = out.lookup(name) ?? []
+        if !all.contains(to) { all.push(to); out.insert(name, all) }
+    }
+    out
+}
+
+/// Verses that say the same, on both sides.
+pub struct Unit { pub at: Ref, pub verses: u64, pub tokens: Vec<str>, pub words: Vec<str> }
+
+struct Kin { up: Vec<u64>, places: Map<str, u64> }
+
+fn Kin.node(mut k: Kin, name: str) -> u64 { match k.places.lookup(name) { .Some(i) => i, .None => { let i = k.up.len(); k.places.insert(name.clone(), i); k.up.push(i); i } } }
+fn Kin.top(k: Kin, i: u64) -> u64 { let at = i; while k.up[at] != at { at = k.up[at] }; at }
+fn Kin.join(mut k: Kin, a: u64, b: u64) { let x = k.top(a); let y = k.top(b); if x != y { k.up[std.num.max(x, y)] = std.num.min(x, y) } }
+
+/// Puts them beside each other: a verse one side splits or joins makes one unit with its neighbours. One without a partner is left out.
+pub fn units(verses: Vec<Verse>, latin: Vec<Latin>, hebrew: Map<str, Vec<Ref>>, vulgate: Map<str, Vec<Ref>>) -> Vec<Unit> {
+    let k = Kin { up: [], places: Map.new() }
+    let books: Map<str, bool> = Map.new()
+    let left: Vec<u64> = []
+    for v in verses {
+        books.insert(v.at.book.clone(), true)
+        let name = v.at.text()
+        let me = k.node("t$name")
+        left.push(me)
+        for s in hebrew.lookup(name) ?? [v.at.clone()] { let o = k.node("s${s.text()}"); k.join(me, o) }
+    }
+    let right: Map<u64, Vec<(Ref, u64)>> = Map.new()
+    let nodes: Vec<(u64, u64)> = []
+    for i in 0..latin.len() {
+        let r = latin[i].at
+        if !books.contains(r.book) { continue }
+        let name = r.text()
+        let me = k.node("l$name")
+        nodes.push((me, i))
+        for s in vulgate.lookup(name) ?? [r.clone()] { let o = k.node("s${s.text()}"); k.join(me, o) }
+    }
+    for (node, i) in nodes { right.push_entry(k.top(node), (latin[i].at.clone(), i)) }
+    let out: Vec<Unit> = []
+    let made: Map<u64, u64> = Map.new()
+    for i in 0..verses.len() {
+        let top = k.top(left[i])
+        if made.lookup(top) is .Some(u) { for t in verses[i].tokens { out[u].tokens.push(t.clone()) }; out[u].verses += 1; continue }
+        let .Some(there) = right.lookup(top) else { continue }
+        there.sort()
+        let u = Unit { at: verses[i].at.clone(), verses: 1, tokens: verses[i].tokens.clone(), words: [] }
+        for (_, n) in there { for w in latin[n].words { u.words.push(w.clone()) } }
+        made.insert(top, out.len())
+        out.push(u)
+    }
+    out
+}
+
+/// Joins a unit to the next while its Latin is far too short or long, four verses at most: Jerome's verses often break elsewhere.
+pub fn merged(us: Vec<Unit>) -> Vec<Unit> {
+    let out: Vec<Unit> = []
+    for u in us {
+        if !out.is_empty() {
+            let k = out.len() - 1
+            let n: u64 = 0
+            for t in out[k].tokens { if !filler(t) { n += 1 } }
+            let ratio = if n == 0 { 1.0 } else { out[k].words.len().to_f64() / n.to_f64() }
+            if out[k].at.book == u.at.book && out[k].verses < 4 && !(ratio >= 0.4 && ratio <= 3.0) {
+                out[k].verses += u.verses
+                for t in u.tokens { out[k].tokens.push(t.clone()) }
+                for w in u.words { out[k].words.push(w.clone()) }
+                continue
+            }
+        }
+        out.push(u.clone())
+    }
+    out
+}
+
+/// A Strong's number, and what is said of it in English.
+pub struct Number { pub id: str, pub lemma: str, pub used: bool, pub name: bool, pub sound: str, pub parts: Vec<str>, pub gloss: str, pub english: str }
+
+struct Step { gloss: Vec<str>, kinds: Vec<str>, says: Vec<str> }
+
+/// STEPBible's short lexicon by number. Its longer definitions are read only where they are free.
+fn steps(text: str, definitions: bool) -> Map<str, Step> {
+    let out: Map<str, Step> = Map.new()
+    for line in text.split("\n") {
+        let c = line.split("\t")
+        let id = c[0]
+        if c.len() < 7 || id.len() < 5 || (id.byte(0) != 'G' && id.byte(0) != 'H') || !(digit(id, 1) && digit(id, 2) && digit(id, 3) && digit(id, 4)) { continue }
+        let s = out.lookup(strong(id)) ?? Step { gloss: [], kinds: [], says: [] }
+        s.gloss.push(textkit.strip(c[6], ""))
+        s.kinds.push(textkit.strip(c[5], ""))
+        if definitions && c.len() > 7 { s.says.push(untagged(c[7])) }
+        out.insert(strong(id), s)
+    }
+    out
+}
+
+fn untagged(s: str) -> str {
+    let out = ""
+    let at: u64 = 0
+    while at < s.len() {
+        let from = at
+        while at < s.len() && s.byte(at) != '<' { at += 1 }
+        out.push(s[from..at])
+        if at == s.len() { break }
+        let end = at + 1
+        while end < s.len() && s.byte(end) != '>' { end += 1 }
+        if end == s.len() { out.push(s[at..]); break }
+        if end == at + 1 { out.push("<"); at += 1; continue }
+        out.push(" ")
+        at = end + 1
+    }
+    out
+}
+
+/// STEPBible's word types ("G:N-F", "A:DemP") as parts of speech.
+fn parts(kinds: Vec<str>) -> Vec<str> {
+    let out: Vec<str> = []
+    for m in kinds {
+        for x in m.split("/") {
+            let t = textkit.strip(x, "")
+            let from = (try { t.find(":")? + 1 } catch { std.NotFound {} => 0 })
+            let pos = match std.text.upper(t[from..].clone().split("-")[0].clone()) {
+                "N" => "noun", "V" => "verb", "A" => "adjective", "ADV" => "adverb", "PREP" => "preposition", "CONJ" | "COND" => "conjunction", "PRT" | "NEG" => "particle", "INJ" | "INTJ" => "interjection"
+                "P" | "R" | "D" | "F" | "S" | "Q" | "K" | "I" | "PERP" | "DEMP" | "INTG" | "RELP" | "INTP" => "pronoun", _ => ""
+            }
+            if !pos.is_empty() && !out.contains(pos) { out.push(pos.clone()) }
+        }
+    }
+    out
+}
+
+fn all_names(kinds: Vec<str>) -> bool { for m in kinds { if !m.is_empty() && !m.starts_with("N:") { return false } }; !kinds.is_empty() }
+
+fn glossed(s: Step) -> str { let out: Vec<str> = []; for g in s.gloss { if !g.is_empty() && !out.contains(g) { out.push(g.clone()) } }; std.text.join(out, "; ") }
+
+/// The Greek numbers in Strong's order. One he left out has no Greek.
+pub fn greek_numbers(strongs: str, tbesg: str) -> Vec<Number> fails { latin.tree.Bad, xml.Error } {
+    let step = steps(tbesg, true)
+    let out: Vec<Number> = []
+    for t in latin.tree.read_whole(strongs, "entry")? {
+        let at: u64 = 0
+        let id = "G${std.num.max(0, number(t.said(0, "strongs"), mut at))}"
+        let s = step.lookup(id) ?? Step { gloss: [], kinds: [], says: [] }
+        let .Some(g) = t.child(0, "greek") else { out.push(Number { id, lemma: "", used: false, name: false, sound: "", parts: [], gloss: "", english: "" }); continue }
+        let words: Vec<str> = [said(t, ["strongs_def", "kjv_def"])]
+        for x in s.gloss { words.push(x.clone()) }
+        for x in s.says { words.push(x.clone()) }
+        out.push(Number { id, lemma: textkit.strip(t.said(g, "unicode"), ""), used: true, name: all_names(s.kinds), sound: t.said(g, "translit"), parts: parts(s.kinds), gloss: glossed(s), english: std.text.join(words, " ") })
+    }
+    out
+}
+
+fn said(t: latin.tree.Tree, names: Vec<str>) -> str { let out: Vec<str> = []; for n in names { if t.child(0, n) is .Some(k) { out.push(t.pieces(k)) } }; std.text.join(out, " ") }
+
+/// Brown, Driver and Briggs's definitions by Strong's number.
+pub fn definitions(bdb: str, index: str) -> Map<str, str> fails { latin.tree.Bad, xml.Error } {
+    let by_id: Map<str, Vec<str>> = Map.new()
+    for t in latin.tree.read_whole(bdb, "entry")? { by_id.insert(t.said(0, "id"), [t.pieces(k) for k in 1..t.nodes.len() if t.nodes[k].name == "def"]) }
+    let all: Map<str, Vec<str>> = Map.new()
+    for t in latin.tree.read_whole(index, "entry")? {
+        let .Some(x) = t.child(0, "xref") else { continue }
+        let n = t.said(x, "strong")
+        let b = t.said(x, "bdb")
+        if n.is_empty() || b.is_empty() { continue }
+        let digits = "0"
+        for i in 0..n.len() { if digit(n, i) { digits.push(n[i..i + 1]) } }
+        let at: u64 = 0
+        let id = "H${number(digits, mut at)}"
+        let more = all.lookup(id) ?? []
+        more.append_move(by_id.lookup(b) ?? [])
+        all.insert(id, more)
+    }
+    let out: Map<str, str> = Map.new()
+    for id in all.keys() { out.insert(id.clone(), std.text.join(all.lookup(id) ?? [], "; ")) }
+    out
+}
+
+pub fn hebrew_numbers(strongs: str, tbesh: str, bdb: Map<str, str>) -> Vec<Number> fails { latin.tree.Bad, xml.Error } {
+    let step = steps(tbesh, false)
+    let out: Vec<Number> = []
+    for t in latin.tree.read_whole(strongs, "entry")? {
+        let id = t.said(0, "id")
+        let s = step.lookup(id) ?? Step { gloss: [], kinds: [], says: [] }
+        let w = t.child(0, "w")
+        let tell: Vec<str> = if w is .Some(k) { [textkit.strip(t.nodes[k].text, ""), t.said(k, "pos"), t.said(k, "xml:lang"), t.said(k, "xlit")] } else { ["", "", "", ""] }
+        let words: Vec<str> = [said(t, ["meaning", "usage"])]
+        for x in s.gloss { words.push(x.clone()) }
+        words.push(bdb.lookup(id) ?? "")
+        out.push(Number { lemma: tell[0].clone(), used: true, name: tell[1].starts_with("n-pr") || tell[2] == "x-pn" || all_names(s.kinds), sound: tell[3].clone(), parts: parts(s.kinds), gloss: glossed(s), english: std.text.join(words, " "), id })
+    }
+    out
+}

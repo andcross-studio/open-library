@@ -191,6 +191,15 @@ def _normalize(d: dict[int, float], floor: float) -> dict[int, float]:
     return out
 
 
+TIE = 1e-9  # weights this near to each other are equal: what is left between them is rounding, which differs by machine
+
+
+def _best(ws: list[tuple[int, int, float]]) -> tuple[int, int, float]:
+    """The heaviest choice; of equals, the first."""
+    least = max(w for _, _, w in ws) * (1 - TIE)
+    return next(x for x in ws if x[2] >= least)
+
+
 def align(c: Corpus, iterations: int = 5, lam: float = 4.0, p_null: float = 0.08) -> Result:
     t_a, t_b, null_a, null_b = train(c, iterations, lam, p_null)
     emit = c.emission()
@@ -215,7 +224,7 @@ def align(c: Corpus, iterations: int = 5, lam: float = 4.0, p_null: float = 0.08
             for i, n, w in ws:
                 if i != NULL and z > 0 and w / z >= KEEP * 10:
                     pairs[(src[i], n)].soft_a += w / z
-            i, n, _ = max(ws, key=lambda x: x[2])
+            i, n, _ = _best(ws)
             if i != NULL:
                 best_a[j] = (i, n)
         best_b: dict[int, tuple[int, int]] = {}  # i → (j, node)
@@ -226,7 +235,7 @@ def align(c: Corpus, iterations: int = 5, lam: float = 4.0, p_null: float = 0.08
             for j, n, w in ws:
                 if j != NULL and z > 0 and w / z >= KEEP * 10:
                     pairs[(s, n)].soft_b += w / z
-            j, n, _ = max(ws, key=lambda x: x[2])
+            j, n, _ = _best(ws)
             if j != NULL:
                 best_b[i] = (j, n)
         seen: set[tuple[int, int]] = set()

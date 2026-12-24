@@ -155,11 +155,9 @@ def damage(text, tag, r, share, names, doubles):
     return "<?xml version=\"1.0\"?>\n<!DOCTYPE x [<!ENTITY a \"b>\">]>\n<x><!-- a note -->\n" + "\n".join(out) + "\n</x>\n"
 
 
-def damaged(job):
-    program, inputs, scratch, i = job
+def make(inputs, d, i):
+    """A part of the books and of the bank, damaged, in d/in, with decisions in d/hand/data."""
     r = random.Random(i)
-    watch(WATCHED)
-    d = Path(scratch, f"part-{i}")
     os.makedirs(d / "in")
     os.makedirs(d / "hand/data")
     with zipfile.ZipFile(inputs / BANK) as z:
@@ -221,7 +219,14 @@ def damaged(job):
     hand.joinpath("corrections.tsv").write_text("\t".join(C.COLUMNS) + "\n", encoding="utf-8")
     hand.joinpath("overrides.tsv").write_text("# by hand\nentry\tlila\n" + "".join(f"{x}\t{r.choice(['-', 'lemma:' + r.choice(bank)])}\n" for x in r.sample(ids, 30)), encoding="utf-8")
     hand.joinpath("council.tsv").write_text("entry\tnote\tstatus\n" + "".join(f"{x}\t\"a \"\"b\"\"\"\t{r.choice(['unresolved', 'agreed'])}\n" for x in r.sample(ids, 60)), encoding="utf-8")
-    n, stages, bad = both(program, d / "in", hand, d)
+
+
+def damaged(job):
+    program, inputs, scratch, i = job
+    watch(WATCHED)
+    d = Path(scratch, f"part-{i}")
+    make(inputs, d, i)
+    n, stages, bad = both(program, d / "in", d / "hand/data", d)
     return f"part {i}", n, stages, bad, set(WENT)
 
 
@@ -274,6 +279,12 @@ def tables():
 
 
 def main():
+    if sys.argv[1] == "make":   # for compare_map.py: a damaged part, and the Python's links of it
+        inputs, d = Path(sys.argv[2]), Path(sys.argv[3])
+        make(inputs, d, int(sys.argv[4]))
+        bank = L.Bank.build(L.read_zip(d / "in" / BANK, fixes=[], strict=True))
+        B.write_links(d / "links.tsv", M.Matcher(bank).link_all(entries_of(d / "in", [])))
+        return 0
     program, inputs, scratch = (Path(os.path.abspath(p)) for p in sys.argv[1:4])
     rounds = int(sys.argv[4]) if len(sys.argv) > 4 else 6
     shutil.rmtree(scratch, ignore_errors=True)
