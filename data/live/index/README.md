@@ -11,8 +11,12 @@ hex digit of the sha256 of the resource id:
 - `license`: `pd`, `cc0`, `cc-by` or `cc-by-sa`; `bucket`: the archive's licence bucket
 - `tag`, `archive`: the GitHub release and the archive in it holding `files/<item>/<artifact>` and its `*.meta.json`
 
-The artifacts are `andcross-points-tsv/1`: gzip, one line per point, five tab-separated fields (`id`, `h` = sha256 of
-the payload JSON bytes, `hv`, `payload_json`, `vectors_json`). The payload is the point exactly as the app reads it.
+`./openlib get <id>`, at the top of this repository, fetches a resource and checks it against this index.
+
+The artifacts are `andcross-points-tsv/1`: gzip, one line per point in order of id, five tab-separated fields (`id`, `h` =
+sha256 of the payload JSON bytes, `hv` = sha256 over each vector by name: the name, a zero byte, the vector's bytes, or of
+nothing when there are none, `payload_json`, `vectors_json`). `content_hash` is the sha256 over `id`, tab, `h`, tab, `hv`,
+line feed for every line. The payload is the point exactly as the app reads it.
 CC BY and CC BY-SA resources keep their attribution (each archive's NOTICE.txt and the item's metadata); share-alike
 applies to those resources only. Never published: licensed Bibles, NC/ND data, anything a rights file marks pending
 or withheld.
