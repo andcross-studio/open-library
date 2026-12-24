@@ -32,9 +32,13 @@ if [[ ! -x "$dir/blood" ]]; then
   chmod -R u+w "$tmp" 2>/dev/null || true; rm -rf "$tmp"; trap - EXIT
 fi
 if [[ "${1:-}" == --toolchain-path ]]; then echo "$dir"; exit 0; fi
-if [[ -z "${BLOOD_CC:-}" ]] && ! command -v clang >/dev/null && command -v swift >/dev/null; then
-  beside="$(dirname "$(readlink -f "$(command -v swift)")")/clang"
-  if [[ -x "$beside" ]]; then export BLOOD_CC="$beside"; fi
+if [[ -z "${BLOOD_CC:-}" ]] && ! command -v clang >/dev/null; then
+  # swift.real: the toolchain's own program, where `swift` is a wrapper script around it
+  for swift in "$(command -v swift || true)" "$(command -v swift.real || true)"; do
+    [[ -n "$swift" ]] || continue
+    beside="$(dirname "$(readlink -f "$swift")")/clang"
+    if [[ -x "$beside" ]]; then export BLOOD_CC="$beside"; break; fi
+  done
 fi
 # Blood 0.0.19 on Linux x86-64: a dev-profile link, which `test` and `run` make, is refused ("__blood_arena_base: TLS
 # definition mismatches non-TLS reference", anomalyco/blood issue 59). The generic CPU target links; `build` isn't affected.
