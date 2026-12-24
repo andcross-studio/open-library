@@ -28,10 +28,10 @@ blood/tool gate                   # everything, the tests four suites at a time
 blood/tool gate --skip-tests      # only the files
 ```
 
-It reports what `scripts/check_open.py` reports, and holds each correction ledger to its shape in `cc0/restoration/ledgers.json` itself, where the
-Python does that in a test. `check_open.py` which stays beside it until 30 December 2026 as the way back. A change to one goes in both
-until then. It differs in four ways: a private name is found even with an accented letter against it, but not with the old
-letter ſ for its s; `NaN` in a JSON file is refused; and a broken JSON file is named with the byte it breaks at.
+It checks licences, secrets, sizes, JSON, each correction ledger's shape in `cc0/restoration/ledgers.json`, and every remaining Python test suite.
+(The replaced Python `scripts/check_open.py` and `cc0/restoration/ledger_shapes.py` live in git history up to commit `0c81d32`.)
+A private name is found even with an accented letter against it, but not with the old letter ſ for its s; `NaN` in a JSON file is refused;
+and a broken JSON file is named with the byte it breaks at.
 
 Releases:
 
@@ -42,8 +42,8 @@ blood/tool release verify DIR
 blood/tool release raw-ocr …              # page files from the OCR workers, as pipelines/cloud-ocr/build_raw_ocr_release.py packs them
 ```
 
-It takes the specs `scripts/export_open_release.py` takes, which stays beside it until 30 December 2026 in the same way. The archives hold the same
-bytes once unpacked. Compressed they come out slightly smaller, so their own checksums differ from what the Python would have given.
+It takes release specs and packs archives whose unpacked bytes match the Python exporter's (compressed archives are slightly smaller under Blood's
+gzip compressor).
 
 The Syriac Peshitta, from the page files of its OCR:
 
@@ -54,9 +54,7 @@ blood/tool syriac ot --vol1 DIR --vol2 DIR --corrections $P/peshitta-ot-mosul.co
   --out1 FILE --out2 FILE --report FILE
 ```
 
-They make the three published tables to the byte, as `parse_mosul_nt.py` and `parse_mosul_ot.py` do. Those two also compare the verses with Hebrew,
-Greek and Latin Bibles from a database, take other page ranges, and write the volumes into one file. `syriac/compare_norm.py`, `compare_nt.py` and
-`compare_ot.py` hold the two against each other, on damaged pages too.
+They make the three published tables to the byte. (The replaced Python parsers live in git history up to `0c81d32`.)
 
 The two Syriac lexicons, from the page files of their OCR:
 
@@ -66,8 +64,7 @@ blood/tool syriac lexicon --book payne-smith --pages DIR --out DIR
 ```
 
 Jennings comes out as published, to the byte. Payne Smith's published ids are fixed ([the rule](../data/lexicon/README.md)), so what this makes of it
-is only for comparing. Neither is ever written into a folder that holds published tables. `syriac/compare_lexicon.py` holds this against
-`parse_lexicon.py`, on damaged pages too.
+is only for comparing. Neither is ever written into a folder that holds published tables.
 
 The lexicon's word, form and short meaning for each word of a text:
 
@@ -76,9 +73,8 @@ blood/tool syriac words --lexicon data/lexicon/syriac --by-hand pipelines/syriac
   --corpus data/scripture/peshitta-nt-mosul1891.tsv --out FILE --report FILE
 ```
 
-It gives each word what `syriac_morph.py` gives it, and the same report. The Python prints the report's tables too, and doesn't write the words out.
-Where the Python can read the English of a verse's Greek from a database, to tell apart words of the same letters, this reads it from a table: `--near`,
-a verse and its English words on a line. `syriac/compare_analyser.py` holds the two against each other, on the New Testament and on made words.
+It gives each word its lexicon entry, form and short meaning, and writes the report. Where the Python could read the English of a verse's Greek
+from a database to disambiguate homographs, this reads it from `--near` (a verse and its English words on a line).
 
 The Latin dictionaries, each entry linked to its word in the LiLa Lemma Bank:
 
@@ -88,10 +84,8 @@ python3 -I $L/fetch.py                                                      # th
 blood/tool latin links --inputs $L/.data/raw --decisions $L/data --out DIR
 ```
 
-It writes `links.tsv`, `review.tsv` and `stats.json` to the byte as `build.py` does, but not its `manifest.json`, which holds the time and the commit.
-It stops where a form is filed under a lemma the bank hasn't, which the Python only finds when it needs that lemma. `latin/compare_links.py` holds
-the two against each other, on damaged books too. It and `syriac/compare_analyser.py` also check, with `both_ways.py`, that each choice the Python
-makes went both ways in what they compared.
+It writes `links.tsv`, `review.tsv` and `stats.json` to the byte, but not `manifest.json` (which holds the time and the commit).
+It stops where a form is filed under a lemma the bank hasn't.
 
 The Latin for each Strong's number, learnt from the verses of the Greek, the Hebrew and the Vulgate:
 
@@ -101,10 +95,9 @@ python3 -I $S/fetch.py                                                      # th
 blood/tool latin map --inputs $L/.data/raw --decisions $L/data --links DIR/links.tsv --texts $S/.data/raw --rulings $S/data --out DIR2
 ```
 
-It writes `map.tsv`, `review.tsv`, `none.tsv`, `evidence.tsv` and `stats.json` to the byte as `build.py` does, in half a minute instead of twelve, but
-not `manifest.json`. It stops at a ruling for a word that neither the bank nor the books have, which the Python prints. The weights the two reach differ
-in the fifteenth digit, so both take weights that agree to nine digits for equal, and the first of them. `latin/compare_map.py` holds the two
-against each other, on damaged texts too.
+It writes `map.tsv`, `review.tsv`, `none.tsv`, `evidence.tsv` and `stats.json` to the byte in half a minute instead of twelve, but
+not `manifest.json`. It stops at a ruling for a word that neither the bank nor the books have. Weights that agree to nine digits are taken as ties
+(first wins). (The replaced Python lives in git history up to `0c81d32`.)
 
 Wave 3 pre-800s early Christian writings, from the pinned public-domain and isolated CC BY-SA 4.0 sources:
 
@@ -118,9 +111,8 @@ blood/tool wave3 build --cache-dir "$ANDCROSS_WAVE3_SOURCES" --out-dir DIR \
 ```
 
 It writes the same decompressed JSONL records (`early_christian.wave3.points.jsonl.gz`, `early_christian_orig.wave3.points.jsonl.gz`, and optional
-`andcross-book/1` output) and the same `wave3.report.json` to the byte as `build_wave3.py` does, in about 3 seconds for all 26 works (9,846 passages).
-Compressed `.jsonl.gz` bytes differ because Blood uses its own gzip compressor. `wave3/compare_wave3.py` holds the two against each other, on damaged
-inputs and broken manifests too.
+`andcross-book/1` output) and `wave3.report.json` in about 3 seconds for all 26 works (9,846 passages).
+Compressed `.jsonl.gz` bytes differ because Blood uses its own gzip compressor. (The replaced Python builder lives in git history up to `0c81d32`.)
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

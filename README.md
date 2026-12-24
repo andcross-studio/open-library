@@ -100,8 +100,8 @@ Two thousand years of Christian writings, biblical manuscripts, lexicons, and tr
 This repository publishes:
 1. **Transparent "Classic Car Restoration" Ledgers ([`cc0/restoration/`](cc0/restoration/)):** A 28-op JSONL schema (`*.corrections.jsonl`), exact-match applier (zero silent misses), upstream-fix transparency (`op: "listed"`), house-rule aggregator, `andcross-book/1` exporter, and Markdown Corrections page generator preserving every unmodified original reading alongside every documented repair.
 2. **Clean-room, dual-jurisdiction Worldwide Public Domain datasets & pipelines** (`US <= 1930` AND `EU/UK death <= 1955`), dedicated to the Public Domain under [`CC0-1.0`](LICENSE) — spanning Pre-800s Church Fathers, Early Non-Christian Historians, 9th–15th c. Medieval Core, Reformation/Anabaptist/Puritan classics, 18th–19th c. Awakenings & Reference Classics, Historical Heresies Primary Sources, Wave 1 Manuscripts / Textual Variants / Canon Journey / IIIF, Patristic Interlinear (Greek, Latin, Syriac), the complete Mosul 1887–1891 Syriac Peshitta Bible (OT + Deuterocanon + NT), and 16 clean Tier 1 World-Language Bibles.
-3. **License-isolated GitHub Release packaging ([`scripts/export_open_release.py`](scripts/export_open_release.py), [`docs/RELEASES.md`](docs/RELEASES.md)):** Bundles clean Public Domain Bibles, reference datasets, and restoration ledgers into strictly isolated `cc0-pd`, `cc-by`, and `cc-by-sa` `.tar.gz` archives with SHA-256 checksums—never committing large binaries to Git.
-4. **Strict, automated license hygiene ([`scripts/check_open.py`](scripts/check_open.py)):** Enforces zero `NC`/`ND` contamination, zero leaked secrets, zero proprietary Bibles, zero bloated binaries in Git, and 100% passing unit tests across the entire repository.
+3. **License-isolated GitHub Release packaging ([`blood/tool release`](blood/README.md), [`docs/RELEASES.md`](docs/RELEASES.md)):** Bundles clean Public Domain Bibles, reference datasets, and restoration ledgers into strictly isolated `cc0-pd`, `cc-by`, and `cc-by-sa` `.tar.gz` archives with SHA-256 checksums—never committing large binaries to Git.
+4. **Strict, automated license hygiene ([`blood/tool gate`](blood/README.md)):** Enforces zero `NC`/`ND` contamination, zero leaked secrets, zero proprietary Bibles, zero bloated binaries in Git, and 100% passing unit tests across the entire repository.
 
 ---
 
@@ -119,7 +119,7 @@ This repository publishes:
 | [`cc0/art/dore-1866/`](cc0/art/dore-1866/) | Gustave Doré's 243 Bible plates (Tours, 1866): plate table with verses (OSIS, `vk`, `hk`) and pinned Wikimedia Commons / BnF sources, the four-corner rectify + curved-edge mesh recipe with the owner's acceptance bars, the DDColor colour step, and per-variant release archives (originals, processed, colourized, thumbnails) | `CC0-1.0` (our edits and code); plates Public Domain |
 | [`cc0/scripture/syriac-peshitta/`](cc0/scripture/syriac-peshitta/) | Complete Mosul 1887–1888 Syriac Peshitta OT + Deuterocanon split TSVs (`peshitta-ot1-mosul1887.tsv` [13,377 verses], `peshitta-ot2-mosul1888.tsv` [13,931 verses]; 46 books, 27,308 verses) + 121-op Classic Car Restoration ledger (`peshitta-ot-mosul.corrections.jsonl`) | `CC0-1.0` / Worldwide PD (`Apache-2.0` Kraken OCR) |
 | [`pipelines/cloud-ocr/`](pipelines/cloud-ocr/) | Resumable multi-script Colab GPU OCR worker, 2-GPU orchestrator, and 60-volume verified Worldwide-PD scan manifest (Syriac, Latin, Polytonic Greek) | `CC0-1.0` code; PD scans; `Apache-2.0`/`CC BY 4.0` OCR models |
-| [`pipelines/syriac-peshitta/`](pipelines/syriac-peshitta/) | Clean-room Syriac Peshitta OCR, normalization, complete Mosul 1887–1888 OT + Deuterocanon (`parse_mosul_ot.py`, `data/mosul-ot-qa-report.json`) & Mosul 1891 NT (`parse_mosul_nt.py`) parsers, Jennings/Payne Smith lexicon OCR & parser, and Classical Syriac morphological lemmatizer | `CC0-1.0` (zero SEDRA/ETCBC/CAL) |
+| [`pipelines/syriac-peshitta/`](pipelines/syriac-peshitta/) | Clean-room Syriac Peshitta OCR, normalization, complete Mosul 1887–1888 OT + Deuterocanon (`blood/tool syriac ot`, `data/mosul-ot-qa-report.json`) & Mosul 1891 NT (`blood/tool syriac nt`) parsers, Jennings/Payne Smith lexicon OCR & parser (`blood/tool syriac lexicon`), and Classical Syriac morphological lemmatizer (`blood/tool syriac words`) | `CC0-1.0` (zero SEDRA/ETCBC/CAL) |
 | [`pipelines/latin-vulgate/`](pipelines/latin-vulgate/) | Lewis & Short (1879) / Lewis (1890) → LiLa Lemma Bank linker (`lexicon/`) and Strong's ↔ Clementine Vulgate morphological aligner (`strongs-align/`) | `CC0-1.0` code; built link tables `CC BY-SA 4.0` |
 | [`pipelines/word-align/`](pipelines/word-align/) | Universal hub-aligned (`hk`) Original Language (Hebrew / Greek NT / Septuagint) ↔ English UTF-16 word span aligner | `CC0-1.0` code; outputs follow input license |
 | [`pipelines/crossrefs/`](pipelines/crossrefs/) | Intra-biblical quotation/allusion builder, TSK + OpenBible deduplicator, cross-reference lexical echo finder, and standalone versification hub utilities | `CC0-1.0` code; see [`ATTRIBUTION.md`](ATTRIBUTION.md) |
@@ -129,7 +129,7 @@ This repository publishes:
 | [`data/scripture/`](data/scripture/) | `peshitta-nt-mosul1891.tsv` (7,953 verses), `poetic-structure.tsv` (10,018 hub verses), `kjv-versification.tsv`, `lxx-versification.tsv`, & `book-names-i18n.json` | `CC0-1.0` / PD / MIT metadata |
 | [`data/chronology/`](data/chronology/) | Canonical Church History Ages taxonomy (`ages.ts`, `ages.json`, `movements.json`, `chronology.json`) | `CC0-1.0` |
 | [`docs/`](docs/) | Release publishing guide ([`RELEASES.md`](docs/RELEASES.md)), 1st–19th century PD roadmap ([`century-audit-1-1900.md`](docs/century-audit-1-1900.md)), & open World Bibles audit ([`world-bibles-catalog.md`](docs/world-bibles-catalog.md)) | `CC0-1.0` |
-| [`scripts/`](scripts/) | Automated CI hygiene gate ([`check_open.py`](scripts/check_open.py)) & license-isolated GitHub Release exporter ([`export_open_release.py`](scripts/export_open_release.py)) | `CC0-1.0` |
+| [`blood/`](blood/) | Blood tools: visitor CLI (`./openlib`), CI hygiene gate (`blood/tool gate`), release exporter (`blood/tool release`), Syriac, Latin/Vulgate, and Wave 3 builders | `CC0-1.0` |
 | [`cc0/`](cc0/), [`upstream/cc-by/`](upstream/cc-by/), [`upstream/cc-by-sa/`](upstream/cc-by-sa/) | Strict license bucket boundaries for generated datasets | Isolated per [`LICENSING.md`](LICENSING.md) |
 
 ---
@@ -141,12 +141,12 @@ This repository publishes:
 
 ## Quickstart
 
-### 1. Verify Everything Offline (Python 3.10+, stdlib only)
+### 1. Verify Everything Offline
 
 Run the automated hygiene gate and every offline unit test suite across `pipelines/`, `cc0/`, and `scripts/`:
 
 ```bash
-python3 -I scripts/check_open.py --verbose
+blood/tool gate
 ```
 
 ### 2. Validate & Render a Classic Car Restoration Ledger
@@ -163,13 +163,13 @@ python3 -I cc0/restoration/restoration_ledger.py render \
 
 ```bash
 # Bundle committed CC0-1.0 / PD datasets into deterministic .tar.gz archives (outside git)
-python3 -I scripts/export_open_release.py export \
+blood/tool release export \
   --tag v2026.12.0 \
   --from-repo \
   --out dist/v2026.12.0
 
 # Verify SHA256SUMS.txt, embedded manifests, and strict bucket isolation
-python3 -I scripts/export_open_release.py verify dist/v2026.12.0
+blood/tool release verify dist/v2026.12.0
 ```
 
 See [`docs/RELEASES.md`](docs/RELEASES.md) for full multi-bucket Bible, reference, and restoration-ledger GitHub Release workflows.
@@ -179,7 +179,7 @@ See [`docs/RELEASES.md`](docs/RELEASES.md) for full multi-bucket Bible, referenc
 ```bash
 # Validate dual-jurisdiction PD manifests offline (zero network)
 python3 -I pipelines/cloud-ocr/colab_orchestrator.py validate
-python3 -I cc0/pipelines/pre800-wave3/fetch_wave3.py --check
+blood/tool wave3 check
 python3 -I cc0/pipelines/early-historians/fetch.py --check
 python3 -I cc0/pipelines/historic-books/ingest.py verify \
   --manifest cc0/pipelines/historic-books/sources_reformation.json --require-pinned
@@ -197,4 +197,4 @@ python3 -I cc0/pipelines/world-bibles/ingest_world_bibles.py --check
 - **Strict Worldwide-PD policy & bucket isolation:** [`LICENSING.md`](LICENSING.md)
 - **Complete upstream credit & SHA-256 dataset provenance:** [`ATTRIBUTION.md`](ATTRIBUTION.md)
 
-Every contribution must pass `python3 -I scripts/check_open.py` with zero warnings or errors.
+Every contribution must pass `blood/tool gate` with zero warnings or errors.

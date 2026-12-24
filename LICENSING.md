@@ -30,7 +30,7 @@ To keep the entire ecosystem unconditionally reusable and commercial-clean, the 
 - **Restricted scholarly databases:** SEDRA, ETCBC/BHSA (non-commercial tiers), CAL (Comprehensive Aramaic Lexicon), CATSS/CCAT, Corpus Thomisticum
 - **Proprietary or modern copyrighted Bible translations** (`All Rights Reserved`, non-redistributable editions)
 
-Automated CI ([`scripts/check_open.py`](scripts/check_open.py)) and the release exporter ([`scripts/export_open_release.py`](scripts/export_open_release.py)) enforce these restrictions programmatically.
+Automated CI ([`blood/tool gate`](blood/README.md)) and the release exporter ([`blood/tool release`](blood/README.md)) enforce these restrictions programmatically.
 
 ## 4. Strict License Bucket Separation
 
@@ -59,4 +59,4 @@ Because some optional upstream scholarly resources and open-licensed modern Bibl
 
 ## 5. Binary & Size Hygiene
 
-Git tracks source code, schemas, documentation, and compact plain-text datasets (`< 5 MiB` per file). Raw PDFs, JP2 archives, OCR model weights (`.safetensors`, `.mlmodel`, `.traineddata`), SQLite databases, and compressed `.tar.gz`/`.xz`/`.zip` release archives are git-ignored and published reproducibly via [`scripts/export_open_release.py`](scripts/export_open_release.py) and GitHub Releases (see [`docs/RELEASES.md`](docs/RELEASES.md)).
+Git tracks source code, schemas, documentation, and compact plain-text datasets (`< 5 MiB` per file). Raw PDFs, JP2 archives, OCR model weights (`.safetensors`, `.mlmodel`, `.traineddata`), SQLite databases, and compressed `.tar.gz`/`.xz`/`.zip` release archives are git-ignored and published reproducibly via [`blood/tool release`](blood/README.md) and GitHub Releases (see [`docs/RELEASES.md`](docs/RELEASES.md)).
