@@ -80,3 +80,9 @@ sample found such classical namesakes right 36–48 % of the time (Annas is not 
 
 Match rates, precision and the reasons for none are in [`STATS.md`](STATS.md); the full lists in the
 report.
+
+## Historical Python scripts (git archive)
+
+The alignment and mapping pipeline now runs in Blood (`blood/tool latin map`; see [`blood/latin/`](../../../blood/latin/)). The replaced Python pipeline (`align.py`, `build.py`, `decide.py`, `gloss.py`, `latin.py`, `whitaker.py`, and tests; last commit `0c81d32c1ea3d67df2f1b97938aadf7a87048a49`), `bible.py`, and the one-off November 2026 review script below were removed after parity proof:
+
+- `council.py` (`test_council.py`) — produced `data/council.tsv`, `data/overrides.tsv`, and `docs/data/strongs-latin-report.md` from two-member council review packets (last commit: `4c50d93c96b02be9610c6f4cf1d06c4f259c4b7c`).
