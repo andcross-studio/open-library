@@ -6,7 +6,8 @@
 | `openlib/` | the `./openlib` command: files, downloads (through `curl`) and messages |
 | `gate/` | what must hold before a merge: licences, secrets, sizes, JSON, each correction ledger's shape, and every Python test |
 | `release/` | packs data into release archives, one kind of licence in each, and checks a packed release |
-| `nfc/` | Unicode's composed form (NFC), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
+| `nfc/` | Unicode normalization (`NFC`, `NFD`, `NFKC`, `NFKD`), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
+| `restoration/` | Classic Car Restoration Ledger (`*.corrections.jsonl`): 28-op validator, exact-match applier, `andcross-book/1` exporter, and Markdown Corrections page renderer |
 | `syriac/` | the Syriac Peshitta: text in one form, its verses from the OCR's page files, the entries of two Syriac lexicons, and the lexicon's word for each word of a text |
 | `latin/` | the entries of two Latin dictionaries, each linked to its word in the LiLa Lemma Bank, and the Latin words for each Strong's number |
 | `wave3/` | Wave 3 pre-800s early Christian writings: manifest check, cache verification, and deterministic JSONL(.gz) / `andcross-book/1` builder |
@@ -18,7 +19,7 @@
 ```sh
 cd blood
 ./blood test      # the tests
-./blood check && ./blood lint openlib library gate release syriac latin wave3 textkit nfc
+./blood check && ./blood lint openlib library gate release restoration syriac latin wave3 textkit nfc
 ```
 
 The gate, from the top of the repository:
@@ -113,6 +114,17 @@ blood/tool wave3 build --cache-dir "$ANDCROSS_WAVE3_SOURCES" --out-dir DIR \
 It writes the same decompressed JSONL records (`early_christian.wave3.points.jsonl.gz`, `early_christian_orig.wave3.points.jsonl.gz`, and optional
 `andcross-book/1` output) and `wave3.report.json` in about 3 seconds for all 26 works (9,846 passages).
 Compressed `.jsonl.gz` bytes differ because Blood uses its own gzip compressor. (The replaced Python builder lives in git history up to `0c81d32`.)
+
+Classic Car Restoration ledgers (`*.corrections.jsonl`, 28 canonical ops):
+
+```sh
+blood/tool restoration validate path/to/vol.corrections.jsonl
+blood/tool restoration apply  --ledger path/to/vol.corrections.jsonl --blocks blocks.json --out applied.json
+blood/tool restoration export --volume anf01 --ledger path/to/vol.corrections.jsonl --blocks blocks_list.json --out export.json
+blood/tool restoration render --title "ANF Vol. I" --ledger path/to/vol.corrections.jsonl --note corrections-note.md --out corrections.md
+```
+
+It matches `cc0/restoration/restoration_ledger.py` byte-for-byte on `validate`, `apply`, `export` (`andcross-book/1` JSON with `h_corrected` and `h` SHA-256), and `render`.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

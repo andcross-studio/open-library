@@ -1,0 +1,493 @@
+/// `andcross-book/1` JSON exporter with deterministic SHA-256 `h_corrected` and `h` hashes.
+/// Matches `cc0/restoration/restoration_ledger.py`.
+namespace restoration.export
+
+fn json_or_null(v: std.json.Value, key: str) -> std.json.Value {
+    match v.get_view(key) { .Some(x) => x.to_owned(), .None => restoration.json_fmt.null_val() }
+}
+
+fn truthy_json(v: std.json.Value) -> bool {
+    match v {
+        .Null => false
+        .Bool { value } => value
+        .Str { value } => !value.is_empty()
+        .Number { .. } => v.encode() != "0" && v.encode() != "0.0"
+        .List { items } => items.len() > 0
+        .Object { keys, .. } => keys.len() > 0
+    }
+}
+
+fn py_or(a: std.json.Value, b: std.json.Value) -> std.json.Value {
+    if truthy_json(a) { a.clone() } else { b.clone() }
+}
+
+fn py_str_field(v: std.json.Value, key: str, default: str) -> str {
+    let .Some(x) = v.get_view(key) else { return default.clone() }
+    if x.as_str() is .Some(s) { return s }
+    if x.is_null() { return "None" }
+    if x.as_bool() is .Some(b) { return if b { "True" } else { "False" } }
+    x.encode()
+}
+
+fn change_payload(
+    p: restoration.text.TextPatterns
+    entry: restoration.schema.LedgerEntry
+    fix_num: Option<u64>
+    at_override: Option<str>
+) -> std.json.Value {
+    let op = entry.op
+    let d = entry.data
+    let note_str = restoration.apply.resolve_op_note(d)
+    let note_val = if !note_str.is_empty() { restoration.json_fmt.str_val(note_str) } else { restoration.json_fmt.null_val() }
+    let why_val = json_or_null(d, "why")
+    let rule_val = json_or_null(d, "rule")
+    let before = restoration.json_fmt.null_val()
+    let after = restoration.json_fmt.null_val()
+
+    if op == "text" {
+        let wrong = restoration.schema.get_str(d, "wrong") ?? ""
+        let right = restoration.schema.get_str(d, "right") ?? ""
+        let pw = restoration.text.plain(p, wrong)
+        let pr = restoration.text.plain(p, right)
+        if pw == pr {
+            before = restoration.json_fmt.str_val(wrong)
+            after = restoration.json_fmt.str_val(right)
+        } else {
+            let (bw, aw) = restoration.text.diff_window(p, pw, pr)
+            before = restoration.json_fmt.str_val(bw)
+            after = restoration.json_fmt.str_val(aw)
+        }
+        if restoration.schema.get_given(d, "shows") is .Some(sh) {
+            if sh.is_array() && sh.len() == 2 {
+                before = match sh.at_view(0) { .Some(x) => x.to_owned(), .None => restoration.json_fmt.null_val() }
+                after = match sh.at_view(1) { .Some(x) => x.to_owned(), .None => restoration.json_fmt.null_val() }
+            }
+        }
+    } else if op == "listed" {
+        let was_none = match d.get_view("was-none") { .Some(x) => x.as_bool() ?? false, .None => false }
+        let now_none = match d.get_view("now-none") { .Some(x) => x.as_bool() ?? false, .None => false }
+        before = if was_none { restoration.json_fmt.null_val() } else { json_or_null(d, "was") }
+        after = if now_none { restoration.json_fmt.null_val() } else { json_or_null(d, "now") }
+    } else if op == "osis" {
+        before = py_or(json_or_null(d, "was"), json_or_null(d, "printed"))
+        after = json_or_null(d, "osis")
+    } else if op == "not-scripture" {
+        before = py_or(json_or_null(d, "was"), json_or_null(d, "printed"))
+        after = restoration.json_fmt.null_val()
+    } else if op == "note" {
+        before = restoration.json_fmt.null_val()
+        after = restoration.json_fmt.str_val(textkit.strip(restoration.text.plain(p, restoration.schema.get_str(d, "markup") ?? ""), ""))
+    } else if op == "retitle" {
+        before = json_or_null(d, "was")
+        after = json_or_null(d, "title")
+    } else if op == "merge" {
+        let ids_v = json_or_null(d, "ids")
+        let first_id = match ids_v.at_view(0) { .Some(x) => x.to_owned(), .None => restoration.json_fmt.null_val() }
+        before = ids_v
+        after = match d.get_view("into") { .Some(x) => x.to_owned(), .None => first_id }
+    } else if op == "retype" {
+        before = restoration.json_fmt.null_val()
+        let ro = restoration.json_fmt.obj()
+        ro.push("type", json_or_null(d, "block_type"))
+        ro.push("level", json_or_null(d, "level"))
+        after = std.json.ObjectBuilder.finish(move ro)
+    } else if op == "drop" || op == "drop-div" {
+        before = restoration.json_fmt.str_val(op)
+        after = restoration.json_fmt.null_val()
+    } else if op == "move" {
+        before = json_or_null(d, "id")
+        let mo = restoration.json_fmt.obj()
+        mo.push("after", json_or_null(d, "after"))
+        after = std.json.ObjectBuilder.finish(move mo)
+    } else if op == "author" {
+        before = json_or_null(d, "was")
+        after = json_or_null(d, "author")
+    } else if op == "lineate" {
+        before = json_or_null(d, "quote")
+        after = json_or_null(d, "lines")
+    } else if op == "list" {
+        before = restoration.json_fmt.null_val()
+        after = json_or_null(d, "items")
+    } else if restoration.schema.has(["keep-untagged", "keep-markup", "keep-greek"], op) {
+        before = json_or_null(d, "printed")
+        after = json_or_null(d, "printed")
+    } else if op == "keep-unreferenced" || op == "keep-prose" {
+        before = json_or_null(d, "quote")
+        after = json_or_null(d, "quote")
+    } else if restoration.schema.has(["rule", "lift", "front", "promote-div"], op) {
+        before = json_or_null(d, "id")
+        after = restoration.json_fmt.str_val(op)
+    }
+
+    let o = restoration.json_fmt.obj()
+    o.push("op", restoration.json_fmt.str_val(op))
+    o.push("n", match fix_num { .Some(n) => restoration.json_fmt.u64_val(n), .None => restoration.json_fmt.null_val() })
+    o.push("rule", rule_val)
+    o.push("note", note_val)
+    o.push("why", why_val)
+    o.push("before", before)
+    o.push("after", after)
+    if at_override is .Some(at) {
+        if !at.is_empty() { o.push("at", restoration.json_fmt.str_val(at)) }
+    }
+    std.json.ObjectBuilder.finish(move o)
+}
+
+fn push_change(mut by_id: Map<str, Vec<std.json.Value>>, bid: str, ch: std.json.Value) {
+    let lst = by_id.lookup(bid) ?? []
+    lst.push(ch.clone())
+    by_id.insert(bid.clone(), lst)
+}
+
+fn add_house(mut by_id: Map<str, Vec<str>>, bid: str, rule: str) {
+    let lst = by_id.lookup(bid) ?? []
+    if !lst.contains(rule) {
+        lst.push(rule.clone())
+        by_id.insert(bid.clone(), lst)
+    }
+}
+
+fn bump_omitted(mut by_id: Map<str, Map<str, u64>>, bid: str, op: str) {
+    let m = by_id.lookup(bid) ?? Map.new()
+    m.insert(op.clone(), (m.lookup(op) ?? 0) + 1)
+    by_id.insert(bid.clone(), m)
+}
+
+fn omitted_json(m: Map<str, u64>) -> (std.json.Value, u64) {
+    let ks: Vec<str> = []
+    for k in restoration.schema.BOOKKEEPING_OPS {
+        if m.contains(k) { ks.push(k.clone()) }
+    }
+    ks.sort()
+    let o = restoration.json_fmt.obj()
+    let total: u64 = 0
+    for k in ks {
+        let c = m.lookup(k) ?? 0
+        total += c
+        o.push(k, restoration.json_fmt.u64_val(c))
+    }
+    (std.json.ObjectBuilder.finish(move o), total)
+}
+
+@derive(Copy)
+struct AddedNote {
+    entry_idx: u64
+    fix_num: Option<u64>
+}
+
+/// Export restored records and volume metadata in `andcross-book/1` JSON shape.
+pub fn export_andcross_book(
+    p: restoration.text.TextPatterns
+    volume: str
+    blocks: Vec<std.json.Value>
+    entries: Vec<restoration.schema.LedgerEntry>
+) -> std.json.Value fails { restoration.apply.Missed } {
+    let raw_pairs: Vec<(str, str)> = Vec.with_capacity(blocks.len())
+    let raw_map: Map<str, str> = Map.new()
+    for blk in blocks {
+        let bid = py_str_field(blk, "id", "")
+        let mk = py_str_field(blk, "markup", "")
+        raw_pairs.push((bid.clone(), mk.clone()))
+        raw_map.insert(bid, mk)
+    }
+
+    let applied = restoration.apply.apply_text_ops(raw_pairs, entries)?
+    let fixes = restoration.apply.extract_fixes(p, entries, [], Map.new())
+    let fix_by_line: Map<u64, u64> = Map.new()
+    for f in fixes {
+        if f.source_line > 0 { fix_by_line.insert(f.source_line, f.n) }
+    }
+
+    let changes_by_id: Map<str, Vec<std.json.Value>> = Map.new()
+    let house_by_id: Map<str, Vec<str>> = Map.new()
+    let omitted_by_id: Map<str, Map<str, u64>> = Map.new()
+    let dropped_by_id: Map<str, std.json.Value> = Map.new()
+    let retype_type: Map<str, str> = Map.new()
+    let retype_level: Map<str, std.json.Value> = Map.new()
+    let class_by_id: Map<str, std.json.Value> = Map.new()
+    let front_ids: Set<str> = Set.new()
+    let rule_ids: Set<str> = Set.new()
+    let notes_by_anchor: Map<str, Vec<AddedNote>> = Map.new()
+
+    for idx in 0..entries.len() {
+        let entry = entries[idx]
+        let op = entry.op
+        let d = entry.data
+        let fix_num = fix_by_line.lookup(entry.line)
+
+        if op == "unresolved" { continue }
+
+        if restoration.schema.has(restoration.schema.BOOKKEEPING_OPS, op) {
+            let bid = restoration.schema.get_str(d, "id") ?? ""
+            bump_omitted(mut omitted_by_id, bid, op)
+            if op == "class" {
+                class_by_id.insert(bid.clone(), json_or_null(d, "class"))
+            }
+            continue
+        }
+
+        if restoration.apply.is_house_op(d) is .Some(h_rule) {
+            if op == "normalize" {
+                for bid in applied.order {
+                    if applied.applied_indices.lookup(bid) is .Some(done) {
+                        if done.contains(idx) { add_house(mut house_by_id, bid, h_rule) }
+                    }
+                }
+            } else if restoration.schema.get_str(d, "id") is .Some(bid) {
+                add_house(mut house_by_id, bid, h_rule)
+            }
+            continue
+        }
+
+        if op == "voice" {
+            let bid = restoration.schema.get_str(d, "id") ?? ""
+            add_house(mut house_by_id, bid, "reporter-voice")
+            if fix_num.is_some() {
+                push_change(mut changes_by_id, bid, change_payload(p, entry, fix_num, .None))
+            }
+            continue
+        }
+
+        if op == "note" {
+            let anchor = restoration.schema.get_str(d, "id") ?? ""
+            let lst = notes_by_anchor.lookup(anchor) ?? []
+            lst.push(AddedNote { entry_idx: idx, fix_num })
+            notes_by_anchor.insert(anchor, lst)
+            continue
+        }
+
+        if op == "merge" {
+            let first_id = match d.get_view("ids") {
+                .Some(xs) => match xs.at_view(0) { .Some(x) => x.as_str() ?? "", .None => "" }
+                .None => ""
+            }
+            let into = restoration.schema.get_str(d, "into") ?? first_id
+            push_change(mut changes_by_id, into, change_payload(p, entry, fix_num, .None))
+            continue
+        }
+
+        if op == "osis" || op == "not-scripture" {
+            let bid = restoration.schema.get_str(d, "id") ?? ""
+            let at_val = restoration.schema.get_str(d, "at") ?? ""
+            let target_id: str = if !at_val.is_empty() { at_val } else { bid.clone() }
+            let at_override: Option<str> = if target_id != bid { .Some(bid) } else { .None }
+            push_change(mut changes_by_id, target_id, change_payload(p, entry, fix_num, at_override))
+            continue
+        }
+
+        let bid = restoration.schema.get_str(d, "id") ?? ""
+        if op == "drop" || op == "drop-div" {
+            let dr = restoration.json_fmt.obj()
+            dr.push("op", restoration.json_fmt.str_val(op))
+            dr.push("rule", json_or_null(d, "rule"))
+            dr.push("why", json_or_null(d, "why"))
+            dr.push("at", restoration.json_fmt.str_val(bid))
+            dropped_by_id.insert(bid.clone(), std.json.ObjectBuilder.finish(move dr))
+        } else if op == "retype" {
+            retype_type.insert(bid.clone(), restoration.schema.get_str(d, "block_type") ?? "")
+            retype_level.insert(bid.clone(), json_or_null(d, "level"))
+        } else if op == "front" {
+            let _ = front_ids.insert(bid.clone())
+        } else if op == "rule" {
+            let _ = rule_ids.insert(bid.clone())
+        }
+
+        push_change(mut changes_by_id, bid, change_payload(p, entry, fix_num, .None))
+    }
+
+    let records: Vec<std.json.Value> = []
+    let seq: u64 = 0
+    let total_changes: u64 = 0
+    let total_dropped: u64 = 0
+    let total_omitted: u64 = 0
+
+    for blk in blocks {
+        seq += 1
+        let bid = py_str_field(blk, "id", "")
+        let orig_type = py_str_field(blk, "type", "paragraph")
+        let orig_level = json_or_null(blk, "level")
+        let orig_cls = json_or_null(blk, "cls")
+        let orig_markup = raw_map.lookup(bid) ?? ""
+        let orig_text = restoration.text.plain(p, orig_markup)
+
+        let dropped_opt = dropped_by_id.lookup(bid)
+        let is_dropped = dropped_opt.is_some()
+        if is_dropped { total_dropped += 1 }
+
+        let corr_markup: str = if is_dropped { "" } else { applied.updated.lookup(bid) ?? "" }
+        let corr_text: str = if is_dropped { "" } else { restoration.text.plain(p, corr_markup) }
+        let corr_type: str = if is_dropped { orig_type.clone() } else { retype_type.lookup(bid) ?? orig_type.clone() }
+        let corr_level: std.json.Value = if is_dropped { orig_level.clone() } else { retype_level.lookup(bid) ?? orig_level.clone() }
+        let corr_cls: std.json.Value = class_by_id.lookup(bid) ?? orig_cls.clone()
+
+        let house_list = house_by_id.lookup(bid) ?? []
+        house_list.sort()
+        let house_vals: Vec<std.json.Value> = [restoration.json_fmt.str_val(h) for h in house_list]
+
+        let ch_list = changes_by_id.lookup(bid) ?? []
+        total_changes += ch_list.len()
+
+        let (om_val, om_count) = omitted_json(omitted_by_id.lookup(bid) ?? Map.new())
+        total_omitted += om_count
+
+        let dropped_val = dropped_opt ?? restoration.json_fmt.null_val()
+        let is_front = front_ids.contains(bid)
+        let is_rule = rule_ids.contains(bid)
+
+        let core_o = restoration.json_fmt.obj()
+        core_o.push("contract", restoration.json_fmt.str_val(restoration.schema.CONTRACT_VERSION))
+        core_o.push("id", restoration.json_fmt.str_val("$volume:$bid"))
+        core_o.push("volume", restoration.json_fmt.str_val(volume))
+        core_o.push("source_id", restoration.json_fmt.str_val(bid))
+        core_o.push("seq", restoration.json_fmt.u64_val(seq))
+        core_o.push("type", restoration.json_fmt.str_val(corr_type))
+        core_o.push("level", corr_level)
+        core_o.push("cls", corr_cls)
+        core_o.push("front", restoration.json_fmt.bool_val(is_front))
+        core_o.push("rule", restoration.json_fmt.bool_val(is_rule))
+        core_o.push("text", restoration.json_fmt.str_val(corr_text))
+        core_o.push("markup", restoration.json_fmt.str_val(corr_markup))
+        core_o.push("dropped", dropped_val)
+        let core_v = std.json.ObjectBuilder.finish(move core_o)
+        let h_corrected = restoration.json_fmt.canonical_sha256(core_v)
+
+        let orig_o = restoration.json_fmt.obj()
+        orig_o.push("from", restoration.json_fmt.list_val([restoration.json_fmt.str_val(bid)]))
+        orig_o.push("type", restoration.json_fmt.str_val(orig_type))
+        orig_o.push("level", orig_level)
+        orig_o.push("cls", orig_cls)
+        orig_o.push("text", restoration.json_fmt.str_val(orig_text))
+        orig_o.push("markup", restoration.json_fmt.str_val(orig_markup))
+        let orig_v = std.json.ObjectBuilder.finish(move orig_o)
+
+        let full_o = restoration.json_fmt.obj()
+        full_o.push("contract", restoration.json_fmt.str_val(restoration.schema.CONTRACT_VERSION))
+        full_o.push("id", restoration.json_fmt.str_val("$volume:$bid"))
+        full_o.push("volume", restoration.json_fmt.str_val(volume))
+        full_o.push("source_id", restoration.json_fmt.str_val(bid))
+        full_o.push("seq", restoration.json_fmt.u64_val(seq))
+        full_o.push("type", restoration.json_fmt.str_val(corr_type))
+        full_o.push("level", corr_level)
+        full_o.push("cls", corr_cls)
+        full_o.push("front", restoration.json_fmt.bool_val(is_front))
+        full_o.push("rule", restoration.json_fmt.bool_val(is_rule))
+        full_o.push("text", restoration.json_fmt.str_val(corr_text))
+        full_o.push("markup", restoration.json_fmt.str_val(corr_markup))
+        full_o.push("dropped", dropped_val)
+        full_o.push("original", orig_v)
+        full_o.push("changes", restoration.json_fmt.list_val(move ch_list))
+        full_o.push("house_rules", restoration.json_fmt.list_val(move house_vals))
+        full_o.push("ops_omitted", om_val)
+        full_o.push("h_corrected", restoration.json_fmt.str_val(h_corrected))
+        let full_no_h = std.json.ObjectBuilder.finish(move full_o)
+        let h_full = restoration.json_fmt.canonical_sha256(full_no_h)
+
+        // Append "h" after all existing keys
+        let final_o = restoration.json_fmt.obj()
+        if full_no_h is .Object { keys, values } {
+            for k_i in 0..keys.len() {
+                final_o.push(keys.get(k_i).clone(), values.get(k_i).clone())
+            }
+        }
+        final_o.push("h", restoration.json_fmt.str_val(h_full))
+        records.push(std.json.ObjectBuilder.finish(move final_o))
+
+        // Emit added editorial notes right after their calling block
+        if notes_by_anchor.lookup(bid) is .Some(nlist) {
+            for an in nlist {
+                seq += 1
+                let note_entry = entries[an.entry_idx]
+                let nid = restoration.schema.get_str(note_entry.data, "note_id") ?? ""
+                let n_markup = restoration.schema.get_str(note_entry.data, "markup") ?? ""
+                let n_text = textkit.strip(restoration.text.plain(p, n_markup), "")
+
+                let note_meta = restoration.json_fmt.obj()
+                note_meta.push("n", restoration.json_fmt.null_val())
+                note_meta.push("anchor", restoration.json_fmt.str_val("$volume:$bid"))
+                note_meta.push("editorial", restoration.json_fmt.bool_val(true))
+                let note_meta_v = std.json.ObjectBuilder.finish(move note_meta)
+
+                let ncore_o = restoration.json_fmt.obj()
+                ncore_o.push("contract", restoration.json_fmt.str_val(restoration.schema.CONTRACT_VERSION))
+                ncore_o.push("id", restoration.json_fmt.str_val("$volume:$nid"))
+                ncore_o.push("volume", restoration.json_fmt.str_val(volume))
+                ncore_o.push("source_id", restoration.json_fmt.str_val(nid))
+                ncore_o.push("seq", restoration.json_fmt.u64_val(seq))
+                ncore_o.push("type", restoration.json_fmt.str_val("note"))
+                ncore_o.push("level", restoration.json_fmt.null_val())
+                ncore_o.push("cls", restoration.json_fmt.null_val())
+                ncore_o.push("front", restoration.json_fmt.bool_val(false))
+                ncore_o.push("rule", restoration.json_fmt.bool_val(false))
+                ncore_o.push("text", restoration.json_fmt.str_val(n_text))
+                ncore_o.push("markup", restoration.json_fmt.str_val(n_markup))
+                ncore_o.push("note", note_meta_v)
+                ncore_o.push("dropped", restoration.json_fmt.null_val())
+                let ncore_v = std.json.ObjectBuilder.finish(move ncore_o)
+                let nh_corrected = restoration.json_fmt.canonical_sha256(ncore_v)
+
+                let nch = change_payload(p, note_entry, an.fix_num, .None)
+                total_changes += 1
+
+                let nfull_o = restoration.json_fmt.obj()
+                nfull_o.push("contract", restoration.json_fmt.str_val(restoration.schema.CONTRACT_VERSION))
+                nfull_o.push("id", restoration.json_fmt.str_val("$volume:$nid"))
+                nfull_o.push("volume", restoration.json_fmt.str_val(volume))
+                nfull_o.push("source_id", restoration.json_fmt.str_val(nid))
+                nfull_o.push("seq", restoration.json_fmt.u64_val(seq))
+                nfull_o.push("type", restoration.json_fmt.str_val("note"))
+                nfull_o.push("level", restoration.json_fmt.null_val())
+                nfull_o.push("cls", restoration.json_fmt.null_val())
+                nfull_o.push("front", restoration.json_fmt.bool_val(false))
+                nfull_o.push("rule", restoration.json_fmt.bool_val(false))
+                nfull_o.push("text", restoration.json_fmt.str_val(n_text))
+                nfull_o.push("markup", restoration.json_fmt.str_val(n_markup))
+                nfull_o.push("note", note_meta_v)
+                nfull_o.push("dropped", restoration.json_fmt.null_val())
+                nfull_o.push("original", restoration.json_fmt.null_val())
+                nfull_o.push("changes", restoration.json_fmt.list_val([nch]))
+                nfull_o.push("house_rules", restoration.json_fmt.list_val([]))
+                let empty_om = restoration.json_fmt.obj()
+                nfull_o.push("ops_omitted", std.json.ObjectBuilder.finish(move empty_om))
+                nfull_o.push("h_corrected", restoration.json_fmt.str_val(nh_corrected))
+                let nfull_no_h = std.json.ObjectBuilder.finish(move nfull_o)
+                let nh_full = restoration.json_fmt.canonical_sha256(nfull_no_h)
+
+                let nfinal_o = restoration.json_fmt.obj()
+                if nfull_no_h is .Object { keys, values } {
+                    for k_i in 0..keys.len() {
+                        nfinal_o.push(keys.get(k_i).clone(), values.get(k_i).clone())
+                    }
+                }
+                nfinal_o.push("h", restoration.json_fmt.str_val(nh_full))
+                records.push(std.json.ObjectBuilder.finish(move nfinal_o))
+            }
+        }
+    }
+
+    let house_summary = restoration.apply.aggregate_house_rules(entries)
+    let house_meta_o = restoration.json_fmt.obj()
+    let total_house_apps: u64 = 0
+    for s in house_summary {
+        total_house_apps += s.count
+        let so = restoration.json_fmt.obj()
+        so.push("count", restoration.json_fmt.u64_val(s.count))
+        so.push("blocks", restoration.json_fmt.u64_val(s.block_ids.len()))
+        so.push("description", restoration.json_fmt.str_val(s.description))
+        house_meta_o.push(s.rule_id, std.json.ObjectBuilder.finish(move so))
+    }
+
+    let counts_o = restoration.json_fmt.obj()
+    counts_o.push("records", restoration.json_fmt.u64_val(records.len()))
+    counts_o.push("changes", restoration.json_fmt.u64_val(total_changes))
+    counts_o.push("dropped", restoration.json_fmt.u64_val(total_dropped))
+    counts_o.push("house_rule_applications", restoration.json_fmt.u64_val(total_house_apps))
+    counts_o.push("ops_omitted", restoration.json_fmt.u64_val(total_omitted))
+
+    let top = restoration.json_fmt.obj()
+    top.push("contract", restoration.json_fmt.str_val(restoration.schema.CONTRACT_VERSION))
+    top.push("volume", restoration.json_fmt.str_val(volume))
+    top.push("records", restoration.json_fmt.list_val(move records))
+    top.push("house_rules", std.json.ObjectBuilder.finish(move house_meta_o))
+    top.push("counts", std.json.ObjectBuilder.finish(move counts_o))
+    std.json.ObjectBuilder.finish(move top)
+}

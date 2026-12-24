@@ -1,0 +1,88 @@
+/// Unit tests for the Blood Classic Car Restoration Ledger package.
+namespace restoration
+
+test "validate all 28 ops and reject bad ops and duplicates" {
+    let ops: Vec<str> = [
+        "{\"op\":\"text\",\"id\":\"v.i-p14\",\"wrong\":\"Dr. T. Smith (I709)\",\"right\":\"Dr. T. Smith (1709)\",\"note\":\"I for 1\",\"page\":46}"
+        "{\"op\":\"listed\",\"id\":\"ii.vi-p1\",\"was\":\"Book IV\",\"now\":\"Book VI\",\"words\":\"in Book VI\",\"note\":\"fixed upstream\",\"page\":\"210\"}"
+        "{\"op\":\"osis\",\"id\":\"r1\",\"osis\":\"1Sam.18.8\",\"at\":\"p7.2\",\"was\":\"1Kgs.18.8\",\"printed\":\"1 Kings xviii. 8\",\"note\":\"count\"}"
+        "{\"op\":\"not-scripture\",\"id\":\"r2\",\"at\":\"p1.2\",\"was\":\"Rev.1.23\",\"printed\":\"Ap. i. 23\",\"note\":\"Justin\"}"
+        "{\"op\":\"note\",\"id\":\"p2\",\"after\":\"reign.\",\"note_id\":\"p2.ed1\",\"markup\":\"[Irenæus, <i>Haer.</i> 5.30.3.]\",\"note\":\"source\",\"group\":\"scripture\"}"
+        "{\"op\":\"retitle\",\"id\":\"h1\",\"was\":\"Book VI.\",\"title\":\"Refutation, Book VI\",\"note\":\"head\"}"
+        "{\"op\":\"voice\",\"id\":\"p2\",\"opens\":\"Eusebius here adds\",\"who\":\"eusebius\",\"why\":\"framing\",\"note\":\"reporter voice\"}"
+        "{\"op\":\"merge\",\"ids\":[\"p1\",\"p2\"],\"into\":\"p1\",\"sep\":\" \",\"as\":\"verse\",\"why\":\"split\"}"
+        "{\"op\":\"retype\",\"id\":\"p3\",\"block_type\":\"heading\",\"level\":3,\"why\":\"heading\"}"
+        "{\"op\":\"drop\",\"id\":\"p99\",\"carry\":true,\"why\":\"dup\"}"
+        "{\"op\":\"drop-div\",\"id\":\"xi\",\"why\":\"index\"}"
+        "{\"op\":\"rule\",\"id\":\"p4\",\"why\":\"rule\"}"
+        "{\"op\":\"lift\",\"id\":\"p5\",\"why\":\"lift\"}"
+        "{\"op\":\"front\",\"id\":\"p1\",\"why\":\"front\"}"
+        "{\"op\":\"promote-div\",\"id\":\"iii\",\"why\":\"promote\"}"
+        "{\"op\":\"move\",\"id\":\"p6\",\"after\":\"p1\",\"why\":\"move\"}"
+        "{\"op\":\"author\",\"id\":\"vii\",\"was\":\"ANON\",\"author\":\"Papias\",\"why\":\"author\"}"
+        "{\"op\":\"lineate\",\"id\":\"p1\",\"quote\":\"Ps.78.36\",\"why\":\"poem\",\"lines\":[[1,\"line one\"],[2,\"line two\"]]}"
+        "{\"op\":\"list\",\"id\":\"p15\",\"why\":\"enum\",\"items\":[[\"1.\",\"a\"],[\"2.\",\"b\"],[\"3.\",\"c\"]]}"
+        "{\"op\":\"keep-untagged\",\"id\":\"p9\",\"printed\":\"Moses\",\"note\":\"allusion\"}"
+        "{\"op\":\"keep-markup\",\"id\":\"p10\",\"printed\":\"* *\",\"note\":\"asterisks\"}"
+        "{\"op\":\"keep-greek\",\"id\":\"p11\",\"printed\":\"κύριος\",\"note\":\"greek\"}"
+        "{\"op\":\"keep-unreferenced\",\"id\":\"p12\",\"quote\":\"Blessed\",\"why\":\"echo\"}"
+        "{\"op\":\"keep-prose\",\"id\":\"p13\",\"quote\":\"Ps.23.1\",\"why\":\"prose\"}"
+        "{\"op\":\"anchor\",\"id\":\"p1\",\"s1\":\"Martyrs\",\"s2\":\"constancy\",\"before\":\"ancient\",\"page\":\"6\"}"
+        "{\"op\":\"class\",\"id\":\"p1\",\"class\":\"Attribution\"}"
+        "{\"op\":\"unresolved\",\"id\":\"p20\",\"why\":\"check witness\"}"
+        "{\"op\":\"normalize\",\"id\":\"*\",\"form\":\"NFC\",\"house\":\"unicode-nfc\",\"note\":\"NFC\"}"
+    ]
+    let jsonl = "# comment\n\n${std.text.join(ops, "\n")}\n"
+    let entries = restoration.schema.parse_ledger_text(jsonl, "sample.corrections.jsonl")?
+    assert entries.len() == 28
+
+    for bad in [
+        "{\"op\":\"made-up\",\"id\":\"a\"}"
+        "{\"op\":\"normalize\",\"id\":\"*\",\"form\":\"nfc\",\"house\":\"unicode-nfc\"}"
+        "{\"op\":\"text\",\"id\":\"a\",\"wrong\":\"\",\"right\":\"x\"}"
+        "{\"op\":\"author\",\"id\":\"vii.ii\",\"was\":\"X\",\"author\":\"Y\",\"why\":\"dot\"}"
+        "{\"op\":\"note\",\"id\":\"p1\",\"after\":\"x\",\"note_id\":\"p2.ed1\",\"markup\":\"[A]\"}"
+        "{\"op\":\"note\",\"id\":\"p1\",\"after\":\"x\",\"note_id\":\"p1.ed1\",\"markup\":\"No brackets\"}"
+        "{\"op\":\"merge\",\"ids\":[\"only-one\"]}"
+        "{\"op\":\"retype\",\"id\":\"a\",\"block_type\":\"heading\",\"level\":true}"
+        "{\"op\":\"voice\",\"id\":\"a\",\"opens\":\"[Bracket\",\"who\":\"e\",\"why\":\"b\"}"
+        "{\"op\":\"lineate\",\"id\":\"a\",\"quote\":\"q\",\"why\":\"w\",\"lines\":[[4,\"bad\"],[1,\"ok\"]]}"
+        "{\"op\":\"list\",\"id\":\"a\",\"why\":\"w\",\"items\":[[\"1.\",\"a\"],[\"2.\",\"b\"]]}"
+    ] {
+        let failed = try { let _ = restoration.schema.parse_ledger_text(bad, "")?; false } catch { restoration.schema.Bad { .. } => true }
+        assert failed
+    }
+
+    let dup_author = "{\"op\":\"author\",\"id\":\"vii\",\"was\":\"A\",\"author\":\"B\",\"why\":\"w\"}\n{\"op\":\"author\",\"id\":\"vii\",\"was\":\"A\",\"author\":\"C\",\"why\":\"w\"}"
+    let dup_failed = try { let _ = restoration.schema.parse_ledger_text(dup_author, "")?; false } catch { restoration.schema.Bad { .. } => true }
+    assert dup_failed
+}
+
+test "apply normalize and text ops in order, export andcross-book/1, and render markdown" {
+    let pat = restoration.text.TextPatterns.new()?
+    let ledger = """
+{"op":"normalize","id":"*","form":"NFC","house":"unicode-nfc"}
+{"op":"text","id":"p1","wrong":"\u{03AC}","right":"α","note":"accent removed"}
+{"op":"text","id":"p1","wrong":"<grc>νοθοι</grc>","right":"<grc>νόθοι</grc>","house":"greek-accents"}
+{"op":"drop","id":"p2","why":"running head"}
+{"op":"note","id":"p3","after":"end.","note_id":"p3.ed1","markup":"[Source note.]","note":"added note"}
+"""
+    let entries = restoration.schema.parse_ledger_text(ledger, "v.corrections.jsonl")?
+    let res = restoration.apply.apply_text_ops([("p1", "\u{1F71} <grc>νοθοι</grc>"), ("p2", "Dup"), ("p3", "The end.")], entries)?
+    assert res.updated.lookup("p1") == .Some("α <grc>νόθοι</grc>")
+
+    let blks_v = std.json.Value.parse("[{\"id\":\"p1\",\"type\":\"paragraph\",\"markup\":\"\u{1F71} <grc>νοθοι</grc>\"},{\"id\":\"p2\",\"type\":\"paragraph\",\"markup\":\"Dup\"},{\"id\":\"p3\",\"type\":\"paragraph\",\"markup\":\"The end.\"}]")?
+    let blks: Vec<std.json.Value> = []
+    if blks_v is .List { items } { for i in 0..items.len() { blks.push(items.get(i).clone()) } }
+
+    let exp = restoration.export.export_andcross_book(pat, "anf01", blks, entries)?
+    assert restoration.schema.get_str(exp, "contract") == .Some("andcross-book/1")
+    let md = restoration.render.render_corrections_markdown(pat, "ANF Vol. I", entries, "<!-- hide -->\n\nIntro line.\n", [], Map.new())
+    assert !md.contains("hide")
+    assert md.contains("Intro line.")
+    assert md.contains("## House Modernisations")
+    assert md.contains("`unicode-nfc`")
+    assert md.contains("## Original Languages")
+    assert md.contains("*no note*")
+    assert md.contains("*(added)*")
+}

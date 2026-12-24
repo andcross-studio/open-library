@@ -1,0 +1,188 @@
+/// Text, markup, OSIS citation formatting, and word-bounded diff window helpers.
+/// Matches `cc0/restoration/restoration_ledger.py`.
+namespace restoration.text
+
+pub struct TextPatterns {
+    pub tag: regex.PcreMatcher
+    pub refs: regex.PcreMatcher
+    pub wrapped_ref: regex.PcreMatcher
+    pub alnum: regex.PcreMatcher
+    pub html_comment: regex.PcreMatcher
+    pub blank_para: regex.PcreMatcher
+}
+
+pub fn TextPatterns.new() -> TextPatterns fails { regex.Refused } {
+    TextPatterns {
+        tag: regex.compile_pcre(r"<[^>]*>")?
+        refs: regex.compile_pcre(r#"<m?ref\b[^>]*\bosis="([^"]*)""#)?
+        wrapped_ref: regex.compile_pcre(r#"<ref\b[^>]*\bosis="[^"]+"[^>]*>(.*?)</ref>"#)?
+        alnum: regex.compile_pcre(r"[\p{L}\p{N}]")?
+        html_comment: regex.compile_pcre(r"(?s)<!--.*?-->")?
+        blank_para: regex.compile_pcre(r"\n\s*\n")?
+    }
+}
+
+fn replace_all_empty(m: regex.PcreMatcher, s: str) -> str {
+    let out = ""
+    let at: u64 = 0
+    while m.captures_at(s, at) is .Some(g) {
+        let .Some(all) = g[0] else { break }
+        if all.hi == all.lo { break }
+        out.push(s[at..all.lo])
+        at = all.hi
+    }
+    out.push(s[at..])
+    out
+}
+
+/// Collapse every run of Python whitespace characters into a single ASCII space (preserving leading/trailing space).
+fn collapse_ws(s: str) -> str {
+    let out: Vec<u32> = Vec.with_capacity(s.len())
+    let in_ws = false
+    for c in nfc.scalars(s) {
+        if textkit.space(c) {
+            if !in_ws { out.push(' '); in_ws = true }
+        } else {
+            in_ws = false
+            out.push(c)
+        }
+    }
+    nfc.text(out)
+}
+
+/// Convert stored XML-like markup into plain readable text.
+pub fn plain(p: TextPatterns, markup: str) -> str {
+    let t = replace_all_empty(p.tag, markup)
+    t = t.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", "\"").replace("&apos;", "'").replace("&amp;", "&")
+    collapse_ws(t)
+}
+
+/// Split a string on runs of Python whitespace (like `str.split()`).
+pub fn split_ws(s: str) -> Vec<str> {
+    let out: Vec<str> = []
+    let cur: Vec<u32> = []
+    for c in nfc.scalars(s) {
+        if textkit.space(c) {
+            if !cur.is_empty() {
+                out.push(nfc.text(cur))
+                cur.clear()
+            }
+        } else {
+            cur.push(c)
+        }
+    }
+    if !cur.is_empty() { out.push(nfc.text(cur)) }
+    out
+}
+
+/// Return all OSIS reference codes carried by `<ref>` and `<mref>` tags, in order.
+pub fn extract_refs(p: TextPatterns, markup: str) -> Vec<str> {
+    let out: Vec<str> = []
+    let at: u64 = 0
+    while p.refs.captures_at(markup, at) is .Some(g) {
+        let .Some(all) = g[0] else { break }
+        if g.len() > 1 {
+            if g[1] is .Some(sp) {
+                for code in split_ws(markup[sp.lo..sp.hi]) {
+                    if !code.is_empty() { out.push(code.clone()) }
+                }
+            }
+        }
+        if all.hi <= at { at += 1 } else { at = all.hi }
+    }
+    out
+}
+
+/// Return True if text contains Greek or Greek Extended characters.
+pub fn is_greek(s: str) -> bool {
+    for c in nfc.scalars(s) {
+        if (c >= 0x0370 && c <= 0x03FF) || (c >= 0x1F00 && c <= 0x1FFF) { return true }
+    }
+    false
+}
+
+/// Return True if text contains Greek, Hebrew, or Syriac characters.
+pub fn is_original_language(s: str) -> bool {
+    for c in nfc.scalars(s) {
+        if (c >= 0x0370 && c <= 0x03FF)
+            || (c >= 0x1F00 && c <= 0x1FFF)
+            || (c >= 0x0590 && c <= 0x05FF)
+            || (c >= 0x0700 && c <= 0x074F)
+        {
+            return true
+        }
+    }
+    false
+}
+
+fn format_single_osis(code: str) -> str {
+    let parts = code.split(".")
+    if parts.len() == 3 { "${parts[0]} ${parts[1]}:${parts[2]}" }
+    else if parts.len() == 2 { "${parts[0]} ${parts[1]}" }
+    else { code.clone() }
+}
+
+/// Format a list of OSIS codes into a readable house-style citation string.
+pub fn format_osis_list(codes: Vec<str>) -> str {
+    let formatted: Vec<str> = []
+    for raw in codes {
+        let code = textkit.strip(raw, "")
+        if code.is_empty() { continue }
+        let dash_opt: Option<u64> = try { .Some(code.find("-")?) } catch { std.NotFound { .. } => .None }
+        if dash_opt is .Some(dash) {
+            let left = code[..dash].clone()
+            let right = code[dash + 1..].clone()
+            let lp = left.split(".")
+            let rp = right.split(".")
+            if lp.len() == 3 && rp.len() == 3 && lp[0] == rp[0] && lp[1] == rp[1] {
+                formatted.push("${lp[0]} ${lp[1]}:${lp[2]}–${rp[2]}")
+            } else if lp.len() == 3 && rp.len() == 3 && lp[0] == rp[0] {
+                formatted.push("${lp[0]} ${lp[1]}:${lp[2]}–${rp[1]}:${rp[2]}")
+            } else {
+                formatted.push("${format_single_osis(left)}–${format_single_osis(right)}")
+            }
+        } else {
+            formatted.push(format_single_osis(code))
+        }
+    }
+    std.text.join(formatted, "; ")
+}
+
+fn widen_words(cs: Vec<u32>, lo_in: u64, hi_in: u64, extra: u64) -> (u64, u64) {
+    let lo = lo_in
+    let hi = hi_in
+    let n = cs.len()
+    for k in 0..(extra + 1) {
+        if k > 0 {
+            while lo > 0 && cs[lo - 1] == ' ' { lo -= 1 }
+            while hi < n && cs[hi] == ' ' { hi += 1 }
+        }
+        while lo > 0 && cs[lo - 1] != ' ' { lo -= 1 }
+        while hi < n && cs[hi] != ' ' { hi += 1 }
+    }
+    (lo, hi)
+}
+
+/// Return the minimal word-bounded differing window between `was` and `now`.
+pub fn diff_window(p: TextPatterns, was: str, now: str) -> (str, str) {
+    let wa = nfc.scalars(was)
+    let wb = nfc.scalars(now)
+    let na = wa.len()
+    let nb = wb.len()
+    let limit = if na < nb { na } else { nb }
+    let pref: u64 = 0
+    while pref < limit && wa[pref] == wb[pref] { pref += 1 }
+    let rem_a = na - pref
+    let rem_b = nb - pref
+    let max_s = if rem_a < rem_b { rem_a } else { rem_b }
+    let suff: u64 = 0
+    while suff < max_s && wa[na - 1 - suff] == wb[nb - 1 - suff] { suff += 1 }
+
+    let changed_a = nfc.text(wa.slice(pref, na - suff))
+    let changed_b = nfc.text(wb.slice(pref, nb - suff))
+    let has_alnum = p.alnum.captures_at(changed_a, 0).is_some() || p.alnum.captures_at(changed_b, 0).is_some()
+    let extra: u64 = if has_alnum { 0 } else { 1 }
+    let (alo, ahi) = widen_words(wa, pref, na - suff, extra)
+    let (blo, bhi) = widen_words(wb, pref, nb - suff, extra)
+    (textkit.strip(nfc.text(wa.slice(alo, ahi)), ""), textkit.strip(nfc.text(wb.slice(blo, bhi)), ""))
+}

@@ -1,0 +1,138 @@
+/// Python-exact JSON construction and serialization (compact sorted-key for SHA-256, and indent=2 pretty).
+namespace restoration.json_fmt
+
+pub fn obj() -> std.json.ObjectBuilder {
+    std.json.ObjectBuilder { keys: Vec.new<str>().items, values: Vec.new<std.json.Value>().items }
+}
+
+pub fn str_val(s: str) -> std.json.Value { std.json.Value.Str { value: s.clone() } }
+pub fn int_val(n: i64) -> std.json.Value { std.json.Value.from_i64(n) }
+pub fn u64_val(n: u64) -> std.json.Value { std.json.Value.from_u64(n) }
+pub fn bool_val(b: bool) -> std.json.Value { std.json.Value.Bool { value: b } }
+pub fn null_val() -> std.json.Value { std.json.Value.Null }
+pub fn list_val(move items: Vec<std.json.Value>) -> std.json.Value { std.json.Value.List { items: items.items } }
+
+const HEX: [u8; 16] = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f']
+
+fn push_hex4(c: u32, mut out: str) {
+    let b0 = HEX[((c >> 12) & 0xF).to_u64()]
+    let b1 = HEX[((c >> 8) & 0xF).to_u64()]
+    let b2 = HEX[((c >> 4) & 0xF).to_u64()]
+    let b3 = HEX[(c & 0xF).to_u64()]
+    out.push(std.text.from_utf8_lossy([b0, b1, b2, b3]))
+}
+
+/// Escapes a string as Python's `json.dumps(s, ensure_ascii=False)`.
+pub fn push_json_str(s: str, mut out: str) {
+    out.push("\"")
+    let at: u64 = 0
+    while at < s.len() {
+        let b = s.byte(at)
+        if b < 0x80 {
+            if b == '"' { out.push("\\\"") }
+            else if b == '\\' { out.push("\\\\") }
+            else if b == 0x08 { out.push("\\b") }
+            else if b == 0x0C { out.push("\\f") }
+            else if b == 0x0A { out.push("\\n") }
+            else if b == 0x0D { out.push("\\r") }
+            else if b == 0x09 { out.push("\\t") }
+            else if b < 0x20 { out.push("\\u"); push_hex4(b.to_u32(), mut out) }
+            else { out.push(s[at..at + 1]) }
+            at += 1
+        } else {
+            let n = std.text.scalar_len(b)
+            out.push(s[at..at + n])
+            at += n
+        }
+    }
+    out.push("\"")
+}
+
+fn push_indent(depth: u64, mut out: str) {
+    for _ in 0..depth { out.push("  ") }
+}
+
+fn format_compact_sorted(v: std.json.Value, mut out: str) {
+    match v {
+        .Null => out.push("null")
+        .Bool { value } => out.push(if value { "true" } else { "false" })
+        .Number { .. } => out.push(v.encode())
+        .Str { value } => push_json_str(value, mut out)
+        .List { items } => {
+            out.push("[")
+            for i in 0..items.len() {
+                if i > 0 { out.push(",") }
+                format_compact_sorted(items.get(i), mut out)
+            }
+            out.push("]")
+        }
+        .Object { keys, values } => {
+            let order: Vec<u64> = [i for i in 0..keys.len()]
+            order.sort_by({ (a: u64, b: u64) -> std.Ordering => std.text.cmp(keys.get(a), keys.get(b)) })
+            out.push("{")
+            for idx in 0..order.len() {
+                if idx > 0 { out.push(",") }
+                let i = order[idx]
+                push_json_str(keys.get(i), mut out)
+                out.push(":")
+                format_compact_sorted(values.get(i), mut out)
+            }
+            out.push("}")
+        }
+    }
+}
+
+fn format_pretty(v: std.json.Value, depth: u64, mut out: str) {
+    match v {
+        .Null => out.push("null")
+        .Bool { value } => out.push(if value { "true" } else { "false" })
+        .Number { .. } => out.push(v.encode())
+        .Str { value } => push_json_str(value, mut out)
+        .List { items } => {
+            if items.len() == 0 { out.push("[]"); return }
+            out.push("[\n")
+            for i in 0..items.len() {
+                if i > 0 { out.push(",\n") }
+                push_indent(depth + 1, mut out)
+                format_pretty(items.get(i), depth + 1, mut out)
+            }
+            out.push("\n")
+            push_indent(depth, mut out)
+            out.push("]")
+        }
+        .Object { keys, values } => {
+            if keys.len() == 0 { out.push("{}"); return }
+            out.push("{\n")
+            for i in 0..keys.len() {
+                if i > 0 { out.push(",\n") }
+                push_indent(depth + 1, mut out)
+                push_json_str(keys.get(i), mut out)
+                out.push(": ")
+                format_pretty(values.get(i), depth + 1, mut out)
+            }
+            out.push("\n")
+            push_indent(depth, mut out)
+            out.push("}")
+        }
+    }
+}
+
+/// Compact sorted-key UTF-8 JSON matching `json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=False)`.
+pub fn compact_sorted(v: std.json.Value) -> str {
+    let out = ""
+    format_compact_sorted(v, mut out)
+    out
+}
+
+/// SHA-256 hex digest of compact sorted-key UTF-8 JSON (`andcross-book/1`).
+pub fn canonical_sha256(v: std.json.Value) -> str {
+    std.enc.hex_32(std.crypto.sha256(std.bytes.of_str(compact_sorted(v))))
+}
+
+/// Indented UTF-8 JSON matching `json.dumps(obj, indent=2, ensure_ascii=False) + "\n"`.
+pub fn pretty(v: std.json.Value) -> str {
+    let out = ""
+    format_pretty(v, 0, mut out)
+    out.push("\n")
+    out
+}

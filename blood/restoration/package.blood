@@ -1,0 +1,10 @@
+Package {
+    name: "restoration"
+    entry: "restoration.main"
+    caps: [.Fs, .Env, .Stdio]
+    deps: [
+        Dep { name: "nfc", source: .Path { path: "../nfc" } }
+        Dep { name: "textkit", source: .Path { path: "../textkit" } }
+        Dep { name: "regex", source: .Blood }
+    ]
+}

@@ -1,0 +1,352 @@
+/// Canonical 28-op restoration ledger schema and strict validator.
+/// Matches `cc0/restoration/restoration_ledger.py`.
+namespace restoration.schema
+
+pub const CONTRACT_VERSION: str = "andcross-book/1"
+
+pub const CANONICAL_OPS: [str; 28] = [
+    "text", "listed", "osis", "not-scripture", "note", "retitle", "voice", "merge", "retype", "drop", "drop-div", "rule", "lift", "front"
+    "promote-div", "move", "author", "lineate", "list", "keep-untagged", "keep-markup", "keep-greek", "keep-unreferenced", "keep-prose"
+    "anchor", "class", "unresolved", "normalize"
+]
+
+pub const BOOKKEEPING_OPS: [str; 2] = ["anchor", "class"]
+pub const NORMAL_FORMS: [str; 4] = ["NFC", "NFD", "NFKC", "NFKD"]
+pub const VALID_GROUPS: [str; 4] = ["text", "greek", "scripture", "numbering"]
+pub const HOUSE_FORM_RULES: [str; 2] = ["data.part-name", "data.label-dash"]
+
+pub struct Bad { pub why: str }
+
+pub struct LedgerEntry {
+    pub line: u64
+    pub op: str
+    pub data: std.json.Value
+    pub source_file: str
+}
+
+pub fn LedgerEntry.src(e: LedgerEntry) -> str {
+    if !e.source_file.is_empty() { "${e.source_file}:${e.line}" } else { "line:${e.line}" }
+}
+
+pub fn has(list: [str], s: str) -> bool { for x in list { if x == s { return true } }; false }
+
+pub fn group_title(group: str) -> str {
+    if group == "text" { "Text" }
+    else if group == "greek" { "Original Languages" }
+    else if group == "scripture" { "Scripture" }
+    else if group == "numbering" { "Numbering" }
+    else { group.clone() }
+}
+
+pub fn rule_note(rule: str) -> str {
+    if rule == "data.ref-numeral" { "the reference was coded with the wrong chapter; the code now follows the printed numerals" }
+    else if rule == "data.ref-untagged" { "the reference was printed but not coded; it now is, and takes its margin reference" }
+    else if rule == "data.ref-continuation" { "a further place in the same book, printed without the book’s name, was not coded; it now is, as the reference before it" }
+    else if rule == "data.ref-unmendable" { "the printed reference names no verse; it stays as printed, with no margin reference" }
+    else if rule == "data.grc-keying" { "the transcription keyed the Greek accent or breathing twice; one accent to a vowel, as printed" }
+    else { "" }
+}
+
+pub fn house_rule_description(rule_id: str) -> str {
+    if rule_id == "unicode-nfc" { "Unicode normalised to its composed form (NFC): the same letters and accents, each stored one way." }
+    else if rule_id == "typography" { "Typography made consistent: dashes closed up, curly quotes, spacing, and no-break spaces." }
+    else if rule_id == "supplied-italic" { "Words the translators supplied, bracketed in the source, set in italic." }
+    else if rule_id == "reporter-voice" { "A later author’s narration framing a preserved Father’s words, bracketed in the source, set in reporter voice without brackets." }
+    else if rule_id == "scripture-form" { "Scripture references cited in consistent house form." }
+    else if rule_id == "scripture-margin" { "Standalone Scripture reference notes lifted into the margin beside the words." }
+    else if rule_id == "gloss" { "Transliteration and concise gloss provided for original-language runs." }
+    else if rule_id == "strongs" { "Strong’s lexical numbers attached to original-language words." }
+    else if rule_id == "latin-lemma" { "Canonical Latin lemma links attached to Latin words." }
+    else if rule_id == "margin-dates" { "Historical dates set in the margin." }
+    else if rule_id == "section-numbers" { "Standard scholarly section numbers placed inline." }
+    else if rule_id == "speaker-names" { "Dialogue turns labeled with their speaker in the margin without altering the text." }
+    else if rule_id == "editor-remark-note" { "Whole-paragraph editorial remarks set as notes." }
+    else if rule_id == "title-case" { "Headings harmonized to title case." }
+    else if rule_id == "title-case-heads" { "Division headings harmonized to title case." }
+    else if rule_id == "part-name" { "Part divider names harmonized to house form." }
+    else if rule_id == "label-dash" { "Chapter label em-dashes harmonized to house form." }
+    else if rule_id == "greek-breathing" { "Greek breathings keyed before capital letters placed properly on the capital." }
+    else if rule_id == "greek-accents" { "Greek printed bare in the source edition supplied with standard polytonic accents and breathings." }
+    else if rule_id == "citation-style" { "References to classical and patristic works harmonized to modern citation style." }
+    else if rule_id == "italic-spans" { "Italics marked in plain-text sources set in italic." }
+    else if rule_id == "title-no-stop" { "Work, part, and minor titles set without trailing full stops (preserving abbreviations, questions, and exclamations)." }
+    else if rule_id == "head-case" { "All-lowercase headings restored to sentence case with proper nouns and Roman numerals capitalized." }
+    else { "House modernisation rule '$rule_id'." }
+}
+
+pub fn quoted(s: str) -> str {
+    let q: str = if s.contains("'") && !s.contains("\"") { "\"" } else { "'" }
+    let t = s.replace("\\", "\\\\").replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t")
+    if q == "'" { t = t.replace("'", "\\'") }
+    "$q$t$q"
+}
+
+pub fn shown(v: Option<view std.json.Value>) -> str {
+    let .Some(x) = v else { return "None" }
+    if x.as_str() is .Some(s) { return quoted(s) }
+    if x.is_null() { return "None" }
+    if x.as_bool() is .Some(b) { return if b { "True" } else { "False" } }
+    x.encode()
+}
+
+pub fn is_whole_int(v: std.json.Value) -> bool {
+    if !v.is_number() || v.as_i64().is_none() { return false }
+    let enc = v.encode()
+    !enc.contains(".") && !enc.contains("e") && !enc.contains("E")
+}
+
+pub fn get_str(v: std.json.Value, key: str) -> Option<str> {
+    match v.get_view(key) { .Some(x) => x.as_str(), .None => .None }
+}
+
+pub fn get_given(v: std.json.Value, key: str) -> Option<view std.json.Value> {
+    let .Some(x) = v.get_view(key) else { return .None }
+    if x.is_null() { .None } else { .Some(x) }
+}
+
+pub struct Seen { priv keys: Set<str> }
+pub fn Seen.new() -> Seen { Seen { keys: Set.new() } }
+
+fn once(mut seen: Seen, key: str, why: str) fails { Bad } {
+    if !seen.keys.insert(key.clone()) { fail Bad { why: why.clone() } }
+}
+
+fn require_str(v: std.json.Value, key: str, op: str, allow_empty: bool) -> str fails { Bad } {
+    let .Some(t) = get_str(v, key) else {
+        fail Bad { why: "op ${quoted(op)}: missing or non-string required field ${quoted(key)}" }
+    }
+    if !allow_empty && t.is_empty() {
+        fail Bad { why: "op ${quoted(op)}: field ${quoted(key)} must be non-empty" }
+    }
+    t
+}
+
+fn every_str(x: std.json.Value) -> bool {
+    for i in 0..x.len() {
+        let ok = match x.at_view(i) { .Some(y) => y.is_str(), .None => false }
+        if !ok { return false }
+    }
+    true
+}
+
+fn validate_shared(v: std.json.Value, op: str) fails { Bad } {
+    for k in ["note", "why", "house", "rule", "source", "at", "was", "printed"] {
+        if get_given(v, k) is .Some(x) {
+            if !x.is_str() { fail Bad { why: "op ${quoted(op)}: metadata ${quoted(k)} must be a string" } }
+        }
+    }
+    if get_given(v, "page") is .Some(x) {
+        if !x.is_str() && !is_whole_int(x) {
+            fail Bad { why: "op ${quoted(op)}: metadata 'page' must be a string or integer" }
+        }
+    }
+    if get_given(v, "group") is .Some(x) {
+        let g = x.as_str() ?? ""
+        if !x.is_str() || !has(VALID_GROUPS, g) {
+            fail Bad { why: "op ${quoted(op)}: group ${shown(.Some(x))} must be one of text, greek, scripture, numbering" }
+        }
+    }
+    if get_given(v, "shows") is .Some(x) {
+        if !x.is_array() || x.len() != 2 || !every_str(x) {
+            fail Bad { why: "op ${quoted(op)}: 'shows' must be a 2-element list of strings" }
+        }
+    }
+    if get_given(v, "added") is .Some(x) {
+        if !x.is_bool() { fail Bad { why: "op ${quoted(op)}: 'added' must be a boolean" } }
+    }
+}
+
+fn valid_pairs(v: std.json.Value, key: str, least: u64, levels: bool) -> bool {
+    let .Some(xs) = v.get_view(key) else { return false }
+    if !xs.is_array() || xs.len() < least { return false }
+    for i in 0..xs.len() {
+        let .Some(x) = xs.at_view(i) else { return false }
+        if !x.is_array() || x.len() != 2 { return false }
+        let .Some(a) = x.at_view(0) else { return false }
+        let .Some(b) = x.at_view(1) else { return false }
+        let level = a.as_i64() ?? 0
+        let ok = if levels { is_whole_int(a) && level >= 1 && level <= 3 } else { a.is_str() }
+        if !ok || !b.is_str() { return false }
+    }
+    true
+}
+
+fn validate_merge(v: std.json.Value) fails { Bad } {
+    let ids: Vec<str> = []
+    let good = false
+    if v.get_view("ids") is .Some(x) {
+        good = x.is_array() && x.len() >= 2 && every_str(x)
+        for i in 0..x.len() {
+            if x.at_view(i) is .Some(y) { ids.push(y.as_str() ?? "") }
+        }
+    }
+    if !good || ids.contains("") {
+        fail Bad { why: "merge: 'ids' must be a list of two or more non-empty strings" }
+    }
+    if get_given(v, "as") is .Some(x) {
+        if !x.is_str() || !has(["list", "verse"], x.as_str() ?? "") {
+            fail Bad { why: "merge: 'as' ${shown(.Some(x))} must be 'list' or 'verse'" }
+        }
+    }
+    if v.get_view("into") is .Some(x) {
+        let into = x.as_str() ?? ""
+        if !x.is_str() || !ids.contains(into) {
+            fail Bad { why: "merge: 'into' ${shown(.Some(x))} is not among its ids" }
+        }
+    }
+    if v.get_view("sep") is .Some(x) {
+        if !x.is_str() { fail Bad { why: "merge: 'sep' must be a string" } }
+    }
+}
+
+/// Validate a single JSON op object against the 28-op schema, returning its `op` name.
+pub fn validate_op(v: std.json.Value, mut seen: Seen) -> str fails { Bad } {
+    if !v.is_object() { fail Bad { why: "operation must be a JSON object" } }
+    let op = get_str(v, "op") ?? ""
+    if !has(CANONICAL_OPS, op) { fail Bad { why: "unknown correction op ${shown(v.get_view("op"))}" } }
+    validate_shared(v, op)?
+    if op == "unresolved" { return op }
+    if op == "merge" { validate_merge(v)?; return op }
+    let id = require_str(v, "id", op, false)?
+    if op == "osis" {
+        let _ = require_str(v, "osis", op, false)?
+    } else if op == "normalize" {
+        let _ = require_str(v, "house", op, false)?
+        if !has(NORMAL_FORMS, get_str(v, "form") ?? "") {
+            fail Bad { why: "normalize: 'form' ${shown(v.get_view("form"))} must be one of NFC, NFD, NFKC, NFKD" }
+        }
+    } else if op == "text" {
+        let _ = require_str(v, "wrong", op, false)?
+        let _ = require_str(v, "right", op, true)?
+    } else if op == "listed" {
+        let _ = require_str(v, "now", op, true)?
+        let _ = require_str(v, "note", op, false)?
+        for k in ["was-none", "now-none"] {
+            if v.get_view(k) is .Some(x) {
+                if !x.is_bool() { fail Bad { why: "op 'listed': ${quoted(k)} must be a boolean" } }
+            }
+        }
+        if v.get_view("words") is .Some(x) {
+            if !x.is_str() { fail Bad { why: "op 'listed': 'words' must be a string" } }
+        }
+    } else if op == "author" {
+        let _ = require_str(v, "why", op, false)?
+        let _ = require_str(v, "was", op, true)?
+        let _ = require_str(v, "author", op, false)?
+        if id.contains(".") { fail Bad { why: "author: ${quoted(id)} is not a top-level part (must be a div1 id without '.')" } }
+        once(mut seen, "author\0$id", "author: ${quoted(id)} given twice")?
+    } else if op == "retitle" {
+        let _ = require_str(v, "was", op, false)?
+        let _ = require_str(v, "title", op, false)?
+        let _ = require_str(v, "note", op, false)?
+        once(mut seen, "retitle\0$id", "retitle: ${quoted(id)} retitled twice")?
+    } else if op == "note" {
+        let _ = require_str(v, "after", op, false)?
+        let note_id = require_str(v, "note_id", op, false)?
+        let markup = textkit.strip(require_str(v, "markup", op, false)?, "")
+        let prefix = "$id.ed"
+        if !note_id.starts_with(prefix) {
+            fail Bad { why: "note: note_id ${quoted(note_id)} must start with ${quoted(prefix)}" }
+        }
+        if !markup.starts_with("[") || !markup.ends_with("]") {
+            fail Bad { why: "note ${quoted(note_id)}: added note markup must stand in editors' brackets '[...]'" }
+        }
+        once(mut seen, "note\0$note_id", "note ${quoted(note_id)}: added twice")?
+    } else if op == "retype" {
+        let _ = require_str(v, "block_type", op, false)?
+        if get_given(v, "level") is .Some(x) {
+            if !is_whole_int(x) { fail Bad { why: "retype: 'level' must be an integer" } }
+        }
+    } else if op == "class" {
+        if get_given(v, "class") is .Some(x) {
+            if !x.is_str() { fail Bad { why: "class: 'class' must be a string or null" } }
+        }
+    } else if op == "drop" {
+        if v.get_view("carry") is .Some(x) {
+            if !x.is_bool() { fail Bad { why: "drop: 'carry' must be a boolean" } }
+        }
+    } else if op == "move" {
+        let _ = require_str(v, "after", op, false)?
+    } else if op == "anchor" {
+        let _ = require_str(v, "s1", op, false)?
+        for k in ["s2", "before"] {
+            if get_given(v, k) is .Some(x) {
+                if !x.is_str() { fail Bad { why: "anchor: ${quoted(k)} must be a string" } }
+            }
+        }
+    } else if has(["keep-untagged", "keep-markup", "keep-greek"], op) {
+        let _ = require_str(v, "printed", op, false)?
+        let _ = require_str(v, "note", op, false)?
+    } else if op == "voice" {
+        let opens = require_str(v, "opens", op, false)?
+        let who = require_str(v, "who", op, false)?
+        let _ = require_str(v, "why", op, false)?
+        let lost = false
+        if v.get_view("lost_open") is .Some(x) {
+            let .Some(b) = x.as_bool() else { fail Bad { why: "voice: 'lost_open' must be a boolean" } }
+            lost = b
+        }
+        if textkit.strip(opens, "").is_empty() || opens.starts_with("[") {
+            fail Bad { why: "voice ${quoted(id)}: 'opens' must give the span's first words without its opening bracket" }
+        }
+        once(mut seen, "voice\0$id\0$opens\0$who\0$lost", "voice ${quoted(id)}: ${quoted(opens)} given twice")?
+    } else if op == "keep-unreferenced" || op == "keep-prose" || op == "lineate" {
+        let _ = require_str(v, "quote", op, false)?
+        let _ = require_str(v, "why", op, false)?
+        if op == "lineate" && !valid_pairs(v, "lines", 2, true) {
+            fail Bad { why: "op lineate: lines must be two or more [level 1-3, words]" }
+        }
+    } else if op == "list" {
+        let _ = require_str(v, "why", op, false)?
+        if !valid_pairs(v, "items", 3, false) {
+            fail Bad { why: "op list: items must be three or more [number, words]" }
+        }
+    }
+    op
+}
+
+/// Split lines as Python's `str.splitlines()` on LF/CRLF/CR.
+pub fn split_lines(text: str) -> Vec<str> {
+    let out: Vec<str> = []
+    let start: u64 = 0
+    let i: u64 = 0
+    let n = text.len()
+    while i < n {
+        let b = text.byte(i)
+        if b == '\n' {
+            out.push(text[start..i].clone())
+            i += 1
+            start = i
+        } else if b == '\r' {
+            out.push(text[start..i].clone())
+            if i + 1 < n && text.byte(i + 1) == '\n' { i += 2 } else { i += 1 }
+            start = i
+        } else {
+            i += 1
+        }
+    }
+    if start < n { out.push(text[start..n].clone()) }
+    out
+}
+
+/// Parse and validate a JSONL restoration ledger string.
+pub fn parse_ledger_text(text: str, source_file: str) -> Vec<LedgerEntry> fails { Bad } {
+    let entries: Vec<LedgerEntry> = []
+    let seen = Seen.new()
+    let lines = split_lines(text)
+    for idx in 0..lines.len() {
+        let lineno = idx + 1
+        let raw = lines[idx]
+        let stripped = textkit.strip(raw, "")
+        if stripped.is_empty() || stripped.starts_with("#") { continue }
+        let loc: str = if !source_file.is_empty() { "$source_file:$lineno" } else { "line $lineno" }
+        let v = try { std.json.Value.parse(raw)? } catch {
+            std.json.Bad { at, .. } => { fail Bad { why: "$loc: invalid JSON at byte $at" } }
+        }
+        let op = try { validate_op(v, mut seen)? } catch {
+            Bad { why } => { fail Bad { why: "$loc: $why" } }
+        }
+        entries.push(LedgerEntry { line: lineno, op, data: move v, source_file: source_file.clone() })
+    }
+    entries
+}
