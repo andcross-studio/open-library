@@ -2,7 +2,7 @@
 
 Reusable, stdlib-only Python 3.9+ toolkit for aligning English translations of
 Church Fathers and early historians against their original-language witnesses
-(Greek, Latin, Syriac), morphologically tagging original tokens against
-`app-pack:original` (`original.sqlite`) with zero lexicon duplication, and
-producing validated UTF-16 English <-> Original word-span alignments.
+(Greek, Latin, Syriac) section by section, and tagging original tokens against
+`app-pack:original` (`original.sqlite`) with zero lexicon duplication. It makes
+no word links: see README.md.
 """

@@ -25,16 +25,6 @@
         "linked_sqlite_pct": 86.61,
         "linked_lemma_key_tokens": 107146,
         "linked_lemma_key_pct": 86.55
-      },
-      "word_align": {
-        "passages": 198,
-        "en_total_tokens": 230494,
-        "en_content_tokens": 113572,
-        "en_content_aligned": 96645,
-        "en_content_aligned_pct": 85.1,
-        "en_all_aligned": 123016,
-        "en_all_aligned_pct": 53.37,
-        "align_rows": 123016
       }
     },
     "anonymus-valesianus/origo-constantini": {
@@ -50,16 +40,6 @@
         "linked_sqlite_pct": 81.27,
         "linked_lemma_key_tokens": 1266,
         "linked_lemma_key_pct": 81.21
-      },
-      "word_align": {
-        "passages": 6,
-        "en_total_tokens": 2590,
-        "en_content_tokens": 1344,
-        "en_content_aligned": 1120,
-        "en_content_aligned_pct": 83.33,
-        "en_all_aligned": 1460,
-        "en_all_aligned_pct": 56.37,
-        "align_rows": 1460
       }
     },
     "eutropius/breviarium": {
@@ -75,16 +55,6 @@
         "linked_sqlite_pct": 85.38,
         "linked_lemma_key_tokens": 15388,
         "linked_lemma_key_pct": 85.33
-      },
-      "word_align": {
-        "passages": 219,
-        "en_total_tokens": 32270,
-        "en_content_tokens": 16783,
-        "en_content_aligned": 11920,
-        "en_content_aligned_pct": 71.02,
-        "en_all_aligned": 15799,
-        "en_all_aligned_pct": 48.96,
-        "align_rows": 15799
       }
     },
     "jordanes/getica": {
@@ -100,16 +70,6 @@
         "linked_sqlite_pct": 84.64,
         "linked_lemma_key_tokens": 16691,
         "linked_lemma_key_pct": 84.56
-      },
-      "word_align": {
-        "passages": 59,
-        "en_total_tokens": 31553,
-        "en_content_tokens": 15392,
-        "en_content_aligned": 13096,
-        "en_content_aligned_pct": 85.08,
-        "en_all_aligned": 17515,
-        "en_all_aligned_pct": 55.51,
-        "align_rows": 17515
       }
     },
     "pliny/letters": {
@@ -125,16 +85,6 @@
         "linked_sqlite_pct": 90.06,
         "linked_lemma_key_tokens": 14442,
         "linked_lemma_key_pct": 89.97
-      },
-      "word_align": {
-        "passages": 138,
-        "en_total_tokens": 36325,
-        "en_content_tokens": 16779,
-        "en_content_aligned": 7749,
-        "en_content_aligned_pct": 46.18,
-        "en_all_aligned": 11260,
-        "en_all_aligned_pct": 31.0,
-        "align_rows": 11260
       }
     },
     "suetonius/lives-of-the-twelve-caesars": {
@@ -150,16 +100,6 @@
         "linked_sqlite_pct": 87.79,
         "linked_lemma_key_tokens": 61709,
         "linked_lemma_key_pct": 87.65
-      },
-      "word_align": {
-        "passages": 539,
-        "en_total_tokens": 178381,
-        "en_content_tokens": 86319,
-        "en_content_aligned": 46959,
-        "en_content_aligned_pct": 54.4,
-        "en_all_aligned": 61943,
-        "en_all_aligned_pct": 34.73,
-        "align_rows": 61943
       }
     },
     "tacitus/agricola": {
@@ -175,16 +115,6 @@
         "linked_sqlite_pct": 91.06,
         "linked_lemma_key_tokens": 6140,
         "linked_lemma_key_pct": 91.06
-      },
-      "word_align": {
-        "passages": 46,
-        "en_total_tokens": 12184,
-        "en_content_tokens": 5989,
-        "en_content_aligned": 4360,
-        "en_content_aligned_pct": 72.8,
-        "en_all_aligned": 5818,
-        "en_all_aligned_pct": 47.75,
-        "align_rows": 5818
       }
     },
     "tacitus/annals": {
@@ -200,16 +130,6 @@
         "linked_sqlite_pct": 87.46,
         "linked_lemma_key_tokens": 71182,
         "linked_lemma_key_pct": 87.35
-      },
-      "word_align": {
-        "passages": 663,
-        "en_total_tokens": 145990,
-        "en_content_tokens": 71032,
-        "en_content_aligned": 53484,
-        "en_content_aligned_pct": 75.3,
-        "en_all_aligned": 68942,
-        "en_all_aligned_pct": 47.22,
-        "align_rows": 68942
       }
     },
     "tacitus/germania": {
@@ -225,16 +145,6 @@
         "linked_sqlite_pct": 90.13,
         "linked_lemma_key_tokens": 4974,
         "linked_lemma_key_pct": 90.04
-      },
-      "word_align": {
-        "passages": 46,
-        "en_total_tokens": 9529,
-        "en_content_tokens": 4678,
-        "en_content_aligned": 3414,
-        "en_content_aligned_pct": 72.98,
-        "en_all_aligned": 4528,
-        "en_all_aligned_pct": 47.52,
-        "align_rows": 4528
       }
     },
     "tacitus/histories": {
@@ -250,24 +160,12 @@
         "linked_sqlite_pct": 86.45,
         "linked_lemma_key_tokens": 44413,
         "linked_lemma_key_pct": 86.4
-      },
-      "word_align": {
-        "passages": 389,
-        "en_total_tokens": 98702,
-        "en_content_tokens": 48086,
-        "en_content_aligned": 35315,
-        "en_content_aligned_pct": 73.44,
-        "en_all_aligned": 44478,
-        "en_all_aligned_pct": 45.06,
-        "align_rows": 44478
       }
     }
   },
   "table_counts": {
     "passage_section_align": 2303,
-    "passage_orig_tokens": 2303,
-    "passage_word_align": 354759,
-    "patristic_rendering_summary": 115781
+    "passage_orig_tokens": 2303
   },
   "aggregate": {
     "sections_aligned": 2303,
@@ -281,12 +179,13 @@
   },
   "sqlite": {
     "file": "early-historians-la-pd.interlinear.sqlite",
-    "sha256": "a572408810debd336f4c18f732411ba650ba19166e359bcbec5e55d7e977590f",
-    "bytes": 51572736
+    "sha256": "72e77a658e4759dcc61eeaf26ba31317c4845a42ba81d1494bc03477a11f2b0e",
+    "bytes": 12378112
   },
   "xz": {
     "file": "early-historians-la-pd.interlinear.sqlite.xz",
-    "sha256": "5d8d51e92a0c4ffa666b6ffcc1edf21cdd1bc63c7a03e99be842d10c928be9d8",
-    "bytes": 15511968
-  }
+    "sha256": "31e573a4bd4ae204d5acbfa3f46d3bba1471e179ac3792f80edebdbcab16f9eb",
+    "bytes": 7139520
+  },
+  "withdrawn": "Word links and the renderings counted from them, 2026-12-24: only about a third were right."
 }
