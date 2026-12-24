@@ -29,7 +29,7 @@ A restoration ledger is a UTF-8 JSON Lines (`.jsonl`) file:
 
 ### Which Shape a Ledger Has
 
-[`ledgers.json`](ledgers.json) lists every ledger in this repository with its shape. A new ledger has the `standard` shape, which is this document, and gets a line there. Six older ledgers name a place in another way (section 7). [`ledger_shapes.py`](ledger_shapes.py) and the repository's gate hold each ledger to the shape it is listed with, and refuse one that isn't listed.
+[`ledgers.json`](ledgers.json) lists every ledger in this repository with its shape. A new ledger has the `standard` shape, which is this document, and gets a line there. Six older ledgers name a place in another way (section 7). The repository's gate (`blood/tool gate`) holds each ledger to the shape it is listed with, and refuses one that isn't listed.
 
 ### Companion File: `corrections-note.md`
 

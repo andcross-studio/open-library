@@ -13,12 +13,12 @@ From a clean clone (public inputs pinned by sha256; Python 3 standard library on
 `nice -n 19`):
 
 ```sh
-python3 -I pipelines/latin-vulgate/lexicon/fetch.py && nice -n 19 python3 -I pipelines/latin-vulgate/lexicon/build.py   # the Latin lexicon's links
-python3 -I pipelines/latin-vulgate/strongs-align/fetch.py                       # the pinned inputs → pipelines/latin-vulgate/strongs-align/.data/raw (about 170 MB)
-nice -n 19 python3 -I pipelines/latin-vulgate/strongs-align/build.py            # → pipelines/latin-vulgate/strongs-align/.data/out (about 5 min, 3 GB of memory)
-nice -n 19 python3 -I pipelines/latin-vulgate/strongs-align/build.py --reuse    # decide again from the saved alignment (under a minute)
-python3 -I pipelines/latin-vulgate/strongs-align/build.py --probe G26           # one number's candidates, evidence and decision
-python3 -I -m unittest discover -s pipelines/latin-vulgate/strongs-align -p 'test_*.py'
+L=pipelines/latin-vulgate/lexicon
+S=pipelines/latin-vulgate/strongs-align
+python3 -I $L/fetch.py && blood/tool latin links --inputs $L/.data/raw --decisions $L/data --out $L/.data/out
+python3 -I $S/fetch.py   # the pinned inputs → $S/.data/raw (about 170 MB)
+blood/tool latin map --inputs $L/.data/raw --decisions $L/data --links $L/.data/out/links.tsv --texts $S/.data/raw --rulings $S/data --out $S/.data/out
+(cd blood && ./blood test latin)
 ```
 
 `.data/` is git-ignored; `$STRLAT_RAW` and `$STRLAT_OUT` move the inputs and the output

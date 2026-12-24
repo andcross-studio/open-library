@@ -44,15 +44,13 @@ nice -n 19 python3 -I pipelines/syriac-peshitta/ocr_pilot.py --tesseract-only
 | `ocr_pilot.py` | End-to-end 6-page OCR pilot benchmark comparing Tesseract 5 (`tessdata_best/syr`, PSM 3/4/6, raw vs Otsu+column-crop) and Kraken 7.2 (`mosul_east_syriac.safetensors`) |
 | `ocr_mosul.py` | Resumable, checkpointed multi-worker CPU Kraken 7.2 OCR runner for the Mosul Peshitta (Vols. 1–3) |
 | `colab_mosul_gpu.py` | Google Colab CUDA GPU Kraken 7.2 runner for Mosul Peshitta Vols. 1–3 (byte-compatible with `ocr_mosul.py`; requires `safetensors>=0.8.0` on Colab; see also [`pipelines/cloud-ocr/README.md`](../cloud-ocr/README.md)) |
-| `parse_mosul_nt.py` | Mosul 1891 NT verse parser producing `data/scripture/peshitta-nt-mosul1891.tsv` |
-| `parse_mosul_ot.py` | Mosul 1887–1888 OT + Deuterocanon verse parser (all 1,389 Vol. 1 + Vol. 2 pages) producing `cc0/scripture/syriac-peshitta/peshitta-ot1-mosul1887.tsv`, `peshitta-ot2-mosul1888.tsv`, optional out-of-repo combined TSVs, and `data/mosul-ot-qa-report.json` with canonical `peshitta-ot-mosul.corrections.jsonl` ledger support |
-| `test_parse_mosul_ot.py` | Offline stdlib unit tests for Mosul OT + Deuterocanon parsing, mid-page splits, Psalm/Deuterocanon headings, transposed Chronicles recovery, corrections ledger, QA report, and committed TSV integrity |
+| `blood/tool syriac nt` | Mosul 1891 NT verse parser producing `data/scripture/peshitta-nt-mosul1891.tsv` |
+| `blood/tool syriac ot` | Mosul 1887–1888 OT + Deuterocanon verse parser (all 1,389 Vol. 1 + Vol. 2 pages) producing `cc0/scripture/syriac-peshitta/peshitta-ot1-mosul1887.tsv`, `peshitta-ot2-mosul1888.tsv`, and report with canonical `peshitta-ot-mosul.corrections.jsonl` ledger support |
 | `ocr_lexicon.py` | Resumable, checkpointed bilingual Syriac+English dictionary OCR runner (hybrid English TSV layout + stacked pure-`syr` headword crops) for Jennings (1926) and Payne Smith (1903) |
-| `parse_lexicon.py` | Monotonic-abjad DP parser producing clean NFC-normalized TSVs (`jennings-1926.tsv`, `payne-smith-1903.tsv`) in `build/lexicon/`, a table's correction ledger applied |
-| `syriac_morph.py` | Clean-room Classical Syriac morphological analyzer & lemmatizer (proclitics, possessive/object suffixes, nominal states, seyame, Peal/Pael/Aphel/Ethpeel/Ethpaal/Ettaphal/Shaphel, weak roots, and optional read-only GNT contextual disambiguation) |
+| `blood/tool syriac lexicon` | Monotonic-abjad DP parser producing clean NFC-normalized TSVs (`jennings-1926.tsv`, `payne-smith-1903.tsv`) in `build/lexicon/`, a table's correction ledger applied |
+| `blood/tool syriac words` | Clean-room Classical Syriac morphological analyzer & lemmatizer (proclitics, possessive/object suffixes, nominal states, seyame, Peal/Pael/Aphel/Ethpeel/Ethpaal/Ettaphal/Shaphel, weak roots, and optional `--near` contextual disambiguation) |
 | `test_syriac_peshitta.py` | Offline stdlib unit tests for normalization, numerals, and source hygiene |
-| `test_parse_mosul.py` | Offline stdlib unit tests for Mosul NT parsing and ALTO extraction |
-| `test_syriac_lexicon.py` | Offline stdlib unit tests for lexicon parsing, morphological analysis, and committed TSV integrity |
+| `test_parse_mosul.py` | Offline stdlib unit tests for `ocr_mosul.py` page-list sharding, checkpoints, and ALTO extraction |
 | `THIRD_PARTY.md` | Strict zero-NC/zero-SEDRA licence policy and attribution register |
 
 ## Step 2 Lexicon & Morphological Lemmatizer Pipeline
@@ -67,13 +65,17 @@ SYRPESHITTA_DATA=/path/to/syriac-peshitta-data \
 # 2. Parse into build/lexicon/, with Jennings's 2,088 corrections applied from its ledger. The published tables are not touched:
 #    Jennings comes out as published. Payne Smith does not: until 23 December 2026 each run could keep or drop a few headwords by chance,
 #    and ids are numbered by position. Published ids are permanent, so its table changes only through its ledger (data/lexicon/README.md).
-SYRPESHITTA_DATA=/path/to/syriac-peshitta-data \
-  python3 -I pipelines/syriac-peshitta/parse_lexicon.py --all
+blood/tool syriac lexicon --book jennings --pages "$SYRPESHITTA_DATA/ocr-out/jennings" \
+  --out build/lexicon --ledger data/lexicon/syriac/jennings-1926.corrections.jsonl
+blood/tool syriac lexicon --book payne-smith --pages "$SYRPESHITTA_DATA/ocr-out/payne-smith" \
+  --out build/lexicon
 
 # 3. Evaluate clean-room morphological lemmatizer across all 7,953 Mosul 1891 NT verses
-python3 -I pipelines/syriac-peshitta/syriac_morph.py \
+blood/tool syriac words \
+  --lexicon data/lexicon/syriac \
+  --by-hand pipelines/syriac-peshitta/data/syriac-lexicon-overrides.tsv \
   --corpus data/scripture/peshitta-nt-mosul1891.tsv \
-  --lexicon-dir data/lexicon/syriac
+  --out build/syriac-words.tsv --report build/syriac-words-report.json
 ```
 
 - **Committed pure-PD lexicons:** `data/lexicon/syriac/jennings-1926.tsv` (2,693 entries, 483 KiB) and `data/lexicon/syriac/payne-smith-1903.tsv` (13,516 entries, 2.45 MiB) — **16,209 total entries** across **13,061 unique consonantal keys** and all 22 Syriac letters.

@@ -6,7 +6,7 @@
 
 ## 1. Strict License Bucket Isolation
 
-Every GitHub Release built by [`scripts/export_open_release.py`](../scripts/export_open_release.py) separates assets into **distinct, non-overlapping archives** by `(category, license_bucket)` so Share-Alike or attribution terms never contaminate pure Public Domain / `CC0-1.0` releases:
+Every GitHub Release built by [`blood/release`](../blood/release/) (`blood/tool release`) separates assets into **distinct, non-overlapping archives** by `(category, license_bucket)` so Share-Alike or attribution terms never contaminate pure Public Domain / `CC0-1.0` releases:
 
 | Bucket | Archive Suffix | Allowed Licenses | Rules |
 |---|---|---|---|
@@ -16,7 +16,7 @@ Every GitHub Release built by [`scripts/export_open_release.py`](../scripts/expo
 
 ### Hard Rejection Gates
 
-`scripts/export_open_release.py` fails loudly (`ReleaseGuardError`) on:
+`blood/tool release` fails loudly on:
 - Any `NC` (Non-Commercial), `ND` (No-Derivatives), `All Rights Reserved` (`ARR`), `GPL`, `GFDL`, `OpenRAIL`, or unrecognized license.
 - Any item flagged `private: true`, `copyrighted: true`, `redistributable: false`, or matching a proprietary modern Bible edition code.
 - Any attempt to place a `CC BY` or `CC BY-SA` item inside a `cc0-pd` bucket (or any cross-bucket mismatch).
@@ -50,12 +50,12 @@ Every GitHub Release built by [`scripts/export_open_release.py`](../scripts/expo
 ### Quick Export of Committed Repository Datasets
 
 ```bash
-python3 -I scripts/export_open_release.py export \
+blood/tool release export \
   --tag v2026.12.0 \
   --from-repo \
   --out dist/v2026.12.0
 
-python3 -I scripts/export_open_release.py verify dist/v2026.12.0
+blood/tool release verify dist/v2026.12.0
 ```
 
 ### Full Multi-Bucket Export Using a Release Spec JSON
@@ -108,14 +108,14 @@ Build, verify, and upload to GitHub Releases:
 
 ```bash
 # 1. Build deterministic license-isolated archives into git-ignored dist/
-python3 -I scripts/export_open_release.py export \
+blood/tool release export \
   --tag v2026.12.0 \
   --from-repo \
   --spec /path/to/release-spec.json \
   --out dist/v2026.12.0
 
 # 2. Verify SHA256SUMS.txt, inner file hashes, and zero cross-bucket mixing
-python3 -I scripts/export_open_release.py verify dist/v2026.12.0
+blood/tool release verify dist/v2026.12.0
 (cd dist/v2026.12.0 && sha256sum -c SHA256SUMS.txt)
 
 # 3. Publish to GitHub Releases (never commit dist/ to git)

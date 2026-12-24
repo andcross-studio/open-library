@@ -19,18 +19,19 @@ Volumes without clean born-digital text (or requiring layout-aware multi-languag
 
 ```bash
 # Offline manifest & license validation (no network)
-python3 -I cc0/pipelines/pre800-wave3/fetch_wave3.py --check
+blood/tool wave3 check
 
 # Download & SHA-256 verify all pinned files outside git
 python3 -I cc0/pipelines/pre800-wave3/fetch_wave3.py --cache-dir "$ANDCROSS_WAVE3_SOURCES"
+blood/tool wave3 verify --cache-dir "$ANDCROSS_WAVE3_SOURCES"
 
 # Build deterministic JSONL.gz points files + optional andcross-book/1 export + report
-python3 -I cc0/pipelines/pre800-wave3/build_wave3.py \
+blood/tool wave3 build \
   --cache-dir "$ANDCROSS_WAVE3_SOURCES" \
   --out-dir "$ANDCROSS_WAVE3_INPUTS" \
   --book-out "$ANDCROSS_WAVE3_INPUTS/patristic-wave3.book.jsonl.gz" \
   --report "$ANDCROSS_WAVE3_INPUTS/wave3.report.json"
 
-# Offline unit & integration tests
-python3 -I -m unittest discover -s cc0/pipelines/pre800-wave3 -p 'test_*.py' -v
+# Offline Blood unit tests
+(cd blood && ./blood test wave3)
 ```

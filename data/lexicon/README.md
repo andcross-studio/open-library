@@ -7,7 +7,7 @@
 - An entry that turns out not to be one is dropped, and its id is retired. An id is never used again.
 - After its first publication a table is never rebuilt over. It changes only through its ledger, `<table>.corrections.jsonl` beside it:
   one operation a change, with the old text, the new, and where on the page it was read. A dropped row is kept whole in the ledger.
-- A parser writes somewhere else, and its output is compared with the published table. `parse_lexicon.py` refuses to write here.
+- A parser writes somewhere else, and its output is compared with the published table. `blood/tool syriac lexicon` refuses to write here.
 
 A new importer therefore numbers its entries once, before the first publication, and from then on reads the ids from the published table.
 
