@@ -1,5 +1,5 @@
 /// Canonical 28-op restoration ledger schema and strict validator.
-/// Matches `cc0/restoration/restoration_ledger.py`.
+/// As cc0/restoration/SCHEMA.md says.
 namespace restoration.schema
 
 pub const CONTRACT_VERSION: str = "andcross-book/1"

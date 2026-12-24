@@ -1,5 +1,5 @@
 /// Reader-facing Markdown Corrections page generator.
-/// Matches `cc0/restoration/restoration_ledger.py`.
+/// As cc0/restoration/SCHEMA.md says.
 namespace restoration.render
 
 /// Strip HTML comments from `corrections-note.md` and return non-empty paragraphs.

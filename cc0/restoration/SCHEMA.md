@@ -1,8 +1,8 @@
 # Transparent "Classic Car Restoration" Ledger Schema (`*.corrections.jsonl`)
 
 > **License:** Dedicated to the Worldwide Public Domain ([`CC0-1.0`](../../LICENSE)).
-> **Reference implementation:** [`restoration_ledger.py`](restoration_ledger.py)
-> **Test suite:** [`test_restoration_ledger.py`](test_restoration_ledger.py)
+> **Reference implementation:** [`blood/restoration`](../../blood/restoration/), run as `blood/tool restoration`
+> **Test suite:** [`restoration_tests.blood`](../../blood/restoration/restoration_tests.blood)
 
 ---
 
@@ -202,4 +202,4 @@ These ledgers were written before the standard shape was held to everywhere, and
 | `table-rows` | [`jennings-1926.corrections.jsonl`](../../data/lexicon/syriac/jennings-1926.corrections.jsonl) | the table's file (`collection`) and the row's `id` | `set` |
 | `scan-words` | [`odes-solomon-harris-1911.corrections.jsonl`](../../data/ocr/december-2026/odes-solomon-harris-1911.corrections.jsonl) | the scan page, the words' number `n` on it, their OCR lines and box | `text`, `insert`, `delete` |
 
-The restoration tools (`restoration_ledger.py`) and release archives take the standard shape only.
+The restoration tools (`blood/tool restoration`) and release archives take the standard shape only.

@@ -21,7 +21,7 @@ Every GitHub Release built by [`blood/release`](../blood/release/) (`blood/tool 
 - Any item flagged `private: true`, `copyrighted: true`, `redistributable: false`, or matching a proprietary modern Bible edition code.
 - Any attempt to place a `CC BY` or `CC BY-SA` item inside a `cc0-pd` bucket (or any cross-bucket mismatch).
 - Any `CC BY` or `CC BY-SA` item missing required attribution text.
-- Any `*.corrections.jsonl` restoration ledger that fails validation against [`cc0/restoration/restoration_ledger.py`](../cc0/restoration/restoration_ledger.py).
+- Any `*.corrections.jsonl` restoration ledger that fails validation against `blood/tool restoration validate`.
 
 ---
 

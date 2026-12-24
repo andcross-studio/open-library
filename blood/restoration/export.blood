@@ -1,5 +1,5 @@
 /// `andcross-book/1` JSON exporter with deterministic SHA-256 `h_corrected` and `h` hashes.
-/// Matches `cc0/restoration/restoration_ledger.py`.
+/// As cc0/restoration/SCHEMA.md says.
 namespace restoration.export
 
 fn json_or_null(v: std.json.Value, key: str) -> std.json.Value {
