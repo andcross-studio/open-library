@@ -1,0 +1,413 @@
+/// Smart file decoding (UTF-16/UTF-8/CP1252), HTML5 character references, and the block HTML parser.
+/// Matches Python's read_text_smart, html.unescape, and _SimpleHTMLBlockParser in build_wave3.py.
+namespace wave3.html
+
+/// Windows-1252 mapping for bytes 0x80..0x9F (0xFFFD where undefined).
+const CP1252: [u32; 32] = [
+    0x20AC, 0xFFFD, 0x201A, 0x0192, 0x201E, 0x2026, 0x2020, 0x2021
+    0x02C6, 0x2030, 0x0160, 0x2039, 0x0152, 0xFFFD, 0x017D, 0xFFFD
+    0xFFFD, 0x2018, 0x2019, 0x201C, 0x201D, 0x2022, 0x2013, 0x2014
+    0x02DC, 0x2122, 0x0161, 0x203A, 0x0153, 0xFFFD, 0x017E, 0x0178
+]
+
+/// HTML5 numeric charref remapping for 0x80..0x9F (CP1252 where defined, else unchanged).
+fn html5_c1(cp: u32) -> u32 {
+    if cp >= 0x80 && cp <= 0x9F {
+        let mapped = CP1252[(cp - 0x80).to_u64()]
+        if mapped != 0xFFFD { mapped } else { cp }
+    } else if cp == 0 || cp > 0x10FFFF || (cp >= 0xD800 && cp <= 0xDFFF) {
+        0xFFFD
+    } else {
+        cp
+    }
+}
+
+/// Decode UTF-16LE/BE (after BOM) with replacement on invalid surrogates or trailing odd byte.
+fn decode_utf16(raw: [u8], le: bool) -> str {
+    let cs: Vec<u32> = []
+    let i: u64 = 2
+    while i + 1 < raw.len {
+        let u: u32 = if le { raw[i].to_u32() | (raw[i + 1].to_u32() << 8) } else { (raw[i].to_u32() << 8) | raw[i + 1].to_u32() }
+        i += 2
+        if u >= 0xD800 && u <= 0xDBFF {
+            if i + 1 < raw.len {
+                let lo: u32 = if le { raw[i].to_u32() | (raw[i + 1].to_u32() << 8) } else { (raw[i].to_u32() << 8) | raw[i + 1].to_u32() }
+                if lo >= 0xDC00 && lo <= 0xDFFF {
+                    i += 2
+                    cs.push(0x10000 + ((u - 0xD800) << 10) + (lo - 0xDC00))
+                    continue
+                }
+            }
+            cs.push(0xFFFD)
+        } else if u >= 0xDC00 && u <= 0xDFFF {
+            cs.push(0xFFFD)
+        } else {
+            cs.push(u)
+        }
+    }
+    if i < raw.len { cs.push(0xFFFD) }
+    nfc.text(cs)
+}
+
+fn decode_cp1252(raw: [u8]) -> str {
+    let cs: Vec<u32> = []
+    for i in 0..raw.len {
+        let b = raw[i].to_u32()
+        cs.push(if b >= 0x80 && b <= 0x9F { CP1252[(b - 0x80).to_u64()] } else { b })
+    }
+    nfc.text(cs)
+}
+
+/// Matches build_wave3.read_text_smart: UTF-16 BOM, UTF-8 BOM, strict UTF-8, fallback CP1252.
+pub fn decode_smart(raw: [u8]) -> str {
+    if raw.len >= 2 && ((raw[0] == 0xFF && raw[1] == 0xFE) || (raw[0] == 0xFE && raw[1] == 0xFF)) {
+        return decode_utf16(raw, raw[0] == 0xFF)
+    }
+    if raw.len >= 3 && raw[0] == 0xEF && raw[1] == 0xBB && raw[2] == 0xBF {
+        return std.text.from_utf8_lossy(raw[3..])
+    }
+    try { std.text.from_utf8_slice(raw)? } catch { std.Malformed {} => decode_cp1252(raw) }
+}
+
+/// HTML4 + apos named entities (253 entries).
+const ENTITIES: [(str, str); 253] = [
+    ("quot", "\""), ("amp", "&"), ("apos", "'"), ("lt", "<"), ("gt", ">")
+    ("nbsp", "\u{00A0}"), ("iexcl", "¡"), ("cent", "¢"), ("pound", "£"), ("curren", "¤")
+    ("yen", "¥"), ("brvbar", "¦"), ("sect", "§"), ("uml", "¨"), ("copy", "©")
+    ("ordf", "ª"), ("laquo", "«"), ("not", "¬"), ("shy", "\u{00AD}"), ("reg", "®")
+    ("macr", "¯"), ("deg", "°"), ("plusmn", "±"), ("sup2", "²"), ("sup3", "³")
+    ("acute", "´"), ("micro", "µ"), ("para", "¶"), ("middot", "·"), ("cedil", "¸")
+    ("sup1", "¹"), ("ordm", "º"), ("raquo", "»"), ("frac14", "¼"), ("frac12", "½")
+    ("frac34", "¾"), ("iquest", "¿"), ("Agrave", "À"), ("Aacute", "Á"), ("Acirc", "Â")
+    ("Atilde", "Ã"), ("Auml", "Ä"), ("Aring", "Å"), ("AElig", "Æ"), ("Ccedil", "Ç")
+    ("Egrave", "È"), ("Eacute", "É"), ("Ecirc", "Ê"), ("Euml", "Ë"), ("Igrave", "Ì")
+    ("Iacute", "Í"), ("Icirc", "Î"), ("Iuml", "Ï"), ("ETH", "Ð"), ("Ntilde", "Ñ")
+    ("Ograve", "Ò"), ("Oacute", "Ó"), ("Ocirc", "Ô"), ("Otilde", "Õ"), ("Ouml", "Ö")
+    ("times", "×"), ("Oslash", "Ø"), ("Ugrave", "Ù"), ("Uacute", "Ú"), ("Ucirc", "Û")
+    ("Uuml", "Ü"), ("Yacute", "Ý"), ("THORN", "Þ"), ("szlig", "ß"), ("agrave", "à")
+    ("aacute", "á"), ("acirc", "â"), ("atilde", "ã"), ("auml", "ä"), ("aring", "å")
+    ("aelig", "æ"), ("ccedil", "ç"), ("egrave", "è"), ("eacute", "é"), ("ecirc", "ê")
+    ("euml", "ë"), ("igrave", "ì"), ("iacute", "í"), ("icirc", "î"), ("iuml", "ï")
+    ("eth", "ð"), ("ntilde", "ñ"), ("ograve", "ò"), ("oacute", "ó"), ("ocirc", "ô")
+    ("otilde", "õ"), ("ouml", "ö"), ("divide", "÷"), ("oslash", "ø"), ("ugrave", "ù")
+    ("uacute", "ú"), ("ucirc", "û"), ("uuml", "ü"), ("yacute", "ý"), ("thorn", "þ")
+    ("yuml", "ÿ"), ("OElig", "Œ"), ("oelig", "œ"), ("Scaron", "Š"), ("scaron", "š")
+    ("Yuml", "Ÿ"), ("fnof", "ƒ"), ("circ", "ˆ"), ("tilde", "˜"), ("Alpha", "Α")
+    ("Beta", "Β"), ("Gamma", "Γ"), ("Delta", "Δ"), ("Epsilon", "Ε"), ("Zeta", "Ζ")
+    ("Eta", "Η"), ("Theta", "Θ"), ("Iota", "Ι"), ("Kappa", "Κ"), ("Lambda", "Λ")
+    ("Mu", "Μ"), ("Nu", "Ν"), ("Xi", "Ξ"), ("Omicron", "Ο"), ("Pi", "Π")
+    ("Rho", "Ρ"), ("Sigma", "Σ"), ("Tau", "Τ"), ("Upsilon", "Υ"), ("Phi", "Φ")
+    ("Chi", "Χ"), ("Psi", "Ψ"), ("Omega", "Ω"), ("alpha", "α"), ("beta", "β")
+    ("gamma", "γ"), ("delta", "δ"), ("epsilon", "ε"), ("zeta", "ζ"), ("eta", "η")
+    ("theta", "θ"), ("iota", "ι"), ("kappa", "κ"), ("lambda", "λ"), ("mu", "μ")
+    ("nu", "ν"), ("xi", "ξ"), ("omicron", "ο"), ("pi", "π"), ("rho", "ρ")
+    ("sigmaf", "ς"), ("sigma", "σ"), ("tau", "τ"), ("upsilon", "υ"), ("phi", "φ")
+    ("chi", "χ"), ("psi", "ψ"), ("omega", "ω"), ("thetasym", "ϑ"), ("upsih", "ϒ")
+    ("piv", "ϖ"), ("ensp", "\u{2002}"), ("emsp", "\u{2003}"), ("thinsp", "\u{2009}"), ("zwnj", "\u{200C}")
+    ("zwj", "\u{200D}"), ("lrm", "\u{200E}"), ("rlm", "\u{200F}"), ("ndash", "–"), ("mdash", "—")
+    ("lsquo", "‘"), ("rsquo", "’"), ("sbquo", "‚"), ("ldquo", "“"), ("rdquo", "”")
+    ("bdquo", "„"), ("dagger", "†"), ("Dagger", "‡"), ("bull", "•"), ("hellip", "…")
+    ("permil", "‰"), ("prime", "′"), ("Prime", "″"), ("lsaquo", "‹"), ("rsaquo", "›")
+    ("oline", "‾"), ("frasl", "⁄"), ("euro", "€"), ("image", "ℑ"), ("weierp", "℘")
+    ("real", "ℜ"), ("trade", "™"), ("alefsym", "ℵ"), ("larr", "←"), ("uarr", "↑")
+    ("rarr", "→"), ("darr", "↓"), ("harr", "↔"), ("crarr", "↵"), ("lArr", "⇐")
+    ("uArr", "⇑"), ("rArr", "⇒"), ("dArr", "⇓"), ("hArr", "⇔"), ("forall", "∀")
+    ("part", "∂"), ("exist", "∃"), ("empty", "∅"), ("nabla", "∇"), ("isin", "∈")
+    ("notin", "∉"), ("ni", "∋"), ("prod", "∏"), ("sum", "∑"), ("minus", "−")
+    ("lowast", "∗"), ("radic", "√"), ("prop", "∝"), ("infin", "∞"), ("ang", "∠")
+    ("and", "∧"), ("or", "∨"), ("cap", "∩"), ("cup", "∪"), ("int", "∫")
+    ("there4", "∴"), ("sim", "∼"), ("cong", "≅"), ("asymp", "≈"), ("ne", "≠")
+    ("equiv", "≡"), ("le", "≤"), ("ge", "≥"), ("sub", "⊂"), ("sup", "⊃")
+    ("nsub", "⊄"), ("sube", "⊆"), ("supe", "⊇"), ("oplus", "⊕"), ("otimes", "⊗")
+    ("perp", "⊥"), ("sdot", "⋅"), ("lceil", "⌈"), ("rceil", "⌉"), ("lfloor", "⌊")
+    ("rfloor", "⌋"), ("lang", "⟨"), ("rang", "⟩"), ("loz", "◊"), ("spades", "♠")
+    ("clubs", "♣"), ("hearts", "♥"), ("diams", "♦")
+]
+
+pub fn named_entity(name: str) -> Option<str> {
+    for (k, v) in ENTITIES { if k == name { return .Some(v.clone()) } }
+    .None
+}
+
+/// Unescape HTML5 character references (`&name;`, `&#dec;`, `&#xhex;`) as Python's html.unescape does.
+pub fn unescape(s: str) -> str {
+    if !s.contains("&") { return s.clone() }
+    let out = ""
+    let i: u64 = 0
+    let n = s.len()
+    while i < n {
+        if s.byte(i) != '&' {
+            let from = i
+            while i < n && s.byte(i) != '&' { i += 1 }
+            out.push(s[from..i])
+            continue
+        }
+        let j = i + 1
+        if j < n && s.byte(j) == '#' {
+            let k = j + 1
+            let hex = k < n && (s.byte(k) == 'x' || s.byte(k) == 'X')
+            if hex { k += 1 }
+            let dstart = k
+            let val: u64 = 0
+            while k < n {
+                let b = s.byte(k)
+                let d: u64 = if b >= '0' && b <= '9' { (b - '0').to_u64() }
+                    else if hex && b >= 'a' && b <= 'f' { (b - 'a').to_u64() + 10 }
+                    else if hex && b >= 'A' && b <= 'F' { (b - 'A').to_u64() + 10 }
+                    else { break }
+                if val <= 0x10FFFF { val = val * (if hex { 16 } else { 10 }) + d }
+                k += 1
+            }
+            if k > dstart {
+                if k < n && s.byte(k) == ';' { k += 1 }
+                let cp = html5_c1(if val > 0x10FFFF { 0x110000 } else { val.to_u32() })
+                out.push(nfc.text([cp]))
+                i = k
+                continue
+            }
+        } else {
+            let k = j
+            while k < n && k < j + 32 {
+                let b = s.byte(k)
+                if (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || (b >= '0' && b <= '9') { k += 1 } else { break }
+            }
+            if k > j && k < n && s.byte(k) == ';' {
+                let name = s[j..k].clone()
+                if named_entity(name) is .Some(val) {
+                    out.push(val)
+                    i = k + 1
+                    continue
+                }
+            }
+        }
+        out.push("&")
+        i += 1
+    }
+    out
+}
+
+fn is_void(t: str) -> bool {
+    t == "area" || t == "base" || t == "br" || t == "col" || t == "embed" || t == "hr" || t == "img"
+        || t == "input" || t == "link" || t == "meta" || t == "param" || t == "source" || t == "track" || t == "wbr"
+}
+
+fn is_skip(t: str) -> bool {
+    t == "script" || t == "style" || t == "head" || t == "nav" || t == "noscript" || t == "sup"
+}
+
+fn is_block(t: str) -> bool {
+    t == "p" || t == "div" || t == "li" || t == "blockquote" || t == "dd" || t == "dt" || t == "tr"
+}
+
+fn is_heading(t: str) -> bool {
+    t == "h1" || t == "h2" || t == "h3" || t == "h4" || t == "h5"
+}
+
+fn is_space(b: u8) -> bool { b == ' ' || b == '\t' || b == '\n' || b == '\r' || b == 12 }
+
+fn is_tag_char(b: u8) -> bool {
+    (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || (b >= '0' && b <= '9') || b == '-' || b == ':' || b == '_' || b == '.'
+}
+
+fn ascii_lower(s: str) -> str {
+    let out: Vec<u8> = []
+    for i in 0..s.len() { out.push(std.text.ascii_lower(s.byte(i))) }
+    std.text.from_utf8_lossy(out)
+}
+
+fn has_skip_class(cls: str, skip_classes: Vec<str>) -> bool {
+    if skip_classes.is_empty() || cls.is_empty() { return false }
+    for tok in textkit.squash(cls).split(" ") {
+        if skip_classes.contains(tok) { return true }
+    }
+    false
+}
+
+/// Extract clean (heading, paragraph) blocks from HTML as _SimpleHTMLBlockParser does.
+pub fn extract_blocks(html_text: str, skip_classes: Vec<str>) -> Vec<(str, str)> {
+    let blocks: Vec<(str, str)> = []
+    let skip_stack: Vec<str> = []
+    let in_heading = false
+    let cur_heading = ""
+    let heading_buf = ""
+    let text_buf = ""
+
+    let n = html_text.len()
+    let i: u64 = 0
+    let cdata_tag = ""   // non-empty when inside <script> or <style>
+
+    while i < n {
+        if !cdata_tag.is_empty() {
+            // Scan until </cdata_tag ...>
+            let pos = i
+            let found = false
+            while pos + 2 < n {
+                if html_text.byte(pos) == '<' && html_text.byte(pos + 1) == '/' {
+                    let k = pos + 2
+                    while k < n && is_tag_char(html_text.byte(k)) { k += 1 }
+                    if ascii_lower(html_text[pos + 2..k].clone()) == cdata_tag {
+                        let end = k
+                        while end < n && html_text.byte(end) != '>' { end += 1 }
+                        if end < n { end += 1 }
+                        if !skip_stack.is_empty() && skip_stack[skip_stack.len() - 1] == cdata_tag { let _ = skip_stack.pop() ?? "" }
+                        cdata_tag = ""
+                        i = end
+                        found = true
+                        break
+                    }
+                }
+                pos += 1
+            }
+            if !found { break }
+            continue
+        }
+
+        if html_text.byte(i) != '<' {
+            let from = i
+            while i < n && html_text.byte(i) != '<' { i += 1 }
+            if skip_stack.is_empty() {
+                let data = unescape(html_text[from..i].clone())
+                if in_heading { heading_buf.push(data) } else { text_buf.push(data) }
+            }
+            continue
+        }
+
+        // Starts with '<'
+        if i + 3 < n && html_text[i..i + 4] == "<!--" {
+            let end = try { html_text.find_from("-->", i + 4)? + 3 } catch { std.NotFound {} => n }
+            i = end
+            continue
+        }
+        if i + 1 < n && (html_text.byte(i + 1) == '!' || html_text.byte(i + 1) == '?') {
+            let end = i + 2
+            while end < n && html_text.byte(end) != '>' { end += 1 }
+            i = if end < n { end + 1 } else { n }
+            continue
+        }
+
+        // End tag </tag...>
+        if i + 1 < n && html_text.byte(i + 1) == '/' {
+            let k = i + 2
+            while k < n && is_space(html_text.byte(k)) { k += 1 }
+            let tstart = k
+            while k < n && is_tag_char(html_text.byte(k)) { k += 1 }
+            if k > tstart {
+                let end = k
+                while end < n && html_text.byte(end) != '>' { end += 1 }
+                let t = ascii_lower(html_text[tstart..k].clone())
+                i = if end < n { end + 1 } else { n }
+                if !skip_stack.is_empty() {
+                    if t == skip_stack[skip_stack.len() - 1] { let _ = skip_stack.pop() ?? "" }
+                } else if is_heading(t) && in_heading {
+                    let h = textkit.squash(heading_buf)
+                    if !h.is_empty() && textkit.length(h) <= 160 { cur_heading = h }
+                    in_heading = false
+                    heading_buf = ""
+                } else if is_block(t) {
+                    let txt = textkit.squash(text_buf)
+                    text_buf = ""
+                    if !txt.is_empty() { blocks.push((cur_heading.clone(), txt)) }
+                }
+                continue
+            }
+        }
+
+        // Start tag <tag ...>
+        if i + 1 < n && ((html_text.byte(i + 1) >= 'a' && html_text.byte(i + 1) <= 'z') || (html_text.byte(i + 1) >= 'A' && html_text.byte(i + 1) <= 'Z')) {
+            let k = i + 1
+            while k < n && is_tag_char(html_text.byte(k)) { k += 1 }
+            let t = ascii_lower(html_text[i + 1..k].clone())
+            let cls_val = ""
+            let self_close = false
+            let closed = false
+            while k < n {
+                while k < n && is_space(html_text.byte(k)) { k += 1 }
+                if k >= n { break }
+                if html_text.byte(k) == '>' { k += 1; closed = true; break }
+                if html_text.byte(k) == '/' && k + 1 < n && html_text.byte(k + 1) == '>' { self_close = true; k += 2; closed = true; break }
+                if html_text.byte(k) == '/' { k += 1; continue }
+                let astart = k
+                while k < n && !is_space(html_text.byte(k)) && html_text.byte(k) != '=' && html_text.byte(k) != '>' && html_text.byte(k) != '/' { k += 1 }
+                let aname = ascii_lower(html_text[astart..k].clone())
+                while k < n && is_space(html_text.byte(k)) { k += 1 }
+                let aval = ""
+                if k < n && html_text.byte(k) == '=' {
+                    k += 1
+                    while k < n && is_space(html_text.byte(k)) { k += 1 }
+                    if k < n && (html_text.byte(k) == '"' || html_text.byte(k) == '\'') {
+                        let q = html_text.byte(k)
+                        k += 1
+                        let vstart = k
+                        while k < n && html_text.byte(k) != q { k += 1 }
+                        aval = unescape(html_text[vstart..k].clone())
+                        if k < n { k += 1 }
+                    } else {
+                        let vstart = k
+                        while k < n && !is_space(html_text.byte(k)) && html_text.byte(k) != '>' { k += 1 }
+                        aval = unescape(html_text[vstart..k].clone())
+                    }
+                }
+                if aname == "class" { cls_val = aval }
+            }
+            if !closed {
+                // Incomplete tag at EOF: treat as data
+                if skip_stack.is_empty() {
+                    let data = unescape(html_text[i..n].clone())
+                    if in_heading { heading_buf.push(data) } else { text_buf.push(data) }
+                }
+                break
+            }
+            i = k
+
+            // Handle starttag
+            if t == "br" && skip_stack.is_empty() {
+                if in_heading { heading_buf.push(" ") } else { text_buf.push(" ") }
+                continue
+            }
+            if is_void(t) { continue }
+            if !skip_stack.is_empty() {
+                if t == skip_stack[skip_stack.len() - 1] { skip_stack.push(t.clone()) }
+                if !self_close && (t == "script" || t == "style") && skip_stack[skip_stack.len() - 1] == t { cdata_tag = t.clone() }
+            } else if is_skip(t) || has_skip_class(cls_val, skip_classes) {
+                skip_stack.push(t.clone())
+                if !self_close && (t == "script" || t == "style") { cdata_tag = t.clone() }
+            } else if is_heading(t) {
+                let txt = textkit.squash(text_buf)
+                text_buf = ""
+                if !txt.is_empty() { blocks.push((cur_heading.clone(), txt)) }
+                in_heading = true
+                heading_buf = ""
+            } else if is_block(t) {
+                let txt = textkit.squash(text_buf)
+                text_buf = ""
+                if !txt.is_empty() { blocks.push((cur_heading.clone(), txt)) }
+            }
+
+            if self_close {
+                if !skip_stack.is_empty() {
+                    if t == skip_stack[skip_stack.len() - 1] { let _ = skip_stack.pop() ?? "" }
+                } else if is_heading(t) && in_heading {
+                    let h = textkit.squash(heading_buf)
+                    if !h.is_empty() && textkit.length(h) <= 160 { cur_heading = h }
+                    in_heading = false
+                    heading_buf = ""
+                } else if is_block(t) {
+                    let txt = textkit.squash(text_buf)
+                    text_buf = ""
+                    if !txt.is_empty() { blocks.push((cur_heading.clone(), txt)) }
+                }
+            }
+            continue
+        }
+
+        // Bare '<' not starting a tag: literal data
+        if skip_stack.is_empty() {
+            if in_heading { heading_buf.push("<") } else { text_buf.push("<") }
+        }
+        i += 1
+    }
+
+    let txt = textkit.squash(text_buf)
+    if !txt.is_empty() { blocks.push((cur_heading.clone(), txt)) }
+    blocks
+}

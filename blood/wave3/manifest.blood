@@ -1,0 +1,255 @@
+/// Wave 3 pre-800s sources.json and ocr-queue.json validation and loading. As cc0/pipelines/pre800-wave3/fetch_wave3.py.
+namespace wave3.manifest
+
+pub const SOURCES_FORMAT: str = "andcross-pre800-wave3-sources/1"
+pub const OCR_FORMAT: str = "andcross-pre800-wave3-ocr-queue/1"
+pub const MAX_PUB_YEAR: i64 = 1930
+pub const MAX_DEATH_YEAR: i64 = 1955
+
+pub struct FileEntry {
+    pub filename: str
+    pub url: str
+    pub sha256: str
+    pub bytes: u64
+    pub section_hint: str
+}
+
+pub struct Source {
+    pub id: str
+    pub resource_id: str
+    pub collection: str
+    pub work_id: str
+    pub author: str
+    pub work_title: str
+    pub language: str
+    pub language_original: str
+    pub date_start: i64
+    pub date_end: i64
+    pub century: i64
+    pub edition: str
+    pub translator: str
+    pub publication_year: i64
+    pub translator_death_year: i64
+    pub license: str
+    pub license_key: str
+    pub format: str
+    pub files: Vec<FileEntry>
+}
+
+pub struct Bad { pub why: str }
+
+fn req_str(v: std.json.Value, key: str) -> Option<str> {
+    match v.get_view(key) {
+        .Some(x) => match x.as_str() {
+            .Some(s) => if !textkit.strip(s, "").is_empty() { .Some(s) } else { .None }
+            .None => .None
+        }
+        .None => .None
+    }
+}
+
+fn opt_str(v: std.json.Value, key: str) -> str {
+    match v.get_view(key) { .Some(x) => x.as_str() ?? "", .None => "" }
+}
+
+fn req_int(v: std.json.Value, key: str) -> Option<i64> {
+    match v.get_view(key) {
+        .Some(x) => if x.is_bool() { .None } else { x.as_i64() }
+        .None => .None
+    }
+}
+
+fn shown(v: std.json.Value, key: str) -> str {
+    match v.get_view(key) {
+        .Some(x) => {
+            if x.as_str() is .Some(s) { return "'$s'" }
+            if x.is_null() { return "None" }
+            if x.as_bool() is .Some(b) { return if b { "True" } else { "False" } }
+            x.encode()
+        }
+        .None => "None"
+    }
+}
+
+pub fn sha256_ok(s: str) -> bool {
+    if s.len() != 64 { return false }
+    for i in 0..64u64 {
+        let b = s.byte(i)
+        if !((b >= '0' && b <= '9') || (b >= 'a' && b <= 'f')) { return false }
+    }
+    true
+}
+
+fn bad_rel_path(fn_str: str) -> bool {
+    if textkit.strip(fn_str, "").is_empty() || fn_str.starts_with("/") { return true }
+    for part in fn_str.split("/") { if part == ".." { return true } }
+    false
+}
+
+fn pd_resource(rid: str) -> bool { rid == "fathers:patristic-wave3-pd" || rid == "fathers:wave3-orig-latin-pd" }
+fn cc_by_sa_resource(rid: str) -> bool { rid == "fathers:patristic-wave3-cc-by-sa" || rid == "fathers:wave3-orig-greek-cc-by-sa" }
+
+/// Validate sources.json schema, Worldwide-PD thresholds, license isolation, and SHA-256 pins.
+pub fn validate_sources(data: std.json.Value) -> Vec<str> {
+    let errs: Vec<str> = []
+    if opt_str(data, "format") != SOURCES_FORMAT { errs.push("unexpected format: ${shown(data, "format")}") }
+    let .Some(sources) = data.get_view("sources") else { errs.push("sources must be a non-empty list"); return errs }
+    if !sources.is_array() || sources.len() == 0 { errs.push("sources must be a non-empty list"); return errs }
+
+    let seen_ids: Set<str> = Set.new()
+    let seen_files: Set<str> = Set.new()
+    let req_fields: [str; 9] = ["resource_id", "collection", "work_id", "author", "work_title", "language", "edition", "translator", "format"]
+
+    for idx in 0..sources.len() {
+        let .Some(sv) = sources.at_view(idx) else { continue }
+        let src = sv.to_owned()
+        let sid = match src.get_view("id") {
+            .Some(x) => match x.as_str() { .Some(s) => s, .None => x.encode() }
+            .None => "<index $idx>"
+        }
+        match req_str(src, "id") {
+            .None => { errs.push("$sid: missing id") }
+            .Some(id) => { if !seen_ids.insert(id) { errs.push("$sid: duplicate source id") } }
+        }
+        for req in req_fields {
+            if req_str(src, req).is_none() { errs.push("$sid: missing string field '$req'") }
+        }
+
+        let pub_ok = match req_int(src, "publication_year") { .Some(y) => y <= MAX_PUB_YEAR, .None => false }
+        if !pub_ok { errs.push("$sid: publication_year ${shown(src, "publication_year")} must be an int <= $MAX_PUB_YEAR (US PD)") }
+
+        let death_ok = match req_int(src, "translator_death_year") { .Some(y) => y <= MAX_DEATH_YEAR, .None => false }
+        if !death_ok { errs.push("$sid: translator_death_year ${shown(src, "translator_death_year")} must be an int <= $MAX_DEATH_YEAR (EU/UK life+70 PD)") }
+
+        let ds_ok = match req_int(src, "date_start") { .Some(d) => d < 800, .None => false }
+        if !ds_ok { errs.push("$sid: date_start ${shown(src, "date_start")} must be < 800") }
+
+        let cent_ok = match req_int(src, "century") { .Some(c) => c >= 1 && c <= 8, .None => false }
+        if !cent_ok { errs.push("$sid: century ${shown(src, "century")} must be in 1..8") }
+
+        let lic = opt_str(src, "license")
+        let rid = opt_str(src, "resource_id")
+        let lkey = opt_str(src, "license_key")
+        if lic != "pd" && lic != "cc-by-sa-4.0" {
+            errs.push("$sid: license ${shown(src, "license")} must be one of ['cc-by-sa-4.0', 'pd'] (zero NC/ND)")
+        } else {
+            let want_key = if lic == "pd" { "pd-patristic" } else { "patristic-cc-by-sa" }
+            if lkey != want_key { errs.push("$sid: license_key ${shown(src, "license_key")} disagrees with license '$lic'") }
+            if lic == "pd" && !pd_resource(rid) { errs.push("$sid: PD source routed to non-PD resource ${shown(src, "resource_id")}") }
+            if lic == "cc-by-sa-4.0" && !cc_by_sa_resource(rid) { errs.push("$sid: CC BY-SA 4.0 source routed to non-isolated resource ${shown(src, "resource_id")}") }
+        }
+
+        let .Some(files) = src.get_view("files") else { errs.push("$sid: files must be a non-empty list"); continue }
+        if !files.is_array() || files.len() == 0 { errs.push("$sid: files must be a non-empty list"); continue }
+
+        for fi in 0..files.len() {
+            let .Some(fv) = files.at_view(fi) else { continue }
+            let f = fv.to_owned()
+            let fn_opt: Option<str> = match f.get_view("filename") { .Some(x) => x.as_str(), .None => .None }
+            let fn_str = fn_opt ?? ""
+            if fn_opt.is_none() || bad_rel_path(fn_str) {
+                errs.push("$sid: invalid relative filename ${shown(f, "filename")}")
+            } else if !seen_files.insert(fn_str.clone()) {
+                errs.push("$sid: duplicate filename '$fn_str'")
+            }
+            let url_opt: Option<str> = match f.get_view("url") { .Some(x) => x.as_str(), .None => .None }
+            let url_ok = match url_opt { .Some(u) => u.starts_with("https://") || u.starts_with("http://"), .None => false }
+            if !url_ok { errs.push("$sid/$fn_str: invalid url ${shown(f, "url")}") }
+            let sha_opt: Option<str> = match f.get_view("sha256") { .Some(x) => x.as_str(), .None => .None }
+            let sha_good = match sha_opt { .Some(s) => sha256_ok(s), .None => false }
+            if !sha_good { errs.push("$sid/$fn_str: invalid sha256 ${shown(f, "sha256")}") }
+            let bytes_ok = match req_int(f, "bytes") { .Some(n) => n > 0, .None => false }
+            if !bytes_ok { errs.push("$sid/$fn_str: bytes must be positive int, got ${shown(f, "bytes")}") }
+        }
+    }
+    errs
+}
+
+/// Validate ocr-queue.json schema, Worldwide-PD thresholds, IA URLs, and SHA-256 pins.
+pub fn validate_ocr_queue(data: std.json.Value) -> Vec<str> {
+    let errs: Vec<str> = []
+    if opt_str(data, "format") != OCR_FORMAT { errs.push("unexpected format: ${shown(data, "format")}") }
+    let .Some(items) = data.get_view("items") else { errs.push("items must be a non-empty list"); return errs }
+    if !items.is_array() || items.len() == 0 { errs.push("items must be a non-empty list"); return errs }
+
+    let seen_ids: Set<str> = Set.new()
+    let req_fields: [str; 10] = ["work_id", "author", "work_title", "language", "target_resource", "edition", "translator", "ia_identifier", "pdf_url", "reason"]
+
+    for idx in 0..items.len() {
+        let .Some(iv) = items.at_view(idx) else { continue }
+        let it = iv.to_owned()
+        let iid = match it.get_view("id") {
+            .Some(x) => match x.as_str() { .Some(s) => s, .None => x.encode() }
+            .None => "<index $idx>"
+        }
+        match req_str(it, "id") {
+            .None => { errs.push("$iid: missing id") }
+            .Some(id) => { if !seen_ids.insert(id) { errs.push("$iid: duplicate ocr item id") } }
+        }
+        for req in req_fields {
+            if req_str(it, req).is_none() { errs.push("$iid: missing string field '$req'") }
+        }
+
+        let pub_ok = match req_int(it, "publication_year") { .Some(y) => y <= MAX_PUB_YEAR, .None => false }
+        if !pub_ok { errs.push("$iid: publication_year ${shown(it, "publication_year")} must be <= $MAX_PUB_YEAR") }
+        let death_ok = match req_int(it, "translator_death_year") { .Some(y) => y <= MAX_DEATH_YEAR, .None => false }
+        if !death_ok { errs.push("$iid: translator_death_year ${shown(it, "translator_death_year")} must be <= $MAX_DEATH_YEAR") }
+        if opt_str(it, "license") != "pd" { errs.push("$iid: OCR queue items must be worldwide PD ('pd'), got ${shown(it, "license")}") }
+
+        let sha_opt: Option<str> = match it.get_view("sha256") { .Some(x) => x.as_str(), .None => .None }
+        if !match sha_opt { .Some(s) => sha256_ok(s), .None => false } { errs.push("$iid: invalid sha256 ${shown(it, "sha256")}") }
+        let bytes_ok = match req_int(it, "bytes") { .Some(n) => n > 0, .None => false }
+        if !bytes_ok { errs.push("$iid: bytes must be positive int") }
+        let url = opt_str(it, "pdf_url")
+        if !url.starts_with("https://archive.org/download/") { errs.push("$iid: pdf_url must point to https://archive.org/download/...") }
+    }
+    errs
+}
+
+/// Parse validated sources.json into typed Sources.
+pub fn parse_sources(data: std.json.Value) -> Vec<Source> fails { Bad } {
+    let errs = validate_sources(data)
+    if !errs.is_empty() { fail Bad { why: "invalid sources.json:\n  ${std.text.join(errs, "\n  ")}" } }
+    let out: Vec<Source> = []
+    let .Some(sources) = data.get_view("sources") else { return out }
+    for idx in 0..sources.len() {
+        let .Some(sv) = sources.at_view(idx) else { continue }
+        let s = sv.to_owned()
+        let files: Vec<FileEntry> = []
+        if s.get_view("files") is .Some(fs) {
+            for fi in 0..fs.len() {
+                let .Some(fv) = fs.at_view(fi) else { continue }
+                let f = fv.to_owned()
+                files.push(FileEntry {
+                    filename: opt_str(f, "filename")
+                    url: opt_str(f, "url")
+                    sha256: opt_str(f, "sha256")
+                    bytes: (req_int(f, "bytes") ?? 0).to_u64()
+                    section_hint: opt_str(f, "section_hint")
+                })
+            }
+        }
+        out.push(Source {
+            id: opt_str(s, "id")
+            resource_id: opt_str(s, "resource_id")
+            collection: opt_str(s, "collection")
+            work_id: opt_str(s, "work_id")
+            author: opt_str(s, "author")
+            work_title: opt_str(s, "work_title")
+            language: opt_str(s, "language")
+            language_original: opt_str(s, "language_original")
+            date_start: req_int(s, "date_start") ?? 0
+            date_end: req_int(s, "date_end") ?? 0
+            century: req_int(s, "century") ?? 0
+            edition: opt_str(s, "edition")
+            translator: opt_str(s, "translator")
+            publication_year: req_int(s, "publication_year") ?? 0
+            translator_death_year: req_int(s, "translator_death_year") ?? 0
+            license: opt_str(s, "license")
+            license_key: opt_str(s, "license_key")
+            format: opt_str(s, "format")
+            files
+        })
+    }
+    out
+}

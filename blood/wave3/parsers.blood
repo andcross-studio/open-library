@@ -1,0 +1,799 @@
+/// Format-specific parsers, chunking, and Greek beta-code guard for Wave 3 pre-800s texts.
+/// As cc0/pipelines/pre800-wave3/build_wave3.py and wave3_helpers.py.
+namespace wave3.parsers
+
+pub const CHUNK_TARGET: u64 = 1400
+pub const CHUNK_MAX: u64 = 2400
+
+pub struct Bad { pub why: str }
+
+pub struct Chunk { pub sub_work: str, pub section_ref: str, pub text: str }
+
+/// Sorted Latin function/theological words used to split bilingual Boethius (PG #13316).
+pub const LATIN_WORDS: [str; 50] = [
+    "ad", "atque", "aut", "autem", "christus", "cum", "de", "dei", "deo", "deus"
+    "enim", "ergo", "esse", "est", "et", "ex", "filius", "haec", "hoc", "igitur"
+    "in", "ita", "nam", "natura", "nec", "neque", "nisi", "non", "omnium", "pater"
+    "per", "persona", "quae", "quam", "qui", "quidem", "quod", "quoque", "rationis", "sed"
+    "si", "spiritus", "substantia", "sunt", "tam", "tamen", "ut", "vel", "velut", "vero"
+]
+
+/// Sorted English words used to split bilingual Boethius (PG #13316).
+pub const ENGLISH_WORDS: [str; 43] = [
+    "all", "and", "are", "as", "be", "but", "by", "christ", "father", "for"
+    "from", "god", "have", "his", "if", "in", "is", "it", "nature", "not"
+    "of", "one", "or", "person", "philosophy", "so", "son", "spirit", "substance", "that"
+    "the", "their", "they", "this", "to", "was", "we", "were", "when", "which"
+    "will", "with", "would"
+]
+
+pub const CCEL_SKIP_TITLES: [str; 6] = [
+    "contents", "cover", "index of pages of the print edition", "index of scripture references", "indexes", "title page"
+]
+
+const BOETHIUS_LA: [(str, str); 11] = [
+    ("INCIPIT LIBER QVOMODO", "Tractate I: De Trinitate")
+    ("VTRVM PATER ET FILIVS", "Tractate II: Utrum Pater et Filius")
+    ("QVOMODO SVBSTANTIAE", "Tractate III: Quomodo Substantiae")
+    ("DE FIDE CATHOLICA", "Tractate IV: De Fide Catholica")
+    ("CONTRA EVTYCHEN", "Tractate V: Contra Eutychen et Nestorium")
+    ("PHILOSOPHIAE CONSOLATIONIS", "Consolatio Philosophiae")
+    ("INCIPIT LIBER I", "Consolatio Philosophiae, Liber I")
+    ("INCIPIT LIBER II", "Consolatio Philosophiae, Liber II")
+    ("INCIPIT LIBER III", "Consolatio Philosophiae, Liber III")
+    ("INCIPIT LIBER IV", "Consolatio Philosophiae, Liber IV")
+    ("INCIPIT LIBER V", "Consolatio Philosophiae, Liber V")
+]
+
+const BOETHIUS_EN: [(str, str); 10] = [
+    ("THE TRINITY IS ONE GOD", "Tractate I: The Trinity Is One God")
+    ("WHETHER FATHER, SON", "Tractate II: Whether Father, Son, and Holy Spirit")
+    ("HOW SUBSTANCES CAN BE GOOD", "Tractate III: How Substances Can Be Good")
+    ("ON THE CATHOLIC FAITH", "Tractate IV: On the Catholic Faith")
+    ("TREATISE AGAINST EUTYCHES", "Tractate V: Against Eutyches and Nestorius")
+    ("THE FIRST BOOK OF BOETHIUS", "Consolation of Philosophy, Book I")
+    ("THE SECOND BOOK OF BOETHIUS", "Consolation of Philosophy, Book II")
+    ("THE THIRD BOOK OF BOETHIUS", "Consolation of Philosophy, Book III")
+    ("THE FOURTH BOOK OF BOETHIUS", "Consolation of Philosophy, Book IV")
+    ("THE FIFTH BOOK OF BOETHIUS", "Consolation of Philosophy, Book V")
+]
+
+pub fn patterns() -> textkit.Patterns fails { regex.Refused } {
+    textkit.Patterns.from([
+        ("pg_start", r"(?i)\*\*\*\s*START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK[^\n]*\*\*\*")
+        ("pg_end", r"(?i)\*\*\*\s*END OF (?:THE|THIS) PROJECT GUTENBERG EBOOK[^\n]*\*\*\*")
+        ("para_split", r"\n[ \t\r\f\v\xA0]*\n")
+        ("pg_skip_meta", r"(?i)^(?:\[Illustration|Produced by\b)")
+        ("pg_heading", r"(?i)^(?:BOOK\s+[IVXLC0-9]+|CHAP(?:TER)?\.?\s+[IVXLC0-9]+|TREATISE\s+[IVXLC0-9]+|SERMON\s+[IVXLC0-9]+|PART\s+[IVXLC0-9]+|PROLOGUE|PREFACE|INTRODUCTION|FIRST|SECOND|THIRD|FOURTH|FIFTH)\b[^\n]{0,100}$")
+        ("pg_three_caps", r"[A-Z]{3}")
+        ("pg_index", r"(?i)^(?:GENERAL\s+)?INDEX(?:\s+OF\b.*)?$")
+        ("pg_resume", r"(?i)^(?:BOOK|CHAPTER|SERMON|TREATISE|APPENDIX)\b")
+        ("pg_fn", r"^\[\d+\]\s")
+        ("boeth_fn", r"^(?:\[\d+\]|\[[a-z]\])\s")
+        ("boeth_skip", r"(?i)^(?:Transcriber|Footnote|Note|p\.\s*\d+|EXPLICIT)")
+        ("tert_boiler", r"(?i)(?:this text was transcribed by|roger pearse|all material on this page is in the public domain|back to .*index|table of contents|previous\s*\|\s*next|early church fathers\s*-\s*additional texts|greek text is rendered using|unicode font|copyright\s*©|page\s+\d+\s*$)")
+        ("tert_page", r"\|\d+\s*")
+        ("latlib_boiler", r"(?i)^(?:the latin library|christian latin|the classics page|bede|isidore|benedict|medieval latin)\b")
+        ("latlib_cap", r"^(?:CAPUT|CAP\.|INCIPIT|PROLOGUS|LIBER|[IVXLC]+\.\s+[A-Z])")
+        ("ccel_boiler", r"(?i)christian classics ethereal library|ccel\.org")
+        ("ws_boiler", r"(?i)public domain|wikisource|creative commons|fifty spiritual homilies")
+        ("ode_hdr", r"(?m)^\s*ODE\s+(i{1,2}|1\s*[68]|[0-9]+)\b(.*)$")
+        ("ode_run", r"(?i)^(?:\d+\s+)?AN\s+EARLY\s+CHRISTIAN\s+PSALTER(?:\s+\d+)?$")
+        ("ode_num", r"^ODE\s+\d+\s*$")
+        ("ode_print", r"(?i)^Printed\s+by\s+BALLANTYNE")
+        ("dehyph", r"([A-Za-z])-\s*\n\s*([a-z])")
+        ("punct_space", r"\s+([:;?!,.])")
+        ("greek_strong", r"#3υ|\b(?:ξονφιδο|μισι|αυτεμ|ενιμ|εσσε|ϝος|ϝιργινες|ϝερο|ϝοβις|ϝεστρα|ϝεστρις|ϝιτα|δομινυς|δομινυμ|δομινο|δομινε|ιγιτυρ|παενιτεντια[εμ]?|μανδατα|μανδατις|ξονϝερσατ\w*|ξομμενδ\w*|θυονιαμ|θυιξυμ\w*|ατθυε|ηυιυσμοδι|ηαεξ|ηοξ|ηυιυς|νιηιλ|παστορ|παστορι|παστορεμ|ομνιβυς|ομνια|ομνες|πραεξιπ\w*|σξριπτ\w*|σπιριτυμ|τυρρις|φυλλονι|ρεμεδιατε|ξοντριστατυς|πρεσβψτερ|ινξολυμες|εχερξιτατος|σαξρις|λιτερις|λατετ|ηαβιτεντ|τεξυμ)\b")
+        ("greek_weak", r"\b(?:ετ|ιν|αδ|νον|υτ|σεδ|ξυμ|εστ|συντ|εραντ|κυι|κυοδ|κυια|ϝελ|αυτ)\b")
+    ])?
+}
+
+/// Detect Latin-as-Greek beta-code corruption tokens (empty when clean).
+pub fn detect_latin_in_greek(p: textkit.Patterns, text: str) -> Vec<str> {
+    if text.is_empty() { return [] }
+    let hits: Vec<str> = []
+    let seen: Set<str> = Set.new()
+    let at: u64 = 0
+    while p.find("greek_strong", text, at) is .Some(g) {
+        let .Some(m) = g[0] else { break }
+        let tok = text[m.lo..m.hi].clone()
+        if seen.insert(tok.clone()) { hits.push(tok) }
+        at = if m.hi > at { m.hi } else { at + 1 }
+    }
+    let weak: Vec<str> = []
+    let weak_set: Set<str> = Set.new()
+    at = 0
+    while p.find("greek_weak", text, at) is .Some(g) {
+        let .Some(m) = g[0] else { break }
+        let tok = text[m.lo..m.hi].clone()
+        weak_set.insert(tok.clone())
+        weak.push(tok)
+        at = if m.hi > at { m.hi } else { at + 1 }
+    }
+    if weak_set.len() >= 4 && weak.len() >= 6 {
+        for tok in weak { if seen.insert(tok.clone()) { hits.push(tok.clone()) } }
+    }
+    hits
+}
+
+pub fn ascii_lower(s: str) -> str {
+    let out: Vec<u8> = []
+    for i in 0..s.len() { out.push(std.text.ascii_lower(s.byte(i))) }
+    std.text.from_utf8_lossy(out)
+}
+
+pub fn ascii_upper(s: str) -> str {
+    let out: Vec<u8> = []
+    for i in 0..s.len() {
+        let b = s.byte(i)
+        out.push(if b >= 'a' && b <= 'z' { b - 32 } else { b })
+    }
+    std.text.from_utf8_lossy(out)
+}
+
+/// Unicode-aware lowercase for ASCII + Latin-1 Supplement (matching Python str.lower() on our texts).
+pub fn lower_text(s: str) -> str {
+    let cs = nfc.scalars(s)
+    let out: Vec<u32> = []
+    for c in cs {
+        if c >= 0x41 && c <= 0x5A { out.push(c + 32) }
+        else if (c >= 0xC0 && c <= 0xD6) || (c >= 0xD8 && c <= 0xDE) { out.push(c + 32) }
+        else if c == 0x152 { out.push(0x153) }
+        else { out.push(c) }
+    }
+    nfc.text(out)
+}
+
+/// Matches Python str.isupper() for ASCII + Latin-1 Supplement.
+fn is_upper(s: str) -> bool {
+    let has_cased = false
+    for c in nfc.scalars(s) {
+        if (c >= 0x61 && c <= 0x7A) || (c >= 0xE0 && c <= 0xF6) || (c >= 0xF8 && c <= 0xFE) || c == 0xDF || c == 0x153 { return false }
+        if (c >= 0x41 && c <= 0x5A) || (c >= 0xC0 && c <= 0xD6) || (c >= 0xD8 && c <= 0xDE) || c == 0x152 { has_cased = true }
+    }
+    has_cased
+}
+
+/// Slice a string by Unicode scalar indices [start..end).
+fn slice_chars(s: str, start: u64, end: u64) -> str {
+    let cs = nfc.scalars(s)
+    let lo = std.num.min(start, cs.len())
+    let hi = std.num.min(end, cs.len())
+    nfc.text(cs.slice(lo, hi))
+}
+
+/// Split already-squashed paragraph on sentence boundaries `(?<=[.!?;:])\s+`.
+fn split_sentences(para: str) -> Vec<str> {
+    let out: Vec<str> = []
+    let start: u64 = 0
+    let i: u64 = 0
+    let n = para.len()
+    while i + 1 < n {
+        let b = para.byte(i)
+        if (b == '.' || b == '!' || b == '?' || b == ';' || b == ':') && para.byte(i + 1) == ' ' {
+            out.push(para[start..i + 1].clone())
+            start = i + 2
+            i = start
+            continue
+        }
+        i += 1
+    }
+    out.push(para[start..n].clone())
+    out
+}
+
+/// Group (section_label, paragraph_text) into chunks without crossing sections.
+pub fn chunk_paragraphs(blocks: Vec<(str, str)>, target: u64, max_len: u64) -> Vec<(str, str)> {
+    let out: Vec<(str, str)> = []
+    let cur_sec = ""
+    let buf: Vec<str> = []
+    let buf_len: u64 = 0
+
+    for (sec, raw_para) in blocks {
+        let para = textkit.squash(raw_para)
+        if para.is_empty() { continue }
+        let plen = textkit.length(para)
+        if plen > max_len {
+            if !buf.is_empty() {
+                let joined = textkit.strip(std.text.join(buf, "\n\n"), "")
+                if !joined.is_empty() { out.push((cur_sec.clone(), joined)) }
+                buf.clear()
+                buf_len = 0
+            }
+            cur_sec = sec.clone()
+            let part: Vec<str> = []
+            let part_len: u64 = 0
+            for sent in split_sentences(para) {
+                let slen = textkit.length(sent)
+                if part_len + slen + 1 > max_len && !part.is_empty() {
+                    out.push((sec.clone(), textkit.strip(std.text.join(part, " "), "")))
+                    part.clear()
+                    part_len = 0
+                }
+                if slen > max_len {
+                    let cs = nfc.scalars(sent)
+                    let pos: u64 = 0
+                    while pos < cs.len() {
+                        let hi = std.num.min(pos + max_len, cs.len())
+                        out.push((sec.clone(), textkit.strip(nfc.text(cs.slice(pos, hi)), "")))
+                        pos += max_len
+                    }
+                } else {
+                    part.push(sent.clone())
+                    part_len += slen + 1
+                }
+            }
+            if !part.is_empty() { out.push((sec.clone(), textkit.strip(std.text.join(part, " "), ""))) }
+            continue
+        }
+
+        if sec != cur_sec && !buf.is_empty() {
+            let joined = textkit.strip(std.text.join(buf, "\n\n"), "")
+            if !joined.is_empty() { out.push((cur_sec.clone(), joined)) }
+            buf.clear()
+            buf_len = 0
+        }
+        cur_sec = sec.clone()
+        if !buf.is_empty() && (buf_len + plen + 2 > target) && (buf_len >= 400 || buf_len + plen + 2 > max_len) {
+            let joined = textkit.strip(std.text.join(buf, "\n\n"), "")
+            if !joined.is_empty() { out.push((cur_sec.clone(), joined)) }
+            buf.clear()
+            buf_len = 0
+        }
+        buf.push(para)
+        buf_len += plen + 2
+    }
+    if !buf.is_empty() {
+        let joined = textkit.strip(std.text.join(buf, "\n\n"), "")
+        if !joined.is_empty() { out.push((cur_sec.clone(), joined)) }
+    }
+    out
+}
+
+fn number_chunks(chunked: Vec<(str, str)>) -> Vec<Chunk> {
+    let counts: Map<str, u64> = Map.new()
+    let out: Vec<Chunk> = []
+    for (sec, txt) in chunked {
+        let n = (counts.lookup(sec) ?? 0) + 1
+        counts.insert(sec.clone(), n)
+        out.push(Chunk { sub_work: sec.clone(), section_ref: "$sec §$n", text: txt.clone() })
+    }
+    out
+}
+
+fn strip_gutenberg(p: textkit.Patterns, text: str) -> str {
+    let s = text.clone()
+    if p.find("pg_start", s, 0) is .Some(g) {
+        if g[0] is .Some(m) { s = s[m.hi..].clone() }
+    }
+    if p.find("pg_end", s, 0) is .Some(g) {
+        if g[0] is .Some(m) { s = s[..m.lo].clone() }
+    }
+    textkit.strip(s, "")
+}
+
+/// Split on blank lines (`\n\s*\n`) matching Python's `re.split(r"\n\s*\n", body)`.
+fn split_blank_lines(body: str) -> Vec<str> {
+    let out: Vec<str> = []
+    let start: u64 = 0
+    let i: u64 = 0
+    let n = body.len()
+    while i < n {
+        if body.byte(i) == '\n' {
+            let j = i + 1
+            let last_nl: Option<u64> = .None
+            while j < n {
+                let d = std.text.decode_char(body, j)
+                if d.c == 10 { last_nl = .Some(j); j += d.len; continue }
+                if textkit.space(d.c) { j += d.len; continue }
+                break
+            }
+            if last_nl is .Some(nl) {
+                out.push(body[start..i].clone())
+                start = nl + 1
+                i = start
+                continue
+            }
+        }
+        i += 1
+    }
+    out.push(body[start..n].clone())
+    out
+}
+
+pub fn parse_gutenberg(p: textkit.Patterns, text: str, default_sub: str) -> Vec<Chunk> {
+    let body = strip_gutenberg(p, text).replace("\r\n", "\n")
+    let cur_sub = if !default_sub.is_empty() { default_sub.clone() } else { "Main Text" }
+    let blocks: Vec<(str, str)> = []
+    let skip_backmatter = false
+    for rp in split_blank_lines(body) {
+        let para = textkit.squash(rp)
+        let plen = textkit.length(para)
+        if para.is_empty() || plen < 3 { continue }
+        if p.has("pg_skip_meta", para) { continue }
+        if plen <= 110 && (p.has("pg_heading", para) || (is_upper(para) && plen >= 5 && p.has("pg_three_caps", para))) {
+            let heading = textkit.strip(para, " ._-")
+            if p.has("pg_index", heading) { skip_backmatter = true; continue }
+            if skip_backmatter && !p.has("pg_resume", heading) { continue }
+            skip_backmatter = false
+            cur_sub = heading
+            continue
+        }
+        if skip_backmatter { continue }
+        if p.has("pg_fn", para) && plen < 160 { continue }
+        blocks.push((cur_sub.clone(), para))
+    }
+    number_chunks(chunk_paragraphs(blocks, CHUNK_TARGET, CHUNK_MAX))
+}
+
+fn classify_lang_la_en(text: str) -> str {
+    let lower = ascii_lower(text)
+    let en_score: u64 = 0
+    let la_score: u64 = 0
+    let any_word = false
+    let i: u64 = 0
+    let n = lower.len()
+    while i < n {
+        let b = lower.byte(i)
+        if b >= 'a' && b <= 'z' {
+            let start = i
+            while i < n && lower.byte(i) >= 'a' && lower.byte(i) <= 'z' { i += 1 }
+            let w = lower[start..i].clone()
+            any_word = true
+            for ew in ENGLISH_WORDS { if ew == w { en_score += 1; break } }
+            for lw in LATIN_WORDS { if lw == w { la_score += 1; break } }
+        } else {
+            i += 1
+        }
+    }
+    if !any_word { return "other" }
+    if en_score > la_score { "en" } else if la_score > en_score { "la" } else { "other" }
+}
+
+pub fn parse_gutenberg_boethius(p: textkit.Patterns, text: str, want_lang: str) -> Vec<Chunk> {
+    let body = strip_gutenberg(p, text).replace("\r\n", "\n")
+    let idx = try { body.find("INCIPIT LIBER QVOMODO")? } catch { std.NotFound {} => 0 }
+    if idx > 0 { body = body[idx..].clone() }
+    let end_idx = try { body.find("\nINDEX")? } catch { std.NotFound {} => 0 }
+    if end_idx > 0 { body = body[..end_idx].clone() }
+
+    let cur_sub = if want_lang == "la" { "De Trinitate" } else { "The Trinity Is One God" }
+    let blocks: Vec<(str, str)> = []
+
+    for rp in split_blank_lines(body) {
+        let first_line = ""
+        let has_line = false
+        for ln in rp.split("\n") {
+            if !textkit.strip(ln, "").is_empty() { first_line = ln; has_line = true; break }
+        }
+        if !has_line { continue }
+        let para = textkit.squash(rp)
+        let plen = textkit.length(para)
+        if para.is_empty() || plen < 8 { continue }
+        if p.has("boeth_fn", para) || p.has("boeth_skip", para) { continue }
+
+        let up = ascii_upper(para)
+        let matched = false
+        if plen < 220 {
+            if want_lang == "la" {
+                for (needle, label) in BOETHIUS_LA {
+                    if up.contains(needle) { cur_sub = label.clone(); matched = true; break }
+                }
+            } else {
+                for (needle, label) in BOETHIUS_EN {
+                    if up.contains(needle) { cur_sub = label.clone(); matched = true; break }
+                }
+            }
+        }
+        if matched { continue }
+
+        let first_indent: u64 = 0
+        while first_indent < first_line.len() && first_line.byte(first_indent) == ' ' { first_indent += 1 }
+        let lang = classify_lang_la_en(para)
+        if lang == "other" { lang = if first_indent >= 2 { "en" } else { "la" } }
+        if lang != want_lang { continue }
+        blocks.push((cur_sub.clone(), para))
+    }
+    number_chunks(chunk_paragraphs(blocks, CHUNK_TARGET, CHUNK_MAX))
+}
+
+pub fn parse_tertullian_html(p: textkit.Patterns, html_text: str, section_hint: str) -> Vec<Chunk> {
+    let raw = wave3.html.extract_blocks(html_text, [])
+    let filtered: Vec<(str, str)> = []
+    let hint_low = lower_text(section_hint)
+    for (h, raw_para) in raw {
+        if textkit.length(raw_para) < 25 { continue }
+        if p.has("tert_boiler", raw_para) { continue }
+        let para = textkit.strip(p.replace("tert_page", raw_para, ""), "")
+        if para.is_empty() || textkit.length(para) < 20 { continue }
+        let sec = section_hint.clone()
+        if !h.is_empty() && !hint_low.contains(lower_text(h)) && textkit.length(h) < 100 && !p.has("tert_boiler", h) {
+            sec = if !section_hint.is_empty() { "$section_hint — $h" } else { h.clone() }
+        }
+        filtered.push((sec, para))
+    }
+    number_chunks(chunk_paragraphs(filtered, CHUNK_TARGET, CHUNK_MAX))
+}
+
+pub fn parse_latin_library(p: textkit.Patterns, html_text: str, section_hint: str) -> Vec<Chunk> {
+    let raw = wave3.html.extract_blocks(html_text, ["pagehead", "border", "smallborder", "internal_navigation", "footer"])
+    let filtered: Vec<(str, str)> = []
+    let cur_sec = if !section_hint.is_empty() { section_hint.clone() } else { "Main Text" }
+    for (h, para) in raw {
+        let plen = textkit.length(para)
+        if plen < 15 { continue }
+        if p.has("latlib_boiler", para) { continue }
+        if plen <= 90 && p.has("latlib_cap", para) {
+            cur_sec = if !section_hint.is_empty() { "$section_hint: $para" } else { para.clone() }
+            continue
+        }
+        let sec = cur_sec.clone()
+        if !h.is_empty() && textkit.length(h) < 80 {
+            sec = if !section_hint.is_empty() { "$section_hint: $h" } else { h.clone() }
+        }
+        filtered.push((sec, para.clone()))
+    }
+    number_chunks(chunk_paragraphs(filtered, CHUNK_TARGET, CHUNK_MAX))
+}
+
+pub fn parse_ccel_html(p: textkit.Patterns, html_text: str, section_hint: str) -> Vec<Chunk> {
+    let raw = wave3.html.extract_blocks(html_text, ["nav", "footer", "header", "toc"])
+    let filtered: Vec<(str, str)> = []
+    for (h, para) in raw {
+        if textkit.length(para) < 30 { continue }
+        if p.has("ccel_boiler", para) { continue }
+        let sec = if !h.is_empty() && textkit.length(h) < 100 { h.clone() } else if !section_hint.is_empty() { section_hint.clone() } else { "Main Text" }
+        filtered.push((sec, para.clone()))
+    }
+    number_chunks(chunk_paragraphs(filtered, CHUNK_TARGET, CHUNK_MAX))
+}
+
+pub fn parse_wikisource_json(p: textkit.Patterns, json_text: str, section_hint: str) -> Vec<Chunk> fails { std.json.Bad, Bad } {
+    let data = std.json.Value.parse(json_text)?
+    let .Some(parse_v) = data.get_view("parse") else { fail Bad { why: "wikisource json missing parse" } }
+    let .Some(text_v) = parse_v.get_view("text") else { fail Bad { why: "wikisource json missing parse.text" } }
+    let .Some(star_v) = text_v.get_view("*") else { fail Bad { why: "wikisource json missing parse.text.*" } }
+    let html_text = star_v.as_str() ?? ""
+    let raw = wave3.html.extract_blocks(html_text, [
+        "wst-header", "ws-noexport", "mw-editsection", "reference", "references"
+        "licenseContainer", "footertemplate", "prp-page-number", "pagenum"
+    ])
+    let filtered: Vec<(str, str)> = []
+    for (_, para) in raw {
+        let plen = textkit.length(para)
+        if plen < 25 { continue }
+        if p.has("ws_boiler", para) && plen < 180 { continue }
+        filtered.push((section_hint.clone(), para.clone()))
+    }
+    number_chunks(chunk_paragraphs(filtered, CHUNK_TARGET, CHUNK_MAX))
+}
+
+// --- XML DOM for CCEL ThML and First1K TEI ---
+
+struct XmlNode { local: str, text: str, tail: str, end: u64, attrs: Vec<(str, str)> }
+
+fn xml_unescape(raw: str) -> str {
+    if !raw.contains("&") { return raw.clone() }
+    let out = ""
+    let i: u64 = 0
+    let n = raw.len()
+    while i < n {
+        if raw.byte(i) != '&' {
+            let from = i
+            while i < n && raw.byte(i) != '&' { i += 1 }
+            out.push(raw[from..i])
+            continue
+        }
+        let end = i + 1
+        while end < n && raw.byte(end) != ';' && end < i + 32 { end += 1 }
+        if end < n && raw.byte(end) == ';' {
+            let name = raw[i + 1..end].clone()
+            if name == "amp" { out.push("&"); i = end + 1; continue }
+            if name == "lt" { out.push("<"); i = end + 1; continue }
+            if name == "gt" { out.push(">"); i = end + 1; continue }
+            if name == "quot" { out.push("\""); i = end + 1; continue }
+            if name == "apos" { out.push("'"); i = end + 1; continue }
+            if name.starts_with("#") {
+                let hex = name.starts_with("#x") || name.starts_with("#X")
+                let k: u64 = if hex { 2 } else { 1 }
+                let val: u64 = 0
+                let ok = k < name.len()
+                while k < name.len() {
+                    let b = name.byte(k)
+                    let d: u64 = if b >= '0' && b <= '9' { (b - '0').to_u64() }
+                        else if hex && b >= 'a' && b <= 'f' { (b - 'a').to_u64() + 10 }
+                        else if hex && b >= 'A' && b <= 'F' { (b - 'A').to_u64() + 10 }
+                        else { ok = false; break }
+                    val = val * (if hex { 16 } else { 10 }) + d
+                    k += 1
+                }
+                if ok && val <= 0x10FFFF {
+                    out.push(nfc.text([val.to_u32()]))
+                    i = end + 1
+                    continue
+                }
+            }
+        }
+        out.push("&")
+        i += 1
+    }
+    out
+}
+
+fn parse_xml_nodes(doc: str) -> Vec<XmlNode> fails { xml.Error } {
+    let s = xml.Scanner.new()
+    s.push(std.bytes.of_str(doc))
+    s.finish()
+    let nodes: Vec<XmlNode> = []
+    let open: Vec<u64> = []
+    let last: Option<u64> = .None
+    loop {
+        let t = match s.next()? { .Token { token } => token, _ => { break } }
+        let b = s.buffer()
+        match t.kind {
+            .StartTag | .EmptyTag => {
+                let attrs: Vec<(str, str)> = []
+                let it = t.attrs(b)
+                while it.next(b) is .Some(a) {
+                    attrs.push((std.text.from_utf8_lossy(a.local(b)), xml_unescape(std.text.from_utf8_lossy(a.raw_value(b)))))
+                }
+                nodes.push(XmlNode { local: std.text.from_utf8_lossy(t.local(b)), text: "", tail: "", end: 0, attrs })
+                open.push(nodes.len() - 1)
+                last = .None
+                if t.kind is .StartTag { continue }
+            }
+            .Text | .Cdata => {
+                if open.is_empty() { continue }
+                let raw = std.text.from_utf8_lossy(t.content(b))
+                let words = if t.kind is .Cdata { raw } else { xml_unescape(raw) }
+                match last {
+                    .Some(idx) => { nodes[idx].tail.push(words) }
+                    .None => { nodes[open[open.len() - 1]].text.push(words) }
+                }
+                continue
+            }
+            .EndTag => { if open.is_empty() { continue } }
+            _ => { continue }
+        }
+        let idx = open.pop() ?? 0
+        nodes[idx].end = nodes.len()
+        last = .Some(idx)
+    }
+    nodes
+}
+
+fn xml_attr(n: XmlNode, key: str) -> str {
+    for (k, v) in n.attrs { if k == key { return v.clone() } }
+    ""
+}
+
+fn xml_extract_skip(nodes: Vec<XmlNode>, i: u64, skip: Vec<str>, mut out: str) {
+    out.push(nodes[i].text)
+    let k = i + 1
+    while k < nodes[i].end {
+        let lt = ascii_lower(nodes[k].local)
+        if !skip.contains(lt) { xml_extract_skip(nodes, k, skip, mut out) }
+        out.push(nodes[k].tail)
+        k = nodes[k].end
+    }
+}
+
+fn xml_extract_exact_skip(nodes: Vec<XmlNode>, i: u64, skip: Vec<str>, mut out: str) {
+    out.push(nodes[i].text)
+    let k = i + 1
+    while k < nodes[i].end {
+        if !skip.contains(nodes[k].local) { xml_extract_exact_skip(nodes, k, skip, mut out) }
+        out.push(nodes[k].tail)
+        k = nodes[k].end
+    }
+}
+
+fn clean_thml_xml(xml_text: str) -> str {
+    // Strip <!DOCTYPE ...> and <?xml-stylesheet ...?>
+    let s = xml_text.clone()
+    loop {
+        let pos = try { s.find("<!DOCTYPE")? } catch { std.NotFound {} => { break } }
+        let end = try { s.find_from(">", pos)? + 1 } catch { std.NotFound {} => { break } }
+        s = "${s[..pos]}${s[end..]}"
+    }
+    loop {
+        let pos = try { s.find("<?xml-stylesheet")? } catch { std.NotFound {} => { break } }
+        let end = try { s.find_from("?>", pos)? + 2 } catch { std.NotFound {} => { break } }
+        s = "${s[..pos]}${s[end..]}"
+    }
+    // Resolve non-XML named entities &([A-Za-z][A-Za-z0-9]+);
+    let out = ""
+    let i: u64 = 0
+    let n = s.len()
+    while i < n {
+        if s.byte(i) != '&' {
+            let from = i
+            while i < n && s.byte(i) != '&' { i += 1 }
+            out.push(s[from..i])
+            continue
+        }
+        let j = i + 1
+        if j < n && ((s.byte(j) >= 'a' && s.byte(j) <= 'z') || (s.byte(j) >= 'A' && s.byte(j) <= 'Z')) {
+            let k = j + 1
+            while k < n {
+                let b = s.byte(k)
+                if (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || (b >= '0' && b <= '9') { k += 1 } else { break }
+            }
+            if k > j + 1 && k < n && s.byte(k) == ';' {
+                let name = s[j..k].clone()
+                if name == "amp" || name == "lt" || name == "gt" || name == "quot" || name == "apos" {
+                    out.push(s[i..k + 1])
+                } else {
+                    match wave3.html.named_entity(name) {
+                        .Some(val) => { out.push(val) }
+                        .None => { out.push(" ") }
+                    }
+                }
+                i = k + 1
+                continue
+            }
+        }
+        out.push("&")
+        i += 1
+    }
+    out
+}
+
+fn walk_thml(nodes: Vec<XmlNode>, i: u64, titles: Vec<str>, default_sub: str, mut blocks: Vec<(str, str)>) {
+    let tag = ascii_lower(nodes[i].local)
+    if tag == "div1" || tag == "div2" || tag == "div3" || tag == "div4" {
+        let t = textkit.strip(xml_attr(nodes[i], "title"), "")
+        let tl = lower_text(t)
+        for skip in CCEL_SKIP_TITLES { if tl == skip { return } }
+        let next = titles.clone()
+        if !t.is_empty() { next.push(t) }
+        let k = i + 1
+        while k < nodes[i].end { walk_thml(nodes, k, next, default_sub, mut blocks); k = nodes[k].end }
+        return
+    }
+    if tag == "p" || tag == "blockquote" || tag == "l" {
+        let raw = ""
+        xml_extract_skip(nodes, i, ["note", "pb", "index"], mut raw)
+        let txt = textkit.squash(raw)
+        if textkit.length(txt) >= 20 {
+            let sec = if !titles.is_empty() {
+                let start = if titles.len() > 2 { titles.len() - 2 } else { 0 }
+                std.text.join(titles.slice(start, titles.len()), " — ")
+            } else if !default_sub.is_empty() { default_sub.clone() } else { "Main Text" }
+            blocks.push((sec, txt))
+        }
+        return
+    }
+    if tag == "note" || tag == "table" || tag == "style" { return }
+    let k = i + 1
+    while k < nodes[i].end { walk_thml(nodes, k, titles, default_sub, mut blocks); k = nodes[k].end }
+}
+
+pub fn parse_ccel_thml(xml_text: str, default_sub: str) -> Vec<Chunk> fails { xml.Error } {
+    let cleaned = clean_thml_xml(xml_text)
+    let nodes = parse_xml_nodes(cleaned)?
+    if nodes.is_empty() { return [] }
+    let start: u64 = 0
+    for i in 0..nodes.len() { if nodes[i].local == "ThML.body" { start = i; break } }
+    let blocks: Vec<(str, str)> = []
+    walk_thml(nodes, start, [], default_sub, mut blocks)
+    number_chunks(chunk_paragraphs(blocks, CHUNK_TARGET, CHUNK_MAX))
+}
+
+fn walk_tei(nodes: Vec<XmlNode>, i: u64, path: Vec<str>, default_sub: str, mut blocks: Vec<(str, str)>) {
+    if nodes[i].local == "div" && xml_attr(nodes[i], "type") == "textpart" {
+        let n_val = textkit.strip(xml_attr(nodes[i], "n"), "")
+        let next_path = path.clone()
+        if !n_val.is_empty() { next_path.push(n_val) }
+        let child_divs: Vec<u64> = []
+        let k = i + 1
+        while k < nodes[i].end {
+            if nodes[k].local == "div" && xml_attr(nodes[k], "type") == "textpart" { child_divs.push(k) }
+            k = nodes[k].end
+        }
+        if !child_divs.is_empty() {
+            for c in child_divs { walk_tei(nodes, c, next_path, default_sub, mut blocks) }
+        } else {
+            let raw = ""
+            xml_extract_exact_skip(nodes, i, ["note", "pb", "fw", "bibl", "head"], mut raw)
+            let txt = textkit.squash(raw)
+            if !txt.is_empty() {
+                let ref_str = if !next_path.is_empty() { std.text.join(next_path, ".") } else if !default_sub.is_empty() { default_sub.clone() } else { "1" }
+                blocks.push((ref_str, txt))
+            }
+        }
+        return
+    }
+    let k = i + 1
+    while k < nodes[i].end { walk_tei(nodes, k, path, default_sub, mut blocks); k = nodes[k].end }
+}
+
+pub fn parse_first1k_tei(xml_text: str, default_sub: str) -> Vec<Chunk> fails { xml.Error } {
+    let nodes = parse_xml_nodes(xml_text)?
+    let blocks: Vec<(str, str)> = []
+    for i in 0..nodes.len() {
+        if nodes[i].local == "body" { walk_tei(nodes, i, [], default_sub, mut blocks); break }
+    }
+    let chap_names: Vec<str> = []
+    let chap_refs: Vec<str> = []
+    let chap_txts: Vec<Vec<str>> = []
+    let chap_lens: Vec<u64> = []
+    for (ref_str, txt) in blocks {
+        let chap = match try { ref_str.find(".")? } catch { std.NotFound {} => ref_str.len() } {
+            dot => ref_str[..dot].clone()
+        }
+        let tlen = textkit.length(txt)
+        let last = chap_names.len()
+        if last > 0 && chap_names[last - 1] == chap && chap_lens[last - 1] + tlen < CHUNK_TARGET {
+            let prev_ref = chap_refs[last - 1].clone()
+            let first_ref = match try { prev_ref.find("–")? } catch { std.NotFound {} => prev_ref.len() } {
+                dash => prev_ref[..dash].clone()
+            }
+            chap_refs[last - 1] = "$first_ref–$ref_str"
+            chap_txts[last - 1].push(txt.clone())
+            chap_lens[last - 1] += tlen
+        } else {
+            chap_names.push(chap)
+            chap_refs.push(ref_str.clone())
+            chap_txts.push([txt.clone()])
+            chap_lens.push(tlen)
+        }
+    }
+    let out: Vec<Chunk> = []
+    for i in 0..chap_names.len() {
+        let joined = textkit.strip(std.text.join(chap_txts[i], " "), "")
+        if !joined.is_empty() { out.push(Chunk { sub_work: "Chapter ${chap_names[i]}", section_ref: chap_refs[i].clone(), text: joined }) }
+    }
+    out
+}
+
+pub fn parse_ia_early_psalter(p: textkit.Patterns, raw_text: str) -> Vec<Chunk> {
+    let text = raw_text.replace("\r\n", "\n")
+    // Find byte offset of Unicode scalar index 6000
+    let byte_6000: u64 = 0
+    let chars_seen: u64 = 0
+    while byte_6000 < text.len() && chars_seen < 6000 {
+        byte_6000 += std.text.scalar_len(text.byte(byte_6000))
+        chars_seen += 1
+    }
+    let starts: Vec<(u64, u64, bool)> = []   // (byte_pos, ode_num, is_text)
+    let at: u64 = 0
+    while p.find("ode_hdr", text, at) is .Some(g) {
+        let .Some(m) = g[0] else { break }
+        at = if m.hi > at { m.hi } else { at + 1 }
+        if m.lo < byte_6000 { continue }
+        let g1 = match g[1] { .Some(sp) => text[sp.lo..sp.hi].clone(), .None => "" }
+        let g2 = match g[2] { .Some(sp) => text[sp.lo..sp.hi].clone(), .None => "" }
+        let raw_num = textkit.squash(g1).replace(" ", "")
+        let num: u64 = if raw_num == "i" { 1 } else if raw_num == "ii" { 11 } else { try { std.num.parse_u64(raw_num)? } catch { std.Malformed {} => 0, std.Overflow {} => 0 } }
+        let rest = textkit.strip(g2, "")
+        let is_beg_lost = lower_text(rest).contains("(beginning")
+        let is_commentary = rest.starts_with(".") && textkit.length(rest) > 20 && !is_beg_lost
+        starts.push((m.lo, num, !is_commentary))
+    }
+
+    let out: Vec<Chunk> = []
+    let seen: Set<u64> = Set.new()
+    for idx in 0..starts.len() {
+        let (pos, num, is_text) = starts[idx]
+        if !is_text || !seen.insert(num) { continue }
+        let end_pos = if idx + 1 < starts.len() { starts[idx + 1].0 } else { text.len() }
+        let nl = try { text.find_from("\n", pos)? } catch { std.NotFound {} => text.len() }
+        let block = if nl < end_pos { text[nl + 1..end_pos].clone() } else { "" }
+        let cleaned: Vec<str> = []
+        for ln in block.split("\n") {
+            let s = textkit.strip(ln, "")
+            if s.is_empty() { continue }
+            if p.has("ode_run", s) || p.has("ode_num", s) { continue }
+            if p.has("ode_print", s) { break }
+            cleaned.push(s)
+        }
+        let joined = p.replace("dehyph", std.text.join(cleaned, "\n"), "")
+        joined = textkit.squash(joined)
+        joined = p.replace("punct_space", joined, "")
+        if textkit.length(joined) >= 40 {
+            out.push(Chunk { sub_work: "Ode $num", section_ref: "Ode $num", text: joined })
+        }
+    }
+    out
+}

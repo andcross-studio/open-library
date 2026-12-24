@@ -1,0 +1,554 @@
+/// Emission of Wave 3 points JSONL(.gz), optional andcross-book/1 JSONL(.gz), and JSON build report.
+/// As cc0/pipelines/pre800-wave3/build_wave3.py and wave3_helpers.py.
+namespace wave3.emit
+
+pub const MAX_PAYLOAD_BYTES: u64 = 1_500_000
+pub const MAX_REF_LEN: u64 = 160
+pub const MAX_LABEL_LEN: u64 = 200
+
+/// UUID v5 namespace: 7f3b5f4e-6f16-5a9d-9e30-2c4516f29e01.
+const NS_BYTES: [u8; 16] = [
+    0x7F, 0x3B, 0x5F, 0x4E, 0x6F, 0x16, 0x5A, 0x9D
+    0x9E, 0x30, 0x2C, 0x45, 0x16, 0xF2, 0x9E, 0x01
+]
+
+pub struct Bad { pub why: str }
+
+pub struct Passage {
+    pub id: str
+    pub resource: str
+    pub author: str
+    pub author_short: str
+    pub work_id: str
+    pub work_title: str
+    pub sub_work: str
+    pub section_ref: str
+    pub seq: u64
+    pub chunk_index: u64
+    pub date_start: i64
+    pub date_end: i64
+    pub century: i64
+    pub age_id: str
+    pub language: str
+    pub language_original: str
+    pub edition: str
+    pub license_key: str
+    pub source_url: str
+    pub text: str
+    pub ref_str: str
+    pub label: str
+}
+
+pub struct WorkReport {
+    pub id: str
+    pub resource_id: str
+    pub collection: str
+    pub work_id: str
+    pub author: str
+    pub work_title: str
+    pub language: str
+    pub license: str
+    pub license_key: str
+    pub publication_year: i64
+    pub translator_death_year: i64
+    pub age_id: str
+    pub chunks: u64
+    pub chars: u64
+}
+
+pub struct CollectionSummary {
+    pub path: str
+    pub records_with_meta: u64
+    pub passages: u64
+    pub resources: Vec<(str, u64)>
+}
+
+const HEX: [u8; 16] = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f']
+
+fn hex_byte(b: u8, mut out: str) {
+    let hi = HEX[(b >> 4).to_u64()]
+    let lo = HEX[(b & 0x0F).to_u64()]
+    out.push(std.text.from_utf8_lossy([hi, lo]))
+}
+
+/// Deterministic RFC 4122 UUID v5 under WAVE3_UUID_NS.
+pub fn uuid5(name: str) -> str {
+    let h = std.crypto.Sha1.new()
+    h.update(NS_BYTES)
+    h.update(std.bytes.of_str(name))
+    let d = h.finish()
+    let b: [u8; 16] = [
+        d[0], d[1], d[2], d[3], d[4], d[5]
+        (d[6] & 0x0F) | 0x50, d[7]
+        (d[8] & 0x3F) | 0x80, d[9]
+        d[10], d[11], d[12], d[13], d[14], d[15]
+    ]
+    let out = ""
+    for i in 0..16u64 {
+        if i == 4 || i == 6 || i == 8 || i == 10 { out.push("-") }
+        hex_byte(b[i], mut out)
+    }
+    out
+}
+
+pub fn sha256_hex(bytes: [u8]) -> str { std.enc.hex_32(std.crypto.sha256(bytes)) }
+
+fn norm_key(s: str) -> str {
+    let t = wave3.parsers.lower_text(textkit.strip(s, ""))
+    t = t.replace("\u{00E6}", "ae").replace("\u{0153}", "oe").replace("\u{2019}", "'")
+    textkit.squash(t)
+}
+
+pub fn load_chronology(json_text: str) -> Map<str, str> fails { std.json.Bad } {
+    let shorts: Map<str, str> = Map.new()
+    let data = std.json.Value.parse(json_text)?
+    let .Some(entries) = data.get_view("entries") else { return shorts }
+    for i in 0..entries.len() {
+        let .Some(ev) = entries.at_view(i) else { continue }
+        let e = ev.to_owned()
+        let kind = match e.get_view("kind") { .Some(x) => x.as_str() ?? "", .None => "" }
+        if kind != "person" { continue }
+        let short_raw = match e.get_view("short") { .Some(x) => x.as_str() ?? "", .None => "" }
+        let short = textkit.strip(short_raw, "")
+        if short.is_empty() { continue }
+        let name = match e.get_view("name") { .Some(x) => textkit.strip(x.as_str() ?? "", ""), .None => "" }
+        if !name.is_empty() {
+            let k = norm_key(name)
+            if !shorts.contains(k) { shorts.insert(k, short.clone()) }
+        }
+        if e.get_view("aliases") is .Some(aliases) {
+            for j in 0..aliases.len() {
+                if aliases.at_view(j) is .Some(av) {
+                    let a = textkit.strip(av.as_str() ?? "", "")
+                    if !a.is_empty() {
+                        let k = norm_key(a)
+                        if !shorts.contains(k) { shorts.insert(k, short.clone()) }
+                    }
+                }
+            }
+        }
+    }
+    shorts
+}
+
+pub fn resolve_author_short(shorts: Map<str, str>, author: str) -> str {
+    let raw = textkit.strip(author, "")
+    if raw.is_empty() { return "Anonymous" }
+    shorts.lookup(norm_key(raw)) ?? raw
+}
+
+/// Canonical Church History age id: pre-nicaea (<325), post-nicaea (325..680), dark-ages (681..799).
+pub fn compute_age_id(date_start: Option<i64>, date_end: Option<i64>, century: Option<i64>) -> str {
+    let year: Option<i64> = match (date_start, date_end) {
+        (.Some(ds), .Some(de)) => {
+            // Python floor division (ds + de) // 2
+            let sum = ds + de
+            .Some(if sum >= 0 || sum % 2 == 0 { sum / 2 } else { sum / 2 - 1 })
+        }
+        (.Some(ds), .None) => .Some(ds)
+        (.None, .Some(de)) => .Some(de)
+        (.None, .None) => .None
+    }
+    let y_missing_or_low = match year { .Some(y) => y < 33, .None => true }
+    if y_missing_or_low {
+        if century is .Some(c) { if c >= 1 && c <= 8 { year = .Some((c - 1) * 100 + 50) } }
+    }
+    if year is .Some(y) {
+        if y >= 800 {
+            if date_start is .Some(ds) {
+                let c_ok = match century { .Some(c) => c <= 8, .None => true }
+                if ds < 800 && c_ok { year = .Some(ds) }
+            }
+        }
+    }
+    match year {
+        .None => "post-nicaea"
+        .Some(y) => if y < 325 { "pre-nicaea" } else if y <= 680 { "post-nicaea" } else { "dark-ages" }
+    }
+}
+
+fn truncate(s: str, limit: u64) -> str {
+    if textkit.length(s) <= limit { return s.clone() }
+    "${textkit.strip_end(textkit.first(s, limit - 1), "")}…"
+}
+
+fn slug(s: str) -> str {
+    let low = wave3.parsers.lower_text(s)
+    let out = ""
+    let dash = false
+    for i in 0..low.len() {
+        let b = low.byte(i)
+        if (b >= 'a' && b <= 'z') || (b >= '0' && b <= '9') {
+            if dash && !out.is_empty() { out.push("-") }
+            dash = false
+            out.push(low[i..i + 1])
+        } else {
+            dash = true
+        }
+    }
+    if out.is_empty() { "work" } else { out }
+}
+
+pub fn build_ref(pid: str, resource_id: str, work_id: str, work_title: str, section_ref: str, chunk_index: u64) -> str {
+    let work_key = textkit.strip(work_id, "")
+    if work_key.is_empty() {
+        let wt = textkit.strip(work_title, "")
+        work_key = if !wt.is_empty() { slug(wt) } else { resource_id.clone() }
+    }
+    let sec = textkit.strip(section_ref, "")
+    if !sec.is_empty() { return truncate("$work_key:$sec", MAX_REF_LEN) }
+    let _ = pid
+    truncate("$work_key#$chunk_index", MAX_REF_LEN)
+}
+
+pub fn build_label(author: str, work_id: str, work_title: str, sub_work: str, section_ref: str) -> str {
+    let a = textkit.strip(author, "")
+    if a.is_empty() { a = "Anonymous" }
+    let wt = textkit.strip(work_title, "")
+    if wt.is_empty() { wt = textkit.strip(work_id, "") }
+    if wt.is_empty() { wt = "Untitled" }
+    let sw = textkit.strip(sub_work, "")
+    let sr = textkit.strip(section_ref, "")
+    let parts: Vec<str> = ["$a · $wt"]
+    if !sw.is_empty() && wave3.parsers.lower_text(sw) != wave3.parsers.lower_text(wt) {
+        parts.push("— $sw")
+    }
+    if !sr.is_empty() && !wave3.parsers.lower_text(sr).starts_with(wave3.parsers.lower_text(wt)) {
+        parts.push("($sr)")
+    }
+    truncate(std.text.join(parts, " "), MAX_LABEL_LEN)
+}
+
+fn obj() -> std.json.ObjectBuilder { std.json.ObjectBuilder { keys: Vec.new<str>().items, values: Vec.new<std.json.Value>().items } }
+fn jstr(s: str) -> std.json.Value { std.json.Value.Str { value: s.clone() } }
+fn ji64(n: i64) -> std.json.Value { std.json.Value.from_i64(n) }
+fn ju64(n: u64) -> std.json.Value { std.json.Value.from_u64(n) }
+fn jbool(b: bool) -> std.json.Value { std.json.Value.Bool { value: b } }
+fn jnull() -> std.json.Value { std.json.Value.Null }
+fn jlist(move items: Vec<std.json.Value>) -> std.json.Value { std.json.Value.List { items: items.items } }
+
+pub fn passage_payload(p: Passage) -> std.json.Value {
+    let o = obj()
+    o.push("resource", jstr(p.resource))
+    o.push("kind", jstr("passage"))
+    o.push("author", jstr(p.author))
+    o.push("author_short", jstr(p.author_short))
+    o.push("work_id", jstr(p.work_id))
+    o.push("work_title", jstr(p.work_title))
+    o.push("sub_work", jstr(p.sub_work))
+    o.push("section_ref", jstr(p.section_ref))
+    o.push("seq", ju64(p.seq))
+    o.push("chunk_index", ju64(p.chunk_index))
+    o.push("date_start", ji64(p.date_start))
+    o.push("date_end", ji64(p.date_end))
+    o.push("century", ji64(p.century))
+    o.push("age_id", jstr(p.age_id))
+    o.push("language", jstr(p.language))
+    o.push("language_original", jstr(p.language_original))
+    o.push("edition", jstr(p.edition))
+    o.push("license", jstr(p.license_key))
+    o.push("source", jstr("pre800-wave3"))
+    o.push("source_url", jstr(p.source_url))
+    o.push("is_editorial", jbool(false))
+    o.push("block_type", jstr("paragraph"))
+    o.push("text", jstr(p.text))
+    o.push("ref", jstr(p.ref_str))
+    o.push("label", jstr(p.label))
+    std.json.ObjectBuilder.finish(move o)
+}
+
+pub fn passage_record(p: Passage) -> (str, str) fails { Bad } {
+    let payload = passage_payload(p)
+    let encoded_payload = payload.encode()
+    if encoded_payload.len() > MAX_PAYLOAD_BYTES {
+        fail Bad { why: "chunk ${p.seq}: payload size ${encoded_payload.len()} exceeds $MAX_PAYLOAD_BYTES" }
+    }
+    let rec = obj()
+    rec.push("id", jstr(p.id))
+    rec.push("payload", payload)
+    let empty_v = obj()
+    rec.push("vectors", std.json.ObjectBuilder.finish(move empty_v))
+    (p.id.clone(), std.json.ObjectBuilder.finish(move rec).encode())
+}
+
+fn resource_meta_info(rid: str) -> (str, str, str, str) fails { Bad } {
+    if rid == "fathers:patristic-wave3-pd" {
+        return (
+            "Pre-800s Early Christian Writings — Wave 3 (Worldwide Public Domain)",
+            "Bede, John of Damascus, Benedict, Boethius, Pseudo-Dionysius, Cyril of Alexandria, Egeria, Evagrius, Cosmas, Gregory the Great, Salvian, Possidius, Odes of Solomon",
+            "Early Fathers", "pd-patristic"
+        )
+    }
+    if rid == "fathers:patristic-wave3-cc-by-sa" {
+        return (
+            "Pre-800s Early Christian Writings — Wave 3 (CC BY-SA 4.0 Isolated)",
+            "Pseudo-Macarius (tr. A. J. Mason, 1921, via English Wikisource)",
+            "Pseudo-Macarius", "patristic-cc-by-sa"
+        )
+    }
+    if rid == "fathers:wave3-orig-latin-pd" {
+        return (
+            "Pre-800s Early Christian Latin Texts — Wave 3 (Worldwide Public Domain)",
+            "Bede, Benedict of Nursia, Boethius, Isidore of Seville",
+            "Latin Fathers", "pd-patristic"
+        )
+    }
+    if rid == "fathers:wave3-orig-greek-cc-by-sa" {
+        return (
+            "Pre-800s Early Christian Greek Texts — Wave 3 (First1KGreek, CC BY-SA 4.0)",
+            "Epistle to Diognetus, Clement of Alexandria (Eclogae Propheticae)",
+            "Greek Fathers", "patristic-cc-by-sa"
+        )
+    }
+    fail Bad { why: "unknown resource_id '$rid'" }
+}
+
+fn age_order(a: str) -> u64 {
+    if a == "pre-nicaea" { 0 } else if a == "post-nicaea" { 1 } else if a == "dark-ages" { 2 } else { 99 }
+}
+
+fn most_common(counts: Map<str, u64>, fallback: str) -> str {
+    let best_k = fallback.clone()
+    let best_v: u64 = 0
+    for k in counts.keys_view() {
+        let v = counts.lookup(k) ?? 0
+        if v > best_v { best_v = v; best_k = k.clone() }
+    }
+    best_k
+}
+
+struct WorkAcc {
+    work_id: str, work_title: str, author: str, author_short: str, age_id: str, passages: u64
+    age_counts: Map<str, u64>
+}
+
+pub fn volume_meta_record(rid: str, records: Vec<Passage>) -> (str, str) fails { Bad } {
+    let (title, primary_author, primary_author_short, lic_key) = resource_meta_info(rid)?
+    let age_counts: Map<str, u64> = Map.new()
+    let works_idx: Map<str, u64> = Map.new()
+    let works: Vec<WorkAcc> = []
+
+    for p in records {
+        age_counts.insert(p.age_id.clone(), (age_counts.lookup(p.age_id) ?? 0) + 1)
+        let wkey = "${p.work_id}\t${p.work_title}"
+        match works_idx.lookup(wkey) {
+            .Some(idx) => {
+                works[idx].passages += 1
+                let ac = works[idx].age_counts.lookup(p.age_id) ?? 0
+                works[idx].age_counts.insert(p.age_id.clone(), ac + 1)
+            }
+            .None => {
+                let m: Map<str, u64> = Map.new()
+                m.insert(p.age_id.clone(), 1)
+                works_idx.insert(wkey, works.len())
+                works.push(WorkAcc {
+                    work_id: p.work_id.clone(), work_title: p.work_title.clone()
+                    author: p.author.clone(), author_short: p.author_short.clone()
+                    age_id: p.age_id.clone(), passages: 1, age_counts: move m
+                })
+            }
+        }
+    }
+
+    for i in 0..works.len() { works[i].age_id = most_common(works[i].age_counts, works[i].age_id) }
+    works.sort_by({ (a: WorkAcc, b: WorkAcc) -> std.Ordering =>
+        let c = std.text.cmp(a.work_id, b.work_id)
+        if c is .Equal { std.text.cmp(a.work_title, b.work_title) } else { c }
+    })
+
+    let age_ids: Vec<str> = [k.clone() for k in age_counts.keys_view()]
+    age_ids.sort_by({ (a: str, b: str) -> std.Ordering =>
+        let oa = age_order(a)
+        let ob = age_order(b)
+        if oa < ob { .Less } else if oa > ob { .Greater } else { .Equal }
+    })
+    let primary_age = most_common(age_counts, "post-nicaea")
+
+    let works_json: Vec<std.json.Value> = []
+    for w in works {
+        let wo = obj()
+        wo.push("work_id", jstr(w.work_id))
+        wo.push("work_title", jstr(w.work_title))
+        wo.push("author", jstr(w.author))
+        wo.push("author_short", jstr(w.author_short))
+        wo.push("age_id", jstr(w.age_id))
+        wo.push("passages", ju64(w.passages))
+        wo.push("notes", ju64(0))
+        works_json.push(std.json.ObjectBuilder.finish(move wo))
+    }
+
+    let counts = obj()
+    counts.push("total", ju64(records.len()))
+    counts.push("passages", ju64(records.len()))
+    counts.push("notes", ju64(0))
+    counts.push("vectors", ju64(0))
+
+    let mp = obj()
+    mp.push("record", jstr("volume"))
+    mp.push("resource", jstr(rid))
+    mp.push("kind", jstr("volume"))
+    mp.push("ref", jstr(rid))
+    mp.push("label", jstr(title))
+    mp.push("title", jstr(title))
+    mp.push("author", jstr(primary_author))
+    mp.push("author_short", jstr(primary_author_short))
+    mp.push("age_id", jstr(primary_age))
+    mp.push("age_ids", jlist([jstr(a) for a in age_ids]))
+    mp.push("license", jstr(lic_key))
+    mp.push("counts", std.json.ObjectBuilder.finish(move counts))
+    mp.push("works", jlist(move works_json))
+
+    let rec = obj()
+    let id = "meta:$rid"
+    rec.push("id", jstr(id))
+    rec.push("payload", std.json.ObjectBuilder.finish(move mp))
+    let empty_v = obj()
+    rec.push("vectors", std.json.ObjectBuilder.finish(move empty_v))
+    (id, std.json.ObjectBuilder.finish(move rec).encode())
+}
+
+pub fn book_record_line(p: Passage, volume: str, seq: u64, order: u64) -> str {
+    let cid = "${p.work_id.replace("/", ".")}-p$seq"
+    let h_val = sha256_hex(std.bytes.of_str("$volume:$cid:${p.text}"))
+    let sub = if !p.sub_work.is_empty() { p.sub_work.clone() } else { "Main" }
+
+    let author_o = obj()
+    author_o.push("name", jstr(p.author))
+    author_o.push("short", jstr(p.author_short))
+    author_o.push("role", jstr(""))
+    author_o.push("chron", jnull())
+    author_o.push("years", jnull())
+
+    let work_o = obj()
+    work_o.push("id", jstr(p.work_id))
+    work_o.push("key", jstr("$volume:${p.work_id}"))
+    work_o.push("kind", jstr("work"))
+    work_o.push("div", jstr(p.work_id))
+    work_o.push("title", jstr(p.work_title))
+    work_o.push("running", jstr(textkit.first(p.work_title, 60)))
+    work_o.push("abbrev", jnull())
+    work_o.push("authenticity", jnull())
+    work_o.push("order", ju64(order))
+    work_o.push("group", jnull())
+    work_o.push("part", jnull())
+    work_o.push("introduces", jnull())
+    work_o.push("attached_to", jnull())
+    work_o.push("author", std.json.ObjectBuilder.finish(move author_o))
+    work_o.push("years", jnull())
+    work_o.push("recension", jnull())
+
+    let build_o = obj()
+    build_o.push("commit", jstr("wave3"))
+    build_o.push("dirty", jbool(false))
+    build_o.push("revision", ju64(0))
+    build_o.push("exact", jbool(true))
+
+    let orig_o = obj()
+    orig_o.push("from", jlist([jstr(cid)]))
+    orig_o.push("type", jstr("paragraph"))
+    orig_o.push("level", jnull())
+    orig_o.push("cls", jnull())
+    orig_o.push("div_path", jlist([jstr(p.work_id), jstr(sub)]))
+    orig_o.push("div_titles", jlist([jstr(p.work_title), jstr(sub)]))
+    orig_o.push("page1885", jnull())
+    orig_o.push("text", jstr(p.text))
+    orig_o.push("c", jlist([jstr(p.text)]))
+
+    let rec = obj()
+    rec.push("contract", jstr("andcross-book/1"))
+    rec.push("id", jstr("$volume:$cid"))
+    rec.push("volume", jstr(volume))
+    rec.push("ccel_id", jstr(cid))
+    rec.push("seq", ju64(seq))
+    rec.push("type", jstr("paragraph"))
+    rec.push("role", jnull())
+    rec.push("level", jnull())
+    rec.push("plain", jnull())
+    rec.push("cls", jnull())
+    rec.push("ordered", jnull())
+    rec.push("front", jbool(false))
+    rec.push("rule", jbool(false))
+    rec.push("recension", jnull())
+    rec.push("work", std.json.ObjectBuilder.finish(move work_o))
+    rec.push("div_path", jlist([jstr(p.work_id), jstr(sub)]))
+    rec.push("div_titles", jlist([jstr(p.work_title), jstr(sub)]))
+    rec.push("chapter", jstr(p.section_ref))
+    rec.push("division", jnull())
+    rec.push("page1885", jnull())
+    rec.push("text", jstr(p.text))
+    rec.push("c", jlist([jstr(p.text)]))
+    rec.push("notes", jlist([]))
+    rec.push("note", jnull())
+    rec.push("build", std.json.ObjectBuilder.finish(move build_o))
+    rec.push("display", jnull())
+    rec.push("original", std.json.ObjectBuilder.finish(move orig_o))
+    rec.push("changes", jlist([]))
+    rec.push("margin_notes", jlist([]))
+    let omitted = obj()
+    rec.push("ops_omitted", std.json.ObjectBuilder.finish(move omitted))
+    rec.push("dropped", jnull())
+    rec.push("house_rules", jlist([]))
+    rec.push("refs", jlist([]))
+    rec.push("h_corrected", jstr(h_val))
+    rec.push("h", jstr(h_val))
+    std.json.ObjectBuilder.finish(move rec).encode()
+}
+
+pub fn report_json(colls: Vec<(str, CollectionSummary)>, works: Vec<WorkReport>) -> str fails { std.json.Bad } {
+    let total_passages: u64 = 0
+    let total_chars: u64 = 0
+    let works_list: Vec<std.json.Value> = []
+    for w in works {
+        total_passages += w.chunks
+        total_chars += w.chars
+        let wo = obj()
+        wo.push("id", jstr(w.id))
+        wo.push("resource_id", jstr(w.resource_id))
+        wo.push("collection", jstr(w.collection))
+        wo.push("work_id", jstr(w.work_id))
+        wo.push("author", jstr(w.author))
+        wo.push("work_title", jstr(w.work_title))
+        wo.push("language", jstr(w.language))
+        wo.push("license", jstr(w.license))
+        wo.push("license_key", jstr(w.license_key))
+        wo.push("publication_year", ji64(w.publication_year))
+        wo.push("translator_death_year", ji64(w.translator_death_year))
+        wo.push("age_id", jstr(w.age_id))
+        wo.push("chunks", ju64(w.chunks))
+        wo.push("chars", ju64(w.chars))
+        works_list.push(std.json.ObjectBuilder.finish(move wo))
+    }
+
+    let colls_o = obj()
+    for (cname, c) in colls {
+        let res_o = obj()
+        for (rid, cnt) in c.resources { res_o.push(rid, ju64(cnt)) }
+        let co = obj()
+        co.push("path", jstr(c.path))
+        co.push("records_with_meta", ju64(c.records_with_meta))
+        co.push("passages", ju64(c.passages))
+        co.push("resources", std.json.ObjectBuilder.finish(move res_o))
+        colls_o.push(cname, std.json.ObjectBuilder.finish(move co))
+    }
+
+    let rep = obj()
+    rep.push("format", jstr("andcross-pre800-wave3-build-report/1"))
+    rep.push("sources_processed", ju64(works.len()))
+    rep.push("total_passages", ju64(total_passages))
+    rep.push("total_chars", ju64(total_chars))
+    rep.push("collections", std.json.ObjectBuilder.finish(move colls_o))
+    rep.push("works", jlist(move works_list))
+    "${std.json.format_pretty(std.json.ObjectBuilder.finish(move rep).encode())?}\n"
+}
+
+pub fn write_jsonl(path: str, lines: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let dir = std.path.parent(path) ?? ""
+    if !dir.is_empty() { std.sys.Fs.make_dir_all(dir)? }
+    let body = "${std.text.join(lines, "\n")}${if lines.is_empty() { "" } else { "\n" }}"
+    if path.ends_with(".gz") {
+        let gz = std.compress.gzip.compress_level(std.bytes.of_str(body), 6)
+        std.sys.Fs.write_atomic(path, gz)?
+    } else {
+        std.sys.write_text(path, body)?
+    }
+}

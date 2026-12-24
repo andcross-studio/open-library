@@ -1,0 +1,279 @@
+/// Wave 3 pre-800s early Christian writings: manifest validation, cache verification, and deterministic JSONL builder.
+///   wave3 check [--sources FILE] [--ocr-queue FILE]
+///   wave3 verify [--sources FILE] --cache-dir DIR [--id ID]...
+///   wave3 build [--sources FILE] --cache-dir DIR --out-dir DIR [--book-out FILE] [--report FILE] [--chronology FILE] [--id ID]...
+namespace wave3
+
+struct Stop { why: str }
+
+fn option(args: Vec<str>, name: str) -> str {
+    for i in 1..args.len() { if args[i - 1] == name { return args[i].clone() } }
+    ""
+}
+
+fn options(args: Vec<str>, name: str) -> Vec<str> {
+    let out: Vec<str> = []
+    for i in 1..args.len() { if args[i - 1] == name { out.push(args[i].clone()) } }
+    out
+}
+
+fn is_file(path: str) -> bool needs { std.sys.Fs } {
+    try { std.sys.Fs.exists(path)? && std.sys.Fs.stat(path)?.kind != .Dir } catch { std.sys.IoError { .. } => false }
+}
+
+fn commas(n: u64) -> str {
+    let d = std.text.show(n)
+    let out = ""
+    for i in 0..d.len() { if i > 0 && (d.len() - i) % 3 == 0 { out.push(",") }; out.push(d[i..i + 1]) }
+    out
+}
+
+fn read_json(path: str) -> std.json.Value needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let text = try { std.sys.Fs.read_text(path)? } catch { std.Malformed {} => { fail Stop { why: "$path isn't valid UTF-8" } }, _ => ? }
+    try { std.json.Value.parse(text)? } catch { _ => { fail Stop { why: "$path isn't valid JSON" } } }
+}
+
+fn check(args: Vec<str>) needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, Stop } {
+    let sources_path = option(args, "--sources")
+    if sources_path.is_empty() { sources_path = "cc0/pipelines/pre800-wave3/sources.json" }
+    let ocr_path = option(args, "--ocr-queue")
+    if ocr_path.is_empty() { ocr_path = "cc0/pipelines/pre800-wave3/ocr-queue.json" }
+
+    let src_val = read_json(sources_path)?
+    let errs = wave3.manifest.validate_sources(src_val)
+    let n_ocr: u64 = 0
+    if is_file(ocr_path) {
+        let ocr_val = read_json(ocr_path)?
+        for e in wave3.manifest.validate_ocr_queue(ocr_val) { errs.push(e.clone()) }
+        if ocr_val.get_view("items") is .Some(xs) { n_ocr = xs.len() }
+    }
+    if !errs.is_empty() { fail Stop { why: "validation failed:\n  ${std.text.join(errs, "\n  ")}" } }
+    let n_src: u64 = 0
+    let n_files: u64 = 0
+    if src_val.get_view("sources") is .Some(ss) {
+        n_src = ss.len()
+        for i in 0..ss.len() {
+            if ss.at_view(i) is .Some(s) {
+                if s.get_view("files") is .Some(fs) { n_files += fs.len() }
+            }
+        }
+    }
+    std.sys.Stdio.write_out("wave3 manifest check: ok ($n_src sources, $n_files pinned files, $n_ocr OCR queue PDFs)\n")?
+}
+
+fn verify(args: Vec<str>) needs { std.sys.Fs, std.sys.Env, std.sys.Stdio } fails { std.sys.IoError, Stop } {
+    let sources_path = option(args, "--sources")
+    if sources_path.is_empty() { sources_path = "cc0/pipelines/pre800-wave3/sources.json" }
+    let cache_dir = option(args, "--cache-dir")
+    if cache_dir.is_empty() { cache_dir = std.sys.Env.var("ANDCROSS_WAVE3_SOURCES") ?? "" }
+    if cache_dir.is_empty() { fail Stop { why: "specify --cache-dir or set ANDCROSS_WAVE3_SOURCES" } }
+    let wanted = options(args, "--id")
+
+    let src_val = read_json(sources_path)?
+    let sources = try { wave3.manifest.parse_sources(src_val)? } catch { wave3.manifest.Bad { why } => { fail Stop { why } } }
+    let verified: u64 = 0
+    let total_bytes: u64 = 0
+    for src in sources {
+        if !wanted.is_empty() && !wanted.contains(src.id) { continue }
+        for fe in src.files {
+            let dst = "$cache_dir/${fe.filename}"
+            if !is_file(dst) { fail Stop { why: "missing cached file (verify-only): $dst" } }
+            let raw = std.sys.Fs.read(dst)?
+            let sha = wave3.emit.sha256_hex(raw)
+            if sha != fe.sha256 || raw.len() != fe.bytes {
+                fail Stop { why: "checksum/size mismatch on cached $dst: got $sha (${raw.len()}B), expected ${fe.sha256} (${fe.bytes}B)" }
+            }
+            verified += 1
+            total_bytes += raw.len()
+        }
+    }
+    std.sys.Stdio.write_out("wave3 fetch: verified $verified file(s) (0 downloaded, ${commas(total_bytes)} bytes)\n")?
+}
+
+fn parse_source(p: textkit.Patterns, src: wave3.manifest.Source, cache_dir: str) -> Vec<(str, str, str, str)> needs { std.sys.Fs } fails { std.sys.IoError, Stop } {
+    let rows: Vec<(str, str, str, str)> = []
+    for fe in src.files {
+        let fpath = "$cache_dir/${fe.filename}"
+        if !is_file(fpath) { fail Stop { why: "missing cached file $fpath (run fetch_wave3.py first)" } }
+        let raw_bytes = std.sys.Fs.read(fpath)?
+        let actual_sha = wave3.emit.sha256_hex(raw_bytes)
+        if actual_sha != fe.sha256 {
+            fail Stop { why: "SHA-256 mismatch on $fpath: got $actual_sha, expected ${fe.sha256}" }
+        }
+        let raw = wave3.html.decode_smart(raw_bytes)
+        let parsed: Vec<wave3.parsers.Chunk> = match src.format {
+            "gutenberg" => wave3.parsers.parse_gutenberg(p, raw, fe.section_hint)
+            "gutenberg-boethius-en" => wave3.parsers.parse_gutenberg_boethius(p, raw, "en")
+            "gutenberg-boethius-la" => wave3.parsers.parse_gutenberg_boethius(p, raw, "la")
+            "tertullian-html" => wave3.parsers.parse_tertullian_html(p, raw, fe.section_hint)
+            "latin-library" => wave3.parsers.parse_latin_library(p, raw, fe.section_hint)
+            "ccel-html" => wave3.parsers.parse_ccel_html(p, raw, fe.section_hint)
+            "ia-early-psalter" => wave3.parsers.parse_ia_early_psalter(p, raw)
+            "ccel-thml" => try { wave3.parsers.parse_ccel_thml(raw, fe.section_hint)? } catch { _ => { fail Stop { why: "${src.id}: invalid XML in $fpath" } } }
+            "first1k-tei" => try { wave3.parsers.parse_first1k_tei(raw, fe.section_hint)? } catch { _ => { fail Stop { why: "${src.id}: invalid XML in $fpath" } } }
+            "wikisource-json" => try { wave3.parsers.parse_wikisource_json(p, raw, fe.section_hint)? } catch { _ => { fail Stop { why: "${src.id}: invalid wikisource JSON in $fpath" } } }
+            _ => { fail Stop { why: "${src.id}: unknown format '${src.format}'" } }
+        }
+        for ch in parsed {
+            if src.language == "grc" {
+                let flagged = wave3.parsers.detect_latin_in_greek(p, ch.text)
+                if !flagged.is_empty() {
+                    let lim = std.num.min(6, flagged.len())
+                    fail Stop { why: "${src.id} (${ch.section_ref}): Greek beta-code Latin corruption detected: [${std.text.join(flagged.slice(0, lim), ", ")}]" }
+                }
+            }
+            rows.push((ch.sub_work.clone(), ch.section_ref.clone(), ch.text.clone(), fe.url.clone()))
+        }
+    }
+    if rows.is_empty() { fail Stop { why: "${src.id}: parser produced 0 chunks" } }
+    rows
+}
+
+fn build(args: Vec<str>) needs { std.sys.Fs, std.sys.Env, std.sys.Stdio } fails { std.sys.IoError, Stop } {
+    let sources_path = option(args, "--sources")
+    if sources_path.is_empty() { sources_path = "cc0/pipelines/pre800-wave3/sources.json" }
+    let cache_dir = option(args, "--cache-dir")
+    if cache_dir.is_empty() { cache_dir = std.sys.Env.var("ANDCROSS_WAVE3_SOURCES") ?? "" }
+    let out_dir = option(args, "--out-dir")
+    if cache_dir.is_empty() { fail Stop { why: "specify --cache-dir or set ANDCROSS_WAVE3_SOURCES" } }
+    if out_dir.is_empty() { fail Stop { why: "usage: wave3 build --cache-dir DIR --out-dir DIR [--sources FILE] [--book-out FILE] [--report FILE] [--chronology FILE] [--id ID]..." } }
+    let book_out = option(args, "--book-out")
+    let report_path = option(args, "--report")
+    let chron_path = option(args, "--chronology")
+    if chron_path.is_empty() { chron_path = "data/chronology/chronology.json" }
+    let wanted = options(args, "--id")
+
+    let src_val = read_json(sources_path)?
+    let sources = try { wave3.manifest.parse_sources(src_val)? } catch { wave3.manifest.Bad { why } => { fail Stop { why } } }
+    let shorts: Map<str, str> = if is_file(chron_path) {
+        let chron_txt = try { std.sys.Fs.read_text(chron_path)? } catch { std.Malformed {} => { fail Stop { why: "$chron_path isn't valid UTF-8" } }, _ => ? }
+        try { wave3.emit.load_chronology(chron_txt)? } catch { _ => { fail Stop { why: "$chron_path isn't valid JSON" } } }
+    } else { Map.new() }
+    let pat = try { wave3.parsers.patterns()? } catch { regex.Refused { why, .. } => { fail Stop { why: "a pattern doesn't compile: $why" } } }
+
+    let ec_res: Map<str, Vec<wave3.emit.Passage>> = Map.new()
+    let orig_res: Map<str, Vec<wave3.emit.Passage>> = Map.new()
+    let work_reports: Vec<wave3.emit.WorkReport> = []
+    let book_lines: Vec<str> = []
+    let book_seq: u64 = 0
+
+    for wi in 0..sources.len() {
+        let src = sources[wi]
+        let work_order = wi + 1
+        if !wanted.is_empty() && !wanted.contains(src.id) { continue }
+        if src.collection != "early_christian" && src.collection != "early_christian_orig" {
+            fail Stop { why: "${src.id}: unsupported collection '${src.collection}'" }
+        }
+        let rows = parse_source(pat, src, cache_dir)?
+        let age_id = wave3.emit.compute_age_id(.Some(src.date_start), .Some(src.date_end), .Some(src.century))
+        let author_short = wave3.emit.resolve_author_short(shorts, src.author)
+        let chars: u64 = 0
+        let batch: Vec<wave3.emit.Passage> = []
+
+        for ri in 0..rows.len() {
+            let (sub_work, sec_ref, text, src_url) = rows[ri]
+            let idx = ri + 1
+            let pid = wave3.emit.uuid5("${src.resource_id}:${src.work_id}:$idx")
+            let ref_str = wave3.emit.build_ref(pid, src.resource_id, src.work_id, src.work_title, sec_ref, idx - 1)
+            let label = wave3.emit.build_label(src.author, src.work_id, src.work_title, sub_work, sec_ref)
+            let psg = wave3.emit.Passage {
+                id: pid, resource: src.resource_id.clone(), author: src.author.clone(), author_short: author_short.clone()
+                work_id: src.work_id.clone(), work_title: src.work_title.clone(), sub_work: sub_work.clone(), section_ref: sec_ref.clone()
+                seq: idx, chunk_index: idx - 1, date_start: src.date_start, date_end: src.date_end, century: src.century
+                age_id: age_id.clone(), language: src.language.clone(), language_original: src.language_original.clone()
+                edition: src.edition.clone(), license_key: src.license_key.clone(), source_url: src_url.clone()
+                text: text.clone(), ref_str, label
+            }
+            if !book_out.is_empty() && src.collection == "early_christian" {
+                book_seq += 1
+                book_lines.push(wave3.emit.book_record_line(psg, "patristic-wave3", book_seq, work_order))
+            }
+            chars += textkit.length(text)
+            batch.push(move psg)
+        }
+
+        if src.collection == "early_christian" {
+            let prev = ec_res.lookup(src.resource_id) ?? []
+            prev.append_move(move batch)
+            ec_res.insert(src.resource_id.clone(), move prev)
+        } else {
+            let prev = orig_res.lookup(src.resource_id) ?? []
+            prev.append_move(move batch)
+            orig_res.insert(src.resource_id.clone(), move prev)
+        }
+
+        work_reports.push(wave3.emit.WorkReport {
+            id: src.id.clone(), resource_id: src.resource_id.clone(), collection: src.collection.clone()
+            work_id: src.work_id.clone(), author: src.author.clone(), work_title: src.work_title.clone()
+            language: src.language.clone(), license: src.license.clone(), license_key: src.license_key.clone()
+            publication_year: src.publication_year, translator_death_year: src.translator_death_year
+            age_id, chunks: rows.len(), chars
+        })
+    }
+
+    std.sys.Fs.make_dir_all(out_dir)?
+    let colls: Vec<(str, wave3.emit.CollectionSummary)> = []
+    for (cname, res_map) in [("early_christian", ec_res), ("early_christian_orig", orig_res)] {
+        if res_map.len() == 0 { continue }
+        let rids: Vec<str> = [k.clone() for k in res_map.keys_view()]
+        rids.sort()
+        let all_recs: Vec<(str, str)> = []
+        let res_counts: Vec<(str, u64)> = []
+        let total_p: u64 = 0
+        for rid in rids {
+            let recs = res_map.lookup(rid) ?? []
+            for p in recs {
+                let line = try { wave3.emit.passage_record(p)? } catch { wave3.emit.Bad { why } => { fail Stop { why } } }
+                all_recs.push(move line)
+            }
+            let meta = try { wave3.emit.volume_meta_record(rid, recs)? } catch { wave3.emit.Bad { why } => { fail Stop { why } } }
+            all_recs.push(move meta)
+            res_counts.push((rid.clone(), recs.len()))
+            total_p += recs.len()
+        }
+        all_recs.sort_by({ (a: (str, str), b: (str, str)) -> std.Ordering => std.text.cmp(a.0, b.0) })
+        let out_path = "$out_dir/$cname.wave3.points.jsonl.gz"
+        wave3.emit.write_jsonl(out_path, [line.clone() for (_, line) in all_recs])?
+        colls.push((cname.clone(), wave3.emit.CollectionSummary {
+            path: out_path, records_with_meta: all_recs.len(), passages: total_p, resources: res_counts
+        }))
+    }
+
+    if !book_out.is_empty() && !book_lines.is_empty() {
+        wave3.emit.write_jsonl(book_out, book_lines)?
+    }
+
+    if !report_path.is_empty() {
+        let dir = std.path.parent(report_path) ?? ""
+        if !dir.is_empty() { std.sys.Fs.make_dir_all(dir)? }
+        let rep_str = try { wave3.emit.report_json(colls, work_reports)? } catch { _ => { fail Stop { why: "couldn't format report JSON" } } }
+        std.sys.write_text(report_path, rep_str)?
+    }
+
+    let tot_p: u64 = 0
+    let tot_c: u64 = 0
+    for w in work_reports { tot_p += w.chunks; tot_c += w.chars }
+    std.sys.Stdio.write_out("built ${work_reports.len()} Wave 3 works: ${commas(tot_p)} passages (${commas(tot_c)} chars)\n")?
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Env, std.sys.Stdio } {
+    let args = std.os.args()
+    if args.is_empty() {
+        std.sys.Stdio.eprintln("usage: wave3 check|verify|build ...")
+        return 2
+    }
+    let cmd = args[0].clone()
+    let rest = args.slice(1, args.len())
+    try {
+        match cmd {
+            "check" => check(rest)?
+            "verify" => verify(rest)?
+            "build" => build(rest)?
+            _ => { fail Stop { why: "unknown command '$cmd' (expected check, verify, or build)" } }
+        }
+        0
+    } catch {
+        Stop { why } => { std.sys.Stdio.eprintln("wave3: $why"); 2 }
+        std.sys.IoError { .. } => { std.sys.Stdio.eprintln("wave3: I/O error"); 2 }
+    }
+}

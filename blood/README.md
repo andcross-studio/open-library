@@ -9,6 +9,7 @@
 | `nfc/` | Unicode's composed form (NFC), which Blood 0.0.19 lacks; its table is made from Unicode's data by `make_table.py`, under the Unicode License |
 | `syriac/` | the Syriac Peshitta: text in one form, its verses from the OCR's page files, the entries of two Syriac lexicons, and the lexicon's word for each word of a text |
 | `latin/` | the entries of two Latin dictionaries, each linked to its word in the LiLa Lemma Bank, and the Latin words for each Strong's number |
+| `wave3/` | Wave 3 pre-800s early Christian writings: manifest check, cache verification, and deterministic JSONL(.gz) / `andcross-book/1` builder |
 | `textkit/` | patterns by name, and a text without what stands around it |
 | `licences/` | the open licences data may carry here, and what may go into what |
 | `tool` | builds one of these when its sources change, then runs it |
@@ -17,7 +18,7 @@
 ```sh
 cd blood
 ./blood test      # the tests
-./blood check && ./blood lint openlib library gate release syriac latin textkit nfc
+./blood check && ./blood lint openlib library gate release syriac latin wave3 textkit nfc
 ```
 
 The gate, from the top of the repository:
@@ -104,6 +105,22 @@ It writes `map.tsv`, `review.tsv`, `none.tsv`, `evidence.tsv` and `stats.json` t
 not `manifest.json`. It stops at a ruling for a word that neither the bank nor the books have, which the Python prints. The weights the two reach differ
 in the fifteenth digit, so both take weights that agree to nine digits for equal, and the first of them. `latin/compare_map.py` holds the two
 against each other, on damaged texts too.
+
+Wave 3 pre-800s early Christian writings, from the pinned public-domain and isolated CC BY-SA 4.0 sources:
+
+```sh
+W=cc0/pipelines/pre800-wave3
+python3 -I $W/fetch_wave3.py --cache-dir "$ANDCROSS_WAVE3_SOURCES"            # fetch pinned files
+blood/tool wave3 check                                                        # offline sources.json and ocr-queue.json check
+blood/tool wave3 verify --cache-dir "$ANDCROSS_WAVE3_SOURCES"                 # SHA-256 and byte-length check of cached files
+blood/tool wave3 build --cache-dir "$ANDCROSS_WAVE3_SOURCES" --out-dir DIR \
+  --book-out DIR/patristic-wave3.book.jsonl.gz --report DIR/wave3.report.json
+```
+
+It writes the same decompressed JSONL records (`early_christian.wave3.points.jsonl.gz`, `early_christian_orig.wave3.points.jsonl.gz`, and optional
+`andcross-book/1` output) and the same `wave3.report.json` to the byte as `build_wave3.py` does, in about 3 seconds for all 26 works (9,846 passages).
+Compressed `.jsonl.gz` bytes differ because Blood uses its own gzip compressor. `wave3/compare_wave3.py` holds the two against each other, on damaged
+inputs and broken manifests too.
 
 A points file (`andcross-points-tsv/1`) is gzipped lines of five tab-separated fields, in order of id:
 

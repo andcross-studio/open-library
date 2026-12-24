@@ -1,1 +1,1 @@
-Workspace { members: ["library", "openlib", "gate", "licences", "release", "nfc", "textkit", "syriac", "latin"] }
+Workspace { members: ["library", "openlib", "gate", "licences", "release", "nfc", "textkit", "syriac", "latin", "wave3"] }
