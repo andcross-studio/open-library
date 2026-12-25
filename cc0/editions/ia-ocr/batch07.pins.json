@@ -1586,33 +1586,6 @@
    "file_bytes": 81991
   },
   {
-   "ia_identifier": "28273920.4845.emory.edu",
-   "col_id": "col:1252",
-   "title": "Africa and the American Negro : addresses and proceedings of the Congress on Africa, held under the auspices of the Stewart Missionary Foundation for Africa of Gammon Theological Seminary, in connection with the Cotton States and International Exposition, December 13-15, 1895",
-   "author": "Congress on Africa (1895 : Atlanta, Ga.); Bowen, J. W. E. (John Wesley Edward), 1855-1933; Stewart Missionary Foundation for Africa; Gammon Theological Seminary",
-   "pub_year": 1896,
-   "scan_url": "https://archive.org/details/28273920.4845.emory.edu",
-   "title_page_url": null,
-   "leaf_url": null,
-   "ia_files": {
-    "28273920_4845_djvu.txt": {
-     "md5": "71b311717b2d3801adc12673048e6b32",
-     "sha1": "b06a39d87583c06655a90cab79da1a0e5dfe4767",
-     "size": "691411"
-    }
-   },
-   "rights_basis": [
-    "US: published 1896 <= 1930",
-    "basis: author-death; life+70: Bowen, J. W. E. (John Wesley Edward), 1855-1933 d. 1933 (IA creator authority dates)",
-    "front matter through the title page (OCR text, no page index) checked: no later year, no other named contributor"
-   ],
-   "text_status": "uncorrected IA OCR",
-   "passages": 1750,
-   "file": "28273920.4845.emory.edu.ia-ocr.jsonl.gz",
-   "file_sha256": "ca5b005392385a64b2ec3315569f4cceba2635765298ccc458e61b86e6359142",
-   "file_bytes": 275923
-  },
-  {
    "ia_identifier": "adescriptionqua00bowngoog",
    "col_id": "col:1253",
    "title": "A description of the qualifications necessary to a gospel minister",
