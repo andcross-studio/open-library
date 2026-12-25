@@ -16,7 +16,7 @@
    "filename": "open-library-ebible-cohort-01-r20261204T042707Z-bible-cc0-pd.tar.gz",
    "bucket": "cc0-pd",
    "item_count": 9,
-   "sha256": "b83d4c36ca41ba83f949a6aa0cbcabab8885e736fab546718b3bd60868cef7f2",
+   "sha256": "c24740b2a131ab34984da60a92e7b8d4457f5a65465ef48c053a1d8496c21a3f",
    "url": "https://github.com/andcross-studio/open-library/releases/download/ebible-cohort-01-r20261204T042707Z/open-library-ebible-cohort-01-r20261204T042707Z-bible-cc0-pd.tar.gz"
   }
  ],
@@ -915,31 +915,6 @@
     "license_evidence_sha256": "a18e2ef85011431f1e44630ba5abe38bf263b8db4c22663f5ef53e26d36a8924"
    },
    "pd_basis": "Hawaiian Bible, 1868 revision by the missionaries (published 1868; the translators died in the 19th century)."
-  },
-  {
-   "archive_path": "files/he-bible/bible_he-bible@v1.points.tsv.gz",
-   "attribution": "Public-domain basis: Translated by Franz Delitzsch (1813–1890) (copyright page). Source: https://ebible.org/find/details.php?id=heb. Pins: USFM zip sha256 0e62d1d3596a3a2862d257ee59f3cef0354104a574369bc2c39b47d457313451; licence page https://ebible.org/heb/copr.htm sha256 ef8b7930d9b00d321afb4af908d444d5235ae3d428e38e4bf27ce8b2ec9df477.",
-   "bucket": "cc0-pd",
-   "bytes": 6053986,
-   "category": "bible",
-   "id": "he-bible",
-   "language": "he",
-   "license": "Public Domain",
-   "sha256": "8543b2a5f495678da16d8f277a016a97ea956af9fe5e8d2aeba39ad15cee44a9",
-   "title": "Modern Hebrew Bible",
-   "archive": "open-library-ebible-cohort-01-r20261204T042707Z-bible-cc0-pd.tar.gz",
-   "ebible_id": "heb",
-   "script": "Hebr",
-   "direction": "rtl",
-   "books": 66,
-   "verse_count": 31102,
-   "source": {
-    "zip": "https://ebible.org/Scriptures/heb_usfm.zip",
-    "zip_sha256": "0e62d1d3596a3a2862d257ee59f3cef0354104a574369bc2c39b47d457313451",
-    "license_evidence": "https://ebible.org/heb/copr.htm",
-    "license_evidence_sha256": "ef8b7930d9b00d321afb4af908d444d5235ae3d428e38e4bf27ce8b2ec9df477"
-   },
-   "pd_basis": "Translated by Franz Delitzsch (1813–1890) (copyright page)."
   },
   {
    "archive_path": "files/he-lb/bible_he-lb@v1.points.tsv.gz",
