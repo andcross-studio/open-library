@@ -85,6 +85,38 @@ class PlateTable(unittest.TestCase):
                     self.assertNotIn(key, r.get("files", {}), r["id"])
 
 
+class ColourRepairs(unittest.TestCase):
+    def test_repairs_recorded(self):
+        rows = [r for r in load("plates.json")["plates"] if r["colour"].get("repair")]
+        self.assertEqual(len(rows), 19)
+        for r in rows:
+            c, (W, H) = r["colour"], r["geometry"]["size"]
+            self.assertEqual(c["repair"]["method"], "ground-ab-v1", r["id"])
+            self.assertRegex(c["model_pixels_sha256"], HEX)
+            self.assertNotEqual(c["model_pixels_sha256"], c["pixels_sha256"], r["id"])
+            for x, y, w, h in c["repair"]["boxes"]:
+                self.assertTrue(x >= 0 and y >= 0 and w > 0 and h > 0 and x + w <= W and y + h <= H, r["id"])
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy") and importlib.util.find_spec("cv2"), "needs NumPy and OpenCV")
+    def test_repair_takes_the_grounds_colour_and_keeps_the_lines(self):
+        import cv2
+        import numpy as np
+        import repair
+        lab = np.zeros((400, 1290, 3), np.float32)
+        lab[..., 0] = 80
+        lab[::4, :, 0] = 35  # the engraving's lines
+        lab[..., 2] = 4
+        lab[200:212, 500:660, 1:] = (-35, 60)  # the streak
+        lab[200:212, 900:1000, 1:] = (-35, 60)  # a green that is meant to be there: no box
+        im = (np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2BGR), 0, 1) * 255).round().astype(np.uint8)
+        out = repair.repair(im, [[500, 200, 160, 12]])
+        was, now = (cv2.cvtColor(i.astype(np.float32) / 255, cv2.COLOR_BGR2Lab) for i in (im, out))
+        self.assertGreater(float(now[195:217, 480:680, 1].min()), -6)
+        self.assertLess(float(now[195:217, 480:680, 2].max()), 12)
+        self.assertLess(float(abs(now[190:222, 470:690, 0] - was[190:222, 470:690, 0]).mean()), 2.5)
+        self.assertTrue((out[:, 760:] == im[:, 760:]).all() and (out[:150] == im[:150]).all())
+
+
 class ReleasePins(unittest.TestCase):
     def test_release_json(self):
         p = HERE / "release.json"

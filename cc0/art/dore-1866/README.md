@@ -97,6 +97,13 @@ NumPy 2.5.5, OpenCV 5.1.0, weights sha256 `d81711971ec59200da26d5e8a1afae8dd3778
 - **Colour made elsewhere** can replace it with `colour.py import`, which checks its size and that its lightness is
   the processed plate's.
 
+**Repaired green streaks.** On bright, nearly colourless sky or water the model sometimes paints a small green streak
+that is in no scan, most often along a horizon. All 242 colour plates were searched for them by colour and then by eye;
+19 have them (010, 011, 012, 013, 015, 017, 032, 045, 049, 053, 075, 130, 139, 143, 167, 171, 172, 177, 181).
+`repair.py` gives each streak the colour of the ground around it and leaves the lightness alone, so the engraved lines
+do not change. `colour.repair.boxes` records where, and `colour.model_pixels_sha256` is the plate before the repair.
+`colour.py run` applies the repairs itself; `colour.py repair` applies them to the colour plates of `dore-1866-v1`.
+
 `colour.ok: false` marks a colouring the editors turned down; the app then shows the engraving.
 
 ## Reproduce
@@ -109,13 +116,15 @@ python3 -I dore1866.py process --cache .data/cache --out .data/out     # measure
 python3 -I dore1866.py merge --cache .data/cache --out .data/out
 python3 -I colour.py run --repo DDColor --weights pytorch_model.bin --out .data/out
 python3 -I dore1866.py thumbs --out .data/out
-python3 -I dore1866.py pack --cache .data/cache --out .data/out --dist dist/dore-1866-v1 --tag dore-1866-v1
-python3 -I dore1866.py verify dist/dore-1866-v1
+python3 -I dore1866.py pack --cache .data/cache --out .data/out --dist dist/dore-1866-v2 --tag dore-1866-v2
+python3 -I dore1866.py verify dist/dore-1866-v2
 ```
 
 `.data/` and `dist/` are git-ignored.
 
 ## Status
+
+`dore-1866-v2` (2026-12-28) repairs the 19 plates' green streaks; every other image is the same file as in `dore-1866-v1`.
 
 The 243 plates are measured and cut with crop A, and all 243 pass every bar, including the per-segment sliver check (each edge judged in 10 segments, so a light sliver near one corner cannot hide in a whole-edge mean). 242 are coloured: dore-073 failed the residue bar in colour and ships in black and white. Faint borders use hand-checked seed corners (`override.seed_corners`); pages bowed into an S use a cubic mesh fallback.
 the archives until they are fixed, by hand corners in `override` or a better fit.

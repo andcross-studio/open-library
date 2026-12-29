@@ -3006,8 +3006,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "b6bdd479f0aeef2334e39a21af712d5fe87953553a28b0ca24004b9327bf3290",
-    "processed_sha256": "05adb41c7f2a4668b4b30a657271f5de35e416453811a6053572bc3c1d790c2b"
+    "pixels_sha256": "c2cdf0692afe447f67c9648f9fafe3175cd8b711dcd29dc86c7e61356086d8df",
+    "processed_sha256": "05adb41c7f2a4668b4b30a657271f5de35e416453811a6053572bc3c1d790c2b",
+    "model_pixels_sha256": "b6bdd479f0aeef2334e39a21af712d5fe87953553a28b0ca24004b9327bf3290",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1629,
+       1093,
+       50,
+       20
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -3022,8 +3034,8 @@
     },
     "colourized": {
      "path": "colourized/dore-010.png",
-     "sha256": "adea7bda24fac0a7af4d56c4d0b264ec653d0d344c821e452881df84cd67fdc8",
-     "bytes": 16713400
+     "sha256": "a97db78e5421adf7b3cb8c6b2d1d226c611d27a3fcbdd851f0b131cacebda85c",
+     "bytes": 16712722
     },
     "thumbnail": {
      "path": "thumbnails/dore-010.jpg",
@@ -3032,8 +3044,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-010-colour.jpg",
-     "sha256": "a37b3a7d609baf9e7f7e8a371a774cf4c7b60cc98bed45cde74bb59eb2400981",
-     "bytes": 92225
+     "sha256": "7fb2063caa25ad744aee909ae86ed62a17f6f46d734da6e97aa1d4f826ca8d51",
+     "bytes": 92216
     }
    },
    "thumbnail": "thumbnails/dore-010.jpg"
@@ -3313,8 +3325,26 @@
      },
      "pass": true
     },
-    "pixels_sha256": "85b473dfe898e60baa90193cf73fe23a38297d34a7419ce3e96e2bb2b632f009",
-    "processed_sha256": "a202c96e80c543a38ca8a3c9da7db5417f7ce51cb9ae5a4fac3f5acc87c951f7"
+    "pixels_sha256": "a5d2b4998ee8e51fd5d7fdcee11eca64ebb0d4f8e609a546e79eeb7e186e0a24",
+    "processed_sha256": "a202c96e80c543a38ca8a3c9da7db5417f7ce51cb9ae5a4fac3f5acc87c951f7",
+    "model_pixels_sha256": "85b473dfe898e60baa90193cf73fe23a38297d34a7419ce3e96e2bb2b632f009",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       2064,
+       1820,
+       95,
+       28
+      ],
+      [
+       1658,
+       1820,
+       75,
+       22
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -3329,8 +3359,8 @@
     },
     "colourized": {
      "path": "colourized/dore-011.png",
-     "sha256": "134c2a814c23234513a24738021979cc25f0d0ab94b49ca708728f6d55ee5e6b",
-     "bytes": 14660099
+     "sha256": "24f548c8cbfc9e41368d3490dc5b22b8386e6e2ae7f7e0d38743efa60057c0a8",
+     "bytes": 14657052
     },
     "thumbnail": {
      "path": "thumbnails/dore-011.jpg",
@@ -3339,8 +3369,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-011-colour.jpg",
-     "sha256": "fe289c76c9da8201871f4c2ef4f83bbff02d504574c91c5235cb8f4bdfebfad7",
-     "bytes": 92500
+     "sha256": "bbf32eed24bd3c4f39e6b4f8b8330c248a63050d36f049de034d61250e8ed4b3",
+     "bytes": 92477
     }
    },
    "thumbnail": "thumbnails/dore-011.jpg"
@@ -3604,8 +3634,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "e56e769fdc23cd98040d67c92bcd6368a946d8677d1816d53519ad421d3293db",
-    "processed_sha256": "b5b12f90b73e3975dcc2a5606da90ad3920629f25d6ca20117b1788b11953c9f"
+    "pixels_sha256": "163710b5c33d5dfc87b47408de114d38ee7551228881c78b30e5c308614158e4",
+    "processed_sha256": "b5b12f90b73e3975dcc2a5606da90ad3920629f25d6ca20117b1788b11953c9f",
+    "model_pixels_sha256": "e56e769fdc23cd98040d67c92bcd6368a946d8677d1816d53519ad421d3293db",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       851,
+       882,
+       162,
+       15
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -3620,8 +3662,8 @@
     },
     "colourized": {
      "path": "colourized/dore-012.png",
-     "sha256": "f3ba25f7f8f7d17385e475c7549dfcd5be7a5611b1b462a5c9d5d3da47214415",
-     "bytes": 11984965
+     "sha256": "12655865f570df6b6e80a26e933dce766971c09a79cc624d21c6f3d986e2c807",
+     "bytes": 11982890
     },
     "thumbnail": {
      "path": "thumbnails/dore-012.jpg",
@@ -3630,8 +3672,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-012-colour.jpg",
-     "sha256": "3e7b8c2de2c2709fcd43b13ff957dd257e301acb689930b5bb84993caf2f38a5",
-     "bytes": 55587
+     "sha256": "772a0f6d38eedc20fe69c0dde90a23bc682ac7a8d22456b160581338330dfd47",
+     "bytes": 55551
     }
    },
    "thumbnail": "thumbnails/dore-012.jpg"
@@ -3906,8 +3948,26 @@
      },
      "pass": true
     },
-    "pixels_sha256": "6b1aec7c4988ee4e20e5f65f5f1e06b9229b21516faf009b43c1c4de7fc17da0",
-    "processed_sha256": "8f4f6be122529a19bbec39038b003de1adf580c270f3eedc53cc6c59e08a63ac"
+    "pixels_sha256": "b3f55e7faf835739bbd64d81b3ac40a2bf875b3cff98bf317918e77857a0eab9",
+    "processed_sha256": "8f4f6be122529a19bbec39038b003de1adf580c270f3eedc53cc6c59e08a63ac",
+    "model_pixels_sha256": "6b1aec7c4988ee4e20e5f65f5f1e06b9229b21516faf009b43c1c4de7fc17da0",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1355,
+       1069,
+       309,
+       25
+      ],
+      [
+       1478,
+       555,
+       62,
+       23
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -3922,8 +3982,8 @@
     },
     "colourized": {
      "path": "colourized/dore-013.png",
-     "sha256": "8742f016353a078794d446f1ab34fe7ed2508b95c19f18fec483265212c21068",
-     "bytes": 14637393
+     "sha256": "26c196a42c6b67155436dddd2a1f0a3c4543c434dec2635e8667cc8a6ae77a9a",
+     "bytes": 14633365
     },
     "thumbnail": {
      "path": "thumbnails/dore-013.jpg",
@@ -3932,8 +3992,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-013-colour.jpg",
-     "sha256": "ade1f0f4f80cbfc9b4832a24713566af9d665e05b3771754c18ed1c38f6b0c73",
-     "bytes": 78948
+     "sha256": "7e8352418ddfffce45d487db320fcda3a5b0673451e8045b01ff95605f7ccde1",
+     "bytes": 78870
     }
    },
    "thumbnail": "thumbnails/dore-013.jpg"
@@ -4553,8 +4613,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "a7c667fde8c0aa043f00a8e02c1a70ace0dba453fa9ea2e58588240d4e89b09d",
-    "processed_sha256": "3ca088e0d8c7ac443d4af611f06c96d9d6514aca5d50ade8353a1c7501dfcfaa"
+    "pixels_sha256": "6e1d2e4ef7380968050b8de5f4da18438bc47592d04562c78ae13ed4ecba4bd9",
+    "processed_sha256": "3ca088e0d8c7ac443d4af611f06c96d9d6514aca5d50ade8353a1c7501dfcfaa",
+    "model_pixels_sha256": "a7c667fde8c0aa043f00a8e02c1a70ace0dba453fa9ea2e58588240d4e89b09d",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1978,
+       1463,
+       118,
+       22
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -4569,8 +4641,8 @@
     },
     "colourized": {
      "path": "colourized/dore-015.png",
-     "sha256": "40cf63ce280b65f44b91c4e984d6aef159af78f641fdfdb2781f3dc2cb381172",
-     "bytes": 15128057
+     "sha256": "41c4c71e208d4e0934ea5388cba456ca0f501f963afc8ee87e28471a7f831e0e",
+     "bytes": 15126855
     },
     "thumbnail": {
      "path": "thumbnails/dore-015.jpg",
@@ -4579,8 +4651,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-015-colour.jpg",
-     "sha256": "ef0fefbdd2f1f3e689c311efbf79e18696694038904a5adefc4738700bf7c972",
-     "bytes": 77028
+     "sha256": "70982c264abe0d5d3bbdcf3105a202002589aa0be043f04dc626b2cbb802077d",
+     "bytes": 77013
     }
    },
    "thumbnail": "thumbnails/dore-015.jpg"
@@ -5147,8 +5219,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "c56700feb6ec1e00f4b190f606ca2b1665297701c81a4242e8616a9266ed1eaf",
-    "processed_sha256": "34671cd5c0c7388ab57f59cad69a1ca5dabd79ba84dab2f97ddfac653b87497c"
+    "pixels_sha256": "9c9fb365b0a49b29487a8c59f09579065af6ef24ed155f85d21cb981b235e08d",
+    "processed_sha256": "34671cd5c0c7388ab57f59cad69a1ca5dabd79ba84dab2f97ddfac653b87497c",
+    "model_pixels_sha256": "c56700feb6ec1e00f4b190f606ca2b1665297701c81a4242e8616a9266ed1eaf",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1618,
+       1011,
+       128,
+       22
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -5163,8 +5247,8 @@
     },
     "colourized": {
      "path": "colourized/dore-017.png",
-     "sha256": "8031a2eb629c269af0bea36501783bca89ca7183261b13e8f5bfe5bc7d42ffd8",
-     "bytes": 15731063
+     "sha256": "5f2bb20b51a21376080e39de79f36daa853c8567aea1f16c4f59ebc840a76878",
+     "bytes": 15729447
     },
     "thumbnail": {
      "path": "thumbnails/dore-017.jpg",
@@ -5173,8 +5257,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-017-colour.jpg",
-     "sha256": "aaae1ba123221604f385c8f252928bddf67097ee035675e00bb1012add88a5c1",
-     "bytes": 95384
+     "sha256": "91b89b99af1a30f59a3f631f5b63b13c7d204c5cc3cd65cca292692286e8b6ae",
+     "bytes": 95370
     }
    },
    "thumbnail": "thumbnails/dore-017.jpg"
@@ -9725,8 +9809,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "1673311d7b4a0363f6e6d309d819dcafa7048d35e536867208819b8ecbc3f045",
-    "processed_sha256": "04b52a2c95a97120f2d7a5a555a79d6ad6dc42a96c130c59a4c79afefb6d8a2c"
+    "pixels_sha256": "aa0f081aa205ff095cd09996cbe07fb6ba31777282ff59f84d59f0746040dbad",
+    "processed_sha256": "04b52a2c95a97120f2d7a5a555a79d6ad6dc42a96c130c59a4c79afefb6d8a2c",
+    "model_pixels_sha256": "1673311d7b4a0363f6e6d309d819dcafa7048d35e536867208819b8ecbc3f045",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1053,
+       855,
+       87,
+       24
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -9741,8 +9837,8 @@
     },
     "colourized": {
      "path": "colourized/dore-032.png",
-     "sha256": "3fb9e25379c804593f2823adf2d15923cba6f9c5ca65e6949a2ee13fdb08bb1b",
-     "bytes": 14407793
+     "sha256": "84085508b6437ede4a096f026f0b09f9a996fb2577d60ed94b6e27bac481053d",
+     "bytes": 14406202
     },
     "thumbnail": {
      "path": "thumbnails/dore-032.jpg",
@@ -9751,8 +9847,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-032-colour.jpg",
-     "sha256": "01b6be6eec25947869e63295cfff1eeccb0bfc0d9a23ea1b9a9c0fd9477d6d65",
-     "bytes": 72953
+     "sha256": "deec4b89f70ed58a05e85c144e5de1572ac4d44b0b9014a761a6e3001dcd1688",
+     "bytes": 73000
     }
    },
    "thumbnail": "thumbnails/dore-032.jpg"
@@ -13819,8 +13915,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "e6159e18d944555a4377c5600b3370b620f771338bff09a700d9c493fb78d205",
-    "processed_sha256": "e7947e8407b1f0295fa7f5638d47b1a944323f0eddbb462bd301ed547a2bdf3a"
+    "pixels_sha256": "4b23b2bef58edc6ef594481c79d78020d309a2a00d6b394a8936978185b4c110",
+    "processed_sha256": "e7947e8407b1f0295fa7f5638d47b1a944323f0eddbb462bd301ed547a2bdf3a",
+    "model_pixels_sha256": "e6159e18d944555a4377c5600b3370b620f771338bff09a700d9c493fb78d205",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1239,
+       700,
+       59,
+       22
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -13835,8 +13943,8 @@
     },
     "colourized": {
      "path": "colourized/dore-045.png",
-     "sha256": "cb62ba59d02242e0da3d8e6eba0c3885aed1b692d2abaf83df37c3f97162129f",
-     "bytes": 14823914
+     "sha256": "ea05b0109566bd7a934cddfca1a4b1ee89bbaf4c38ac3fc79fcbf00a9c1181aa",
+     "bytes": 14823144
     },
     "thumbnail": {
      "path": "thumbnails/dore-045.jpg",
@@ -13845,8 +13953,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-045-colour.jpg",
-     "sha256": "9c3199a930d7bd8bdffbafae4c5b658287f692b7683855a2bee703516f13fbd2",
-     "bytes": 86974
+     "sha256": "a67eb625f86a174d3788ce3d68da06f7edd00a9d4686cb0e7b3f23803690b2a8",
+     "bytes": 86960
     }
    },
    "thumbnail": "thumbnails/dore-045.jpg"
@@ -15029,8 +15137,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "3e975e4763f3763a378b4ab571f850c632bf48ff57c4c8159830a72c0ec2e894",
-    "processed_sha256": "4cc8fa170ffddb77e2546cf79e6fea459e93434310782c377af31c871d3397fb"
+    "pixels_sha256": "3f46817b3c4a12dcc416f6be5fa8ce93515b06b78745b1630251cf98b7245716",
+    "processed_sha256": "4cc8fa170ffddb77e2546cf79e6fea459e93434310782c377af31c871d3397fb",
+    "model_pixels_sha256": "3e975e4763f3763a378b4ab571f850c632bf48ff57c4c8159830a72c0ec2e894",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1041,
+       1991,
+       43,
+       24
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -15045,8 +15165,8 @@
     },
     "colourized": {
      "path": "colourized/dore-049.png",
-     "sha256": "ef13c6c41114e7707259fb9638aae7f382f87667f4f1d9d0312f645ebc98b1a6",
-     "bytes": 16046820
+     "sha256": "7cd780bbab3314ff58d2703791cf76729762763feb24dcf1f417607eafee2319",
+     "bytes": 16046313
     },
     "thumbnail": {
      "path": "thumbnails/dore-049.jpg",
@@ -15055,8 +15175,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-049-colour.jpg",
-     "sha256": "657070de13564a918b5b9f340f1e62210be01466d2afe1544d4d45e3b7e11347",
-     "bytes": 104204
+     "sha256": "a2cdebfe5ee18622a1c6870d4e2734e4d7b99d2cce0299deafa1b3282ac6f5be",
+     "bytes": 104195
     }
    },
    "thumbnail": "thumbnails/dore-049.jpg"
@@ -16272,8 +16392,26 @@
      },
      "pass": true
     },
-    "pixels_sha256": "6f76acc0588536112fa5ad7c6ff749c30ce10e2d4283535fa2c675dc2c7580b9",
-    "processed_sha256": "26e654e9ebe0ec72e440443e39e23407fa1be4960a57294df962b5f5ee959299"
+    "pixels_sha256": "38889f941f23fd4a6ce8a076246f73fa30c424423f48ed80a6dd7550cb9aa433",
+    "processed_sha256": "26e654e9ebe0ec72e440443e39e23407fa1be4960a57294df962b5f5ee959299",
+    "model_pixels_sha256": "6f76acc0588536112fa5ad7c6ff749c30ce10e2d4283535fa2c675dc2c7580b9",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       747,
+       1159,
+       109,
+       24
+      ],
+      [
+       800,
+       1318,
+       105,
+       18
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -16288,8 +16426,8 @@
     },
     "colourized": {
      "path": "colourized/dore-053.png",
-     "sha256": "9f4acfc449a07d48abd46885c557e136b27337541ef3043ac1b2923ee688d2f5",
-     "bytes": 16754616
+     "sha256": "34318b62d5ee5087d5645f3a63e194f6c9c8ee05527f47c03efc68cea285e185",
+     "bytes": 16752437
     },
     "thumbnail": {
      "path": "thumbnails/dore-053.jpg",
@@ -16298,8 +16436,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-053-colour.jpg",
-     "sha256": "8210f6e70fda83e3d1441e789d4c801719fa10322cd73dc5c3a9bfec5d1aa61b",
-     "bytes": 96341
+     "sha256": "85ef7a5345f358a044801c05edc5f43904c793f77a98398ae81198580b3f242c",
+     "bytes": 96328
     }
    },
    "thumbnail": "thumbnails/dore-053.jpg"
@@ -22987,8 +23125,32 @@
      },
      "pass": true
     },
-    "pixels_sha256": "2901e7869ad38b43e44d3fb7e86a79f04ff3d4c725d9dba09f8d21e16d53118c",
-    "processed_sha256": "65ef61dac8cbd6227fbbca9d1629ddd075f6b0ae7f980c150c25d8c8630bb64d"
+    "pixels_sha256": "9eaa7f7308a6adcd7d8d5945861c808badbd71ebcf6bcee0fb67c4e011d459b8",
+    "processed_sha256": "65ef61dac8cbd6227fbbca9d1629ddd075f6b0ae7f980c150c25d8c8630bb64d",
+    "model_pixels_sha256": "2901e7869ad38b43e44d3fb7e86a79f04ff3d4c725d9dba09f8d21e16d53118c",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       501,
+       893,
+       59,
+       22
+      ],
+      [
+       1747,
+       1272,
+       52,
+       20
+      ],
+      [
+       645,
+       871,
+       52,
+       17
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -23003,8 +23165,8 @@
     },
     "colourized": {
      "path": "colourized/dore-075.png",
-     "sha256": "ba3a242c82993a2841de1bfc1b0f37a86df9def97a6e8c57ca6c2ee9dcd04838",
-     "bytes": 15790391
+     "sha256": "74892252c646568ed57086af178f2d61f8a6b1fe7b9af29f5cea365246f0364b",
+     "bytes": 15789314
     },
     "thumbnail": {
      "path": "thumbnails/dore-075.jpg",
@@ -23013,8 +23175,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-075-colour.jpg",
-     "sha256": "b86951f758bcf18285c57be667c0d5813cb45d04369fa321c201bd8f00d50aa9",
-     "bytes": 86180
+     "sha256": "c9c3f16d81e4c39bfbdfd46b8668c60f9427c1734cb1a71cf3aa5a9a4b3ffcde",
+     "bytes": 86156
     }
    },
    "thumbnail": "thumbnails/dore-075.jpg"
@@ -39490,8 +39652,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "0b8e717a562924c6511116ada896301afddbfafc467e5a7c219dadeec8f11a40",
-    "processed_sha256": "8cf8cc3c60dbb4deb2c6365436906da83a0248765b470eab763b5874192756f9"
+    "pixels_sha256": "45fdd2d51d09db41bdf46cfafd6696bf31096eb4684106c641682fb614340fcf",
+    "processed_sha256": "8cf8cc3c60dbb4deb2c6365436906da83a0248765b470eab763b5874192756f9",
+    "model_pixels_sha256": "0b8e717a562924c6511116ada896301afddbfafc467e5a7c219dadeec8f11a40",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       776,
+       597,
+       30,
+       20
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -39506,8 +39680,8 @@
     },
     "colourized": {
      "path": "colourized/dore-130.png",
-     "sha256": "fe0f7982d5c50b4dcc28a75400d03a7d439302e1be9fe2a8a7b397d8197357bb",
-     "bytes": 15216219
+     "sha256": "592de657be884fee10d376b2a2906759b65642d1c0edb360a512479f6711746d",
+     "bytes": 15215650
     },
     "thumbnail": {
      "path": "thumbnails/dore-130.jpg",
@@ -39516,8 +39690,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-130-colour.jpg",
-     "sha256": "a305d4173208e120e9ed2fb4cbaa6fe9a1c8688d0320bd4e0ae10922fb87165b",
-     "bytes": 88856
+     "sha256": "881a159dc34104a75bae75ec4a716637279fa386bc6fc9a5fa0dc414f325e59d",
+     "bytes": 88844
     }
    },
    "thumbnail": "thumbnails/dore-130.jpg"
@@ -42188,8 +42362,32 @@
      },
      "pass": true
     },
-    "pixels_sha256": "920e86d68f1dd48c109ca2b63bf1bf5eee39ea28a6e8e2a027d090bc27a17e8a",
-    "processed_sha256": "27ba177e8f170d989cd00ee1751db2175354e104cb57d2f19b97f2da2123540c"
+    "pixels_sha256": "16f2a340b27e3990d807de155009fa76cec34173fa2e29eeecee12e9a08a22a2",
+    "processed_sha256": "27ba177e8f170d989cd00ee1751db2175354e104cb57d2f19b97f2da2123540c",
+    "model_pixels_sha256": "920e86d68f1dd48c109ca2b63bf1bf5eee39ea28a6e8e2a027d090bc27a17e8a",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1438,
+       702,
+       196,
+       22
+      ],
+      [
+       1655,
+       702,
+       80,
+       22
+      ],
+      [
+       401,
+       749,
+       109,
+       19
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -42204,8 +42402,8 @@
     },
     "colourized": {
      "path": "colourized/dore-139.png",
-     "sha256": "1061df88c77921ec526e149bf1e5db1c006425b13a8236ed1ac3cdbe42fb470b",
-     "bytes": 16276629
+     "sha256": "4101704207f3cae7901e0dcf70d577ab8bd3de6fbb13ff8b17c1920c2586b5a4",
+     "bytes": 16272378
     },
     "thumbnail": {
      "path": "thumbnails/dore-139.jpg",
@@ -42214,8 +42412,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-139-colour.jpg",
-     "sha256": "63eebd9195c1ce21e1b2790d2f86549c39bcaa0206e48a428ff78b0715e9022e",
-     "bytes": 94881
+     "sha256": "7cb3c504ee689f47090b914b35ef817f81cca7dd26c841b8b4d3191caf0e5942",
+     "bytes": 94846
     }
    },
    "thumbnail": "thumbnails/dore-139.jpg"
@@ -43416,8 +43614,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "b941a2a3bd4a4c1d18e882314c602cd6111baa7453fc45e15d828ec25b466da2",
-    "processed_sha256": "43d34a777cea00a2305a105980927585d9890101c916d8fc8196087ae4e449de"
+    "pixels_sha256": "96bebac24776387b8543446ce99641955730f28e72ae478c587f6bdb58893830",
+    "processed_sha256": "43d34a777cea00a2305a105980927585d9890101c916d8fc8196087ae4e449de",
+    "model_pixels_sha256": "b941a2a3bd4a4c1d18e882314c602cd6111baa7453fc45e15d828ec25b466da2",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1086,
+       1110,
+       34,
+       14
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -43432,8 +43642,8 @@
     },
     "colourized": {
      "path": "colourized/dore-143.png",
-     "sha256": "30c5c83e9d7440353c05b818f8197949e900be5a685acb135259ed3b8920d4ee",
-     "bytes": 11985424
+     "sha256": "b744a6e18bd5d0656a5f4e4f635eee8f36cc79b9f8ef2be28a27e685bdaa7b0f",
+     "bytes": 11985210
     },
     "thumbnail": {
      "path": "thumbnails/dore-143.jpg",
@@ -43442,8 +43652,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-143-colour.jpg",
-     "sha256": "935d688f6e3be7d69bcb09a93eb2fdb533a987a2c89718807094d7911d9a0dbd",
-     "bytes": 51827
+     "sha256": "d1f361e258c53e801b5dec1d86f43780bd3ab965ba32d1660bf71a2ff660cc37",
+     "bytes": 51823
     }
    },
    "thumbnail": "thumbnails/dore-143.jpg"
@@ -50616,8 +50826,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "60512147ebe0e3472f9ad3dce2b2237baab6049bd800199802d802a567371b33",
-    "processed_sha256": "da2ae30f52176d3608ed8a90de2f7bcadd97b3a4c039b6bae43e1175b517457e"
+    "pixels_sha256": "d5a75878a7ff97c951dfc685f5dab4d938e413c7e5931520c310e61124aa1b44",
+    "processed_sha256": "da2ae30f52176d3608ed8a90de2f7bcadd97b3a4c039b6bae43e1175b517457e",
+    "model_pixels_sha256": "60512147ebe0e3472f9ad3dce2b2237baab6049bd800199802d802a567371b33",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       556,
+       1752,
+       316,
+       84
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -50632,8 +50854,8 @@
     },
     "colourized": {
      "path": "colourized/dore-167.png",
-     "sha256": "15f9bb6cd23477508a0bc6ab873a7fc3c0c552ecc879780fb47f3135c96637c7",
-     "bytes": 12158548
+     "sha256": "94020389061b8fb5a85617d76814bdbe1355cd68a1f3c39ae47de4e56bfbf8ce",
+     "bytes": 12146038
     },
     "thumbnail": {
      "path": "thumbnails/dore-167.jpg",
@@ -50642,8 +50864,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-167-colour.jpg",
-     "sha256": "76ad7494abc6b2937ec5802f64afbe96e33b720b7a9458d0179e8a8997debb05",
-     "bytes": 71951
+     "sha256": "35aba2290dbb9382f862473de95e1c2f4f887bfa548f913ba2b2017042fc462a",
+     "bytes": 71888
     }
    },
    "thumbnail": "thumbnails/dore-167.jpg"
@@ -51846,8 +52068,104 @@
      },
      "pass": true
     },
-    "pixels_sha256": "54c14316b11a9cf0ce3d0b1ce1956ec62efe1fc00aaa8b45488c0df9b038f87d",
-    "processed_sha256": "207a4d1c149b97aca247af11f81ccab62053c56a586c7ea4f13349025de9ab79"
+    "pixels_sha256": "8fce82354bb50aee3f140880b647f4d0ba93295c6c72f1a682e755dec4db3dff",
+    "processed_sha256": "207a4d1c149b97aca247af11f81ccab62053c56a586c7ea4f13349025de9ab79",
+    "model_pixels_sha256": "54c14316b11a9cf0ce3d0b1ce1956ec62efe1fc00aaa8b45488c0df9b038f87d",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       707,
+       2910,
+       228,
+       51
+      ],
+      [
+       768,
+       1701,
+       140,
+       31
+      ],
+      [
+       945,
+       2773,
+       215,
+       29
+      ],
+      [
+       751,
+       2581,
+       151,
+       31
+      ],
+      [
+       1585,
+       2989,
+       123,
+       31
+      ],
+      [
+       1070,
+       1480,
+       77,
+       27
+      ],
+      [
+       921,
+       2939,
+       83,
+       29
+      ],
+      [
+       749,
+       3020,
+       83,
+       29
+      ],
+      [
+       521,
+       1371,
+       64,
+       27
+      ],
+      [
+       838,
+       2801,
+       86,
+       25
+      ],
+      [
+       794,
+       1591,
+       77,
+       27
+      ],
+      [
+       755,
+       1454,
+       64,
+       25
+      ],
+      [
+       657,
+       1646,
+       64,
+       22
+      ],
+      [
+       1722,
+       1443,
+       55,
+       55
+      ],
+      [
+       441,
+       1399,
+       49,
+       22
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -51862,8 +52180,8 @@
     },
     "colourized": {
      "path": "colourized/dore-171.png",
-     "sha256": "675fbe1cfb87424017b403ca30435b22b116bcda05b2d335fb8336241e9f40a3",
-     "bytes": 13520795
+     "sha256": "e48c26ac7acac17b1346a15380b6a62343e705bd64c784513b37482be546fb6c",
+     "bytes": 13489219
     },
     "thumbnail": {
      "path": "thumbnails/dore-171.jpg",
@@ -51872,8 +52190,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-171-colour.jpg",
-     "sha256": "53b19d86f370b49a0f7b7ce13eb60c7ac094ca3719e3b9bf5026aa5bb023c918",
-     "bytes": 85772
+     "sha256": "ee6d8fca47b67ec0b34229771fb4e1b95a87cee551a69ff6ddcaee8e3b9cde72",
+     "bytes": 85539
     }
    },
    "thumbnail": "thumbnails/dore-171.jpg"
@@ -52161,8 +52479,26 @@
      },
      "pass": true
     },
-    "pixels_sha256": "821d6ed647e22cd92f900301a0d09f943e3cc73d185fd40db710a9807b88a1c4",
-    "processed_sha256": "6023726d8c28a8e8005822c666ca64141426786aa3fc590a81f7b849e9bf1533"
+    "pixels_sha256": "80db3428e49877327879a9a4c96475dd2015aa548b8c4dfd4551d61843dffa07",
+    "processed_sha256": "6023726d8c28a8e8005822c666ca64141426786aa3fc590a81f7b849e9bf1533",
+    "model_pixels_sha256": "821d6ed647e22cd92f900301a0d09f943e3cc73d185fd40db710a9807b88a1c4",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1883,
+       542,
+       79,
+       27
+      ],
+      [
+       1685,
+       487,
+       70,
+       29
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -52177,8 +52513,8 @@
     },
     "colourized": {
      "path": "colourized/dore-172.png",
-     "sha256": "aa017d5bc72a02311b000e0f1ee160278817380cd2544a121ad2cf8cea513adb",
-     "bytes": 15006736
+     "sha256": "b09a3e48944f56085fdcbc7f40fac5471f5682c347e43bdc17d8739fa33a0263",
+     "bytes": 15003128
     },
     "thumbnail": {
      "path": "thumbnails/dore-172.jpg",
@@ -52187,8 +52523,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-172-colour.jpg",
-     "sha256": "82f347a500210f08c70407a118c47d76fb4dee99fb22258889789ee1c2dae993",
-     "bytes": 91765
+     "sha256": "fc1db5bf30949ee3ca02150504de13454725f48a73c754f7b2969b7e7c88a223",
+     "bytes": 91743
     }
    },
    "thumbnail": "thumbnails/dore-172.jpg"
@@ -53713,8 +54049,32 @@
      },
      "pass": true
     },
-    "pixels_sha256": "812be45f7527bcd61458e556ccbfd96b5e77c69de042cc8e8ccc02c992947fc0",
-    "processed_sha256": "7c4f30a5228c261e486a491fecab8bdcc36b0ab07267f1efdf883a2ed2c111f2"
+    "pixels_sha256": "0645d85815cb69be99069963f4d8947f988d2f4b64214fde7a651bb1fe3ef655",
+    "processed_sha256": "7c4f30a5228c261e486a491fecab8bdcc36b0ab07267f1efdf883a2ed2c111f2",
+    "model_pixels_sha256": "812be45f7527bcd61458e556ccbfd96b5e77c69de042cc8e8ccc02c992947fc0",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       1458,
+       917,
+       110,
+       27
+      ],
+      [
+       967,
+       456,
+       70,
+       29
+      ],
+      [
+       1207,
+       620,
+       53,
+       25
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -53729,8 +54089,8 @@
     },
     "colourized": {
      "path": "colourized/dore-177.png",
-     "sha256": "b8cafd58f5593ce7cf0bf1c85db2cd09f082baec67fe64bf9cdcdd756d59952d",
-     "bytes": 14035599
+     "sha256": "c13da12b897bd2bc5c8fc173b377257d51135690d8b2386cb7dfd7c51ad9c5d0",
+     "bytes": 14030757
     },
     "thumbnail": {
      "path": "thumbnails/dore-177.jpg",
@@ -53739,8 +54099,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-177-colour.jpg",
-     "sha256": "e07d5f6b8f2e8839fd4faea6719567b46ccc0dea5d1c0e9c0eb99e8a92734430",
-     "bytes": 87964
+     "sha256": "3355d839e9ab80197eb409770ab124b72c538f0bb5da8100b8b57a0a6c8ac804",
+     "bytes": 87944
     }
    },
    "thumbnail": "thumbnails/dore-177.jpg"
@@ -54978,8 +55338,20 @@
      },
      "pass": true
     },
-    "pixels_sha256": "8193c6c1d3df47e75051e9c781009d2385adafba92a0375cafcdc24bd36466cc",
-    "processed_sha256": "3ece6f15d46622f0efe21f8bac1a48e9dd89b4d48ed47bddf4367e17252e07d7"
+    "pixels_sha256": "517d8671810025595ed2c0f4e3f4d80251bbb07b433b90d0ac0a086e9db0fda3",
+    "processed_sha256": "3ece6f15d46622f0efe21f8bac1a48e9dd89b4d48ed47bddf4367e17252e07d7",
+    "model_pixels_sha256": "8193c6c1d3df47e75051e9c781009d2385adafba92a0375cafcdc24bd36466cc",
+    "repair": {
+     "method": "ground-ab-v1",
+     "boxes": [
+      [
+       374,
+       2267,
+       101,
+       31
+      ]
+     ]
+    }
    },
    "files": {
     "original": {
@@ -54994,8 +55366,8 @@
     },
     "colourized": {
      "path": "colourized/dore-181.png",
-     "sha256": "9369334a75db1fbeea93be55cd86746605cff9a180bfd03cf05b2e0d3a5c0521",
-     "bytes": 14842906
+     "sha256": "da2dcbe9fd0a60d65ba41b3e6cb503e7c7cf096634ca3feeed7689fc0c8d8e17",
+     "bytes": 14840890
     },
     "thumbnail": {
      "path": "thumbnails/dore-181.jpg",
@@ -55004,8 +55376,8 @@
     },
     "thumbnail_colour": {
      "path": "thumbnails/dore-181-colour.jpg",
-     "sha256": "06b02263e5ebd2fa7bb6fcfc93772d7b1f9da56a6840fded06fc21335475e6eb",
-     "bytes": 84204
+     "sha256": "eb79b86b4e1b491588b5c08b9302c99ec3b28ceb12e3937884aedd7175e5d957",
+     "bytes": 84185
     }
    },
    "thumbnail": "thumbnails/dore-181.jpg"
