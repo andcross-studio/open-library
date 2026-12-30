@@ -18,6 +18,7 @@
 
 ```sh
 cd blood
+./blood pkg fetch  # once, on a fresh machine: the packages in package.lock
 ./blood test      # the tests
 ./blood check && ./blood lint openlib library gate release restoration syriac latin wave3 textkit nfc
 ```

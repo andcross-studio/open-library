@@ -146,6 +146,7 @@ This repository publishes:
 Run the automated hygiene gate and every offline unit test suite across `pipelines/`, `cc0/`, and `scripts/`:
 
 ```bash
+(cd blood && ./blood pkg fetch)   # once, on a fresh machine
 blood/tool gate
 ```
 
