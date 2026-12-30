@@ -17,12 +17,12 @@ no-derivatives. The rules are in [LICENSING.md](LICENSING.md).
 
 ## Quick start
 
-**Download.** Clone the repository, or take the [zip of `master`](https://github.com/andcross-studio/open-library/archive/refs/heads/master.zip).
+**Download.** Clone the repository, or take the [zip of `master`](https://github.com/future-church-company/open-library/archive/refs/heads/master.zip).
 The large editions, alignment databases and OCR outputs are on the
-[releases page](https://github.com/andcross-studio/open-library/releases), with checksums.
+[releases page](https://github.com/future-church-company/open-library/releases), with checksums.
 
 ```sh
-git clone --depth 1 https://github.com/andcross-studio/open-library.git
+git clone --depth 1 https://github.com/future-church-company/open-library.git
 ```
 
 **Use the data with nothing installed.** Everything here is a plain file: tables are tab-separated text, records are JSON, and
@@ -31,7 +31,7 @@ and the archive it is in. For the World English Bible:
 
 ```sh
 grep -h '"bible:web"' data/live/index/bible.jsonl      # its "tag" and "archive"
-base=https://github.com/andcross-studio/open-library/releases/download/TAG
+base=https://github.com/future-church-company/open-library/releases/download/TAG
 curl -fLO "$base/ARCHIVE" && curl -fLO "$base/SHA256SUMS.txt"
 sha256sum --ignore-missing -c SHA256SUMS.txt           # on a Mac: shasum -a 256 --ignore-missing -c SHA256SUMS.txt
 tar -xzf ARCHIVE files/bible.web
@@ -78,7 +78,7 @@ If you use this data in research, please cite it. GitHub's "Cite this repository
 @misc{andcross_open_library,
   author       = {{andcross}},
   title        = {andcross open library: public-domain and openly licensed Christian texts, Bibles and lexicons},
-  url          = {https://github.com/andcross-studio/open-library},
+  url          = {https://github.com/future-church-company/open-library},
   note         = {Dataset. andcross's own work CC0 1.0; sources under their own licences},
   year         = {2026}
 }
@@ -137,7 +137,7 @@ This repository publishes:
 ## Browse recent datasets
 
 - [World Bible verse text, Aramaic and Gothic witnesses, and Odes](data/scripture/december-2026/)
-- [Download editions, alignment databases, source OCR, and checksums](https://github.com/andcross-studio/open-library/releases)
+- [Download editions, alignment databases, source OCR, and checksums](https://github.com/future-church-company/open-library/releases)
 
 ## Quickstart
 

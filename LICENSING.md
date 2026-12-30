@@ -1,6 +1,6 @@
 # Licensing & Public Domain Policy
 
-**andcross-studio/open-library** is a standalone open-source and public-domain repository for classical Christian literature, Public Domain & open-licensed Bibles, transparent "Classic Car Restoration" ledgers, lexicons, morphological tools, interlinear word alignments, citation extractors, and reproducible OCR pipelines.
+**future-church-company/open-library** is a standalone open-source and public-domain repository for classical Christian literature, Public Domain & open-licensed Bibles, transparent "Classic Car Restoration" ledgers, lexicons, morphological tools, interlinear word alignments, citation extractors, and reproducible OCR pipelines.
 
 ## 1. Repository Dedication (`CC0-1.0`)
 

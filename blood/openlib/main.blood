@@ -12,7 +12,7 @@ The andcross open library: public-domain and openly licensed Christian texts.
 Bible ids look like bible:web, books like book:pursuit-of-god. Each file keeps its own licence: see the .meta.json beside it.
 """
 
-const HOME: str = "https://github.com/andcross-studio/open-library/releases/download"
+const HOME: str = "https://github.com/future-church-company/open-library/releases/download"
 const PIECE: u64 = 262_144
 
 /// Something the reader of the message can act on.

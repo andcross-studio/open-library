@@ -24,8 +24,8 @@ Producer: `tools/historic-books/wikisource_pd.py` in theology-books (PR #3574).
 
 | Cohort.part | Tag | Works | Asset | SHA-256 | Bytes |
 |---|---|---|---|---|---|
-| 1.1 | [wikisource-pd-c1p1-r20261204T043407Z](https://github.com/andcross-studio/open-library/releases/tag/wikisource-pd-c1p1-r20261204T043407Z) | 66 | `open-library-wikisource-pd-c1p1-r20261204T043407Z-reference-cc-by-sa.tar.gz` | `6afcb4b765fbd1bb16fadaee78235705c1c15db8a4ae127c10f641bc86182ba3` | 19,860,224 |
-| 1.2 | [wikisource-pd-c1p2-r20261204T043428Z](https://github.com/andcross-studio/open-library/releases/tag/wikisource-pd-c1p2-r20261204T043428Z) | 65 | `open-library-wikisource-pd-c1p2-r20261204T043428Z-reference-cc-by-sa.tar.gz` | `71ab75d770fbbee7f62f4cb2608e57aa4c3867f2d148c144b28a249267a9ff07` | 3,669,956 |
+| 1.1 | [wikisource-pd-c1p1-r20261204T043407Z](https://github.com/future-church-company/open-library/releases/tag/wikisource-pd-c1p1-r20261204T043407Z) | 66 | `open-library-wikisource-pd-c1p1-r20261204T043407Z-reference-cc-by-sa.tar.gz` | `6afcb4b765fbd1bb16fadaee78235705c1c15db8a4ae127c10f641bc86182ba3` | 19,860,224 |
+| 1.2 | [wikisource-pd-c1p2-r20261204T043428Z](https://github.com/future-church-company/open-library/releases/tag/wikisource-pd-c1p2-r20261204T043428Z) | 65 | `open-library-wikisource-pd-c1p2-r20261204T043428Z-reference-cc-by-sa.tar.gz` | `71ab75d770fbbee7f62f4cb2608e57aa4c3867f2d148c144b28a249267a9ff07` | 3,669,956 |
 
 ## Recalled 2026-12-04
 
