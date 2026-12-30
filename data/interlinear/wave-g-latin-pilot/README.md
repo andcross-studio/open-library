@@ -10,4 +10,4 @@ The English and Latin text editions come from the public-domain Wave 3 sources. 
 65.3% and 60.7% of a random sample of 150 right, which isn't good enough. Please don't use them. The works are being
 linked afresh.
 
-[Wave 3 source editions](https://github.com/andcross-studio/open-library/releases/tag/pre800-christian-texts-wave3-r20261203T173130Z)
+[Wave 3 source editions](https://github.com/future-church-company/open-library/releases/tag/pre800-christian-texts-wave3-r20261203T173130Z)

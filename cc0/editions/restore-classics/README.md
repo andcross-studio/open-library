@@ -18,9 +18,9 @@ death-year table and the recorded corrections.
 | Procopius, *Of the Buildings of Justinian* | tr. Aubrey Stewart (d. 1918), Palestine Pilgrims' Text Society, 1888 | author-death |
 | Bernard of Clairvaux, *Sermons on the Song of Songs* | tr. Samuel J. Eales (d. 1896), London: Elliot Stock, 1895 | author-death |
 
-**Release:** [restore-classics-r4-proofread-bernard-lawrence-r20261204T172304Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r4-proofread-bernard-lawrence-r20261204T172304Z), one `cc0-pd` archive,
+**Release:** [restore-classics-r4-proofread-bernard-lawrence-r20261204T172304Z](https://github.com/future-church-company/open-library/releases/tag/restore-classics-r4-proofread-bernard-lawrence-r20261204T172304Z), one `cc0-pd` archive,
 SHA-256 `8d5d7619b1db2f79e300ace9dada10f827c2ed7a19810c91aca7484c9d3c3298`. It supersedes
-[restore-classics-r2-r20261204T170723Z](https://github.com/andcross-studio/open-library/releases/tag/restore-classics-r2-r20261204T170723Z)
+[restore-classics-r2-r20261204T170723Z](https://github.com/future-church-company/open-library/releases/tag/restore-classics-r2-r20261204T170723Z)
 (and r1, kept for the record; r1's Lawrence text was Project Gutenberg #13871, the Revell translation in a setting no
 dated scan reproduces).
 

@@ -41,8 +41,8 @@ spoken forms and tiers.
 
 | Release | Contents | Asset (cc0-pd) | SHA-256 |
 |---|---|---|---|
-| [`hymnals-batch1-r20261204T043447Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch1-r20261204T043447Z) | 32 hymnals (incl. Olney 1779 v2) | `open-library-hymnals-batch1-r20261204T043447Z-reference-cc0-pd.tar.gz` | `694334d9d8f15e2325b31d3c9cc48bb21c54f455d33a7af1c3c2f4ebc2579869` |
-| [`hymnals-batch2-r20261204T043447Z`](https://github.com/andcross-studio/open-library/releases/tag/hymnals-batch2-r20261204T043447Z) | 13 hymnals + cumulative `hymntexts:index` and `crossrefs:hymns` | `open-library-hymnals-batch2-r20261204T043447Z-reference-cc0-pd.tar.gz` | `2720676ce12ddc6621d3ab7bed497eac366e9ea938a821ef3ce3342a99430546` |
+| [`hymnals-batch1-r20261204T043447Z`](https://github.com/future-church-company/open-library/releases/tag/hymnals-batch1-r20261204T043447Z) | 32 hymnals (incl. Olney 1779 v2) | `open-library-hymnals-batch1-r20261204T043447Z-reference-cc0-pd.tar.gz` | `694334d9d8f15e2325b31d3c9cc48bb21c54f455d33a7af1c3c2f4ebc2579869` |
+| [`hymnals-batch2-r20261204T043447Z`](https://github.com/future-church-company/open-library/releases/tag/hymnals-batch2-r20261204T043447Z) | 13 hymnals + cumulative `hymntexts:index` and `crossrefs:hymns` | `open-library-hymnals-batch2-r20261204T043447Z-reference-cc0-pd.tar.gz` | `2720676ce12ddc6621d3ab7bed497eac366e9ea938a821ef3ce3342a99430546` |
 
 These supersede the recalled `hymnals-batch1-r20261203T222748Z`, `hymnals-batch2-r20261204T020454Z` and `hymnals-olney-fix-r20261204T030735Z`.
 
