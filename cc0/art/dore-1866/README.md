@@ -62,11 +62,15 @@ which the iOS Doré lane proved on dore-007 and dore-201 before the full run:
 4. **Crop A, inside the border** (the owner's pick, 2026-12-03). The rectangle moves in by max(3 px, 0.3 % of the
    scan's short side), so no paper and no rule line is left.
 5. **Levels** from the cut plate's own tones.
+6. **The last cut** (`edges.py`, from `dore-1866-v3`). Some edges still showed a pale line 1–3 px wide, too thin for the
+   bar below. Each side is compared, in 24 stretches, with its own plate 10–45 px in, and gives up the fewest px (8 at
+   most) that leave nothing paler than the engraving's own white lines. Where a name is engraved right up to the edge
+   (`signed_edges`, marked by eye) it gives up 2 px at most. `trim` records it, and it is a plain crop: no pixel changes.
 
 **What `plates.json` stores.** Each plate's `geometry` holds: `rotate90` (the quarter turn for plates printed
 sideways), `crop` (the coarse crop, used only when the border can't be fitted: `method: "bbox"`), `method`,
 `corners` (`tl`, `tr`, `br`, `bl` in the scan's pixels), `wh`, `mesh` (per-side quadratics, or null), `mesh_grid`,
-`pad` (negative: inside), `levels`, `override` (any value set by hand, which wins), `size`, `aspect`, and `checks`.
+`pad` (negative: inside), `levels`, `trim` and `signed_edges` (the last cut), `override` (any value set by hand, which wins), `size`, `aspect`, and `checks`.
 
 **Measuring never moves a pixel.** Measuring uses NumPy and OpenCV. Applying (`rectify.apply`) uses Pillow and plain
 Python only: one bicubic resample, then the levels table. So the published pixels depend only on Pillow 10.4.0 and
@@ -97,6 +101,10 @@ NumPy 2.5.5, OpenCV 5.1.0, weights sha256 `d81711971ec59200da26d5e8a1afae8dd3778
 - **Colour made elsewhere** can replace it with `colour.py import`, which checks its size and that its lightness is
   the processed plate's.
 
+**The colour is made before the last cut**, and cropped with its plate. `colour.made_from_sha256` is the plate the model
+was given (`dore1866.py render --untrimmed` makes it again), and `colour.processed_sha256` the one published beside it.
+The repair boxes below are on the plate before the cut.
+
 **Repaired green streaks.** On bright, nearly colourless sky or water the model sometimes paints a small green streak
 that is in no scan, most often along a horizon. All 242 colour plates were searched for them by colour and then by eye;
 28 have them
@@ -117,14 +125,18 @@ python3 -I dore1866.py fetch --cache .data/cache
 python3 -I dore1866.py process --cache .data/cache --out .data/out     # measure, cut, check the bars
 python3 -I dore1866.py merge --cache .data/cache --out .data/out
 python3 -I colour.py run --repo DDColor --weights pytorch_model.bin --out .data/out
-python3 -I dore1866.py thumbs --out .data/out
-python3 -I dore1866.py pack --cache .data/cache --out .data/out --dist dist/dore-1866-v2 --tag dore-1866-v2
-python3 -I dore1866.py verify dist/dore-1866-v2
+python3 -I dore1866.py trim --src .data/out --out .data/trimmed       # the last cut
+python3 -I dore1866.py thumbs --out .data/trimmed
+python3 -I dore1866.py pack --cache .data/cache --out .data/trimmed --dist dist/dore-1866-v3 --tag dore-1866-v3
+python3 -I dore1866.py verify dist/dore-1866-v3
 ```
 
 `.data/` and `dist/` are git-ignored.
 
 ## Status
+
+`dore-1866-v3` (2027-01-01) takes the last pale lines off the edges: 581 sides of 229 plates, 8 px at most. Nothing else
+changed, so every picture is the one in `dore-1866-v2` without its `trim`.
 
 `dore-1866-v2` (2027-01-01) repairs the 28 plates' green streaks; every other image is the same file as in `dore-1866-v1`.
 

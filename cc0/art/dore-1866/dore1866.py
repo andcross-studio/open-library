@@ -23,6 +23,8 @@ Commands (Python 3.10+, Pillow, NumPy and OpenCV at the versions above; nothing 
            when a bar fails, processed-failed/<id>.png, plus geometry/<id>.json; `--shard K/N` runs in parallel
   merge    fold geometry/<id>.json into plates.json
   render   reproduce processed/<id>.png from the stored parameters alone (Pillow only)
+  trim     the last cut (edges.py): measure both versions of each plate in --src, record `trim`, and write them cropped
+           to --out; the colour is made before this step, on `render --untrimmed`'s plates
   thumbs   write thumbnails/<id>.jpg (and <id>-colour.jpg once colourized/<id>.png exists), 512 px wide
   sheet    a contact sheet of every processed plate (for review; never published)
   pack     the release archives, one per variant (originals, processed, colourized, thumbnails), each a deterministic
@@ -34,9 +36,10 @@ Commands (Python 3.10+, Pillow, NumPy and OpenCV at the versions above; nothing 
   python3 dore1866.py process --cache .data/cache --out .data/out
   python3 dore1866.py merge --out .data/out
   python3 colour.py --out .data/out ...            (the colour step, see colour.py)
-  python3 dore1866.py thumbs --out .data/out
-  python3 dore1866.py pack --cache .data/cache --out .data/out --dist dist/dore-1866-v1 --tag dore-1866-v1
-  python3 dore1866.py verify dist/dore-1866-v1
+  python3 dore1866.py trim --src .data/out --out .data/trimmed
+  python3 dore1866.py thumbs --out .data/trimmed
+  python3 dore1866.py pack --cache .data/cache --out .data/trimmed --dist dist/dore-1866-v3 --tag dore-1866-v3
+  python3 dore1866.py verify dist/dore-1866-v3
 
 The same inputs give the same bytes: fixed encoder settings, no metadata or timestamps, sorted archives with mtime 0.
 Downloads are data: nothing in them is executed, and archive members are plain files only.
@@ -241,7 +244,10 @@ def cmd_merge(a: argparse.Namespace) -> int:
     for row in doc["plates"]:
         f = out / "geometry" / ("%s.json" % row["id"])
         if f.exists():
-            row["geometry"] = load_json(f)
+            signed = row["geometry"].get("signed_edges")
+            row["geometry"] = load_json(f)  # measured again: `trim` is for the old cut, so it goes
+            if signed:
+                row["geometry"]["signed_edges"] = signed
             n += 1
             c = row["geometry"].get("checks", {})
             if "paper" not in c:  # the scan's paper level, for the colour plate's residue check
@@ -266,16 +272,79 @@ def cmd_render(a: argparse.Namespace) -> int:
         if not g.get("checks", {}).get("pass"):
             continue
         scan = open_scan(cache.get(row["id"], row["source"]), int(g.get("rotate90", 0)))
-        im = rectify.apply(scan, g)
+        im = rectify.apply(scan, {**g, "trim": None} if a.untrimmed else g)
         buf = io.BytesIO()
         im.save(buf, "PNG", compress_level=9)
         data = buf.getvalue()
-        want = row.get("files", {}).get("processed", {}).get("sha256")
+        want = (row["colour"].get("made_from_sha256") if a.untrimmed else
+                row.get("files", {}).get("processed", {}).get("sha256"))
         if want and sha256_bytes(data) != want:
             bad += 1
             print("%s: differs from the published sha256" % row["id"])
         write_atomic(out / ("%s.png" % row["id"]), data)
     print("ok" if not bad else "%d differ" % bad)
+    return 1 if bad else 0
+
+
+def trim_one(job: Tuple[Dict[str, Any], str, str]) -> Tuple[str, Dict[str, Any], Dict[str, Any], List[str]]:
+    """One plate's last cut: its geometry and colour records, and what is wrong with it."""
+    import cv2
+    import edges
+    import rectify
+    from PIL import Image
+    row, src, out = job
+    pid, g, c, bad = row["id"], dict(row["geometry"]), dict(row["colour"]), []
+    grey = Path(src) / "processed" / ("%s.png" % pid)
+    tint = Path(src) / "colourized" / ("%s.png" % pid)
+    made_from = c.get("made_from_sha256") or c.get("processed_sha256")
+    if tint.exists() and made_from != sha256_file(grey):
+        raise SystemExit("%s: --src holds no untrimmed plate (see `render --untrimmed`)" % pid)
+    im = Image.open(grey)
+    bgr = cv2.imread(str(tint), cv2.IMREAD_COLOR) if tint.exists() else None
+    both = [im] + ([Image.fromarray(bgr[:, :, ::-1].copy(), "RGB")] if bgr is not None else [])
+    paper = g["checks"]["paper"]
+
+    def fails(trim: List[int]) -> List[str]:
+        return [side for x in both for side, e in rectify.edge_residue(rectify.trimmed(x, trim), paper)["edges"].items()
+                if not e["pass"]]
+
+    g["trim"] = edges.plan(both, g.get("signed_edges", ()), fails)
+    cut = [rectify.trimmed(x, g["trim"]) for x in both]
+    g["size"] = list(cut[0].size)
+    g["aspect"] = round(cut[0].width / float(cut[0].height), 4)
+    g["checks"] = {**g["checks"], "residue": rectify.edge_residue(cut[0], paper)}
+    if not g["checks"]["residue"]["pass"]:
+        bad.append("%s: edge residue in black and white" % pid)
+    buf = io.BytesIO()
+    cut[0].save(buf, "PNG", compress_level=9)
+    write_atomic(Path(out) / "processed" / ("%s.png" % pid), buf.getvalue())
+    if bgr is not None:
+        l, t, r, b = g["trim"]
+        o = bgr[t:bgr.shape[0] - b, l:bgr.shape[1] - r].copy()
+        write_atomic(Path(out) / "colourized" / ("%s.png" % pid),
+                     cv2.imencode(".png", o, [cv2.IMWRITE_PNG_COMPRESSION, 9])[1].tobytes())
+        res = rectify.edge_residue(cut[1], paper)
+        c.update({"made_from_sha256": made_from, "processed_sha256": sha256_bytes(buf.getvalue()),
+                  "pixels_sha256": sha256_bytes(o.tobytes()), "checks": {"residue": res, "pass": res["pass"]}})
+        if not res["pass"]:
+            bad.append("%s: edge residue in colour" % pid)
+    return pid, g, c, bad
+
+
+def cmd_trim(a: argparse.Namespace) -> int:
+    from concurrent.futures import ProcessPoolExecutor
+    if Path(a.src).resolve() == Path(a.out).resolve():
+        raise SystemExit("--out must not be --src: the untrimmed plates are needed again")
+    doc = load_json(PLATES)
+    rows = {r["id"]: r for r in select(doc["plates"], a.only) if r["geometry"].get("checks", {}).get("pass")}
+    bad: List[str] = []
+    with ProcessPoolExecutor(int(a.jobs)) as ex:
+        for pid, g, c, b in ex.map(trim_one, [(r, a.src, a.out) for r in rows.values()]):
+            rows[pid]["geometry"], rows[pid]["colour"] = g, c
+            bad += b
+            print(pid, *g["trim"], flush=True)
+    dump_json(PLATES, doc)
+    print("\n".join(bad) if bad else "ok")
     return 1 if bad else 0
 
 
@@ -514,7 +583,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     cache = os.environ.get("DORE_CACHE", str(HERE / ".data" / "cache"))
     outd = os.environ.get("DORE_OUT", str(HERE / ".data" / "out"))
-    for name in ("fetch", "process", "merge", "render", "thumbs", "sheet"):
+    for name in ("fetch", "process", "merge", "render", "trim", "thumbs", "sheet"):
         p = sub.add_parser(name)
         p.add_argument("--cache", default=cache)
         p.add_argument("--out", default=outd)
@@ -522,6 +591,11 @@ def main(argv: Optional[List[str]] = None) -> int:
         if name == "process":
             p.add_argument("--shard", help="K/N: every Nth plate from the Kth (run N at once, then merge)")
             p.add_argument("--skip-done", action="store_true")
+        if name == "render":
+            p.add_argument("--untrimmed", action="store_true", help="before the last cut: what the colour is made from")
+        if name == "trim":
+            p.add_argument("--src", required=True, help="the untrimmed processed/ and colourized/")
+            p.add_argument("--jobs", default="4")
         if name == "sheet":
             p.add_argument("--file", required=True, help="path prefix; pages are <file>-NN.jpg")
             p.add_argument("--cols", default="4")
@@ -536,7 +610,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     p = sub.add_parser("verify")
     p.add_argument("dist")
     a = ap.parse_args(argv)
-    return {"fetch": cmd_fetch, "process": cmd_process, "merge": cmd_merge, "render": cmd_render, "thumbs": cmd_thumbs,
+    return {"fetch": cmd_fetch, "process": cmd_process, "merge": cmd_merge, "render": cmd_render, "trim": cmd_trim, "thumbs": cmd_thumbs,
             "sheet": cmd_sheet, "pack": cmd_pack, "verify": cmd_verify}[a.cmd](a)
 
 

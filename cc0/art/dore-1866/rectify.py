@@ -16,6 +16,7 @@ Measuring (NumPy and OpenCV; it never moves a pixel that ships) writes these par
   pad         px added on every side of the rectangle (negative: inside the border, crop rule A), or per side
               [left, top, right, bottom]
   levels      black and white points from the cut plate's own tones
+  trim        px taken off [left, top, right, bottom] last of all (edges.py); absent: none. The colour is made before it
   override    any of the above set by hand; wins over every measured value. `seed_corners` (tl, tr, br, bl) instead
               replaces only the detected quad as the starting point: refinement and mesh still run (method "seed")
 
@@ -185,7 +186,15 @@ def apply(scan, geo: Dict[str, Any]):
     g = effective(geo)
     img = warp(scan, g["corners"], g["wh"], g["pad"], g.get("mesh"), int(g.get("mesh_grid", 24)))
     black, white = g["levels"]
-    return img.point(level_lut(int(black), int(white)))
+    return trimmed(img.point(level_lut(int(black), int(white))), g.get("trim"))
+
+
+def trimmed(im, trim: Optional[Sequence[int]]):
+    """The plate without `trim` px on its [left, top, right, bottom]: a crop, so no pixel changes."""
+    if not trim or not any(trim):
+        return im
+    l, t, r, b = trim
+    return im.crop((l, t, im.width - r, im.height - b))
 
 
 def pads_for(size: Tuple[int, int]) -> Tuple[int, int]:

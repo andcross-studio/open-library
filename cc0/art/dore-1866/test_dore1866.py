@@ -11,6 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import edges  # noqa: E402
 import rectify  # noqa: E402  (its image libraries load inside the functions that need them)
 
 HEX = re.compile(r"^[0-9a-f]{64}$")
@@ -71,6 +72,13 @@ class PlateTable(unittest.TestCase):
                 pads = g["pad"] if isinstance(g["pad"], list) else [g["pad"]] * 4
                 self.assertTrue(all(p < 0 for p in pads), "crop rule A cuts inside the border")
                 self.assertIn("pass", g["checks"])
+                trim = g.get("trim", [0, 0, 0, 0])
+                self.assertTrue(len(trim) == 4 and all(0 <= t <= edges.MAX_CUT for t in trim), r["id"])
+                for side in g.get("signed_edges", []):
+                    self.assertLessEqual(trim[edges.SIDES.index(side)], edges.SIGNED_CUT, "a name stands on this edge")
+                pl, pt, pr, pb = rectify.pads4(g["pad"])
+                l, t, right, b = trim
+                self.assertEqual(g["size"], [g["wh"][0] + pl + pr - l - right, g["wh"][1] + pt + pb - t - b], r["id"])
 
     def test_files_pinned_when_packed(self):
         for r in self.rows:
@@ -91,6 +99,8 @@ class ColourRepairs(unittest.TestCase):
         self.assertEqual(len(rows), 28)
         for r in rows:
             c, (W, H) = r["colour"], r["geometry"]["size"]
+            l, t, right, b = r["geometry"].get("trim") or (0, 0, 0, 0)
+            W, H = W + l + right, H + t + b  # the boxes are on the plate the model coloured, before the last cut
             self.assertEqual(c["repair"]["method"], "ground-ab-v1", r["id"])
             self.assertRegex(c["model_pixels_sha256"], HEX)
             self.assertNotEqual(c["model_pixels_sha256"], c["pixels_sha256"], r["id"])
@@ -195,6 +205,34 @@ class ImageChecks(unittest.TestCase):
         col[:, -14:, 0], col[:, -14:, 1], col[:, -14:, 2] = 230, 140, 40  # dore-008's orange strip, 14 px
         r = rectify.edge_residue(Image.fromarray(col, "RGB"), 245)
         self.assertFalse(r["pass"])
+
+    def test_last_cut_takes_a_pale_line_and_leaves_the_engraving(self):
+        import numpy as np
+        from PIL import Image
+        plate = np.full((900, 700), 70, np.uint8)
+        plate[::6] = 200  # the engraving's own white lines, one of them at the very edge
+        self.assertEqual(edges.plan([Image.fromarray(plate, "L")]), [0, 0, 0, 0])
+        lined = plate.copy()
+        lined[:300, :1] = 235  # one line of paper along a third of the left side: too thin for edge_residue
+        im = Image.fromarray(lined, "L")
+        self.assertEqual(rectify.edge_residue(im, 245)["edges"]["left"]["sliver_segments"], [])
+        self.assertEqual(edges.plan([im]), [1, 0, 0, 0])
+        self.assertEqual(edges.plan([Image.fromarray(plate, "L"), im]), [1, 0, 0, 0], "either version of the plate")
+        lined[:, -4:] = 235
+        im = Image.fromarray(lined, "L")
+        self.assertEqual(edges.plan([im])[2], 4)
+        self.assertEqual(edges.plan([im], ["right"])[2], edges.SIGNED_CUT)
+        # a side that fails the other check at its best cut takes the next one; the rest stay
+        self.assertEqual(edges.plan([im], (), lambda trim: ["right"] if trim[2] == 4 else []), [1, 0, 5, 0])
+        self.assertEqual(len(edges.plan([im], (), lambda trim: ["right"])), 4, "ends when no cut passes")
+
+    def test_trim_is_a_crop(self):
+        import numpy as np
+        from PIL import Image
+        a = (np.arange(50 * 40) % 251).astype(np.uint8).reshape(50, 40)
+        out = np.asarray(rectify.trimmed(Image.fromarray(a, "L"), [1, 2, 3, 4]))
+        self.assertTrue((out == a[2:46, 1:37]).all())
+        self.assertIs(rectify.trimmed(a, [0, 0, 0, 0]), a)
 
     def test_warp_identity(self):
         import numpy as np
