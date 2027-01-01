@@ -88,7 +88,7 @@ class PlateTable(unittest.TestCase):
 class ColourRepairs(unittest.TestCase):
     def test_repairs_recorded(self):
         rows = [r for r in load("plates.json")["plates"] if r["colour"].get("repair")]
-        self.assertEqual(len(rows), 19)
+        self.assertEqual(len(rows), 28)
         for r in rows:
             c, (W, H) = r["colour"], r["geometry"]["size"]
             self.assertEqual(c["repair"]["method"], "ground-ab-v1", r["id"])
