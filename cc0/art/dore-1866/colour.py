@@ -7,7 +7,7 @@ cropping. The published colourized archive is the pin: each plate's pixel sha256
 (`colour.pixels_sha256`), and recipe.json (`colour`) records the code, weights, settings and the device and versions
 the pins were made with.
 
-Two ways in:
+Three ways in:
 
   run     colour <out>/processed/<id>.png into <out>/colourized/<id>.png here (needs a DDColor checkout at the pinned
           commit and the pinned weights; both are checked)
@@ -15,7 +15,11 @@ Two ways in:
           reproduced the 2026-12-01 pins bit for bit) together with that run's run.json; each must be the processed
           plate's size and its lightness must match the processed plate's, or it is refused
 
-Both record each plate's pixels_sha256 (of the BGR uint8 buffer, as OpenCV holds it) in plates.json and write
+  repair  take colour PNGs already made by this recipe without the repairs (an earlier release's colourized/ folder) and
+          give the recorded green streaks the colour of the ground around them (repair.py). Each must be the model's own
+          output (`colour.model_pixels_sha256`), or it is refused. `run` applies the same repairs itself.
+
+`run` and `import` record each plate's pixels_sha256 (of the BGR uint8 buffer, as OpenCV holds it) in plates.json and write
 <out>/colourized/run.json. `run` checks every colour plate against the edge-residue bar again (rectify.edge_residue,
 with the colour test); a plate that fails goes to colourized-failed/ and ships in black and white only.
 
@@ -27,9 +31,11 @@ The recipe, per plate:
   5. ab = DDColor(grey)                                 1x2x512x512, under torch.inference_mode()
   6. ab -> full size, bilinear, align_corners=False
   7. out = Lab->BGR(L full size, ab); clip 0..1; x255; round; uint8
+  8. where the plate has `colour.repair.boxes`: repair.repair, chroma only
 The model adds chroma only: the lightness is the processed plate's own.
 
   python3 colour.py run --repo DDCOLOR_CHECKOUT --weights pytorch_model.bin --out .data/out [--device cpu] [--only ids]
+  python3 colour.py repair --from DIR --out .data/out [--only ids]
   python3 colour.py import --from DIR --run DIR/run.json --out .data/out
 """
 from __future__ import annotations
@@ -94,6 +100,7 @@ def cmd_run(a) -> int:
     from PIL import Image
     sys.path.insert(0, str(HERE))
     import rectify
+    import repair
 
     size = int(rec["settings"]["input_size"])
     torch.manual_seed(0)
@@ -133,6 +140,10 @@ def cmd_run(a) -> int:
         ab = F.interpolate(ab, size=(h, w), mode="bilinear", align_corners=False)[0].numpy().transpose(1, 2, 0)
         o = cv2.cvtColor(np.concatenate([L, ab], -1), cv2.COLOR_LAB2BGR)
         o8 = (np.clip(o, 0, 1) * 255).round().astype(np.uint8)
+        model_digest = hashlib.sha256(o8.tobytes()).hexdigest()
+        boxes = rows[pid]["colour"].get("repair", {}).get("boxes")
+        if boxes:
+            o8 = repair.repair(o8, boxes)
         digest = hashlib.sha256(o8.tobytes()).hexdigest()
         # the residue bar again, on the colour plate (a model painting the margin, a coloured strip)
         res = rectify.edge_residue(Image.fromarray(o8[:, :, ::-1].copy(), "RGB"),
@@ -148,6 +159,8 @@ def cmd_run(a) -> int:
         c["checks"] = {"residue": res, "pass": res["pass"]}
         if res["pass"]:
             c["pixels_sha256"] = digest
+            if boxes:
+                c["model_pixels_sha256"] = model_digest
             c["processed_sha256"] = sha256_file(src)
         else:
             c.pop("pixels_sha256", None)
@@ -161,6 +174,32 @@ def cmd_run(a) -> int:
            "rows": log}
     (cdir / "run.json").write_text(json.dumps(run, indent=1) + "\n", encoding="utf-8")
     print("%d plates failed the residue bar in colour (shipped in black and white only): %s" % (len(bad), " ".join(bad)))
+    return 0
+
+
+def cmd_repair(a) -> int:
+    """Apply the recorded repairs to the model's own output, from an earlier release's colour plates."""
+    import cv2
+    sys.path.insert(0, str(HERE))
+    import repair
+    doc = json.loads(PLATES.read_text(encoding="utf-8"))
+    rows = {r["id"]: r for r in doc["plates"]}
+    cdir = Path(a.out) / "colourized"
+    cdir.mkdir(parents=True, exist_ok=True)
+    for pid in ids_of(doc, a.only):
+        c = rows[pid]["colour"]
+        if not c.get("repair"):
+            continue
+        im = cv2.imread(str(Path(a.src) / ("%s.png" % pid)), cv2.IMREAD_COLOR)
+        if im is None or hashlib.sha256(im.tobytes()).hexdigest() != c["model_pixels_sha256"]:
+            raise SystemExit("%s: not the colour the model made (model_pixels_sha256)" % pid)
+        fixed = repair.repair(im, c["repair"]["boxes"])
+        tmp = cdir / ("%s.part.png" % pid)
+        cv2.imwrite(str(tmp), fixed, [cv2.IMWRITE_PNG_COMPRESSION, 9])
+        os.replace(tmp, cdir / ("%s.png" % pid))
+        c["pixels_sha256"] = hashlib.sha256(fixed.tobytes()).hexdigest()
+        print("%s %d repaired, %.2f%% of its pixels" % (pid, len(c["repair"]["boxes"]), 100 * (fixed != im).any(-1).mean()), flush=True)
+    save_plates(doc)
     return 0
 
 
@@ -210,6 +249,10 @@ def main(argv=None) -> int:
     r.add_argument("--out", default=outd)
     r.add_argument("--device")
     r.add_argument("--only")
+    f = sub.add_parser("repair")
+    f.add_argument("--from", dest="src", required=True)
+    f.add_argument("--out", default=outd)
+    f.add_argument("--only")
     i = sub.add_parser("import")
     i.add_argument("--from", dest="src", required=True)
     i.add_argument("--run", required=True)
@@ -217,7 +260,7 @@ def main(argv=None) -> int:
     i.add_argument("--only")
     i.add_argument("--max-l-diff", default="1.0", help="largest mean |L| difference allowed (Lab L, 0..100)")
     a = ap.parse_args(argv)
-    return {"run": cmd_run, "import": cmd_import}[a.cmd](a)
+    return {"run": cmd_run, "repair": cmd_repair, "import": cmd_import}[a.cmd](a)
 
 
 if __name__ == "__main__":
